@@ -59,6 +59,7 @@ Modules 24 to 29 are Microsoft add-on apps and exist only if installed. Their SQ
 - [Quick start: most used tables, SQL names and code lists](guide/tables.md)
 - [What changed from NAV to Business Central](guide/nav-differences.md)
 - [Ready-made reports](reports/README.md): aging, open entries, trial balance, stock, open orders, monthly sales, best sellers, slow-moving stock, VAT, dimension report, pending approvals, change log, service, quality, subscriptions, Shopify, customer profitability, inventory turnover, purchasing performance, VAT check
+- How to: [Business Central: customer balance SQL query](https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/business-central-musteri-bakiyesi.html), [Business Central: posted sales invoices query](https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/business-central-satis-faturalari.html), [Business Central: which table holds the inventory quantity?](https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/business-central-stok-miktari.html)
 - [Table relationship diagrams](guide/relations.md)
 - [Common mistakes](guide/common-mistakes.md): FlowFields, signs, blank dates, units, currency
 - [Version and changes](CHANGELOG.md)
