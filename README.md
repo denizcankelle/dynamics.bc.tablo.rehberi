@@ -59,6 +59,7 @@ Tablolar bütün alanlarıyla yer alır. 2 tabloda anlamı doğrulanamayan birka
 - [Hızlı başlangıç: en çok kullanılan tablolar, SQL adları ve kod listeleri](bc/tablolar.md)
 - [NAV'dan Business Central'a neler değişti?](bc/nav-farklari.md)
 - [Hazır raporlar](bc/raporlar/README.md): yaşlandırma, açık kalemler, mizan, stok, açık siparişler, aylık satış, en çok satanlar, hareketsiz stok, KDV, boyut raporu, bekleyen onaylar, değişiklik günlüğü, servis, kalite, abonelik, Shopify, müşteri kârlılığı, stok devir hızı, satınalma performansı, KDV kontrolü
+- Nasıl yapılır? [Business Central müşteri bakiyesi SQL sorgusu](https://denizcankelle.github.io/erp.tablo.rehberi/nasil/business-central-musteri-bakiyesi.html), [Business Central kaydedilmiş satış faturaları sorgusu](https://denizcankelle.github.io/erp.tablo.rehberi/nasil/business-central-satis-faturalari.html), [Business Central stok miktarı hangi tabloda?](https://denizcankelle.github.io/erp.tablo.rehberi/nasil/business-central-stok-miktari.html)
 - [Tablo ilişki şeması](bc/iliski-semasi.md)
 - [Sık yapılan hatalar](bc/sik-yapilan-hatalar.md): FlowField, işaretler, boş tarih, birim, para birimi
 - [Kendi sisteminizle doğrulama](dogrulama/README.md)
