@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Registered Absence tablosu: İş merkezi ve makine için kaydedilen duruşlar | Business Central</title>
+<meta name="description" content="Business Central Registered Absence tablosu: İş merkezi ve makine için kaydedilen duruşlar. 9 alanın Türkçe açıklaması ve tipi: Capacity Type, No., Date, Starting Time, Ending Time, Description.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Registered_Absence.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Registered Absence", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Registered_Absence.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m9">Üretim ve Montaj</a></nav>
+<h1><code>Registered Absence</code> tablosu</h1>
+<p>İş merkezi ve makine için kaydedilen duruşlar. Business Central veritabanında, Üretim ve Montaj modülünde yer alır.</p>
+<p class="not">Tablo numarası 99000848. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Registered Absence$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Registered Absence]</code>.</p>
+<p>Birincil anahtar: <code>Capacity Type, No., Date, Starting Time, Ending Time</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Capacity Type</code></td><td>Kapasite türü (0 İş merkezi, 1 Makine)</td><td>Enum</td></tr>
+<tr><td><code>No.</code></td><td>Numara</td><td>Code (20)</td></tr>
+<tr><td><code>Date</code></td><td>Tarih</td><td>Date</td></tr>
+<tr><td><code>Starting Time</code></td><td>Başlangıç saati</td><td>Time</td></tr>
+<tr><td><code>Ending Time</code></td><td>Bitiş saati</td><td>Time</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Capacity</code></td><td>Kapasite</td><td>Decimal</td></tr>
+<tr><td><code>Starting Date-Time</code></td><td>Başlangıç zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Ending Date-Time</code></td><td>Bitiş zamanı</td><td>DateTime</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td><a href="Work_Center.html"><code>Work Center</code></a></td><td>No. ile eşleşir; Capacity Type = Work Center iken</td></tr>
+<tr><td><code>No.</code></td><td><a href="Machine_Center.html"><code>Machine Center</code></a></td><td>No. ile eşleşir; Capacity Type = Machine Center iken</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/10-uretim.md#registered-absence">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

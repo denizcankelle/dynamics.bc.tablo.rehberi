@@ -18,14 +18,20 @@
 | [KDV özeti](12-kdv-ozeti.sql) | Ay ve KDV grubu bazında matrah ve KDV |
 | [Boyuta göre gelir ve gider](13-boyuta-gore-gider.sql) | Seçilen boyutun değerlerine göre hesap toplamları |
 | [Açık üretim emirleri](14-acik-uretim-emirleri.sql) | Kalan üretim miktarı ve gecikme |
+| [Bekleyen onaylar](15-bekleyen-onaylar.sql) | Onay kimde, kaç gündür bekliyor |
+| [Değişiklik günlüğü](16-degisiklik-gunlugu.sql) | Kartlarda kim neyi ne zaman değiştirdi |
+| [Açık servis siparişleri](17-acik-servis-siparisleri.sql) | Bitmemiş servis işleri, öncelik ve garanti |
+| [Kalite muayeneleri](18-kalite-muayeneleri.sql) | Stok bazında muayene sayısı ve ret oranı (Quality Management) |
+| [Faturalanacak abonelikler](19-faturalanacak-abonelikler.sql) | Faturalama tarihi gelmiş abonelik satırları (Subscription Billing) |
+| [İşlenmeyen Shopify siparişleri](20-islenmeyen-shopify-siparisleri.sql) | Satış belgesine dönüşmemiş siparişler (Shopify Connector) |
 
 ## Çalıştırmadan önce
 
 - Sorgular **SQL Server (T-SQL)** içindir ve kendi sunucunuzdaki (on-premises) kurulumda çalışır. Bulut (SaaS) sürümünde veritabanına doğrudan SQL ile bağlanılamaz; oradaki yol [API ve OData](../tablolar.md#bulut-saas-sürümünde-veriye-erişim).
 - `CRONUS` şirket adıdır, kendinizinkiyle değiştirin. [Arama sayfasında](https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/?g=sorgular) şirket adını yazınca sorgular ona göre değişir.
-- `437dbf0e-84ff-417a-965d-ed2bb9650972` Base Application uygulamasının numarasıdır ve her kurulumda aynıdır. NAV'da ve Business Central 14'te tablo adında bu bölüm yoktur.
+- `437dbf0e-84ff-417a-965d-ed2bb9650972` Base Application uygulamasının numarasıdır ve her kurulumda aynıdır. NAV'da ve Business Central 14'te tablo adında bu bölüm yoktur. 18, 19 ve 20 numaralı sorgulardaki öbür numaralar ilgili Microsoft eklentisinindir; eklenti kurulu değilse o tablolar yoktur.
 - Tarihleri her sorgunun başındaki `P` bölümünden değiştirin.
-- Eklentilerin eklediği alanlar bu sorgulara girmez. Yerleri sürüme göre değişir: [tablo adları](../tablolar.md#sqldeki-tablo-ve-alan-adları).
+- Eklentilerin başka tablolara eklediği alanlar bu sorgulara girmez. Yerleri sürüme göre değişir: [tablo adları](../tablolar.md#sqldeki-tablo-ve-alan-adları).
 - Detailed Cust. Ledg. Entry ve Detailed Vendor Ledg. Entry tablolarında `Excluded from calculation` sütunu varsa (yeni sürümler) bakiye sorgularına `[Excluded from calculation] = 0` koşulunu ekleyin.
 - Sorgular yalnızca okuma yapar. Yoğun saatte büyük tabloları filtresiz okumayın.
 - Sorgular gerçek bir Business Central veritabanında değil, uydurma örnek veriyle DuckDB üzerinde sınandı. Sonucu programın kendi raporuyla karşılaştırın: yaşlandırma için Aged Accounts Receivable, mizan için Trial Balance, stok için Inventory Valuation.

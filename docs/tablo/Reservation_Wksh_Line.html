@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reservation Wksh. Line tablosu: Rezervasyon çalışma sayfası satırları | Business Central</title>
+<meta name="description" content="Business Central Reservation Wksh. Line tablosu: Rezervasyon çalışma sayfası satırları. 36 alanın Türkçe açıklaması ve tipi: Journal Batch Name, Line No., Source Type, Source Subtype, Source ID, Source Batch Name.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Reservation_Wksh_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Reservation Wksh. Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Reservation_Wksh_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m10">Planlama ve Rezervasyon</a></nav>
+<h1><code>Reservation Wksh. Line</code> tablosu</h1>
+<p>Rezervasyon çalışma sayfası satırları. Business Central veritabanında, Planlama ve Rezervasyon modülünde yer alır.</p>
+<p class="not">Tablo numarası 346. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Reservation Wksh_ Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Reservation Wksh_ Line]</code>.</p>
+<p>Birincil anahtar: <code>Journal Batch Name, Line No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Journal Batch Name</code></td><td>Günlük grubu adı</td><td>Code (10)</td></tr>
+<tr><td><code>Line No.</code></td><td>Satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Source Type</code></td><td>Kaynak türü</td><td>Integer</td></tr>
+<tr><td><code>Source Subtype</code></td><td>Kaynak alt türü (belge türü)</td><td>Integer</td></tr>
+<tr><td><code>Source ID</code></td><td>Kaynak belge numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Source Batch Name</code></td><td>Kaynak grup adı</td><td>Code (10)</td></tr>
+<tr><td><code>Source Prod. Order Line</code></td><td>Kaynak üretim emri satırı</td><td>Integer</td></tr>
+<tr><td><code>Source Ref. No.</code></td><td>Kaynak satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Record ID</code></td><td>Kaydın RecordID değeri</td><td>RecordId</td></tr>
+<tr><td><code>Item No.</code></td><td>Stok numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Variant Code</code></td><td>Varyant kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Location Code</code></td><td>Lokasyon (depo) kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Sell-to Customer No.</code></td><td>Siparişi veren müşteri numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Sell-to Customer Name</code></td><td>Sipariş müşterisi: müşteri adı</td><td>Text (100)</td></tr>
+<tr><td><code>Priority</code></td><td>Öncelik</td><td>Integer</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Description 2</code></td><td>Açıklamanın devamı</td><td>Text (100)</td></tr>
+<tr><td><code>Demand Date</code></td><td>İhtiyaç tarihi</td><td>Date</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td>Ölçü birimi kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Qty. per Unit of Measure</code></td><td>Ölçü birimindeki temel miktar</td><td>Decimal</td></tr>
+<tr><td><code>Remaining Qty. to Reserve</code></td><td>Rezerve edilmeyi bekleyen miktar</td><td>Decimal</td></tr>
+<tr><td><code>Rem. Qty. to Reserve (Base)</code></td><td>Rezerve edilmeyi bekleyen miktar (temel birimde)</td><td>Decimal</td></tr>
+<tr><td><code>Qty. to Reserve</code></td><td>Rezerve edilecek miktar</td><td>Decimal</td></tr>
+<tr><td><code>Qty. to Reserve (Base)</code></td><td>Rezerve edilecek miktar (temel birimde)</td><td>Decimal</td></tr>
+<tr><td><code>Available Qty. to Reserve</code></td><td>Rezerve edilebilecek miktar</td><td>Decimal</td></tr>
+<tr><td><code>Avail. Qty. to Reserve (Base)</code></td><td>Rezerve edilebilecek miktar (temel birimde)</td><td>Decimal</td></tr>
+<tr><td><code>Qty. in Stock</code></td><td>Stoktaki miktar</td><td>Decimal</td></tr>
+<tr><td><code>Qty. in Stock (Base)</code></td><td>Stoktaki miktar (temel birimde)</td><td>Decimal</td></tr>
+<tr><td><code>Qty. Reserved in Stock</code></td><td>Stoktan rezerve miktar</td><td>Decimal</td></tr>
+<tr><td><code>Qty. Reserv. in Stock (Base)</code></td><td>Stoktan rezerve miktar (temel birimde)</td><td>Decimal</td></tr>
+<tr><td><code>Qty. in Whse. Handling</code></td><td>Depo işlemindeki miktar</td><td>Decimal</td></tr>
+<tr><td><code>Qty. in Whse. Handling (Base)</code></td><td>Depo işlemindeki miktar (temel birimde)</td><td>Decimal</td></tr>
+<tr><td><code>Accept</code></td><td>Kabul et</td><td>Boolean</td></tr>
+<tr><td><code>Serial No.</code></td><td>Seri numarası</td><td>Code (50)</td></tr>
+<tr><td><code>Lot No.</code></td><td>Lot numarası</td><td>Code (50)</td></tr>
+<tr><td><code>Package No.</code></td><td>Paket numarası</td><td>Code (50)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Journal Batch Name</code></td><td><a href="Reservation_Wksh_Batch.html"><code>Reservation Wksh. Batch</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>Item No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Variant Code</code></td><td><a href="Item_Variant.html"><code>Item Variant</code></a></td><td>Code ile eşleşir; Item No. = Item No.</td></tr>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Sell-to Customer No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Sell-to Customer Name</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td><a href="Item_Unit_of_Measure.html"><code>Item Unit of Measure</code></a></td><td>Code ile eşleşir; Item No. = Item No.</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/11-planlama.md#reservation-wksh-line">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

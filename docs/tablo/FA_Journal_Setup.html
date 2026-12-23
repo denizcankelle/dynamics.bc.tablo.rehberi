@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FA Journal Setup tablosu: Amortisman defterine göre kullanılacak günlükler | Business Central</title>
+<meta name="description" content="Business Central FA Journal Setup tablosu: Amortisman defterine göre kullanılacak günlükler. 8 alanın Türkçe açıklaması ve tipi: Depreciation Book Code, User ID, FA Jnl. Template Name, FA Jnl. Batch Name, Gen. Jnl. Template Name, Gen. Jnl. Batch Name.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/FA_Journal_Setup.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "FA Journal Setup", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/FA_Journal_Setup.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m12">Duran Varlık</a></nav>
+<h1><code>FA Journal Setup</code> tablosu</h1>
+<p>Amortisman defterine göre kullanılacak günlükler. Business Central veritabanında, Duran Varlık modülünde yer alır.</p>
+<p class="not">Tablo numarası 5605. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$FA Journal Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$FA Journal Setup]</code>.</p>
+<p>Birincil anahtar: <code>Depreciation Book Code, User ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Depreciation Book Code</code></td><td>Amortisman defteri kodu</td><td>Code (10)</td></tr>
+<tr><td><code>User ID</code></td><td>Kullanıcı</td><td>Code (50)</td></tr>
+<tr><td><code>FA Jnl. Template Name</code></td><td>Duran varlık günlüğü şablonu adı</td><td>Code (10)</td></tr>
+<tr><td><code>FA Jnl. Batch Name</code></td><td>Duran varlık günlüğü grubu adı</td><td>Code (10)</td></tr>
+<tr><td><code>Gen. Jnl. Template Name</code></td><td>Genel günlük şablonu adı</td><td>Code (10)</td></tr>
+<tr><td><code>Gen. Jnl. Batch Name</code></td><td>Genel günlük grubu adı</td><td>Code (10)</td></tr>
+<tr><td><code>Insurance Jnl. Template Name</code></td><td>Sigorta günlüğü şablonu adı</td><td>Code (10)</td></tr>
+<tr><td><code>Insurance Jnl. Batch Name</code></td><td>Sigorta günlüğü grubu adı</td><td>Code (10)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Depreciation Book Code</code></td><td><a href="Depreciation_Book.html"><code>Depreciation Book</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>User ID</code></td><td><a href="User.html"><code>User</code></a></td><td>User Name ile eşleşir</td></tr>
+<tr><td><code>FA Jnl. Template Name</code></td><td><a href="FA_Journal_Template.html"><code>FA Journal Template</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>FA Jnl. Batch Name</code></td><td><a href="FA_Journal_Batch.html"><code>FA Journal Batch</code></a></td><td>Name ile eşleşir; Journal Template Name = FA Jnl. Template Name</td></tr>
+<tr><td><code>Gen. Jnl. Template Name</code></td><td><a href="Gen_Journal_Template.html"><code>Gen. Journal Template</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>Gen. Jnl. Batch Name</code></td><td><a href="Gen_Journal_Batch.html"><code>Gen. Journal Batch</code></a></td><td>Name ile eşleşir; Journal Template Name = Gen. Jnl. Template Name</td></tr>
+<tr><td><code>Insurance Jnl. Template Name</code></td><td><a href="Insurance_Journal_Template.html"><code>Insurance Journal Template</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>Insurance Jnl. Batch Name</code></td><td><a href="Insurance_Journal_Batch.html"><code>Insurance Journal Batch</code></a></td><td>Name ile eşleşir; Journal Template Name = Insurance Jnl. Template Name</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/13-duran-varlik.md#fa-journal-setup">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

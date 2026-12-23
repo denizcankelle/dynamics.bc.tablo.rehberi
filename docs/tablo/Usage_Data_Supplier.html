@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Usage Data Supplier tablosu: Kullanım verisi veren tedarikçiler | Business Central</title>
+<meta name="description" content="Business Central Usage Data Supplier tablosu: Kullanım verisi veren tedarikçiler. 7 alanın Türkçe açıklaması ve tipi: No., Description, Type, Unit Price from Import, Vendor Invoice per, Vendor No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Usage_Data_Supplier.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Usage Data Supplier", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Usage_Data_Supplier.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m24">Abonelik ve Sözleşme Faturalama</a></nav>
+<h1><code>Usage Data Supplier</code> tablosu</h1>
+<p>Kullanım verisi veren tedarikçiler. Business Central veritabanında, Abonelik ve Sözleşme Faturalama modülünde yer alır.</p>
+<p class="not">Tablo numarası 8014. SQL adı: <code>[ŞİRKET ADI$Usage Data Supplier$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c]</code> (Subscription Billing uygulaması).</p>
+<p>Birincil anahtar: <code>No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Numara</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (80)</td></tr>
+<tr><td><code>Type</code></td><td>Tür</td><td>Enum</td></tr>
+<tr><td><code>Unit Price from Import</code></td><td>Birim fiyat dosyadan alınsın</td><td>Boolean</td></tr>
+<tr><td><code>Vendor Invoice per</code></td><td>Satıcı faturasının birleştirilme ölçütü (0 İçe aktarma, 1 Son müşteri)</td><td>Enum</td></tr>
+<tr><td><code>Vendor No.</code></td><td>Satıcı numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Vendor Name</code></td><td>Satıcı adı</td><td>Text (100)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Vendor No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Vendor Name</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>Name ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Generic_Import_Settings.html"><code>Generic Import Settings</code></a>, <a href="Usage_Data_Import.html"><code>Usage Data Import</code></a>, <a href="Usage_Data_Supp_Customer.html"><code>Usage Data Supp. Customer</code></a>, <a href="Usage_Data_Supp_Subscription.html"><code>Usage Data Supp. Subscription</code></a>, <a href="Usage_Data_Supplier_Reference.html"><code>Usage Data Supplier Reference</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/25-abonelik.md#usage-data-supplier">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

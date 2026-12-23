@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shpfy Dispute tablosu: Shopify Payments ödeme itirazları | Business Central</title>
+<meta name="description" content="Business Central Shpfy Dispute tablosu: Shopify Payments ödeme itirazları. 12 alanın Türkçe açıklaması ve tipi: Id, Source Order Id, Type, Currency, Amount, Reason.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Shpfy_Dispute.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Shpfy Dispute", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Shpfy_Dispute.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m23">Shopify Bağlantısı</a></nav>
+<h1><code>Shpfy Dispute</code> tablosu</h1>
+<p>Shopify Payments ödeme itirazları. Business Central veritabanında, Shopify Bağlantısı modülünde yer alır.</p>
+<p class="not">Tablo numarası 30155. SQL adı: <code>[ŞİRKET ADI$Shpfy Dispute$ec255f57-31d0-4ca2-b751-f2fa7c745abb]</code> (Shopify Connector uygulaması).</p>
+<p>Birincil anahtar: <code>Id</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Id</code></td><td>Shopify kimliği</td><td>BigInteger</td></tr>
+<tr><td><code>Source Order Id</code></td><td>İtiraz edilen siparişin kimliği</td><td>BigInteger</td></tr>
+<tr><td><code>Type</code></td><td>Tür (0 Bilinmiyor, 1 Bilgi talebi, 2 Ters ibraz)</td><td>Enum</td></tr>
+<tr><td><code>Currency</code></td><td>Para birimi</td><td>Code (10)</td></tr>
+<tr><td><code>Amount</code></td><td>Tutar</td><td>Decimal</td></tr>
+<tr><td><code>Reason</code></td><td>Neden (0 Bilinmiyor, 1 Banka işleyemiyor, 2 Alacak işlenmedi, 3 Müşteri başlattı, 4 Borç yetkisiz, 5 Mükerrer, 6 Sahte işlem, 7 Genel, 8 Hesap bilgisi yanlış, 9 Bakiye yetersiz, 10 Ürün ulaşmadı, 11 Ürün kabul edilmedi, 12 Abonelik iptal edildi, 13 Tanınmayan işlem)</td><td>Enum</td></tr>
+<tr><td><code>Network Reason Code</code></td><td>Kart ağının neden kodu</td><td>Text (100)</td></tr>
+<tr><td><code>Status</code></td><td>Durum (0 Bilinmiyor, 1 Yanıt gerekiyor, 2 İnceleniyor, 3 Tutar iade edildi, 4 Kabul edildi, 5 Kazanıldı, 6 Kaybedildi)</td><td>Enum</td></tr>
+<tr><td><code>Evidence Due By</code></td><td>Kanıt için son tarih</td><td>DateTime</td></tr>
+<tr><td><code>Evidence Sent On</code></td><td>Kanıtın gönderilme zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Finalized On</code></td><td>Kesinleşme zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Shop Code</code></td><td>Mağaza kodu</td><td>Code (20)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Source Order Id</code></td><td><a href="Shpfy_Order_Header.html"><code>Shpfy Order Header</code></a></td><td>Shopify Order Id ile eşleşir</td></tr>
+<tr><td><code>Shop Code</code></td><td><a href="Shpfy_Shop.html"><code>Shpfy Shop</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/24-shopify.md#shpfy-dispute">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

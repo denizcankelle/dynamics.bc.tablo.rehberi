@@ -1,17 +1,17 @@
 # Müşteri ve Alacaklar Modülü
 
-[← Ana sayfa](../README.md) · 25 tablo
+[← Ana sayfa](../README.md) · 44 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`Customer`](#customer) | Müşteri kartı | 172 |
-| [`Cust. Ledger Entry`](#cust-ledger-entry) | Müşteri hareketleri (cari hareket) | 91 |
+| [`Customer`](#customer) | Müşteri kartı | 176 |
+| [`Cust. Ledger Entry`](#cust-ledger-entry) | Müşteri hareketleri (cari hareket) | 96 |
 | [`Detailed Cust. Ledg. Entry`](#detailed-cust-ledg-entry) | Müşteri hareketlerinin ayrıntısı: ilk tutar, kapama, kur farkı, iskonto | 40 |
 | [`Customer Posting Group`](#customer-posting-group) | Müşteri muhasebe grupları ve alacak hesapları | 17 |
 | [`Alt. Customer Posting Group`](#alt-customer-posting-group) | Müşteri grubunun yerine kullanılabilecek gruplar | 2 |
 | [`Customer Bank Account`](#customer-bank-account) | Müşterilerin banka hesapları | 26 |
 | [`Ship-to Address`](#ship-to-address) | Müşterilerin sevk adresleri | 28 |
-| [`Customer Templ.`](#customer-templ) | Yeni müşteri açarken kullanılan şablonlar | 79 |
+| [`Customer Templ.`](#customer-templ) | Yeni müşteri açarken kullanılan şablonlar | 82 |
 | [`Cust. Invoice Disc.`](#cust-invoice-disc) | Müşteri fatura iskontosu koşulları | 5 |
 | [`Payment Terms`](#payment-terms) | Ödeme koşulları (vade ve peşin iskontosu) | 7 |
 | [`Payment Term Translation`](#payment-term-translation) | Ödeme koşulu açıklamalarının çevirileri | 3 |
@@ -29,6 +29,25 @@
 | [`Finance Charge Memo Line`](#finance-charge-memo-line) | Taslak gecikme faizi belgesi satırları | 27 |
 | [`Issued Fin. Charge Memo Header`](#issued-fin-charge-memo-header) | Kesinleşen gecikme faizi belgesi başlıkları | 49 |
 | [`Issued Fin. Charge Memo Line`](#issued-fin-charge-memo-line) | Kesinleşen gecikme faizi belgesi satırları | 27 |
+| [`Additional Fee Setup`](#additional-fee-setup) | İhtar düzeyine göre kademeli ek ücretler | 9 |
+| [`Currency for Reminder Level`](#currency-for-reminder-level) | İhtar düzeyinin para birimine göre ek ücretleri | 5 |
+| [`Currency for Fin. Charge Terms`](#currency-for-fin-charge-terms) | Gecikme faizi koşulunun para birimine göre ek ücretleri | 3 |
+| [`Reminder Terms Translation`](#reminder-terms-translation) | İhtar koşulu metinlerinin çevirileri | 3 |
+| [`Finance Charge Text`](#finance-charge-text) | Gecikme faizi belgesinin baş ve son metinleri | 4 |
+| [`Reminder Comment Line`](#reminder-comment-line) | İhtarların yorumları | 6 |
+| [`Fin. Charge Comment Line`](#fin-charge-comment-line) | Gecikme faizi belgelerinin yorumları | 6 |
+| [`Reminder Attachment Text`](#reminder-attachment-text) | İhtar mektubu metinleri (dile göre) | 9 |
+| [`Reminder Attachment Text Line`](#reminder-attachment-text-line) | İhtar mektubunun satırları | 5 |
+| [`Reminder Email Text`](#reminder-email-text) | İhtar e-postası metinleri (dile göre) | 7 |
+| [`Reminder Action Group`](#reminder-action-group) | İhtar otomasyonları | 7 |
+| [`Reminder Action`](#reminder-action) | İhtar otomasyonunun adımları (oluştur, kesinleştir, gönder) | 5 |
+| [`Create Reminders Setup`](#create-reminders-setup) | İhtar oluşturma adımının ayarları | 9 |
+| [`Issue Reminders Setup`](#issue-reminders-setup) | İhtar kesinleştirme adımının ayarları | 10 |
+| [`Send Reminders Setup`](#send-reminders-setup) | İhtar gönderme adımının ayarları | 13 |
+| [`Reminder Action Group Log`](#reminder-action-group-log) | İhtar otomasyonu çalıştırma günlüğü | 7 |
+| [`Reminder Action Log`](#reminder-action-log) | İhtar otomasyonu adımlarının günlüğü | 11 |
+| [`Reminder Automation Error`](#reminder-automation-error) | İhtar otomasyonunun hataları | 9 |
+| [`Line Fee Note on Report Hist.`](#line-fee-note-on-report-hist) | Fatura üzerine basılan ek ücret notlarının geçmişi | 6 |
 
 ## Customer
 
@@ -38,7 +57,7 @@ Müşteri kartı
 
 > Bakiye (`Balance (LCY)`) FlowField'dır, SQL'de sütunu yoktur. `Detailed Cust. Ledg. Entry` tablosundaki `Amount (LCY)` toplanarak bulunur.
 
-> Base Application uygulamasının eklediği alanlar: `Use Reg. No. in E-Document`. SQL'de sütun adının sonuna `$437dbf0e-84ff-417a-965d-ed2bb9650972` eklenir.
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: E-Document Core `$e1d97edc-c239-46b4-8d84-6368bdf67c8b`; Subscription Billing `$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c`; Intrastat Core `$70912191-3c4c-49fc-a1de-bc6ea1ac9da6`.
 
 **Birincil anahtar:** `No.`
 
@@ -204,7 +223,7 @@ Müşteri kartı
 | `Copy Sell-to Addr. to Qte From` | Enum |  | Tekliflerde müşteri adresi nereden kopyalansın (0 Şirket, 1 Kişi) | 7601 |
 | `Validate EU Vat Reg. No.` | Boolean |  | AB vergi numarasını doğrula | 7602 |
 | `Currency Id` | Guid |  | Para birimi kaydının SystemId değeri | 8001 |
-| `Payment Terms Id` | Guid |  | Ödeme koşulu kaydının SystemId değeri | 8002 |
+| `Payment Terms Id` | Guid |  | Ödeme koşulları kaydının SystemId değeri | 8002 |
 | `Shipment Method Id` | Guid |  | Teslim şekli kaydının SystemId değeri | 8003 |
 | `Payment Method Id` | Guid |  | Ödeme yöntemi kaydının SystemId değeri | 8004 |
 | `Tax Area ID` | Guid |  | Vergi bölgesi kaydının SystemId değeri | 9003 |
@@ -217,7 +236,11 @@ Müşteri kartı
 | `Serv Shipped Not Invoiced(LCY)` | Decimal |  | Sevk edilip faturalanmayan servis, yerel para biriminde; FlowField, SQL'de yok, kaynağı Service Line | 5911 |
 | `Outstanding Serv.Invoices(LCY)` | Decimal |  | Kaydedilmemiş servis faturaları, yerel para biriminde; FlowField, SQL'de yok, kaynağı Service Line | 5912 |
 | `Combine Service Shipments` | Boolean |  | Servis sevkiyatları tek faturada birleştirilsin | 5930 |
-| `Use Reg. No. in E-Document` | Boolean |  | E-belgede sicil numarasını kullan | 6101 |
+| `Use Reg. No. in E-Document` | Boolean |  | E-belgede sicil numarasını kullan; E-Document Core eklentisi | 6101 |
+| `Cust. Subscription Contracts` | Integer |  | Müşteri abonelik sözleşmesi sayısı; FlowField, SQL'de yok, kaynağı Customer Subscription Contract; Subscription Billing eklentisi | 8010 |
+| `Default Trans. Type` | Code | 10 | Varsayılan işlem türü (Intrastat); Intrastat Core eklentisi | 4810 |
+| `Default Trans. Type - Return` | Code | 10 | İadede varsayılan işlem türü (Intrastat); Intrastat Core eklentisi | 4811 |
+| `Def. Transport Method` | Code | 10 | Varsayılan taşıma yöntemi; Intrastat Core eklentisi | 4812 |
 
 **İlişkiler**
 
@@ -262,6 +285,9 @@ Müşteri kartı
 | `Shipment Method Id` | [`Shipment Method`](20-genel.md#shipment-method) | SystemId ile eşleşir |
 | `Payment Method Id` | [`Payment Method`](04-banka-odeme.md#payment-method) | SystemId ile eşleşir |
 | `Service Zone Code` | [`Service Zone`](15-servis.md#service-zone) | Code ile eşleşir |
+| `Default Trans. Type` | [`Transaction Type`](20-genel.md#transaction-type) | Code ile eşleşir |
+| `Default Trans. Type - Return` | [`Transaction Type`](20-genel.md#transaction-type) | Code ile eşleşir |
+| `Def. Transport Method` | [`Transport Method`](20-genel.md#transport-method) | Code ile eşleşir |
 
 ## Cust. Ledger Entry
 
@@ -272,6 +298,8 @@ Müşteri hareketleri (cari hareket)
 > Tutar ve kalan tutar (`Amount (LCY)`, `Remaining Amt. (LCY)`) FlowField'dır. SQL'de `Detailed Cust. Ledg. Entry` tablosundan hesaplayın.
 
 > Borç artı, alacak eksi tutardır: fatura artı, tahsilat ve alacak dekontu eksi.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Shopify Connector `$ec255f57-31d0-4ca2-b751-f2fa7c745abb`; Subscription Billing `$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c`; Late Payment Prediction `$3d5b2137-efeb-4014-8489-41d37f8fd4c3`.
 
 **Birincil anahtar:** `Entry No.`
 
@@ -370,6 +398,11 @@ Müşteri hareketleri (cari hareket)
 | `Direct Debit Mandate ID` | Code | 35 | Otomatik tahsilat talimatı numarası | 1200 |
 | `Dispute Status` | Code | 10 | Uyuşmazlık durumu | 1340 |
 | `Promised Pay Date` | Date |  | Söz verilen ödeme tarihi | 1341 |
+| `Shpfy Transaction Id` | BigInteger |  | Shopify ödeme işlemi kimliği; Shopify Connector eklentisi | 30100 |
+| `Recurring Billing` | Boolean |  | Abonelik faturalamasından oluştu; Subscription Billing eklentisi | 8000 |
+| `Payment Prediction` | Option |  | Ödeme tahmini (zamanında mı, geç mi); Late Payment Prediction eklentisi | 1300 |
+| `Prediction Confidence` | Option |  | Tahminin güven düzeyi (0 boş, 1 Düşük, 2 Orta, 3 Yüksek); Late Payment Prediction eklentisi | 1301 |
+| `Prediction Confidence %` | Decimal |  | Tahminin güven yüzdesi; Late Payment Prediction eklentisi | 1302 |
 
 **İlişkiler**
 
@@ -382,6 +415,7 @@ Müşteri hareketleri (cari hareket)
 | `Global Dimension 1 Code` | [`Dimension Value`](01-finans.md#dimension-value) | Code ile eşleşir; Global Dimension No. = 1 |
 | `Global Dimension 2 Code` | [`Dimension Value`](01-finans.md#dimension-value) | Code ile eşleşir; Global Dimension No. = 2 |
 | `Salesperson Code` | [`Salesperson/Purchaser`](16-crm.md#salespersonpurchaser) | Code ile eşleşir |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Source Code` | [`Source Code`](20-genel.md#source-code) | Code ile eşleşir |
 | `Closed by Entry No.` | [`Cust. Ledger Entry`](#cust-ledger-entry) | Entry No. ile eşleşir |
 | `Reason Code` | [`Reason Code`](20-genel.md#reason-code) | Code ile eşleşir |
@@ -390,6 +424,7 @@ Müşteri hareketleri (cari hareket)
 | `Bal. Account No.` | [`Vendor`](03-satici.md#vendor) | No. ile eşleşir; Bal. Account Type = Vendor iken |
 | `Bal. Account No.` | [`Bank Account`](04-banka-odeme.md#bank-account) | No. ile eşleşir; Bal. Account Type = Bank Account iken |
 | `Bal. Account No.` | [`Fixed Asset`](13-duran-varlik.md#fixed-asset) | No. ile eşleşir; Bal. Account Type = Fixed Asset iken |
+| `Transaction No.` | [`G/L Transaction`](01-finans.md#gl-transaction) | No. ile eşleşir |
 | `No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
 | `Closed by Currency Code` | [`Currency`](01-finans.md#currency) | Code ile eşleşir |
 | `IC Partner Code` | [`IC Partner`](19-sirketler-arasi.md#ic-partner) | Code ile eşleşir |
@@ -463,7 +498,9 @@ Müşteri hareketlerinin ayrıntısı: ilk tutar, kapama, kur farkı, iskonto
 | `Cust. Ledger Entry No.` | [`Cust. Ledger Entry`](#cust-ledger-entry) | Entry No. ile eşleşir |
 | `Customer No.` | [`Customer`](#customer) | No. ile eşleşir |
 | `Currency Code` | [`Currency`](01-finans.md#currency) | Code ile eşleşir |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Source Code` | [`Source Code`](20-genel.md#source-code) | Code ile eşleşir |
+| `Transaction No.` | [`G/L Transaction`](01-finans.md#gl-transaction) | No. ile eşleşir |
 | `Reason Code` | [`Reason Code`](20-genel.md#reason-code) | Code ile eşleşir |
 | `Initial Entry Global Dim. 1` | [`Dimension Value`](01-finans.md#dimension-value) | Code ile eşleşir; Global Dimension No. = 1 |
 | `Initial Entry Global Dim. 2` | [`Dimension Value`](01-finans.md#dimension-value) | Code ile eşleşir; Global Dimension No. = 2 |
@@ -665,6 +702,8 @@ Yeni müşteri açarken kullanılan şablonlar
 
 > Eski sürümlerde `Customer Template` tablosu kullanılırdı.
 
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Intrastat Core `$70912191-3c4c-49fc-a1de-bc6ea1ac9da6`.
+
 **Birincil anahtar:** `Code`
 
 **Alanlar**
@@ -750,6 +789,9 @@ Yeni müşteri açarken kullanılan şablonlar
 | `Validate EU Vat Reg. No.` | Boolean |  | AB vergi numarasını doğrula | 7602 |
 | `Service Zone Code` | Code | 10 | Servis bölgesi kodu | 5900 |
 | `Combine Service Shipments` | Boolean |  | Servis sevkiyatları tek faturada birleştirilsin | 5930 |
+| `Default Trans. Type` | Code | 10 | Varsayılan işlem türü (Intrastat); Intrastat Core eklentisi | 4810 |
+| `Default Trans. Type - Return` | Code | 10 | İadede varsayılan işlem türü (Intrastat); Intrastat Core eklentisi | 4811 |
+| `Def. Transport Method` | Code | 10 | Varsayılan taşıma yöntemi; Intrastat Core eklentisi | 4812 |
 
 **İlişkiler**
 
@@ -785,6 +827,9 @@ Yeni müşteri açarken kullanılan şablonlar
 | `Shipping Agent Service Code` | [`Shipping Agent Services`](20-genel.md#shipping-agent-services) | Code ile eşleşir; Shipping Agent Code = Shipping Agent Code |
 | `Base Calendar Code` | [`Base Calendar`](20-genel.md#base-calendar) | Code ile eşleşir |
 | `Service Zone Code` | [`Service Zone`](15-servis.md#service-zone) | Code ile eşleşir |
+| `Default Trans. Type` | [`Transaction Type`](20-genel.md#transaction-type) | Code ile eşleşir |
+| `Default Trans. Type - Return` | [`Transaction Type`](20-genel.md#transaction-type) | Code ile eşleşir |
+| `Def. Transport Method` | [`Transport Method`](20-genel.md#transport-method) | Code ile eşleşir |
 
 ## Cust. Invoice Disc.
 
@@ -876,6 +921,13 @@ Müşteri fatura iskontosu koşulları
 | `Reminder Attachment Text` | Guid |  | İhtar eki metni | 20 |
 | `Reminder Email Text` | Guid |  | İhtar e-postası metni | 21 |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Reminder Attachment Text` | [`Reminder Attachment Text`](#reminder-attachment-text) | Id ile eşleşir |
+| `Reminder Email Text` | [`Reminder Email Text`](#reminder-email-text) | Id ile eşleşir |
+
 ## Reminder Level
 
 İhtar düzeyleri
@@ -896,7 +948,7 @@ Müşteri fatura iskontosu koşulları
 | `Due Date Calculation` | DateFormula |  | Vade hesaplama formülü | 6 |
 | `Add. Fee per Line Amount (LCY)` | Decimal |  | Satır başına ek ücret tutarı, yerel para biriminde | 7 |
 | `Add. Fee per Line Description` | Text | 100 | Satır başına ek ücret açıklaması | 8 |
-| `Add. Fee Calculation Type` | Option |  | Ek ücret hesaplama türü | 9 |
+| `Add. Fee Calculation Type` | Option |  | Ek ücret hesaplama türü (0 Sabit, 1 Tek, değişken, 2 Birikimli, değişken) | 9 |
 | `Reminder Attachment Text` | Guid |  | İhtar eki metni | 20 |
 | `Reminder Email Text` | Guid |  | İhtar e-postası metni | 21 |
 
@@ -905,6 +957,8 @@ Müşteri fatura iskontosu koşulları
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `Reminder Terms Code` | [`Reminder Terms`](#reminder-terms) | Code ile eşleşir |
+| `Reminder Attachment Text` | [`Reminder Attachment Text`](#reminder-attachment-text) | Id ile eşleşir |
+| `Reminder Email Text` | [`Reminder Email Text`](#reminder-email-text) | Id ile eşleşir |
 
 ## Reminder Text
 
@@ -1019,6 +1073,7 @@ Taslak ihtar başlıkları
 | `VAT Bus. Posting Group` | [`VAT Business Posting Group`](17-kdv-vergi.md#vat-business-posting-group) | Code ile eşleşir |
 | `Company Bank Account Code` | [`Bank Account`](04-banka-odeme.md#bank-account) | No. ile eşleşir; Currency Code = Currency Code |
 | `Dimension Set ID` | [`Dimension Set Entry`](01-finans.md#dimension-set-entry) | Dimension Set ID ile eşleşir |
+| `Reminder Automation Code` | [`Reminder Action Group`](#reminder-action-group) | Code ile eşleşir |
 | `Assigned User ID` | [`User Setup`](21-sistem.md#user-setup) | User ID ile eşleşir |
 
 ## Reminder Line
@@ -1169,13 +1224,16 @@ Kesinleşen ihtar başlıkları
 | `Reminder Terms Code` | [`Reminder Terms`](#reminder-terms) | Code ile eşleşir |
 | `Fin. Charge Terms Code` | [`Finance Charge Terms`](#finance-charge-terms) | Code ile eşleşir |
 | `Reminder Level` | [`Reminder Level`](#reminder-level) | No. ile eşleşir; Reminder Terms Code = Reminder Terms Code |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
 | `Pre-Assigned No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
 | `Source Code` | [`Source Code`](20-genel.md#source-code) | Code ile eşleşir |
 | `Tax Area Code` | [`Tax Area`](17-kdv-vergi.md#tax-area) | Code ile eşleşir |
 | `VAT Bus. Posting Group` | [`VAT Business Posting Group`](17-kdv-vergi.md#vat-business-posting-group) | Code ile eşleşir |
+| `Canceled By` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Company Bank Account Code` | [`Bank Account`](04-banka-odeme.md#bank-account) | No. ile eşleşir; Currency Code = Currency Code |
 | `Dimension Set ID` | [`Dimension Set Entry`](01-finans.md#dimension-set-entry) | Dimension Set ID ile eşleşir |
+| `Reminder Automation Code` | [`Reminder Action Group`](#reminder-action-group) | Code ile eşleşir |
 
 ## Issued Reminder Line
 
@@ -1272,6 +1330,7 @@ Müşteri hareketlerine uygulanan ihtar ve gecikme faizi geçmişi
 | `No.` | [`Issued Fin. Charge Memo Header`](#issued-fin-charge-memo-header) | No. ile eşleşir; Type = Finance Charge Memo iken |
 | `Customer Entry No.` | [`Cust. Ledger Entry`](#cust-ledger-entry) | Entry No. ile eşleşir |
 | `Customer No.` | [`Customer`](#customer) | No. ile eşleşir |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 
 ## Finance Charge Terms
 
@@ -1536,11 +1595,13 @@ Kesinleşen gecikme faizi belgesi başlıkları
 | `Gen. Bus. Posting Group` | [`Gen. Business Posting Group`](01-finans.md#gen-business-posting-group) | Code ile eşleşir |
 | `Reason Code` | [`Reason Code`](20-genel.md#reason-code) | Code ile eşleşir |
 | `Fin. Charge Terms Code` | [`Finance Charge Terms`](#finance-charge-terms) | Code ile eşleşir |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
 | `Pre-Assigned No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
 | `Source Code` | [`Source Code`](20-genel.md#source-code) | Code ile eşleşir |
 | `Tax Area Code` | [`Tax Area`](17-kdv-vergi.md#tax-area) | Code ile eşleşir |
 | `VAT Bus. Posting Group` | [`VAT Business Posting Group`](17-kdv-vergi.md#vat-business-posting-group) | Code ile eşleşir |
+| `Canceled By` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Company Bank Account Code` | [`Bank Account`](04-banka-odeme.md#bank-account) | No. ile eşleşir; Currency Code = Currency Code |
 | `Dimension Set ID` | [`Dimension Set Entry`](01-finans.md#dimension-set-entry) | Dimension Set ID ile eşleşir |
 
@@ -1597,3 +1658,470 @@ Kesinleşen gecikme faizi belgesi satırları
 | `Tax Group Code` | [`Tax Group`](17-kdv-vergi.md#tax-group) | Code ile eşleşir |
 | `VAT Prod. Posting Group` | [`VAT Product Posting Group`](17-kdv-vergi.md#vat-product-posting-group) | Code ile eşleşir |
 | `VAT Clause Code` | [`VAT Clause`](17-kdv-vergi.md#vat-clause) | Code ile eşleşir |
+
+## Additional Fee Setup
+
+İhtar düzeyine göre kademeli ek ücretler
+
+> Tablo numarası 1050. SQL adı: Business Central'da `[ŞİRKET ADI$Additional Fee Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Additional Fee Setup]`.
+
+**Birincil anahtar:** `Reminder Terms Code`, `Reminder Level No.`, `Charge Per Line`, `Currency Code`, `Threshold Remaining Amount`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Charge Per Line` | Boolean |  | Ücret satır başına mı | 1 |
+| `Reminder Terms Code` | Code | 10 | İhtar koşulu kodu | 2 |
+| `Reminder Level No.` | Integer |  | İhtar düzeyi numarası | 3 |
+| `Currency Code` | Code | 10 | Para birimi kodu (boş: yerel para birimi) | 4 |
+| `Threshold Remaining Amount` | Decimal |  | Ücretin başladığı kalan tutar eşiği | 5 |
+| `Additional Fee Amount` | Decimal |  | Ek ücret tutarı | 6 |
+| `Additional Fee %` | Decimal |  | Ek ücret oranı (%) | 7 |
+| `Min. Additional Fee Amount` | Decimal |  | En az ek ücret tutarı | 8 |
+| `Max. Additional Fee Amount` | Decimal |  | En çok ek ücret tutarı | 9 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Reminder Terms Code` | [`Reminder Terms`](#reminder-terms) | Code ile eşleşir |
+| `Reminder Level No.` | [`Reminder Level`](#reminder-level) | No. ile eşleşir |
+| `Currency Code` | [`Currency`](01-finans.md#currency) | Code ile eşleşir |
+
+## Currency for Reminder Level
+
+İhtar düzeyinin para birimine göre ek ücretleri
+
+> Tablo numarası 329. SQL adı: Business Central'da `[ŞİRKET ADI$Currency for Reminder Level$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Currency for Reminder Level]`.
+
+**Birincil anahtar:** `Reminder Terms Code`, `No.`, `Currency Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Reminder Terms Code` | Code | 10 | İhtar koşulu kodu | 1 |
+| `No.` | Integer |  | Numara | 2 |
+| `Currency Code` | Code | 10 | Para birimi kodu (boş: yerel para birimi) | 3 |
+| `Additional Fee` | Decimal |  | Ek ücret | 4 |
+| `Add. Fee per Line` | Decimal |  | Satır başına ek ücret | 5 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Reminder Terms Code` | [`Reminder Terms`](#reminder-terms) | Code ile eşleşir |
+| `Currency Code` | [`Currency`](01-finans.md#currency) | Code ile eşleşir |
+
+## Currency for Fin. Charge Terms
+
+Gecikme faizi koşulunun para birimine göre ek ücretleri
+
+> Tablo numarası 328. SQL adı: Business Central'da `[ŞİRKET ADI$Currency for Fin_ Charge Terms$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Currency for Fin_ Charge Terms]`.
+
+**Birincil anahtar:** `Fin. Charge Terms Code`, `Currency Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Fin. Charge Terms Code` | Code | 10 | Gecikme faizi koşulu kodu | 1 |
+| `Currency Code` | Code | 10 | Para birimi kodu (boş: yerel para birimi) | 2 |
+| `Additional Fee` | Decimal |  | Ek ücret | 4 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Fin. Charge Terms Code` | [`Finance Charge Terms`](#finance-charge-terms) | Code ile eşleşir |
+| `Currency Code` | [`Currency`](01-finans.md#currency) | Code ile eşleşir |
+
+## Reminder Terms Translation
+
+İhtar koşulu metinlerinin çevirileri
+
+> Tablo numarası 1052. SQL adı: Business Central'da `[ŞİRKET ADI$Reminder Terms Translation$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Reminder Terms Translation]`.
+
+**Birincil anahtar:** `Reminder Terms Code`, `Language Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Reminder Terms Code` | Code | 10 | İhtar koşulu kodu | 1 |
+| `Language Code` | Code | 10 | Dil kodu | 2 |
+| `Note About Line Fee on Report` | Text | 150 | Satır ücretiyle ilgili rapor notu | 3 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Reminder Terms Code` | [`Reminder Terms`](#reminder-terms) | Code ile eşleşir |
+| `Language Code` | [`Language`](20-genel.md#language) | Code ile eşleşir |
+
+## Finance Charge Text
+
+Gecikme faizi belgesinin baş ve son metinleri
+
+> Tablo numarası 301. SQL adı: Business Central'da `[ŞİRKET ADI$Finance Charge Text$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Finance Charge Text]`.
+
+**Birincil anahtar:** `Fin. Charge Terms Code`, `Position`, `Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Fin. Charge Terms Code` | Code | 10 | Gecikme faizi koşulu kodu | 1 |
+| `Position` | Option |  | Metnin yeri (0 Başta, 1 Sonda) | 2 |
+| `Line No.` | Integer |  | Satır numarası | 3 |
+| `Text` | Text | 100 | Metin | 4 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Fin. Charge Terms Code` | [`Finance Charge Terms`](#finance-charge-terms) | Code ile eşleşir |
+
+## Reminder Comment Line
+
+İhtarların yorumları
+
+> Tablo numarası 299. SQL adı: Business Central'da `[ŞİRKET ADI$Reminder Comment Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Reminder Comment Line]`.
+
+**Birincil anahtar:** `Type`, `No.`, `Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Type` | Enum |  | Tür (0 İhtar, 1 Düzenlenmiş ihtar) | 1 |
+| `No.` | Code | 20 | Numara | 2 |
+| `Line No.` | Integer |  | Satır numarası | 3 |
+| `Date` | Date |  | Tarih | 4 |
+| `Code` | Code | 10 | Kod | 5 |
+| `Comment` | Text | 80 | Yorum | 6 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `No.` | [`Reminder Header`](#reminder-header) | No. ile eşleşir; Type = Reminder iken |
+| `No.` | [`Issued Reminder Header`](#issued-reminder-header) | No. ile eşleşir; Type = Issued Reminder iken |
+
+## Fin. Charge Comment Line
+
+Gecikme faizi belgelerinin yorumları
+
+> Tablo numarası 306. SQL adı: Business Central'da `[ŞİRKET ADI$Fin_ Charge Comment Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Fin_ Charge Comment Line]`.
+
+**Birincil anahtar:** `Type`, `No.`, `Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Type` | Option |  | Tür (0 Gecikme faizi belgesi, 1 Düzenlenmiş gecikme faizi belgesi) | 1 |
+| `No.` | Code | 20 | Numara | 2 |
+| `Line No.` | Integer |  | Satır numarası | 3 |
+| `Date` | Date |  | Tarih | 4 |
+| `Code` | Code | 10 | Kod | 5 |
+| `Comment` | Text | 80 | Yorum | 6 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `No.` | [`Finance Charge Memo Header`](#finance-charge-memo-header) | No. ile eşleşir; Type = Finance Charge Memo iken |
+| `No.` | [`Issued Fin. Charge Memo Header`](#issued-fin-charge-memo-header) | No. ile eşleşir; Type = Issued Finance Charge Memo iken |
+
+## Reminder Attachment Text
+
+İhtar mektubu metinleri (dile göre)
+
+> Tablo numarası 502. SQL adı: Business Central'da `[ŞİRKET ADI$Reminder Attachment Text$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Reminder Attachment Text]`.
+
+**Birincil anahtar:** `Id`, `Language Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Id` | Guid |  | Kayıt kimliği (GUID) | 1 |
+| `Language Code` | Code | 10 | Dil kodu | 2 |
+| `Source Type` | Enum |  | Kaynak türü (0 İhtar koşulu, 1 İhtar düzeyi) | 3 |
+| `File Name` | Text | 100 | Dosya adı | 4 |
+| `Beginning Line` | Text | 100 | Başlangıç satırı; kaldırılacak | 5 |
+| `Inline Fee Description` | Text | 100 | Satır ücreti açıklaması | 6 |
+| `Ending Line` | Text | 100 | Bitiş satırı; kaldırılacak | 7 |
+| `Beginning Lines` | Boolean |  | Başlangıç satırları; FlowField, SQL'de yok, kaynağı Reminder Attachment Text Line | 10 |
+| `Ending Lines` | Boolean |  | Bitiş satırları; FlowField, SQL'de yok, kaynağı Reminder Attachment Text Line | 11 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Language Code` | [`Language`](20-genel.md#language) | Code ile eşleşir |
+
+## Reminder Attachment Text Line
+
+İhtar mektubunun satırları
+
+> Tablo numarası 504. SQL adı: Business Central'da `[ŞİRKET ADI$Reminder Attachment Text Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Reminder Attachment Text Line]`.
+
+**Birincil anahtar:** `Id`, `Language Code`, `Position`, `Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Id` | Guid |  | Kayıt kimliği (GUID) | 1 |
+| `Language Code` | Code | 10 | Dil kodu | 2 |
+| `Position` | Option |  | Metnin yeri (0 boş, 1 Bitiş satırı) | 3 |
+| `Line No.` | Integer |  | Satır numarası | 4 |
+| `Text` | Text | 100 | Metin | 5 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Language Code` | [`Language`](20-genel.md#language) | Code ile eşleşir |
+
+## Reminder Email Text
+
+İhtar e-postası metinleri (dile göre)
+
+> Tablo numarası 503. SQL adı: Business Central'da `[ŞİRKET ADI$Reminder Email Text$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Reminder Email Text]`.
+
+**Birincil anahtar:** `Id`, `Language Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Id` | Guid |  | Kayıt kimliği (GUID) | 1 |
+| `Language Code` | Code | 10 | Dil kodu | 2 |
+| `Source Type` | Enum |  | Kaynak türü (0 İhtar koşulu, 1 İhtar düzeyi) | 3 |
+| `Subject` | Text | 128 | Konu | 4 |
+| `Greeting` | Text | 128 | Selamlama metni | 5 |
+| `Body Text` | Blob |  | E-posta gövdesi | 6 |
+| `Closing` | Text | 128 | Kapanış metni | 7 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Language Code` | [`Language`](20-genel.md#language) | Code ile eşleşir |
+
+## Reminder Action Group
+
+İhtar otomasyonları
+
+> Tablo numarası 6751. SQL adı: Business Central'da `[ŞİRKET ADI$Reminder Action Group$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Reminder Action Group]`.
+
+**Birincil anahtar:** `Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Code` | Code | 50 | Kod | 1 |
+| `Description` | Text | 100 | Açıklama | 2 |
+| `Schedule` | Enum |  | Zamanlama (0 Elle, 1 Haftalık, 2 Aylık, 3 Özel zamanlama) | 3 |
+| `Start DateTime` | DateTime |  | Başlangıç zamanı | 4 |
+| `Next Run Date Formula` | DateFormula |  | Sonraki çalışma tarihi formülü | 6 |
+| `Blocked` | Boolean |  | Bloke | 7 |
+| `Reminder Terms` | Blob |  | İhtar koşulları | 12 |
+
+## Reminder Action
+
+İhtar otomasyonunun adımları (oluştur, kesinleştir, gönder)
+
+> Tablo numarası 6750. SQL adı: Business Central'da `[ŞİRKET ADI$Reminder Action$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Reminder Action]`.
+
+**Birincil anahtar:** `Reminder Action Group Code`, `Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Type` | Enum |  | Tür (0 İhtar oluştur, 1 İhtarı düzenle, 2 İhtarı gönder) | 1 |
+| `Reminder Action Group Code` | Code | 50 | İhtar eylem grubu kodu | 2 |
+| `Code` | Code | 50 | Kod | 3 |
+| `Order` | Integer |  | Sıra | 8 |
+| `Stop on Error` | Boolean |  | Hatada dur | 9 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Reminder Action Group Code` | [`Reminder Action Group`](#reminder-action-group) | Code ile eşleşir |
+
+## Create Reminders Setup
+
+İhtar oluşturma adımının ayarları
+
+> Tablo numarası 6757. SQL adı: Business Central'da `[ŞİRKET ADI$Create Reminders Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Create Reminders Setup]`.
+
+**Birincil anahtar:** `Code`, `Action Group Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Code` | Code | 50 | Kod | 1 |
+| `Action Group Code` | Code | 50 | Eylem grubu kodu | 2 |
+| `Description` | Text | 50 | Açıklama | 3 |
+| `Only Overdue Amount Entries` | Boolean |  | Yalnızca vadesi geçen kayıtlar | 10 |
+| `Include Entries On Hold` | Boolean |  | Beklemedeki kayıtları da al | 11 |
+| `Set Header Level to all Lines` | Boolean |  | Başlık düzeyini bütün satırlara uygula | 12 |
+| `Customer Filter` | Blob |  | Müşteri süzgeci | 20 |
+| `Ledger Entries Filter` | Blob |  | İhtar oluşturulacak hareketlerin süzgeci | 21 |
+| `Issue Fee Ledg. Entries Filter` | Blob |  | Ücret uygulanacak hareketlerin süzgeci | 22 |
+
+## Issue Reminders Setup
+
+İhtar kesinleştirme adımının ayarları
+
+> Tablo numarası 6756. SQL adı: Business Central'da `[ŞİRKET ADI$Issue Reminders Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Issue Reminders Setup]`.
+
+**Birincil anahtar:** `Code`, `Action Group Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Code` | Code | 50 | Kod | 1 |
+| `Action Group Code` | Code | 50 | Eylem grubu kodu | 2 |
+| `Description` | Text | 50 | Açıklama | 3 |
+| `Replace Posting Date` | Option |  | Kayıt tarihini değiştir (0 boş, 1 İhtardaki tarih, 2 Çalışma tarihi) | 10 |
+| `Replace Posting Date formula` | DateFormula |  | Yeni kayıt tarihi formülü | 11 |
+| `Replace VAT Date` | Option |  | KDV tarihini değiştir (0 boş, 1 İhtardaki tarih, 2 Çalışma tarihi) | 12 |
+| `Replace VAT Date formula` | DateFormula |  | Yeni KDV tarihi formülü | 13 |
+| `Reminder Filter` | Blob |  | İhtar süzgeci | 20 |
+| `Journal Template Name` | Code | 10 | Günlük şablonu adı | 21 |
+| `Journal Batch Name` | Code | 10 | Günlük grubu adı | 22 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Journal Template Name` | [`Gen. Journal Template`](01-finans.md#gen-journal-template) | Name ile eşleşir |
+
+## Send Reminders Setup
+
+İhtar gönderme adımının ayarları
+
+> Tablo numarası 6755. SQL adı: Business Central'da `[ŞİRKET ADI$Send Reminders Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Send Reminders Setup]`.
+
+**Birincil anahtar:** `Code`, `Action Group Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Code` | Code | 50 | Kod | 1 |
+| `Action Group Code` | Code | 50 | Eylem grubu kodu | 2 |
+| `Description` | Text | 50 | Açıklama | 3 |
+| `Send by Email` | Boolean |  | E-postayla gönder | 10 |
+| `Print` | Boolean |  | Yazdır | 11 |
+| `Use Document Sending Profile` | Boolean |  | Belge gönderme profilini kullan | 12 |
+| `Log Interaction` | Boolean |  | Etkileşim kaydı oluştur | 13 |
+| `Show Amounts Not Due` | Boolean |  | Vadesi gelmemiş tutarları göster | 14 |
+| `Show Multiple Interest Rates` | Boolean |  | Birden çok faiz oranını göster | 15 |
+| `Attach Invoice Documents` | Option |  | Fatura belgelerini ekle (0 Hayır, 1 Yalnızca vadesi geçen, 2 Hepsi) | 16 |
+| `Send Multiple Times Per Level` | Boolean |  | Aynı düzeyde birden çok gönder | 17 |
+| `Minimum Time Between Sending` | Duration |  | İki gönderim arasındaki en az süre | 18 |
+| `Reminder Filter` | Blob |  | İhtar süzgeci | 20 |
+
+## Reminder Action Group Log
+
+İhtar otomasyonu çalıştırma günlüğü
+
+> Tablo numarası 6753. SQL adı: Business Central'da `[ŞİRKET ADI$Reminder Action Group Log$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Reminder Action Group Log]`.
+
+**Birincil anahtar:** `Run Id`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Run Id` | Integer |  | Çalıştırma numarası | 1 |
+| `Reminder Action Group ID` | Code | 50 | İhtar eylem grubu | 3 |
+| `Status` | Enum |  | Durum (0 boş, 1 Çalışıyor, 2 Başarısız, 3 Tamamlandı) | 10 |
+| `Last Step ID` | Integer |  | Son tamamlanan adım | 11 |
+| `Number of Errors` | Integer |  | Hata sayısı; FlowField, SQL'de yok, kaynağı Reminder Action Log; kaldırılacak | 15 |
+| `Started On` | DateTime |  | Başlama zamanı | 16 |
+| `Completed On` | DateTime |  | Bitiş zamanı | 17 |
+
+## Reminder Action Log
+
+İhtar otomasyonu adımlarının günlüğü
+
+> Tablo numarası 6752. SQL adı: Business Central'da `[ŞİRKET ADI$Reminder Action Log$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Reminder Action Log]`.
+
+**Birincil anahtar:** `Id`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Id` | Integer |  | Kayıt numarası | 1 |
+| `Run Id` | Integer |  | Çalıştırma numarası | 2 |
+| `Reminder Action Group ID` | Code | 50 | İhtar eylem grubu | 3 |
+| `Reminder Action ID` | Code | 50 | İhtar eylemi kodu | 4 |
+| `Total Records Processed` | Integer |  | İşlenen toplam kayıt sayısı | 5 |
+| `Total Errors` | Integer |  | Toplam hata sayısı; kaldırılacak | 6 |
+| `Last Record Processed` | RecordId |  | İşlenen son kayıt | 7 |
+| `Status` | Enum |  | Durum (0 boş, 1 Çalışıyor, 2 Başarısız, 3 Tamamlandı) | 10 |
+| `Status summary` | Text | 1024 | Durum özeti | 11 |
+| `Details` | Blob |  | Ayrıntı | 12 |
+| `JobQueueID` | Guid |  | İş kuyruğu kaydı | 13 |
+
+## Reminder Automation Error
+
+İhtar otomasyonunun hataları
+
+> Tablo numarası 6754. SQL adı: Business Central'da `[ŞİRKET ADI$Reminder Automation Error$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Reminder Automation Error]`.
+
+**Birincil anahtar:** `Id`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Id` | Integer |  | Kayıt numarası | 1 |
+| `ReminderActionId` | Code | 50 | İhtar eylemi kodu | 2 |
+| `Error Text` | Blob |  | Hata metni | 3 |
+| `Error Call Stack` | Blob |  | Hata çağrı yığını | 4 |
+| `Error Text Short` | Text | 1024 | Kısa hata metni | 5 |
+| `Run Id` | Integer |  | Çalıştırma numarası | 6 |
+| `Error Type` | Enum |  | Hata türü (1 İhtar oluşturulamadı, 2 İhtar düzenlenemedi, 3 İhtar gönderilemedi, 4 İhtar e-postayla gönderilemedi, 5 İhtar yazdırılamadı) | 7 |
+| `Reminder Action Group Code` | Code | 50 | İhtar eylem grubu kodu | 8 |
+| `Dismissed` | Boolean |  | Kapatıldı (yok sayıldı) | 10 |
+
+## Line Fee Note on Report Hist.
+
+Fatura üzerine basılan ek ücret notlarının geçmişi
+
+> Tablo numarası 1053. SQL adı: Business Central'da `[ŞİRKET ADI$Line Fee Note on Report Hist_$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Line Fee Note on Report Hist_]`.
+
+**Birincil anahtar:** `Cust. Ledger Entry No`, `Due Date`, `Language Code`, `Reminder Terms Code`, `Reminder Level No`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Cust. Ledger Entry No` | Integer |  | Müşteri hareketi numarası | 1 |
+| `Due Date` | Date |  | Vade tarihi | 2 |
+| `Language Code` | Code | 10 | Dil kodu | 3 |
+| `Reminder Terms Code` | Code | 10 | İhtar koşulu kodu | 4 |
+| `Reminder Level No` | Integer |  | İhtar düzeyi numarası | 5 |
+| `ReportText` | Text | 200 | Raporda basılan metin | 6 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Cust. Ledger Entry No` | [`Cust. Ledger Entry`](#cust-ledger-entry) | Entry No. ile eşleşir; Entry No. = Cust. Ledger Entry No |
+| `Language Code` | [`Language`](20-genel.md#language) | Code ile eşleşir |

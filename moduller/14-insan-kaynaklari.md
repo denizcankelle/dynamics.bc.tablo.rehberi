@@ -1,13 +1,13 @@
 # İnsan Kaynakları Modülü
 
-[← Ana sayfa](../README.md) · 24 tablo
+[← Ana sayfa](../README.md) · 27 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`Employee`](#employee) | Çalışan kartı | 78 |
-| [`Employee Ledger Entry`](#employee-ledger-entry) | Çalışan hareketleri (masraf ve avans carisi) | 62 |
+| [`Employee`](#employee) | Çalışan kartı | 83 |
+| [`Employee Ledger Entry`](#employee-ledger-entry) | Çalışan hareketleri (masraf ve avans carisi) | 64 |
 | [`Detailed Employee Ledger Entry`](#detailed-employee-ledger-entry) | Çalışan hareketlerinin ayrıntısı | 30 |
-| [`Employee Posting Group`](#employee-posting-group) | Çalışan muhasebe grupları | 6 |
+| [`Employee Posting Group`](#employee-posting-group) | Çalışan muhasebe grupları | 10 |
 | [`Alternative Address`](#alternative-address) | Çalışanların alternatif adresleri | 14 |
 | [`Employee Absence`](#employee-absence) | Çalışan devamsızlıkları (izin, rapor) | 11 |
 | [`Cause of Absence`](#cause-of-absence) | Devamsızlık nedenleri | 8 |
@@ -28,12 +28,17 @@
 | [`Human Resource Comment Line`](#human-resource-comment-line) | İnsan kaynakları yorumları | 8 |
 | [`Human Resources Setup`](#human-resources-setup) | İnsan kaynakları kurulumu (tek satır) | 6 |
 | [`Employee Templ.`](#employee-templ) | Yeni çalışan açarken kullanılan şablonlar | 19 |
+| [`Alt. Employee Posting Group`](#alt-employee-posting-group) | Çalışan grubunun yerine kullanılabilecek gruplar | 2 |
+| [`Nationality`](#nationality) | Uyruk tanımları | 2 |
+| [`HR Confidential Comment Line`](#hr-confidential-comment-line) | Gizli bilgilerin yorumları | 7 |
 
 ## Employee
 
 Çalışan kartı
 
 > Tablo numarası 5200. SQL adı: Business Central'da `[ŞİRKET ADI$Employee$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Employee]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Expense Agent `$66efe10c-8033-403b-a86d-77c0887178ba`; Withholding Tax `$c31ee575-3fc7-4388-98ee-d75aa2fc5f87`.
 
 **Birincil anahtar:** `No.`
 
@@ -119,6 +124,11 @@
 | `Allow Multiple Posting Groups` | Boolean |  | Birden çok muhasebe grubuna izin ver | 175 |
 | `Cost Center Code` | Code | 20 | Maliyet merkezi kodu | 1100 |
 | `Cost Object Code` | Code | 20 | Maliyet nesnesi kodu | 1101 |
+| `Is Expense User` | Boolean |  | Masraf kullanıcısı mı; FlowField, SQL'de yok, kaynağı Expense User; Expense Agent eklentisi | 7100 |
+| `Travel Request SystemId Filter` | Guid |  | Seyahat talebinin SystemId değeri süzgeci; FlowFilter, SQL'de yok; Expense Agent eklentisi | 7101 |
+| `Wthldg. Tax Bus. Post. Group` | Code | 20 | Stopaj iş muhasebe grubu; Withholding Tax eklentisi | 6784 |
+| `Withholding Certificate No.` | Code | 20 | Stopaj belgesi numarası; Withholding Tax eklentisi | 6785 |
+| `Withholding Tax Exempt` | Boolean |  | Stopajdan muaf; Withholding Tax eklentisi | 6787 |
 
 **İlişkiler**
 
@@ -143,14 +153,18 @@
 | `SWIFT Code` | [`SWIFT Code`](04-banka-odeme.md#swift-code) | Code ile eşleşir |
 | `Currency Code` | [`Currency`](01-finans.md#currency) | Code ile eşleşir |
 | `Payroll Currency Code` | [`Currency`](01-finans.md#currency) | Code ile eşleşir |
+| `Nationality` | [`Nationality`](#nationality) | Code ile eşleşir |
 | `Cost Center Code` | [`Cost Center`](18-maliyet-nakit.md#cost-center) | Code ile eşleşir |
 | `Cost Object Code` | [`Cost Object`](18-maliyet-nakit.md#cost-object) | Code ile eşleşir |
+| `Wthldg. Tax Bus. Post. Group` | [`Wthldg. Tax Bus. Post. Group`](29-diger-eklentiler.md#wthldg-tax-bus-post-group) | Code ile eşleşir |
 
 ## Employee Ledger Entry
 
 Çalışan hareketleri (masraf ve avans carisi)
 
 > Tablo numarası 5222. SQL adı: Business Central'da `[ŞİRKET ADI$Employee Ledger Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Employee Ledger Entry]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Withholding Tax `$c31ee575-3fc7-4388-98ee-d75aa2fc5f87`.
 
 **Birincil anahtar:** `Entry No.`
 
@@ -220,6 +234,8 @@
 | `Shortcut Dimension 6 Code` | Code | 20 | 6. kısayol boyutu değeri kodu; FlowField, SQL'de yok, kaynağı Dimension Set Entry | 484 |
 | `Shortcut Dimension 7 Code` | Code | 20 | 7. kısayol boyutu değeri kodu; FlowField, SQL'de yok, kaynağı Dimension Set Entry | 485 |
 | `Shortcut Dimension 8 Code` | Code | 20 | 8. kısayol boyutu değeri kodu; FlowField, SQL'de yok, kaynağı Dimension Set Entry | 486 |
+| `Withholding Tax Amount` | Decimal |  | Stopaj tutarı; Withholding Tax eklentisi | 6784 |
+| `Withholding Tax Base Amount` | Decimal |  | Stopaj matrahı; Withholding Tax eklentisi | 6785 |
 
 **İlişkiler**
 
@@ -231,6 +247,7 @@
 | `Global Dimension 1 Code` | [`Dimension Value`](01-finans.md#dimension-value) | Code ile eşleşir; Global Dimension No. = 1 |
 | `Global Dimension 2 Code` | [`Dimension Value`](01-finans.md#dimension-value) | Code ile eşleşir; Global Dimension No. = 2 |
 | `Salespers./Purch. Code` | [`Salesperson/Purchaser`](16-crm.md#salespersonpurchaser) | Code ile eşleşir |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Source Code` | [`Source Code`](20-genel.md#source-code) | Code ile eşleşir |
 | `Closed by Entry No.` | [`Employee Ledger Entry`](#employee-ledger-entry) | Entry No. ile eşleşir |
 | `Reason Code` | [`Reason Code`](20-genel.md#reason-code) | Code ile eşleşir |
@@ -239,6 +256,7 @@
 | `Bal. Account No.` | [`Vendor`](03-satici.md#vendor) | No. ile eşleşir; Bal. Account Type = Vendor iken |
 | `Bal. Account No.` | [`Bank Account`](04-banka-odeme.md#bank-account) | No. ile eşleşir; Bal. Account Type = Bank Account iken |
 | `Bal. Account No.` | [`Fixed Asset`](13-duran-varlik.md#fixed-asset) | No. ile eşleşir; Bal. Account Type = Fixed Asset iken |
+| `Transaction No.` | [`G/L Transaction`](01-finans.md#gl-transaction) | No. ile eşleşir |
 | `No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
 | `Closed by Currency Code` | [`Currency`](01-finans.md#currency) | Code ile eşleşir |
 | `Reversed by Entry No.` | [`Employee Ledger Entry`](#employee-ledger-entry) | Entry No. ile eşleşir |
@@ -297,7 +315,9 @@
 | `Employee Ledger Entry No.` | [`Employee Ledger Entry`](#employee-ledger-entry) | Entry No. ile eşleşir |
 | `Employee No.` | [`Employee`](#employee) | No. ile eşleşir |
 | `Currency Code` | [`Currency`](01-finans.md#currency) | Code ile eşleşir |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Source Code` | [`Source Code`](20-genel.md#source-code) | Code ile eşleşir |
+| `Transaction No.` | [`G/L Transaction`](01-finans.md#gl-transaction) | No. ile eşleşir |
 | `Reason Code` | [`Reason Code`](20-genel.md#reason-code) | Code ile eşleşir |
 | `Initial Entry Global Dim. 1` | [`Dimension Value`](01-finans.md#dimension-value) | Code ile eşleşir; Global Dimension No. = 1 |
 | `Initial Entry Global Dim. 2` | [`Dimension Value`](01-finans.md#dimension-value) | Code ile eşleşir; Global Dimension No. = 2 |
@@ -312,6 +332,8 @@
 
 > Tablo numarası 5221. SQL adı: Business Central'da `[ŞİRKET ADI$Employee Posting Group$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Employee Posting Group]`.
 
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Expense Agent `$66efe10c-8033-403b-a86d-77c0887178ba`.
+
 **Birincil anahtar:** `Code`
 
 **Alanlar**
@@ -324,6 +346,10 @@
 | `Credit Curr. Appln. Rndg. Acc.` | Code | 20 | Kur kapama yuvarlaması alacak hesabı | 11 |
 | `Debit Rounding Account` | Code | 20 | Yuvarlama borç hesabı | 12 |
 | `Credit Rounding Account` | Code | 20 | Yuvarlama alacak hesabı | 13 |
+| `Expense Report Payable Account` | Code | 20 | Masraf raporu borç hesabı; Expense Agent eklentisi | 6500 |
+| `Exp. Report Prepayment Account` | Code | 20 | Masraf avansı hesabı; Expense Agent eklentisi | 6501 |
+| `Expense Payable Bank Paid Acc.` | Code | 20 | Bankadan ödenen masraf borcu hesabı; Expense Agent eklentisi | 6502 |
+| `Expense Payable Card Paid Acc.` | Code | 20 | Kartla ödenen masraf borcu hesabı; Expense Agent eklentisi | 6503 |
 
 **İlişkiler**
 
@@ -334,6 +360,10 @@
 | `Credit Curr. Appln. Rndg. Acc.` | [`G/L Account`](01-finans.md#gl-account) | No. ile eşleşir |
 | `Debit Rounding Account` | [`G/L Account`](01-finans.md#gl-account) | No. ile eşleşir |
 | `Credit Rounding Account` | [`G/L Account`](01-finans.md#gl-account) | No. ile eşleşir |
+| `Expense Report Payable Account` | [`G/L Account`](01-finans.md#gl-account) | No. ile eşleşir |
+| `Exp. Report Prepayment Account` | [`G/L Account`](01-finans.md#gl-account) | No. ile eşleşir |
+| `Expense Payable Bank Paid Acc.` | [`G/L Account`](01-finans.md#gl-account) | No. ile eşleşir |
+| `Expense Payable Card Paid Acc.` | [`G/L Account`](01-finans.md#gl-account) | No. ile eşleşir |
 
 ## Alternative Address
 
@@ -832,3 +862,67 @@ Yeni çalışan açarken kullanılan şablonlar
 | `Employee Posting Group` | [`Employee Posting Group`](#employee-posting-group) | Code ile eşleşir |
 | `Cost Center Code` | [`Cost Center`](18-maliyet-nakit.md#cost-center) | Code ile eşleşir |
 | `Cost Object Code` | [`Cost Object`](18-maliyet-nakit.md#cost-object) | Code ile eşleşir |
+
+## Alt. Employee Posting Group
+
+Çalışan grubunun yerine kullanılabilecek gruplar
+
+> Tablo numarası 962. SQL adı: Business Central'da `[ŞİRKET ADI$Alt_ Employee Posting Group$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Alt_ Employee Posting Group]`.
+
+**Birincil anahtar:** `Employee Posting Group`, `Alt. Employee Posting Group`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Employee Posting Group` | Code | 20 | Çalışan muhasebe grubu | 1 |
+| `Alt. Employee Posting Group` | Code | 20 | Alternatif çalışan muhasebe grubu | 2 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Employee Posting Group` | [`Employee Posting Group`](#employee-posting-group) | Code ile eşleşir |
+| `Alt. Employee Posting Group` | [`Employee Posting Group`](#employee-posting-group) | Code ile eşleşir |
+
+## Nationality
+
+Uyruk tanımları
+
+> Tablo numarası 5226. SQL adı: Business Central'da `[ŞİRKET ADI$Nationality$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Nationality]`.
+
+**Birincil anahtar:** `Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Code` | Code | 20 | Kod | 1 |
+| `Description` | Text | 100 | Açıklama | 2 |
+
+## HR Confidential Comment Line
+
+Gizli bilgilerin yorumları
+
+> Tablo numarası 5219. SQL adı: Business Central'da `[ŞİRKET ADI$HR Confidential Comment Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$HR Confidential Comment Line]`.
+
+**Birincil anahtar:** `Table Name`, `No.`, `Code`, `Table Line No.`, `Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Table Name` | Option |  | Tablo adı | 1 |
+| `No.` | Code | 20 | Numara | 2 |
+| `Code` | Code | 10 | Kod | 3 |
+| `Table Line No.` | Integer |  | Tablodaki satır numarası | 4 |
+| `Line No.` | Integer |  | Satır numarası | 6 |
+| `Date` | Date |  | Tarih | 7 |
+| `Comment` | Text | 80 | Yorum | 9 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `No.` | [`Employee`](#employee) | No. ile eşleşir |
+| `Code` | [`Confidential`](#confidential) | Code ile eşleşir |

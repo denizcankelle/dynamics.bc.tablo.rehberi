@@ -21,7 +21,7 @@
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>No.</code></td><td>Numara</td><td>Integer</td></tr>
 <tr><td><code>Attachment File</code></td><td>Ek dosyası</td><td>Blob</td></tr>
-<tr><td><code>Storage Type</code></td><td>Saklama türü</td><td>Enum</td></tr>
+<tr><td><code>Storage Type</code></td><td>Saklama türü (0 Veritabanında, 1 Dosyada, 2 Exchange deposu)</td><td>Enum</td></tr>
 <tr><td><code>Storage Pointer</code></td><td>Saklama yeri</td><td>Text (250)</td></tr>
 <tr><td><code>File Extension</code></td><td>Dosya uzantısı</td><td>Text (250)</td></tr>
 <tr><td><code>Read Only</code></td><td>Salt okunur</td><td>Boolean</td></tr>
@@ -34,7 +34,7 @@
 <tr><td><code>Email Message Url</code></td><td>E-posta bağlantısı</td><td>Blob</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="Interaction_Log_Entry.html"><code>Interaction Log Entry</code></a>, <a href="Segment_Line.html"><code>Segment Line</code></a></p>
+<p><a href="Interaction_Log_Entry.html"><code>Interaction Log Entry</code></a>, <a href="Segment_Line.html"><code>Segment Line</code></a>, <a href="To_do_Interaction_Language.html"><code>To-do Interaction Language</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/16-crm.md#attachment">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>

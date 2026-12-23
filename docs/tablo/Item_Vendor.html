@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Item Vendor tablosu: Stokun satıcıları ve tedarik süreleri | Business Central</title>
-<meta name="description" content="Business Central Item Vendor tablosu: Stokun satıcıları ve tedarik süreleri. 5 alanın Türkçe açıklaması ve tipi: Item No., Vendor No., Lead Time Calculation, Vendor Item No., Variant Code.">
+<meta name="description" content="Business Central Item Vendor tablosu: Stokun satıcıları ve tedarik süreleri. 6 alanın Türkçe açıklaması ve tipi: Item No., Vendor No., Lead Time Calculation, Vendor Item No., Variant Code, Supplier Ref. Entry No..">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Item_Vendor.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,6 +16,7 @@
 <h1><code>Item Vendor</code> tablosu</h1>
 <p>Stokun satıcıları ve tedarik süreleri. Business Central veritabanında, Stok modülünde yer alır.</p>
 <p class="not">Tablo numarası 99. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Item Vendor$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Item Vendor]</code>.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Subscription Billing <code>$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c</code>.</p>
 <p>Birincil anahtar: <code>Vendor No., Item No., Variant Code</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -24,12 +25,14 @@
 <tr><td><code>Lead Time Calculation</code></td><td>Tedarik süresi formülü</td><td>DateFormula</td></tr>
 <tr><td><code>Vendor Item No.</code></td><td>Satıcının ürün numarası</td><td>Text (50)</td></tr>
 <tr><td><code>Variant Code</code></td><td>Varyant kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Supplier Ref. Entry No.</code></td><td>Tedarikçi referansının kayıt numarası; Subscription Billing eklentisi</td><td>Integer</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>Item No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>No. ile eşleşir</td></tr>
 <tr><td><code>Vendor No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>No. ile eşleşir</td></tr>
 <tr><td><code>Variant Code</code></td><td><a href="Item_Variant.html"><code>Item Variant</code></a></td><td>Code ile eşleşir; Item No. = Item No.</td></tr>
+<tr><td><code>Supplier Ref. Entry No.</code></td><td><a href="Usage_Data_Supplier_Reference.html"><code>Usage Data Supplier Reference</code></a></td><td>Entry No. ile eşleşir</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/08-stok.md#item-vendor">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

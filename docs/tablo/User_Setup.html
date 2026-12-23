@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>User Setup tablosu: Kullanıcı ayarları: kayıt tarihi aralığı, onay limitleri, temsilci kodu | Business Central</title>
-<meta name="description" content="Business Central User Setup tablosu: Kullanıcı ayarları: kayıt tarihi aralığı, onay limitleri, temsilci kodu. 32 alanın Türkçe açıklaması ve tipi: User ID, Allow Posting From, Allow Posting To, Register Time, Allow Deferral Posting From, Allow Deferral Posting To.">
+<meta name="description" content="Business Central User Setup tablosu: Kullanıcı ayarları: kayıt tarihi aralığı, onay limitleri, temsilci kodu. 38 alanın Türkçe açıklaması ve tipi: User ID, Allow Posting From, Allow Posting To, Register Time, Allow Deferral Posting From, Allow Deferral Posting To.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/User_Setup.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -12,10 +12,11 @@
 </head>
 <body>
 <main>
-<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m20">Sistem, Onay ve Entegrasyon</a></nav>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m20">Sistem ve Onay</a></nav>
 <h1><code>User Setup</code> tablosu</h1>
-<p>Kullanıcı ayarları: kayıt tarihi aralığı, onay limitleri, temsilci kodu. Business Central veritabanında, Sistem, Onay ve Entegrasyon modülünde yer alır.</p>
+<p>Kullanıcı ayarları: kayıt tarihi aralığı, onay limitleri, temsilci kodu. Business Central veritabanında, Sistem ve Onay modülünde yer alır.</p>
 <p class="not">Tablo numarası 91. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$User Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$User Setup]</code>.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Subscription Billing <code>$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c</code>; Sustainability <code>$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af</code>; Expense Agent <code>$66efe10c-8033-403b-a86d-77c0887178ba</code>.</p>
 <p>Birincil anahtar: <code>User ID</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -39,7 +40,7 @@
 <tr><td><code>Approval Administrator</code></td><td>Onay yöneticisi</td><td>Boolean</td></tr>
 <tr><td><code>Allow VAT Date From</code></td><td>KDV tarihine izin verilen ilk gün</td><td>Date</td></tr>
 <tr><td><code>Allow VAT Date To</code></td><td>KDV tarihine izin verilen son gün</td><td>Date</td></tr>
-<tr><td><code>License Type</code></td><td>Lisans türü; FlowField, SQL&#x27;de yok, kaynağı User</td><td>Option</td></tr>
+<tr><td><code>License Type</code></td><td>Lisans türü (0 Tam kullanıcı, 1 Sınırlı kullanıcı, 2 Yalnızca cihaz kullanıcısı, 3 Windows grubu, 4 Dış kullanıcı, 5 Dış yönetici, 6 Dış muhasebeci, 7 Uygulama, 8 Microsoft Entra grubu); FlowField, SQL&#x27;de yok, kaynağı User</td><td>Option</td></tr>
 <tr><td><code>Sales Invoice Posting Policy</code></td><td>Satış faturası kayıt kuralı (0 İzinli, 1 Yasak, 2 Zorunlu)</td><td>Enum</td></tr>
 <tr><td><code>Purch. Invoice Posting Policy</code></td><td>Satınalma faturası kayıt kuralı (0 İzinli, 1 Yasak, 2 Zorunlu)</td><td>Enum</td></tr>
 <tr><td><code>Time Sheet Admin.</code></td><td>Zaman çizelgesi yöneticisi</td><td>Boolean</td></tr>
@@ -51,18 +52,27 @@
 <tr><td><code>Service Invoice Posting Policy</code></td><td>Servis faturası kayıt kuralı (0 İzinli, 1 Yasak, 2 Zorunlu)</td><td>Enum</td></tr>
 <tr><td><code>Allow Posting From DateFormula</code></td><td>İzin verilen ilk tarih formülü</td><td>DateFormula</td></tr>
 <tr><td><code>Allow Posting To DateFormula</code></td><td>İzin verilen son tarih formülü</td><td>DateFormula</td></tr>
+<tr><td><code>Auto Contract Billing</code></td><td>Sözleşmeleri otomatik faturalama yetkisi; Subscription Billing eklentisi</td><td>Boolean</td></tr>
+<tr><td><code>Sustainability Manager</code></td><td>Sürdürülebilirlik yöneticisi; Sustainability eklentisi</td><td>Boolean</td></tr>
+<tr><td><code>Unlimited Expense Approval</code></td><td>Sınırsız masraf onayı; Expense Agent eklentisi</td><td>Boolean</td></tr>
+<tr><td><code>Expense Amount Approval Limit</code></td><td>Masraf onay limiti; Expense Agent eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Interim Approver ID</code></td><td>Ara onaylayan kullanıcı; Expense Agent eklentisi</td><td>Code (50)</td></tr>
+<tr><td><code>Employee No.</code></td><td>Çalışan numarası; Expense Agent eklentisi</td><td>Code (20)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>User ID</code></td><td><a href="User.html"><code>User</code></a></td><td>User Name ile eşleşir</td></tr>
 <tr><td><code>Salespers./Purch. Code</code></td><td><a href="Salesperson_Purchaser.html"><code>Salesperson/Purchaser</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Approver ID</code></td><td><a href="User_Setup.html"><code>User Setup</code></a></td><td>User ID ile eşleşir</td></tr>
 <tr><td><code>Substitute</code></td><td><a href="User_Setup.html"><code>User Setup</code></a></td><td>User ID ile eşleşir</td></tr>
 <tr><td><code>Sales Resp. Ctr. Filter</code></td><td><a href="Responsibility_Center.html"><code>Responsibility Center</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Purchase Resp. Ctr. Filter</code></td><td><a href="Responsibility_Center.html"><code>Responsibility Center</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Service Resp. Ctr. Filter</code></td><td><a href="Responsibility_Center.html"><code>Responsibility Center</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Interim Approver ID</code></td><td><a href="User_Setup.html"><code>User Setup</code></a></td><td>User ID ile eşleşir</td></tr>
+<tr><td><code>Employee No.</code></td><td><a href="Employee.html"><code>Employee</code></a></td><td>No. ile eşleşir</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="Reminder_Header.html"><code>Reminder Header</code></a>, <a href="Finance_Charge_Memo_Header.html"><code>Finance Charge Memo Header</code></a>, <a href="Sales_Header.html"><code>Sales Header</code></a>, <a href="Sales_Header_Archive.html"><code>Sales Header Archive</code></a>, <a href="Purchase_Header.html"><code>Purchase Header</code></a>, <a href="Purchase_Header_Archive.html"><code>Purchase Header Archive</code></a>, <a href="Transfer_Header.html"><code>Transfer Header</code></a>, <a href="Production_Order.html"><code>Production Order</code></a>, <a href="Assembly_Header.html"><code>Assembly Header</code></a>, <a href="Job.html"><code>Job</code></a>, <a href="Job_Archive.html"><code>Job Archive</code></a>, <a href="Resource.html"><code>Resource</code></a>, <a href="Time_Sheet_Header.html"><code>Time Sheet Header</code></a>, <a href="Time_Sheet_Line.html"><code>Time Sheet Line</code></a>, <a href="Time_Sheet_Header_Archive.html"><code>Time Sheet Header Archive</code></a>, <a href="Time_Sheet_Line_Archive.html"><code>Time Sheet Line Archive</code></a>, <a href="Service_Header.html"><code>Service Header</code></a>, <a href="Workflow_User_Group_Member.html"><code>Workflow User Group Member</code></a>, <a href="Notification_Entry.html"><code>Notification Entry</code></a>, <a href="Notification_Setup.html"><code>Notification Setup</code></a></p>
+<p><a href="Reminder_Header.html"><code>Reminder Header</code></a>, <a href="Finance_Charge_Memo_Header.html"><code>Finance Charge Memo Header</code></a>, <a href="Sales_Header.html"><code>Sales Header</code></a>, <a href="Sales_Header_Archive.html"><code>Sales Header Archive</code></a>, <a href="Purchase_Header.html"><code>Purchase Header</code></a>, <a href="Purchase_Header_Archive.html"><code>Purchase Header Archive</code></a>, <a href="Transfer_Header.html"><code>Transfer Header</code></a>, <a href="Production_Order.html"><code>Production Order</code></a>, <a href="Assembly_Header.html"><code>Assembly Header</code></a>, <a href="Job.html"><code>Job</code></a>, <a href="Job_Archive.html"><code>Job Archive</code></a>, <a href="Resource.html"><code>Resource</code></a>, <a href="Time_Sheet_Header.html"><code>Time Sheet Header</code></a>, <a href="Time_Sheet_Line.html"><code>Time Sheet Line</code></a>, <a href="Time_Sheet_Header_Archive.html"><code>Time Sheet Header Archive</code></a>, <a href="Time_Sheet_Line_Archive.html"><code>Time Sheet Line Archive</code></a>, <a href="Service_Header.html"><code>Service Header</code></a>, <a href="Service_Header_Archive.html"><code>Service Header Archive</code></a>, <a href="Workflow_User_Group_Member.html"><code>Workflow User Group Member</code></a>, <a href="Notification_Entry.html"><code>Notification Entry</code></a>, <a href="Notification_Setup.html"><code>Notification Setup</code></a>, <a href="Workflow_Step_Argument.html"><code>Workflow Step Argument</code></a>, <a href="Overdue_Approval_Entry.html"><code>Overdue Approval Entry</code></a>, <a href="Notification_Schedule.html"><code>Notification Schedule</code></a>, <a href="Billing_Line.html"><code>Billing Line</code></a>, <a href="Billing_Line_Archive.html"><code>Billing Line Archive</code></a>, <a href="Contract_Billing_Err_Log.html"><code>Contract Billing Err. Log</code></a>, <a href="Customer_Subscription_Contract.html"><code>Customer Subscription Contract</code></a>, <a href="Cust_Sub_Contract_Deferral.html"><code>Cust. Sub. Contract Deferral</code></a>, <a href="Vend_Sub_Contract_Deferral.html"><code>Vend. Sub. Contract Deferral</code></a>, <a href="Imported_Cust_Sub_Contract.html"><code>Imported Cust. Sub. Contract</code></a>, <a href="Imported_Subscription_Header.html"><code>Imported Subscription Header</code></a>, <a href="Imported_Subscription_Line.html"><code>Imported Subscription Line</code></a>, <a href="Vendor_Subscription_Contract.html"><code>Vendor Subscription Contract</code></a>, <a href="Sustainability_Goal.html"><code>Sustainability Goal</code></a>, <a href="Sustainability_Scorecard.html"><code>Sustainability Scorecard</code></a>, <a href="Expense_User.html"><code>Expense User</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/21-sistem.md#user-setup">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>

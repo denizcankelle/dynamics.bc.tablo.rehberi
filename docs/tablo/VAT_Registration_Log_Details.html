@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VAT Registration Log Details tablosu: Vergi numarası doğrulamasında alan bazında sonuçlar | Business Central</title>
+<meta name="description" content="Business Central VAT Registration Log Details tablosu: Vergi numarası doğrulamasında alan bazında sonuçlar. 8 alanın Türkçe açıklaması ve tipi: Log Entry No., Field Name, Account Type, Account No., Requested, Response.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/VAT_Registration_Log_Details.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "VAT Registration Log Details", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/VAT_Registration_Log_Details.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m16">KDV ve Vergi</a></nav>
+<h1><code>VAT Registration Log Details</code> tablosu</h1>
+<p>Vergi numarası doğrulamasında alan bazında sonuçlar. Business Central veritabanında, KDV ve Vergi modülünde yer alır.</p>
+<p class="not">Tablo numarası 227. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$VAT Registration Log Details$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$VAT Registration Log Details]</code>.</p>
+<p>Birincil anahtar: <code>Log Entry No., Field Name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Log Entry No.</code></td><td>Günlük kaydı numarası</td><td>Integer</td></tr>
+<tr><td><code>Field Name</code></td><td>Alan adı (0 Ad, 1 Adres, 2 Sokak, 3 Posta kodu, 4 Şehir)</td><td>Enum</td></tr>
+<tr><td><code>Account Type</code></td><td>Hesap türü (0 Müşteri, 1 Satıcı, 2 İlgili kişi, 3 Şirket bilgileri)</td><td>Enum</td></tr>
+<tr><td><code>Account No.</code></td><td>Hesap numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Requested</code></td><td>Sorgulanan değer</td><td>Text (150)</td></tr>
+<tr><td><code>Response</code></td><td>Hizmetin yanıtı</td><td>Text (150)</td></tr>
+<tr><td><code>Current Value</code></td><td>Karttaki değer</td><td>Text (150)</td></tr>
+<tr><td><code>Status</code></td><td>Durum (0 Geçersiz, 1 Kabul edildi, 2 Uygulandı, 3 Geçerli)</td><td>Enum</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Log Entry No.</code></td><td><a href="VAT_Registration_Log.html"><code>VAT Registration Log</code></a></td><td>Entry No. ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/17-kdv-vergi.md#vat-registration-log-details">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

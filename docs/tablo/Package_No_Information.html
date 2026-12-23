@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Package No. Information tablosu: Paket kartları | Business Central</title>
-<meta name="description" content="Business Central Package No. Information tablosu: Paket kartları. 13 alanın Türkçe açıklaması ve tipi: Item No., Variant Code, Package No., Country/Region Code, Description, Certificate Number.">
+<meta name="description" content="Business Central Package No. Information tablosu: Paket kartları. 14 alanın Türkçe açıklaması ve tipi: Item No., Variant Code, Package No., Country/Region Code, Description, Certificate Number.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Package_No_Information.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,6 +16,7 @@
 <h1><code>Package No. Information</code> tablosu</h1>
 <p>Paket kartları. Business Central veritabanında, Stok modülünde yer alır.</p>
 <p class="not">Tablo numarası 6515. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Package No_ Information$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Package No_ Information]</code>.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Quality Management <code>$bc7b3891-f61b-4883-bbb3-384cdef88bec</code>.</p>
 <p>Birincil anahtar: <code>Item No., Variant Code, Package No.</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -32,6 +33,7 @@
 <tr><td><code>Location Filter</code></td><td>Lokasyon süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (10)</td></tr>
 <tr><td><code>Bin Filter</code></td><td>Raf (bin) süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (20)</td></tr>
 <tr><td><code>Expired Inventory</code></td><td>Süresi dolan stok; FlowField, SQL&#x27;de yok, kaynağı Item Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Qlty. Inspection Count</code></td><td>Kalite muayenesi sayısı; FlowField, SQL&#x27;de yok, kaynağı Qlty. Inspection Header; Quality Management eklentisi</td><td>Integer</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>

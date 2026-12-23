@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Analysis Column tablosu: Analiz raporu sütun tanımları | Business Central</title>
+<meta name="description" content="Business Central Analysis Column tablosu: Analiz raporu sütun tanımları. 19 alanın Türkçe açıklaması ve tipi: Analysis Area, Analysis Column Template, Line No., Column No., Column Header, Column Type.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Analysis_Column.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Analysis Column", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Analysis_Column.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m7">Stok</a></nav>
+<h1><code>Analysis Column</code> tablosu</h1>
+<p>Analiz raporu sütun tanımları. Business Central veritabanında, Stok modülünde yer alır.</p>
+<p class="not">Tablo numarası 7118. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Analysis Column$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Analysis Column]</code>.</p>
+<p>Birincil anahtar: <code>Analysis Area, Analysis Column Template, Line No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Analysis Area</code></td><td>Analiz alanı (0 Satış, 1 Alış, 2 Stok)</td><td>Enum</td></tr>
+<tr><td><code>Analysis Column Template</code></td><td>Analiz sütun şablonu</td><td>Code (10)</td></tr>
+<tr><td><code>Line No.</code></td><td>Satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Column No.</code></td><td>Sütun numarası</td><td>Code (10)</td></tr>
+<tr><td><code>Column Header</code></td><td>Sütun başlığı</td><td>Text (50)</td></tr>
+<tr><td><code>Column Type</code></td><td>Sütun türü (0 Formül, 1 Net değişim, 2 Tarih itibarıyla bakiye, 3 Açılış bakiyesi, 4 Yıl başından bugüne, 5 Mali yılın kalanı, 6 Bütün mali yıl)</td><td>Enum</td></tr>
+<tr><td><code>Ledger Entry Type</code></td><td>Hareket kaynağı (0 Stok hareketleri, 1 Stok bütçe kayıtları)</td><td>Option</td></tr>
+<tr><td><code>Formula</code></td><td>Formül</td><td>Code (80)</td></tr>
+<tr><td><code>Comparison Date Formula</code></td><td>Karşılaştırma tarihi formülü</td><td>DateFormula</td></tr>
+<tr><td><code>Show Opposite Sign</code></td><td>Ters işaretle göster</td><td>Boolean</td></tr>
+<tr><td><code>Show</code></td><td>Gösterim koşulu (0 Her zaman, 1 Hiçbir zaman, 2 Artıysa, 3 Eksiyse)</td><td>Option</td></tr>
+<tr><td><code>Rounding Factor</code></td><td>Yuvarlama katsayısı</td><td>Enum</td></tr>
+<tr><td><code>Comparison Period Formula</code></td><td>Karşılaştırma dönemi formülü</td><td>Code (20)</td></tr>
+<tr><td><code>Analysis Type Code</code></td><td>Analiz türü kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Item Ledger Entry Type Filter</code></td><td>Stok hareketi türü süzgeci</td><td>Text (250)</td></tr>
+<tr><td><code>Value Entry Type Filter</code></td><td>Değer hareketinin türü süzgeci</td><td>Text (250)</td></tr>
+<tr><td><code>Value Type</code></td><td>Değer türü (0 boş, 1 Miktar, 2 Satış tutarı, 3 Maliyet tutarı, 4 Stoka yüklenmeyen tutar, 5 Birim fiyat, 6 Standart maliyet, 7 Dolaylı maliyet, 8 Birim maliyet)</td><td>Enum</td></tr>
+<tr><td><code>Invoiced</code></td><td>Yalnızca faturalananlar</td><td>Boolean</td></tr>
+<tr><td><code>Comparison Period Formula LCID</code></td><td>Dönem formülünün yazıldığı dil (LCID)</td><td>Integer</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Analysis Column Template</code></td><td><a href="Analysis_Column_Template.html"><code>Analysis Column Template</code></a></td><td>Name ile eşleşir; Analysis Area = Analysis Area</td></tr>
+<tr><td><code>Analysis Type Code</code></td><td><a href="Analysis_Type.html"><code>Analysis Type</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/08-stok.md#analysis-column">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

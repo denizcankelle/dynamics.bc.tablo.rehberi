@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EA Corp Card Statement tablosu: İçe alınan kart ekstreleri | Business Central</title>
+<meta name="description" content="Business Central EA Corp Card Statement tablosu: İçe alınan kart ekstreleri. 34 alanın Türkçe açıklaması ve tipi: Statement Entry No., Provider Code, Started DT, Ended DT, Source Ref, Status.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/EA_Corp_Card_Statement.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "EA Corp Card Statement", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/EA_Corp_Card_Statement.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m27">Çalışan Masrafları</a></nav>
+<h1><code>EA Corp Card Statement</code> tablosu</h1>
+<p>İçe alınan kart ekstreleri. Business Central veritabanında, Çalışan Masrafları modülünde yer alır.</p>
+<p class="not">Tablo numarası 7422. SQL adı: <code>[ŞİRKET ADI$EA Corp Card Statement$66efe10c-8033-403b-a86d-77c0887178ba]</code> (Expense Agent uygulaması).</p>
+<p>Birincil anahtar: <code>Statement Entry No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Statement Entry No.</code></td><td>Ekstre kayıt numarası</td><td>Integer</td></tr>
+<tr><td><code>Provider Code</code></td><td>Kart sağlayıcısı kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Started DT</code></td><td>Başlama zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Ended DT</code></td><td>Bitiş zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Source Ref</code></td><td>Kaynak referansı</td><td>Text (100)</td></tr>
+<tr><td><code>Status</code></td><td>Durum (0 İçe aktarılıyor, 1 İçe aktarıldı, 2 Başarısız, 3 Doğrulandı, 4 Kapandı, 5 Mutabakat gerekiyor)</td><td>Enum</td></tr>
+<tr><td><code>Imported</code></td><td>İçe alınan sayısı</td><td>Integer</td></tr>
+<tr><td><code>Rejected</code></td><td>Reddedilen sayısı</td><td>Integer</td></tr>
+<tr><td><code>Duplicates</code></td><td>Yinelenen sayısı</td><td>Integer</td></tr>
+<tr><td><code>Exceptions</code></td><td>Sorunlu işlem sayısı</td><td>Integer</td></tr>
+<tr><td><code>Data Exch Entry No.</code></td><td>Veri alışverişi kayıt numarası</td><td>Integer</td></tr>
+<tr><td><code>Imported Transactions</code></td><td>İçe alınan işlem sayısı; FlowField, SQL&#x27;de yok, kaynağı EA Corp Card Trans</td><td>Integer</td></tr>
+<tr><td><code>Source File Name</code></td><td>Kaynak dosyanın adı</td><td>Text (250)</td></tr>
+<tr><td><code>Source Payload Hash</code></td><td>Kaynak dosyanın özet değeri</td><td>Text (64)</td></tr>
+<tr><td><code>Statement No.</code></td><td>Ekstre numarası</td><td>Code (50)</td></tr>
+<tr><td><code>Statement Date</code></td><td>Ekstre tarihi</td><td>Date</td></tr>
+<tr><td><code>Period Start Date</code></td><td>Dönem başlangıcı</td><td>Date</td></tr>
+<tr><td><code>Period End Date</code></td><td>Dönem bitişi</td><td>Date</td></tr>
+<tr><td><code>Currency Code</code></td><td>Para birimi kodu (boş: yerel para birimi)</td><td>Code (10)</td></tr>
+<tr><td><code>Statement Total</code></td><td>Ekstre toplamı</td><td>Decimal</td></tr>
+<tr><td><code>Transaction Total</code></td><td>İşlemlerin toplamı; FlowField, SQL&#x27;de yok, kaynağı EA Corp Card Trans</td><td>Decimal</td></tr>
+<tr><td><code>Matched Transactions</code></td><td>Eşleşen işlem sayısı; FlowField, SQL&#x27;de yok, kaynağı EA Corp Card Trans</td><td>Integer</td></tr>
+<tr><td><code>Settlement Entry No.</code></td><td>Ödeme kaydı numarası; FlowField, SQL&#x27;de yok, kaynağı EA Corp Card Settlement Line</td><td>Integer</td></tr>
+<tr><td><code>Reconciled Transactions</code></td><td>Mutabık işlem sayısı</td><td>Integer</td></tr>
+<tr><td><code>Reconciled Amount</code></td><td>Mutabık tutar</td><td>Decimal</td></tr>
+<tr><td><code>Closed At</code></td><td>Kapanma zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Closed By User ID</code></td><td>Kapatan kullanıcı</td><td>Code (50)</td></tr>
+<tr><td><code>Prev. Reconciled Transactions</code></td><td>Önceki mutabık işlem sayısı</td><td>Integer</td></tr>
+<tr><td><code>Prev. Reconciled Amount</code></td><td>Önceki mutabık tutar</td><td>Decimal</td></tr>
+<tr><td><code>Previous Closed At</code></td><td>Önceki kapanma zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Previous Closed By User ID</code></td><td>Önceki kapatan kullanıcı</td><td>Code (50)</td></tr>
+<tr><td><code>Reconciliation Invalidated At</code></td><td>Mutabakatın geçersiz kalma zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Reconciliation Invalidated By</code></td><td>Mutabakatı geçersiz kılan</td><td>Code (50)</td></tr>
+<tr><td><code>Recon. Invalidation Reason</code></td><td>Mutabakatın geçersiz kalma nedeni</td><td>Text (250)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Provider Code</code></td><td><a href="EA_Corp_Card_Provider.html"><code>EA Corp Card Provider</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Data Exch Entry No.</code></td><td><a href="Data_Exch_.html"><code>Data Exch.</code></a></td><td>Entry No. ile eşleşir</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="EA_Corp_Card_Trans.html"><code>EA Corp Card Trans</code></a>, <a href="EA_Corp_Card_Settlement_Line.html"><code>EA Corp Card Settlement Line</code></a>, <a href="EA_Corp_Card_Exception.html"><code>EA Corp Card Exception</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/28-masraf.md#ea-corp-card-statement">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

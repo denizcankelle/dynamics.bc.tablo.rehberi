@@ -44,7 +44,7 @@
 <tr><td><code>Contact Company Name</code></td><td>İlgili kişinin şirketi; FlowField, SQL&#x27;de yok, kaynağı Contact</td><td>Text (100)</td></tr>
 <tr><td><code>Recurring</code></td><td>Yinelenen</td><td>Boolean</td></tr>
 <tr><td><code>Recurring Date Interval</code></td><td>Yineleme aralığı</td><td>DateFormula</td></tr>
-<tr><td><code>Calc. Due Date From</code></td><td>Vadenin hesaplandığı tarih</td><td>Option</td></tr>
+<tr><td><code>Calc. Due Date From</code></td><td>Vadenin hesaplandığı tarih (0 boş, 1 Vade tarihi, 2 Kapanış tarihi)</td><td>Option</td></tr>
 <tr><td><code>Opportunity Description</code></td><td>Fırsat açıklaması; FlowField, SQL&#x27;de yok, kaynağı Opportunity</td><td>Text (100)</td></tr>
 <tr><td><code>Start Time</code></td><td>Başlangıç saati</td><td>Time</td></tr>
 <tr><td><code>Duration</code></td><td>Süre</td><td>Duration</td></tr>
@@ -62,7 +62,7 @@
 <tr><td><code>Unit Duration (Min.)</code></td><td>Birim süre (dakika)</td><td>Decimal</td></tr>
 <tr><td><code>No. of Attendees</code></td><td>Katılımcı sayısı; FlowField, SQL&#x27;de yok, kaynağı Attendee</td><td>Integer</td></tr>
 <tr><td><code>Attendees Accepted No.</code></td><td>Kabul eden katılımcı sayısı; FlowField, SQL&#x27;de yok, kaynağı Attendee</td><td>Integer</td></tr>
-<tr><td><code>System To-do Type</code></td><td>Sistem görev türü</td><td>Option</td></tr>
+<tr><td><code>System To-do Type</code></td><td>Sistem görev türü (0 Düzenleyici, 1 Katılımcı satış temsilcisi, 2 Katılımcı kişi, 3 Ekip)</td><td>Option</td></tr>
 <tr><td><code>Completed By</code></td><td>Tamamlayan</td><td>Code (20)</td></tr>
 <tr><td><code>Ending Date</code></td><td>Bitiş tarihi</td><td>Date</td></tr>
 <tr><td><code>Ending Time</code></td><td>Bitiş saati</td><td>Time</td></tr>
@@ -94,7 +94,7 @@
 <tr><td><code>Activity Code</code></td><td><a href="Activity.html"><code>Activity</code></a></td><td>Code ile eşleşir</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="Interaction_Log_Entry.html"><code>Interaction Log Entry</code></a>, <a href="Segment_Line.html"><code>Segment Line</code></a>, <a href="Attendee.html"><code>Attendee</code></a>, <a href="Rlshp_Mgt_Comment_Line.html"><code>Rlshp. Mgt. Comment Line</code></a></p>
+<p><a href="Interaction_Log_Entry.html"><code>Interaction Log Entry</code></a>, <a href="Segment_Line.html"><code>Segment Line</code></a>, <a href="Attendee.html"><code>Attendee</code></a>, <a href="Rlshp_Mgt_Comment_Line.html"><code>Rlshp. Mgt. Comment Line</code></a>, <a href="To_do_Interaction_Language.html"><code>To-do Interaction Language</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/16-crm.md#to-do">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>

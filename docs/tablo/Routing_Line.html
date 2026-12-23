@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Routing Line tablosu: Rota operasyonları | Business Central</title>
-<meta name="description" content="Business Central Routing Line tablosu: Rota operasyonları. 35 alanın Türkçe açıklaması ve tipi: Routing No., Version Code, Operation No., Next Operation No., Previous Operation No., Type.">
+<meta name="description" content="Business Central Routing Line tablosu: Rota operasyonları. 39 alanın Türkçe açıklaması ve tipi: Routing No., Version Code, Operation No., Next Operation No., Previous Operation No., Type.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Routing_Line.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,6 +16,7 @@
 <h1><code>Routing Line</code> tablosu</h1>
 <p>Rota operasyonları. Business Central veritabanında, Üretim ve Montaj modülünde yer alır.</p>
 <p class="not">Tablo numarası 99000764. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Routing Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Routing Line]</code>.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Sustainability <code>$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af</code>; Subcontracting <code>$1f32a50d-0057-4b95-b5df-cc04d7e89470</code>.</p>
 <p>Birincil anahtar: <code>Routing No., Version Code, Operation No.</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -54,6 +55,10 @@
 <tr><td><code>Sequence No. (Backward)</code></td><td>Geri sıra numarası</td><td>Integer</td></tr>
 <tr><td><code>Fixed Scrap Qty. (Accum.)</code></td><td>Birikimli sabit fire miktarı</td><td>Decimal</td></tr>
 <tr><td><code>Scrap Factor % (Accumulated)</code></td><td>Birikimli fire oranı (%)</td><td>Decimal</td></tr>
+<tr><td><code>CO2e per Unit</code></td><td>Birim başına CO2 eşdeğeri; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>CO2e Last Date Modified</code></td><td>CO2 eşdeğerinin son değiştiği tarih; Sustainability eklentisi</td><td>Date</td></tr>
+<tr><td><code>Subcontracting</code></td><td>Fason; FlowField, SQL&#x27;de yok, kaynağı Work Center; Subcontracting eklentisi</td><td>Boolean</td></tr>
+<tr><td><code>Transfer WIP Item</code></td><td>Yarı mamul transferi; Subcontracting eklentisi</td><td>Boolean</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -71,7 +76,7 @@
 <tr><td><code>Standard Task Code</code></td><td><a href="Standard_Task.html"><code>Standard Task</code></a></td><td>Code ile eşleşir</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="Routing_Quality_Measure.html"><code>Routing Quality Measure</code></a>, <a href="Routing_Tool.html"><code>Routing Tool</code></a>, <a href="Routing_Personnel.html"><code>Routing Personnel</code></a></p>
+<p><a href="Routing_Quality_Measure.html"><code>Routing Quality Measure</code></a>, <a href="Routing_Tool.html"><code>Routing Tool</code></a>, <a href="Routing_Personnel.html"><code>Routing Personnel</code></a>, <a href="Routing_Comment_Line.html"><code>Routing Comment Line</code></a>, <a href="Subc_Routing_Comment_Line.html"><code>Subc. Routing Comment Line</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/10-uretim.md#routing-line">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>

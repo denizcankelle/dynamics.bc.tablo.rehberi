@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Posted Exp. Rep. Line VAT Spec tablosu: Kaydedilmiş masraf satırının KDV dökümü | Business Central</title>
+<meta name="description" content="Business Central Posted Exp. Rep. Line VAT Spec tablosu: Kaydedilmiş masraf satırının KDV dökümü. 34 alanın Türkçe açıklaması ve tipi: Expense Report No., Expense Report Line No., Line No., VAT %, VAT Base Amount, VAT Amount.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Posted_Exp_Rep_Line_VAT_Spec.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Posted Exp. Rep. Line VAT Spec", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Posted_Exp_Rep_Line_VAT_Spec.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m27">Çalışan Masrafları</a></nav>
+<h1><code>Posted Exp. Rep. Line VAT Spec</code> tablosu</h1>
+<p>Kaydedilmiş masraf satırının KDV dökümü. Business Central veritabanında, Çalışan Masrafları modülünde yer alır.</p>
+<p class="not">Tablo numarası 6934. SQL adı: <code>[ŞİRKET ADI$Posted Exp_ Rep_ Line VAT Spec$66efe10c-8033-403b-a86d-77c0887178ba]</code> (Expense Agent uygulaması).</p>
+<p>Birincil anahtar: <code>Expense Report No., Expense Report Line No., Line No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Expense Report No.</code></td><td>Masraf raporu numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Expense Report Line No.</code></td><td>Masraf raporu satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Line No.</code></td><td>Satır numarası</td><td>Integer</td></tr>
+<tr><td><code>VAT %</code></td><td>KDV oranı (%)</td><td>Decimal</td></tr>
+<tr><td><code>VAT Base Amount</code></td><td>KDV matrahı</td><td>Decimal</td></tr>
+<tr><td><code>VAT Amount</code></td><td>KDV tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Amount</code></td><td>Tutar</td><td>Decimal</td></tr>
+<tr><td><code>VAT Difference</code></td><td>KDV farkı</td><td>Decimal</td></tr>
+<tr><td><code>Currency Code</code></td><td>Para birimi kodu (boş: yerel para birimi)</td><td>Code (10)</td></tr>
+<tr><td><code>Currency Factor</code></td><td>Kur çarpanı (döviz tutarı / yerel tutar)</td><td>Decimal</td></tr>
+<tr><td><code>VAT Bus. Posting Group</code></td><td>KDV iş muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>VAT Prod. Posting Group</code></td><td>KDV ürün muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>VAT Amount (LCY)</code></td><td>KDV tutarı, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>VAT Base Amount (LCY)</code></td><td>KDV matrahı, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Amount (LCY)</code></td><td>Tutar, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Expense Category</code></td><td>Masraf kategorisi</td><td>Code (20)</td></tr>
+<tr><td><code>Expense Subcategory</code></td><td>Masraf alt kategorisi</td><td>Code (20)</td></tr>
+<tr><td><code>Reclaimable</code></td><td>KDV geri alınabilir</td><td>Boolean</td></tr>
+<tr><td><code>Reclaim %</code></td><td>Geri alınacak KDV oranı (%)</td><td>Decimal</td></tr>
+<tr><td><code>Reclaim Reason</code></td><td>KDV geri alma nedeni</td><td>Text (250)</td></tr>
+<tr><td><code>Reclaim Approved</code></td><td>KDV geri alma onaylandı; kaldırılacak</td><td>Boolean</td></tr>
+<tr><td><code>Reclaim Approved By</code></td><td>KDV geri almayı onaylayan</td><td>Code (50)</td></tr>
+<tr><td><code>Reclaim Approved At</code></td><td>KDV geri alma onay zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Reclaim Justification</code></td><td>KDV geri alma gerekçesi</td><td>Blob</td></tr>
+<tr><td><code>Reclaim VAT Amount</code></td><td>Geri alınacak KDV tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Reclaim VAT Amount (LCY)</code></td><td>Geri alınacak KDV tutarı, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Source</code></td><td>Kaynak (0 Yapay zekâ aracısı, 1 Elle, 2 Elle değiştirildi)</td><td>Enum</td></tr>
+<tr><td><code>Source Spec Line No.</code></td><td>Kaynak döküm satırı numarası</td><td>Integer</td></tr>
+<tr><td><code>Confidence</code></td><td>Okuma güveni</td><td>Decimal</td></tr>
+<tr><td><code>Reclaim Status</code></td><td>KDV geri alma durumu (0 Bekliyor, 1 Onaylandı, 2 Reddedildi)</td><td>Enum</td></tr>
+<tr><td><code>VAT Base Amount (RCY)</code></td><td>KDV matrahı, geri ödeme para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>VAT Amount (RCY)</code></td><td>KDV tutarı, geri ödeme para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Amount (RCY)</code></td><td>Tutar, geri ödeme para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Reclaim VAT Amount (RCY)</code></td><td>Geri alınacak KDV tutarı, geri ödeme para biriminde</td><td>Decimal</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Expense Report No.</code></td><td><a href="Posted_Expense_Report_Header.html"><code>Posted Expense Report Header</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>VAT Bus. Posting Group</code></td><td><a href="VAT_Business_Posting_Group.html"><code>VAT Business Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>VAT Prod. Posting Group</code></td><td><a href="VAT_Product_Posting_Group.html"><code>VAT Product Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Expense Category</code></td><td><a href="Expense_Category.html"><code>Expense Category</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Expense Subcategory</code></td><td><a href="Expense_Subcategory.html"><code>Expense Subcategory</code></a></td><td>Code ile eşleşir; Expense Category Code = Expense Category</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/28-masraf.md#posted-exp-rep-line-vat-spec">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

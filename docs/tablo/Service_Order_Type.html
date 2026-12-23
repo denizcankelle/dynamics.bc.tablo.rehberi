@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Service Order Type tablosu: Servis siparişi türleri | Business Central</title>
-<meta name="description" content="Business Central Service Order Type tablosu: Servis siparişi türleri. 2 alanın Türkçe açıklaması ve tipi: Code, Description.">
+<meta name="description" content="Business Central Service Order Type tablosu: Servis siparişi türleri. 3 alanın Türkçe açıklaması ve tipi: Code, Description, Coupled to FS.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Service_Order_Type.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,14 +16,16 @@
 <h1><code>Service Order Type</code> tablosu</h1>
 <p>Servis siparişi türleri. Business Central veritabanında, Servis modülünde yer alır.</p>
 <p class="not">Tablo numarası 5903. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Service Order Type$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Service Order Type]</code>.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Field Service Integration <code>$1ba1031e-eae9-4f20-b9d2-d19b6d1e3f29</code>.</p>
 <p>Birincil anahtar: <code>Code</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>Code</code></td><td>Kod</td><td>Code (10)</td></tr>
 <tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Coupled to FS</code></td><td>Field Service kaydıyla eşlendi; FlowField, SQL&#x27;de yok, kaynağı CRM Integration Record; Field Service Integration eklentisi</td><td>Boolean</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="Service_Header.html"><code>Service Header</code></a>, <a href="Service_Shipment_Header.html"><code>Service Shipment Header</code></a>, <a href="Service_Invoice_Header.html"><code>Service Invoice Header</code></a>, <a href="Service_Cr_Memo_Header.html"><code>Service Cr.Memo Header</code></a>, <a href="Service_Ledger_Entry.html"><code>Service Ledger Entry</code></a>, <a href="Service_Contract_Header.html"><code>Service Contract Header</code></a>, <a href="Service_Contract_Template.html"><code>Service Contract Template</code></a></p>
+<p><a href="Service_Header.html"><code>Service Header</code></a>, <a href="Service_Shipment_Header.html"><code>Service Shipment Header</code></a>, <a href="Service_Invoice_Header.html"><code>Service Invoice Header</code></a>, <a href="Service_Cr_Memo_Header.html"><code>Service Cr.Memo Header</code></a>, <a href="Service_Ledger_Entry.html"><code>Service Ledger Entry</code></a>, <a href="Service_Contract_Header.html"><code>Service Contract Header</code></a>, <a href="Service_Contract_Template.html"><code>Service Contract Template</code></a>, <a href="Service_Header_Archive.html"><code>Service Header Archive</code></a>, <a href="Filed_Service_Contract_Header.html"><code>Filed Service Contract Header</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/15-servis.md#service-order-type">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>

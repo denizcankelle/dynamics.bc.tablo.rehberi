@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>VAT Report Header tablosu: KDV raporu başlıkları | Business Central</title>
-<meta name="description" content="Business Central VAT Report Header tablosu: KDV raporu başlıkları. 22 alanın Türkçe açıklaması ve tipi: No., VAT Report Config. Code, VAT Report Type, Start Date, End Date, Status.">
+<meta name="description" content="Business Central VAT Report Header tablosu: KDV raporu başlıkları. 25 alanın Türkçe açıklaması ve tipi: No., VAT Report Config. Code, VAT Report Type, Start Date, End Date, Status.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/VAT_Report_Header.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,11 +16,12 @@
 <h1><code>VAT Report Header</code> tablosu</h1>
 <p>KDV raporu başlıkları. Business Central veritabanında, KDV ve Vergi modülünde yer alır.</p>
 <p class="not">Tablo numarası 740. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$VAT Report Header$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$VAT Report Header]</code>.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: VAT Group Management <code>$c50a4bf0-db51-4ad2-88d5-fe2287da0eb8</code>.</p>
 <p>Birincil anahtar: <code>VAT Report Config. Code, No.</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>No.</code></td><td>Numara</td><td>Code (20)</td></tr>
-<tr><td><code>VAT Report Config. Code</code></td><td>KDV raporu yapılandırma kodu (0 AB satış listesi, 1 KDV beyannamesi, 2 Intrastat raporu)</td><td>Enum</td></tr>
+<tr><td><code>VAT Report Config. Code</code></td><td>KDV raporu yapılandırma kodu (0 AB satış listesi, 1 KDV beyannamesi, 2 Intrastat raporu, 5010 Hizmet beyanı)</td><td>Enum</td></tr>
 <tr><td><code>VAT Report Type</code></td><td>KDV raporu türü (0 Standart, 1 Düzeltme, 2 Ek)</td><td>Option</td></tr>
 <tr><td><code>Start Date</code></td><td>Başlangıç tarihi</td><td>Date</td></tr>
 <tr><td><code>End Date</code></td><td>Bitiş tarihi</td><td>Date</td></tr>
@@ -41,14 +42,20 @@
 <tr><td><code>Created Date-Time</code></td><td>Oluşturma zamanı</td><td>DateTime</td></tr>
 <tr><td><code>Country/Region Filter</code></td><td>Ülke/bölge süzgeci</td><td>Text (250)</td></tr>
 <tr><td><code>Amounts in Add. Rep. Currency</code></td><td>Tutarlar ek raporlama para biriminde</td><td>Boolean</td></tr>
+<tr><td><code>VAT Group Return</code></td><td>KDV grubu beyanı; VAT Group Management eklentisi</td><td>Boolean</td></tr>
+<tr><td><code>VAT Group Status</code></td><td>KDV grubu durumu; VAT Group Management eklentisi</td><td>Text (20)</td></tr>
+<tr><td><code>VAT Group Settlement Posted</code></td><td>KDV grubu mahsubu kaydedildi; VAT Group Management eklentisi</td><td>Boolean</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>VAT Report Config. Code</code></td><td><a href="VAT_Reports_Configuration.html"><code>VAT Reports Configuration</code></a></td><td>VAT Report Type ile eşleşir</td></tr>
 <tr><td><code>Statement Template Name</code></td><td><a href="VAT_Statement_Template.html"><code>VAT Statement Template</code></a></td><td>Name ile eşleşir</td></tr>
 <tr><td><code>Statement Name</code></td><td><a href="VAT_Statement_Name.html"><code>VAT Statement Name</code></a></td><td>Name ile eşleşir; Statement Template Name = Statement Template Name</td></tr>
+<tr><td><code>VAT Report Version</code></td><td><a href="VAT_Reports_Configuration.html"><code>VAT Reports Configuration</code></a></td><td>VAT Report Version ile eşleşir; VAT Report Type = VAT Report Config. Code</td></tr>
+<tr><td><code>Submitted By</code></td><td><a href="User.html"><code>User</code></a></td><td>User Security ID ile eşleşir</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="VAT_Report_Line.html"><code>VAT Report Line</code></a>, <a href="VAT_Return_Period.html"><code>VAT Return Period</code></a></p>
+<p><a href="VAT_Report_Line.html"><code>VAT Report Line</code></a>, <a href="VAT_Return_Period.html"><code>VAT Return Period</code></a>, <a href="VAT_Statement_Report_Line.html"><code>VAT Statement Report Line</code></a>, <a href="VAT_Report_Archive.html"><code>VAT Report Archive</code></a>, <a href="VAT_Report_Line_Relation.html"><code>VAT Report Line Relation</code></a>, <a href="VAT_Group_Calculation.html"><code>VAT Group Calculation</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/17-kdv-vergi.md#vat-report-header">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>

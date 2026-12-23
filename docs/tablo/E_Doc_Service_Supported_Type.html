@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>E-Doc. Service Supported Type tablosu: Hizmetin desteklediği belge türleri | Business Central</title>
-<meta name="description" content="Business Central E-Doc. Service Supported Type tablosu: Hizmetin desteklediği belge türleri. 3 alanın Türkçe açıklaması ve tipi: E-Document Service Code, Source Document Type, Direction.">
+<meta name="description" content="Business Central E-Doc. Service Supported Type tablosu: Hizmetin desteklediği belge türleri. 5 alanın Türkçe açıklaması ve tipi: E-Document Service Code, Source Document Type, Direction, Profile Id, Profile Name.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/E_Doc_Service_Supported_Type.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,16 +16,20 @@
 <h1><code>E-Doc. Service Supported Type</code> tablosu</h1>
 <p>Hizmetin desteklediği belge türleri. Business Central veritabanında, Elektronik Belge modülünde yer alır.</p>
 <p class="not">Tablo numarası 6122. SQL adı: <code>[ŞİRKET ADI$E-Doc_ Service Supported Type$e1d97edc-c239-46b4-8d84-6368bdf67c8b]</code> (E-Document Core uygulaması).</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: E-Document Connector - SignUp <code>$b56171bd-9a8e-47ad-a527-99f476d5af83</code>.</p>
 <p>Birincil anahtar: <code>E-Document Service Code, Source Document Type</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>E-Document Service Code</code></td><td>E-belge hizmeti kodu</td><td>Code (20)</td></tr>
 <tr><td><code>Source Document Type</code></td><td>Kaynak belge türü</td><td>Enum</td></tr>
 <tr><td><code>Direction</code></td><td>Yön (0 İkisi, 1 Giden, 2 Gelen)</td><td>Enum</td></tr>
+<tr><td><code>Profile Id</code></td><td>Profil kimliği; E-Document Connector - SignUp eklentisi</td><td>Integer</td></tr>
+<tr><td><code>Profile Name</code></td><td>Profil adı; FlowField, SQL&#x27;de yok, kaynağı SignUp Metadata Profile; E-Document Connector - SignUp eklentisi</td><td>Text (250)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>E-Document Service Code</code></td><td><a href="E_Document_Service.html"><code>E-Document Service</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Profile Id</code></td><td><a href="SignUp_Metadata_Profile.html"><code>SignUp Metadata Profile</code></a></td><td>Profile ID ile eşleşir</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/22-e-belge.md#e-doc-service-supported-type">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

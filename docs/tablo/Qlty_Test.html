@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Qlty. Test tablosu: Kalite testleri (ölçülecek özellikler) | Business Central</title>
+<meta name="description" content="Business Central Qlty. Test tablosu: Kalite testleri (ölçülecek özellikler). 13 alanın Türkçe açıklaması ve tipi: Code, Description, Test Value Type, Allowable Values, Lookup Table No., Lookup Table Caption.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Qlty_Test.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Qlty. Test", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Qlty_Test.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m25">Kalite Yönetimi</a></nav>
+<h1><code>Qlty. Test</code> tablosu</h1>
+<p>Kalite testleri (ölçülecek özellikler). Business Central veritabanında, Kalite Yönetimi modülünde yer alır.</p>
+<p class="not">Tablo numarası 20401. SQL adı: <code>[ŞİRKET ADI$Qlty_ Test$bc7b3891-f61b-4883-bbb3-384cdef88bec]</code> (Quality Management uygulaması).</p>
+<p>Birincil anahtar: <code>Code</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Code</code></td><td>Kod</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Test Value Type</code></td><td>Test değerinin türü (0 Ondalık sayı, 1 Tam sayı, 2 Evet/hayır, 3 Metin, 4 Seçenek, 5 Tablodan seçim, 6 Tarih ve saat, 7 Tarih, 8 Etiket, 10 Metin ifadesi)</td><td>Enum</td></tr>
+<tr><td><code>Allowable Values</code></td><td>İzin verilen değerler</td><td>Text (500)</td></tr>
+<tr><td><code>Lookup Table No.</code></td><td>Seçim listesinin tablo numarası</td><td>Integer</td></tr>
+<tr><td><code>Lookup Table Caption</code></td><td>Seçim listesinin tablo adı; FlowField, SQL&#x27;de yok, kaynağı AllObjWithCaption</td><td>Text (250)</td></tr>
+<tr><td><code>Lookup Field No.</code></td><td>Seçim listesinin alan numarası</td><td>Integer</td></tr>
+<tr><td><code>Lookup Field Caption</code></td><td>Seçim listesinin alan adı; FlowField, SQL&#x27;de yok, kaynağı Field</td><td>Text (250)</td></tr>
+<tr><td><code>Lookup Table Filter</code></td><td>Değerlerin seçildiği tablo süzgeci</td><td>Text (400)</td></tr>
+<tr><td><code>Default Value</code></td><td>Varsayılan değer</td><td>Text (250)</td></tr>
+<tr><td><code>Case Sensitive</code></td><td>Büyük/küçük harf duyarlılığı (0 Duyarlı, 1 Duyarsız)</td><td>Enum</td></tr>
+<tr><td><code>Expression Formula</code></td><td>Hesaplama formülü</td><td>Text (500)</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td>Ölçü birimi kodu</td><td>Code (10)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Unit of Measure Code</code></td><td><a href="Unit_of_Measure.html"><code>Unit of Measure</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Qlty_I_Result_Condit_Conf_.html"><code>Qlty. I. Result Condit. Conf.</code></a>, <a href="Qlty_Inspection_Template_Line.html"><code>Qlty. Inspection Template Line</code></a>, <a href="Qlty_Inspection_Line.html"><code>Qlty. Inspection Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/26-kalite.md#qlty-test">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

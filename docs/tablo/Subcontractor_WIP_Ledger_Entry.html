@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Subcontractor WIP Ledger Entry tablosu: Fasoncudaki yarı mamul hareketleri | Business Central</title>
+<meta name="description" content="Business Central Subcontractor WIP Ledger Entry tablosu: Fasoncudaki yarı mamul hareketleri. 21 alanın Türkçe açıklaması ve tipi: Entry No., Item No., Variant Code, Location Code, Posting Date, Entry Type.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Subcontractor_WIP_Ledger_Entry.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Subcontractor WIP Ledger Entry", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Subcontractor_WIP_Ledger_Entry.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m28">Diğer Resmî Eklentiler</a></nav>
+<h1><code>Subcontractor WIP Ledger Entry</code> tablosu</h1>
+<p>Fasoncudaki yarı mamul hareketleri. Business Central veritabanında, Diğer Resmî Eklentiler modülünde yer alır.</p>
+<p class="not">Tablo numarası 20560. SQL adı: <code>[ŞİRKET ADI$Subcontractor WIP Ledger Entry$1f32a50d-0057-4b95-b5df-cc04d7e89470]</code> (Subcontracting uygulaması).</p>
+<p>Birincil anahtar: <code>Entry No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Entry No.</code></td><td>Kayıt numarası</td><td>Integer</td></tr>
+<tr><td><code>Item No.</code></td><td>Stok numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Variant Code</code></td><td>Varyant kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Location Code</code></td><td>Lokasyon (depo) kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Posting Date</code></td><td>Kayıt (muhasebeleştirme) tarihi</td><td>Date</td></tr>
+<tr><td><code>Entry Type</code></td><td>Hareket türü (0 Artı düzeltme, 1 Eksi düzeltme)</td><td>Enum</td></tr>
+<tr><td><code>Quantity (Base)</code></td><td>Miktar (temel birimde)</td><td>Decimal</td></tr>
+<tr><td><code>Base Unit of Measure</code></td><td>Temel ölçü birimi</td><td>Code (10)</td></tr>
+<tr><td><code>Document Type</code></td><td>Belge türü (0 Transfer siparişi, 1 Düzeltme (elle), 2 Düzeltme (üretim emri kapanışı))</td><td>Enum</td></tr>
+<tr><td><code>Document No.</code></td><td>Belge numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Document Line No.</code></td><td>Belge satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Prod. Order Status</code></td><td>Üretim emri durumu (0 Benzetim, 1 Planlandı, 2 Kesin planlandı, 3 Serbest bırakıldı, 4 Bitti)</td><td>Enum</td></tr>
+<tr><td><code>Prod. Order No.</code></td><td>Üretim emri numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Prod. Order Line No.</code></td><td>Üretim emri satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Routing No.</code></td><td>Rota numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Routing Reference No.</code></td><td>Rota referans numarası</td><td>Integer</td></tr>
+<tr><td><code>Operation No.</code></td><td>Operasyon numarası</td><td>Code (10)</td></tr>
+<tr><td><code>Work Center No.</code></td><td>İş merkezi numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Description 2</code></td><td>Açıklamanın devamı</td><td>Text (50)</td></tr>
+<tr><td><code>In Transit</code></td><td>Yolda</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Item No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Variant Code</code></td><td><a href="Item_Variant.html"><code>Item Variant</code></a></td><td>Code ile eşleşir; Item No. = Item No.</td></tr>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Base Unit of Measure</code></td><td><a href="Item_Unit_of_Measure.html"><code>Item Unit of Measure</code></a></td><td>Code ile eşleşir; Item No. = Item No.</td></tr>
+<tr><td><code>Prod. Order No.</code></td><td><a href="Production_Order.html"><code>Production Order</code></a></td><td>No. ile eşleşir; Status = Prod. Order Status</td></tr>
+<tr><td><code>Prod. Order Line No.</code></td><td><a href="Prod_Order_Line.html"><code>Prod. Order Line</code></a></td><td>Line No. ile eşleşir; Status = Prod. Order Status; Prod. Order No. = Prod. Order No.</td></tr>
+<tr><td><code>Routing No.</code></td><td><a href="Routing_Header.html"><code>Routing Header</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Routing Reference No.</code></td><td><a href="Prod_Order_Routing_Line.html"><code>Prod. Order Routing Line</code></a></td><td>Routing Reference No. ile eşleşir; Status = Prod. Order Status; Prod. Order No. = Prod. Order No.; Routing No. = Routing No.</td></tr>
+<tr><td><code>Operation No.</code></td><td><a href="Prod_Order_Routing_Line.html"><code>Prod. Order Routing Line</code></a></td><td>Operation No. ile eşleşir; Status = Prod. Order Status; Prod. Order No. = Prod. Order No.; Routing No. = Routing No.</td></tr>
+<tr><td><code>Work Center No.</code></td><td><a href="Work_Center.html"><code>Work Center</code></a></td><td>No. ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/29-diger-eklentiler.md#subcontractor-wip-ledger-entry">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

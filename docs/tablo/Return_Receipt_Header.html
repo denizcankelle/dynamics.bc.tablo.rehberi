@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Return Receipt Header tablosu: Kaydedilmiş müşteri iade girişi başlıkları | Business Central</title>
-<meta name="description" content="Business Central Return Receipt Header tablosu: Kaydedilmiş müşteri iade girişi başlıkları. 101 alanın Türkçe açıklaması ve tipi: Sell-to Customer No., No., Bill-to Customer No., Bill-to Name, Bill-to Name 2, Bill-to Address.">
+<meta name="description" content="Business Central Return Receipt Header tablosu: Kaydedilmiş müşteri iade girişi başlıkları. 102 alanın Türkçe açıklaması ve tipi: Sell-to Customer No., No., Bill-to Customer No., Bill-to Name, Bill-to Name 2, Bill-to Address.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Return_Receipt_Header.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,6 +16,7 @@
 <h1><code>Return Receipt Header</code> tablosu</h1>
 <p>Kaydedilmiş müşteri iade girişi başlıkları. Business Central veritabanında, Satış modülünde yer alır.</p>
 <p class="not">Tablo numarası 6660. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Return Receipt Header$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Return Receipt Header]</code>.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Shopify Connector <code>$ec255f57-31d0-4ca2-b751-f2fa7c745abb</code>.</p>
 <p>Birincil anahtar: <code>No.</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -120,6 +121,7 @@
 <tr><td><code>Return Order No. Series</code></td><td>İade siparişi numara serisi</td><td>Code (20)</td></tr>
 <tr><td><code>Price Calculation Method</code></td><td>Fiyat hesaplama yöntemi (0 boş, 1 En düşük fiyat)</td><td>Enum</td></tr>
 <tr><td><code>Allow Line Disc.</code></td><td>Satır iskontosuna izin ver</td><td>Boolean</td></tr>
+<tr><td><code>Shpfy Refund Id</code></td><td>Shopify geri ödeme kimliği; Shopify Connector eklentisi</td><td>BigInteger</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -159,6 +161,7 @@
 <tr><td><code>Payment Method Code</code></td><td><a href="Payment_Method.html"><code>Payment Method</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Shipping Agent Code</code></td><td><a href="Shipping_Agent.html"><code>Shipping Agent</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>User ID</code></td><td><a href="User.html"><code>User</code></a></td><td>User Name ile eşleşir</td></tr>
 <tr><td><code>Source Code</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Tax Area Code</code></td><td><a href="Tax_Area.html"><code>Tax Area</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>VAT Bus. Posting Group</code></td><td><a href="VAT_Business_Posting_Group.html"><code>VAT Business Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
@@ -170,6 +173,7 @@
 <tr><td><code>Opportunity No.</code></td><td><a href="Opportunity.html"><code>Opportunity</code></a></td><td>No. ile eşleşir</td></tr>
 <tr><td><code>Responsibility Center</code></td><td><a href="Responsibility_Center.html"><code>Responsibility Center</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Return Order No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Shpfy Refund Id</code></td><td><a href="Shpfy_Refund_Header.html"><code>Shpfy Refund Header</code></a></td><td>Refund Id ile eşleşir</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
 <p><a href="Sales_Header.html"><code>Sales Header</code></a>, <a href="Return_Receipt_Line.html"><code>Return Receipt Line</code></a>, <a href="Sales_Header_Archive.html"><code>Sales Header Archive</code></a>, <a href="Item_Charge_Assignment_Sales_.html"><code>Item Charge Assignment (Sales)</code></a>, <a href="Posted_Invt_Pick_Header.html"><code>Posted Invt. Pick Header</code></a>, <a href="Posted_Invt_Put_away_Header.html"><code>Posted Invt. Put-away Header</code></a>, <a href="Registered_Invt_Movement_Hdr_.html"><code>Registered Invt. Movement Hdr.</code></a></p>

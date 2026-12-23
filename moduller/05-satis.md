@@ -1,29 +1,31 @@
 # Satış Modülü
 
-[← Ana sayfa](../README.md) · 20 tablo
+[← Ana sayfa](../README.md) · 22 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`Sales Header`](#sales-header) | Açık satış belgesi başlıkları: teklif, sipariş, fatura, iade, alacak dekontu | 183 |
-| [`Sales Line`](#sales-line) | Açık satış belgesi satırları | 193 |
-| [`Sales Shipment Header`](#sales-shipment-header) | Kaydedilmiş satış sevkiyatı (irsaliye) başlıkları | 107 |
-| [`Sales Shipment Line`](#sales-shipment-line) | Kaydedilmiş satış sevkiyatı (irsaliye) satırları | 98 |
-| [`Sales Invoice Header`](#sales-invoice-header) | Kaydedilmiş satış faturası başlıkları | 138 |
-| [`Sales Invoice Line`](#sales-invoice-line) | Kaydedilmiş satış faturası satırları | 100 |
-| [`Sales Cr.Memo Header`](#sales-crmemo-header) | Kaydedilmiş satış alacak dekontu (iade faturası) başlıkları | 125 |
-| [`Sales Cr.Memo Line`](#sales-crmemo-line) | Kaydedilmiş satış alacak dekontu (iade faturası) satırları | 96 |
-| [`Return Receipt Header`](#return-receipt-header) | Kaydedilmiş müşteri iade girişi başlıkları | 101 |
-| [`Return Receipt Line`](#return-receipt-line) | Kaydedilmiş müşteri iade girişi satırları | 84 |
-| [`Sales Header Archive`](#sales-header-archive) | Arşivlenen satış belgesi sürümlerinin başlıkları | 168 |
-| [`Sales Line Archive`](#sales-line-archive) | Arşivlenen satış belgesi sürümlerinin satırları | 171 |
+| [`Sales Header`](#sales-header) | Açık satış belgesi başlıkları: teklif, sipariş, fatura, iade, alacak dekontu | 196 |
+| [`Sales Line`](#sales-line) | Açık satış belgesi satırları | 218 |
+| [`Sales Shipment Header`](#sales-shipment-header) | Kaydedilmiş satış sevkiyatı (irsaliye) başlıkları | 110 |
+| [`Sales Shipment Line`](#sales-shipment-line) | Kaydedilmiş satış sevkiyatı (irsaliye) satırları | 111 |
+| [`Sales Invoice Header`](#sales-invoice-header) | Kaydedilmiş satış faturası başlıkları | 146 |
+| [`Sales Invoice Line`](#sales-invoice-line) | Kaydedilmiş satış faturası satırları | 121 |
+| [`Sales Cr.Memo Header`](#sales-crmemo-header) | Kaydedilmiş satış alacak dekontu (iade faturası) başlıkları | 133 |
+| [`Sales Cr.Memo Line`](#sales-crmemo-line) | Kaydedilmiş satış alacak dekontu (iade faturası) satırları | 113 |
+| [`Return Receipt Header`](#return-receipt-header) | Kaydedilmiş müşteri iade girişi başlıkları | 102 |
+| [`Return Receipt Line`](#return-receipt-line) | Kaydedilmiş müşteri iade girişi satırları | 94 |
+| [`Sales Header Archive`](#sales-header-archive) | Arşivlenen satış belgesi sürümlerinin başlıkları | 170 |
+| [`Sales Line Archive`](#sales-line-archive) | Arşivlenen satış belgesi sürümlerinin satırları | 174 |
 | [`Sales Comment Line`](#sales-comment-line) | Satış belgelerinin yorumları | 7 |
 | [`Item Charge Assignment (Sales)`](#item-charge-assignment-sales) | Satışta ek maliyetlerin satırlara dağıtımı | 17 |
 | [`Standard Sales Code`](#standard-sales-code) | Tekrar kullanılan satış satırı kümeleri | 3 |
 | [`Standard Sales Line`](#standard-sales-line) | Tekrar kullanılan satış satırları | 12 |
 | [`Standard Customer Sales Code`](#standard-customer-sales-code) | Müşterilere bağlanan standart satış kümeleri | 14 |
 | [`Sales Prepayment %`](#sales-prepayment-) | Satışta ön ödeme oranları | 6 |
-| [`Sales & Receivables Setup`](#sales--receivables-setup) | Satış ve alacak kurulumu (tek satır) | 68 |
+| [`Sales & Receivables Setup`](#sales--receivables-setup) | Satış ve alacak kurulumu (tek satır) | 94 |
 | [`Cancelled Document`](#cancelled-document) | İptal edilen belge ile iptal eden belgenin bağı | 3 |
+| [`Sales Comment Line Archive`](#sales-comment-line-archive) | Arşivlenen satış belgelerinin yorumları | 9 |
+| [`Returns-Related Document`](#returns-related-document) | İade işleminde birlikte oluşturulan belgeler | 3 |
 
 ## Sales Header
 
@@ -33,7 +35,7 @@ Açık satış belgesi başlıkları: teklif, sipariş, fatura, iade, alacak dek
 
 > Yalnızca açık belgeler buradadır. Belge tamamen kaydedilince satır silinir; fatura `Sales Invoice Header`, sevkiyat `Sales Shipment Header` tablosuna geçer.
 
-> Base Application uygulamasının eklediği alanlar: `E-Document Link`. SQL'de sütun adının sonuna `$437dbf0e-84ff-417a-965d-ed2bb9650972` eklenir.
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: E-Document Core `$e1d97edc-c239-46b4-8d84-6368bdf67c8b`; Shopify Connector `$ec255f57-31d0-4ca2-b751-f2fa7c745abb`; Subscription Billing `$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c`; Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`; Service Declaration `$e2ae191d-8829-44c3-a373-3749a2742d4d`; E-Document Connector - Avalara `$f35c56a6-7c5f-4dbe-89c4-fef5145d00f4`.
 
 **Birincil anahtar:** `Document Type`, `No.`
 
@@ -161,7 +163,7 @@ Açık satış belgesi başlıkları: teklif, sipariş, fatura, iade, alacak dek
 | `Prepmt. Cr. Memo No. Series` | Code | 20 | Ön ödeme alacak dekontu numara serisi | 134 |
 | `Prepmt. Posting Description` | Text | 100 | Ön ödeme kayıt açıklaması | 135 |
 | `Prepmt. Pmt. Discount Date` | Date |  | Ön ödeme peşin iskontosu tarihi | 138 |
-| `Prepmt. Payment Terms Code` | Code | 10 | Ön ödeme ödeme koşulu kodu | 139 |
+| `Prepmt. Payment Terms Code` | Code | 10 | Ön ödemenin ödeme koşulu kodu | 139 |
 | `Prepmt. Payment Discount %` | Decimal |  | Ön ödeme peşin iskontosu (%) | 140 |
 | `Quote No.` | Code | 20 | Teklif numarası | 151 |
 | `Quote Valid Until Date` | Date |  | Teklifin son geçerlilik tarihi | 152 |
@@ -223,7 +225,20 @@ Açık satış belgesi başlıkları: teklif, sipariş, fatura, iade, alacak dek
 | `Allow Line Disc.` | Boolean |  | Satır iskontosuna izin ver | 7001 |
 | `Get Shipment Used` | Boolean |  | Sevkiyat satırı getirme kullanıldı | 7200 |
 | `Assigned User ID` | Code | 50 | Atanan kullanıcı | 9000 |
-| `E-Document Link` | Guid |  | Bağlı e-belgenin SystemId değeri | 6102 |
+| `E-Document Link` | Guid |  | Bağlı e-belgenin SystemId değeri; E-Document Core eklentisi | 6102 |
+| `Shpfy Order Id` | BigInteger |  | Shopify sipariş kimliği; Shopify Connector eklentisi | 30100 |
+| `Shpfy Order No.` | Code | 50 | Shopify sipariş numarası; Shopify Connector eklentisi | 30101 |
+| `Shpfy Refund Id` | BigInteger |  | Shopify geri ödeme kimliği; Shopify Connector eklentisi | 30103 |
+| `Recurring Billing` | Boolean |  | Abonelik faturalamasından oluştu; Subscription Billing eklentisi | 8051 |
+| `Sub. Contract Detail Overview` | Enum |  | Faturaya eklenen sözleşme dökümü (0 Yok, 1 Fiyatsız, 2 Tam); Subscription Billing eklentisi | 8052 |
+| `Auto Contract Billing` | Boolean |  | Sözleşmeleri otomatik faturalama yetkisi; Subscription Billing eklentisi | 8053 |
+| `Sustainability Lines Exist` | Boolean |  | Sürdürülebilirlik satırı var; FlowField, SQL'de yok, kaynağı Sales Line; Sustainability eklentisi | 6210 |
+| `Total CO2e` | Decimal |  | Toplam CO2 eşdeğeri; FlowField, SQL'de yok, kaynağı Sales Line; Sustainability eklentisi | 6211 |
+| `Posted Total CO2e` | Decimal |  | Kaydedilmiş toplam CO2 eşdeğeri; FlowField, SQL'de yok, kaynağı Sales Line; Sustainability eklentisi | 6212 |
+| `Total EPR Fee` | Decimal |  | Toplam üretici sorumluluğu ücreti; FlowField, SQL'de yok, kaynağı Sales Line; Sustainability eklentisi | 6213 |
+| `Posted Total EPR Fee` | Decimal |  | Kaydedilmiş toplam üretici sorumluluğu ücreti; FlowField, SQL'de yok, kaynağı Sales Line; Sustainability eklentisi | 6214 |
+| `Applicable For Serv. Decl.` | Boolean |  | Hizmet beyanına girer; Service Declaration eklentisi | 5010 |
+| `Avalara Doc. ID` | Text | 50 | Avalara belge kimliği; E-Document Connector - Avalara eklentisi | 6370 |
 
 **İlişkiler**
 
@@ -297,6 +312,7 @@ Açık satış belgesi başlıkları: teklif, sipariş, fatura, iade, alacak dek
 | `Return Receipt No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
 | `Last Return Receipt No.` | [`Return Receipt Header`](#return-receipt-header) | No. ile eşleşir |
 | `Assigned User ID` | [`User Setup`](21-sistem.md#user-setup) | User ID ile eşleşir |
+| `Avalara Doc. ID` | [`E-Document`](22-e-belge.md#e-document) | Avalara Document Id ile eşleşir |
 
 ## Sales Line
 
@@ -305,6 +321,8 @@ Açık satış belgesi satırları
 > Tablo numarası 37. SQL adı: Business Central'da `[ŞİRKET ADI$Sales Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Sales Line]`.
 
 > Açık miktar `Outstanding Quantity` alanındadır. `Quantity` sipariş edilen toplam miktardır.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Shopify Connector `$ec255f57-31d0-4ca2-b751-f2fa7c745abb`; Subscription Billing `$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c`; Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`; Expense Agent `$66efe10c-8033-403b-a86d-77c0887178ba`; Service Declaration `$e2ae191d-8829-44c3-a373-3749a2742d4d`; Automatic Account Codes `$639580c8-7356-11ed-a1eb-0242ac120002`.
 
 **Birincil anahtar:** `Document Type`, `Document No.`, `Line No.`
 
@@ -316,7 +334,7 @@ Açık satış belgesi satırları
 | `Sell-to Customer No.` | Code | 20 | Siparişi veren müşteri numarası | 2 |
 | `Document No.` | Code | 20 | Belge numarası | 3 |
 | `Line No.` | Integer |  | Satır numarası | 4 |
-| `Type` | Enum |  | Tür (0 boş, 1 Ana hesap, 2 Stok, 3 Kaynak, 4 Duran varlık, 5 Ek maliyet, 10 Dağıtım hesabı) | 5 |
+| `Type` | Enum |  | Tür (0 boş, 1 Ana hesap, 2 Stok, 3 Kaynak, 4 Duran varlık, 5 Ek maliyet, 10 Dağıtım hesabı, 8000 Abonelik) | 5 |
 | `No.` | Code | 20 | Stok, hesap veya kaynak numarası (Type alanına göre) | 6 |
 | `Location Code` | Code | 10 | Lokasyon (depo) kodu | 7 |
 | `Posting Group` | Code | 20 | Muhasebe grubu | 8 |
@@ -505,6 +523,31 @@ Açık satış belgesi satırları
 | `Attached Doc Count` | Integer |  | Ekli belge sayısı; FlowField, SQL'de yok, kaynağı Document Attachment | 7010 |
 | `Attached Lines Count` | Integer |  | Bağlı satır sayısı; FlowField, SQL'de yok, kaynağı Sales Line | 7011 |
 | `Sell-to Customer Name` | Text | 100 | Sipariş müşterisi: müşteri adı; FlowField, SQL'de yok, kaynağı Customer | 7012 |
+| `Shpfy Order Line Id` | BigInteger |  | Shopify sipariş satırı kimliği; Shopify Connector eklentisi | 30100 |
+| `Shpfy Order No.` | Code | 50 | Shopify sipariş numarası; Shopify Connector eklentisi | 30101 |
+| `Shpfy Refund Id` | BigInteger |  | Shopify geri ödeme kimliği; Shopify Connector eklentisi | 30103 |
+| `Shpfy Refund Line Id` | BigInteger |  | Shopify geri ödeme satırı kimliği; Shopify Connector eklentisi | 30104 |
+| `Shpfy Refund Shipping Line Id` | BigInteger |  | Shopify kargo geri ödeme satırı kimliği; Shopify Connector eklentisi | 30105 |
+| `Recurring Billing from` | Date |  | Faturalanan dönemin başı; Subscription Billing eklentisi | 8053 |
+| `Recurring Billing to` | Date |  | Faturalanan dönemin sonu; Subscription Billing eklentisi | 8054 |
+| `Subscription Option` | Enum |  | Stokun abonelikte kullanımı; FlowField, SQL'de yok, kaynağı Item; Subscription Billing eklentisi | 8057 |
+| `Discount` | Boolean |  | İskonto satırı; Subscription Billing eklentisi | 8058 |
+| `Exclude from Doc. Total` | Boolean |  | Belge toplamına katma; Subscription Billing eklentisi | 8059 |
+| `Sust. Account No.` | Code | 20 | Sürdürülebilirlik hesabı numarası; Sustainability eklentisi | 6210 |
+| `Sust. Account Name` | Text | 100 | Sürdürülebilirlik hesabı adı; Sustainability eklentisi | 6211 |
+| `Sust. Account Category` | Code | 20 | Sürdürülebilirlik hesabı kategorisi; Sustainability eklentisi | 6212 |
+| `Sust. Account Subcategory` | Code | 20 | Sürdürülebilirlik hesabı alt kategorisi; Sustainability eklentisi | 6213 |
+| `CO2e per Unit` | Decimal |  | Birim başına CO2 eşdeğeri; Sustainability eklentisi | 6214 |
+| `Total CO2e` | Decimal |  | Toplam CO2 eşdeğeri; Sustainability eklentisi | 6215 |
+| `Posted Total CO2e` | Decimal |  | Kaydedilmiş toplam CO2 eşdeğeri; Sustainability eklentisi | 6216 |
+| `EPR Fee Per Unit` | Decimal |  | Birim başına üretici sorumluluğu ücreti; Sustainability eklentisi | 6217 |
+| `Total EPR Fee` | Decimal |  | Toplam üretici sorumluluğu ücreti; Sustainability eklentisi | 6218 |
+| `Posted Total EPR Fee` | Decimal |  | Kaydedilmiş toplam üretici sorumluluğu ücreti; Sustainability eklentisi | 6219 |
+| `Posted Exp. Report No.` | Code | 20 | Kaydedilmiş masraf raporu numarası; Expense Agent eklentisi | 6900 |
+| `Posted Exp. Report Line No.` | Integer |  | Kaydedilmiş masraf raporu satır numarası; Expense Agent eklentisi | 6901 |
+| `Service Transaction Type Code` | Code | 20 | Hizmet işlem türü kodu; Service Declaration eklentisi | 5010 |
+| `Applicable For Serv. Decl.` | Boolean |  | Hizmet beyanına girer; Service Declaration eklentisi | 5011 |
+| `Automatic Account Group` | Code | 10 | Otomatik hesap dağıtımı grubu; Automatic Account Codes eklentisi | 4850 |
 
 **İlişkiler**
 
@@ -578,12 +621,20 @@ Açık satış belgesi satırları
 | `BOM Item No.` | [`Item`](08-stok.md#item) | No. ile eşleşir |
 | `Return Reason Code` | [`Return Reason`](20-genel.md#return-reason) | Code ile eşleşir |
 | `Customer Disc. Group` | [`Customer Discount Group`](07-fiyat.md#customer-discount-group) | Code ile eşleşir |
+| `Sust. Account No.` | [`Sustainability Account`](27-surdurulebilirlik.md#sustainability-account) | No. ile eşleşir |
+| `Sust. Account Category` | [`Sustain. Account Category`](27-surdurulebilirlik.md#sustain-account-category) | Code ile eşleşir |
+| `Sust. Account Subcategory` | [`Sustain. Account Subcategory`](27-surdurulebilirlik.md#sustain-account-subcategory) | Code ile eşleşir; Category Code = Sust. Account Category |
+| `Posted Exp. Report No.` | [`Posted Expense Report Header`](28-masraf.md#posted-expense-report-header) | No. ile eşleşir |
+| `Service Transaction Type Code` | [`Service Transaction Type`](29-diger-eklentiler.md#service-transaction-type) | Code ile eşleşir |
+| `Automatic Account Group` | [`Automatic Account Header`](29-diger-eklentiler.md#automatic-account-header) | No. ile eşleşir |
 
 ## Sales Shipment Header
 
 Kaydedilmiş satış sevkiyatı (irsaliye) başlıkları
 
 > Tablo numarası 110. SQL adı: Business Central'da `[ŞİRKET ADI$Sales Shipment Header$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Sales Shipment Header]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Shopify Connector `$ec255f57-31d0-4ca2-b751-f2fa7c745abb`.
 
 **Birincil anahtar:** `No.`
 
@@ -698,6 +749,9 @@ Kaydedilmiş satış sevkiyatı (irsaliye) başlıkları
 | `Allow Line Disc.` | Boolean |  | Satır iskontosuna izin ver | 7001 |
 | `Customer Id` | Guid |  | Müşteri kaydının SystemId değeri | 9001 |
 | `Bill-to Customer Id` | Guid |  | Fatura müşterisi: müşteri kaydının SystemId değeri | 9002 |
+| `Shpfy Order Id` | BigInteger |  | Shopify sipariş kimliği; Shopify Connector eklentisi | 30100 |
+| `Shpfy Order No.` | Code | 50 | Shopify sipariş numarası; Shopify Connector eklentisi | 30102 |
+| `Shpfy Fulfillment Id` | BigInteger |  | Shopify gönderim kimliği; Shopify Connector eklentisi | 30103 |
 
 **İlişkiler**
 
@@ -740,6 +794,7 @@ Kaydedilmiş satış sevkiyatı (irsaliye) başlıkları
 | `Shipping Agent Code` | [`Shipping Agent`](20-genel.md#shipping-agent) | Code ile eşleşir |
 | `No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
 | `Order No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Source Code` | [`Source Code`](20-genel.md#source-code) | Code ile eşleşir |
 | `Tax Area Code` | [`Tax Area`](17-kdv-vergi.md#tax-area) | Code ile eşleşir |
 | `VAT Bus. Posting Group` | [`VAT Business Posting Group`](17-kdv-vergi.md#vat-business-posting-group) | Code ile eşleşir |
@@ -760,6 +815,8 @@ Kaydedilmiş satış sevkiyatı (irsaliye) satırları
 
 > Tablo numarası 111. SQL adı: Business Central'da `[ŞİRKET ADI$Sales Shipment Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Sales Shipment Line]`.
 
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Shopify Connector `$ec255f57-31d0-4ca2-b751-f2fa7c745abb`; Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`; Expense Agent `$66efe10c-8033-403b-a86d-77c0887178ba`; Automatic Account Codes `$639580c8-7356-11ed-a1eb-0242ac120002`.
+
 **Birincil anahtar:** `Document No.`, `Line No.`
 
 **Alanlar**
@@ -769,7 +826,7 @@ Kaydedilmiş satış sevkiyatı (irsaliye) satırları
 | `Sell-to Customer No.` | Code | 20 | Siparişi veren müşteri numarası | 2 |
 | `Document No.` | Code | 20 | Belge numarası | 3 |
 | `Line No.` | Integer |  | Satır numarası | 4 |
-| `Type` | Enum |  | Tür (0 boş, 1 Ana hesap, 2 Stok, 3 Kaynak, 4 Duran varlık, 5 Ek maliyet, 10 Dağıtım hesabı) | 5 |
+| `Type` | Enum |  | Tür (0 boş, 1 Ana hesap, 2 Stok, 3 Kaynak, 4 Duran varlık, 5 Ek maliyet, 10 Dağıtım hesabı, 8000 Abonelik) | 5 |
 | `No.` | Code | 20 | Stok, hesap veya kaynak numarası (Type alanına göre) | 6 |
 | `Location Code` | Code | 10 | Lokasyon (depo) kodu | 7 |
 | `Posting Group` | Code | 20 | Muhasebe grubu | 8 |
@@ -864,6 +921,19 @@ Kaydedilmiş satış sevkiyatı (irsaliye) satırları
 | `Allow Line Disc.` | Boolean |  | Satır iskontosuna izin ver | 7001 |
 | `Customer Disc. Group` | Code | 20 | Müşteri iskonto grubu | 7002 |
 | `Document Id` | Guid |  | Belgenin SystemId değeri | 8000 |
+| `Shpfy Order Line Id` | BigInteger |  | Shopify sipariş satırı kimliği; Shopify Connector eklentisi | 30100 |
+| `Shpfy Order No.` | Code | 50 | Shopify sipariş numarası; Shopify Connector eklentisi | 30101 |
+| `Sust. Account No.` | Code | 20 | Sürdürülebilirlik hesabı numarası; Sustainability eklentisi | 6210 |
+| `Sust. Account Name` | Text | 100 | Sürdürülebilirlik hesabı adı; Sustainability eklentisi | 6211 |
+| `Sust. Account Category` | Code | 20 | Sürdürülebilirlik hesabı kategorisi; Sustainability eklentisi | 6212 |
+| `Sust. Account Subcategory` | Code | 20 | Sürdürülebilirlik hesabı alt kategorisi; Sustainability eklentisi | 6213 |
+| `CO2e per Unit` | Decimal |  | Birim başına CO2 eşdeğeri; Sustainability eklentisi | 6214 |
+| `Total CO2e` | Decimal |  | Toplam CO2 eşdeğeri; Sustainability eklentisi | 6215 |
+| `EPR Fee per Unit` | Decimal |  | Birim başına üretici sorumluluğu ücreti; Sustainability eklentisi | 6217 |
+| `Total EPR Fee` | Decimal |  | Toplam üretici sorumluluğu ücreti; Sustainability eklentisi | 6218 |
+| `Posted Exp. Report No.` | Code | 20 | Kaydedilmiş masraf raporu numarası; Expense Agent eklentisi | 6900 |
+| `Posted Exp. Report Line No.` | Integer |  | Kaydedilmiş masraf raporu satır numarası; Expense Agent eklentisi | 6901 |
+| `Automatic Account Group` | Code | 10 | Otomatik hesap dağıtımı grubu; Automatic Account Codes eklentisi | 4850 |
 
 **İlişkiler**
 
@@ -913,6 +983,11 @@ Kaydedilmiş satış sevkiyatı (irsaliye) satırları
 | `Item Reference Unit of Measure` | [`Item Unit of Measure`](08-stok.md#item-unit-of-measure) | Code ile eşleşir; Item No. = No.; Type = Item iken |
 | `Return Reason Code` | [`Return Reason`](20-genel.md#return-reason) | Code ile eşleşir |
 | `Customer Disc. Group` | [`Customer Discount Group`](07-fiyat.md#customer-discount-group) | Code ile eşleşir |
+| `Sust. Account No.` | [`Sustainability Account`](27-surdurulebilirlik.md#sustainability-account) | No. ile eşleşir |
+| `Sust. Account Category` | [`Sustain. Account Category`](27-surdurulebilirlik.md#sustain-account-category) | Code ile eşleşir |
+| `Sust. Account Subcategory` | [`Sustain. Account Subcategory`](27-surdurulebilirlik.md#sustain-account-subcategory) | Code ile eşleşir; Category Code = Sust. Account Category |
+| `Posted Exp. Report No.` | [`Expense Report Header`](28-masraf.md#expense-report-header) | No. ile eşleşir |
+| `Automatic Account Group` | [`Automatic Account Header`](29-diger-eklentiler.md#automatic-account-header) | No. ile eşleşir |
 
 ## Sales Invoice Header
 
@@ -922,7 +997,7 @@ Kaydedilmiş satış faturası başlıkları
 
 > Belge tutarları (`Amount`, `Amount Including VAT`) FlowField'dır, `Sales Invoice Line` toplanarak bulunur.
 
-> Base Application uygulamasının eklediği alanlar: `QR Code Image`, `QR Code Base64`. SQL'de sütun adının sonuna `$437dbf0e-84ff-417a-965d-ed2bb9650972` eklenir.
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: E-Document Core `$e1d97edc-c239-46b4-8d84-6368bdf67c8b`; Shopify Connector `$ec255f57-31d0-4ca2-b751-f2fa7c745abb`; Subscription Billing `$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c`; Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`; Service Declaration `$e2ae191d-8829-44c3-a373-3749a2742d4d`.
 
 **Birincil anahtar:** `No.`
 
@@ -1066,8 +1141,16 @@ Kaydedilmiş satış faturası başlıkları
 | `Get Shipment Used` | Boolean |  | Sevkiyat satırı getirme kullanıldı | 7200 |
 | `Draft Invoice SystemId` | Guid |  | Taslak faturanın SystemId değeri | 8001 |
 | `Dispute Status Id` | Guid |  | Uyuşmazlık durumu kaydı | 8010 |
-| `QR Code Image` | MediaSet |  | Karekod resmi | 6165 |
-| `QR Code Base64` | Blob |  | Karekod (Base64 metin) | 6166 |
+| `QR Code Image` | MediaSet |  | Karekod resmi; E-Document Core eklentisi | 6165 |
+| `QR Code Base64` | Blob |  | Karekod (Base64 metin); E-Document Core eklentisi | 6166 |
+| `Shpfy Order Id` | BigInteger |  | Shopify sipariş kimliği; Shopify Connector eklentisi | 30100 |
+| `Shpfy Order No.` | Code | 50 | Shopify sipariş numarası; Shopify Connector eklentisi | 30101 |
+| `Recurring Billing` | Boolean |  | Abonelik faturalamasından oluştu; Subscription Billing eklentisi | 8051 |
+| `Sub. Contract Detail Overview` | Enum |  | Faturaya eklenen sözleşme dökümü (0 Yok, 1 Fiyatsız, 2 Tam); Subscription Billing eklentisi | 8052 |
+| `Auto Contract Billing` | Boolean |  | Sözleşmeleri otomatik faturalama yetkisi; Subscription Billing eklentisi | 8053 |
+| `Sustainability Lines Exist` | Boolean |  | Sürdürülebilirlik satırı var; FlowField, SQL'de yok, kaynağı Sales Invoice Line; Sustainability eklentisi | 6210 |
+| `Total CO2e` | Decimal |  | Toplam CO2 eşdeğeri; FlowField, SQL'de yok, kaynağı Sustainability Value Entry; Sustainability eklentisi | 6211 |
+| `Applicable For Serv. Decl.` | Boolean |  | Hizmet beyanına girer; Service Declaration eklentisi | 5010 |
 
 **İlişkiler**
 
@@ -1111,6 +1194,7 @@ Kaydedilmiş satış faturası başlıkları
 | `Pre-Assigned No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
 | `No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
 | `Order No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Source Code` | [`Source Code`](20-genel.md#source-code) | Code ile eşleşir |
 | `Tax Area Code` | [`Tax Area`](17-kdv-vergi.md#tax-area) | Code ile eşleşir |
 | `VAT Bus. Posting Group` | [`VAT Business Posting Group`](17-kdv-vergi.md#vat-business-posting-group) | Code ile eşleşir |
@@ -1132,6 +1216,8 @@ Kaydedilmiş satış faturası satırları
 
 > Tablo numarası 113. SQL adı: Business Central'da `[ŞİRKET ADI$Sales Invoice Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Sales Invoice Line]`.
 
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Shopify Connector `$ec255f57-31d0-4ca2-b751-f2fa7c745abb`; Subscription Billing `$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c`; Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`; Expense Agent `$66efe10c-8033-403b-a86d-77c0887178ba`; Service Declaration `$e2ae191d-8829-44c3-a373-3749a2742d4d`; Automatic Account Codes `$639580c8-7356-11ed-a1eb-0242ac120002`.
+
 **Birincil anahtar:** `Document No.`, `Line No.`
 
 **Alanlar**
@@ -1141,7 +1227,7 @@ Kaydedilmiş satış faturası satırları
 | `Sell-to Customer No.` | Code | 20 | Siparişi veren müşteri numarası | 2 |
 | `Document No.` | Code | 20 | Belge numarası | 3 |
 | `Line No.` | Integer |  | Satır numarası | 4 |
-| `Type` | Enum |  | Tür (0 boş, 1 Ana hesap, 2 Stok, 3 Kaynak, 4 Duran varlık, 5 Ek maliyet, 10 Dağıtım hesabı) | 5 |
+| `Type` | Enum |  | Tür (0 boş, 1 Ana hesap, 2 Stok, 3 Kaynak, 4 Duran varlık, 5 Ek maliyet, 10 Dağıtım hesabı, 8000 Abonelik) | 5 |
 | `No.` | Code | 20 | Stok, hesap veya kaynak numarası (Type alanına göre) | 6 |
 | `Location Code` | Code | 10 | Lokasyon (depo) kodu | 7 |
 | `Posting Group` | Code | 20 | Muhasebe grubu | 8 |
@@ -1238,6 +1324,27 @@ Kaydedilmiş satış faturası satırları
 | `Customer Disc. Group` | Code | 20 | Müşteri iskonto grubu | 7002 |
 | `Price description` | Text | 80 | Fiyat açıklaması | 7004 |
 | `Sell-to Customer Name` | Text | 100 | Sipariş müşterisi: müşteri adı; FlowField, SQL'de yok, kaynağı Customer | 7012 |
+| `Shpfy Order Line Id` | BigInteger |  | Shopify sipariş satırı kimliği; Shopify Connector eklentisi | 30100 |
+| `Shpfy Order No.` | Code | 50 | Shopify sipariş numarası; Shopify Connector eklentisi | 30101 |
+| `Subscription Contract No.` | Code | 20 | Abonelik sözleşmesi numarası; Subscription Billing eklentisi | 8051 |
+| `Subscription Contract Line No.` | Integer |  | Abonelik sözleşmesi satır numarası; Subscription Billing eklentisi | 8052 |
+| `Recurring Billing from` | Date |  | Faturalanan dönemin başı; Subscription Billing eklentisi | 8053 |
+| `Recurring Billing to` | Date |  | Faturalanan dönemin sonu; Subscription Billing eklentisi | 8054 |
+| `Discount` | Boolean |  | İskonto satırı; Subscription Billing eklentisi | 8058 |
+| `Sust. Account No.` | Code | 20 | Sürdürülebilirlik hesabı numarası; Sustainability eklentisi | 6210 |
+| `Sust. Account Name` | Text | 100 | Sürdürülebilirlik hesabı adı; Sustainability eklentisi | 6211 |
+| `Sust. Account Category` | Code | 20 | Sürdürülebilirlik hesabı kategorisi; Sustainability eklentisi | 6212 |
+| `Sust. Account Subcategory` | Code | 20 | Sürdürülebilirlik hesabı alt kategorisi; Sustainability eklentisi | 6213 |
+| `CO2e per Unit` | Decimal |  | Birim başına CO2 eşdeğeri; Sustainability eklentisi | 6214 |
+| `Total CO2e` | Decimal |  | Toplam CO2 eşdeğeri; Sustainability eklentisi | 6215 |
+| `EPR Fee per Unit` | Decimal |  | Birim başına üretici sorumluluğu ücreti; Sustainability eklentisi | 6217 |
+| `Total EPR Fee` | Decimal |  | Toplam üretici sorumluluğu ücreti; Sustainability eklentisi | 6218 |
+| `EPR Reported` | Boolean |  | Üretici sorumluluğu bildirimine girdi; Sustainability eklentisi | 6250 |
+| `Posted Exp. Report No.` | Code | 20 | Kaydedilmiş masraf raporu numarası; Expense Agent eklentisi | 6900 |
+| `Posted Exp. Report Line No.` | Integer |  | Kaydedilmiş masraf raporu satır numarası; Expense Agent eklentisi | 6901 |
+| `Service Transaction Type Code` | Code | 20 | Hizmet işlem türü kodu; Service Declaration eklentisi | 5010 |
+| `Applicable For Serv. Decl.` | Boolean |  | Hizmet beyanına girer; Service Declaration eklentisi | 5011 |
+| `Automatic Account Group` | Code | 10 | Otomatik hesap dağıtımı grubu; Automatic Account Codes eklentisi | 4850 |
 
 **İlişkiler**
 
@@ -1290,6 +1397,14 @@ Kaydedilmiş satış faturası satırları
 | `Item Reference Unit of Measure` | [`Item Unit of Measure`](08-stok.md#item-unit-of-measure) | Code ile eşleşir; Item No. = No.; Type = Item iken |
 | `Return Reason Code` | [`Return Reason`](20-genel.md#return-reason) | Code ile eşleşir |
 | `Customer Disc. Group` | [`Customer Discount Group`](07-fiyat.md#customer-discount-group) | Code ile eşleşir |
+| `Subscription Contract No.` | [`Customer Subscription Contract`](25-abonelik.md#customer-subscription-contract) | No. ile eşleşir |
+| `Subscription Contract Line No.` | [`Cust. Sub. Contract Line`](25-abonelik.md#cust-sub-contract-line) | Line No. ile eşleşir; Subscription Contract No. = Subscription Contract No. |
+| `Sust. Account No.` | [`Sustainability Account`](27-surdurulebilirlik.md#sustainability-account) | No. ile eşleşir |
+| `Sust. Account Category` | [`Sustain. Account Category`](27-surdurulebilirlik.md#sustain-account-category) | Code ile eşleşir |
+| `Sust. Account Subcategory` | [`Sustain. Account Subcategory`](27-surdurulebilirlik.md#sustain-account-subcategory) | Code ile eşleşir; Category Code = Sust. Account Category |
+| `Posted Exp. Report No.` | [`Expense Report Header`](28-masraf.md#expense-report-header) | No. ile eşleşir |
+| `Service Transaction Type Code` | [`Service Transaction Type`](29-diger-eklentiler.md#service-transaction-type) | Code ile eşleşir |
+| `Automatic Account Group` | [`Automatic Account Header`](29-diger-eklentiler.md#automatic-account-header) | No. ile eşleşir |
 
 ## Sales Cr.Memo Header
 
@@ -1297,7 +1412,7 @@ Kaydedilmiş satış alacak dekontu (iade faturası) başlıkları
 
 > Tablo numarası 114. SQL adı: Business Central'da `[ŞİRKET ADI$Sales Cr_Memo Header$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Sales Cr_Memo Header]`.
 
-> Base Application uygulamasının eklediği alanlar: `QR Code Image`, `QR Code Base64`. SQL'de sütun adının sonuna `$437dbf0e-84ff-417a-965d-ed2bb9650972` eklenir.
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: E-Document Core `$e1d97edc-c239-46b4-8d84-6368bdf67c8b`; Shopify Connector `$ec255f57-31d0-4ca2-b751-f2fa7c745abb`; Subscription Billing `$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c`; Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`; Service Declaration `$e2ae191d-8829-44c3-a373-3749a2742d4d`; E-Document Connector - Avalara `$f35c56a6-7c5f-4dbe-89c4-fef5145d00f4`.
 
 **Birincil anahtar:** `No.`
 
@@ -1428,8 +1543,16 @@ Kaydedilmiş satış alacak dekontu (iade faturası) başlıkları
 | `Allow Line Disc.` | Boolean |  | Satır iskontosuna izin ver | 7001 |
 | `Get Return Receipt Used` | Boolean |  | İade girişi satırı getirme kullanıldı | 7200 |
 | `Draft Cr. Memo SystemId` | Guid |  | Taslak alacak dekontunun SystemId değeri | 8001 |
-| `QR Code Image` | MediaSet |  | Karekod resmi | 6167 |
-| `QR Code Base64` | Blob |  | Karekod (Base64 metin) | 6168 |
+| `QR Code Image` | MediaSet |  | Karekod resmi; E-Document Core eklentisi | 6167 |
+| `QR Code Base64` | Blob |  | Karekod (Base64 metin); E-Document Core eklentisi | 6168 |
+| `Shpfy Refund Id` | BigInteger |  | Shopify geri ödeme kimliği; Shopify Connector eklentisi | 30103 |
+| `Recurring Billing` | Boolean |  | Abonelik faturalamasından oluştu; Subscription Billing eklentisi | 8051 |
+| `Sub. Contract Detail Overview` | Enum |  | Faturaya eklenen sözleşme dökümü (0 Yok, 1 Fiyatsız, 2 Tam); Subscription Billing eklentisi | 8052 |
+| `Auto Contract Billing` | Boolean |  | Sözleşmeleri otomatik faturalama yetkisi; Subscription Billing eklentisi | 8053 |
+| `Sustainability Lines Exist` | Boolean |  | Sürdürülebilirlik satırı var; FlowField, SQL'de yok, kaynağı Sales Cr.Memo Line; Sustainability eklentisi | 6210 |
+| `Total CO2e` | Decimal |  | Toplam CO2 eşdeğeri; FlowField, SQL'de yok, kaynağı Sustainability Value Entry; Sustainability eklentisi | 6211 |
+| `Applicable For Serv. Decl.` | Boolean |  | Hizmet beyanına girer; Service Declaration eklentisi | 5010 |
+| `Avalara Doc. ID` | Text | 50 | Avalara belge kimliği; E-Document Connector - Avalara eklentisi | 6370 |
 
 **İlişkiler**
 
@@ -1472,6 +1595,7 @@ Kaydedilmiş satış alacak dekontu (iade faturası) başlıkları
 | `Shipping Agent Code` | [`Shipping Agent`](20-genel.md#shipping-agent) | Code ile eşleşir |
 | `Pre-Assigned No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
 | `No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Source Code` | [`Source Code`](20-genel.md#source-code) | Code ile eşleşir |
 | `Tax Area Code` | [`Tax Area`](17-kdv-vergi.md#tax-area) | Code ile eşleşir |
 | `VAT Bus. Posting Group` | [`VAT Business Posting Group`](17-kdv-vergi.md#vat-business-posting-group) | Code ile eşleşir |
@@ -1487,12 +1611,15 @@ Kaydedilmiş satış alacak dekontu (iade faturası) başlıkları
 | `Responsibility Center` | [`Responsibility Center`](08-stok.md#responsibility-center) | Code ile eşleşir |
 | `Shipping Agent Service Code` | [`Shipping Agent Services`](20-genel.md#shipping-agent-services) | Code ile eşleşir; Shipping Agent Code = Shipping Agent Code |
 | `Return Order No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
+| `Shpfy Refund Id` | [`Shpfy Refund Header`](24-shopify.md#shpfy-refund-header) | Refund Id ile eşleşir |
 
 ## Sales Cr.Memo Line
 
 Kaydedilmiş satış alacak dekontu (iade faturası) satırları
 
 > Tablo numarası 115. SQL adı: Business Central'da `[ŞİRKET ADI$Sales Cr_Memo Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Sales Cr_Memo Line]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Shopify Connector `$ec255f57-31d0-4ca2-b751-f2fa7c745abb`; Subscription Billing `$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c`; Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`; Service Declaration `$e2ae191d-8829-44c3-a373-3749a2742d4d`; Automatic Account Codes `$639580c8-7356-11ed-a1eb-0242ac120002`.
 
 **Birincil anahtar:** `Document No.`, `Line No.`
 
@@ -1503,7 +1630,7 @@ Kaydedilmiş satış alacak dekontu (iade faturası) satırları
 | `Sell-to Customer No.` | Code | 20 | Siparişi veren müşteri numarası | 2 |
 | `Document No.` | Code | 20 | Belge numarası | 3 |
 | `Line No.` | Integer |  | Satır numarası | 4 |
-| `Type` | Enum |  | Tür (0 boş, 1 Ana hesap, 2 Stok, 3 Kaynak, 4 Duran varlık, 5 Ek maliyet, 10 Dağıtım hesabı) | 5 |
+| `Type` | Enum |  | Tür (0 boş, 1 Ana hesap, 2 Stok, 3 Kaynak, 4 Duran varlık, 5 Ek maliyet, 10 Dağıtım hesabı, 8000 Abonelik) | 5 |
 | `No.` | Code | 20 | Stok, hesap veya kaynak numarası (Type alanına göre) | 6 |
 | `Location Code` | Code | 10 | Lokasyon (depo) kodu | 7 |
 | `Posting Group` | Code | 20 | Muhasebe grubu | 8 |
@@ -1596,6 +1723,23 @@ Kaydedilmiş satış alacak dekontu (iade faturası) satırları
 | `Allow Line Disc.` | Boolean |  | Satır iskontosuna izin ver | 7001 |
 | `Customer Disc. Group` | Code | 20 | Müşteri iskonto grubu | 7002 |
 | `Sell-to Customer Name` | Text | 100 | Sipariş müşterisi: müşteri adı; FlowField, SQL'de yok, kaynağı Customer | 7012 |
+| `Shpfy Refund Id` | BigInteger |  | Shopify geri ödeme kimliği; Shopify Connector eklentisi | 30103 |
+| `Shpfy Refund Line Id` | BigInteger |  | Shopify geri ödeme satırı kimliği; Shopify Connector eklentisi | 30104 |
+| `Subscription Contract No.` | Code | 20 | Abonelik sözleşmesi numarası; Subscription Billing eklentisi | 8051 |
+| `Subscription Contract Line No.` | Integer |  | Abonelik sözleşmesi satır numarası; Subscription Billing eklentisi | 8052 |
+| `Recurring Billing from` | Date |  | Faturalanan dönemin başı; Subscription Billing eklentisi | 8053 |
+| `Recurring Billing to` | Date |  | Faturalanan dönemin sonu; Subscription Billing eklentisi | 8054 |
+| `Sust. Account No.` | Code | 20 | Sürdürülebilirlik hesabı numarası; Sustainability eklentisi | 6210 |
+| `Sust. Account Name` | Text | 100 | Sürdürülebilirlik hesabı adı; Sustainability eklentisi | 6211 |
+| `Sust. Account Category` | Code | 20 | Sürdürülebilirlik hesabı kategorisi; Sustainability eklentisi | 6212 |
+| `Sust. Account Subcategory` | Code | 20 | Sürdürülebilirlik hesabı alt kategorisi; Sustainability eklentisi | 6213 |
+| `CO2e per Unit` | Decimal |  | Birim başına CO2 eşdeğeri; Sustainability eklentisi | 6214 |
+| `Total CO2e` | Decimal |  | Toplam CO2 eşdeğeri; Sustainability eklentisi | 6215 |
+| `EPR Fee per Unit` | Decimal |  | Birim başına üretici sorumluluğu ücreti; Sustainability eklentisi | 6217 |
+| `Total EPR Fee` | Decimal |  | Toplam üretici sorumluluğu ücreti; Sustainability eklentisi | 6218 |
+| `Service Transaction Type Code` | Code | 20 | Hizmet işlem türü kodu; Service Declaration eklentisi | 5010 |
+| `Applicable For Serv. Decl.` | Boolean |  | Hizmet beyanına girer; Service Declaration eklentisi | 5011 |
+| `Automatic Account Group` | Code | 10 | Otomatik hesap dağıtımı grubu; Automatic Account Codes eklentisi | 4850 |
 
 **İlişkiler**
 
@@ -1648,12 +1792,22 @@ Kaydedilmiş satış alacak dekontu (iade faturası) satırları
 | `Item Reference Unit of Measure` | [`Item Unit of Measure`](08-stok.md#item-unit-of-measure) | Code ile eşleşir; Item No. = No.; Type = Item iken |
 | `Return Reason Code` | [`Return Reason`](20-genel.md#return-reason) | Code ile eşleşir |
 | `Customer Disc. Group` | [`Customer Discount Group`](07-fiyat.md#customer-discount-group) | Code ile eşleşir |
+| `Shpfy Refund Id` | [`Shpfy Refund Header`](24-shopify.md#shpfy-refund-header) | Refund Id ile eşleşir |
+| `Subscription Contract No.` | [`Customer Subscription Contract`](25-abonelik.md#customer-subscription-contract) | No. ile eşleşir |
+| `Subscription Contract Line No.` | [`Cust. Sub. Contract Line`](25-abonelik.md#cust-sub-contract-line) | Line No. ile eşleşir; Subscription Contract No. = Subscription Contract No. |
+| `Sust. Account No.` | [`Sustainability Account`](27-surdurulebilirlik.md#sustainability-account) | No. ile eşleşir |
+| `Sust. Account Category` | [`Sustain. Account Category`](27-surdurulebilirlik.md#sustain-account-category) | Code ile eşleşir |
+| `Sust. Account Subcategory` | [`Sustain. Account Subcategory`](27-surdurulebilirlik.md#sustain-account-subcategory) | Code ile eşleşir; Category Code = Sust. Account Category |
+| `Service Transaction Type Code` | [`Service Transaction Type`](29-diger-eklentiler.md#service-transaction-type) | Code ile eşleşir |
+| `Automatic Account Group` | [`Automatic Account Header`](29-diger-eklentiler.md#automatic-account-header) | No. ile eşleşir |
 
 ## Return Receipt Header
 
 Kaydedilmiş müşteri iade girişi başlıkları
 
 > Tablo numarası 6660. SQL adı: Business Central'da `[ŞİRKET ADI$Return Receipt Header$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Return Receipt Header]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Shopify Connector `$ec255f57-31d0-4ca2-b751-f2fa7c745abb`.
 
 **Birincil anahtar:** `No.`
 
@@ -1762,6 +1916,7 @@ Kaydedilmiş müşteri iade girişi başlıkları
 | `Return Order No. Series` | Code | 20 | İade siparişi numara serisi | 6602 |
 | `Price Calculation Method` | Enum |  | Fiyat hesaplama yöntemi (0 boş, 1 En düşük fiyat) | 7000 |
 | `Allow Line Disc.` | Boolean |  | Satır iskontosuna izin ver | 7001 |
+| `Shpfy Refund Id` | BigInteger |  | Shopify geri ödeme kimliği; Shopify Connector eklentisi | 30103 |
 
 **İlişkiler**
 
@@ -1803,6 +1958,7 @@ Kaydedilmiş müşteri iade girişi başlıkları
 | `Payment Method Code` | [`Payment Method`](04-banka-odeme.md#payment-method) | Code ile eşleşir |
 | `Shipping Agent Code` | [`Shipping Agent`](20-genel.md#shipping-agent) | Code ile eşleşir |
 | `No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Source Code` | [`Source Code`](20-genel.md#source-code) | Code ile eşleşir |
 | `Tax Area Code` | [`Tax Area`](17-kdv-vergi.md#tax-area) | Code ile eşleşir |
 | `VAT Bus. Posting Group` | [`VAT Business Posting Group`](17-kdv-vergi.md#vat-business-posting-group) | Code ile eşleşir |
@@ -1814,12 +1970,15 @@ Kaydedilmiş müşteri iade girişi başlıkları
 | `Opportunity No.` | [`Opportunity`](16-crm.md#opportunity) | No. ile eşleşir |
 | `Responsibility Center` | [`Responsibility Center`](08-stok.md#responsibility-center) | Code ile eşleşir |
 | `Return Order No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
+| `Shpfy Refund Id` | [`Shpfy Refund Header`](24-shopify.md#shpfy-refund-header) | Refund Id ile eşleşir |
 
 ## Return Receipt Line
 
 Kaydedilmiş müşteri iade girişi satırları
 
 > Tablo numarası 6661. SQL adı: Business Central'da `[ŞİRKET ADI$Return Receipt Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Return Receipt Line]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Shopify Connector `$ec255f57-31d0-4ca2-b751-f2fa7c745abb`; Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`.
 
 **Birincil anahtar:** `Document No.`, `Line No.`
 
@@ -1830,7 +1989,7 @@ Kaydedilmiş müşteri iade girişi satırları
 | `Sell-to Customer No.` | Code | 20 | Siparişi veren müşteri numarası | 2 |
 | `Document No.` | Code | 20 | Belge numarası | 3 |
 | `Line No.` | Integer |  | Satır numarası | 4 |
-| `Type` | Enum |  | Tür (0 boş, 1 Ana hesap, 2 Stok, 3 Kaynak, 4 Duran varlık, 5 Ek maliyet, 10 Dağıtım hesabı) | 5 |
+| `Type` | Enum |  | Tür (0 boş, 1 Ana hesap, 2 Stok, 3 Kaynak, 4 Duran varlık, 5 Ek maliyet, 10 Dağıtım hesabı, 8000 Abonelik) | 5 |
 | `No.` | Code | 20 | Numara | 6 |
 | `Location Code` | Code | 10 | Lokasyon (depo) kodu | 7 |
 | `Posting Group` | Code | 20 | Muhasebe grubu | 8 |
@@ -1911,6 +2070,16 @@ Kaydedilmiş müşteri iade girişi satırları
 | `Allow Line Disc.` | Boolean |  | Satır iskontosuna izin ver | 7001 |
 | `Customer Disc. Group` | Code | 20 | Müşteri iskonto grubu | 7002 |
 | `Sell-to Customer Name` | Text | 100 | Sipariş müşterisi: müşteri adı; FlowField, SQL'de yok, kaynağı Customer | 7012 |
+| `Shpfy Refund Id` | BigInteger |  | Shopify geri ödeme kimliği; Shopify Connector eklentisi | 30103 |
+| `Shpfy Refund Line Id` | BigInteger |  | Shopify geri ödeme satırı kimliği; Shopify Connector eklentisi | 30104 |
+| `Sust. Account No.` | Code | 20 | Sürdürülebilirlik hesabı numarası; Sustainability eklentisi | 6210 |
+| `Sust. Account Name` | Text | 100 | Sürdürülebilirlik hesabı adı; Sustainability eklentisi | 6211 |
+| `Sust. Account Category` | Code | 20 | Sürdürülebilirlik hesabı kategorisi; Sustainability eklentisi | 6212 |
+| `Sust. Account Subcategory` | Code | 20 | Sürdürülebilirlik hesabı alt kategorisi; Sustainability eklentisi | 6213 |
+| `CO2e per Unit` | Decimal |  | Birim başına CO2 eşdeğeri; Sustainability eklentisi | 6214 |
+| `Total CO2e` | Decimal |  | Toplam CO2 eşdeğeri; Sustainability eklentisi | 6215 |
+| `EPR Fee per Unit` | Decimal |  | Birim başına üretici sorumluluğu ücreti; Sustainability eklentisi | 6217 |
+| `Total EPR Fee` | Decimal |  | Toplam üretici sorumluluğu ücreti; Sustainability eklentisi | 6218 |
 
 **İlişkiler**
 
@@ -1960,12 +2129,18 @@ Kaydedilmiş müşteri iade girişi satırları
 | `Item Reference Unit of Measure` | [`Item Unit of Measure`](08-stok.md#item-unit-of-measure) | Code ile eşleşir; Item No. = No.; Type = Item iken |
 | `Return Reason Code` | [`Return Reason`](20-genel.md#return-reason) | Code ile eşleşir |
 | `Customer Disc. Group` | [`Customer Discount Group`](07-fiyat.md#customer-discount-group) | Code ile eşleşir |
+| `Shpfy Refund Id` | [`Shpfy Refund Header`](24-shopify.md#shpfy-refund-header) | Refund Id ile eşleşir |
+| `Sust. Account No.` | [`Sustainability Account`](27-surdurulebilirlik.md#sustainability-account) | No. ile eşleşir |
+| `Sust. Account Category` | [`Sustain. Account Category`](27-surdurulebilirlik.md#sustain-account-category) | Code ile eşleşir |
+| `Sust. Account Subcategory` | [`Sustain. Account Subcategory`](27-surdurulebilirlik.md#sustain-account-subcategory) | Code ile eşleşir; Category Code = Sust. Account Category |
 
 ## Sales Header Archive
 
 Arşivlenen satış belgesi sürümlerinin başlıkları
 
 > Tablo numarası 5107. SQL adı: Business Central'da `[ŞİRKET ADI$Sales Header Archive$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Sales Header Archive]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Shopify Connector `$ec255f57-31d0-4ca2-b751-f2fa7c745abb`.
 
 **Birincil anahtar:** `Document Type`, `No.`, `Doc. No. Occurrence`, `Version No.`
 
@@ -2090,7 +2265,7 @@ Arşivlenen satış belgesi sürümlerinin başlıkları
 | `Prepmt. Cr. Memo No. Series` | Code | 20 | Ön ödeme alacak dekontu numara serisi | 134 |
 | `Prepmt. Posting Description` | Text | 100 | Ön ödeme kayıt açıklaması | 135 |
 | `Prepmt. Pmt. Discount Date` | Date |  | Ön ödeme peşin iskontosu tarihi | 138 |
-| `Prepmt. Payment Terms Code` | Code | 10 | Ön ödeme ödeme koşulu kodu | 139 |
+| `Prepmt. Payment Terms Code` | Code | 10 | Ön ödemenin ödeme koşulu kodu | 139 |
 | `Prepmt. Payment Discount %` | Decimal |  | Ön ödeme peşin iskontosu (%) | 140 |
 | `No. of Archived Versions` | Integer |  | Arşivlenen sürüm sayısı; FlowField, SQL'de yok, kaynağı Sales Header Archive | 145 |
 | `Sales Quote No.` | Code | 20 | Satış teklifi numarası | 151 |
@@ -2141,6 +2316,8 @@ Arşivlenen satış belgesi sürümlerinin başlıkları
 | `Allow Line Disc.` | Boolean |  | Satır iskontosuna izin ver | 7001 |
 | `Get Shipment Used` | Boolean |  | Sevkiyat satırı getirme kullanıldı | 7200 |
 | `Assigned User ID` | Code | 50 | Atanan kullanıcı | 9000 |
+| `Shpfy Order Id` | BigInteger |  | Shopify sipariş kimliği; Shopify Connector eklentisi | 30100 |
+| `Shpfy Order No.` | Code | 50 | Shopify sipariş numarası; Shopify Connector eklentisi | 30101 |
 
 **İlişkiler**
 
@@ -2200,6 +2377,7 @@ Arşivlenen satış belgesi sürümlerinin başlıkları
 | `Incoming Document Entry No.` | [`Incoming Document`](21-sistem.md#incoming-document) | Entry No. ile eşleşir |
 | `Rcvd.-from Count./Region Code` | [`Country/Region`](20-genel.md#countryregion) | Code ile eşleşir |
 | `Dimension Set ID` | [`Dimension Set Entry`](01-finans.md#dimension-set-entry) | Dimension Set ID ile eşleşir |
+| `Archived By` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Campaign No.` | [`Campaign`](16-crm.md#campaign) | No. ile eşleşir |
 | `Sell-to Contact No.` | [`Contact`](16-crm.md#contact) | No. ile eşleşir |
 | `Bill-to Contact No.` | [`Contact`](16-crm.md#contact) | No. ile eşleşir |
@@ -2218,6 +2396,8 @@ Arşivlenen satış belgesi sürümlerinin satırları
 
 > Tablo numarası 5108. SQL adı: Business Central'da `[ŞİRKET ADI$Sales Line Archive$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Sales Line Archive]`.
 
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Shopify Connector `$ec255f57-31d0-4ca2-b751-f2fa7c745abb`; Subscription Billing `$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c`.
+
 **Birincil anahtar:** `Document Type`, `Document No.`, `Doc. No. Occurrence`, `Version No.`, `Line No.`
 
 **Alanlar**
@@ -2228,7 +2408,7 @@ Arşivlenen satış belgesi sürümlerinin satırları
 | `Sell-to Customer No.` | Code | 20 | Siparişi veren müşteri numarası | 2 |
 | `Document No.` | Code | 20 | Belge numarası | 3 |
 | `Line No.` | Integer |  | Satır numarası | 4 |
-| `Type` | Enum |  | Tür (0 boş, 1 Ana hesap, 2 Stok, 3 Kaynak, 4 Duran varlık, 5 Ek maliyet, 10 Dağıtım hesabı) | 5 |
+| `Type` | Enum |  | Tür (0 boş, 1 Ana hesap, 2 Stok, 3 Kaynak, 4 Duran varlık, 5 Ek maliyet, 10 Dağıtım hesabı, 8000 Abonelik) | 5 |
 | `No.` | Code | 20 | Numara | 6 |
 | `Location Code` | Code | 10 | Lokasyon (depo) kodu | 7 |
 | `Posting Group` | Code | 20 | Muhasebe grubu | 8 |
@@ -2395,6 +2575,9 @@ Arşivlenen satış belgesi sürümlerinin satırları
 | `Appl.-to Service Entry` | Integer |  | Kapatılacak servis hareketi numarası | 5903 |
 | `Service Item Line No.` | Integer |  | Servis ürünü satır numarası | 5904 |
 | `Serv. Price Adjmt. Gr. Code` | Code | 10 | Servis fiyat düzeltme grubu kodu | 5907 |
+| `Shpfy Order Line Id` | BigInteger |  | Shopify sipariş satırı kimliği; Shopify Connector eklentisi | 30100 |
+| `Shpfy Order No.` | Code | 50 | Shopify sipariş numarası; Shopify Connector eklentisi | 30101 |
+| `Exclude from Doc. Total` | Boolean |  | Belge toplamına katma; Subscription Billing eklentisi | 8059 |
 
 **İlişkiler**
 
@@ -2565,7 +2748,7 @@ Tekrar kullanılan satış satırları
 |---|---|---|---|---|
 | `Standard Sales Code` | Code | 10 | Standart satış kodu | 1 |
 | `Line No.` | Integer |  | Satır numarası | 2 |
-| `Type` | Enum |  | Tür (0 boş, 1 Ana hesap, 2 Stok, 3 Kaynak, 4 Duran varlık, 5 Ek maliyet, 10 Dağıtım hesabı) | 3 |
+| `Type` | Enum |  | Tür (0 boş, 1 Ana hesap, 2 Stok, 3 Kaynak, 4 Duran varlık, 5 Ek maliyet, 10 Dağıtım hesabı, 8000 Abonelik) | 3 |
 | `No.` | Code | 20 | Numara | 4 |
 | `Description` | Text | 100 | Açıklama | 5 |
 | `Quantity` | Decimal |  | Miktar | 6 |
@@ -2666,7 +2849,7 @@ Satış ve alacak kurulumu (tek satır)
 
 > Tablo numarası 311. SQL adı: Business Central'da `[ŞİRKET ADI$Sales & Receivables Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Sales & Receivables Setup]`.
 
-> Tablodaki 92 alandan öne çıkan 68 alan listelenir.
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Bank Deposits `$7a129d06-5fd6-4fb6-b82b-0bf539c779d0`.
 
 **Birincil anahtar:** `Primary Key`
 
@@ -2718,19 +2901,41 @@ Satış ve alacak kurulumu (tek satır)
 | `Direct Debit Mandate Nos.` | Code | 20 | Otomatik tahsilat talimatı numara serisi | 45 |
 | `Allow Document Deletion Before` | Date |  | Bu tarihten önceki belgelerin silinmesine izin | 46 |
 | `Report Output Type` | Enum |  | Rapor çıktı türü (0 PDF, 3 Yazdır) | 47 |
-| `Document Default Line Type` | Enum |  | Belgede varsayılan satır türü (0 boş, 1 Ana hesap, 2 Stok, 3 Kaynak, 4 Duran varlık, 5 Ek maliyet, 10 Dağıtım hesabı) | 49 |
+| `Document Default Line Type` | Enum |  | Belgede varsayılan satır türü (0 boş, 1 Ana hesap, 2 Stok, 3 Kaynak, 4 Duran varlık, 5 Ek maliyet, 10 Dağıtım hesabı, 8000 Abonelik) | 49 |
 | `Default Item Quantity` | Boolean |  | Miktar varsayılan olarak 1 gelsin | 50 |
+| `Create Item from Description` | Boolean |  | Açıklama yazılınca stok kartı oluştur | 51 |
 | `Archive Quotes` | Option |  | Teklifleri arşivle (0 Hiçbir zaman, 1 Soru, 2 Her zaman) | 52 |
 | `Archive Orders` | Boolean |  | Siparişleri arşivle | 53 |
 | `Archive Blanket Orders` | Boolean |  | Çerçeve siparişleri arşivle | 54 |
 | `Archive Return Orders` | Boolean |  | İade siparişlerini arşivle | 55 |
+| `Default G/L Account Quantity` | Boolean |  | Ana hesap satırında miktar 1 gelsin | 56 |
+| `Create Item from Item No.` | Boolean |  | Stok numarası yazılınca kart oluştur; kaldırılacak | 57 |
 | `Copy Customer Name to Entries` | Boolean |  | Müşteri adını hareketlere kopyala | 58 |
+| `Ignore Updated Addresses` | Boolean |  | Kart adresindeki değişiklikleri belgeye sorma | 61 |
 | `Skip Manual Reservation` | Boolean |  | Elle rezervasyonu atla | 65 |
 | `Disable Search by Name` | Boolean |  | Ada göre aramayı kapat | 160 |
 | `Allow Multiple Posting Groups` | Boolean |  | Birden çok muhasebe grubuna izin ver | 175 |
 | `Check Multiple Posting Groups` | Enum |  | Birden çok muhasebe grubunu denetle | 176 |
 | `Quote Validity Calculation` | DateFormula |  | Teklif geçerlilik süresi | 200 |
+| `S. Invoice Template Name` | Code | 10 | Satış faturası günlük şablonu | 201 |
+| `S. Cr. Memo Template Name` | Code | 10 | Satış alacak dekontu günlük şablonu | 202 |
+| `S. Prep. Inv. Template Name` | Code | 10 | Ön ödeme satış faturası günlük şablonu | 203 |
+| `S. Prep. Cr.Memo Template Name` | Code | 10 | Ön ödeme satış dekontu günlük şablonu | 204 |
+| `IC Sales Invoice Template Name` | Code | 10 | Şirketler arası satış faturası günlük şablonu | 205 |
+| `IC Sales Cr. Memo Templ. Name` | Code | 10 | Şirketler arası satış dekontu günlük şablonu | 206 |
+| `Fin. Charge Jnl. Template Name` | Code | 10 | Gecikme faizi günlük şablonu | 207 |
+| `Reminder Journal Template Name` | Code | 10 | İhtar günlük şablonu | 208 |
+| `Reminder Journal Batch Name` | Code | 10 | İhtar günlük grubu | 209 |
+| `Copy Line Descr. to G/L Entry` | Boolean |  | Satır açıklamasını muhasebe kaydına kopyala | 210 |
+| `Fin. Charge Jnl. Batch Name` | Code | 10 | Gecikme faizi günlük grubu | 211 |
+| `Canceled Issued Reminder Nos.` | Code | 20 | İptal edilen ihtar numara serisi | 393 |
+| `Canc. Iss. Fin. Ch. Mem. Nos.` | Code | 20 | İptal edilen gecikme faizi numara serisi | 395 |
+| `Write-in Product Type` | Option |  | Serbest yazılan ürünün satır türü (0 Stok, 1 Kaynak) | 5329 |
+| `Write-in Product No.` | Code | 20 | Serbest yazılan ürünün numarası | 5330 |
+| `Auto Post Non-Invt. via Whse.` | Enum |  | Stok dışı satırları depo belgesiyle kaydet (0 Yok, 1 Ekli/atanmış, 2 Hepsi) | 5775 |
 | `Posted Return Receipt Nos.` | Code | 20 | Kaydedilmiş iade girişi numara serisi | 5800 |
+| `Copy Cmts Ret.Ord. to Ret.Rcpt` | Boolean |  | Yorumları iade siparişinden iade girişine kopyala | 5801 |
+| `Copy Cmts Ret.Ord. to Cr. Memo` | Boolean |  | Yorumları iade siparişinden dekonta kopyala | 5802 |
 | `Return Order Nos.` | Code | 20 | İade siparişi numara serisi | 6600 |
 | `Return Receipt on Credit Memo` | Boolean |  | Alacak dekontu kaydında iade girişi oluştur | 6601 |
 | `Exact Cost Reversing Mandatory` | Boolean |  | Aynı maliyetle ters kayıt zorunlu | 6602 |
@@ -2738,10 +2943,14 @@ Satış ve alacak kurulumu (tek satır)
 | `Price List Nos.` | Code | 20 | Fiyat listesi numara serisi | 7001 |
 | `Allow Editing Active Price` | Boolean |  | Etkin fiyatların düzenlenmesine izin ver | 7002 |
 | `Default Price List Code` | Code | 20 | Varsayılan fiyat listesi kodu | 7003 |
+| `Use Customized Lookup` | Boolean |  | Özelleştirilmiş arama sayfalarını kullan | 7005 |
 | `Customer Group Dimension Code` | Code | 20 | Müşteri grubu boyutu kodu | 7101 |
 | `Salesperson Dimension Code` | Code | 20 | Satış temsilcisi boyutu kodu | 7102 |
 | `Freight G/L Acc. No.` | Code | 20 | Navlun ana hesap numarası | 7103 |
 | `Link Doc. Date To Posting Date` | Boolean |  | Belge tarihini kayıt tarihine bağla | 7104 |
+| `Posting Date Check on Posting` | Boolean |  | Kayıtta kayıt tarihini doğrulat | 10500 |
+| `Bank Deposit Nos.` | Code | 20 | Banka yatırma numara serisi; Bank Deposits eklentisi | 1690 |
+| `Post Bank Deposits as Lump Sum` | Boolean |  | Banka yatırmayı toplu tutarla kaydet; Bank Deposits eklentisi | 1691 |
 
 **İlişkiler**
 
@@ -2765,6 +2974,20 @@ Satış ve alacak kurulumu (tek satır)
 | `Job Queue Category Code` | [`Job Queue Category`](21-sistem.md#job-queue-category) | Code ile eşleşir |
 | `VAT Bus. Posting Gr. (Price)` | [`VAT Business Posting Group`](17-kdv-vergi.md#vat-business-posting-group) | Code ile eşleşir |
 | `Direct Debit Mandate Nos.` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
+| `S. Invoice Template Name` | [`Gen. Journal Template`](01-finans.md#gen-journal-template) | Name ile eşleşir |
+| `S. Cr. Memo Template Name` | [`Gen. Journal Template`](01-finans.md#gen-journal-template) | Name ile eşleşir |
+| `S. Prep. Inv. Template Name` | [`Gen. Journal Template`](01-finans.md#gen-journal-template) | Name ile eşleşir |
+| `S. Prep. Cr.Memo Template Name` | [`Gen. Journal Template`](01-finans.md#gen-journal-template) | Name ile eşleşir |
+| `IC Sales Invoice Template Name` | [`Gen. Journal Template`](01-finans.md#gen-journal-template) | Name ile eşleşir |
+| `IC Sales Cr. Memo Templ. Name` | [`Gen. Journal Template`](01-finans.md#gen-journal-template) | Name ile eşleşir |
+| `Fin. Charge Jnl. Template Name` | [`Gen. Journal Template`](01-finans.md#gen-journal-template) | Name ile eşleşir |
+| `Reminder Journal Template Name` | [`Gen. Journal Template`](01-finans.md#gen-journal-template) | Name ile eşleşir |
+| `Reminder Journal Batch Name` | [`Gen. Journal Batch`](01-finans.md#gen-journal-batch) | Name ile eşleşir; Journal Template Name = Reminder Journal Template Name; Reminder Journal Template Name ≠ '' iken |
+| `Fin. Charge Jnl. Batch Name` | [`Gen. Journal Batch`](01-finans.md#gen-journal-batch) | Name ile eşleşir; Journal Template Name = Fin. Charge Jnl. Template Name; Fin. Charge Jnl. Template Name ≠ '' iken |
+| `Canceled Issued Reminder Nos.` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
+| `Canc. Iss. Fin. Ch. Mem. Nos.` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
+| `Write-in Product No.` | [`Item`](08-stok.md#item) | No. ile eşleşir; Write-in Product Type = Item iken |
+| `Write-in Product No.` | [`Resource`](12-proje-kaynak.md#resource) | No. ile eşleşir; Write-in Product Type = Resource iken |
 | `Posted Return Receipt Nos.` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
 | `Return Order Nos.` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
 | `Price List Nos.` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
@@ -2772,6 +2995,7 @@ Satış ve alacak kurulumu (tek satır)
 | `Customer Group Dimension Code` | [`Dimension`](01-finans.md#dimension) | Code ile eşleşir |
 | `Salesperson Dimension Code` | [`Dimension`](01-finans.md#dimension) | Code ile eşleşir |
 | `Freight G/L Acc. No.` | [`G/L Account`](01-finans.md#gl-account) | No. ile eşleşir |
+| `Bank Deposit Nos.` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
 
 ## Cancelled Document
 
@@ -2801,3 +3025,41 @@ Satış ve alacak kurulumu (tek satır)
 | `Cancelled By Doc. No.` | [`Purch. Inv. Header`](06-satinalma.md#purch-inv-header) | No. ile eşleşir; Source ID = 124 iken |
 | `Cancelled By Doc. No.` | [`Sales Cr.Memo Header`](#sales-crmemo-header) | No. ile eşleşir; Source ID = 112 iken |
 | `Cancelled By Doc. No.` | [`Purch. Cr. Memo Hdr.`](06-satinalma.md#purch-cr-memo-hdr) | No. ile eşleşir; Source ID = 122 iken |
+
+## Sales Comment Line Archive
+
+Arşivlenen satış belgelerinin yorumları
+
+> Tablo numarası 5126. SQL adı: Business Central'da `[ŞİRKET ADI$Sales Comment Line Archive$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Sales Comment Line Archive]`.
+
+**Birincil anahtar:** `Document Type`, `No.`, `Doc. No. Occurrence`, `Version No.`, `Document Line No.`, `Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Document Type` | Enum |  | Belge türü (0 Teklif, 1 Sipariş, 2 Fatura, 3 Alacak dekontu, 4 Çerçeve sipariş, 5 İade siparişi, 6 Sevkiyat, 7 Kaydedilmiş fatura, 8 Kaydedilmiş alacak dekontu, 9 Kaydedilmiş iade girişi) | 1 |
+| `No.` | Code | 20 | Numara | 2 |
+| `Line No.` | Integer |  | Satır numarası | 3 |
+| `Date` | Date |  | Tarih | 4 |
+| `Code` | Code | 10 | Kod | 5 |
+| `Comment` | Text | 80 | Yorum | 6 |
+| `Document Line No.` | Integer |  | Belge satır numarası | 7 |
+| `Doc. No. Occurrence` | Integer |  | Belge numarasının kaçıncı kullanımı | 8 |
+| `Version No.` | Integer |  | Sürüm numarası | 9 |
+
+## Returns-Related Document
+
+İade işleminde birlikte oluşturulan belgeler
+
+> Tablo numarası 6670. SQL adı: Business Central'da `[ŞİRKET ADI$Returns-Related Document$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Returns-Related Document]`.
+
+**Birincil anahtar:** `Entry No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Entry No.` | Integer |  | Kayıt numarası | 1 |
+| `Document Type` | Enum |  | Belge türü (0 Satış siparişi, 1 Satış faturası, 2 Satış iade siparişi, 3 Satış alacak dekontu, 4 Satınalma siparişi, 5 Satınalma faturası, 6 Satınalma iade siparişi, 7 Satınalma alacak dekontu) | 2 |
+| `No.` | Code | 20 | Numara | 3 |

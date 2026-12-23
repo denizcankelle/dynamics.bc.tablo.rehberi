@@ -12,9 +12,9 @@
 </head>
 <body>
 <main>
-<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m20">Sistem, Onay ve Entegrasyon</a></nav>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m20">Sistem ve Onay</a></nav>
 <h1><code>Error Message Register</code> tablosu</h1>
-<p>Hata iletisi defteri. Business Central veritabanında, Sistem, Onay ve Entegrasyon modülünde yer alır.</p>
+<p>Hata iletisi defteri. Business Central veritabanında, Sistem ve Onay modülünde yer alır.</p>
 <p class="not">Tablo numarası 701. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Error Message Register$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Error Message Register]</code>.</p>
 <p>Birincil anahtar: <code>ID</code></p>
 <h2>Alanlar</h2>
@@ -26,6 +26,10 @@
 <tr><td><code>Warnings</code></td><td>Uyarı sayısı; FlowField, SQL&#x27;de yok, kaynağı Error Message</td><td>Integer</td></tr>
 <tr><td><code>Information</code></td><td>Bilgi iletisi sayısı; FlowField, SQL&#x27;de yok, kaynağı Error Message</td><td>Integer</td></tr>
 <tr><td><code>Message</code></td><td>İleti</td><td>Text (2048)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>User ID</code></td><td><a href="User.html"><code>User</code></a></td><td>User Name ile eşleşir</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
 <p><a href="Job_Queue_Entry.html"><code>Job Queue Entry</code></a>, <a href="Job_Queue_Log_Entry.html"><code>Job Queue Log Entry</code></a>, <a href="Error_Message.html"><code>Error Message</code></a></p>

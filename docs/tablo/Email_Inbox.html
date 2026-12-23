@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Email Inbox tablosu: Alınan e-postalar | Business Central</title>
+<meta name="description" content="Business Central Email Inbox tablosu: Alınan e-postalar. 14 alanın Türkçe açıklaması ve tipi: Id, Message Id, Account Id, Connector, User Security Id, Description.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Email_Inbox.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Email Inbox", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Email_Inbox.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m20">Sistem ve Onay</a></nav>
+<h1><code>Email Inbox</code> tablosu</h1>
+<p>Alınan e-postalar. Business Central veritabanında, Sistem ve Onay modülünde yer alır.</p>
+<p class="not">Tablo numarası 8886. SQL adı: <code>[ŞİRKET ADI$Email Inbox$63ca2fa4-4f03-4f2b-a480-172fef340d3f]</code> (System Application uygulaması).</p>
+<p>Birincil anahtar: <code>Id</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Id</code></td><td>Kayıt numarası</td><td>BigInteger</td></tr>
+<tr><td><code>Message Id</code></td><td>İletinin kimliği</td><td>Guid</td></tr>
+<tr><td><code>Account Id</code></td><td>E-posta hesabının kimliği</td><td>Guid</td></tr>
+<tr><td><code>Connector</code></td><td>Bağlayıcı</td><td>Enum</td></tr>
+<tr><td><code>User Security Id</code></td><td>Kullanıcının güvenlik numarası (GUID)</td><td>Guid</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (2048)</td></tr>
+<tr><td><code>Conversation Id</code></td><td>Yazışma kimliği</td><td>Text (2048)</td></tr>
+<tr><td><code>External Message Id</code></td><td>Dış ileti kimliği</td><td>Text (2048)</td></tr>
+<tr><td><code>Sender Name</code></td><td>Gönderenin adı</td><td>Text (250)</td></tr>
+<tr><td><code>Sender Address</code></td><td>Gönderenin adresi</td><td>Text (250)</td></tr>
+<tr><td><code>Received DateTime</code></td><td>Alınma zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Sent DateTime</code></td><td>Gönderilme zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Is Read</code></td><td>Okundu</td><td>Boolean</td></tr>
+<tr><td><code>Is Draft</code></td><td>Taslak</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Message Id</code></td><td><a href="Email_Message.html"><code>Email Message</code></a></td><td>Id ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/21-sistem.md#email-inbox">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

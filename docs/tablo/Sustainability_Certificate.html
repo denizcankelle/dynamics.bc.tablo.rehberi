@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sustainability Certificate tablosu: Stok ve satıcıların sürdürülebilirlik sertifikaları | Business Central</title>
+<meta name="description" content="Business Central Sustainability Certificate tablosu: Stok ve satıcıların sürdürülebilirlik sertifikaları. 8 alanın Türkçe açıklaması ve tipi: No., Name, Type, Area, Standard, Issuer.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Sustainability_Certificate.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Sustainability Certificate", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Sustainability_Certificate.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m26">Sürdürülebilirlik</a></nav>
+<h1><code>Sustainability Certificate</code> tablosu</h1>
+<p>Stok ve satıcıların sürdürülebilirlik sertifikaları. Business Central veritabanında, Sürdürülebilirlik modülünde yer alır.</p>
+<p class="not">Tablo numarası 6222. SQL adı: <code>[ŞİRKET ADI$Sustainability Certificate$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af]</code> (Sustainability uygulaması).</p>
+<p>Birincil anahtar: <code>Type, No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Numara</td><td>Code (50)</td></tr>
+<tr><td><code>Name</code></td><td>Ad</td><td>Text (100)</td></tr>
+<tr><td><code>Type</code></td><td>Tür (0 Satıcı, 1 Stok)</td><td>Enum</td></tr>
+<tr><td><code>Area</code></td><td>Sertifika alanı</td><td>Code (20)</td></tr>
+<tr><td><code>Standard</code></td><td>Sertifika standardı</td><td>Code (20)</td></tr>
+<tr><td><code>Issuer</code></td><td>Veren kuruluş</td><td>Text (50)</td></tr>
+<tr><td><code>Has Value</code></td><td>Parasal değeri var</td><td>Boolean</td></tr>
+<tr><td><code>Value</code></td><td>Sertifika değeri</td><td>Decimal</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Area</code></td><td><a href="Sust_Certificate_Area.html"><code>Sust. Certificate Area</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Standard</code></td><td><a href="Sust_Certificate_Standard.html"><code>Sust. Certificate Standard</code></a></td><td>No. ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Vendor.html"><code>Vendor</code></a>, <a href="Item.html"><code>Item</code></a>, <a href="Sust_Excise_Jnl_Line.html"><code>Sust. Excise Jnl. Line</code></a>, <a href="Sust_Excise_Taxes_Trans_Log.html"><code>Sust. Excise Taxes Trans. Log</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/27-surdurulebilirlik.md#sustainability-certificate">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

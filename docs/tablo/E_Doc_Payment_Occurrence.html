@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>E-Doc. Payment Occurrence tablosu: E-belgenin ödeme olayları | Business Central</title>
+<meta name="description" content="Business Central E-Doc. Payment Occurrence tablosu: E-belgenin ödeme olayları. 15 alanın Türkçe açıklaması ve tipi: Entry No., E-Document Entry No., Type, Source Occurrence ID, Original Occurrence Entry No., Amount.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/E_Doc_Payment_Occurrence.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "E-Doc. Payment Occurrence", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/E_Doc_Payment_Occurrence.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m21">Elektronik Belge</a></nav>
+<h1><code>E-Doc. Payment Occurrence</code> tablosu</h1>
+<p>E-belgenin ödeme olayları. Business Central veritabanında, Elektronik Belge modülünde yer alır.</p>
+<p class="not">Tablo numarası 6433. SQL adı: <code>[ŞİRKET ADI$E-Doc_ Payment Occurrence$e1d97edc-c239-46b4-8d84-6368bdf67c8b]</code> (E-Document Core uygulaması).</p>
+<p>Birincil anahtar: <code>Entry No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Entry No.</code></td><td>Kayıt numarası</td><td>Integer</td></tr>
+<tr><td><code>E-Document Entry No.</code></td><td>E-belge kayıt numarası</td><td>Integer</td></tr>
+<tr><td><code>Type</code></td><td>Tür (0 Uygulandı, 1 Ters kaydedildi)</td><td>Enum</td></tr>
+<tr><td><code>Source Occurrence ID</code></td><td>Kaynak ödemenin kimliği</td><td>Guid</td></tr>
+<tr><td><code>Original Occurrence Entry No.</code></td><td>İlk ödeme kaydının numarası</td><td>Integer</td></tr>
+<tr><td><code>Amount</code></td><td>Tutar</td><td>Decimal</td></tr>
+<tr><td><code>Currency Code</code></td><td>Para birimi kodu (boş: yerel para birimi)</td><td>Code (10)</td></tr>
+<tr><td><code>Event Date</code></td><td>Olay tarihi</td><td>Date</td></tr>
+<tr><td><code>Detailed Ledger Entry No.</code></td><td>Ayrıntılı hareketin numarası</td><td>Integer</td></tr>
+<tr><td><code>Created At</code></td><td>Oluşturma zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Status</code></td><td>Durum (0 Bekliyor, 1 İşlendi, 2 İşlem gerekiyor, 3 İşleniyor, 4 Yeniden denenecek)</td><td>Enum</td></tr>
+<tr><td><code>Last Attempt At</code></td><td>Son deneme zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Retry Count</code></td><td>Deneme sayısı</td><td>Integer</td></tr>
+<tr><td><code>Last Error</code></td><td>Son hata iletisi</td><td>Text (2048)</td></tr>
+<tr><td><code>Next Attempt At</code></td><td>Sonraki deneme zamanı</td><td>DateTime</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>E-Document Entry No.</code></td><td><a href="E_Document.html"><code>E-Document</code></a></td><td>Entry No ile eşleşir</td></tr>
+<tr><td><code>Original Occurrence Entry No.</code></td><td><a href="E_Doc_Payment_Occurrence.html"><code>E-Doc. Payment Occurrence</code></a></td><td>Entry No. ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/22-e-belge.md#e-doc-payment-occurrence">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

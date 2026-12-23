@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sub. Package Line Template tablosu: Abonelik paketi satır şablonları | Business Central</title>
+<meta name="description" content="Business Central Sub. Package Line Template tablosu: Abonelik paketi satır şablonları. 12 alanın Türkçe açıklaması ve tipi: Code, Description, Invoicing via, Invoicing Item No., Calculation Base Type, Calculation Base %.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Sub_Package_Line_Template.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Sub. Package Line Template", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Sub_Package_Line_Template.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m24">Abonelik ve Sözleşme Faturalama</a></nav>
+<h1><code>Sub. Package Line Template</code> tablosu</h1>
+<p>Abonelik paketi satır şablonları. Business Central veritabanında, Abonelik ve Sözleşme Faturalama modülünde yer alır.</p>
+<p class="not">Tablo numarası 8054. SQL adı: <code>[ŞİRKET ADI$Sub_ Package Line Template$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c]</code> (Subscription Billing uygulaması).</p>
+<p>Birincil anahtar: <code>Code</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Code</code></td><td>Kod</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Invoicing via</code></td><td>Faturalama yolu (0 Satış, 1 Abonelik sözleşmesi)</td><td>Enum</td></tr>
+<tr><td><code>Invoicing Item No.</code></td><td>Faturada kullanılacak stok numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Calculation Base Type</code></td><td>Hesaplama matrahı türü (0 Stok fiyatı, 1 Belge fiyatı, 2 Belge fiyatı ve iskontosu)</td><td>Enum</td></tr>
+<tr><td><code>Calculation Base %</code></td><td>Matrahtan alınan oran (%)</td><td>Decimal</td></tr>
+<tr><td><code>Billing Base Period</code></td><td>Tutarın ait olduğu dönem</td><td>DateFormula</td></tr>
+<tr><td><code>Discount</code></td><td>İskonto satırı</td><td>Boolean</td></tr>
+<tr><td><code>Create Contract Deferrals</code></td><td>Sözleşme ertelemesi oluştur (0 Sözleşmeye göre, 1 Evet, 2 Hayır)</td><td>Enum</td></tr>
+<tr><td><code>Usage Based Billing</code></td><td>Kullanıma göre faturalama</td><td>Boolean</td></tr>
+<tr><td><code>Usage Based Pricing</code></td><td>Kullanıma göre fiyatlandırma yöntemi (0 Yok, 1 Kullanım miktarı, 2 Sabit miktar, 3 Birim maliyete ek)</td><td>Enum</td></tr>
+<tr><td><code>Pricing Unit Cost Surcharge %</code></td><td>Birim maliyete eklenecek oran (%)</td><td>Decimal</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Invoicing Item No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>No. ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Planned_Subscription_Line.html"><code>Planned Subscription Line</code></a>, <a href="Sub_Contr_Analysis_Entry.html"><code>Sub. Contr. Analysis Entry</code></a>, <a href="Imported_Subscription_Line.html"><code>Imported Subscription Line</code></a>, <a href="Sales_Sub_Line_Archive.html"><code>Sales Sub. Line Archive</code></a>, <a href="Sales_Subscription_Line.html"><code>Sales Subscription Line</code></a>, <a href="Subscription_Line.html"><code>Subscription Line</code></a>, <a href="Subscription_Line_Archive.html"><code>Subscription Line Archive</code></a>, <a href="Subscription_Package_Line.html"><code>Subscription Package Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/25-abonelik.md#sub-package-line-template">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

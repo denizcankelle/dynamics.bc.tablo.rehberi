@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Service Cr.Memo Header tablosu: Kaydedilmiş servis alacak dekontu başlıkları | Business Central</title>
-<meta name="description" content="Business Central Service Cr.Memo Header tablosu: Kaydedilmiş servis alacak dekontu başlıkları. 139 alanın Türkçe açıklaması ve tipi: Customer No., No., Bill-to Customer No., Bill-to Name, Bill-to Name 2, Bill-to Address.">
+<meta name="description" content="Business Central Service Cr.Memo Header tablosu: Kaydedilmiş servis alacak dekontu başlıkları. 142 alanın Türkçe açıklaması ve tipi: Customer No., No., Bill-to Customer No., Bill-to Name, Bill-to Name 2, Bill-to Address.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Service_Cr_Memo_Header.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,7 +16,7 @@
 <h1><code>Service Cr.Memo Header</code> tablosu</h1>
 <p>Kaydedilmiş servis alacak dekontu başlıkları. Business Central veritabanında, Servis modülünde yer alır.</p>
 <p class="not">Tablo numarası 5994. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Service Cr_Memo Header$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Service Cr_Memo Header]</code>.</p>
-<p class="not">Base Application uygulamasının eklediği alanlar: <code>QR Code Image</code>, <code>QR Code Base64</code>. SQL&#x27;de sütun adının sonuna <code>$437dbf0e-84ff-417a-965d-ed2bb9650972</code> eklenir.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: E-Document Core <code>$e1d97edc-c239-46b4-8d84-6368bdf67c8b</code>; Sustainability <code>$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af</code>; Service Declaration <code>$e2ae191d-8829-44c3-a373-3749a2742d4d</code>.</p>
 <p>Birincil anahtar: <code>No.</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -157,8 +157,11 @@
 <tr><td><code>Price Calculation Method</code></td><td>Fiyat hesaplama yöntemi (0 boş, 1 En düşük fiyat)</td><td>Enum</td></tr>
 <tr><td><code>Allow Line Disc.</code></td><td>Satır iskontosuna izin ver</td><td>Boolean</td></tr>
 <tr><td><code>Quote No.</code></td><td>Teklif numarası</td><td>Code (20)</td></tr>
-<tr><td><code>QR Code Image</code></td><td>Karekod resmi</td><td>MediaSet</td></tr>
-<tr><td><code>QR Code Base64</code></td><td>Karekod (Base64 metin)</td><td>Blob</td></tr>
+<tr><td><code>QR Code Image</code></td><td>Karekod resmi; E-Document Core eklentisi</td><td>MediaSet</td></tr>
+<tr><td><code>QR Code Base64</code></td><td>Karekod (Base64 metin); E-Document Core eklentisi</td><td>Blob</td></tr>
+<tr><td><code>Sustainability Lines Exist</code></td><td>Sürdürülebilirlik satırı var; FlowField, SQL&#x27;de yok, kaynağı Service Cr.Memo Line; Sustainability eklentisi</td><td>Boolean</td></tr>
+<tr><td><code>Total CO2e</code></td><td>Toplam CO2 eşdeğeri; FlowField, SQL&#x27;de yok, kaynağı Sustainability Value Entry; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Applicable For Serv. Decl.</code></td><td>Hizmet beyanına girer; Service Declaration eklentisi</td><td>Boolean</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -199,6 +202,7 @@
 <tr><td><code>Shipping Agent Code</code></td><td><a href="Shipping_Agent.html"><code>Shipping Agent</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Pre-Assigned No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>User ID</code></td><td><a href="User.html"><code>User</code></a></td><td>User Name ile eşleşir</td></tr>
 <tr><td><code>Source Code</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Tax Area Code</code></td><td><a href="Tax_Area.html"><code>Tax Area</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>VAT Bus. Posting Group</code></td><td><a href="VAT_Business_Posting_Group.html"><code>VAT Business Posting Group</code></a></td><td>Code ile eşleşir</td></tr>

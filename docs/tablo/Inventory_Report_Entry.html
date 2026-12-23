@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Inventory Report Entry tablosu: Stok-muhasebe mutabakat raporunun satırları | Business Central</title>
+<meta name="description" content="Business Central Inventory Report Entry tablosu: Stok-muhasebe mutabakat raporunun satırları. 41 alanın Türkçe açıklaması ve tipi: Entry No., No., Location Filter, Posting Date Filter, Inventory, Inventory (Interim).">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Inventory_Report_Entry.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Inventory Report Entry", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Inventory_Report_Entry.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m7">Stok</a></nav>
+<h1><code>Inventory Report Entry</code> tablosu</h1>
+<p>Stok-muhasebe mutabakat raporunun satırları. Business Central veritabanında, Stok modülünde yer alır.</p>
+<p class="not">Tablo numarası 5846. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Inventory Report Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Inventory Report Entry]</code>.</p>
+<p>Birincil anahtar: <code>Type, Entry No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Entry No.</code></td><td>Kayıt numarası</td><td>Integer</td></tr>
+<tr><td><code>No.</code></td><td>Numara</td><td>Code (20)</td></tr>
+<tr><td><code>Location Filter</code></td><td>Lokasyon süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (10)</td></tr>
+<tr><td><code>Posting Date Filter</code></td><td>Kayıt (muhasebeleştirme) tarihi süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Date</td></tr>
+<tr><td><code>Inventory</code></td><td>Eldeki stok</td><td>Decimal</td></tr>
+<tr><td><code>Inventory (Interim)</code></td><td>Stok ara hesabı tutarı</td><td>Decimal</td></tr>
+<tr><td><code>WIP Inventory</code></td><td>Yarı mamul stoku</td><td>Decimal</td></tr>
+<tr><td><code>Direct Cost Applied Actual</code></td><td>Yüklenen doğrudan maliyet (gerçekleşen)</td><td>Decimal</td></tr>
+<tr><td><code>Overhead Applied Actual</code></td><td>Yüklenen genel gider (gerçekleşen)</td><td>Decimal</td></tr>
+<tr><td><code>Purchase Variance</code></td><td>Alış fiyat farkı</td><td>Decimal</td></tr>
+<tr><td><code>Inventory Adjmt.</code></td><td>Stok düzeltmesi</td><td>Decimal</td></tr>
+<tr><td><code>Invt. Accrual (Interim)</code></td><td>Stok tahakkuku ara hesabı tutarı</td><td>Decimal</td></tr>
+<tr><td><code>COGS</code></td><td>Satılan malın maliyeti</td><td>Decimal</td></tr>
+<tr><td><code>COGS (Interim)</code></td><td>Satılan malın maliyeti ara hesabı tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Material Variance</code></td><td>Malzeme sapması</td><td>Decimal</td></tr>
+<tr><td><code>Capacity Variance</code></td><td>Kapasite sapması</td><td>Decimal</td></tr>
+<tr><td><code>Subcontracted Variance</code></td><td>Fason sapması</td><td>Decimal</td></tr>
+<tr><td><code>Capacity Overhead Variance</code></td><td>Kapasite genel gideri sapması</td><td>Decimal</td></tr>
+<tr><td><code>Mfg. Overhead Variance</code></td><td>Üretim genel gideri sapması</td><td>Decimal</td></tr>
+<tr><td><code>Total</code></td><td>Toplam</td><td>Decimal</td></tr>
+<tr><td><code>G/L Total</code></td><td>Muhasebedeki toplam</td><td>Decimal</td></tr>
+<tr><td><code>Difference</code></td><td>Fark</td><td>Decimal</td></tr>
+<tr><td><code>Type</code></td><td>Tür (0 boş, 1 Ana hesap, 2 Stok)</td><td>Option</td></tr>
+<tr><td><code>Direct Cost Applied WIP</code></td><td>Yarı mamule yüklenen doğrudan maliyet</td><td>Decimal</td></tr>
+<tr><td><code>Overhead Applied WIP</code></td><td>Yarı mamule yüklenen genel gider</td><td>Decimal</td></tr>
+<tr><td><code>Inventory To WIP</code></td><td>Stoktan yarı mamule geçen tutar</td><td>Decimal</td></tr>
+<tr><td><code>WIP To Interim</code></td><td>Yarı mamulden ara hesaba geçen tutar</td><td>Decimal</td></tr>
+<tr><td><code>Direct Cost Applied</code></td><td>Yüklenen doğrudan maliyet</td><td>Decimal</td></tr>
+<tr><td><code>Overhead Applied</code></td><td>Yüklenen genel gider</td><td>Decimal</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Warning</code></td><td>Uyarı</td><td>Text (50)</td></tr>
+<tr><td><code>Cost is Posted to G/L Warning</code></td><td>Uyarı: maliyet muhasebeleşmemiş</td><td>Boolean</td></tr>
+<tr><td><code>Expected Cost Posting Warning</code></td><td>Uyarı: beklenen maliyet kaydı ayarı değişmiş</td><td>Boolean</td></tr>
+<tr><td><code>Compression Warning</code></td><td>Uyarı: kayıtlar sıkıştırılmış</td><td>Boolean</td></tr>
+<tr><td><code>Posting Group Warning</code></td><td>Uyarı: muhasebe grubu değişmiş</td><td>Boolean</td></tr>
+<tr><td><code>Direct Postings Warning</code></td><td>Uyarı: hesaba doğrudan kayıt var</td><td>Boolean</td></tr>
+<tr><td><code>Posting Date Warning</code></td><td>Uyarı: kayıt tarihleri farklı</td><td>Boolean</td></tr>
+<tr><td><code>Closing Period Overlap Warning</code></td><td>Uyarı: kapanan dönemle çakışma</td><td>Boolean</td></tr>
+<tr><td><code>Similar Accounts Warning</code></td><td>Uyarı: aynı hesap birden çok amaçla kullanılıyor</td><td>Boolean</td></tr>
+<tr><td><code>Deleted G/L Accounts Warning</code></td><td>Uyarı: silinmiş ana hesap var</td><td>Boolean</td></tr>
+<tr><td><code>Mat. Non-Inventory Variance</code></td><td>Stok dışı malzeme sapması</td><td>Decimal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/08-stok.md#inventory-report-entry">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

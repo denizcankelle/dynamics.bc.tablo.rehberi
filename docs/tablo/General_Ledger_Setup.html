@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>General Ledger Setup tablosu: Genel muhasebe kurulumu (tek satır) | Business Central</title>
-<meta name="description" content="Business Central General Ledger Setup tablosu: Genel muhasebe kurulumu (tek satır). 83 alanın Türkçe açıklaması ve tipi: Primary Key, Allow Posting From, Allow Posting To, Register Time, Allow Deferral Posting From, Allow Deferral Posting To.">
+<meta name="description" content="Business Central General Ledger Setup tablosu: Genel muhasebe kurulumu (tek satır). 116 alanın Türkçe açıklaması ve tipi: Primary Key, Allow Posting From, Allow Posting To, Register Time, Allow Deferral Posting From, Allow Deferral Posting To.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/General_Ledger_Setup.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,7 +16,7 @@
 <h1><code>General Ledger Setup</code> tablosu</h1>
 <p>Genel muhasebe kurulumu (tek satır). Business Central veritabanında, Finans ve Genel Muhasebe modülünde yer alır.</p>
 <p class="not">Tablo numarası 98. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$General Ledger Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$General Ledger Setup]</code>.</p>
-<p class="not">Tablodaki 114 alandan öne çıkan 83 alan listelenir.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Subscription Billing <code>$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c</code>; Withholding Tax <code>$c31ee575-3fc7-4388-98ee-d75aa2fc5f87</code>.</p>
 <p>Birincil anahtar: <code>Primary Key</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -89,20 +89,53 @@
 <tr><td><code>Fin. Rep. for Income Stmt.</code></td><td>Gelir tablosu için mali rapor</td><td>Code (10)</td></tr>
 <tr><td><code>Fin. Rep. for Cash Flow Stmt</code></td><td>Nakit akışı için mali rapor</td><td>Code (10)</td></tr>
 <tr><td><code>Fin. Rep. for Retained Earn.</code></td><td>Geçmiş yıl kârları için mali rapor</td><td>Code (10)</td></tr>
+<tr><td><code>Tax Invoice Renaming Threshold</code></td><td>Vergi faturası yeniden adlandırma eşiği</td><td>Decimal</td></tr>
+<tr><td><code>Req.Country/Reg. Code in Addr.</code></td><td>Adreste ülke/bölge kodu zorunlu</td><td>Boolean</td></tr>
 <tr><td><code>Print VAT specification in LCY</code></td><td>KDV dökümünü yerel para biriminde yazdır</td><td>Boolean</td></tr>
 <tr><td><code>Prepayment Unrealized VAT</code></td><td>Ön ödemede gerçekleşmemiş KDV</td><td>Boolean</td></tr>
+<tr><td><code>Payroll Trans. Import Format</code></td><td>Bordro işlemi içe aktarma biçimi</td><td>Code (20)</td></tr>
 <tr><td><code>Local Currency Symbol</code></td><td>Yerel para birimi simgesi</td><td>Text (10)</td></tr>
 <tr><td><code>Local Currency Description</code></td><td>Yerel para birimi açıklaması</td><td>Text (60)</td></tr>
 <tr><td><code>Show Amounts</code></td><td>Gösterilecek tutarlar (0 Yalnızca tutar, 1 Yalnızca borç/alacak, 2 Bütün tutarlar)</td><td>Option</td></tr>
+<tr><td><code>Posting Preview Type</code></td><td>Kayıt önizleme türü (0 Standart, 1 Genişletilmiş)</td><td>Enum</td></tr>
+<tr><td><code>SEPA Non-Euro Export</code></td><td>Avro dışı SEPA dosyasına izin ver</td><td>Boolean</td></tr>
+<tr><td><code>SEPA Export w/o Bank Acc. Data</code></td><td>Banka hesabı verisi olmadan SEPA dosyasına izin ver</td><td>Boolean</td></tr>
 <tr><td><code>Journal Templ. Name Mandatory</code></td><td>Günlük şablonu adı zorunlu</td><td>Boolean</td></tr>
 <tr><td><code>Hide Payment Method Code</code></td><td>Ödeme yöntemi kodunu gizle</td><td>Boolean</td></tr>
 <tr><td><code>Enable Data Check</code></td><td>Veri denetimi açık</td><td>Boolean</td></tr>
+<tr><td><code>Document Retention Period</code></td><td>Belge saklama süresi</td><td>Enum</td></tr>
+<tr><td><code>Apply Jnl. Template Name</code></td><td>Kapama kayıtlarının günlük şablonu</td><td>Code (10)</td></tr>
+<tr><td><code>Apply Jnl. Batch Name</code></td><td>Kapama kayıtlarının günlük grubu</td><td>Code (10)</td></tr>
+<tr><td><code>Job WIP Jnl. Template Name</code></td><td>Proje devam eden iş kayıtlarının günlük şablonu</td><td>Code (10)</td></tr>
+<tr><td><code>Job WIP Jnl. Batch Name</code></td><td>Proje devam eden iş kayıtlarının günlük grubu</td><td>Code (10)</td></tr>
+<tr><td><code>Adjust ARC Jnl. Template Name</code></td><td>Ek para birimi düzeltmesinin günlük şablonu</td><td>Code (10)</td></tr>
+<tr><td><code>Adjust ARC Jnl. Batch Name</code></td><td>Ek para birimi düzeltmesinin günlük grubu</td><td>Code (10)</td></tr>
+<tr><td><code>Bank Acc. Recon. Template Name</code></td><td>Banka mutabakatının günlük şablonu</td><td>Code (10)</td></tr>
+<tr><td><code>Bank Acc. Recon. Batch Name</code></td><td>Banka mutabakatının günlük grubu</td><td>Code (10)</td></tr>
 <tr><td><code>Control VAT Period</code></td><td>KDV dönemi denetimi (0 Kapalıda engelle, gönderilende uyar, 1 Kapalı dönemde engelle, 2 Kapalı dönemde uyar, 3 Kapalı)</td><td>Enum</td></tr>
+<tr><td><code>Allow Query From Consolid.</code></td><td>Konsolidasyon için dışarıdan sorguya izin ver</td><td>Boolean</td></tr>
 <tr><td><code>Acc. Receivables Category</code></td><td>Ticari alacaklar kategorisi</td><td>Integer</td></tr>
+<tr><td><code>App. Dimension Posting</code></td><td>Kapama kaydında kullanılacak boyutlar (0 Kaynak kaydın boyutları, 1 Boyut yok, 2 Ana hesabın boyutları)</td><td>Enum</td></tr>
+<tr><td><code>Hide Company Bank Account</code></td><td>Şirketin banka hesabını belgede gizle</td><td>Boolean</td></tr>
+<tr><td><code>Check Source Curr. Consistency</code></td><td>Kaynak para birimi tutarlılığını denetle</td><td>Boolean</td></tr>
 <tr><td><code>Acc. Payables Category</code></td><td>Ticari borçlar kategorisi</td><td>Integer</td></tr>
+<tr><td><code>Fin. Rep. Period Type</code></td><td>Mali raporların varsayılan dönem türü (0 Gün, 1 Hafta, 2 Ay, 3 Çeyrek, 4 Yıl, 5 Muhasebe dönemi)</td><td>Enum</td></tr>
+<tr><td><code>Fin. Rep. Neg. Amount Format</code></td><td>Mali raporlarda eksi tutar gösterimi (0 Eksi işareti, 1 Parantez)</td><td>Enum</td></tr>
+<tr><td><code>Fin. Rep. Company Logo Pos.</code></td><td>Mali raporlarda logo yeri (0 Logo yok, 1 Sol, 2 Orta, 3 Sağ)</td><td>Enum</td></tr>
+<tr><td><code>Fin. Rep. Bal. Sheet Row</code></td><td>Varsayılan bilanço satır tanımı</td><td>Code (10)</td></tr>
+<tr><td><code>Fin. Rep. Income Stmt. Row</code></td><td>Varsayılan gelir tablosu satır tanımı</td><td>Code (10)</td></tr>
+<tr><td><code>Fin. Rep. Cash Flow Stmt. Row</code></td><td>Varsayılan nakit akış satır tanımı</td><td>Code (10)</td></tr>
+<tr><td><code>Fin. Rep. Retained Earn. Row</code></td><td>Varsayılan geçmiş yıl kârları satır tanımı</td><td>Code (10)</td></tr>
+<tr><td><code>Fin. Rep. Bal. Sheet Column</code></td><td>Varsayılan bilanço sütun tanımı</td><td>Code (10)</td></tr>
+<tr><td><code>Fin. Rep. Net Change Column</code></td><td>Varsayılan net değişim sütun tanımı</td><td>Code (10)</td></tr>
+<tr><td><code>DefaultFinancialReportStatus</code></td><td>Mali raporun varsayılan durumu</td><td>Code (10)</td></tr>
 <tr><td><code>Allow Posting From DateFormula</code></td><td>İzin verilen ilk tarih formülü</td><td>DateFormula</td></tr>
 <tr><td><code>Allow Posting To DateFormula</code></td><td>İzin verilen son tarih formülü</td><td>DateFormula</td></tr>
+<tr><td><code>Use Concurrent Posting</code></td><td>Eşzamanlı kayda izin ver</td><td>Boolean</td></tr>
+<tr><td><code>Show Currency</code></td><td>Para birimi gösterimi (0 Hiçbir zaman, 1 Yalnızca yabancı para simgesi, 2 Yalnızca yabancı para kodu, 3 Yerel ve yabancı para simgesi, 4 Yerel ve yabancı para kodu)</td><td>Enum</td></tr>
 <tr><td><code>Currency Symbol Position</code></td><td>Para birimi simgesinin yeri (0 Tutardan önce, 1 Tutardan sonra)</td><td>Enum</td></tr>
+<tr><td><code>Dimension Code Cust. Contr.</code></td><td>Müşteri sözleşmesi boyutunun kodu; Subscription Billing eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Enable Withholding Tax</code></td><td>Stopaj kullanılıyor; Withholding Tax eklentisi</td><td>Boolean</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -124,8 +157,25 @@
 <tr><td><code>Fin. Rep. for Income Stmt.</code></td><td><a href="Financial_Report.html"><code>Financial Report</code></a></td><td>Name ile eşleşir</td></tr>
 <tr><td><code>Fin. Rep. for Cash Flow Stmt</code></td><td><a href="Financial_Report.html"><code>Financial Report</code></a></td><td>Name ile eşleşir</td></tr>
 <tr><td><code>Fin. Rep. for Retained Earn.</code></td><td><a href="Financial_Report.html"><code>Financial Report</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>Payroll Trans. Import Format</code></td><td><a href="Data_Exch_Def.html"><code>Data Exch. Def</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Apply Jnl. Template Name</code></td><td><a href="Gen_Journal_Template.html"><code>Gen. Journal Template</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>Apply Jnl. Batch Name</code></td><td><a href="Gen_Journal_Batch.html"><code>Gen. Journal Batch</code></a></td><td>Name ile eşleşir; Journal Template Name = Apply Jnl. Template Name; Apply Jnl. Template Name ≠ &#x27;&#x27; iken</td></tr>
+<tr><td><code>Job WIP Jnl. Template Name</code></td><td><a href="Gen_Journal_Template.html"><code>Gen. Journal Template</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>Job WIP Jnl. Batch Name</code></td><td><a href="Gen_Journal_Batch.html"><code>Gen. Journal Batch</code></a></td><td>Name ile eşleşir; Journal Template Name = Job WIP Jnl. Template Name; Job WIP Jnl. Template Name ≠ &#x27;&#x27; iken</td></tr>
+<tr><td><code>Adjust ARC Jnl. Template Name</code></td><td><a href="Gen_Journal_Template.html"><code>Gen. Journal Template</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>Adjust ARC Jnl. Batch Name</code></td><td><a href="Gen_Journal_Batch.html"><code>Gen. Journal Batch</code></a></td><td>Name ile eşleşir; Journal Template Name = Adjust ARC Jnl. Template Name; Adjust ARC Jnl. Template Name ≠ &#x27;&#x27; iken</td></tr>
+<tr><td><code>Bank Acc. Recon. Template Name</code></td><td><a href="Gen_Journal_Template.html"><code>Gen. Journal Template</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>Bank Acc. Recon. Batch Name</code></td><td><a href="Gen_Journal_Batch.html"><code>Gen. Journal Batch</code></a></td><td>Name ile eşleşir; Journal Template Name = Bank Acc. Recon. Template Name; Bank Acc. Recon. Template Name ≠ &#x27;&#x27; iken</td></tr>
 <tr><td><code>Acc. Receivables Category</code></td><td><a href="G_L_Account_Category.html"><code>G/L Account Category</code></a></td><td>Entry No. ile eşleşir</td></tr>
 <tr><td><code>Acc. Payables Category</code></td><td><a href="G_L_Account_Category.html"><code>G/L Account Category</code></a></td><td>Entry No. ile eşleşir</td></tr>
+<tr><td><code>Fin. Rep. Bal. Sheet Row</code></td><td><a href="Acc_Schedule_Name.html"><code>Acc. Schedule Name</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>Fin. Rep. Income Stmt. Row</code></td><td><a href="Acc_Schedule_Name.html"><code>Acc. Schedule Name</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>Fin. Rep. Cash Flow Stmt. Row</code></td><td><a href="Acc_Schedule_Name.html"><code>Acc. Schedule Name</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>Fin. Rep. Retained Earn. Row</code></td><td><a href="Acc_Schedule_Name.html"><code>Acc. Schedule Name</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>Fin. Rep. Bal. Sheet Column</code></td><td><a href="Column_Layout_Name.html"><code>Column Layout Name</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>Fin. Rep. Net Change Column</code></td><td><a href="Column_Layout_Name.html"><code>Column Layout Name</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>DefaultFinancialReportStatus</code></td><td><a href="Financial_Report_Status.html"><code>Financial Report Status</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Dimension Code Cust. Contr.</code></td><td><a href="Dimension.html"><code>Dimension</code></a></td><td>Code ile eşleşir</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/01-finans.md#general-ledger-setup">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

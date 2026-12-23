@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Transfer Header tablosu: Açık transfer siparişi başlıkları | Business Central</title>
-<meta name="description" content="Business Central Transfer Header tablosu: Açık transfer siparişi başlıkları. 56 alanın Türkçe açıklaması ve tipi: No., Transfer-from Code, Transfer-from Name, Transfer-from Name 2, Transfer-from Address, Transfer-from Address 2.">
+<meta name="description" content="Business Central Transfer Header tablosu: Açık transfer siparişi başlıkları. 66 alanın Türkçe açıklaması ve tipi: No., Transfer-from Code, Transfer-from Name, Transfer-from Name 2, Transfer-from Address, Transfer-from Address 2.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Transfer_Header.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,6 +16,7 @@
 <h1><code>Transfer Header</code> tablosu</h1>
 <p>Açık transfer siparişi başlıkları. Business Central veritabanında, Stok modülünde yer alır.</p>
 <p class="not">Tablo numarası 5740. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Transfer Header$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Transfer Header]</code>.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Quality Management <code>$bc7b3891-f61b-4883-bbb3-384cdef88bec</code>; Sustainability <code>$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af</code>; Subcontracting <code>$1f32a50d-0057-4b95-b5df-cc04d7e89470</code>.</p>
 <p>Birincil anahtar: <code>No.</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -75,6 +76,16 @@
 <tr><td><code>Date Filter</code></td><td>Tarih süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Date</td></tr>
 <tr><td><code>Has Shipped Lines</code></td><td>Sevk edilmiş satırı var; FlowField, SQL&#x27;de yok, kaynağı Transfer Line</td><td>Boolean</td></tr>
 <tr><td><code>Assigned User ID</code></td><td>Atanan kullanıcı</td><td>Code (50)</td></tr>
+<tr><td><code>Qlty. Inspection No.</code></td><td>Kalite muayenesi numarası; Quality Management eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Qlty. Re-inspection No.</code></td><td>Yeniden muayene numarası; Quality Management eklentisi</td><td>Integer</td></tr>
+<tr><td><code>Sustainability Lines Exist</code></td><td>Sürdürülebilirlik satırı var; FlowField, SQL&#x27;de yok, kaynağı Transfer Line; Sustainability eklentisi</td><td>Boolean</td></tr>
+<tr><td><code>Total CO2e</code></td><td>Toplam CO2 eşdeğeri; FlowField, SQL&#x27;de yok, kaynağı Transfer Line; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Posted Shipped Total CO2e</code></td><td>Kaydedilmiş sevkiyatın toplam CO2 eşdeğeri; FlowField, SQL&#x27;de yok, kaynağı Transfer Line; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Subcontr. Purch. Order No.</code></td><td>Fason satınalma siparişi numarası; Subcontracting eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Subcontr. PO Line No.</code></td><td>Fason satınalma siparişi satır numarası; Subcontracting eklentisi</td><td>Integer</td></tr>
+<tr><td><code>Source ID</code></td><td>Kaynak belge numarası; Subcontracting eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Source Ref. No.</code></td><td>Kaynak satır numarası; Subcontracting eklentisi</td><td>Integer</td></tr>
+<tr><td><code>Subc. Return Order</code></td><td>Fason iade siparişi mi; Subcontracting eklentisi</td><td>Boolean</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -102,6 +113,8 @@
 <tr><td><code>Transaction Specification</code></td><td><a href="Transaction_Specification.html"><code>Transaction Specification</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Dimension Set ID ile eşleşir</td></tr>
 <tr><td><code>Assigned User ID</code></td><td><a href="User_Setup.html"><code>User Setup</code></a></td><td>User ID ile eşleşir</td></tr>
+<tr><td><code>Qlty. Inspection No.</code></td><td><a href="Qlty_Inspection_Header.html"><code>Qlty. Inspection Header</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Qlty. Re-inspection No.</code></td><td><a href="Qlty_Inspection_Header.html"><code>Qlty. Inspection Header</code></a></td><td>Re-inspection No. ile eşleşir; No. = Qlty. Inspection No.</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
 <p><a href="Transfer_Shipment_Header.html"><code>Transfer Shipment Header</code></a>, <a href="Transfer_Shipment_Line.html"><code>Transfer Shipment Line</code></a>, <a href="Transfer_Receipt_Header.html"><code>Transfer Receipt Header</code></a>, <a href="Transfer_Receipt_Line.html"><code>Transfer Receipt Line</code></a>, <a href="Direct_Trans_Header.html"><code>Direct Trans. Header</code></a>, <a href="Direct_Trans_Line.html"><code>Direct Trans. Line</code></a>, <a href="Warehouse_Request.html"><code>Warehouse Request</code></a>, <a href="Requisition_Line.html"><code>Requisition Line</code></a></p>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Bank Account Ledger Entry tablosu: Banka hareketleri | Business Central</title>
-<meta name="description" content="Business Central Bank Account Ledger Entry tablosu: Banka hareketleri. 47 alanın Türkçe açıklaması ve tipi: Entry No., Bank Account No., Posting Date, Document Type, Document No., Description.">
+<meta name="description" content="Business Central Bank Account Ledger Entry tablosu: Banka hareketleri. 49 alanın Türkçe açıklaması ve tipi: Entry No., Bank Account No., Posting Date, Document Type, Document No., Description.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Bank_Account_Ledger_Entry.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,6 +16,7 @@
 <h1><code>Bank Account Ledger Entry</code> tablosu</h1>
 <p>Banka hareketleri. Business Central veritabanında, Banka ve Ödeme modülünde yer alır.</p>
 <p class="not">Tablo numarası 271. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Bank Account Ledger Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Bank Account Ledger Entry]</code>.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Expense Agent <code>$66efe10c-8033-403b-a86d-77c0887178ba</code>.</p>
 <p>Birincil anahtar: <code>Entry No.</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -66,6 +67,8 @@
 <tr><td><code>Shortcut Dimension 6 Code</code></td><td>6. kısayol boyutu değeri kodu; FlowField, SQL&#x27;de yok, kaynağı Dimension Set Entry</td><td>Code (20)</td></tr>
 <tr><td><code>Shortcut Dimension 7 Code</code></td><td>7. kısayol boyutu değeri kodu; FlowField, SQL&#x27;de yok, kaynağı Dimension Set Entry</td><td>Code (20)</td></tr>
 <tr><td><code>Shortcut Dimension 8 Code</code></td><td>8. kısayol boyutu değeri kodu; FlowField, SQL&#x27;de yok, kaynağı Dimension Set Entry</td><td>Code (20)</td></tr>
+<tr><td><code>EA Corp Card Trans Entry No.</code></td><td>Kart işleminin kayıt numarası; Expense Agent eklentisi</td><td>Integer</td></tr>
+<tr><td><code>EA Corp Card Settle Entry No.</code></td><td>Kart borcu ödemesinin kayıt numarası; Expense Agent eklentisi</td><td>Integer</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -75,6 +78,7 @@
 <tr><td><code>Global Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 1</td></tr>
 <tr><td><code>Global Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 2</td></tr>
 <tr><td><code>Our Contact Code</code></td><td><a href="Salesperson_Purchaser.html"><code>Salesperson/Purchaser</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>User ID</code></td><td><a href="User.html"><code>User</code></a></td><td>User Name ile eşleşir</td></tr>
 <tr><td><code>Source Code</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Closed by Entry No.</code></td><td><a href="Bank_Account_Ledger_Entry.html"><code>Bank Account Ledger Entry</code></a></td><td>Entry No. ile eşleşir</td></tr>
 <tr><td><code>Reason Code</code></td><td><a href="Reason_Code.html"><code>Reason Code</code></a></td><td>Code ile eşleşir</td></tr>
@@ -89,9 +93,11 @@
 <tr><td><code>Reversed by Entry No.</code></td><td><a href="Bank_Account_Ledger_Entry.html"><code>Bank Account Ledger Entry</code></a></td><td>Entry No. ile eşleşir</td></tr>
 <tr><td><code>Reversed Entry No.</code></td><td><a href="Bank_Account_Ledger_Entry.html"><code>Bank Account Ledger Entry</code></a></td><td>Entry No. ile eşleşir</td></tr>
 <tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Dimension Set ID ile eşleşir</td></tr>
+<tr><td><code>EA Corp Card Trans Entry No.</code></td><td><a href="EA_Corp_Card_Trans.html"><code>EA Corp Card Trans</code></a></td><td>Entry No. ile eşleşir</td></tr>
+<tr><td><code>EA Corp Card Settle Entry No.</code></td><td><a href="EA_Corp_Card_Settlement.html"><code>EA Corp Card Settlement</code></a></td><td>Settlement Entry No. ile eşleşir</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="Reversal_Entry.html"><code>Reversal Entry</code></a>, <a href="Check_Ledger_Entry.html"><code>Check Ledger Entry</code></a>, <a href="Applied_Payment_Entry.html"><code>Applied Payment Entry</code></a></p>
+<p><a href="Reversal_Entry.html"><code>Reversal Entry</code></a>, <a href="Check_Ledger_Entry.html"><code>Check Ledger Entry</code></a>, <a href="Applied_Payment_Entry.html"><code>Applied Payment Entry</code></a>, <a href="EA_Corp_Card_Trans.html"><code>EA Corp Card Trans</code></a>, <a href="EA_Corp_Card_Settlement.html"><code>EA Corp Card Settlement</code></a>, <a href="Posted_Bank_Deposit_Line.html"><code>Posted Bank Deposit Line</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/04-banka-odeme.md#bank-account-ledger-entry">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>

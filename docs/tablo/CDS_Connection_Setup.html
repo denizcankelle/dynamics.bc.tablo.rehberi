@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CDS Connection Setup tablosu: Dataverse bağlantı kurulumu (tek satır) | Business Central</title>
+<meta name="description" content="Business Central CDS Connection Setup tablosu: Dataverse bağlantı kurulumu (tek satır). 24 alanın Türkçe açıklaması ve tipi: Primary Key, Server Address, User Name, User Password Key, Is Enabled, Business Events Enabled.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/CDS_Connection_Setup.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "CDS Connection Setup", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/CDS_Connection_Setup.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m22">Veri Aktarımı ve Entegrasyon</a></nav>
+<h1><code>CDS Connection Setup</code> tablosu</h1>
+<p>Dataverse bağlantı kurulumu (tek satır). Business Central veritabanında, Veri Aktarımı ve Entegrasyon modülünde yer alır.</p>
+<p class="not">Tablo numarası 7200. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$CDS Connection Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$CDS Connection Setup]</code>.</p>
+<p>Birincil anahtar: <code>Primary Key</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Primary Key</code></td><td>Birincil anahtar (tabloda tek satır vardır, değeri boştur)</td><td>Code (20)</td></tr>
+<tr><td><code>Server Address</code></td><td>Dataverse adresi</td><td>Text (250)</td></tr>
+<tr><td><code>User Name</code></td><td>Kullanıcı adı</td><td>Text (250)</td></tr>
+<tr><td><code>User Password Key</code></td><td>Kullanıcı parolasının saklama kimliği</td><td>Guid</td></tr>
+<tr><td><code>Is Enabled</code></td><td>Bağlantı açık</td><td>Boolean</td></tr>
+<tr><td><code>Business Events Enabled</code></td><td>İş olayları açık</td><td>Boolean</td></tr>
+<tr><td><code>Proxy Version</code></td><td>Bağlayıcı sürümü</td><td>Integer</td></tr>
+<tr><td><code>CurrencyDecimalPrecision</code></td><td>Tutarların ondalık basamağı</td><td>Integer</td></tr>
+<tr><td><code>BaseCurrencyId</code></td><td>Temel para birimi kimliği</td><td>Guid</td></tr>
+<tr><td><code>BaseCurrencyPrecision</code></td><td>Temel para birimi hassasiyeti</td><td>Integer</td></tr>
+<tr><td><code>BaseCurrencySymbol</code></td><td>Temel para birimi simgesi</td><td>Text (5)</td></tr>
+<tr><td><code>Authentication Type</code></td><td>Kimlik doğrulama türü (0 OAuth 2.0, 1 Active Directory, 2 IFD, 3 OAuth)</td><td>Option</td></tr>
+<tr><td><code>Connection String</code></td><td>Bağlantı dizesi</td><td>Text (2048)</td></tr>
+<tr><td><code>Domain</code></td><td>Etki alanı</td><td>Text (250)</td></tr>
+<tr><td><code>Disable Reason</code></td><td>Kapatılma nedeni</td><td>Text (250)</td></tr>
+<tr><td><code>Ownership Model</code></td><td>Kayıt sahipliği (0 boş, 1 Kişi, 2 Ekip)</td><td>Option</td></tr>
+<tr><td><code>Business Unit Id</code></td><td>İş birimi kaydının SystemId değeri</td><td>Guid</td></tr>
+<tr><td><code>Business Unit Name</code></td><td>Dataverse iş birimi adı</td><td>Text (160)</td></tr>
+<tr><td><code>Client Id</code></td><td>Uygulama (istemci) kimliği</td><td>Text (250)</td></tr>
+<tr><td><code>Client Secret Key</code></td><td>İstemci gizli bilgisinin saklama anahtarı</td><td>Guid</td></tr>
+<tr><td><code>Redirect URL</code></td><td>Yönlendirme adresi</td><td>Text (250)</td></tr>
+<tr><td><code>Virtual Tables Config Id</code></td><td>Sanal tablo yapılandırması kimliği</td><td>Guid</td></tr>
+<tr><td><code>BaseCurrencyCode</code></td><td>Temel para birimi kodu</td><td>Text (5)</td></tr>
+<tr><td><code>Dataverse Cloud</code></td><td>Dataverse bulut türü</td><td>Enum</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/23-veri-entegrasyon.md#cds-connection-setup">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

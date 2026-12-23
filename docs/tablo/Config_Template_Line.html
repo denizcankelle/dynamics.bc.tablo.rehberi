@@ -12,16 +12,16 @@
 </head>
 <body>
 <main>
-<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m20">Sistem, Onay ve Entegrasyon</a></nav>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m22">Veri Aktarımı ve Entegrasyon</a></nav>
 <h1><code>Config. Template Line</code> tablosu</h1>
-<p>Veri şablonu satırları. Business Central veritabanında, Sistem, Onay ve Entegrasyon modülünde yer alır.</p>
+<p>Veri şablonu satırları. Business Central veritabanında, Veri Aktarımı ve Entegrasyon modülünde yer alır.</p>
 <p class="not">Tablo numarası 8619. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Config_ Template Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Config_ Template Line]</code>.</p>
 <p>Birincil anahtar: <code>Data Template Code, Line No.</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>Data Template Code</code></td><td>Veri şablonu kodu</td><td>Code (10)</td></tr>
 <tr><td><code>Line No.</code></td><td>Satır numarası</td><td>Integer</td></tr>
-<tr><td><code>Type</code></td><td>Tür</td><td>Enum</td></tr>
+<tr><td><code>Type</code></td><td>Tür (0 Alan, 1 Şablon, 2 İlişkili şablon)</td><td>Enum</td></tr>
 <tr><td><code>Field ID</code></td><td>Alan numarası</td><td>Integer</td></tr>
 <tr><td><code>Field Name</code></td><td>Alan adı</td><td>Text (30)</td></tr>
 <tr><td><code>Table ID</code></td><td>Tablo numarası</td><td>Integer</td></tr>
@@ -41,7 +41,7 @@
 <tr><td><code>Data Template Code</code></td><td><a href="Config_Template_Header.html"><code>Config. Template Header</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Template Code</code></td><td><a href="Config_Template_Header.html"><code>Config. Template Header</code></a></td><td>Code ile eşleşir</td></tr>
 </tbody></table>
-<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/21-sistem.md#config-template-line">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/23-veri-entegrasyon.md#config-template-line">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>

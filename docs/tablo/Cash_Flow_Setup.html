@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Cash Flow Setup tablosu: Nakit akışı kurulumu (tek satır) | Business Central</title>
-<meta name="description" content="Business Central Cash Flow Setup tablosu: Nakit akışı kurulumu (tek satır). 18 alanın Türkçe açıklaması ve tipi: Primary Key, Cash Flow Forecast No. Series, Receivables CF Account No., Payables CF Account No., Sales Order CF Account No., Purch. Order CF Account No..">
+<meta name="description" content="Business Central Cash Flow Setup tablosu: Nakit akışı kurulumu (tek satır). 28 alanın Türkçe açıklaması ve tipi: Primary Key, Cash Flow Forecast No. Series, Receivables CF Account No., Payables CF Account No., Sales Order CF Account No., Purch. Order CF Account No..">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Cash_Flow_Setup.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,7 +16,6 @@
 <h1><code>Cash Flow Setup</code> tablosu</h1>
 <p>Nakit akışı kurulumu (tek satır). Business Central veritabanında, Maliyet Muhasebesi ve Nakit Akışı modülünde yer alır.</p>
 <p class="not">Tablo numarası 843. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Cash Flow Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Cash Flow Setup]</code>.</p>
-<p class="not">Tablodaki 28 alandan öne çıkan 18 alan listelenir.</p>
 <p>Birincil anahtar: <code>Primary Key</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -36,7 +35,17 @@
 <tr><td><code>Tax Payment Window</code></td><td>Vergi ödeme süresi</td><td>DateFormula</td></tr>
 <tr><td><code>Tax Bal. Account Type</code></td><td>Vergi karşı hesap türü (0 boş, 1 Satıcı, 2 Ana hesap)</td><td>Option</td></tr>
 <tr><td><code>Tax Bal. Account No.</code></td><td>Vergi karşı hesap numarası</td><td>Code (20)</td></tr>
+<tr><td><code>API Key</code></td><td>API anahtarının saklandığı yer</td><td>Text (250)</td></tr>
+<tr><td><code>API URL</code></td><td>Tahmin hizmetinin adresi</td><td>Text (250)</td></tr>
+<tr><td><code>Variance %</code></td><td>Kabul edilen sapma (%)</td><td>Integer</td></tr>
+<tr><td><code>Historical Periods</code></td><td>Geçmiş dönem sayısı</td><td>Integer</td></tr>
+<tr><td><code>Horizon</code></td><td>Tahmin edilecek dönem sayısı</td><td>Integer</td></tr>
 <tr><td><code>Period Type</code></td><td>Dönem türü (0 Gün, 1 Hafta, 2 Ay, 3 Çeyrek, 4 Yıl)</td><td>Option</td></tr>
+<tr><td><code>TimeOut</code></td><td>Zaman aşımı (saniye)</td><td>Integer</td></tr>
+<tr><td><code>Service Pass API Key ID</code></td><td>API anahtarının saklama kimliği</td><td>Guid</td></tr>
+<tr><td><code>Time Series Model</code></td><td>Zaman serisi modeli (0 ARIMA, 1 ETS, 2 STL, 3 ETS+ARIMA, 4 ETS+STL, 5 Hepsi, 6 TBATS)</td><td>Option</td></tr>
+<tr><td><code>Azure AI Enabled</code></td><td>Azure AI tahmini açık</td><td>Boolean</td></tr>
+<tr><td><code>Show AzureAI Notification</code></td><td>Azure AI bildirimini göster</td><td>Boolean</td></tr>
 <tr><td><code>Service CF Account No.</code></td><td>Servis nakit akışı hesabı</td><td>Code (20)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>

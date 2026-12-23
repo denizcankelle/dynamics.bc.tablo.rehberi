@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Service Shipment Item Line tablosu: Kaydedilmiş servis sevkiyatındaki servis ürünleri | Business Central</title>
-<meta name="description" content="Business Central Service Shipment Item Line tablosu: Kaydedilmiş servis sevkiyatındaki servis ürünleri. 52 alanın Türkçe açıklaması ve tipi: No., Line No., Service Item No., Service Item Group Code, Item No., Serial No..">
+<meta name="description" content="Business Central Service Shipment Item Line tablosu: Kaydedilmiş servis sevkiyatındaki servis ürünleri. 53 alanın Türkçe açıklaması ve tipi: No., Line No., Service Item No., Service Item Group Code, Item No., Serial No..">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Service_Shipment_Item_Line.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,6 +16,7 @@
 <h1><code>Service Shipment Item Line</code> tablosu</h1>
 <p>Kaydedilmiş servis sevkiyatındaki servis ürünleri. Business Central veritabanında, Servis modülünde yer alır.</p>
 <p class="not">Tablo numarası 5989. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Service Shipment Item Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Service Shipment Item Line]</code>.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Sustainability <code>$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af</code>.</p>
 <p>Birincil anahtar: <code>No., Line No.</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -71,6 +72,7 @@
 <tr><td><code>Resource Group Filter</code></td><td>Kaynak grubu süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (20)</td></tr>
 <tr><td><code>Responsibility Center</code></td><td>Sorumluluk merkezi</td><td>Code (10)</td></tr>
 <tr><td><code>Dimension Set ID</code></td><td>Boyut kümesi numarası</td><td>Integer</td></tr>
+<tr><td><code>Total CO2e</code></td><td>Toplam CO2 eşdeğeri; FlowField, SQL&#x27;de yok, kaynağı Service Shipment Line; Sustainability eklentisi</td><td>Decimal</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>

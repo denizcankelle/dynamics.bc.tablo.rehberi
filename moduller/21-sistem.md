@@ -1,10 +1,10 @@
-# Sistem, Onay ve Entegrasyon Modülü
+# Sistem ve Onay Modülü
 
-[← Ana sayfa](../README.md) · 54 tablo
+[← Ana sayfa](../README.md) · 98 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`User Setup`](#user-setup) | Kullanıcı ayarları: kayıt tarihi aralığı, onay limitleri, temsilci kodu | 32 |
+| [`User Setup`](#user-setup) | Kullanıcı ayarları: kayıt tarihi aralığı, onay limitleri, temsilci kodu | 38 |
 | [`Approval Entry`](#approval-entry) | Onay istekleri | 31 |
 | [`Posted Approval Entry`](#posted-approval-entry) | Kaydedilmiş belgelerin onay geçmişi | 28 |
 | [`Approval Comment Line`](#approval-comment-line) | Onay yorumları | 9 |
@@ -27,43 +27,89 @@
 | [`Change Log Setup (Field)`](#change-log-setup-field) | Değişikliği izlenecek alanlar | 9 |
 | [`Change Log Entry`](#change-log-entry) | Değişiklik günlüğü: kim, ne zaman, neyi değiştirdi | 27 |
 | [`Activity Log`](#activity-log) | Arka plan işlemlerinin günlüğü | 10 |
-| [`Error Message`](#error-message) | Hata iletileri | 19 |
+| [`Error Message`](#error-message) | Hata iletileri | 20 |
 | [`Error Message Register`](#error-message-register) | Hata iletisi defteri | 7 |
 | [`Incoming Document`](#incoming-document) | Gelen belgeler (satıcı faturası taramaları vb.) | 47 |
-| [`Incoming Document Attachment`](#incoming-document-attachment) | Gelen belgelerin dosyaları | 22 |
-| [`Document Attachment`](#document-attachment) | Kart ve belgelere eklenen dosyalar | 19 |
+| [`Incoming Document Attachment`](#incoming-document-attachment) | Gelen belgelerin dosyaları | 23 |
+| [`Document Attachment`](#document-attachment) | Kart ve belgelere eklenen dosyalar | 21 |
 | [`Email Message`](#email-message) | E-posta iletileri | 8 |
 | [`Email Outbox`](#email-outbox) | Gönderilmeyi bekleyen e-postalar | 17 |
 | [`Sent Email`](#sent-email) | Gönderilen e-postalar | 9 |
 | [`Email Scenario`](#email-scenario) | E-posta senaryosuna göre gönderen hesap | 3 |
 | [`Email Recipient`](#email-recipient) | E-posta alıcıları | 3 |
-| [`Config. Package`](#config-package) | Yapılandırma paketleri (RapidStart, veri aktarma) | 13 |
-| [`Config. Package Table`](#config-package-table) | Yapılandırma paketinin tabloları | 28 |
-| [`Config. Package Field`](#config-package-field) | Yapılandırma paketinin alanları | 17 |
-| [`Config. Template Header`](#config-template-header) | Veri şablonu başlıkları | 8 |
-| [`Config. Template Line`](#config-template-line) | Veri şablonu satırları | 16 |
-| [`Data Exch. Def`](#data-exch-def) | Veri alışverişi tanımları (banka dosyası, e-belge) | 17 |
-| [`Data Exch.`](#data-exch) | Çalıştırılan veri alışverişleri | 8 |
-| [`Data Exch. Field`](#data-exch-field) | Okunan dosyanın alan değerleri | 9 |
-| [`Data Exch. Column Def`](#data-exch-column-def) | Dosya sütunlarının tanımı | 19 |
-| [`Data Exch. Field Mapping`](#data-exch-field-mapping) | Dosya sütunu ile tablo alanı eşlemesi | 16 |
-| [`Integration Table Mapping`](#integration-table-mapping) | Dataverse/CRM tablo eşlemeleri | 26 |
-| [`Integration Field Mapping`](#integration-field-mapping) | Dataverse/CRM alan eşlemeleri | 19 |
-| [`Integration Synch. Job`](#integration-synch-job) | Eşitleme işlerinin sonuçları | 16 |
-| [`Integration Synch. Job Errors`](#integration-synch-job-errors) | Eşitleme hataları | 8 |
-| [`CRM Integration Record`](#crm-integration-record) | Business Central kaydı ile Dataverse kaydının bağı | 13 |
 | [`User Task`](#user-task) | Kullanıcı görevleri | 20 |
 | [`User Task Group`](#user-task-group) | Görev atanan kullanıcı grupları | 2 |
 | [`AAD Application`](#aad-application) | API'ye erişen Microsoft Entra uygulamaları | 8 |
 | [`Retention Period`](#retention-period) | Veri saklama süreleri | 4 |
 | [`Retention Policy Setup`](#retention-policy-setup) | Tablolara göre veri saklama kuralları | 11 |
 | [`Retention Policy Setup Line`](#retention-policy-setup-line) | Veri saklama kuralının ayrıntı satırları | 13 |
+| [`Workflow Step Argument`](#workflow-step-argument) | İş akışı adımının ayarları (onaylayan, vade, bildirim) | 27 |
+| [`Workflow Step Argument Archive`](#workflow-step-argument-archive) | Tamamlanan iş akışı adımlarının ayarları | 26 |
+| [`Workflow Step Instance Archive`](#workflow-step-instance-archive) | Tamamlanan iş akışlarının adımları | 19 |
+| [`Workflow Rule`](#workflow-rule) | Alan değişikliğini izleyen iş akışı koşulları | 8 |
+| [`Workflow Category`](#workflow-category) | İş akışı kategorileri | 2 |
+| [`Workflow - Record Change`](#workflow---record-change) | Onay bekleyen alan değişiklikleri | 9 |
+| [`Workflow Record Change Archive`](#workflow-record-change-archive) | Sonuçlanan alan değişiklikleri | 8 |
+| [`Workflow - Table Relation`](#workflow---table-relation) | İş akışında tabloları birbirine bağlayan alanlar | 8 |
+| [`Workflow Table Relation Value`](#workflow-table-relation-value) | Çalışan iş akışında bağlantı alanlarının değerleri | 9 |
+| [`WF Event/Response Combination`](#wf-eventresponse-combination) | Hangi olaydan sonra hangi yanıtın gelebileceği | 4 |
+| [`Workflow Event Queue`](#workflow-event-queue) | Sırada bekleyen iş akışı olayları | 7 |
+| [`Workflow Webhook Entry`](#workflow-webhook-entry) | Power Automate gibi dış iş akışlarına gönderilen onaylar | 10 |
+| [`Workflow Webhook Notification`](#workflow-webhook-notification) | Dış iş akışına gönderilen bildirimler | 7 |
+| [`Workflow Webhook Subscription`](#workflow-webhook-subscription) | Dış iş akışlarının abonelikleri | 10 |
+| [`Overdue Approval Entry`](#overdue-approval-entry) | Gecikmiş onaylar için gönderilen hatırlatmalar | 15 |
+| [`Notification Schedule`](#notification-schedule) | Kullanıcıya bildirim gönderme zamanı | 15 |
+| [`Sent Notification Entry`](#sent-notification-entry) | Gönderilmiş bildirimler | 12 |
+| [`My Notifications`](#my-notifications) | Kullanıcının açtığı ve kapattığı bildirimler | 7 |
+| [`Job Queue Notification Setup`](#job-queue-notification-setup) | İş kuyruğu hata bildirimi ayarı (tek satır) | 9 |
+| [`Job Queue Notified Admin`](#job-queue-notified-admin) | İş kuyruğu hatası bildirilen yöneticiler | 1 |
+| [`Incoming Document Approver`](#incoming-document-approver) | Gelen belgeleri onaylayabilen kullanıcılar | 1 |
+| [`Incoming Documents Setup`](#incoming-documents-setup) | Gelen belge kurulumu (tek satır) | 5 |
+| [`OCR Service Setup`](#ocr-service-setup) | OCR hizmeti kurulumu (tek satır) | 15 |
+| [`OCR Service Document Template`](#ocr-service-document-template) | OCR belge şablonları | 2 |
+| [`Doc. Exch. Service Setup`](#doc-exch-service-setup) | Belge alışverişi hizmeti kurulumu (tek satır) | 18 |
+| [`Report Inbox`](#report-inbox) | Arka planda çalışan raporların çıktıları | 10 |
+| [`Email Message Attachment`](#email-message-attachment) | E-posta ekleri | 8 |
+| [`Email Related Record`](#email-related-record) | E-postanın ilgili olduğu kayıtlar | 5 |
+| [`Email Error`](#email-error) | E-posta gönderim hataları | 6 |
+| [`Email Retry`](#email-retry) | E-posta yeniden gönderme denemeleri | 15 |
+| [`Email Inbox`](#email-inbox) | Alınan e-postalar | 14 |
+| [`Email Rate Limit`](#email-rate-limit) | E-posta hesabının gönderim sınırları | 6 |
+| [`Email View Policy`](#email-view-policy) | Kullanıcının hangi e-postaları görebileceği | 3 |
+| [`Email Scenario Attachments`](#email-scenario-attachments) | E-posta senaryosunun varsayılan ekleri | 5 |
+| [`User Task Group Member`](#user-task-group-member) | Görev grubunun üyeleri | 3 |
+| [`User Login`](#user-login) | Kullanıcıların ilk ve son oturum tarihleri | 4 |
+| [`User Plan`](#user-plan) | Kullanıcıların lisans planları | 5 |
+| [`Plan`](#plan) | Lisans planları | 3 |
+| [`Default Permission Set In Plan`](#default-permission-set-in-plan) | Lisans planının varsayılan yetki kümeleri | 6 |
+| [`Custom Permission Set In Plan`](#custom-permission-set-in-plan) | Lisans planına şirketin eklediği yetki kümeleri | 8 |
+| [`Security Group`](#security-group) | Yetki verilen Microsoft Entra veya Windows grupları | 4 |
+| [`Experience Tier Setup`](#experience-tier-setup) | Şirketin deneyim düzeyi (Essentials, Premium) | 7 |
+| [`Cue Setup`](#cue-setup) | Rol merkezi göstergelerinin renk eşikleri | 11 |
+| [`Word Template`](#word-template) | Word şablonları | 7 |
+| [`Word Template Field`](#word-template-field) | Word şablonunun alanları | 5 |
+| [`Word Templates Table`](#word-templates-table) | Word şablonu oluşturulabilen tablolar | 2 |
+| [`Word Templates Related Table`](#word-templates-related-table) | Word şablonunun ilişkili tabloları | 8 |
+| [`Excel Template Storage`](#excel-template-storage) | Mali tabloların Excel şablon dosyaları | 3 |
+| [`Translation`](#translation) | Kayıtlardaki metin alanlarının çevirileri | 6 |
+| [`Object Translation`](#object-translation) | Rapor gibi nesnelerin ad çevirileri | 6 |
+| [`Recurrence Schedule`](#recurrence-schedule) | Yineleme zamanlamaları | 18 |
+| [`Retention Policy Log Entry`](#retention-policy-log-entry) | Veri saklama işinin günlüğü | 6 |
+| [`Retention Policy Allowed Table`](#retention-policy-allowed-table) | Veri saklama kuralı tanımlanabilen tablolar | 7 |
+| [`Table Information Cache`](#table-information-cache) | Tabloların kayıt sayısı ve boyutu | 12 |
+| [`Upgrade Tags`](#upgrade-tags) | Sürüm güncellemesinde çalışan veri dönüşümleri | 4 |
+| [`OAuth 2.0 Setup`](#oauth-20-setup) | OAuth 2.0 bağlantı ayarları | 25 |
+| [`Data Privacy Records`](#data-privacy-records) | Gizlilik isteği için derlenen kişisel veriler | 7 |
+| [`Persistent Blob`](#persistent-blob) | Kalıcı dosya içerikleri | 2 |
+| [`File Scenario`](#file-scenario) | Dosya senaryosuna göre kullanılan depolama hesabı | 3 |
 
 ## User Setup
 
 Kullanıcı ayarları: kayıt tarihi aralığı, onay limitleri, temsilci kodu
 
 > Tablo numarası 91. SQL adı: Business Central'da `[ŞİRKET ADI$User Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$User Setup]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Subscription Billing `$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c`; Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`; Expense Agent `$66efe10c-8033-403b-a86d-77c0887178ba`.
 
 **Birincil anahtar:** `User ID`
 
@@ -91,7 +137,7 @@ Kullanıcı ayarları: kayıt tarihi aralığı, onay limitleri, temsilci kodu
 | `Approval Administrator` | Boolean |  | Onay yöneticisi | 21 |
 | `Allow VAT Date From` | Date |  | KDV tarihine izin verilen ilk gün | 22 |
 | `Allow VAT Date To` | Date |  | KDV tarihine izin verilen son gün | 23 |
-| `License Type` | Option |  | Lisans türü; FlowField, SQL'de yok, kaynağı User | 31 |
+| `License Type` | Option |  | Lisans türü (0 Tam kullanıcı, 1 Sınırlı kullanıcı, 2 Yalnızca cihaz kullanıcısı, 3 Windows grubu, 4 Dış kullanıcı, 5 Dış yönetici, 6 Dış muhasebeci, 7 Uygulama, 8 Microsoft Entra grubu); FlowField, SQL'de yok, kaynağı User | 31 |
 | `Sales Invoice Posting Policy` | Enum |  | Satış faturası kayıt kuralı (0 İzinli, 1 Yasak, 2 Zorunlu) | 80 |
 | `Purch. Invoice Posting Policy` | Enum |  | Satınalma faturası kayıt kuralı (0 İzinli, 1 Yasak, 2 Zorunlu) | 90 |
 | `Time Sheet Admin.` | Boolean |  | Zaman çizelgesi yöneticisi | 950 |
@@ -103,17 +149,26 @@ Kullanıcı ayarları: kayıt tarihi aralığı, onay limitleri, temsilci kodu
 | `Service Invoice Posting Policy` | Enum |  | Servis faturası kayıt kuralı (0 İzinli, 1 Yasak, 2 Zorunlu) | 5980 |
 | `Allow Posting From DateFormula` | DateFormula |  | İzin verilen ilk tarih formülü | 5991 |
 | `Allow Posting To DateFormula` | DateFormula |  | İzin verilen son tarih formülü | 5992 |
+| `Auto Contract Billing` | Boolean |  | Sözleşmeleri otomatik faturalama yetkisi; Subscription Billing eklentisi | 8000 |
+| `Sustainability Manager` | Boolean |  | Sürdürülebilirlik yöneticisi; Sustainability eklentisi | 6210 |
+| `Unlimited Expense Approval` | Boolean |  | Sınırsız masraf onayı; Expense Agent eklentisi | 6900 |
+| `Expense Amount Approval Limit` | Decimal |  | Masraf onay limiti; Expense Agent eklentisi | 6901 |
+| `Interim Approver ID` | Code | 50 | Ara onaylayan kullanıcı; Expense Agent eklentisi | 6902 |
+| `Employee No.` | Code | 20 | Çalışan numarası; Expense Agent eklentisi | 6903 |
 
 **İlişkiler**
 
 | Alan | Tablo | Koşul |
 |---|---|---|
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Salespers./Purch. Code` | [`Salesperson/Purchaser`](16-crm.md#salespersonpurchaser) | Code ile eşleşir |
 | `Approver ID` | [`User Setup`](#user-setup) | User ID ile eşleşir |
 | `Substitute` | [`User Setup`](#user-setup) | User ID ile eşleşir |
 | `Sales Resp. Ctr. Filter` | [`Responsibility Center`](08-stok.md#responsibility-center) | Code ile eşleşir |
 | `Purchase Resp. Ctr. Filter` | [`Responsibility Center`](08-stok.md#responsibility-center) | Code ile eşleşir |
 | `Service Resp. Ctr. Filter` | [`Responsibility Center`](08-stok.md#responsibility-center) | Code ile eşleşir |
+| `Interim Approver ID` | [`User Setup`](#user-setup) | User ID ile eşleşir |
+| `Employee No.` | [`Employee`](14-insan-kaynaklari.md#employee) | No. ile eşleşir |
 
 ## Approval Entry
 
@@ -128,7 +183,7 @@ Onay istekleri
 | Alan | Tip | Uzunluk | Açıklama | No |
 |---|---|---|---|---|
 | `Table ID` | Integer |  | Tablo numarası | 1 |
-| `Document Type` | Enum |  | Belge türü (0 Teklif, 1 Sipariş, 2 Fatura, 3 Alacak dekontu, 4 Çerçeve sipariş, 5 İade siparişi, 6 boş, 7 Ödeme) | 2 |
+| `Document Type` | Enum |  | Belge türü (0 Teklif, 1 Sipariş, 2 Fatura, 3 Alacak dekontu, 4 Çerçeve sipariş, 5 İade siparişi, 6 boş, 7 Ödeme, 20400 Kalite muayenesi) | 2 |
 | `Document No.` | Code | 20 | Belge numarası | 3 |
 | `Sequence No.` | Integer |  | Sıra numarası | 4 |
 | `Approval Code` | Code | 20 | Onay kodu | 5 |
@@ -140,7 +195,7 @@ Onay istekleri
 | `Last Date-Time Modified` | DateTime |  | Son değişiklik zamanı | 11 |
 | `Last Modified By User ID` | Code | 50 | Son değiştiren kullanıcı | 12 |
 | `Comment` | Boolean |  | Yorum var mı; FlowField, SQL'de yok, kaynağı Approval Comment Line | 13 |
-| `Due Date` | Date |  | Vade tarihi | 14 |
+| `Due Date` | Date |  | Onay için son tarih | 14 |
 | `Amount` | Decimal |  | Tutar | 15 |
 | `Amount (LCY)` | Decimal |  | Tutar, yerel para biriminde | 16 |
 | `Currency Code` | Code | 10 | Para birimi kodu (boş: yerel para birimi) | 17 |
@@ -163,6 +218,9 @@ Onay istekleri
 
 | Alan | Tablo | Koşul |
 |---|---|---|
+| `Sender ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
+| `Approver ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
+| `Last Modified By User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Currency Code` | [`Currency`](01-finans.md#currency) | Code ile eşleşir |
 
 ## Posted Approval Entry
@@ -210,6 +268,9 @@ Kaydedilmiş belgelerin onay geçmişi
 
 | Alan | Tablo | Koşul |
 |---|---|---|
+| `Sender ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
+| `Approver ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
+| `Last Modified By ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Currency Code` | [`Currency`](01-finans.md#currency) | Code ile eşleşir |
 
 ## Approval Comment Line
@@ -226,13 +287,19 @@ Onay yorumları
 |---|---|---|---|---|
 | `Entry No.` | Integer |  | Kayıt numarası | 1 |
 | `Table ID` | Integer |  | Tablo numarası | 2 |
-| `Document Type` | Enum |  | Belge türü (0 Teklif, 1 Sipariş, 2 Fatura, 3 Alacak dekontu, 4 Çerçeve sipariş, 5 İade siparişi, 6 boş, 7 Ödeme) | 3 |
+| `Document Type` | Enum |  | Belge türü (0 Teklif, 1 Sipariş, 2 Fatura, 3 Alacak dekontu, 4 Çerçeve sipariş, 5 İade siparişi, 6 boş, 7 Ödeme, 20400 Kalite muayenesi) | 3 |
 | `Document No.` | Code | 20 | Belge numarası | 4 |
 | `User ID` | Code | 50 | Kullanıcı | 5 |
 | `Date and Time` | DateTime |  | Tarih ve saat | 6 |
 | `Comment` | Text | 80 | Yorum | 7 |
 | `Record ID to Approve` | RecordId |  | Onaylanacak kaydın RecordID değeri | 8 |
 | `Workflow Step Instance ID` | Guid |  | İş akışı adımı örneği (GUID) | 9 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 
 ## Posted Approval Comment Line
 
@@ -253,6 +320,12 @@ Kaydedilmiş belgelerin onay yorumları
 | `Date and Time` | DateTime |  | Tarih ve saat | 6 |
 | `Comment` | Text | 80 | Yorum | 7 |
 | `Posted Record ID` | RecordId |  | Kaydedilen belgenin RecordID değeri | 8 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 
 ## Restricted Record
 
@@ -288,6 +361,12 @@ Onay bitene kadar kullanımı kısıtlanan kayıtlar
 | `Template` | Boolean |  | Şablon mu | 4 |
 | `Category` | Code | 20 | Kategori | 5 |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Category` | [`Workflow Category`](#workflow-category) | Code ile eşleşir |
+
 ## Workflow Step
 
 İş akışının adımları
@@ -306,7 +385,7 @@ Onay bitene kadar kullanımı kısıtlanan kayıtlar
 | `Entry Point` | Boolean |  | Başlangıç adımı mı | 9 |
 | `Previous Workflow Step ID` | Integer |  | Önceki adım numarası | 11 |
 | `Next Workflow Step ID` | Integer |  | Sonraki adım numarası | 12 |
-| `Type` | Option |  | Tür | 13 |
+| `Type` | Option |  | Tür (0 Olay, 1 Yanıt, 2 Alt iş akışı) | 13 |
 | `Function Name` | Code | 128 | İşlev adı | 14 |
 | `Argument` | Guid |  | Adım bağımsız değişkeni (GUID) | 15 |
 | `Sequence No.` | Integer |  | Sıra numarası | 16 |
@@ -321,6 +400,7 @@ Onay bitene kadar kullanımı kısıtlanan kayıtlar
 | `Function Name` | [`Workflow Event`](#workflow-event) | Function Name ile eşleşir; Type = Event iken |
 | `Function Name` | [`Workflow Response`](#workflow-response) | Function Name ile eşleşir; Type = Response iken |
 | `Function Name` | [`Workflow`](#workflow) | Code ile eşleşir; Type = Sub-Workflow iken |
+| `Argument` | [`Workflow Step Argument`](#workflow-step-argument) | ID ile eşleşir; Type = Type |
 
 ## Workflow Step Instance
 
@@ -360,8 +440,11 @@ Onay bitene kadar kullanımı kısıtlanan kayıtlar
 |---|---|---|
 | `Workflow Code` | [`Workflow Step`](#workflow-step) | Workflow Code ile eşleşir |
 | `Workflow Step ID` | [`Workflow Step`](#workflow-step) | ID ile eşleşir; Workflow Code = Workflow Code |
+| `Created By User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
+| `Last Modified By User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Function Name` | [`Workflow Event`](#workflow-event) | Function Name ile eşleşir; Type = Event iken |
 | `Function Name` | [`Workflow Response`](#workflow-response) | Function Name ile eşleşir; Type = Response iken |
+| `Argument` | [`Workflow Step Argument`](#workflow-step-argument) | ID ile eşleşir; Type = Type |
 | `Original Workflow Code` | [`Workflow Step`](#workflow-step) | Workflow Code ile eşleşir |
 | `Original Workflow Step ID` | [`Workflow Step`](#workflow-step) | ID ile eşleşir; Workflow Code = Original Workflow Code |
 
@@ -469,6 +552,7 @@ Gönderilmeyi bekleyen bildirimler
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `Recipient User ID` | [`User Setup`](#user-setup) | User ID ile eşleşir |
+| `Created By` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Sender User ID` | [`User Setup`](#user-setup) | User ID ile eşleşir |
 
 ## Notification Setup
@@ -515,10 +599,10 @@ Bildirim ayarları
 | `Object Type to Run` | Option |  | Çalışacak nesne türü (0 boş, 1 boş, 2 boş, 3 Rapor, 4 boş, 5 Codeunit) | 7 |
 | `Object ID to Run` | Integer |  | Çalışacak nesne numarası | 8 |
 | `Object Caption to Run` | Text | 250 | Çalışacak nesne adı; FlowField, SQL'de yok, kaynağı AllObjWithCaption | 9 |
-| `Report Output Type` | Enum |  | Rapor çıktı türü (0 PDF, 1 Word, 2 Excel, 3 Yazdır, 4 None (Processing only)) | 10 |
+| `Report Output Type` | Enum |  | Rapor çıktı türü (0 PDF, 1 Word, 2 Excel, 3 Yazdır, 4 Yok (yalnızca işlem)) | 10 |
 | `Maximum No. of Attempts to Run` | Integer |  | En çok deneme sayısı | 11 |
 | `No. of Attempts to Run` | Integer |  | Deneme sayısı | 12 |
-| `Status` | Option |  | Durum (0 Hazır, 1 İşlemde, 2 Hata, 3 Beklemede, 4 Bitti, 5 On Hold with Inactivity Timeout, 6 Bekliyor) | 13 |
+| `Status` | Option |  | Durum (0 Hazır, 1 İşlemde, 2 Hata, 3 Beklemede, 4 Bitti, 5 Hareketsizlik nedeniyle beklemede, 6 Bekliyor) | 13 |
 | `Record ID to Process` | RecordId |  | İşlenecek kaydın RecordID değeri | 15 |
 | `Parameter String` | Text | 250 | Parametre metni | 16 |
 | `Recurring Job` | Boolean |  | Yinelenen iş | 17 |
@@ -559,6 +643,7 @@ Bildirim ayarları
 
 | Alan | Tablo | Koşul |
 |---|---|---|
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Job Queue Category Code` | [`Job Queue Category`](#job-queue-category) | Code ile eşleşir |
 | `Error Message Register Id` | [`Error Message Register`](#error-message-register) | ID ile eşleşir |
 
@@ -598,6 +683,7 @@ Bildirim ayarları
 
 | Alan | Tablo | Koşul |
 |---|---|---|
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Job Queue Category Code` | [`Job Queue Category`](#job-queue-category) | Code ile eşleşir |
 | `Error Message Register Id` | [`Error Message Register`](#error-message-register) | ID ile eşleşir |
 
@@ -705,7 +791,7 @@ Değişiklik günlüğü: kim, ne zaman, neyi değiştirdi
 | `Type of Change` | Enum |  | Değişiklik türü (0 Ekleme, 1 Değiştirme, 2 Silme) | 9 |
 | `Old Value` | Text | 2048 | Eski değer | 10 |
 | `New Value` | Text | 2048 | Yeni değer | 11 |
-| `Primary Key` | Text | 250 | Birincil anahtar (tabloda tek satır vardır, değeri boştur) | 12 |
+| `Primary Key` | Text | 250 | Değişen kaydın anahtarı (metin olarak) | 12 |
 | `Primary Key Field 1 No.` | Integer |  | Anahtar 1. alan numarası | 13 |
 | `Primary Key Field 1 Caption` | Text | 80 | Anahtar 1. alan adı; FlowField, SQL'de yok, kaynağı Field | 14 |
 | `Primary Key Field 1 Value` | Text | 50 | Anahtar 1. alan değeri | 15 |
@@ -721,6 +807,12 @@ Değişiklik günlüğü: kim, ne zaman, neyi değiştirdi
 | `Notification Status` | Enum |  | Bildirim durumu | 27 |
 | `Field Log Entry Feature` | Enum |  | Günlük kaydının kaynağı | 28 |
 | `Notification Message Id` | Guid |  | Bildirim iletisi numarası | 29 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 
 ## Activity Log
 
@@ -745,13 +837,17 @@ Arka plan işlemlerinin günlüğü
 | `Detailed Info` | Blob |  | Ayrıntılı bilgi | 21 |
 | `Table No Filter` | Integer |  | Tablo numarası süzgeci | 22 |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
+
 ## Error Message
 
 Hata iletileri
 
 > Tablo numarası 700. SQL adı: Business Central'da `[ŞİRKET ADI$Error Message$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Error Message]`.
-
-> Tablodaki 20 alandan öne çıkan 19 alan listelenir.
 
 **Birincil anahtar:** `ID`
 
@@ -778,6 +874,7 @@ Hata iletileri
 | `Duplicate` | Boolean |  | Yinelenen | 20 |
 | `Error Call Stack` | Blob |  | Hata çağrı yığını | 21 |
 | `Message` | Text | 2048 | İleti | 22 |
+| `Reg. Err. Msg. System ID` | Guid |  | Hata defterindeki iletinin SystemId değeri | 23 |
 
 **İlişkiler**
 
@@ -804,6 +901,12 @@ Hata iletisi defteri
 | `Warnings` | Integer |  | Uyarı sayısı; FlowField, SQL'de yok, kaynağı Error Message | 6 |
 | `Information` | Integer |  | Bilgi iletisi sayısı; FlowField, SQL'de yok, kaynağı Error Message | 7 |
 | `Message` | Text | 2048 | İleti | 8 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 
 ## Incoming Document
 
@@ -869,7 +972,12 @@ Gelen belgeler (satıcı faturası taramaları vb.)
 
 | Alan | Tablo | Koşul |
 |---|---|---|
+| `Created By User ID` | [`User`](30-platform.md#user) | User Security ID ile eşleşir |
+| `Released By User ID` | [`User`](30-platform.md#user) | User Security ID ile eşleşir |
+| `Last Modified By User ID` | [`User`](30-platform.md#user) | User Security ID ile eşleşir |
 | `Vendor No.` | [`Vendor`](03-satici.md#vendor) | No. ile eşleşir |
+| `Data Exchange Type` | [`Data Exchange Type`](23-veri-entegrasyon.md#data-exchange-type) | Code ile eşleşir |
+| `OCR Service Doc. Template Code` | [`OCR Service Document Template`](#ocr-service-document-template) | Code ile eşleşir |
 | `Vendor Id` | [`Vendor`](03-satici.md#vendor) | SystemId ile eşleşir |
 
 ## Incoming Document Attachment
@@ -877,6 +985,8 @@ Gelen belgeler (satıcı faturası taramaları vb.)
 Gelen belgelerin dosyaları
 
 > Tablo numarası 133. SQL adı: Business Central'da `[ŞİRKET ADI$Incoming Document Attachment$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Incoming Document Attachment]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Enforced Digital Vouchers `$e2ae191d-8829-44c3-a373-3749a2742d4e`.
 
 **Birincil anahtar:** `Incoming Document Entry No.`, `Line No.`
 
@@ -906,6 +1016,7 @@ Gelen belgelerin dosyaları
 | `OCR Service Document Reference` | Text | 50 | OCR hizmeti belge referansı | 20 |
 | `Generated from OCR` | Boolean |  | OCR ile üretildi | 21 |
 | `Main Attachment` | Boolean |  | Ana ek | 22 |
+| `Is E-Document` | Boolean |  | E-belge mi; Enforced Digital Vouchers eklentisi | 5583 |
 
 **İlişkiler**
 
@@ -919,7 +1030,7 @@ Kart ve belgelere eklenen dosyalar
 
 > Tablo numarası 1173. SQL adı: Business Central'da `[ŞİRKET ADI$Document Attachment$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Document Attachment]`.
 
-> Base Application uygulamasının eklediği alanlar: `E-Document Attachment`, `E-Document Entry No.`. SQL'de sütun adının sonuna `$437dbf0e-84ff-417a-965d-ed2bb9650972` eklenir.
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: E-Document Core `$e1d97edc-c239-46b4-8d84-6368bdf67c8b`; Expense Agent `$66efe10c-8033-403b-a86d-77c0887178ba`.
 
 **Birincil anahtar:** `Table ID`, `No.`, `Document Type`, `Line No.`, `ID`
 
@@ -939,18 +1050,22 @@ Kart ve belgelere eklenen dosyalar
 | `User` | Code | 50 | Kullanıcı; FlowField, SQL'de yok, kaynağı User | 10 |
 | `Document Flow Purchase` | Boolean |  | Satınalma belgelerine taşınsın | 11 |
 | `Document Flow Sales` | Boolean |  | Satış belgelerine taşınsın | 12 |
-| `Document Type` | Enum |  | Belge türü | 13 |
+| `Document Type` | Enum |  | Belge türü (0 Teklif, 1 Sipariş, 2 Fatura, 3 Alacak dekontu, 4 Çerçeve sipariş, 5 İade siparişi, 6 KDV beyanı gönderimi, 7 KDV beyanı yanıtı, 20 Servis sözleşmesi teklifi, 21 Servis sözleşmesi, 61 Benzetim üretim emri, 62 Planlı üretim emri, 63 Kesin planlı üretim emri, 64 Serbest üretim emri, 65 Tamamlanmış üretim emri, 6900 Giderler) | 13 |
 | `Line No.` | Integer |  | Satır numarası | 14 |
-| `VAT Report Config. Code` | Enum |  | KDV raporu yapılandırma kodu (0 AB satış listesi, 1 KDV beyannamesi, 2 Intrastat raporu) | 15 |
+| `VAT Report Config. Code` | Enum |  | KDV raporu yapılandırma kodu (0 AB satış listesi, 1 KDV beyannamesi, 2 Intrastat raporu, 5010 Hizmet beyanı) | 15 |
 | `Document Flow Service` | Boolean |  | Servis belgelerine taşınsın | 20 |
 | `Document Flow Production` | Boolean |  | Üretim belgelerine taşınsın | 21 |
-| `E-Document Attachment` | Boolean |  | E-belge eki | 6360 |
-| `E-Document Entry No.` | Integer |  | E-belge kayıt numarası | 6361 |
+| `E-Document Attachment` | Boolean |  | E-belge eki; E-Document Core eklentisi | 6360 |
+| `E-Document Entry No.` | Integer |  | E-belge kayıt numarası; E-Document Core eklentisi | 6361 |
+| `No Receipt Declaration` | Boolean |  | Fişsiz masraf beyanı; Expense Agent eklentisi | 6901 |
+| `System Generated` | Boolean |  | Sistem oluşturdu; Expense Agent eklentisi | 6902 |
 
 **İlişkiler**
 
 | Alan | Tablo | Koşul |
 |---|---|---|
+| `Attached By` | [`User`](30-platform.md#user) | User Security ID ile eşleşir |
+| `VAT Report Config. Code` | [`VAT Reports Configuration`](17-kdv-vergi.md#vat-reports-configuration) | VAT Report Type ile eşleşir |
 | `E-Document Entry No.` | [`E-Document`](22-e-belge.md#e-document) | Entry No ile eşleşir |
 
 ## Email Message
@@ -1076,511 +1191,6 @@ E-posta alıcıları
 |---|---|---|
 | `Email Message Id` | [`Email Message`](#email-message) | Id ile eşleşir |
 
-## Config. Package
-
-Yapılandırma paketleri (RapidStart, veri aktarma)
-
-> Tablo numarası 8623. SQL adı: Business Central'da `[ŞİRKET ADI$Config_ Package$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Config_ Package]`.
-
-> Tablodaki 14 alandan öne çıkan 13 alan listelenir.
-
-**Birincil anahtar:** `Code`
-
-**Alanlar**
-
-| Alan | Tip | Uzunluk | Açıklama | No |
-|---|---|---|---|---|
-| `Code` | Code | 20 | Kod | 1 |
-| `Package Name` | Text | 50 | Paket adı | 2 |
-| `Language ID` | Integer |  | Dil numarası (Windows LCID; Türkçe 1055) | 4 |
-| `No. of Tables` | Integer |  | Tablo sayısı; FlowField, SQL'de yok, kaynağı Config. Package Table | 5 |
-| `Product Version` | Text | 248 | Ürün sürümü | 6 |
-| `Exclude Config. Tables` | Boolean |  | Yapılandırma tablolarını dışla | 11 |
-| `Processing Order` | Integer |  | İşleme sırası | 12 |
-| `No. of Records` | Integer |  | Kayıt sayısı; FlowField, SQL'de yok, kaynağı Config. Package Record | 13 |
-| `No. of Errors` | Integer |  | Hata sayısı; FlowField, SQL'de yok, kaynağı Config. Package Error | 16 |
-| `Import Status` | Option |  | İçe aktarma durumu (0 Hayır, 1 Zamanlandı, 2 Sürüyor, 3 Tamamlandı, 4 Hata) | 17 |
-| `Apply Status` | Option |  | Uygulama durumu (0 Hayır, 1 Zamanlandı, 2 Sürüyor, 3 Tamamlandı, 4 Hata) | 18 |
-| `Import Error` | Text | 2048 | İçe aktarma hatası | 20 |
-| `Apply Error` | Text | 2048 | Uygulama hatası | 21 |
-
-## Config. Package Table
-
-Yapılandırma paketinin tabloları
-
-> Tablo numarası 8613. SQL adı: Business Central'da `[ŞİRKET ADI$Config_ Package Table$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Config_ Package Table]`.
-
-> Tablodaki 30 alandan öne çıkan 28 alan listelenir.
-
-**Birincil anahtar:** `Package Code`, `Table ID`
-
-**Alanlar**
-
-| Alan | Tip | Uzunluk | Açıklama | No |
-|---|---|---|---|---|
-| `Package Code` | Code | 20 | Paket kodu | 1 |
-| `Table ID` | Integer |  | Tablo numarası | 2 |
-| `Table Name` | Text | 250 | Tablo adı; FlowField, SQL'de yok, kaynağı AllObjWithCaption | 3 |
-| `No. of Package Records` | Integer |  | Paketteki kayıt sayısı; FlowField, SQL'de yok, kaynağı Config. Package Record | 4 |
-| `No. of Package Errors` | Integer |  | Paketteki hata sayısı; FlowField, SQL'de yok, kaynağı Config. Package Error | 5 |
-| `Imported Date and Time` | DateTime |  | İçe aktarma zamanı | 7 |
-| `Exported Date and Time` | DateTime |  | Dışa aktarma zamanı | 8 |
-| `Comments` | Text | 250 | Yorumlar | 9 |
-| `Created Date and Time` | DateTime |  | Oluşturma zamanı | 10 |
-| `Table Caption` | Text | 250 | Tablo adı; FlowField, SQL'de yok, kaynağı AllObjWithCaption | 12 |
-| `Data Template` | Code | 10 | Veri şablonu | 13 |
-| `Package Processing Order` | Integer |  | Paketin işleme sırası | 14 |
-| `Page ID` | Integer |  | Sayfa numarası | 15 |
-| `Processing Order` | Integer |  | İşleme sırası | 16 |
-| `No. of Fields Included` | Integer |  | Dahil edilen alan sayısı; FlowField, SQL'de yok, kaynağı Config. Package Field | 17 |
-| `No. of Fields Available` | Integer |  | Kullanılabilir alan sayısı; FlowField, SQL'de yok, kaynağı Config. Package Field | 18 |
-| `No. of Fields to Validate` | Integer |  | Doğrulanacak alan sayısı; FlowField, SQL'de yok, kaynağı Config. Package Field | 19 |
-| `Package Caption` | Text | 50 | Paket alanının başlığı; FlowField, SQL'de yok, kaynağı Config. Package | 20 |
-| `Imported by User ID` | Code | 50 | İçe aktaran kullanıcı | 21 |
-| `Created by User ID` | Code | 50 | Oluşturan kullanıcı | 22 |
-| `Dimensions as Columns` | Boolean |  | Boyutlar sütun olarak | 24 |
-| `Filtered` | Boolean |  | Süzgeç var; FlowField, SQL'de yok, kaynağı Config. Package Filter | 25 |
-| `Skip Table Triggers` | Boolean |  | Tablo tetikleyicilerini atla | 26 |
-| `Delete Recs Before Processing` | Boolean |  | İşlemeden önce kayıtları sil | 27 |
-| `Processing Report ID` | Integer |  | İşleme raporu numarası | 28 |
-| `Parent Table ID` | Integer |  | Üst tablo numarası | 29 |
-| `Validated` | Boolean |  | Doğrulandı | 30 |
-| `Delayed Insert` | Boolean |  | Gecikmeli ekleme | 31 |
-
-**İlişkiler**
-
-| Alan | Tablo | Koşul |
-|---|---|---|
-| `Package Code` | [`Config. Package`](#config-package) | Code ile eşleşir |
-| `Data Template` | [`Config. Template Header`](#config-template-header) | Code ile eşleşir |
-| `Parent Table ID` | [`Config. Package Table`](#config-package-table) | Table ID ile eşleşir; Package Code = Package Code |
-
-## Config. Package Field
-
-Yapılandırma paketinin alanları
-
-> Tablo numarası 8616. SQL adı: Business Central'da `[ŞİRKET ADI$Config_ Package Field$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Config_ Package Field]`.
-
-**Birincil anahtar:** `Package Code`, `Table ID`, `Field ID`
-
-**Alanlar**
-
-| Alan | Tip | Uzunluk | Açıklama | No |
-|---|---|---|---|---|
-| `Package Code` | Code | 20 | Paket kodu | 1 |
-| `Table ID` | Integer |  | Tablo numarası | 2 |
-| `Field ID` | Integer |  | Alan numarası | 3 |
-| `Field Name` | Text | 30 | Alan adı | 4 |
-| `Field Caption` | Text | 250 | Alan adı | 5 |
-| `Validate Field` | Boolean |  | Alanı doğrula | 6 |
-| `Include Field` | Boolean |  | Alanı dahil et | 7 |
-| `Localize Field` | Boolean |  | Alanı yerelleştir | 8 |
-| `Relation Table ID` | Integer |  | İlişkili tablo numarası | 9 |
-| `Relation Table Caption` | Text | 250 | İlişkili tablo adı; FlowField, SQL'de yok, kaynağı AllObjWithCaption | 10 |
-| `Dimension` | Boolean |  | Boyut | 11 |
-| `Primary Key` | Boolean |  | Birincil anahtar alanı mı | 12 |
-| `Processing Order` | Integer |  | İşleme sırası | 13 |
-| `Create Missing Codes` | Boolean |  | Eksik kodları oluştur | 14 |
-| `Mapping Exists` | Boolean |  | Eşleme var; FlowField, SQL'de yok, kaynağı Config. Field Map | 15 |
-| `AutoIncrement` | Boolean |  | Kendiliğinden artan alan | 16 |
-| `XML Field Name` | Text | 30 | XML alan adı | 20 |
-
-**İlişkiler**
-
-| Alan | Tablo | Koşul |
-|---|---|---|
-| `Package Code` | [`Config. Package`](#config-package) | Code ile eşleşir |
-
-## Config. Template Header
-
-Veri şablonu başlıkları
-
-> Tablo numarası 8618. SQL adı: Business Central'da `[ŞİRKET ADI$Config_ Template Header$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Config_ Template Header]`.
-
-**Birincil anahtar:** `Code`
-
-**Alanlar**
-
-| Alan | Tip | Uzunluk | Açıklama | No |
-|---|---|---|---|---|
-| `Code` | Code | 10 | Kod | 1 |
-| `Description` | Text | 100 | Açıklama | 2 |
-| `Table ID` | Integer |  | Tablo numarası | 3 |
-| `Table Name` | Text | 250 | Tablo adı; FlowField, SQL'de yok, kaynağı AllObjWithCaption | 4 |
-| `Table Caption` | Text | 250 | Tablo adı; FlowField, SQL'de yok, kaynağı AllObjWithCaption | 5 |
-| `Used In Hierarchy` | Boolean |  | Hiyerarşide kullanılıyor; FlowField, SQL'de yok, kaynağı Config. Template Line | 6 |
-| `Enabled` | Boolean |  | Etkin | 7 |
-| `Instance No. Series` | Code | 20 | Oluşan kaydın numara serisi | 8 |
-
-**İlişkiler**
-
-| Alan | Tablo | Koşul |
-|---|---|---|
-| `Instance No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
-
-## Config. Template Line
-
-Veri şablonu satırları
-
-> Tablo numarası 8619. SQL adı: Business Central'da `[ŞİRKET ADI$Config_ Template Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Config_ Template Line]`.
-
-**Birincil anahtar:** `Data Template Code`, `Line No.`
-
-**Alanlar**
-
-| Alan | Tip | Uzunluk | Açıklama | No |
-|---|---|---|---|---|
-| `Data Template Code` | Code | 10 | Veri şablonu kodu | 1 |
-| `Line No.` | Integer |  | Satır numarası | 2 |
-| `Type` | Enum |  | Tür | 3 |
-| `Field ID` | Integer |  | Alan numarası | 4 |
-| `Field Name` | Text | 30 | Alan adı | 5 |
-| `Table ID` | Integer |  | Tablo numarası | 6 |
-| `Table Name` | Text | 250 | Tablo adı; FlowField, SQL'de yok, kaynağı AllObjWithCaption | 7 |
-| `Template Code` | Code | 10 | Şablon kodu | 8 |
-| `Template Description` | Text | 100 | Şablon açıklaması; FlowField, SQL'de yok, kaynağı Config. Template Header | 9 |
-| `Mandatory` | Boolean |  | Zorunlu | 10 |
-| `Reference` | Text | 250 | Referans | 11 |
-| `Default Value` | Text | 2048 | Varsayılan değer | 12 |
-| `Table Caption` | Text | 250 | Tablo adı; FlowField, SQL'de yok, kaynağı AllObjWithCaption | 13 |
-| `Field Caption` | Text | 250 | Alan adı; FlowField, SQL'de yok, kaynağı Field | 14 |
-| `Skip Relation Check` | Boolean |  | İlişki denetimini atla | 15 |
-| `Language ID` | Integer |  | Dil numarası (Windows LCID; Türkçe 1055) | 16 |
-
-**İlişkiler**
-
-| Alan | Tablo | Koşul |
-|---|---|---|
-| `Data Template Code` | [`Config. Template Header`](#config-template-header) | Code ile eşleşir |
-| `Template Code` | [`Config. Template Header`](#config-template-header) | Code ile eşleşir |
-
-## Data Exch. Def
-
-Veri alışverişi tanımları (banka dosyası, e-belge)
-
-> Tablo numarası 1222. SQL adı: Business Central'da `[ŞİRKET ADI$Data Exch_ Def$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Data Exch_ Def]`.
-
-**Birincil anahtar:** `Code`
-
-**Alanlar**
-
-| Alan | Tip | Uzunluk | Açıklama | No |
-|---|---|---|---|---|
-| `Code` | Code | 20 | Kod | 1 |
-| `Name` | Text | 100 | Ad | 2 |
-| `Type` | Enum |  | Tür (0 Banka ekstresi alma, 1 Ödeme dosyası verme, 2 Bordro alma, 3 Genel içe aktarma, 4 Positive Pay Export, 5 Genel dışa aktarma) | 3 |
-| `Reading/Writing XMLport` | Integer |  | Okuma/yazma XMLport numarası | 4 |
-| `Header Lines` | Integer |  | Başlık satırı sayısı | 5 |
-| `Header Tag` | Text | 250 | Başlık etiketi | 8 |
-| `Footer Tag` | Text | 250 | Alt bilgi etiketi | 9 |
-| `Column Separator` | Option |  | Sütun ayırıcısı (0 boş, 1 Sekme, 2 Noktalı virgül, 3 Virgül, 4 Boşluk, 5 Özel) | 10 |
-| `File Encoding` | Option |  | Dosya kodlaması | 11 |
-| `File Type` | Option |  | Dosya türü | 13 |
-| `Ext. Data Handling Codeunit` | Integer |  | Dış veri codeunit numarası | 14 |
-| `Reading/Writing Codeunit` | Integer |  | Okuma/yazma codeunit numarası | 15 |
-| `Validation Codeunit` | Integer |  | Doğrulama codeunit numarası | 16 |
-| `Data Handling Codeunit` | Integer |  | Veri işleme codeunit numarası | 17 |
-| `User Feedback Codeunit` | Integer |  | Geri bildirim codeunit numarası | 18 |
-| `Custom Column Separator` | Text | 10 | Özel sütun ayırıcısı | 19 |
-| `Line Separator` | Option |  | Satır ayırıcısı | 20 |
-
-## Data Exch.
-
-Çalıştırılan veri alışverişleri
-
-> Tablo numarası 1220. SQL adı: Business Central'da `[ŞİRKET ADI$Data Exch_$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Data Exch_]`.
-
-**Birincil anahtar:** `Entry No.`
-
-**Alanlar**
-
-| Alan | Tip | Uzunluk | Açıklama | No |
-|---|---|---|---|---|
-| `Entry No.` | Integer |  | Kayıt numarası | 1 |
-| `File Name` | Text | 250 | Dosya adı | 2 |
-| `File Content` | Blob |  | Dosya içeriği | 3 |
-| `Data Exch. Def Code` | Code | 20 | Veri alışverişi tanımı kodu | 4 |
-| `Data Exch. Line Def Code` | Code | 20 | Veri alışverişi satır tanımı kodu | 5 |
-| `Table Filters` | Blob |  | Tablo süzgeçleri | 6 |
-| `Incoming Entry No.` | Integer |  | Gelen belge numarası | 10 |
-| `Related Record` | RecordId |  | İlgili kayıt | 11 |
-
-**İlişkiler**
-
-| Alan | Tablo | Koşul |
-|---|---|---|
-| `Data Exch. Def Code` | [`Data Exch. Def`](#data-exch-def) | Code ile eşleşir |
-| `Incoming Entry No.` | [`Incoming Document`](#incoming-document) | Entry No. ile eşleşir |
-
-## Data Exch. Field
-
-Okunan dosyanın alan değerleri
-
-> Tablo numarası 1221. SQL adı: Business Central'da `[ŞİRKET ADI$Data Exch_ Field$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Data Exch_ Field]`.
-
-**Birincil anahtar:** `Data Exch. No.`, `Line No.`, `Column No.`, `Node ID`
-
-**Alanlar**
-
-| Alan | Tip | Uzunluk | Açıklama | No |
-|---|---|---|---|---|
-| `Data Exch. No.` | Integer |  | Veri alışverişi numarası | 1 |
-| `Line No.` | Integer |  | Satır numarası | 2 |
-| `Column No.` | Integer |  | Sütun numarası | 3 |
-| `Value` | Text | 250 | Değer | 4 |
-| `Node ID` | Text | 250 | XML düğüm numarası | 5 |
-| `Data Exch. Line Def Code` | Code | 20 | Veri alışverişi satır tanımı kodu | 6 |
-| `Parent Node ID` | Text | 250 | Üst XML düğüm numarası | 10 |
-| `Data Exch. Def Code` | Code | 20 | Veri alışverişi tanımı kodu; FlowField, SQL'de yok, kaynağı Data Exch. | 11 |
-| `Value BLOB` | Blob |  | Uzun değer (BLOB) | 16 |
-
-**İlişkiler**
-
-| Alan | Tablo | Koşul |
-|---|---|---|
-| `Data Exch. No.` | [`Data Exch.`](#data-exch) | Entry No. ile eşleşir |
-
-## Data Exch. Column Def
-
-Dosya sütunlarının tanımı
-
-> Tablo numarası 1223. SQL adı: Business Central'da `[ŞİRKET ADI$Data Exch_ Column Def$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Data Exch_ Column Def]`.
-
-**Birincil anahtar:** `Data Exch. Def Code`, `Data Exch. Line Def Code`, `Column No.`
-
-**Alanlar**
-
-| Alan | Tip | Uzunluk | Açıklama | No |
-|---|---|---|---|---|
-| `Data Exch. Def Code` | Code | 20 | Veri alışverişi tanımı kodu | 1 |
-| `Column No.` | Integer |  | Sütun numarası | 2 |
-| `Name` | Text | 250 | Ad | 3 |
-| `Show` | Boolean |  | Göster | 4 |
-| `Data Type` | Option |  | Veri türü (0 Metin, 1 Tarih, 2 Ondalık sayı, 3 Tarih ve saat, 4 Evet/hayır) | 5 |
-| `Data Format` | Text | 100 | Veri biçimi | 6 |
-| `Data Formatting Culture` | Text | 10 | Verinin kültür kodu | 7 |
-| `Description` | Text | 100 | Açıklama | 8 |
-| `Data Exch. Line Def Code` | Code | 20 | Veri alışverişi satır tanımı kodu | 10 |
-| `Length` | Integer |  | Uzunluk | 11 |
-| `Constant` | Text | 30 | Sabit değer | 12 |
-| `Path` | Text | 250 | Dosyadaki yol | 13 |
-| `Negative-Sign Identifier` | Text | 30 | Eksi işareti | 14 |
-| `Text Padding Required` | Boolean |  | Metin doldurma gerekli | 15 |
-| `Pad Character` | Text | 1 | Doldurma karakteri | 16 |
-| `Justification` | Option |  | Hizalama (0 Sağ, 1 Sol) | 17 |
-| `Use Node Name as Value` | Boolean |  | Düğüm adını değer olarak kullan | 18 |
-| `Blank Zero` | Boolean |  | Sıfırı boş yaz | 19 |
-| `Export If Not Blank` | Boolean |  | Boş değilse aktar | 20 |
-
-**İlişkiler**
-
-| Alan | Tablo | Koşul |
-|---|---|---|
-| `Data Exch. Def Code` | [`Data Exch. Def`](#data-exch-def) | Code ile eşleşir |
-
-## Data Exch. Field Mapping
-
-Dosya sütunu ile tablo alanı eşlemesi
-
-> Tablo numarası 1225. SQL adı: Business Central'da `[ŞİRKET ADI$Data Exch_ Field Mapping$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Data Exch_ Field Mapping]`.
-
-**Birincil anahtar:** `Data Exch. Def Code`, `Data Exch. Line Def Code`, `Table ID`, `Column No.`, `Field ID`
-
-**Alanlar**
-
-| Alan | Tip | Uzunluk | Açıklama | No |
-|---|---|---|---|---|
-| `Data Exch. Def Code` | Code | 20 | Veri alışverişi tanımı kodu | 1 |
-| `Table ID` | Integer |  | Tablo numarası | 2 |
-| `Column No.` | Integer |  | Sütun numarası | 3 |
-| `Field ID` | Integer |  | Alan numarası | 4 |
-| `Optional` | Boolean |  | İsteğe bağlı | 5 |
-| `Use Default Value` | Boolean |  | Varsayılan değeri kullan | 6 |
-| `Default Value` | Text | 250 | Varsayılan değer | 7 |
-| `Data Exch. Line Def Code` | Code | 20 | Veri alışverişi satır tanımı kodu | 8 |
-| `Multiplier` | Decimal |  | Çarpan | 9 |
-| `Target Table ID` | Integer |  | Hedef tablo numarası | 10 |
-| `Target Field ID` | Integer |  | Hedef alan numarası | 11 |
-| `Target Table Caption` | Text | 250 | Hedef tablo adı; FlowField, SQL'de yok, kaynağı Table Metadata | 12 |
-| `Target Table Field Caption` | Text | 80 | Hedef alan adı; FlowField, SQL'de yok, kaynağı Field | 14 |
-| `Transformation Rule` | Code | 20 | Dönüştürme kuralı | 20 |
-| `Overwrite Value` | Boolean |  | Değerin üzerine yaz | 21 |
-| `Priority` | Integer |  | Öncelik | 30 |
-
-**İlişkiler**
-
-| Alan | Tablo | Koşul |
-|---|---|---|
-| `Data Exch. Def Code` | [`Data Exch. Def`](#data-exch-def) | Code ile eşleşir |
-| `Column No.` | [`Data Exch. Column Def`](#data-exch-column-def) | Column No. ile eşleşir; Data Exch. Def Code = Data Exch. Def Code; Data Exch. Line Def Code = Data Exch. Line Def Code |
-
-## Integration Table Mapping
-
-Dataverse/CRM tablo eşlemeleri
-
-> Tablo numarası 5335. SQL adı: Business Central'da `[ŞİRKET ADI$Integration Table Mapping$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Integration Table Mapping]`.
-
-> Tablodaki 41 alandan öne çıkan 26 alan listelenir.
-
-**Birincil anahtar:** `Name`
-
-**Alanlar**
-
-| Alan | Tip | Uzunluk | Açıklama | No |
-|---|---|---|---|---|
-| `Name` | Code | 20 | Ad | 1 |
-| `Table ID` | Integer |  | Tablo numarası | 2 |
-| `Integration Table ID` | Integer |  | Karşı (Dataverse) tablo numarası | 3 |
-| `Synch. Codeunit ID` | Integer |  | Eşitleme codeunit numarası | 4 |
-| `Integration Table UID Fld. No.` | Integer |  | Karşı tablonun anahtar alan numarası | 5 |
-| `Int. Tbl. Modified On Fld. No.` | Integer |  | Karşı tablonun değişiklik alanı numarası | 6 |
-| `Int. Table UID Field Type` | Integer |  | Karşı tablonun anahtar alan türü | 7 |
-| `Direction` | Option |  | Yön (0 Çift yönlü, 1 Karşı tabloya, 2 Karşı tablodan) | 10 |
-| `Synch. Int. Tbl. Mod. On Fltr.` | DateTime |  | Karşı tarafta değişiklik zamanı süzgeci | 12 |
-| `Synch. Modified On Filter` | DateTime |  | Son eşitlenen değişiklik zamanı süzgeci | 13 |
-| `Table Filter` | Blob |  | Tablo adı süzgeci | 14 |
-| `Integration Table Filter` | Blob |  | Karşı tablo adı süzgeci | 15 |
-| `Synch. Only Coupled Records` | Boolean |  | Yalnızca eşlenmiş kayıtları eşitle | 16 |
-| `Parent Name` | Code | 20 | Üst eşleme adı | 17 |
-| `Delete After Synchronization` | Boolean |  | Eşitlemeden sonra sil | 22 |
-| `Deletion-Conflict Resolution` | Enum |  | Silme çakışmasının çözümü (0 Yok, 1 Kaydı geri getir, 2 Eşlemeyi sil) | 25 |
-| `Update-Conflict Resolution` | Enum |  | Güncelleme çakışmasının çözümü | 26 |
-| `Uncouple Codeunit ID` | Integer |  | Eşlemeyi kaldıran codeunit numarası | 27 |
-| `Coupling Codeunit ID` | Integer |  | Eşlemeyi yapan codeunit numarası | 28 |
-| `Synch. After Bulk Coupling` | Boolean |  | Toplu eşlemeden sonra eşitle | 29 |
-| `Dependency Filter` | Text | 250 | Bağlı eşlemeler süzgeci | 30 |
-| `Create New in Case of No Match` | Boolean |  | Eşleşme yoksa yeni oluştur | 31 |
-| `Type` | Enum |  | Tür | 32 |
-| `Table Caption` | Text | 250 | Tablo adı | 35 |
-| `No. of Errors` | Integer |  | Hata sayısı; FlowField, SQL'de yok, kaynağı Integration Synch. Job | 98 |
-| `User Defined` | Boolean |  | Kullanıcı tanımlı | 103 |
-
-## Integration Field Mapping
-
-Dataverse/CRM alan eşlemeleri
-
-> Tablo numarası 5336. SQL adı: Business Central'da `[ŞİRKET ADI$Integration Field Mapping$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Integration Field Mapping]`.
-
-**Birincil anahtar:** `No.`
-
-**Alanlar**
-
-| Alan | Tip | Uzunluk | Açıklama | No |
-|---|---|---|---|---|
-| `No.` | Integer |  | Numara | 1 |
-| `Integration Table Mapping Name` | Code | 20 | Entegrasyon tablosu eşlemesi adı | 2 |
-| `Field No.` | Integer |  | Alan numarası | 3 |
-| `Integration Table Field No.` | Integer |  | Karşı tablonun alan numarası | 4 |
-| `Direction` | Option |  | Yön (0 Çift yönlü, 1 Karşı tabloya, 2 Karşı tablodan) | 6 |
-| `Constant Value` | Text | 100 | Sabit değer | 7 |
-| `Validate Field` | Boolean |  | Alanı doğrula | 8 |
-| `Validate Integration Table Fld` | Boolean |  | Karşı alanı doğrula | 9 |
-| `Clear Value on Failed Sync` | Boolean |  | Eşitleme başarısızsa değeri temizle | 10 |
-| `Status` | Option |  | Durum (0 Açık, 1 Kapalı) | 11 |
-| `Not Null` | Boolean |  | Boş olamaz | 12 |
-| `Transformation Rule` | Code | 20 | Dönüştürme kuralı | 13 |
-| `Transformation Direction` | Enum |  | Dönüştürme yönü | 14 |
-| `Use For Match-Based Coupling` | Boolean |  | Alan eşleştirmesinde kullan | 15 |
-| `Case-Sensitive Matching` | Boolean |  | Büyük/küçük harfe duyarlı | 16 |
-| `Match Priority` | Integer |  | Eşleştirme önceliği | 17 |
-| `Field Caption` | Text | 250 | Alan adı | 18 |
-| `Integration Field Caption` | Text | 250 | Karşı alanın adı | 19 |
-| `User Defined` | Boolean |  | Kullanıcı tanımlı | 20 |
-
-**İlişkiler**
-
-| Alan | Tablo | Koşul |
-|---|---|---|
-| `Integration Table Mapping Name` | [`Integration Table Mapping`](#integration-table-mapping) | Name ile eşleşir |
-
-## Integration Synch. Job
-
-Eşitleme işlerinin sonuçları
-
-> Tablo numarası 5338. SQL adı: Business Central'da `[ŞİRKET ADI$Integration Synch_ Job$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Integration Synch_ Job]`.
-
-**Birincil anahtar:** `ID`
-
-**Alanlar**
-
-| Alan | Tip | Uzunluk | Açıklama | No |
-|---|---|---|---|---|
-| `ID` | Guid |  | Kimlik numarası | 1 |
-| `Start Date/Time` | DateTime |  | Başlangıç zamanı | 2 |
-| `Finish Date/Time` | DateTime |  | Bitiş zamanı | 3 |
-| `Message` | Text | 250 | İleti | 4 |
-| `Integration Table Mapping Name` | Code | 20 | Entegrasyon tablosu eşlemesi adı | 5 |
-| `Inserted` | Integer |  | Eklenen kayıt sayısı | 6 |
-| `Modified` | Integer |  | Değişen kayıt sayısı | 7 |
-| `Deleted` | Integer |  | Silinen kayıt sayısı | 8 |
-| `Unchanged` | Integer |  | Değişmeyen kayıt sayısı | 9 |
-| `Skipped` | Integer |  | Atlanan kayıt sayısı | 10 |
-| `Failed` | Integer |  | Başarısız kayıt sayısı | 11 |
-| `Synch. Direction` | Option |  | Eşitleme yönü (0 Çift yönlü, 1 Karşı tabloya, 2 Karşı tablodan) | 12 |
-| `Job Queue Log Entry No.` | Integer |  | İş kuyruğu günlük kaydı numarası | 13 |
-| `Type` | Option |  | Tür (0 Eşitleme, 1 Eşleme kaldırma, 2 Eşleme) | 14 |
-| `Uncoupled` | Integer |  | Eşlemesi kaldırılan kayıt sayısı | 15 |
-| `Coupled` | Integer |  | Eşlenen kayıt sayısı | 16 |
-
-**İlişkiler**
-
-| Alan | Tablo | Koşul |
-|---|---|---|
-| `Integration Table Mapping Name` | [`Integration Table Mapping`](#integration-table-mapping) | Name ile eşleşir |
-
-## Integration Synch. Job Errors
-
-Eşitleme hataları
-
-> Tablo numarası 5339. SQL adı: Business Central'da `[ŞİRKET ADI$Integration Synch_ Job Errors$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Integration Synch_ Job Errors]`.
-
-**Birincil anahtar:** `No.`
-
-**Alanlar**
-
-| Alan | Tip | Uzunluk | Açıklama | No |
-|---|---|---|---|---|
-| `No.` | Integer |  | Numara | 1 |
-| `Integration Synch. Job ID` | Guid |  | Eşitleme işi numarası | 2 |
-| `Source Record ID` | RecordId |  | Kaynak kaydın RecordID değeri | 3 |
-| `Destination Record ID` | RecordId |  | Hedef kaydın RecordID değeri | 4 |
-| `Message` | Text | 250 | İleti | 5 |
-| `Date/Time` | DateTime |  | Tarih ve saat | 6 |
-| `Exception Detail` | Blob |  | Hata ayrıntısı | 7 |
-| `Error Message` | Text | 2048 | Hata iletisi | 8 |
-
-**İlişkiler**
-
-| Alan | Tablo | Koşul |
-|---|---|---|
-| `Integration Synch. Job ID` | [`Integration Synch. Job`](#integration-synch-job) | ID ile eşleşir |
-
-## CRM Integration Record
-
-Business Central kaydı ile Dataverse kaydının bağı
-
-> Tablo numarası 5331. SQL adı: Business Central'da `[ŞİRKET ADI$CRM Integration Record$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$CRM Integration Record]`.
-
-**Birincil anahtar:** `CRM ID`, `Integration ID`
-
-**Alanlar**
-
-| Alan | Tip | Uzunluk | Açıklama | No |
-|---|---|---|---|---|
-| `CRM ID` | Guid |  | Dataverse kaydının GUID değeri | 2 |
-| `Integration ID` | Guid |  | Business Central kaydının SystemId değeri | 3 |
-| `Last Synch. Modified On` | DateTime |  | Eşitlenen son değişiklik zamanı | 4 |
-| `Last Synch. CRM Modified On` | DateTime |  | Dataverse'te eşitlenen son değişiklik zamanı | 5 |
-| `Table ID` | Integer |  | Tablo numarası | 6 |
-| `Last Synch. Result` | Option |  | Son eşitleme sonucu (0 boş, 1 Başarılı, 2 Başarısız) | 7 |
-| `Last Synch. CRM Result` | Option |  | Dataverse yönündeki son eşitleme sonucu (0 boş, 1 Başarılı, 2 Başarısız) | 8 |
-| `Last Synch. Job ID` | Guid |  | Son eşitleme işi numarası | 9 |
-| `Last Synch. CRM Job ID` | Guid |  | Dataverse yönündeki son eşitleme işi | 10 |
-| `Skipped` | Boolean |  | Eşitlemede atlanıyor | 11 |
-| `Statistics Uploaded` | Boolean |  | İstatistikler gönderildi | 13 |
-| `Archived Sales Order` | Boolean |  | Arşivlenmiş satış siparişi | 14 |
-| `Archived Sales Order Updated` | Boolean |  | Arşivlenmiş satış siparişi güncellendi | 15 |
-
 ## User Task
 
 Kullanıcı görevleri
@@ -1618,6 +1228,9 @@ Kullanıcı görevleri
 
 | Alan | Tablo | Koşul |
 |---|---|---|
+| `Created By` | [`User`](30-platform.md#user) | User Security ID ile eşleşir |
+| `Assigned To` | [`User`](30-platform.md#user) | User Security ID ile eşleşir |
+| `Completed By` | [`User`](30-platform.md#user) | User Security ID ile eşleşir |
 | `User Task Group Assigned To` | [`User Task Group`](#user-task-group) | Code ile eşleşir |
 
 ## User Task Group
@@ -1738,3 +1351,1479 @@ Veri saklama kuralının ayrıntı satırları
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `Retention Period` | [`Retention Period`](#retention-period) | Code ile eşleşir |
+
+## Workflow Step Argument
+
+İş akışı adımının ayarları (onaylayan, vade, bildirim)
+
+> Tablo numarası 1523. SQL adı: Business Central'da `[ŞİRKET ADI$Workflow Step Argument$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Workflow Step Argument]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: E-Document Core `$e1d97edc-c239-46b4-8d84-6368bdf67c8b`.
+
+**Birincil anahtar:** `ID`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `ID` | Guid |  | Kimlik numarası | 1 |
+| `Type` | Option |  | Tür (0 Olay, 1 Yanıt) | 2 |
+| `General Journal Template Name` | Code | 10 | Genel günlük şablonu adı | 3 |
+| `General Journal Batch Name` | Code | 10 | Genel günlük grubu adı | 4 |
+| `Notification User ID` | Code | 50 | Bildirim gönderilecek kullanıcı | 5 |
+| `Notification User License Type` | Option |  | Bildirim kullanıcısının lisans türü (0 Tam kullanıcı, 1 Sınırlı kullanıcı, 2 Yalnızca cihaz kullanıcısı, 3 Windows grubu, 4 Dış kullanıcı); FlowField, SQL'de yok, kaynağı User | 6 |
+| `Response Function Name` | Code | 128 | Yanıt işlevinin adı | 7 |
+| `Notify Sender` | Boolean |  | Gönderene de bildir | 8 |
+| `Link Target Page` | Integer |  | Bağlantının açacağı sayfa | 9 |
+| `Custom Link` | Text | 250 | Özel bağlantı | 10 |
+| `Event Conditions` | Blob |  | Olay koşulları (süzgeç, XML) | 11 |
+| `Approver Type` | Enum |  | Onaylayan türü (0 Satış temsilcisi/satınalmacı, 1 Onaylayan, 2 İş akışı kullanıcı grubu) | 12 |
+| `Approver Limit Type` | Enum |  | Onay limiti türü (0 Onaylayan zinciri, 1 Doğrudan onaylayan, 2 İlk yetkili onaylayan, 3 Belirli onaylayan) | 13 |
+| `Workflow User Group Code` | Code | 20 | İş akışı kullanıcı grubu kodu | 14 |
+| `Due Date Formula` | DateFormula |  | Onay vadesi formülü | 15 |
+| `Message` | Text | 250 | İleti | 16 |
+| `Delegate After` | Option |  | Devretme süresi (0 Hiçbir zaman, 1 1 gün, 2 2 gün, 3 5 gün) | 17 |
+| `Show Confirmation Message` | Boolean |  | Onay iletisi göster | 18 |
+| `Table No.` | Integer |  | Tablo numarası | 19 |
+| `Field No.` | Integer |  | Alan numarası | 20 |
+| `Field Caption` | Text | 80 | Alan adı; FlowField, SQL'de yok, kaynağı Field | 21 |
+| `Approver User ID` | Code | 50 | Onaylayacak kullanıcı | 22 |
+| `Response Type` | Option |  | Yanıt türü (0 Beklenmiyor, 1 Kullanıcı kodu) | 23 |
+| `Response User ID` | Code | 50 | Yanıt verecek kullanıcı | 24 |
+| `Notification Entry Type` | Enum |  | Bildirim kaydı türü (0 Yeni kayıt, 1 Onay, 2 Gecikti) | 25 |
+| `Response Option Group` | Code | 20 | Yanıt seçenek grubu; FlowField, SQL'de yok, kaynağı Workflow Response | 100 |
+| `E-Document Service` | Code | 20 | E-belge hizmeti; E-Document Core eklentisi | 6134 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Type` | [`Workflow Step`](#workflow-step) | Type ile eşleşir; Argument = ID |
+| `General Journal Template Name` | [`Gen. Journal Template`](01-finans.md#gen-journal-template) | Name ile eşleşir |
+| `General Journal Batch Name` | [`Gen. Journal Batch`](01-finans.md#gen-journal-batch) | Name ile eşleşir; Journal Template Name = General Journal Template Name |
+| `Notification User ID` | [`User Setup`](#user-setup) | User ID ile eşleşir |
+| `Response Function Name` | [`Workflow Response`](#workflow-response) | Function Name ile eşleşir |
+| `Workflow User Group Code` | [`Workflow User Group`](#workflow-user-group) | Code ile eşleşir |
+| `Approver User ID` | [`User Setup`](#user-setup) | User ID ile eşleşir |
+| `Response User ID` | [`User Setup`](#user-setup) | User ID ile eşleşir |
+| `E-Document Service` | [`E-Document Service`](22-e-belge.md#e-document-service) | Code ile eşleşir |
+
+## Workflow Step Argument Archive
+
+Tamamlanan iş akışı adımlarının ayarları
+
+> Tablo numarası 1531. SQL adı: Business Central'da `[ŞİRKET ADI$Workflow Step Argument Archive$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Workflow Step Argument Archive]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: E-Document Core `$e1d97edc-c239-46b4-8d84-6368bdf67c8b`.
+
+**Birincil anahtar:** `ID`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `ID` | Guid |  | Kimlik numarası | 1 |
+| `Type` | Option |  | Tür (0 Olay, 1 Yanıt) | 2 |
+| `General Journal Template Name` | Code | 10 | Genel günlük şablonu adı | 3 |
+| `General Journal Batch Name` | Code | 10 | Genel günlük grubu adı | 4 |
+| `Notification User ID` | Code | 50 | Bildirim gönderilecek kullanıcı | 5 |
+| `Notification User License Type` | Option |  | Bildirim kullanıcısının lisans türü (0 Tam kullanıcı, 1 Sınırlı kullanıcı, 2 Yalnızca cihaz kullanıcısı, 3 Windows grubu, 4 Dış kullanıcı); FlowField, SQL'de yok, kaynağı User | 6 |
+| `Response Function Name` | Code | 128 | Yanıt işlevinin adı | 7 |
+| `Link Target Page` | Integer |  | Bağlantının açacağı sayfa | 9 |
+| `Custom Link` | Text | 250 | Özel bağlantı | 10 |
+| `Event Conditions` | Blob |  | Olay koşulları (süzgeç, XML) | 11 |
+| `Approver Type` | Enum |  | Onaylayan türü (0 Satış temsilcisi/satınalmacı, 1 Onaylayan, 2 İş akışı kullanıcı grubu) | 12 |
+| `Approver Limit Type` | Enum |  | Onay limiti türü (0 Onaylayan zinciri, 1 Doğrudan onaylayan, 2 İlk yetkili onaylayan, 3 Belirli onaylayan) | 13 |
+| `Workflow User Group Code` | Code | 20 | İş akışı kullanıcı grubu kodu | 14 |
+| `Due Date Formula` | DateFormula |  | Onay vadesi formülü | 15 |
+| `Message` | Text | 250 | İleti | 16 |
+| `Delegate After` | Option |  | Devretme süresi (0 Hiçbir zaman, 1 1 gün, 2 2 gün, 3 5 gün) | 17 |
+| `Show Confirmation Message` | Boolean |  | Onay iletisi göster | 18 |
+| `Table No.` | Integer |  | Tablo numarası | 19 |
+| `Field No.` | Integer |  | Alan numarası | 20 |
+| `Field Caption` | Text | 80 | Alan adı; FlowField, SQL'de yok, kaynağı Field | 21 |
+| `Approver User ID` | Code | 50 | Onaylayacak kullanıcı | 22 |
+| `Response Type` | Option |  | Yanıt türü (0 Beklenmiyor, 1 Kullanıcı kodu) | 23 |
+| `Response User ID` | Code | 50 | Yanıt verecek kullanıcı | 24 |
+| `Response Option Group` | Code | 20 | Yanıt seçenek grubu; FlowField, SQL'de yok, kaynağı Workflow Response | 100 |
+| `Original Record ID` | RecordId |  | Özgün kaydın RecordID değeri | 200 |
+| `E-Document Service` | Code | 20 | E-belge hizmeti; E-Document Core eklentisi | 6134 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `E-Document Service` | [`E-Document Service`](22-e-belge.md#e-document-service) | Code ile eşleşir |
+
+## Workflow Step Instance Archive
+
+Tamamlanan iş akışlarının adımları
+
+> Tablo numarası 1530. SQL adı: Business Central'da `[ŞİRKET ADI$Workflow Step Instance Archive$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Workflow Step Instance Archive]`.
+
+**Birincil anahtar:** `ID`, `Workflow Code`, `Workflow Step ID`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `ID` | Guid |  | Kimlik numarası | 1 |
+| `Workflow Code` | Code | 20 | İş akışı kodu | 2 |
+| `Workflow Step ID` | Integer |  | İş akışı adımı numarası | 3 |
+| `Description` | Text | 100 | Açıklama | 4 |
+| `Entry Point` | Boolean |  | Giriş noktası | 9 |
+| `Record ID` | RecordId |  | Kaydın RecordID değeri | 11 |
+| `Created Date-Time` | DateTime |  | Oluşturma zamanı | 12 |
+| `Created By User ID` | Code | 50 | Oluşturan kullanıcı | 13 |
+| `Last Modified Date-Time` | DateTime |  | Son değişiklik zamanı | 14 |
+| `Last Modified By User ID` | Code | 50 | Son değiştiren kullanıcı | 15 |
+| `Status` | Option |  | Durum (0 Etkin değil, 1 Etkin, 2 Tamamlandı, 3 Yok sayıldı, 4 İşleniyor) | 17 |
+| `Previous Workflow Step ID` | Integer |  | Önceki adım numarası | 18 |
+| `Next Workflow Step ID` | Integer |  | Sonraki adım numarası | 19 |
+| `Type` | Option |  | Tür (0 Olay, 1 Yanıt) | 21 |
+| `Function Name` | Code | 128 | İşlev adı | 22 |
+| `Argument` | Guid |  | Adım bağımsız değişkeni (GUID) | 23 |
+| `Original Workflow Code` | Code | 20 | İlk iş akışı kodu | 30 |
+| `Original Workflow Step ID` | Integer |  | İlk iş akışı adımı numarası | 31 |
+| `Sequence No.` | Integer |  | Sıra numarası | 32 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Last Modified By User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
+
+## Workflow Rule
+
+Alan değişikliğini izleyen iş akışı koşulları
+
+> Tablo numarası 1524. SQL adı: Business Central'da `[ŞİRKET ADI$Workflow Rule$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Workflow Rule]`.
+
+**Birincil anahtar:** `Workflow Code`, `Workflow Step ID`, `ID`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `ID` | Integer |  | Kimlik numarası | 1 |
+| `Table ID` | Integer |  | Tablo numarası | 2 |
+| `Field No.` | Integer |  | Alan numarası | 3 |
+| `Operator` | Option |  | Karşılaştırma işleci (0 Arttı, 1 Azaldı, 2 Değişti) | 4 |
+| `Workflow Code` | Code | 20 | İş akışı kodu | 8 |
+| `Workflow Step ID` | Integer |  | İş akışı adımı numarası | 9 |
+| `Field Caption` | Text | 250 | Alan adı; FlowField, SQL'de yok, kaynağı Field | 10 |
+| `Workflow Step Instance ID` | Guid |  | İş akışı adımı örneği (GUID) | 11 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Workflow Code` | [`Workflow`](#workflow) | Code ile eşleşir |
+| `Workflow Step ID` | [`Workflow Step`](#workflow-step) | ID ile eşleşir; Workflow Code = Workflow Code |
+
+## Workflow Category
+
+İş akışı kategorileri
+
+> Tablo numarası 1508. SQL adı: Business Central'da `[ŞİRKET ADI$Workflow Category$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Workflow Category]`.
+
+**Birincil anahtar:** `Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Code` | Code | 20 | Kod | 1 |
+| `Description` | Text | 100 | Açıklama | 2 |
+
+## Workflow - Record Change
+
+Onay bekleyen alan değişiklikleri
+
+> Tablo numarası 1525. SQL adı: Business Central'da `[ŞİRKET ADI$Workflow - Record Change$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Workflow - Record Change]`.
+
+**Birincil anahtar:** `Entry No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Entry No.` | Integer |  | Kayıt numarası | 1 |
+| `Table No.` | Integer |  | Tablo numarası | 2 |
+| `Field No.` | Integer |  | Alan numarası | 3 |
+| `Old Value` | Text | 250 | Eski değer | 4 |
+| `New Value` | Text | 250 | Yeni değer | 5 |
+| `Record ID` | RecordId |  | Kaydın RecordID değeri | 6 |
+| `Workflow Step Instance ID` | Guid |  | İş akışı adımı örneği (GUID) | 7 |
+| `Field Caption` | Text | 250 | Alan adı; FlowField, SQL'de yok, kaynağı Field | 8 |
+| `Inactive` | Boolean |  | Etkin değil | 9 |
+
+## Workflow Record Change Archive
+
+Sonuçlanan alan değişiklikleri
+
+> Tablo numarası 1526. SQL adı: Business Central'da `[ŞİRKET ADI$Workflow Record Change Archive$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Workflow Record Change Archive]`.
+
+**Birincil anahtar:** `Entry No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Entry No.` | Integer |  | Kayıt numarası | 1 |
+| `Table No.` | Integer |  | Tablo numarası | 2 |
+| `Field No.` | Integer |  | Alan numarası | 3 |
+| `Old Value` | Text | 250 | Eski değer | 4 |
+| `New Value` | Text | 250 | Yeni değer | 5 |
+| `Record ID` | RecordId |  | Kaydın RecordID değeri | 6 |
+| `Workflow Step Instance ID` | Guid |  | İş akışı adımı örneği (GUID) | 7 |
+| `Inactive` | Boolean |  | Etkin değil | 9 |
+
+## Workflow - Table Relation
+
+İş akışında tabloları birbirine bağlayan alanlar
+
+> Tablo numarası 1505. SQL adı: Business Central'da `[ŞİRKET ADI$Workflow - Table Relation$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Workflow - Table Relation]`.
+
+**Birincil anahtar:** `Table ID`, `Field ID`, `Related Table ID`, `Related Field ID`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Table ID` | Integer |  | Tablo numarası | 1 |
+| `Field ID` | Integer |  | Alan numarası | 2 |
+| `Related Table ID` | Integer |  | İlişkili tablo numarası | 3 |
+| `Related Field ID` | Integer |  | İlişkili alan numarası | 4 |
+| `Table Caption` | Text | 250 | Tablo adı; FlowField, SQL'de yok, kaynağı AllObjWithCaption | 5 |
+| `Field Caption` | Text | 250 | Alan adı; FlowField, SQL'de yok, kaynağı Field | 6 |
+| `Related Table Caption` | Text | 250 | İlişkili tablo adı; FlowField, SQL'de yok, kaynağı AllObjWithCaption | 7 |
+| `Related Field Caption` | Text | 250 | İlişkili alan adı; FlowField, SQL'de yok, kaynağı Field | 8 |
+
+## Workflow Table Relation Value
+
+Çalışan iş akışında bağlantı alanlarının değerleri
+
+> Tablo numarası 1506. SQL adı: Business Central'da `[ŞİRKET ADI$Workflow Table Relation Value$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Workflow Table Relation Value]`.
+
+**Birincil anahtar:** `Workflow Step Instance ID`, `Workflow Code`, `Workflow Step ID`, `Table ID`, `Field ID`, `Related Table ID`, `Related Field ID`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Workflow Step Instance ID` | Guid |  | İş akışı adımı örneği (GUID) | 1 |
+| `Workflow Code` | Code | 20 | İş akışı kodu | 2 |
+| `Workflow Step ID` | Integer |  | İş akışı adımı numarası | 3 |
+| `Table ID` | Integer |  | Tablo numarası | 4 |
+| `Field ID` | Integer |  | Alan numarası | 5 |
+| `Related Table ID` | Integer |  | İlişkili tablo numarası | 6 |
+| `Related Field ID` | Integer |  | İlişkili alan numarası | 7 |
+| `Value` | Text | 250 | Değer | 8 |
+| `Record ID` | RecordId |  | Kaydın RecordID değeri | 9 |
+
+## WF Event/Response Combination
+
+Hangi olaydan sonra hangi yanıtın gelebileceği
+
+> Tablo numarası 1509. SQL adı: Business Central'da `[ŞİRKET ADI$WF Event_Response Combination$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$WF Event_Response Combination]`.
+
+**Birincil anahtar:** `Type`, `Function Name`, `Predecessor Type`, `Predecessor Function Name`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Type` | Option |  | Tür (0 Olay, 1 Yanıt) | 1 |
+| `Function Name` | Code | 128 | İşlev adı | 2 |
+| `Predecessor Type` | Option |  | Önceki öğenin türü (0 Olay, 1 Yanıt) | 3 |
+| `Predecessor Function Name` | Code | 128 | Önceki işlevin adı | 4 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Function Name` | [`Workflow Event`](#workflow-event) | Function Name ile eşleşir; Type = Event iken |
+| `Function Name` | [`Workflow Response`](#workflow-response) | Function Name ile eşleşir; Type = Response iken |
+| `Predecessor Function Name` | [`Workflow Event`](#workflow-event) | Function Name ile eşleşir; Predecessor Type = Event iken |
+| `Predecessor Function Name` | [`Workflow Response`](#workflow-response) | Function Name ile eşleşir; Predecessor Type = Response iken |
+
+## Workflow Event Queue
+
+Sırada bekleyen iş akışı olayları
+
+> Tablo numarası 1522. SQL adı: Business Central'da `[ŞİRKET ADI$Workflow Event Queue$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Workflow Event Queue]`.
+
+**Birincil anahtar:** `ID`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `ID` | Integer |  | Kimlik numarası | 1 |
+| `Session ID` | Integer |  | Oturum numarası | 2 |
+| `Step Record ID` | RecordId |  | Bekleyen adımın RecordID değeri | 3 |
+| `Record ID` | RecordId |  | Kaydın RecordID değeri | 4 |
+| `Status` | Option |  | Durum (0 Sırada, 1 Çalışıyor, 2 Çalıştı) | 5 |
+| `Record Index` | Integer |  | Kaydın bellekteki sırası | 6 |
+| `xRecord Index` | Integer |  | Önceki kaydın bellekteki sırası | 7 |
+
+## Workflow Webhook Entry
+
+Power Automate gibi dış iş akışlarına gönderilen onaylar
+
+> Tablo numarası 467. SQL adı: Business Central'da `[ŞİRKET ADI$Workflow Webhook Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Workflow Webhook Entry]`.
+
+**Birincil anahtar:** `Entry No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Entry No.` | Integer |  | Kayıt numarası | 1 |
+| `Workflow Step Instance ID` | Guid |  | İş akışı adımı örneği (GUID) | 3 |
+| `Initiated By User ID` | Code | 50 | Başlatan kullanıcı | 5 |
+| `Response` | Option |  | Alınan yanıt (0 Beklenmiyor, 1 Bekliyor, 2 İptal, 3 Devam, 4 Reddet) | 7 |
+| `Response Argument` | Guid |  | Yanıtın bağımsız değişkeni (GUID) | 8 |
+| `Date-Time Initiated` | DateTime |  | Başlatma zamanı | 9 |
+| `Last Date-Time Modified` | DateTime |  | Son değişiklik zamanı | 11 |
+| `Last Modified By User ID` | Code | 50 | Son değiştiren kullanıcı | 13 |
+| `Data ID` | Guid |  | İlgili kaydın kimliği | 15 |
+| `Record ID` | RecordId |  | Kaydın RecordID değeri | 17 |
+
+## Workflow Webhook Notification
+
+Dış iş akışına gönderilen bildirimler
+
+> Tablo numarası 468. SQL adı: Business Central'da `[ŞİRKET ADI$Workflow Webhook Notification$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Workflow Webhook Notification]`.
+
+**Birincil anahtar:** `Notification No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Notification No.` | Integer |  | Bildirim numarası | 1 |
+| `Workflow Step Instance ID` | Guid |  | İş akışı adımı örneği (GUID) | 2 |
+| `Date-Time Created` | DateTime |  | Oluşturma zamanı | 3 |
+| `Created By User ID` | Code | 50 | Oluşturan kullanıcı | 4 |
+| `Status` | Option |  | Durum (0 Bekliyor, 1 Gönderildi, 2 Başarısız) | 5 |
+| `Error Message` | Text | 250 | Hata iletisi | 6 |
+| `Error Details` | Blob |  | Hata ayrıntısı | 7 |
+
+## Workflow Webhook Subscription
+
+Dış iş akışlarının abonelikleri
+
+> Tablo numarası 469. SQL adı: Business Central'da `[ŞİRKET ADI$Workflow Webhook Subscription$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Workflow Webhook Subscription]`.
+
+**Birincil anahtar:** `Id`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Id` | Guid |  | Kayıt kimliği (GUID) | 1 |
+| `WF Definition Id` | Code | 20 | Dış iş akışı tanımının kimliği | 2 |
+| `Conditions` | Blob |  | Koşullar | 3 |
+| `Notification Url` | Blob |  | Bildirim adresi | 4 |
+| `Enabled` | Boolean |  | Etkin | 5 |
+| `User Id` | Code | 50 | Kullanıcı | 6 |
+| `Client Id` | Guid |  | Uygulama (istemci) kimliği | 7 |
+| `Client Type` | Text | 50 | İstemci türü | 8 |
+| `Event Code` | Code | 128 | Olay kodu | 9 |
+| `Created Date` | DateTime |  | Oluşturma tarihi | 10 |
+
+## Overdue Approval Entry
+
+Gecikmiş onaylar için gönderilen hatırlatmalar
+
+> Tablo numarası 458. SQL adı: Business Central'da `[ŞİRKET ADI$Overdue Approval Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Overdue Approval Entry]`.
+
+**Birincil anahtar:** `Table ID`, `Document Type`, `Document No.`, `Sequence No.`, `Sent Date`, `Sent Time`, `Record ID to Approve`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Table ID` | Integer |  | Tablo numarası | 1 |
+| `Document Type` | Enum |  | Belge türü (0 Teklif, 1 Sipariş, 2 Fatura, 3 Alacak dekontu, 4 Çerçeve sipariş, 5 İade siparişi, 6 boş, 7 Ödeme, 20400 Kalite muayenesi) | 2 |
+| `Document No.` | Code | 20 | Belge numarası | 3 |
+| `Sent to ID` | Code | 50 | Gönderilen kullanıcı | 4 |
+| `Sent Time` | Time |  | Gönderme saati | 5 |
+| `Sent Date` | Date |  | Gönderme tarihi | 6 |
+| `E-Mail` | Text | 100 | E-posta | 7 |
+| `Sent to Name` | Text | 30 | Gönderilen kişinin adı | 8 |
+| `Sequence No.` | Integer |  | Sıra numarası | 9 |
+| `Due Date` | Date |  | Vade tarihi | 10 |
+| `Approver ID` | Code | 50 | Onaylayacak kullanıcı | 11 |
+| `Approval Code` | Code | 20 | Onay kodu | 12 |
+| `Approval Type` | Enum |  | Onay türü (0 İş akışı kullanıcı grubu, 1 Satış/satınalma temsilcisi, 2 Onaylayan) | 13 |
+| `Limit Type` | Enum |  | Limit türü (0 Onay limitleri, 1 Kredi limitleri, 2 Talep limitleri, 3 Limitsiz) | 14 |
+| `Record ID to Approve` | RecordId |  | Onaylanacak kaydın RecordID değeri | 15 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Document No.` | [`Sales Header`](05-satis.md#sales-header) | No. ile eşleşir; Document Type = Document Type; Table ID = 36 iken |
+| `Document No.` | [`Purchase Header`](06-satinalma.md#purchase-header) | No. ile eşleşir; Document Type = Document Type; Table ID = 38 iken |
+| `Sent to ID` | [`User Setup`](#user-setup) | User ID ile eşleşir |
+| `Approver ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
+
+## Notification Schedule
+
+Kullanıcıya bildirim gönderme zamanı
+
+> Tablo numarası 1513. SQL adı: Business Central'da `[ŞİRKET ADI$Notification Schedule$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Notification Schedule]`.
+
+**Birincil anahtar:** `User ID`, `Notification Type`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `User ID` | Code | 50 | Kullanıcı | 1 |
+| `Notification Type` | Enum |  | Bildirim türü (0 Yeni kayıt, 1 Onay, 2 Gecikti) | 2 |
+| `Recurrence` | Enum |  | Yineleme (0 Hemen, 1 Günlük, 2 Haftalık, 3 Aylık) | 3 |
+| `Time` | Time |  | Saat | 4 |
+| `Daily Frequency` | Option |  | Günlük sıklık (0 Haftanın günü, 1 Günlük) | 5 |
+| `Monday` | Boolean |  | Pazartesi günü | 6 |
+| `Tuesday` | Boolean |  | Salı günü | 7 |
+| `Wednesday` | Boolean |  | Çarşamba günü | 8 |
+| `Thursday` | Boolean |  | Perşembe günü | 9 |
+| `Friday` | Boolean |  | Cuma günü | 10 |
+| `Saturday` | Boolean |  | Cumartesi günü | 11 |
+| `Sunday` | Boolean |  | Pazar günü | 12 |
+| `Date of Month` | Integer |  | Ayın hangi günü | 13 |
+| `Monthly Notification Date` | Option |  | Aylık bildirim günü (0 İlk iş günü, 1 Son iş günü, 2 Özel) | 14 |
+| `Last Scheduled Job` | Guid |  | Son zamanlanan iş | 15 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `User ID` | [`User Setup`](#user-setup) | User ID ile eşleşir |
+| `Last Scheduled Job` | [`Job Queue Entry`](#job-queue-entry) | ID ile eşleşir |
+
+## Sent Notification Entry
+
+Gönderilmiş bildirimler
+
+> Tablo numarası 1514. SQL adı: Business Central'da `[ŞİRKET ADI$Sent Notification Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Sent Notification Entry]`.
+
+**Birincil anahtar:** `ID`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `ID` | Integer |  | Kimlik numarası | 1 |
+| `Type` | Enum |  | Tür (0 Yeni kayıt, 1 Onay, 2 Gecikti) | 3 |
+| `Recipient User ID` | Code | 50 | Alıcı kullanıcı | 4 |
+| `Triggered By Record` | RecordId |  | Bildirimi başlatan kayıt | 5 |
+| `Link Target Page` | Integer |  | Bağlantının açacağı sayfa | 6 |
+| `Custom Link` | Text | 250 | Özel bağlantı | 7 |
+| `Created Date-Time` | DateTime |  | Oluşturma zamanı | 9 |
+| `Created By` | Code | 50 | Oluşturan kullanıcı | 10 |
+| `Sent Date-Time` | DateTime |  | Gönderme zamanı | 11 |
+| `Notification Content` | Blob |  | Bildirimin içeriği | 12 |
+| `Notification Method` | Enum |  | Bildirim yöntemi (0 E-posta, 1 Not) | 13 |
+| `Aggregated with Entry` | Integer |  | Birleştirildiği bildirim numarası | 14 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Created By` | [`User`](30-platform.md#user) | User Name ile eşleşir |
+| `Aggregated with Entry` | [`Sent Notification Entry`](#sent-notification-entry) | ID ile eşleşir |
+
+## My Notifications
+
+Kullanıcının açtığı ve kapattığı bildirimler
+
+> Tablo numarası 1518. SQL adı: Business Central'da `[ŞİRKET ADI$My Notifications$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$My Notifications]`.
+
+**Birincil anahtar:** `User Id`, `Notification Id`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `User Id` | Code | 50 | Kullanıcı | 1 |
+| `Notification Id` | Guid |  | Bildirim kimliği | 2 |
+| `Apply to Table Id` | Integer |  | Uygulanan tablo numarası | 3 |
+| `Enabled` | Boolean |  | Etkin | 4 |
+| `Apply to Table Filter` | Blob |  | Uygulanan tablo süzgeci | 5 |
+| `Name` | Text | 128 | Ad | 6 |
+| `Description` | Blob |  | Açıklama | 7 |
+
+## Job Queue Notification Setup
+
+İş kuyruğu hata bildirimi ayarı (tek satır)
+
+> Tablo numarası 9066. SQL adı: Business Central'da `[ŞİRKET ADI$Job Queue Notification Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Job Queue Notification Setup]`.
+
+**Birincil anahtar:** 
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Id` | Integer |  | Kayıt numarası | 1 |
+| `NotifyUserInitiatingTask` | Boolean |  | İşi başlatan kullanıcıya bildir | 2 |
+| `NotifyJobQueueAdmin` | Boolean |  | İş kuyruğu yöneticisine bildir | 3 |
+| `InProductNotification` | Boolean |  | Program içinde bildir | 4 |
+| `PowerAutomateFlowNotification` | Boolean |  | Power Automate akışıyla bildir | 5 |
+| `NotifyWhenJobFailed` | Boolean |  | İş hata verince bildir | 6 |
+| `NotifyAfterThreshold` | Boolean |  | Eşik aşılınca bildir | 7 |
+| `Threshold1` | Decimal |  | 1. eşik | 8 |
+| `Threshold2` | Decimal |  | 2. eşik | 9 |
+
+## Job Queue Notified Admin
+
+İş kuyruğu hatası bildirilen yöneticiler
+
+> Tablo numarası 9067. SQL adı: Business Central'da `[ŞİRKET ADI$Job Queue Notified Admin$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Job Queue Notified Admin]`.
+
+**Birincil anahtar:** 
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `User Name` | Code | 50 | Kullanıcı adı | 1 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `User Name` | [`User`](30-platform.md#user) | User Name ile eşleşir |
+
+## Incoming Document Approver
+
+Gelen belgeleri onaylayabilen kullanıcılar
+
+> Tablo numarası 132. SQL adı: Business Central'da `[ŞİRKET ADI$Incoming Document Approver$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Incoming Document Approver]`.
+
+**Birincil anahtar:** `User ID`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `User ID` | Guid |  | Kullanıcı | 1 |
+
+## Incoming Documents Setup
+
+Gelen belge kurulumu (tek satır)
+
+> Tablo numarası 131. SQL adı: Business Central'da `[ŞİRKET ADI$Incoming Documents Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Incoming Documents Setup]`.
+
+**Birincil anahtar:** `Primary Key`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Primary Key` | Code | 10 | Birincil anahtar (tabloda tek satır vardır, değeri boştur) | 1 |
+| `General Journal Template Name` | Code | 10 | Genel günlük şablonu adı | 2 |
+| `General Journal Batch Name` | Code | 10 | Genel günlük grubu adı | 3 |
+| `Require Approval To Create` | Boolean |  | Belge oluşturmak için onay zorunlu | 5 |
+| `Require Approval To Post` | Boolean |  | Kaydetmek için onay zorunlu | 6 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `General Journal Template Name` | [`Gen. Journal Template`](01-finans.md#gen-journal-template) | Name ile eşleşir |
+| `General Journal Batch Name` | [`Gen. Journal Batch`](01-finans.md#gen-journal-batch) | Name ile eşleşir; Journal Template Name = General Journal Template Name |
+
+## OCR Service Setup
+
+OCR hizmeti kurulumu (tek satır)
+
+> Tablo numarası 1270. SQL adı: Business Central'da `[ŞİRKET ADI$OCR Service Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$OCR Service Setup]`.
+
+**Birincil anahtar:** `Primary Key`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Primary Key` | Code | 10 | Birincil anahtar (tabloda tek satır vardır, değeri boştur) | 1 |
+| `User Name` | Text | 50 | Kullanıcı adı | 2 |
+| `Password Key` | Guid |  | Parolanın saklama kimliği | 3 |
+| `Sign-up URL` | Text | 250 | Kayıt olma adresi | 4 |
+| `Service URL` | Text | 250 | Hizmet adresi | 5 |
+| `Sign-in URL` | Text | 250 | Oturum açma adresi | 6 |
+| `Authorization Key` | Guid |  | Yetki anahtarının saklama kimliği | 7 |
+| `Customer Name` | Text | 80 | Müşteri adı | 8 |
+| `Customer ID` | Text | 50 | Müşteri kimliği | 9 |
+| `Customer Status` | Text | 30 | Müşteri durumu | 10 |
+| `Organization ID` | Text | 50 | Kuruluş kimliği | 11 |
+| `Default OCR Doc. Template` | Code | 20 | Varsayılan OCR belge şablonu | 12 |
+| `Enabled` | Boolean |  | Etkin | 13 |
+| `Master Data Sync Enabled` | Boolean |  | Kart verileri eşitleniyor | 14 |
+| `Master Data Last Sync` | DateTime |  | Kart verilerinin son eşitlenme zamanı | 15 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Default OCR Doc. Template` | [`OCR Service Document Template`](#ocr-service-document-template) | Code ile eşleşir |
+
+## OCR Service Document Template
+
+OCR belge şablonları
+
+> Tablo numarası 1271. SQL adı: Business Central'da `[ŞİRKET ADI$OCR Service Document Template$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$OCR Service Document Template]`.
+
+**Birincil anahtar:** `Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Code` | Code | 20 | Kod | 1 |
+| `Name` | Text | 50 | Ad | 2 |
+
+## Doc. Exch. Service Setup
+
+Belge alışverişi hizmeti kurulumu (tek satır)
+
+> Tablo numarası 1275. SQL adı: Business Central'da `[ŞİRKET ADI$Doc_ Exch_ Service Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Doc_ Exch_ Service Setup]`.
+
+**Birincil anahtar:** `Primary Key`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Primary Key` | Code | 10 | Birincil anahtar (tabloda tek satır vardır, değeri boştur) | 1 |
+| `Sign-up URL` | Text | 250 | Kayıt olma adresi | 4 |
+| `Service URL` | Text | 250 | Hizmet adresi | 5 |
+| `Sign-in URL` | Text | 250 | Oturum açma adresi | 6 |
+| `User Agent` | Text | 30 | İstemci tanımı (User Agent) | 12 |
+| `Client Id` | Text | 250 | Uygulama (istemci) kimliği | 13 |
+| `Client Secret Key` | Guid |  | İstemci gizli bilgisinin saklama anahtarı | 14 |
+| `Redirect URL` | Text | 250 | Yönlendirme adresi | 15 |
+| `Auth URL` | Text | 250 | Kimlik doğrulama adresi | 16 |
+| `Token URL` | Text | 250 | Belirteç adresi | 17 |
+| `Access Token Key` | Guid |  | Erişim belirtecinin saklama anahtarı | 18 |
+| `Refresh Token Key` | Guid |  | Yenileme belirtecinin saklama anahtarı | 19 |
+| `Enabled` | Boolean |  | Etkin | 20 |
+| `Log Web Requests` | Boolean |  | Web isteklerini günlüğe yaz | 21 |
+| `Token Subject` | Text | 250 | Belirtecin sahibi | 24 |
+| `Token Issued At` | DateTime |  | Belirtecin veriliş zamanı | 25 |
+| `Id Token` | Text | 1024 | Kimlik belirtecinin saklama anahtarı | 27 |
+| `Token Expired` | Boolean |  | Belirtecin süresi doldu | 28 |
+
+## Report Inbox
+
+Arka planda çalışan raporların çıktıları
+
+> Tablo numarası 477. SQL adı: Business Central'da `[ŞİRKET ADI$Report Inbox$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Report Inbox]`.
+
+**Birincil anahtar:** `Entry No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Entry No.` | Integer |  | Kayıt numarası | 1 |
+| `User ID` | Text | 65 | Kullanıcı | 2 |
+| `Report Output` | Blob |  | Rapor çıktısı | 3 |
+| `Created Date-Time` | DateTime |  | Oluşturma zamanı | 4 |
+| `Job Queue Log Entry ID` | Guid |  | İş kuyruğu günlük kaydı kaydının SystemId değeri | 5 |
+| `Output Type` | Enum |  | Çıktı türü (0 PDF, 1 Word, 2 Excel, 3 ZIP) | 6 |
+| `Description` | Text | 250 | Açıklama | 7 |
+| `Report ID` | Integer |  | Rapor numarası | 8 |
+| `Report Name` | Text | 250 | Raporun adı; FlowField, SQL'de yok, kaynağı AllObjWithCaption | 9 |
+| `Read` | Boolean |  | Okundu | 10 |
+
+## Email Message Attachment
+
+E-posta ekleri
+
+> Tablo numarası 8904. SQL adı: `[ŞİRKET ADI$Email Message Attachment$63ca2fa4-4f03-4f2b-a480-172fef340d3f]` (System Application uygulaması).
+
+**Birincil anahtar:** `Id`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Id` | BigInteger |  | Kayıt numarası | 1 |
+| `Email Message Id` | Guid |  | E-posta iletisi numarası | 2 |
+| `Attachment Name` | Text | 250 | Ek adı | 4 |
+| `Content Type` | Text | 250 | İçerik türü | 5 |
+| `InLine` | Boolean |  | Gövde içinde gösterilir | 6 |
+| `Content Id` | Text | 40 | İçerik kimliği | 7 |
+| `Length` | Integer |  | Uzunluk | 8 |
+| `Data` | Media |  | Ek verisi | 9 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Email Message Id` | [`Email Message`](#email-message) | Id ile eşleşir |
+
+## Email Related Record
+
+E-postanın ilgili olduğu kayıtlar
+
+> Tablo numarası 8909. SQL adı: `[ŞİRKET ADI$Email Related Record$63ca2fa4-4f03-4f2b-a480-172fef340d3f]` (System Application uygulaması).
+
+**Birincil anahtar:** `Table Id`, `System Id`, `Email Message Id`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Email Message Id` | Guid |  | E-posta iletisi numarası | 1 |
+| `Table Id` | Integer |  | Tablo numarası | 2 |
+| `System Id` | Guid |  | İlgili kaydın SystemId değeri | 3 |
+| `Relation Type` | Enum |  | İlişki türü (0 Asıl kaynak, 1 İlişkili kayıt) | 4 |
+| `Relation Origin` | Enum |  | İlişkinin kaynağı (0 E-posta yazılırken, 1 Adres seçilirken) | 5 |
+
+## Email Error
+
+E-posta gönderim hataları
+
+> Tablo numarası 8901. SQL adı: `[ŞİRKET ADI$Email Error$63ca2fa4-4f03-4f2b-a480-172fef340d3f]` (System Application uygulaması).
+
+**Birincil anahtar:** `Id`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Id` | Integer |  | Kayıt numarası | 1 |
+| `Outbox Id` | BigInteger |  | Giden kutusu kayıt numarası | 2 |
+| `Error Message` | Blob |  | Hata iletisi | 3 |
+| `Error Callstack` | Blob |  | Hata çağrı yığını | 4 |
+| `Error Timestamp` | DateTime |  | Hata zamanı | 5 |
+| `Retry No.` | Integer |  | Yeniden deneme numarası | 6 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Outbox Id` | [`Email Outbox`](#email-outbox) | Id ile eşleşir |
+
+## Email Retry
+
+E-posta yeniden gönderme denemeleri
+
+> Tablo numarası 8890. SQL adı: `[ŞİRKET ADI$Email Retry$63ca2fa4-4f03-4f2b-a480-172fef340d3f]` (System Application uygulaması).
+
+**Birincil anahtar:** `Id`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Id` | BigInteger |  | Kayıt numarası | 1 |
+| `Message Id` | Guid |  | İletinin kimliği | 2 |
+| `Account Id` | Guid |  | E-posta hesabının kimliği | 3 |
+| `Connector` | Enum |  | Bağlayıcı | 4 |
+| `User Security Id` | Guid |  | Kullanıcının güvenlik numarası (GUID) | 5 |
+| `Description` | Text | 2048 | Açıklama | 6 |
+| `Status` | Enum |  | Durum (0 boş, 1 Taslak, 2 Bekliyor, 3 İşleniyor, 4 Başarısız) | 7 |
+| `Task Scheduler Id` | Guid |  | Zamanlanmış görev numarası | 8 |
+| `Sender` | Code | 50 | Gönderen; FlowField, SQL'de yok, kaynağı User | 9 |
+| `Date Queued` | DateTime |  | Kuyruğa giriş zamanı | 10 |
+| `Date Failed` | DateTime |  | Başarısız olma zamanı | 11 |
+| `Send From` | Text | 250 | Gönderen adres | 12 |
+| `Error Message` | Text | 2048 | Hata iletisi | 13 |
+| `Date Sending` | DateTime |  | Gönderme zamanı | 14 |
+| `Retry No.` | Integer |  | Yeniden deneme numarası | 15 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Message Id` | [`Email Message`](#email-message) | Id ile eşleşir |
+
+## Email Inbox
+
+Alınan e-postalar
+
+> Tablo numarası 8886. SQL adı: `[ŞİRKET ADI$Email Inbox$63ca2fa4-4f03-4f2b-a480-172fef340d3f]` (System Application uygulaması).
+
+**Birincil anahtar:** `Id`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Id` | BigInteger |  | Kayıt numarası | 1 |
+| `Message Id` | Guid |  | İletinin kimliği | 2 |
+| `Account Id` | Guid |  | E-posta hesabının kimliği | 3 |
+| `Connector` | Enum |  | Bağlayıcı | 4 |
+| `User Security Id` | Guid |  | Kullanıcının güvenlik numarası (GUID) | 5 |
+| `Description` | Text | 2048 | Açıklama | 6 |
+| `Conversation Id` | Text | 2048 | Yazışma kimliği | 7 |
+| `External Message Id` | Text | 2048 | Dış ileti kimliği | 8 |
+| `Sender Name` | Text | 250 | Gönderenin adı | 9 |
+| `Sender Address` | Text | 250 | Gönderenin adresi | 10 |
+| `Received DateTime` | DateTime |  | Alınma zamanı | 11 |
+| `Sent DateTime` | DateTime |  | Gönderilme zamanı | 12 |
+| `Is Read` | Boolean |  | Okundu | 13 |
+| `Is Draft` | Boolean |  | Taslak | 14 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Message Id` | [`Email Message`](#email-message) | Id ile eşleşir |
+
+## Email Rate Limit
+
+E-posta hesabının gönderim sınırları
+
+> Tablo numarası 8912. SQL adı: `[ŞİRKET ADI$Email Rate Limit$63ca2fa4-4f03-4f2b-a480-172fef340d3f]` (System Application uygulaması).
+
+**Birincil anahtar:** `Account Id`, `Connector`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Account Id` | Guid |  | E-posta hesabının kimliği | 1 |
+| `Email Address` | Text | 2048 | E-posta adresi | 2 |
+| `Rate Limit` | Integer |  | Dakikadaki gönderim sınırı | 3 |
+| `Connector` | Enum |  | Bağlayıcı | 4 |
+| `Concurrency Limit` | Integer |  | Eşzamanlı gönderim sınırı | 5 |
+| `Max. Retry Limit` | Integer |  | En çok yeniden deneme | 6 |
+
+## Email View Policy
+
+Kullanıcının hangi e-postaları görebileceği
+
+> Tablo numarası 8930. SQL adı: `[ŞİRKET ADI$Email View Policy$63ca2fa4-4f03-4f2b-a480-172fef340d3f]` (System Application uygulaması).
+
+**Birincil anahtar:** `User Security ID`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `User Security ID` | Guid |  | Kullanıcının güvenlik numarası (GUID) | 1 |
+| `User ID` | Code | 50 | Kullanıcı | 2 |
+| `Email View Policy` | Enum |  | Görüntüleme kuralı (0 Kendi e-postaları, 1 Bütün e-postalar, 2 İlişkili kayıtların hepsine erişimi varsa, 3 İlişkili kayıtlardan birine erişimi varsa) | 3 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
+
+## Email Scenario Attachments
+
+E-posta senaryosunun varsayılan ekleri
+
+> Tablo numarası 8911. SQL adı: `[ŞİRKET ADI$Email Scenario Attachments$63ca2fa4-4f03-4f2b-a480-172fef340d3f]` (System Application uygulaması).
+
+**Birincil anahtar:** `Id`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Id` | BigInteger |  | Kayıt numarası | 1 |
+| `Scenario` | Enum |  | Senaryo | 2 |
+| `Attachment Name` | Text | 250 | Ek adı | 3 |
+| `Email Attachment` | Media |  | E-posta eki | 4 |
+| `AttachmentDefaultStatus` | Boolean |  | Ek varsayılan olarak gelsin | 5 |
+
+## User Task Group Member
+
+Görev grubunun üyeleri
+
+> Tablo numarası 1176. SQL adı: Business Central'da `[ŞİRKET ADI$User Task Group Member$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$User Task Group Member]`.
+
+**Birincil anahtar:** `User Task Group Code`, `User Security ID`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `User Task Group Code` | Code | 20 | Görev grubu kodu | 1 |
+| `User Security ID` | Guid |  | Kullanıcının güvenlik numarası (GUID) | 2 |
+| `User Name` | Code | 50 | Kullanıcı adı; FlowField, SQL'de yok, kaynağı User | 3 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `User Task Group Code` | [`User Task Group`](#user-task-group) | Code ile eşleşir |
+| `User Security ID` | [`User`](30-platform.md#user) | User Security ID ile eşleşir |
+
+## User Login
+
+Kullanıcıların ilk ve son oturum tarihleri
+
+> Tablo numarası 9008. SQL adı: `[ŞİRKET ADI$User Login$63ca2fa4-4f03-4f2b-a480-172fef340d3f]` (System Application uygulaması).
+
+**Birincil anahtar:** `User SID`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `User SID` | Guid |  | Kullanıcının güvenlik numarası (GUID) | 1 |
+| `First Login Date` | Date |  | İlk oturum tarihi | 2 |
+| `Penultimate Login Date` | DateTime |  | Sondan bir önceki oturum tarihi | 3 |
+| `Last Login Date` | DateTime |  | Son oturum tarihi | 4 |
+
+## User Plan
+
+Kullanıcıların lisans planları
+
+> Tablo numarası 9005. SQL adı: `[User Plan$63ca2fa4-4f03-4f2b-a480-172fef340d3f]` (System Application uygulaması).
+
+> Şirketten bağımsızdır, bütün şirketler aynı tabloyu kullanır; SQL adında şirket adı yoktur.
+
+**Birincil anahtar:** `Plan ID`, `User Security ID`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `User Security ID` | Guid |  | Kullanıcının güvenlik numarası (GUID) | 1 |
+| `Plan ID` | Guid |  | Lisans planı kimliği | 2 |
+| `User Name` | Code | 50 | Kullanıcı adı; FlowField, SQL'de yok, kaynağı User | 10 |
+| `User Full Name` | Text | 80 | Kullanıcının tam adı; FlowField, SQL'de yok, kaynağı User | 11 |
+| `Plan Name` | Text | 50 | Lisans planı adı; FlowField, SQL'de yok, kaynağı Plan | 12 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `User Security ID` | [`User`](30-platform.md#user) | User Security ID ile eşleşir |
+| `Plan ID` | [`Plan`](#plan) | Plan ID ile eşleşir |
+
+## Plan
+
+Lisans planları
+
+> Tablo numarası 9004. SQL adı: `[Plan$63ca2fa4-4f03-4f2b-a480-172fef340d3f]` (System Application uygulaması).
+
+> Şirketten bağımsızdır, bütün şirketler aynı tabloyu kullanır; SQL adında şirket adı yoktur.
+
+**Birincil anahtar:** `Plan ID`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Plan ID` | Guid |  | Lisans planı kimliği | 1 |
+| `Name` | Text | 50 | Ad | 2 |
+| `Role Center ID` | Integer |  | Varsayılan rol merkezi numarası | 3 |
+
+## Default Permission Set In Plan
+
+Lisans planının varsayılan yetki kümeleri
+
+> Tablo numarası 9019. SQL adı: `[Default Permission Set In Plan$63ca2fa4-4f03-4f2b-a480-172fef340d3f]` (System Application uygulaması).
+
+> Şirketten bağımsızdır, bütün şirketler aynı tabloyu kullanır; SQL adında şirket adı yoktur.
+
+**Birincil anahtar:** `Plan ID`, `Role ID`, `Scope`, `App ID`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Plan ID` | Guid |  | Lisans planı kimliği | 2 |
+| `Role ID` | Code | 20 | Yetki kümesi kodu | 3 |
+| `Role Name` | Text | 30 | Yetki kümesi adı; FlowField, SQL'de yok, kaynağı Aggregate Permission Set | 4 |
+| `App ID` | Guid |  | Uzantı kimliği | 5 |
+| `App Name` | Text | 250 | Uzantı adı; FlowField, SQL'de yok, kaynağı Published Application | 6 |
+| `Scope` | Option |  | Yetki kümesinin kapsamı (0 Sistem, 1 Kiracı) | 7 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Plan ID` | [`Plan`](#plan) | Plan ID ile eşleşir |
+
+## Custom Permission Set In Plan
+
+Lisans planına şirketin eklediği yetki kümeleri
+
+> Tablo numarası 9018. SQL adı: `[Custom Permission Set In Plan$63ca2fa4-4f03-4f2b-a480-172fef340d3f]` (System Application uygulaması).
+
+> Şirketten bağımsızdır, bütün şirketler aynı tabloyu kullanır; SQL adında şirket adı yoktur.
+
+**Birincil anahtar:** `Id`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Id` | Integer |  | Kayıt numarası | 1 |
+| `Plan ID` | Guid |  | Lisans planı kimliği | 2 |
+| `Role ID` | Code | 20 | Yetki kümesi kodu | 3 |
+| `Role Name` | Text | 30 | Yetki kümesi adı; FlowField, SQL'de yok, kaynağı Aggregate Permission Set | 4 |
+| `App ID` | Guid |  | Uzantı kimliği | 5 |
+| `App Name` | Text | 250 | Uzantı adı; FlowField, SQL'de yok, kaynağı Published Application | 6 |
+| `Scope` | Option |  | Yetki kümesinin kapsamı (0 Sistem, 1 Kiracı) | 7 |
+| `Company Name` | Text | 30 | Şirket adı | 8 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Plan ID` | [`Plan`](#plan) | Plan ID ile eşleşir |
+| `Company Name` | [`Company`](30-platform.md#company) | Name ile eşleşir |
+
+## Security Group
+
+Yetki verilen Microsoft Entra veya Windows grupları
+
+> Tablo numarası 9020. SQL adı: `[Security Group$63ca2fa4-4f03-4f2b-a480-172fef340d3f]` (System Application uygulaması).
+
+> Şirketten bağımsızdır, bütün şirketler aynı tabloyu kullanır; SQL adında şirket adı yoktur.
+
+**Birincil anahtar:** `Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Code` | Code | 20 | Kod | 1 |
+| `Group User SID` | Guid |  | Grubu temsil eden kullanıcının GUID değeri | 2 |
+| `AAD Group ID` | Text | 80 | Microsoft Entra grup kimliği; FlowField, SQL'de yok, kaynağı User Property | 3 |
+| `Windows Group ID` | Text | 119 | Windows grup kimliği; FlowField, SQL'de yok, kaynağı User | 4 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Group User SID` | [`User`](30-platform.md#user) | User Security ID ile eşleşir |
+
+## Experience Tier Setup
+
+Şirketin deneyim düzeyi (Essentials, Premium)
+
+> Tablo numarası 9176. SQL adı: Business Central'da `[Experience Tier Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[Experience Tier Setup]`.
+
+> Şirketten bağımsızdır, bütün şirketler aynı tabloyu kullanır; SQL adında şirket adı yoktur.
+
+**Birincil anahtar:** `Company Name`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Company Name` | Text | 30 | Şirket adı | 1 |
+| `Basic` | Boolean |  | Temel deneyim | 100 |
+| `Essential` | Boolean |  | Essentials deneyimi | 200 |
+| `Premium` | Boolean |  | Premium deneyimi | 225 |
+| `Preview` | Boolean |  | Önizleme özellikleri açık | 250 |
+| `Advanced` | Boolean |  | Gelişmiş deneyim | 300 |
+| `Custom` | Boolean |  | Özel deneyim | 400 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Company Name` | [`Company`](30-platform.md#company) | Name ile eşleşir |
+
+## Cue Setup
+
+Rol merkezi göstergelerinin renk eşikleri
+
+> Tablo numarası 9701. SQL adı: `[ŞİRKET ADI$Cue Setup$63ca2fa4-4f03-4f2b-a480-172fef340d3f]` (System Application uygulaması).
+
+**Birincil anahtar:** `User Name`, `Table ID`, `Field No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `User Name` | Code | 50 | Kullanıcı adı | 1 |
+| `Table ID` | Integer |  | Tablo numarası | 2 |
+| `Field No.` | Integer |  | Alan numarası | 3 |
+| `Field Name` | Text | 80 | Alan adı; FlowField, SQL'de yok, kaynağı Field | 4 |
+| `Low Range Style` | Enum |  | Alt aralığın rengi (0 Yok, 7 Olumlu, 8 Olumsuz, 9 Belirsiz, 10 Önemsiz) | 5 |
+| `Threshold 1` | Decimal |  | 1. eşik | 6 |
+| `Middle Range Style` | Enum |  | Orta aralığın rengi (0 Yok, 7 Olumlu, 8 Olumsuz, 9 Belirsiz, 10 Önemsiz) | 7 |
+| `Threshold 2` | Decimal |  | 2. eşik | 8 |
+| `High Range Style` | Enum |  | Üst aralığın rengi (0 Yok, 7 Olumlu, 8 Olumsuz, 9 Belirsiz, 10 Önemsiz) | 9 |
+| `Table Name` | Text | 249 | Tablo adı; FlowField, SQL'de yok, kaynağı AllObjWithCaption | 10 |
+| `Personalized` | Boolean |  | Kişiselleştirildi | 11 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `User Name` | [`User`](30-platform.md#user) | User Name ile eşleşir |
+
+## Word Template
+
+Word şablonları
+
+> Tablo numarası 9988. SQL adı: `[ŞİRKET ADI$Word Template$63ca2fa4-4f03-4f2b-a480-172fef340d3f]` (System Application uygulaması).
+
+**Birincil anahtar:** `Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Code` | Code | 30 | Kod | 1 |
+| `Name` | Text | 250 | Ad | 2 |
+| `Table ID` | Integer |  | Tablo numarası | 3 |
+| `Template` | Media |  | Şablon | 4 |
+| `Table Caption` | Text | 80 | Tablo adı; FlowField, SQL'de yok, kaynağı Table Metadata | 5 |
+| `Language Code` | Code | 10 | Dil kodu | 6 |
+| `Language Name` | Text | 80 | Dil adı; FlowField, SQL'de yok, kaynağı Language | 7 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Language Code` | [`Language`](20-genel.md#language) | Code ile eşleşir |
+
+## Word Template Field
+
+Word şablonunun alanları
+
+> Tablo numarası 9989. SQL adı: `[ŞİRKET ADI$Word Template Field$63ca2fa4-4f03-4f2b-a480-172fef340d3f]` (System Application uygulaması).
+
+**Birincil anahtar:** `Word Template Code`, `Table ID`, `Field Name`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Word Template Code` | Code | 30 | Word şablonu kodu | 1 |
+| `Table ID` | Integer |  | Tablo numarası | 2 |
+| `Field Name` | Text | 30 | Alan adı | 3 |
+| `Field No.` | Integer |  | Alan numarası | 4 |
+| `Exclude` | Boolean |  | Birleştirme dışında bırak | 5 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Word Template Code` | [`Word Template`](#word-template) | Code ile eşleşir |
+
+## Word Templates Table
+
+Word şablonu oluşturulabilen tablolar
+
+> Tablo numarası 9987. SQL adı: `[ŞİRKET ADI$Word Templates Table$63ca2fa4-4f03-4f2b-a480-172fef340d3f]` (System Application uygulaması).
+
+**Birincil anahtar:** `Table ID`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Table ID` | Integer |  | Tablo numarası | 1 |
+| `Table Caption` | Text | 80 | Tablo adı; FlowField, SQL'de yok, kaynağı Table Metadata | 2 |
+
+## Word Templates Related Table
+
+Word şablonunun ilişkili tabloları
+
+> Tablo numarası 9990. SQL adı: `[ŞİRKET ADI$Word Templates Related Table$63ca2fa4-4f03-4f2b-a480-172fef340d3f]` (System Application uygulaması).
+
+**Birincil anahtar:** `Code`, `Related Table ID`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Code` | Code | 30 | Kod | 1 |
+| `Table ID` | Integer |  | Tablo numarası | 2 |
+| `Related Table ID` | Integer |  | İlişkili tablo numarası | 3 |
+| `Related Table Caption` | Text | 249 | İlişkili tablo adı; FlowField, SQL'de yok, kaynağı AllObjWithCaption | 4 |
+| `Field No.` | Integer |  | Alan numarası | 5 |
+| `Field Caption` | Text | 80 | Alan adı; FlowField, SQL'de yok, kaynağı Field | 6 |
+| `Related Table Code` | Code | 5 | İlişkili tablonun ön eki | 7 |
+| `Source Record ID` | Guid |  | Kaynak kaydın SystemId değeri | 8 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Code` | [`Word Template`](#word-template) | Code ile eşleşir |
+
+## Excel Template Storage
+
+Mali tabloların Excel şablon dosyaları
+
+> Tablo numarası 880. SQL adı: Business Central'da `[ŞİRKET ADI$Excel Template Storage$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Excel Template Storage]`.
+
+**Birincil anahtar:** `TemplateName`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `TemplateName` | Text | 250 | Şablon adı | 1 |
+| `TemplateFile` | Blob |  | Şablon dosyası | 2 |
+| `TemplateFileName` | Text | 250 | Şablon dosyasının adı | 3 |
+
+## Translation
+
+Kayıtlardaki metin alanlarının çevirileri
+
+> Tablo numarası 3712. SQL adı: `[ŞİRKET ADI$Translation$63ca2fa4-4f03-4f2b-a480-172fef340d3f]` (System Application uygulaması).
+
+**Birincil anahtar:** `Language ID`, `System ID`, `Field ID`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Language ID` | Integer |  | Dil numarası (Windows LCID; Türkçe 1055) | 1 |
+| `System ID` | Guid |  | İlgili kaydın SystemId değeri | 2 |
+| `Table ID` | Integer |  | Tablo numarası | 3 |
+| `Field ID` | Integer |  | Alan numarası | 4 |
+| `Value` | Text | 2048 | Değer | 5 |
+| `Language Name` | Text | 50 | Dil adı; FlowField, SQL'de yok, kaynağı Language | 6 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Language ID` | [`Language`](20-genel.md#language) | Windows Language ID ile eşleşir |
+
+## Object Translation
+
+Rapor gibi nesnelerin ad çevirileri
+
+> Tablo numarası 377. SQL adı: Business Central'da `[Object Translation$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[Object Translation]`.
+
+> Şirketten bağımsızdır, bütün şirketler aynı tabloyu kullanır; SQL adında şirket adı yoktur.
+
+**Birincil anahtar:** `Object Type`, `Object ID`, `Language ID`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Object Type` | Option |  | Açılacak nesne türü (0 boş, 1 Tablo, 2 Form, 3 Rapor, 4 boş, 5 Codeunit, 6 XMLport, 7 MenuSuite, 8 Sayfa) | 1 |
+| `Object ID` | Integer |  | Açılacak nesne numarası | 2 |
+| `Language ID` | Integer |  | Dil numarası (Windows LCID; Türkçe 1055) | 3 |
+| `Language Name` | Text | 80 | Dil adı; FlowField, SQL'de yok, kaynağı Windows Language | 4 |
+| `Description` | Text | 250 | Açıklama | 5 |
+| `Object Name` | Text | 30 | Nesne adı; FlowField, SQL'de yok, kaynağı AllObj | 6 |
+
+## Recurrence Schedule
+
+Yineleme zamanlamaları
+
+> Tablo numarası 4690. SQL adı: `[ŞİRKET ADI$Recurrence Schedule$63ca2fa4-4f03-4f2b-a480-172fef340d3f]` (System Application uygulaması).
+
+**Birincil anahtar:** `ID`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `ID` | Guid |  | Kimlik numarası | 1 |
+| `Pattern` | Enum |  | Yineleme düzeni (0 Günlük, 1 Haftalık, 2 Aylık, 3 Yıllık) | 2 |
+| `Recurs Every` | Integer |  | Kaç birimde bir yinelenir | 3 |
+| `Monthly Pattern` | Enum |  | Aylık düzen (0 Belirli gün, 1 Haftanın gününe göre) | 4 |
+| `Recurs on Day` | Integer |  | Ayın hangi günü | 5 |
+| `Ordinal Recurrence No.` | Enum |  | Ayın kaçıncı haftası (0 İlk, 1 İkinci, 2 Üçüncü, 3 Dördüncü, 4 Son) | 6 |
+| `Start Time` | Time |  | Başlangıç saati | 8 |
+| `Recurs on Monday` | Boolean |  | Pazartesi yinelenir | 9 |
+| `Recurs on Tuesday` | Boolean |  | Salı yinelenir | 10 |
+| `Recurs on Wednesday` | Boolean |  | Çarşamba yinelenir | 11 |
+| `Recurs on Thursday` | Boolean |  | Perşembe yinelenir | 12 |
+| `Recurs on Friday` | Boolean |  | Cuma yinelenir | 13 |
+| `Recurs on Saturday` | Boolean |  | Cumartesi yinelenir | 14 |
+| `Recurs on Sunday` | Boolean |  | Pazar yinelenir | 15 |
+| `Weekday` | Enum |  | Haftanın günü (1 Pazartesi, 2 Salı, 3 Çarşamba, 4 Perşembe, 5 Cuma, 6 Cumartesi, 7 Pazar, 8 Gün, 9 Haftanın günü, 10 Hafta sonu günü) | 16 |
+| `Month` | Enum |  | Ay (1 Ocak, 2 Şubat, 3 Mart, 4 Nisan, 5 Mayıs, 6 Haziran, 7 Temmuz, 8 Ağustos, 9 Eylül, 10 Ekim, 11 Kasım, 12 Aralık) | 17 |
+| `Start Date` | Date |  | Başlangıç tarihi | 21 |
+| `End Date` | Date |  | Bitiş tarihi | 22 |
+
+## Retention Policy Log Entry
+
+Veri saklama işinin günlüğü
+
+> Tablo numarası 3905. SQL adı: `[ŞİRKET ADI$Retention Policy Log Entry$63ca2fa4-4f03-4f2b-a480-172fef340d3f]` (System Application uygulaması).
+
+**Birincil anahtar:** `Entry No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Entry No.` | BigInteger |  | Kayıt numarası | 1 |
+| `Session Id` | Integer |  | Oturum numarası | 3 |
+| `User Id` | Code | 50 | Kullanıcı; FlowField, SQL'de yok, kaynağı User | 4 |
+| `Category` | Enum |  | Günlük kategorisi (0 İzinli tablolar, 1 Süre, 2 Kurulum, 3 Uygulama, 10 Zamanlama) | 5 |
+| `Message Type` | Enum |  | İleti türü (0 Hata, 1 Uyarı, 2 Bilgi) | 6 |
+| `Message` | Text | 2048 | İleti | 7 |
+
+## Retention Policy Allowed Table
+
+Veri saklama kuralı tanımlanabilen tablolar
+
+> Tablo numarası 3903. SQL adı: `[ŞİRKET ADI$Retention Policy Allowed Table$63ca2fa4-4f03-4f2b-a480-172fef340d3f]` (System Application uygulaması).
+
+**Birincil anahtar:** `Table Id`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Table Id` | Integer |  | Tablo numarası | 1 |
+| `Default Date Field No.` | Integer |  | Varsayılan tarih alanı numarası | 2 |
+| `Mandatory Min. Reten. Days` | Integer |  | En az saklama süresi (gün) | 10 |
+| `Reten. Pol. Filtering ` | Enum |  | Süzme yöntemi (0 Varsayılan, 3999 Belge arşivi süzmesi) | 20 |
+| `Reten. Pol. Deleting` | Enum |  | Silme yöntemi | 30 |
+| `Truncate Allowed` | Boolean |  | Tablonun tek seferde boşaltılmasına izin | 40 |
+| `Table Filters` | Blob |  | Tablo süzgeçleri | 100 |
+
+## Table Information Cache
+
+Tabloların kayıt sayısı ve boyutu
+
+> Tablo numarası 8700. SQL adı: `[Table Information Cache$63ca2fa4-4f03-4f2b-a480-172fef340d3f]` (System Application uygulaması).
+
+> Şirketten bağımsızdır, bütün şirketler aynı tabloyu kullanır; SQL adında şirket adı yoktur.
+
+**Birincil anahtar:** `Company Name`, `Table No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Company Name` | Text | 30 | Şirket adı | 1 |
+| `Table No.` | Integer |  | Tablo numarası | 2 |
+| `Table Name` | Text | 30 | Tablo adı | 3 |
+| `No. of Records` | Integer |  | Kayıt sayısı | 4 |
+| `Record Size` | Decimal |  | Ortalama kayıt boyutu (bayt) | 5 |
+| `Size (KB)` | Integer |  | Toplam boyut (KB) | 6 |
+| `Compression` | Option |  | Sıkıştırma türü (0 boş, 1 Satır, 2 Sayfa, 3 Sütun deposu, 4 Arşiv sütun deposu) | 7 |
+| `Data Size (KB)` | Integer |  | Veri boyutu (KB) | 8 |
+| `Index Size (KB)` | Integer |  | İndeks boyutu (KB) | 9 |
+| `Last Period Data Size (KB)` | Integer |  | Önceki dönemin veri boyutu (KB) | 8700 |
+| `Growth %` | Decimal |  | Büyüme (%) | 8702 |
+| `Last Period No. of Records` | Integer |  | Önceki dönemin kayıt sayısı | 8701 |
+
+## Upgrade Tags
+
+Sürüm güncellemesinde çalışan veri dönüşümleri
+
+> Tablo numarası 9999. SQL adı: `[Upgrade Tags$63ca2fa4-4f03-4f2b-a480-172fef340d3f]` (System Application uygulaması).
+
+> Şirketten bağımsızdır, bütün şirketler aynı tabloyu kullanır; SQL adında şirket adı yoktur.
+
+**Birincil anahtar:** `Tag`, `Company`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Tag` | Code | 250 | Güncelleme etiketi | 1 |
+| `Tag Timestamp` | DateTime |  | Etiketin zamanı | 2 |
+| `Company` | Code | 30 | Şirket | 3 |
+| `Skipped Upgrade` | Boolean |  | Güncelleme atlandı | 4 |
+
+## OAuth 2.0 Setup
+
+OAuth 2.0 bağlantı ayarları
+
+> Tablo numarası 1140. SQL adı: Business Central'da `[ŞİRKET ADI$OAuth 2_0 Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$OAuth 2_0 Setup]`.
+
+**Birincil anahtar:** `Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Code` | Code | 20 | Kod | 1 |
+| `Description` | Text | 250 | Açıklama | 2 |
+| `Service URL` | Text | 250 | Hizmet adresi | 3 |
+| `Redirect URL` | Text | 250 | Yönlendirme adresi | 4 |
+| `Client ID` | Guid |  | İstemci kimliğinin saklama anahtarı | 5 |
+| `Client Secret` | Guid |  | İstemci gizli bilgisinin saklama anahtarı | 6 |
+| `Access Token` | Guid |  | Erişim belirtecinin saklama anahtarı | 7 |
+| `Refresh Token` | Guid |  | Yenileme belirtecinin saklama anahtarı | 8 |
+| `Authorization URL Path` | Text | 250 | Yetkilendirme adresinin yolu | 9 |
+| `Access Token URL Path` | Text | 250 | Erişim belirteci adresinin yolu | 10 |
+| `Refresh Token URL Path` | Text | 250 | Yenileme belirteci adresinin yolu | 11 |
+| `Scope` | Text | 250 | İstenen erişim kapsamı | 12 |
+| `Authorization Response Type` | Text | 250 | Yetkilendirme yanıt türü | 13 |
+| `Status` | Option |  | Durum (0 boş, 1 Açık, 2 Kapalı, 3 Bağlı, 4 Hata) | 14 |
+| `Token DataScope` | Option |  | Belirtecin kapsamı (0 Uygulama, 1 Kullanıcı, 2 Şirket, 3 Kullanıcı ve şirket) | 15 |
+| `Activity Log ID` | Integer |  | İşlem günlüğü numarası | 16 |
+| `Daily Limit` | Integer |  | Günlük istek sınırı | 17 |
+| `Daily Count` | Integer |  | Günlük istek sayısı | 18 |
+| `Latest Datetime` | DateTime |  | Son istek zamanı | 19 |
+| `Access Token Due DateTime` | DateTime |  | Erişim belirtecinin bitiş zamanı | 20 |
+| `Feature GUID` | Guid |  | Özelliğin GUID değeri | 21 |
+| `User ID` | Code | 50 | Kullanıcı | 22 |
+| `Code Challenge Method` | Enum |  | Kod sınama yöntemi (0 boş, 1 S256) | 50 |
+| `Code Verifier` | Guid |  | Kod doğrulayıcının saklama kimliği | 51 |
+| `Use Nonce` | Boolean |  | Tek kullanımlık değer (nonce) kullan | 52 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
+
+## Data Privacy Records
+
+Gizlilik isteği için derlenen kişisel veriler
+
+> Tablo numarası 1181. SQL adı: Business Central'da `[ŞİRKET ADI$Data Privacy Records$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Data Privacy Records]`.
+
+**Birincil anahtar:** `ID`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `ID` | Integer |  | Kimlik numarası | 1 |
+| `Table No.` | Integer |  | Tablo numarası | 2 |
+| `Table Name` | Text | 30 | Tablo adı; FlowField, SQL'de yok, kaynağı Field | 3 |
+| `Field No.` | Integer |  | Alan numarası | 4 |
+| `Field Name` | Text | 30 | Alan adı; FlowField, SQL'de yok, kaynağı Field | 5 |
+| `Field DataType` | Text | 20 | Alanın veri tipi | 6 |
+| `Field Value` | Text | 250 | Alanın değeri | 7 |
+
+## Persistent Blob
+
+Kalıcı dosya içerikleri
+
+> Tablo numarası 4151. SQL adı: `[ŞİRKET ADI$Persistent Blob$63ca2fa4-4f03-4f2b-a480-172fef340d3f]` (System Application uygulaması).
+
+**Birincil anahtar:** `Primary Key`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Primary Key` | BigInteger |  | Birincil anahtar (tabloda tek satır vardır, değeri boştur) | 1 |
+| `Blob` | Blob |  | İçerik | 2 |
+
+## File Scenario
+
+Dosya senaryosuna göre kullanılan depolama hesabı
+
+> Tablo numarası 9454. SQL adı: `[ŞİRKET ADI$File Scenario$63ca2fa4-4f03-4f2b-a480-172fef340d3f]` (System Application uygulaması).
+
+**Birincil anahtar:** `Scenario`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Scenario` | Enum |  | Senaryo | 1 |
+| `Connector` | Enum |  | Bağlayıcı | 2 |
+| `Account Id` | Guid |  | Dosya hesabının kimliği | 3 |

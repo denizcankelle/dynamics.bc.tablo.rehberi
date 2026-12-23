@@ -1,29 +1,30 @@
 # Satınalma Modülü
 
-[← Ana sayfa](../README.md) · 20 tablo
+[← Ana sayfa](../README.md) · 21 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`Purchase Header`](#purchase-header) | Açık satınalma belgesi başlıkları: teklif, sipariş, fatura, iade, alacak dekontu | 168 |
-| [`Purchase Line`](#purchase-line) | Açık satınalma belgesi satırları | 225 |
-| [`Purch. Rcpt. Header`](#purch-rcpt-header) | Kaydedilmiş mal girişi başlıkları | 95 |
-| [`Purch. Rcpt. Line`](#purch-rcpt-line) | Kaydedilmiş mal girişi satırları | 125 |
-| [`Purch. Inv. Header`](#purch-inv-header) | Kaydedilmiş satınalma faturası başlıkları | 114 |
-| [`Purch. Inv. Line`](#purch-inv-line) | Kaydedilmiş satınalma faturası satırları | 127 |
-| [`Purch. Cr. Memo Hdr.`](#purch-cr-memo-hdr) | Kaydedilmiş satınalma alacak dekontu başlıkları | 106 |
-| [`Purch. Cr. Memo Line`](#purch-cr-memo-line) | Kaydedilmiş satınalma alacak dekontu satırları | 115 |
-| [`Return Shipment Header`](#return-shipment-header) | Satıcıya kaydedilmiş iade sevkiyatı başlıkları | 88 |
-| [`Return Shipment Line`](#return-shipment-line) | Satıcıya kaydedilmiş iade sevkiyatı satırları | 89 |
-| [`Purchase Header Archive`](#purchase-header-archive) | Arşivlenen satınalma belgesi sürümlerinin başlıkları | 152 |
-| [`Purchase Line Archive`](#purchase-line-archive) | Arşivlenen satınalma belgesi sürümlerinin satırları | 189 |
+| [`Purchase Header`](#purchase-header) | Açık satınalma belgesi başlıkları: teklif, sipariş, fatura, iade, alacak dekontu | 186 |
+| [`Purchase Line`](#purchase-line) | Açık satınalma belgesi satırları | 272 |
+| [`Purch. Rcpt. Header`](#purch-rcpt-header) | Kaydedilmiş mal girişi başlıkları | 96 |
+| [`Purch. Rcpt. Line`](#purch-rcpt-line) | Kaydedilmiş mal girişi satırları | 156 |
+| [`Purch. Inv. Header`](#purch-inv-header) | Kaydedilmiş satınalma faturası başlıkları | 127 |
+| [`Purch. Inv. Line`](#purch-inv-line) | Kaydedilmiş satınalma faturası satırları | 168 |
+| [`Purch. Cr. Memo Hdr.`](#purch-cr-memo-hdr) | Kaydedilmiş satınalma alacak dekontu başlıkları | 119 |
+| [`Purch. Cr. Memo Line`](#purch-cr-memo-line) | Kaydedilmiş satınalma alacak dekontu satırları | 157 |
+| [`Return Shipment Header`](#return-shipment-header) | Satıcıya kaydedilmiş iade sevkiyatı başlıkları | 89 |
+| [`Return Shipment Line`](#return-shipment-line) | Satıcıya kaydedilmiş iade sevkiyatı satırları | 113 |
+| [`Purchase Header Archive`](#purchase-header-archive) | Arşivlenen satınalma belgesi sürümlerinin başlıkları | 155 |
+| [`Purchase Line Archive`](#purchase-line-archive) | Arşivlenen satınalma belgesi sürümlerinin satırları | 195 |
 | [`Purch. Comment Line`](#purch-comment-line) | Satınalma belgelerinin yorumları | 7 |
-| [`Item Charge Assignment (Purch)`](#item-charge-assignment-purch) | Satınalmada ek maliyetlerin (navlun, gümrük) satırlara dağıtımı | 17 |
+| [`Item Charge Assignment (Purch)`](#item-charge-assignment-purch) | Satınalmada ek maliyetlerin (navlun, gümrük) satırlara dağıtımı | 20 |
 | [`Over-Receipt Code`](#over-receipt-code) | Siparişten fazla teslim alma kuralları | 5 |
 | [`Standard Purchase Code`](#standard-purchase-code) | Tekrar kullanılan satınalma satırı kümeleri | 3 |
 | [`Standard Purchase Line`](#standard-purchase-line) | Tekrar kullanılan satınalma satırları | 12 |
 | [`Standard Vendor Purchase Code`](#standard-vendor-purchase-code) | Satıcılara bağlanan standart satınalma kümeleri | 8 |
 | [`Purchase Prepayment %`](#purchase-prepayment-) | Satınalmada ön ödeme oranları | 5 |
-| [`Purchases & Payables Setup`](#purchases--payables-setup) | Satınalma ve borç kurulumu (tek satır) | 58 |
+| [`Purchases & Payables Setup`](#purchases--payables-setup) | Satınalma ve borç kurulumu (tek satır) | 73 |
+| [`Purch. Comment Line Archive`](#purch-comment-line-archive) | Arşivlenen satınalma belgelerinin yorumları | 9 |
 
 ## Purchase Header
 
@@ -33,7 +34,7 @@ Açık satınalma belgesi başlıkları: teklif, sipariş, fatura, iade, alacak 
 
 > Yalnızca açık belgeler buradadır. Kaydedilen fatura `Purch. Inv. Header`, mal girişi `Purch. Rcpt. Header` tablosundadır.
 
-> Base Application uygulamasının eklediği alanlar: `E-Document Link`, `Amount Incl. VAT To Inv.`. SQL'de sütun adının sonuna `$437dbf0e-84ff-417a-965d-ed2bb9650972` eklenir.
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: E-Document Core `$e1d97edc-c239-46b4-8d84-6368bdf67c8b`; Subscription Billing `$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c`; Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`; Subcontracting `$1f32a50d-0057-4b95-b5df-cc04d7e89470`; Service Declaration `$e2ae191d-8829-44c3-a373-3749a2742d4d`; Withholding Tax `$c31ee575-3fc7-4388-98ee-d75aa2fc5f87`.
 
 **Birincil anahtar:** `Document Type`, `No.`
 
@@ -158,7 +159,7 @@ Açık satınalma belgesi başlıkları: teklif, sipariş, fatura, iade, alacak 
 | `Prepmt. Cr. Memo No. Series` | Code | 20 | Ön ödeme alacak dekontu numara serisi | 138 |
 | `Prepmt. Posting Description` | Text | 100 | Ön ödeme kayıt açıklaması | 139 |
 | `Prepmt. Pmt. Discount Date` | Date |  | Ön ödeme peşin iskontosu tarihi | 142 |
-| `Prepmt. Payment Terms Code` | Code | 10 | Ön ödeme ödeme koşulu kodu | 143 |
+| `Prepmt. Payment Terms Code` | Code | 10 | Ön ödemenin ödeme koşulu kodu | 143 |
 | `Prepmt. Payment Discount %` | Decimal |  | Ön ödeme peşin iskontosu (%) | 144 |
 | `Spend Request No.` | Code | 20 | Harcama talebi numarası | 146 |
 | `Spend Request Close` | Boolean |  | Harcama talebini kapat | 147 |
@@ -207,8 +208,26 @@ Açık satınalma belgesi başlıkları: teklif, sipariş, fatura, iade, alacak 
 | `Pending Approvals` | Integer |  | Bekleyen onay sayısı; FlowField, SQL'de yok, kaynağı Approval Entry | 9001 |
 | `Doc. Amount Incl. VAT` | Decimal |  | Belgenin KDV dahil tutarı (denetim için) | 11301 |
 | `Doc. Amount VAT` | Decimal |  | Belgenin KDV tutarı (denetim için) | 11302 |
-| `E-Document Link` | Guid |  | Bağlı e-belgenin SystemId değeri | 6100 |
-| `Amount Incl. VAT To Inv.` | Decimal |  | Faturalanacak KDV dahil tutar; FlowField, SQL'de yok, kaynağı Purchase Line | 6101 |
+| `E-Document Link` | Guid |  | Bağlı e-belgenin SystemId değeri; E-Document Core eklentisi | 6100 |
+| `Amount Incl. VAT To Inv.` | Decimal |  | Faturalanacak KDV dahil tutar; FlowField, SQL'de yok, kaynağı Purchase Line; E-Document Core eklentisi | 6101 |
+| `Recurring Billing` | Boolean |  | Abonelik faturalamasından oluştu; Subscription Billing eklentisi | 8051 |
+| `Sustainability Lines Exist` | Boolean |  | Sürdürülebilirlik satırı var; FlowField, SQL'de yok, kaynağı Purchase Line; Sustainability eklentisi | 6210 |
+| `Emission C02` | Decimal |  | CO2 emisyonu; FlowField, SQL'de yok, kaynağı Purchase Line; Sustainability eklentisi | 6211 |
+| `Emission CH4` | Decimal |  | CH4 emisyonu; FlowField, SQL'de yok, kaynağı Purchase Line; Sustainability eklentisi | 6212 |
+| `Emission N2O` | Decimal |  | N2O emisyonu; FlowField, SQL'de yok, kaynağı Purchase Line; Sustainability eklentisi | 6213 |
+| `Posted Emission C02` | Decimal |  | Kaydedilmiş CO2 emisyonu; FlowField, SQL'de yok, kaynağı Purchase Line; Sustainability eklentisi | 6214 |
+| `Posted Emission CH4` | Decimal |  | Kaydedilmiş CH4 emisyonu; FlowField, SQL'de yok, kaynağı Purchase Line; Sustainability eklentisi | 6215 |
+| `Posted Emission N2O` | Decimal |  | Kaydedilmiş N2O emisyonu; FlowField, SQL'de yok, kaynağı Purchase Line; Sustainability eklentisi | 6216 |
+| `Energy Consumption` | Decimal |  | Enerji tüketimi; FlowField, SQL'de yok, kaynağı Purchase Line; Sustainability eklentisi | 6217 |
+| `Posted Energy Consumption` | Decimal |  | Kaydedilmiş enerji tüketimi; FlowField, SQL'de yok, kaynağı Purchase Line; Sustainability eklentisi | 6218 |
+| `Total Emission Cost` | Decimal |  | Toplam emisyon maliyeti; FlowField, SQL'de yok, kaynağı Purchase Line; Sustainability eklentisi | 6219 |
+| `Posted Total Emission Cost` | Decimal |  | Kaydedilmiş toplam emisyon maliyeti; FlowField, SQL'de yok, kaynağı Purchase Line; Sustainability eklentisi | 6220 |
+| `Subc. Location Code` | Code | 10 | Fasoncu lokasyonu kodu; Subcontracting eklentisi | 20520 |
+| `Subc. Order` | Boolean |  | Fason siparişi mi; FlowField, SQL'de yok, kaynağı Purchase Line; Subcontracting eklentisi | 20521 |
+| `Applicable For Serv. Decl.` | Boolean |  | Hizmet beyanına girer; Service Declaration eklentisi | 5010 |
+| `Wthldg. Tax Bus. Post. Group` | Code | 20 | Stopaj iş muhasebe grubu; Withholding Tax eklentisi | 6784 |
+| `Withholding Tax Amount` | Decimal |  | Stopaj tutarı; Withholding Tax eklentisi | 6785 |
+| `WHT Actual Vendor No.` | Code | 20 | Stopajın gerçek satıcı numarası; Withholding Tax eklentisi | 6793 |
 
 **İlişkiler**
 
@@ -264,6 +283,7 @@ Açık satınalma belgesi başlıkları: teklif, sipariş, fatura, iade, alacak 
 | `Prepayment No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
 | `Prepmt. Cr. Memo No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
 | `Prepmt. Payment Terms Code` | [`Payment Terms`](02-musteri.md#payment-terms) | Code ile eşleşir |
+| `Spend Request No.` | [`Spend Request`](01-finans.md#spend-request) | No. ile eşleşir |
 | `Incoming Document Entry No.` | [`Incoming Document`](21-sistem.md#incoming-document) | Entry No. ile eşleşir |
 | `Journal Templ. Name` | [`Gen. Journal Template`](01-finans.md#gen-journal-template) | Name ile eşleşir |
 | `Dimension Set ID` | [`Dimension Set Entry`](01-finans.md#dimension-set-entry) | Dimension Set ID ile eşleşir |
@@ -277,6 +297,9 @@ Açık satınalma belgesi başlıkları: teklif, sipariş, fatura, iade, alacak 
 | `Return Shipment No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
 | `Last Return Shipment No.` | [`Return Shipment Header`](#return-shipment-header) | No. ile eşleşir |
 | `Assigned User ID` | [`User Setup`](21-sistem.md#user-setup) | User ID ile eşleşir |
+| `Subc. Location Code` | [`Location`](08-stok.md#location) | Code ile eşleşir |
+| `Wthldg. Tax Bus. Post. Group` | [`Wthldg. Tax Bus. Post. Group`](29-diger-eklentiler.md#wthldg-tax-bus-post-group) | Code ile eşleşir |
+| `WHT Actual Vendor No.` | [`Vendor`](03-satici.md#vendor) | No. ile eşleşir |
 
 ## Purchase Line
 
@@ -284,7 +307,7 @@ Açık satınalma belgesi satırları
 
 > Tablo numarası 39. SQL adı: Business Central'da `[ŞİRKET ADI$Purchase Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Purchase Line]`.
 
-> Base Application uygulamasının eklediği alanlar: `Amount Incl. VAT To Inv.`. SQL'de sütun adının sonuna `$437dbf0e-84ff-417a-965d-ed2bb9650972` eklenir.
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: E-Document Core `$e1d97edc-c239-46b4-8d84-6368bdf67c8b`; Subscription Billing `$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c`; Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`; Subcontracting `$1f32a50d-0057-4b95-b5df-cc04d7e89470`; Service Declaration `$e2ae191d-8829-44c3-a373-3749a2742d4d`; Withholding Tax `$c31ee575-3fc7-4388-98ee-d75aa2fc5f87`; Automatic Account Codes `$639580c8-7356-11ed-a1eb-0242ac120002`.
 
 **Birincil anahtar:** `Document Type`, `Document No.`, `Line No.`
 
@@ -516,7 +539,54 @@ Açık satınalma belgesi satırları
 | `Finished` | Boolean |  | Bitti | 99000753 |
 | `Prod. Order Line No.` | Integer |  | Üretim emri satır numarası | 99000754 |
 | `Routing Reference No.` | Integer |  | Rota referans numarası | 99000759 |
-| `Amount Incl. VAT To Inv.` | Decimal |  | Faturalanacak KDV dahil tutar | 6101 |
+| `Amount Incl. VAT To Inv.` | Decimal |  | Faturalanacak KDV dahil tutar; E-Document Core eklentisi | 6101 |
+| `Recurring Billing from` | Date |  | Faturalanan dönemin başı; Subscription Billing eklentisi | 8053 |
+| `Recurring Billing to` | Date |  | Faturalanan dönemin sonu; Subscription Billing eklentisi | 8054 |
+| `Discount` | Boolean |  | İskonto satırı; Subscription Billing eklentisi | 8055 |
+| `Attached to Sub. Contract line` | Boolean |  | Bağlı olduğu abonelik sözleşmesi satırı; FlowField, SQL'de yok, kaynağı Billing Line; Subscription Billing eklentisi | 8056 |
+| `Sust. Account No.` | Code | 20 | Sürdürülebilirlik hesabı numarası; Sustainability eklentisi | 6210 |
+| `Sust. Account Name` | Text | 100 | Sürdürülebilirlik hesabı adı; Sustainability eklentisi | 6211 |
+| `Sust. Account Category` | Code | 20 | Sürdürülebilirlik hesabı kategorisi; Sustainability eklentisi | 6212 |
+| `Sust. Account Subcategory` | Code | 20 | Sürdürülebilirlik hesabı alt kategorisi; Sustainability eklentisi | 6213 |
+| `Emission CO2 Per Unit` | Decimal |  | Birim başına CO2 emisyonu; Sustainability eklentisi | 6214 |
+| `Emission CH4 Per Unit` | Decimal |  | Birim başına CH4 emisyonu; Sustainability eklentisi | 6215 |
+| `Emission N2O Per Unit` | Decimal |  | Birim başına N2O emisyonu; Sustainability eklentisi | 6216 |
+| `Emission CO2` | Decimal |  | CO2 emisyonu; Sustainability eklentisi | 6217 |
+| `Emission CH4` | Decimal |  | CH4 emisyonu; Sustainability eklentisi | 6218 |
+| `Emission N2O` | Decimal |  | N2O emisyonu; Sustainability eklentisi | 6219 |
+| `Posted Emission CO2` | Decimal |  | Kaydedilmiş CO2 emisyonu; Sustainability eklentisi | 6220 |
+| `Posted Emission CH4` | Decimal |  | Kaydedilmiş CH4 emisyonu; Sustainability eklentisi | 6221 |
+| `Posted Emission N2O` | Decimal |  | Kaydedilmiş N2O emisyonu; Sustainability eklentisi | 6222 |
+| `Energy Source Code` | Code | 20 | Enerji kaynağı kodu; Sustainability eklentisi | 6223 |
+| `Renewable Energy` | Boolean |  | Yenilenebilir enerji; Sustainability eklentisi | 6224 |
+| `Energy Consumption Per Unit` | Decimal |  | Birim başına enerji tüketimi; Sustainability eklentisi | 6225 |
+| `Energy Consumption` | Decimal |  | Enerji tüketimi; Sustainability eklentisi | 6226 |
+| `Posted Energy Consumption` | Decimal |  | Kaydedilmiş enerji tüketimi; Sustainability eklentisi | 6227 |
+| `Source of Emission Data` | Enum |  | Emisyon verisinin kaynağı (0 boş, 1 Satıcı, 2 Hesaplama, 3 Diğer); Sustainability eklentisi | 6228 |
+| `Emission Verified` | Boolean |  | Emisyon doğrulandı; Sustainability eklentisi | 6229 |
+| `CBAM Compliance` | Boolean |  | Sınırda karbon düzenlemesine (CBAM) uygun; Sustainability eklentisi | 6230 |
+| `Emission Cost Per Unit` | Decimal |  | Birim başına emisyon maliyeti; Sustainability eklentisi | 6231 |
+| `Total Emission Cost` | Decimal |  | Toplam emisyon maliyeti; Sustainability eklentisi | 6232 |
+| `Posted Total Emission Cost` | Decimal |  | Kaydedilmiş toplam emisyon maliyeti; Sustainability eklentisi | 6233 |
+| `Fuel/Electricity` | Decimal |  | Yakıt/elektrik miktarı; Sustainability eklentisi | 6235 |
+| `Distance` | Decimal |  | Uzaklık; Sustainability eklentisi | 6236 |
+| `Custom Amount` | Decimal |  | Özel miktar; Sustainability eklentisi | 6237 |
+| `Installation Multiplier` | Decimal |  | Kurulum çarpanı; Sustainability eklentisi | 6238 |
+| `Time Factor` | Decimal |  | Süre katsayısı; Sustainability eklentisi | 6239 |
+| `Received Sust. Cert. Type Code` | Code | 50 | Sürdürülebilirlik sertifikası türü kodu; Sustainability eklentisi | 6240 |
+| `Subc. Prod. Order No.` | Code | 20 | Üretim emri numarası (fason); Subcontracting eklentisi | 20543 |
+| `Subc. Prod. Order Line No.` | Integer |  | Üretim emri satır numarası (fason); Subcontracting eklentisi | 20544 |
+| `Subc. Routing No.` | Code | 20 | Rota numarası (fason); Subcontracting eklentisi | 20545 |
+| `Subc. Rtng Reference No.` | Integer |  | Rota referans numarası (fason); Subcontracting eklentisi | 20546 |
+| `Subc. Operation No.` | Code | 10 | Fason operasyon numarası; Subcontracting eklentisi | 20547 |
+| `Subc. Work Center No.` | Code | 20 | Fason iş merkezi numarası; Subcontracting eklentisi | 20548 |
+| `Subc. Purchase Line Type` | Enum |  | Satınalma satırının fason türü; Subcontracting eklentisi | 20549 |
+| `Transfer WIP Item` | Boolean |  | Yarı mamul transferi; Subcontracting eklentisi | 20560 |
+| `Service Transaction Type Code` | Code | 20 | Hizmet işlem türü kodu; Service Declaration eklentisi | 5010 |
+| `Applicable For Serv. Decl.` | Boolean |  | Hizmet beyanına girer; Service Declaration eklentisi | 5011 |
+| `Wthldg. Tax Bus. Post. Group` | Code | 20 | Stopaj iş muhasebe grubu; Withholding Tax eklentisi | 6784 |
+| `Wthldg. Tax Prod. Post. Group` | Code | 20 | Stopaj ürün muhasebe grubu; Withholding Tax eklentisi | 6785 |
+| `Automatic Account Group` | Code | 10 | Otomatik hesap dağıtımı grubu; Automatic Account Codes eklentisi | 4850 |
 
 **İlişkiler**
 
@@ -562,6 +632,7 @@ Açık satınalma belgesi satırları
 | `Prepayment Tax Area Code` | [`Tax Area`](17-kdv-vergi.md#tax-area) | Code ile eşleşir |
 | `Prepayment Tax Group Code` | [`Tax Group`](17-kdv-vergi.md#tax-group) | Code ile eşleşir |
 | `IC Partner Code` | [`IC Partner`](19-sirketler-arasi.md#ic-partner) | Code ile eşleşir |
+| `Spend Request No.` | [`Spend Request`](01-finans.md#spend-request) | No. ile eşleşir |
 | `Dimension Set ID` | [`Dimension Set Entry`](01-finans.md#dimension-set-entry) | Dimension Set ID ile eşleşir |
 | `Job Task No.` | [`Job Task`](12-proje-kaynak.md#job-task) | Job Task No. ile eşleşir; Job No. = Job No. |
 | `Deferral Code` | [`Deferral Template`](01-finans.md#deferral-template) | Deferral Code ile eşleşir |
@@ -589,12 +660,27 @@ Açık satınalma belgesi satırları
 | `Operation No.` | [`Prod. Order Routing Line`](10-uretim.md#prod-order-routing-line) | Operation No. ile eşleşir; Prod. Order No. = Prod. Order No.; Routing No. = Routing No. |
 | `Work Center No.` | [`Work Center`](10-uretim.md#work-center) | No. ile eşleşir |
 | `Prod. Order Line No.` | [`Prod. Order Line`](10-uretim.md#prod-order-line) | Line No. ile eşleşir; Prod. Order No. = Prod. Order No. |
+| `Sust. Account No.` | [`Sustainability Account`](27-surdurulebilirlik.md#sustainability-account) | No. ile eşleşir |
+| `Sust. Account Category` | [`Sustain. Account Category`](27-surdurulebilirlik.md#sustain-account-category) | Code ile eşleşir |
+| `Sust. Account Subcategory` | [`Sustain. Account Subcategory`](27-surdurulebilirlik.md#sustain-account-subcategory) | Code ile eşleşir; Category Code = Sust. Account Category |
+| `Energy Source Code` | [`Sustainability Energy Source`](27-surdurulebilirlik.md#sustainability-energy-source) | No. ile eşleşir |
+| `Subc. Prod. Order No.` | [`Production Order`](10-uretim.md#production-order) | No. ile eşleşir |
+| `Subc. Prod. Order Line No.` | [`Prod. Order Line`](10-uretim.md#prod-order-line) | Line No. ile eşleşir; Prod. Order No. = Subc. Prod. Order No. |
+| `Subc. Routing No.` | [`Routing Header`](10-uretim.md#routing-header) | No. ile eşleşir |
+| `Subc. Operation No.` | [`Prod. Order Routing Line`](10-uretim.md#prod-order-routing-line) | Operation No. ile eşleşir; Prod. Order No. = Prod. Order No.; Routing No. = Subc. Routing No.; Routing Reference No. = Subc. Rtng Reference No. |
+| `Subc. Work Center No.` | [`Work Center`](10-uretim.md#work-center) | No. ile eşleşir |
+| `Service Transaction Type Code` | [`Service Transaction Type`](29-diger-eklentiler.md#service-transaction-type) | Code ile eşleşir |
+| `Wthldg. Tax Bus. Post. Group` | [`Wthldg. Tax Bus. Post. Group`](29-diger-eklentiler.md#wthldg-tax-bus-post-group) | Code ile eşleşir |
+| `Wthldg. Tax Prod. Post. Group` | [`Wthldg. Tax Prod. Post. Group`](29-diger-eklentiler.md#wthldg-tax-prod-post-group) | Code ile eşleşir |
+| `Automatic Account Group` | [`Automatic Account Header`](29-diger-eklentiler.md#automatic-account-header) | No. ile eşleşir |
 
 ## Purch. Rcpt. Header
 
 Kaydedilmiş mal girişi başlıkları
 
 > Tablo numarası 120. SQL adı: Business Central'da `[ŞİRKET ADI$Purch_ Rcpt_ Header$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Purch_ Rcpt_ Header]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Withholding Tax `$c31ee575-3fc7-4388-98ee-d75aa2fc5f87`.
 
 **Birincil anahtar:** `No.`
 
@@ -697,6 +783,7 @@ Kaydedilmiş mal girişi başlıkları
 | `Lead Time Calculation` | DateFormula |  | Tedarik süresi formülü | 5792 |
 | `Inbound Whse. Handling Time` | DateFormula |  | Depo giriş hazırlık süresi | 5793 |
 | `Price Calculation Method` | Enum |  | Fiyat hesaplama yöntemi (0 boş, 1 En düşük fiyat) | 7000 |
+| `Wthldg. Tax Bus. Post. Group` | Code | 20 | Stopaj iş muhasebe grubu; Withholding Tax eklentisi | 6784 |
 
 **İlişkiler**
 
@@ -738,6 +825,7 @@ Kaydedilmiş mal girişi başlıkları
 | `Payment Method Code` | [`Payment Method`](04-banka-odeme.md#payment-method) | Code ile eşleşir |
 | `No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
 | `Order No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Source Code` | [`Source Code`](20-genel.md#source-code) | Code ile eşleşir |
 | `Tax Area Code` | [`Tax Area`](17-kdv-vergi.md#tax-area) | Code ile eşleşir |
 | `VAT Bus. Posting Group` | [`VAT Business Posting Group`](17-kdv-vergi.md#vat-business-posting-group) | Code ile eşleşir |
@@ -746,12 +834,15 @@ Kaydedilmiş mal girişi başlıkları
 | `Buy-from Contact No.` | [`Contact`](16-crm.md#contact) | No. ile eşleşir |
 | `Pay-to Contact no.` | [`Contact`](16-crm.md#contact) | No. ile eşleşir |
 | `Responsibility Center` | [`Responsibility Center`](08-stok.md#responsibility-center) | Code ile eşleşir |
+| `Wthldg. Tax Bus. Post. Group` | [`Wthldg. Tax Bus. Post. Group`](29-diger-eklentiler.md#wthldg-tax-bus-post-group) | Code ile eşleşir |
 
 ## Purch. Rcpt. Line
 
 Kaydedilmiş mal girişi satırları
 
 > Tablo numarası 121. SQL adı: Business Central'da `[ŞİRKET ADI$Purch_ Rcpt_ Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Purch_ Rcpt_ Line]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`; Subcontracting `$1f32a50d-0057-4b95-b5df-cc04d7e89470`; Automatic Account Codes `$639580c8-7356-11ed-a1eb-0242ac120002`.
 
 **Birincil anahtar:** `Document No.`, `Line No.`
 
@@ -884,6 +975,37 @@ Kaydedilmiş mal girişi satırları
 | `Work Center No.` | Code | 20 | İş merkezi numarası | 99000752 |
 | `Prod. Order Line No.` | Integer |  | Üretim emri satır numarası | 99000754 |
 | `Routing Reference No.` | Integer |  | Rota referans numarası | 99000759 |
+| `Sust. Account No.` | Code | 20 | Sürdürülebilirlik hesabı numarası; Sustainability eklentisi | 6210 |
+| `Sust. Account Name` | Text | 100 | Sürdürülebilirlik hesabı adı; Sustainability eklentisi | 6211 |
+| `Sust. Account Category` | Code | 20 | Sürdürülebilirlik hesabı kategorisi; Sustainability eklentisi | 6212 |
+| `Sust. Account Subcategory` | Code | 20 | Sürdürülebilirlik hesabı alt kategorisi; Sustainability eklentisi | 6213 |
+| `Emission CO2 Per Unit` | Decimal |  | Birim başına CO2 emisyonu; Sustainability eklentisi | 6214 |
+| `Emission CH4 Per Unit` | Decimal |  | Birim başına CH4 emisyonu; Sustainability eklentisi | 6215 |
+| `Emission N2O Per Unit` | Decimal |  | Birim başına N2O emisyonu; Sustainability eklentisi | 6216 |
+| `Emission CO2` | Decimal |  | CO2 emisyonu; Sustainability eklentisi | 6217 |
+| `Emission CH4` | Decimal |  | CH4 emisyonu; Sustainability eklentisi | 6218 |
+| `Emission N2O` | Decimal |  | N2O emisyonu; Sustainability eklentisi | 6219 |
+| `Energy Source Code` | Code | 20 | Enerji kaynağı kodu; Sustainability eklentisi | 6223 |
+| `Renewable Energy` | Boolean |  | Yenilenebilir enerji; Sustainability eklentisi | 6224 |
+| `Energy Consumption Per Unit` | Decimal |  | Birim başına enerji tüketimi; Sustainability eklentisi | 6225 |
+| `Energy Consumption` | Decimal |  | Enerji tüketimi; Sustainability eklentisi | 6226 |
+| `Source of Emission Data` | Enum |  | Emisyon verisinin kaynağı (0 boş, 1 Satıcı, 2 Hesaplama, 3 Diğer); Sustainability eklentisi | 6228 |
+| `Emission Verified` | Boolean |  | Emisyon doğrulandı; Sustainability eklentisi | 6229 |
+| `CBAM Compliance` | Boolean |  | Sınırda karbon düzenlemesine (CBAM) uygun; Sustainability eklentisi | 6230 |
+| `Emission Cost per Unit` | Decimal |  | Birim başına emisyon maliyeti; Sustainability eklentisi | 6231 |
+| `Total Emission Cost` | Decimal |  | Toplam emisyon maliyeti; Sustainability eklentisi | 6232 |
+| `Fuel/Electricity` | Decimal |  | Yakıt/elektrik miktarı; Sustainability eklentisi | 6235 |
+| `Distance` | Decimal |  | Uzaklık; Sustainability eklentisi | 6236 |
+| `Custom Amount` | Decimal |  | Özel miktar; Sustainability eklentisi | 6237 |
+| `Installation Multiplier` | Decimal |  | Kurulum çarpanı; Sustainability eklentisi | 6238 |
+| `Time Factor` | Decimal |  | Süre katsayısı; Sustainability eklentisi | 6239 |
+| `Subc. Prod. Order No.` | Code | 20 | Üretim emri numarası (fason); Subcontracting eklentisi | 20543 |
+| `Subc. Prod. Order Line No.` | Integer |  | Üretim emri satır numarası (fason); Subcontracting eklentisi | 20544 |
+| `Subc. Routing No.` | Code | 20 | Rota numarası (fason); Subcontracting eklentisi | 20545 |
+| `Subc. Rtng Reference No.` | Integer |  | Rota referans numarası (fason); Subcontracting eklentisi | 20546 |
+| `Subc. Operation No.` | Code | 10 | Fason operasyon numarası; Subcontracting eklentisi | 20547 |
+| `Subc. Work Center No.` | Code | 20 | Fason iş merkezi numarası; Subcontracting eklentisi | 20548 |
+| `Automatic Account Group` | Code | 10 | Otomatik hesap dağıtımı grubu; Automatic Account Codes eklentisi | 4850 |
 
 **İlişkiler**
 
@@ -939,6 +1061,16 @@ Kaydedilmiş mal girişi satırları
 | `Operation No.` | [`Prod. Order Routing Line`](10-uretim.md#prod-order-routing-line) | Operation No. ile eşleşir; Prod. Order No. = Prod. Order No.; Routing No. = Routing No. |
 | `Work Center No.` | [`Work Center`](10-uretim.md#work-center) | No. ile eşleşir |
 | `Prod. Order Line No.` | [`Prod. Order Line`](10-uretim.md#prod-order-line) | Line No. ile eşleşir; Prod. Order No. = Prod. Order No. |
+| `Sust. Account No.` | [`Sustainability Account`](27-surdurulebilirlik.md#sustainability-account) | No. ile eşleşir |
+| `Sust. Account Category` | [`Sustain. Account Category`](27-surdurulebilirlik.md#sustain-account-category) | Code ile eşleşir |
+| `Sust. Account Subcategory` | [`Sustain. Account Subcategory`](27-surdurulebilirlik.md#sustain-account-subcategory) | Code ile eşleşir; Category Code = Sust. Account Category |
+| `Energy Source Code` | [`Sustainability Energy Source`](27-surdurulebilirlik.md#sustainability-energy-source) | No. ile eşleşir |
+| `Subc. Prod. Order No.` | [`Production Order`](10-uretim.md#production-order) | No. ile eşleşir |
+| `Subc. Prod. Order Line No.` | [`Prod. Order Line`](10-uretim.md#prod-order-line) | Line No. ile eşleşir; Prod. Order No. = Subc. Prod. Order No. |
+| `Subc. Routing No.` | [`Routing Header`](10-uretim.md#routing-header) | No. ile eşleşir |
+| `Subc. Operation No.` | [`Prod. Order Routing Line`](10-uretim.md#prod-order-routing-line) | Operation No. ile eşleşir; Prod. Order No. = Prod. Order No.; Routing No. = Subc. Routing No.; Routing Reference No. = Subc. Rtng Reference No. |
+| `Subc. Work Center No.` | [`Work Center`](10-uretim.md#work-center) | No. ile eşleşir |
+| `Automatic Account Group` | [`Automatic Account Header`](29-diger-eklentiler.md#automatic-account-header) | No. ile eşleşir |
 
 ## Purch. Inv. Header
 
@@ -947,6 +1079,8 @@ Kaydedilmiş satınalma faturası başlıkları
 > Tablo numarası 122. SQL adı: Business Central'da `[ŞİRKET ADI$Purch_ Inv_ Header$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Purch_ Inv_ Header]`.
 
 > Belge tutarları (`Amount`, `Amount Including VAT`) FlowField'dır, `Purch. Inv. Line` toplanarak bulunur.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Subscription Billing `$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c`; Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`; Service Declaration `$e2ae191d-8829-44c3-a373-3749a2742d4d`; Withholding Tax `$c31ee575-3fc7-4388-98ee-d75aa2fc5f87`.
 
 **Birincil anahtar:** `No.`
 
@@ -1068,6 +1202,19 @@ Kaydedilmiş satınalma faturası başlıkları
 | `Responsibility Center` | Code | 10 | Sorumluluk merkezi | 5700 |
 | `Price Calculation Method` | Enum |  | Fiyat hesaplama yöntemi (0 boş, 1 En düşük fiyat) | 7000 |
 | `Draft Invoice SystemId` | Guid |  | Taslak faturanın SystemId değeri | 8001 |
+| `Recurring Billing` | Boolean |  | Abonelik faturalamasından oluştu; Subscription Billing eklentisi | 8051 |
+| `Sustainability Lines Exist` | Boolean |  | Sürdürülebilirlik satırı var; FlowField, SQL'de yok, kaynağı Purch. Inv. Line; Sustainability eklentisi | 6210 |
+| `Emission C02` | Decimal |  | CO2 emisyonu; FlowField, SQL'de yok, kaynağı Sustainability Ledger Entry; Sustainability eklentisi | 6211 |
+| `Emission CH4` | Decimal |  | CH4 emisyonu; FlowField, SQL'de yok, kaynağı Sustainability Ledger Entry; Sustainability eklentisi | 6212 |
+| `Emission N2O` | Decimal |  | N2O emisyonu; FlowField, SQL'de yok, kaynağı Sustainability Ledger Entry; Sustainability eklentisi | 6213 |
+| `Energy Consumption` | Decimal |  | Enerji tüketimi; FlowField, SQL'de yok, kaynağı Sustainability Ledger Entry; Sustainability eklentisi | 6214 |
+| `Applicable For Serv. Decl.` | Boolean |  | Hizmet beyanına girer; Service Declaration eklentisi | 5010 |
+| `Wthldg. Tax Bus. Post. Group` | Code | 20 | Stopaj iş muhasebe grubu; Withholding Tax eklentisi | 6784 |
+| `Rem. Wthldg. Tax Pre. Amt(LCY)` | Decimal |  | Kalan ön ödeme stopajı, yerel para biriminde; FlowField, SQL'de yok, kaynağı Withholding Tax Entry; Withholding Tax eklentisi | 6790 |
+| `Paid Wthldg. Tax Pre. Amt(LCY)` | Decimal |  | Ödenen ön ödeme stopajı, yerel para biriminde; FlowField, SQL'de yok, kaynağı Withholding Tax Entry; Withholding Tax eklentisi | 6791 |
+| `Tot. Wthldg. Tax Pre. Amt(LCY)` | Decimal |  | Toplam ön ödeme stopajı, yerel para biriminde; FlowField, SQL'de yok, kaynağı Withholding Tax Entry; Withholding Tax eklentisi | 6792 |
+| `WHT Actual Vendor No.` | Code | 20 | Stopajın gerçek satıcı numarası; Withholding Tax eklentisi | 6793 |
+| `Wthldg. Tax Document Marked` | Boolean |  | Stopaj belgesi işaretlendi; Withholding Tax eklentisi | 6797 |
 
 **İlişkiler**
 
@@ -1110,10 +1257,12 @@ Kaydedilmiş satınalma faturası başlıkları
 | `Pre-Assigned No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
 | `No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
 | `Order No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Source Code` | [`Source Code`](20-genel.md#source-code) | Code ile eşleşir |
 | `Tax Area Code` | [`Tax Area`](17-kdv-vergi.md#tax-area) | Code ile eşleşir |
 | `VAT Bus. Posting Group` | [`VAT Business Posting Group`](17-kdv-vergi.md#vat-business-posting-group) | Code ile eşleşir |
 | `Prepayment No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
+| `Spend Request No.` | [`Spend Request`](01-finans.md#spend-request) | No. ile eşleşir |
 | `Dimension Set ID` | [`Dimension Set Entry`](01-finans.md#dimension-set-entry) | Dimension Set ID ile eşleşir |
 | `Remit-to Code` | [`Remit Address`](03-satici.md#remit-address) | Code ile eşleşir; Vendor No. = Buy-from Vendor No. |
 | `Vendor Ledger Entry No.` | [`Vendor Ledger Entry`](03-satici.md#vendor-ledger-entry) | Entry No. ile eşleşir |
@@ -1121,12 +1270,15 @@ Kaydedilmiş satınalma faturası başlıkları
 | `Buy-from Contact No.` | [`Contact`](16-crm.md#contact) | No. ile eşleşir |
 | `Pay-to Contact No.` | [`Contact`](16-crm.md#contact) | No. ile eşleşir |
 | `Responsibility Center` | [`Responsibility Center`](08-stok.md#responsibility-center) | Code ile eşleşir |
+| `Wthldg. Tax Bus. Post. Group` | [`Wthldg. Tax Bus. Post. Group`](29-diger-eklentiler.md#wthldg-tax-bus-post-group) | Code ile eşleşir |
 
 ## Purch. Inv. Line
 
 Kaydedilmiş satınalma faturası satırları
 
 > Tablo numarası 123. SQL adı: Business Central'da `[ŞİRKET ADI$Purch_ Inv_ Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Purch_ Inv_ Line]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Subscription Billing `$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c`; Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`; Subcontracting `$1f32a50d-0057-4b95-b5df-cc04d7e89470`; Service Declaration `$e2ae191d-8829-44c3-a373-3749a2742d4d`; Withholding Tax `$c31ee575-3fc7-4388-98ee-d75aa2fc5f87`; Automatic Account Codes `$639580c8-7356-11ed-a1eb-0242ac120002`.
 
 **Birincil anahtar:** `Document No.`, `Line No.`
 
@@ -1261,6 +1413,47 @@ Kaydedilmiş satınalma faturası satırları
 | `Work Center No.` | Code | 20 | İş merkezi numarası | 99000752 |
 | `Prod. Order Line No.` | Integer |  | Üretim emri satır numarası | 99000754 |
 | `Routing Reference No.` | Integer |  | Rota referans numarası | 99000759 |
+| `Subscription Contract No.` | Code | 20 | Abonelik sözleşmesi numarası; Subscription Billing eklentisi | 8051 |
+| `Subscription Contract Line No.` | Integer |  | Abonelik sözleşmesi satır numarası; Subscription Billing eklentisi | 8052 |
+| `Recurring Billing from` | Date |  | Faturalanan dönemin başı; Subscription Billing eklentisi | 8053 |
+| `Recurring Billing to` | Date |  | Faturalanan dönemin sonu; Subscription Billing eklentisi | 8054 |
+| `Discount` | Boolean |  | İskonto satırı; Subscription Billing eklentisi | 8055 |
+| `Sust. Account No.` | Code | 20 | Sürdürülebilirlik hesabı numarası; Sustainability eklentisi | 6210 |
+| `Sust. Account Name` | Text | 100 | Sürdürülebilirlik hesabı adı; Sustainability eklentisi | 6211 |
+| `Sust. Account Category` | Code | 20 | Sürdürülebilirlik hesabı kategorisi; Sustainability eklentisi | 6212 |
+| `Sust. Account Subcategory` | Code | 20 | Sürdürülebilirlik hesabı alt kategorisi; Sustainability eklentisi | 6213 |
+| `Emission CO2 Per Unit` | Decimal |  | Birim başına CO2 emisyonu; Sustainability eklentisi | 6214 |
+| `Emission CH4 Per Unit` | Decimal |  | Birim başına CH4 emisyonu; Sustainability eklentisi | 6215 |
+| `Emission N2O Per Unit` | Decimal |  | Birim başına N2O emisyonu; Sustainability eklentisi | 6216 |
+| `Emission CO2` | Decimal |  | CO2 emisyonu; Sustainability eklentisi | 6217 |
+| `Emission CH4` | Decimal |  | CH4 emisyonu; Sustainability eklentisi | 6218 |
+| `Emission N2O` | Decimal |  | N2O emisyonu; Sustainability eklentisi | 6219 |
+| `Energy Source Code` | Code | 20 | Enerji kaynağı kodu; Sustainability eklentisi | 6223 |
+| `Renewable Energy` | Boolean |  | Yenilenebilir enerji; Sustainability eklentisi | 6224 |
+| `Energy Consumption Per Unit` | Decimal |  | Birim başına enerji tüketimi; Sustainability eklentisi | 6225 |
+| `Energy Consumption` | Decimal |  | Enerji tüketimi; Sustainability eklentisi | 6226 |
+| `Source of Emission Data` | Enum |  | Emisyon verisinin kaynağı (0 boş, 1 Satıcı, 2 Hesaplama, 3 Diğer); Sustainability eklentisi | 6228 |
+| `Emission Verified` | Boolean |  | Emisyon doğrulandı; Sustainability eklentisi | 6229 |
+| `CBAM Compliance` | Boolean |  | Sınırda karbon düzenlemesine (CBAM) uygun; Sustainability eklentisi | 6230 |
+| `Emission Cost per Unit` | Decimal |  | Birim başına emisyon maliyeti; Sustainability eklentisi | 6231 |
+| `Total Emission Cost` | Decimal |  | Toplam emisyon maliyeti; Sustainability eklentisi | 6232 |
+| `Fuel/Electricity` | Decimal |  | Yakıt/elektrik miktarı; Sustainability eklentisi | 6235 |
+| `Distance` | Decimal |  | Uzaklık; Sustainability eklentisi | 6236 |
+| `Custom Amount` | Decimal |  | Özel miktar; Sustainability eklentisi | 6237 |
+| `Installation Multiplier` | Decimal |  | Kurulum çarpanı; Sustainability eklentisi | 6238 |
+| `Time Factor` | Decimal |  | Süre katsayısı; Sustainability eklentisi | 6239 |
+| `CBAM Reported` | Boolean |  | CBAM bildirimine girdi; Sustainability eklentisi | 6250 |
+| `Subc. Prod. Order No.` | Code | 20 | Üretim emri numarası (fason); Subcontracting eklentisi | 20543 |
+| `Subc. Prod. Order Line No.` | Integer |  | Üretim emri satır numarası (fason); Subcontracting eklentisi | 20544 |
+| `Subc. Routing No.` | Code | 20 | Rota numarası (fason); Subcontracting eklentisi | 20545 |
+| `Subc. Rtng Reference No.` | Integer |  | Rota referans numarası (fason); Subcontracting eklentisi | 20546 |
+| `Subc. Operation No.` | Code | 10 | Fason operasyon numarası; Subcontracting eklentisi | 20547 |
+| `Subc. Work Center No.` | Code | 20 | Fason iş merkezi numarası; Subcontracting eklentisi | 20548 |
+| `Service Transaction Type Code` | Code | 20 | Hizmet işlem türü kodu; Service Declaration eklentisi | 5010 |
+| `Applicable For Serv. Decl.` | Boolean |  | Hizmet beyanına girer; Service Declaration eklentisi | 5011 |
+| `Wthldg. Tax Bus. Post. Group` | Code | 20 | Stopaj iş muhasebe grubu; Withholding Tax eklentisi | 6784 |
+| `Wthldg. Tax Prod. Post. Group` | Code | 20 | Stopaj ürün muhasebe grubu; Withholding Tax eklentisi | 6785 |
+| `Automatic Account Group` | Code | 10 | Otomatik hesap dağıtımı grubu; Automatic Account Codes eklentisi | 4850 |
 
 **İlişkiler**
 
@@ -1312,17 +1505,35 @@ Kaydedilmiş satınalma faturası satırları
 | `Purchasing Code` | [`Purchasing`](08-stok.md#purchasing) | Code ile eşleşir |
 | `Item Reference Unit of Measure` | [`Item Unit of Measure`](08-stok.md#item-unit-of-measure) | Code ile eşleşir; Item No. = No.; Type = Item iken |
 | `Return Reason Code` | [`Return Reason`](20-genel.md#return-reason) | Code ile eşleşir |
+| `Spend Request No.` | [`Spend Request`](01-finans.md#spend-request) | No. ile eşleşir |
 | `Prod. Order No.` | [`Production Order`](10-uretim.md#production-order) | No. ile eşleşir |
 | `Routing No.` | [`Routing Header`](10-uretim.md#routing-header) | No. ile eşleşir |
 | `Operation No.` | [`Prod. Order Routing Line`](10-uretim.md#prod-order-routing-line) | Operation No. ile eşleşir; Prod. Order No. = Prod. Order No.; Routing No. = Routing No. |
 | `Work Center No.` | [`Work Center`](10-uretim.md#work-center) | No. ile eşleşir |
 | `Prod. Order Line No.` | [`Prod. Order Line`](10-uretim.md#prod-order-line) | Line No. ile eşleşir; Prod. Order No. = Prod. Order No. |
+| `Subscription Contract No.` | [`Vendor Subscription Contract`](25-abonelik.md#vendor-subscription-contract) | No. ile eşleşir |
+| `Subscription Contract Line No.` | [`Vend. Sub. Contract Line`](25-abonelik.md#vend-sub-contract-line) | Line No. ile eşleşir; Subscription Contract No. = Subscription Contract No. |
+| `Sust. Account No.` | [`Sustainability Account`](27-surdurulebilirlik.md#sustainability-account) | No. ile eşleşir |
+| `Sust. Account Category` | [`Sustain. Account Category`](27-surdurulebilirlik.md#sustain-account-category) | Code ile eşleşir |
+| `Sust. Account Subcategory` | [`Sustain. Account Subcategory`](27-surdurulebilirlik.md#sustain-account-subcategory) | Code ile eşleşir; Category Code = Sust. Account Category |
+| `Energy Source Code` | [`Sustainability Energy Source`](27-surdurulebilirlik.md#sustainability-energy-source) | No. ile eşleşir |
+| `Subc. Prod. Order No.` | [`Production Order`](10-uretim.md#production-order) | No. ile eşleşir |
+| `Subc. Prod. Order Line No.` | [`Prod. Order Line`](10-uretim.md#prod-order-line) | Line No. ile eşleşir; Prod. Order No. = Subc. Prod. Order No. |
+| `Subc. Routing No.` | [`Routing Header`](10-uretim.md#routing-header) | No. ile eşleşir |
+| `Subc. Operation No.` | [`Prod. Order Routing Line`](10-uretim.md#prod-order-routing-line) | Operation No. ile eşleşir; Prod. Order No. = Prod. Order No.; Routing No. = Subc. Routing No.; Routing Reference No. = Subc. Rtng Reference No. |
+| `Subc. Work Center No.` | [`Work Center`](10-uretim.md#work-center) | No. ile eşleşir |
+| `Service Transaction Type Code` | [`Service Transaction Type`](29-diger-eklentiler.md#service-transaction-type) | Code ile eşleşir |
+| `Wthldg. Tax Bus. Post. Group` | [`Wthldg. Tax Bus. Post. Group`](29-diger-eklentiler.md#wthldg-tax-bus-post-group) | Code ile eşleşir |
+| `Wthldg. Tax Prod. Post. Group` | [`Wthldg. Tax Prod. Post. Group`](29-diger-eklentiler.md#wthldg-tax-prod-post-group) | Code ile eşleşir |
+| `Automatic Account Group` | [`Automatic Account Header`](29-diger-eklentiler.md#automatic-account-header) | No. ile eşleşir |
 
 ## Purch. Cr. Memo Hdr.
 
 Kaydedilmiş satınalma alacak dekontu başlıkları
 
 > Tablo numarası 124. SQL adı: Business Central'da `[ŞİRKET ADI$Purch_ Cr_ Memo Hdr_$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Purch_ Cr_ Memo Hdr_]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Subscription Billing `$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c`; Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`; Service Declaration `$e2ae191d-8829-44c3-a373-3749a2742d4d`; Withholding Tax `$c31ee575-3fc7-4388-98ee-d75aa2fc5f87`.
 
 **Birincil anahtar:** `No.`
 
@@ -1436,6 +1647,19 @@ Kaydedilmiş satınalma alacak dekontu başlıkları
 | `Return Order No. Series` | Code | 20 | İade siparişi numara serisi | 6602 |
 | `Price Calculation Method` | Enum |  | Fiyat hesaplama yöntemi (0 boş, 1 En düşük fiyat) | 7000 |
 | `Draft Cr. Memo SystemId` | Guid |  | Taslak alacak dekontunun SystemId değeri | 8001 |
+| `Recurring Billing` | Boolean |  | Abonelik faturalamasından oluştu; Subscription Billing eklentisi | 8051 |
+| `Sustainability Lines Exist` | Boolean |  | Sürdürülebilirlik satırı var; FlowField, SQL'de yok, kaynağı Purch. Cr. Memo Line; Sustainability eklentisi | 6210 |
+| `Emission C02` | Decimal |  | CO2 emisyonu; FlowField, SQL'de yok, kaynağı Sustainability Ledger Entry; Sustainability eklentisi | 6211 |
+| `Emission CH4` | Decimal |  | CH4 emisyonu; FlowField, SQL'de yok, kaynağı Sustainability Ledger Entry; Sustainability eklentisi | 6212 |
+| `Emission N2O` | Decimal |  | N2O emisyonu; FlowField, SQL'de yok, kaynağı Sustainability Ledger Entry; Sustainability eklentisi | 6213 |
+| `Energy Consumption` | Decimal |  | Enerji tüketimi; FlowField, SQL'de yok, kaynağı Sustainability Ledger Entry; Sustainability eklentisi | 6214 |
+| `Applicable For Serv. Decl.` | Boolean |  | Hizmet beyanına girer; Service Declaration eklentisi | 5010 |
+| `Wthldg. Tax Bus. Post. Group` | Code | 20 | Stopaj iş muhasebe grubu; Withholding Tax eklentisi | 6784 |
+| `Rem. Wthldg. Tax Pre. Amt(LCY)` | Decimal |  | Kalan ön ödeme stopajı, yerel para biriminde; FlowField, SQL'de yok, kaynağı Withholding Tax Entry; Withholding Tax eklentisi | 6790 |
+| `Paid Wthldg. Tax Pre. Amt(LCY)` | Decimal |  | Ödenen ön ödeme stopajı, yerel para biriminde; FlowField, SQL'de yok, kaynağı Withholding Tax Entry; Withholding Tax eklentisi | 6791 |
+| `Tot. Wthldg. Tax Pre. Amt(LCY)` | Decimal |  | Toplam ön ödeme stopajı, yerel para biriminde; FlowField, SQL'de yok, kaynağı Withholding Tax Entry; Withholding Tax eklentisi | 6792 |
+| `WHT Actual Vendor No.` | Code | 20 | Stopajın gerçek satıcı numarası; Withholding Tax eklentisi | 6793 |
+| `Wthldg. Tax Document Marked` | Boolean |  | Stopaj belgesi işaretlendi; Withholding Tax eklentisi | 6797 |
 
 **İlişkiler**
 
@@ -1477,10 +1701,12 @@ Kaydedilmiş satınalma alacak dekontu başlıkları
 | `Payment Method Code` | [`Payment Method`](04-banka-odeme.md#payment-method) | Code ile eşleşir |
 | `Pre-Assigned No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
 | `No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Source Code` | [`Source Code`](20-genel.md#source-code) | Code ile eşleşir |
 | `Tax Area Code` | [`Tax Area`](17-kdv-vergi.md#tax-area) | Code ile eşleşir |
 | `VAT Bus. Posting Group` | [`VAT Business Posting Group`](17-kdv-vergi.md#vat-business-posting-group) | Code ile eşleşir |
 | `Prepmt. Cr. Memo No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
+| `Spend Request No.` | [`Spend Request`](01-finans.md#spend-request) | No. ile eşleşir |
 | `Dimension Set ID` | [`Dimension Set Entry`](01-finans.md#dimension-set-entry) | Dimension Set ID ile eşleşir |
 | `Vendor Ledger Entry No.` | [`Vendor Ledger Entry`](03-satici.md#vendor-ledger-entry) | Entry No. ile eşleşir |
 | `Campaign No.` | [`Campaign`](16-crm.md#campaign) | No. ile eşleşir |
@@ -1488,12 +1714,15 @@ Kaydedilmiş satınalma alacak dekontu başlıkları
 | `Pay-to Contact No.` | [`Contact`](16-crm.md#contact) | No. ile eşleşir |
 | `Responsibility Center` | [`Responsibility Center`](08-stok.md#responsibility-center) | Code ile eşleşir |
 | `Return Order No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
+| `Wthldg. Tax Bus. Post. Group` | [`Wthldg. Tax Bus. Post. Group`](29-diger-eklentiler.md#wthldg-tax-bus-post-group) | Code ile eşleşir |
 
 ## Purch. Cr. Memo Line
 
 Kaydedilmiş satınalma alacak dekontu satırları
 
 > Tablo numarası 125. SQL adı: Business Central'da `[ŞİRKET ADI$Purch_ Cr_ Memo Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Purch_ Cr_ Memo Line]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Subscription Billing `$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c`; Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`; Subcontracting `$1f32a50d-0057-4b95-b5df-cc04d7e89470`; Service Declaration `$e2ae191d-8829-44c3-a373-3749a2742d4d`; Withholding Tax `$c31ee575-3fc7-4388-98ee-d75aa2fc5f87`; Automatic Account Codes `$639580c8-7356-11ed-a1eb-0242ac120002`.
 
 **Birincil anahtar:** `Document No.`, `Line No.`
 
@@ -1616,6 +1845,48 @@ Kaydedilmiş satınalma alacak dekontu satırları
 | `Price Calculation Method` | Enum |  | Fiyat hesaplama yöntemi (0 boş, 1 En düşük fiyat) | 7000 |
 | `Buy-from Vendor Name` | Text | 100 | Sipariş verilen satıcı: satıcı adı; FlowField, SQL'de yok, kaynağı Vendor | 8512 |
 | `Prod. Order No.` | Code | 20 | Üretim emri numarası | 5401 |
+| `Subscription Contract No.` | Code | 20 | Abonelik sözleşmesi numarası; Subscription Billing eklentisi | 8051 |
+| `Subscription Contract Line No.` | Integer |  | Abonelik sözleşmesi satır numarası; Subscription Billing eklentisi | 8052 |
+| `Recurring Billing from` | Date |  | Faturalanan dönemin başı; Subscription Billing eklentisi | 8053 |
+| `Recurring Billing to` | Date |  | Faturalanan dönemin sonu; Subscription Billing eklentisi | 8054 |
+| `Sust. Account No.` | Code | 20 | Sürdürülebilirlik hesabı numarası; Sustainability eklentisi | 6210 |
+| `Sust. Account Name` | Text | 100 | Sürdürülebilirlik hesabı adı; Sustainability eklentisi | 6211 |
+| `Sust. Account Category` | Code | 20 | Sürdürülebilirlik hesabı kategorisi; Sustainability eklentisi | 6212 |
+| `Sust. Account Subcategory` | Code | 20 | Sürdürülebilirlik hesabı alt kategorisi; Sustainability eklentisi | 6213 |
+| `Emission CO2 Per Unit` | Decimal |  | Birim başına CO2 emisyonu; Sustainability eklentisi | 6214 |
+| `Emission CH4 Per Unit` | Decimal |  | Birim başına CH4 emisyonu; Sustainability eklentisi | 6215 |
+| `Emission N2O Per Unit` | Decimal |  | Birim başına N2O emisyonu; Sustainability eklentisi | 6216 |
+| `Emission CO2` | Decimal |  | CO2 emisyonu; Sustainability eklentisi | 6217 |
+| `Emission CH4` | Decimal |  | CH4 emisyonu; Sustainability eklentisi | 6218 |
+| `Emission N2O` | Decimal |  | N2O emisyonu; Sustainability eklentisi | 6219 |
+| `Energy Source Code` | Code | 20 | Enerji kaynağı kodu; Sustainability eklentisi | 6223 |
+| `Renewable Energy` | Boolean |  | Yenilenebilir enerji; Sustainability eklentisi | 6224 |
+| `Energy Consumption Per Unit` | Decimal |  | Birim başına enerji tüketimi; Sustainability eklentisi | 6225 |
+| `Energy Consumption` | Decimal |  | Enerji tüketimi; Sustainability eklentisi | 6226 |
+| `Source of Emission Data` | Enum |  | Emisyon verisinin kaynağı (0 boş, 1 Satıcı, 2 Hesaplama, 3 Diğer); Sustainability eklentisi | 6228 |
+| `Emission Verified` | Boolean |  | Emisyon doğrulandı; Sustainability eklentisi | 6229 |
+| `CBAM Compliance` | Boolean |  | Sınırda karbon düzenlemesine (CBAM) uygun; Sustainability eklentisi | 6230 |
+| `Emission Cost per Unit` | Decimal |  | Birim başına emisyon maliyeti; Sustainability eklentisi | 6231 |
+| `Total Emission Cost` | Decimal |  | Toplam emisyon maliyeti; Sustainability eklentisi | 6232 |
+| `Fuel/Electricity` | Decimal |  | Yakıt/elektrik miktarı; Sustainability eklentisi | 6235 |
+| `Distance` | Decimal |  | Uzaklık; Sustainability eklentisi | 6236 |
+| `Custom Amount` | Decimal |  | Özel miktar; Sustainability eklentisi | 6237 |
+| `Installation Multiplier` | Decimal |  | Kurulum çarpanı; Sustainability eklentisi | 6238 |
+| `Time Factor` | Decimal |  | Süre katsayısı; Sustainability eklentisi | 6239 |
+| `Subc. Prod. Order No.` | Code | 20 | Üretim emri numarası (fason); Subcontracting eklentisi | 20543 |
+| `Subc. Prod. Order Line No.` | Integer |  | Üretim emri satır numarası (fason); Subcontracting eklentisi | 20544 |
+| `Subc. Routing No.` | Code | 20 | Rota numarası (fason); Subcontracting eklentisi | 20545 |
+| `Subc. Rtng Reference No.` | Integer |  | Rota referans numarası (fason); Subcontracting eklentisi | 20546 |
+| `Subc. Operation No.` | Code | 10 | Fason operasyon numarası; Subcontracting eklentisi | 20547 |
+| `Subc. Work Center No.` | Code | 20 | Fason iş merkezi numarası; Subcontracting eklentisi | 20548 |
+| `Service Transaction Type Code` | Code | 20 | Hizmet işlem türü kodu; Service Declaration eklentisi | 5010 |
+| `Applicable For Serv. Decl.` | Boolean |  | Hizmet beyanına girer; Service Declaration eklentisi | 5011 |
+| `Wthldg. Tax Bus. Post. Group` | Code | 20 | Stopaj iş muhasebe grubu; Withholding Tax eklentisi | 6784 |
+| `Wthldg. Tax Prod. Post. Group` | Code | 20 | Stopaj ürün muhasebe grubu; Withholding Tax eklentisi | 6785 |
+| `WHT Paid Amount Incl. VAT` | Decimal |  | KDV dahil ödenen tutar (stopaj hesabı için); Withholding Tax eklentisi | 6787 |
+| `WHT Paid VAT` | Decimal |  | Ödenen KDV (stopaj hesabı için); Withholding Tax eklentisi | 6788 |
+| `WHT External Document No.` | Code | 35 | Stopajın dış belge numarası; Withholding Tax eklentisi | 6789 |
+| `Automatic Account Group` | Code | 10 | Otomatik hesap dağıtımı grubu; Automatic Account Codes eklentisi | 4850 |
 
 **İlişkiler**
 
@@ -1667,12 +1938,29 @@ Kaydedilmiş satınalma alacak dekontu satırları
 | `Purchasing Code` | [`Purchasing`](08-stok.md#purchasing) | Code ile eşleşir |
 | `Item Reference Unit of Measure` | [`Item Unit of Measure`](08-stok.md#item-unit-of-measure) | Code ile eşleşir; Item No. = No.; Type = Item iken |
 | `Return Reason Code` | [`Return Reason`](20-genel.md#return-reason) | Code ile eşleşir |
+| `Subscription Contract No.` | [`Vendor Subscription Contract`](25-abonelik.md#vendor-subscription-contract) | No. ile eşleşir |
+| `Subscription Contract Line No.` | [`Vend. Sub. Contract Line`](25-abonelik.md#vend-sub-contract-line) | Line No. ile eşleşir; Subscription Contract No. = Subscription Contract No. |
+| `Sust. Account No.` | [`Sustainability Account`](27-surdurulebilirlik.md#sustainability-account) | No. ile eşleşir |
+| `Sust. Account Category` | [`Sustain. Account Category`](27-surdurulebilirlik.md#sustain-account-category) | Code ile eşleşir |
+| `Sust. Account Subcategory` | [`Sustain. Account Subcategory`](27-surdurulebilirlik.md#sustain-account-subcategory) | Code ile eşleşir; Category Code = Sust. Account Category |
+| `Energy Source Code` | [`Sustainability Energy Source`](27-surdurulebilirlik.md#sustainability-energy-source) | No. ile eşleşir |
+| `Subc. Prod. Order No.` | [`Production Order`](10-uretim.md#production-order) | No. ile eşleşir |
+| `Subc. Prod. Order Line No.` | [`Prod. Order Line`](10-uretim.md#prod-order-line) | Line No. ile eşleşir; Prod. Order No. = Subc. Prod. Order No. |
+| `Subc. Routing No.` | [`Routing Header`](10-uretim.md#routing-header) | No. ile eşleşir |
+| `Subc. Operation No.` | [`Prod. Order Routing Line`](10-uretim.md#prod-order-routing-line) | Operation No. ile eşleşir; Prod. Order No. = Prod. Order No.; Routing No. = Subc. Routing No.; Routing Reference No. = Subc. Rtng Reference No. |
+| `Subc. Work Center No.` | [`Work Center`](10-uretim.md#work-center) | No. ile eşleşir |
+| `Service Transaction Type Code` | [`Service Transaction Type`](29-diger-eklentiler.md#service-transaction-type) | Code ile eşleşir |
+| `Wthldg. Tax Bus. Post. Group` | [`Wthldg. Tax Bus. Post. Group`](29-diger-eklentiler.md#wthldg-tax-bus-post-group) | Code ile eşleşir |
+| `Wthldg. Tax Prod. Post. Group` | [`Wthldg. Tax Prod. Post. Group`](29-diger-eklentiler.md#wthldg-tax-prod-post-group) | Code ile eşleşir |
+| `Automatic Account Group` | [`Automatic Account Header`](29-diger-eklentiler.md#automatic-account-header) | No. ile eşleşir |
 
 ## Return Shipment Header
 
 Satıcıya kaydedilmiş iade sevkiyatı başlıkları
 
 > Tablo numarası 6650. SQL adı: Business Central'da `[ŞİRKET ADI$Return Shipment Header$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Return Shipment Header]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Withholding Tax `$c31ee575-3fc7-4388-98ee-d75aa2fc5f87`.
 
 **Birincil anahtar:** `No.`
 
@@ -1768,6 +2056,7 @@ Satıcıya kaydedilmiş iade sevkiyatı başlıkları
 | `Return Order No.` | Code | 20 | İade siparişi numarası | 6601 |
 | `Return Order No. Series` | Code | 20 | İade siparişi numara serisi | 6602 |
 | `Price Calculation Method` | Enum |  | Fiyat hesaplama yöntemi (0 boş, 1 En düşük fiyat) | 7000 |
+| `Wthldg. Tax Bus. Post. Group` | Code | 20 | Stopaj iş muhasebe grubu; Withholding Tax eklentisi | 6784 |
 
 **İlişkiler**
 
@@ -1808,6 +2097,7 @@ Satıcıya kaydedilmiş iade sevkiyatı başlıkları
 | `Transaction Specification` | [`Transaction Specification`](20-genel.md#transaction-specification) | Code ile eşleşir |
 | `Payment Method Code` | [`Payment Method`](04-banka-odeme.md#payment-method) | Code ile eşleşir |
 | `No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Source Code` | [`Source Code`](20-genel.md#source-code) | Code ile eşleşir |
 | `Tax Area Code` | [`Tax Area`](17-kdv-vergi.md#tax-area) | Code ile eşleşir |
 | `VAT Bus. Posting Group` | [`VAT Business Posting Group`](17-kdv-vergi.md#vat-business-posting-group) | Code ile eşleşir |
@@ -1817,12 +2107,15 @@ Satıcıya kaydedilmiş iade sevkiyatı başlıkları
 | `Pay-to Contact No.` | [`Contact`](16-crm.md#contact) | No. ile eşleşir |
 | `Responsibility Center` | [`Responsibility Center`](08-stok.md#responsibility-center) | Code ile eşleşir |
 | `Return Order No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
+| `Wthldg. Tax Bus. Post. Group` | [`Wthldg. Tax Bus. Post. Group`](29-diger-eklentiler.md#wthldg-tax-bus-post-group) | Code ile eşleşir |
 
 ## Return Shipment Line
 
 Satıcıya kaydedilmiş iade sevkiyatı satırları
 
 > Tablo numarası 6651. SQL adı: Business Central'da `[ŞİRKET ADI$Return Shipment Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Return Shipment Line]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`.
 
 **Birincil anahtar:** `Document No.`, `Line No.`
 
@@ -1919,6 +2212,30 @@ Satıcıya kaydedilmiş iade sevkiyatı satırları
 | `Price Calculation Method` | Enum |  | Fiyat hesaplama yöntemi (0 boş, 1 En düşük fiyat) | 7000 |
 | `Buy-from Vendor Name` | Text | 100 | Sipariş verilen satıcı: satıcı adı; FlowField, SQL'de yok, kaynağı Vendor | 8512 |
 | `Prod. Order No.` | Code | 20 | Üretim emri numarası | 5401 |
+| `Sust. Account No.` | Code | 20 | Sürdürülebilirlik hesabı numarası; Sustainability eklentisi | 6210 |
+| `Sust. Account Name` | Text | 100 | Sürdürülebilirlik hesabı adı; Sustainability eklentisi | 6211 |
+| `Sust. Account Category` | Code | 20 | Sürdürülebilirlik hesabı kategorisi; Sustainability eklentisi | 6212 |
+| `Sust. Account Subcategory` | Code | 20 | Sürdürülebilirlik hesabı alt kategorisi; Sustainability eklentisi | 6213 |
+| `Emission CO2 Per Unit` | Decimal |  | Birim başına CO2 emisyonu; Sustainability eklentisi | 6214 |
+| `Emission CH4 Per Unit` | Decimal |  | Birim başına CH4 emisyonu; Sustainability eklentisi | 6215 |
+| `Emission N2O Per Unit` | Decimal |  | Birim başına N2O emisyonu; Sustainability eklentisi | 6216 |
+| `Emission CO2` | Decimal |  | CO2 emisyonu; Sustainability eklentisi | 6217 |
+| `Emission CH4` | Decimal |  | CH4 emisyonu; Sustainability eklentisi | 6218 |
+| `Emission N2O` | Decimal |  | N2O emisyonu; Sustainability eklentisi | 6219 |
+| `Energy Source Code` | Code | 20 | Enerji kaynağı kodu; Sustainability eklentisi | 6223 |
+| `Renewable Energy` | Boolean |  | Yenilenebilir enerji; Sustainability eklentisi | 6224 |
+| `Energy Consumption Per Unit` | Decimal |  | Birim başına enerji tüketimi; Sustainability eklentisi | 6225 |
+| `Energy Consumption` | Decimal |  | Enerji tüketimi; Sustainability eklentisi | 6226 |
+| `Source of Emission Data` | Enum |  | Emisyon verisinin kaynağı (0 boş, 1 Satıcı, 2 Hesaplama, 3 Diğer); Sustainability eklentisi | 6228 |
+| `Emission Verified` | Boolean |  | Emisyon doğrulandı; Sustainability eklentisi | 6229 |
+| `CBAM Compliance` | Boolean |  | Sınırda karbon düzenlemesine (CBAM) uygun; Sustainability eklentisi | 6230 |
+| `Emission Cost per Unit` | Decimal |  | Birim başına emisyon maliyeti; Sustainability eklentisi | 6231 |
+| `Total Emission Cost` | Decimal |  | Toplam emisyon maliyeti; Sustainability eklentisi | 6232 |
+| `Fuel/Electricity` | Decimal |  | Yakıt/elektrik miktarı; Sustainability eklentisi | 6235 |
+| `Distance` | Decimal |  | Uzaklık; Sustainability eklentisi | 6236 |
+| `Custom Amount` | Decimal |  | Özel miktar; Sustainability eklentisi | 6237 |
+| `Installation Multiplier` | Decimal |  | Kurulum çarpanı; Sustainability eklentisi | 6238 |
+| `Time Factor` | Decimal |  | Süre katsayısı; Sustainability eklentisi | 6239 |
 
 **İlişkiler**
 
@@ -1968,12 +2285,18 @@ Satıcıya kaydedilmiş iade sevkiyatı satırları
 | `Purchasing Code` | [`Purchasing`](08-stok.md#purchasing) | Code ile eşleşir |
 | `Item Reference Unit of Measure` | [`Item Unit of Measure`](08-stok.md#item-unit-of-measure) | Code ile eşleşir; Item No. = No.; Type = Item iken |
 | `Return Reason Code` | [`Return Reason`](20-genel.md#return-reason) | Code ile eşleşir |
+| `Sust. Account No.` | [`Sustainability Account`](27-surdurulebilirlik.md#sustainability-account) | No. ile eşleşir |
+| `Sust. Account Category` | [`Sustain. Account Category`](27-surdurulebilirlik.md#sustain-account-category) | Code ile eşleşir |
+| `Sust. Account Subcategory` | [`Sustain. Account Subcategory`](27-surdurulebilirlik.md#sustain-account-subcategory) | Code ile eşleşir; Category Code = Sust. Account Category |
+| `Energy Source Code` | [`Sustainability Energy Source`](27-surdurulebilirlik.md#sustainability-energy-source) | No. ile eşleşir |
 
 ## Purchase Header Archive
 
 Arşivlenen satınalma belgesi sürümlerinin başlıkları
 
 > Tablo numarası 5109. SQL adı: Business Central'da `[ŞİRKET ADI$Purchase Header Archive$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Purchase Header Archive]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Subcontracting `$1f32a50d-0057-4b95-b5df-cc04d7e89470`; Withholding Tax `$c31ee575-3fc7-4388-98ee-d75aa2fc5f87`.
 
 **Birincil anahtar:** `Document Type`, `No.`, `Doc. No. Occurrence`, `Version No.`
 
@@ -2096,7 +2419,7 @@ Arşivlenen satınalma belgesi sürümlerinin başlıkları
 | `Prepmt. Cr. Memo No. Series` | Code | 20 | Ön ödeme alacak dekontu numara serisi | 138 |
 | `Prepmt. Posting Description` | Text | 100 | Ön ödeme kayıt açıklaması | 139 |
 | `Prepmt. Pmt. Discount Date` | Date |  | Ön ödeme peşin iskontosu tarihi | 142 |
-| `Prepmt. Payment Terms Code` | Code | 10 | Ön ödeme ödeme koşulu kodu | 143 |
+| `Prepmt. Payment Terms Code` | Code | 10 | Ön ödemenin ödeme koşulu kodu | 143 |
 | `Prepmt. Payment Discount %` | Decimal |  | Ön ödeme peşin iskontosu (%) | 144 |
 | `No. of Archived Versions` | Integer |  | Arşivlenen sürüm sayısı; FlowField, SQL'de yok, kaynağı Purchase Header Archive | 145 |
 | `Spend Request No.` | Code | 20 | Harcama talebi numarası | 146 |
@@ -2133,6 +2456,9 @@ Arşivlenen satınalma belgesi sürümlerinin başlıkları
 | `Last Return Shipment No.` | Code | 20 | Son iade sevkiyatı numarası | 5804 |
 | `Price Calculation Method` | Enum |  | Fiyat hesaplama yöntemi (0 boş, 1 En düşük fiyat) | 7000 |
 | `Assigned User ID` | Code | 50 | Atanan kullanıcı | 9000 |
+| `Subc. Location Code` | Code | 10 | Fasoncu lokasyonu kodu; Subcontracting eklentisi | 20520 |
+| `Subc. Order` | Boolean |  | Fason siparişi mi; FlowField, SQL'de yok, kaynağı Purchase Line; Subcontracting eklentisi | 20521 |
+| `Wthldg. Tax Bus. Post. Group` | Code | 20 | Stopaj iş muhasebe grubu; Withholding Tax eklentisi | 6784 |
 
 **İlişkiler**
 
@@ -2185,9 +2511,11 @@ Arşivlenen satınalma belgesi sürümlerinin başlıkları
 | `Prepayment No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
 | `Prepmt. Cr. Memo No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
 | `Prepmt. Payment Terms Code` | [`Payment Terms`](02-musteri.md#payment-terms) | Code ile eşleşir |
+| `Spend Request No.` | [`Spend Request`](01-finans.md#spend-request) | No. ile eşleşir |
 | `Purchase Quote No.` | [`Purchase Header`](#purchase-header) | No. ile eşleşir; No. = Purchase Quote No. |
 | `Incoming Document Entry No.` | [`Incoming Document`](21-sistem.md#incoming-document) | Entry No. ile eşleşir |
 | `Dimension Set ID` | [`Dimension Set Entry`](01-finans.md#dimension-set-entry) | Dimension Set ID ile eşleşir |
+| `Archived By` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Campaign No.` | [`Campaign`](16-crm.md#campaign) | No. ile eşleşir |
 | `Buy-from Contact No.` | [`Contact`](16-crm.md#contact) | No. ile eşleşir |
 | `Pay-to Contact No.` | [`Contact`](16-crm.md#contact) | No. ile eşleşir |
@@ -2195,12 +2523,16 @@ Arşivlenen satınalma belgesi sürümlerinin başlıkları
 | `Return Shipment No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
 | `Last Return Shipment No.` | [`Return Shipment Header`](#return-shipment-header) | No. ile eşleşir |
 | `Assigned User ID` | [`User Setup`](21-sistem.md#user-setup) | User ID ile eşleşir |
+| `Subc. Location Code` | [`Location`](08-stok.md#location) | Code ile eşleşir |
+| `Wthldg. Tax Bus. Post. Group` | [`Wthldg. Tax Bus. Post. Group`](29-diger-eklentiler.md#wthldg-tax-bus-post-group) | Code ile eşleşir |
 
 ## Purchase Line Archive
 
 Arşivlenen satınalma belgesi sürümlerinin satırları
 
 > Tablo numarası 5110. SQL adı: Business Central'da `[ŞİRKET ADI$Purchase Line Archive$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Purchase Line Archive]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Subcontracting `$1f32a50d-0057-4b95-b5df-cc04d7e89470`.
 
 **Birincil anahtar:** `Document Type`, `Document No.`, `Doc. No. Occurrence`, `Version No.`, `Line No.`
 
@@ -2397,6 +2729,12 @@ Arşivlenen satınalma belgesi sürümlerinin satırları
 | `Finished` | Boolean |  | Bitti | 99000753 |
 | `Prod. Order Line No.` | Integer |  | Üretim emri satır numarası | 99000754 |
 | `Routing Reference No.` | Integer |  | Rota referans numarası | 99000759 |
+| `Subc. Prod. Order No.` | Code | 20 | Üretim emri numarası (fason); Subcontracting eklentisi | 20543 |
+| `Subc. Prod. Order Line No.` | Integer |  | Üretim emri satır numarası (fason); Subcontracting eklentisi | 20544 |
+| `Subc. Routing No.` | Code | 20 | Rota numarası (fason); Subcontracting eklentisi | 20545 |
+| `Subc. Rtng Reference No.` | Integer |  | Rota referans numarası (fason); Subcontracting eklentisi | 20546 |
+| `Subc. Operation No.` | Code | 10 | Fason operasyon numarası; Subcontracting eklentisi | 20547 |
+| `Subc. Work Center No.` | Code | 20 | Fason iş merkezi numarası; Subcontracting eklentisi | 20548 |
 
 **İlişkiler**
 
@@ -2455,11 +2793,17 @@ Arşivlenen satınalma belgesi sürümlerinin satırları
 | `Special Order Sales Line No.` | [`Sales Line`](05-satis.md#sales-line) | Line No. ile eşleşir; Document No. = Special Order Sales No.; Special Order = true iken |
 | `Item Reference Unit of Measure` | [`Item Unit of Measure`](08-stok.md#item-unit-of-measure) | Code ile eşleşir; Item No. = No.; Type = Item iken |
 | `Return Reason Code` | [`Return Reason`](20-genel.md#return-reason) | Code ile eşleşir |
+| `Spend Request No.` | [`Spend Request`](01-finans.md#spend-request) | No. ile eşleşir |
 | `Prod. Order No.` | [`Production Order`](10-uretim.md#production-order) | No. ile eşleşir |
 | `Routing No.` | [`Routing Header`](10-uretim.md#routing-header) | No. ile eşleşir |
 | `Operation No.` | [`Prod. Order Routing Line`](10-uretim.md#prod-order-routing-line) | Operation No. ile eşleşir; Prod. Order No. = Prod. Order No.; Routing No. = Routing No. |
 | `Work Center No.` | [`Work Center`](10-uretim.md#work-center) | No. ile eşleşir |
 | `Prod. Order Line No.` | [`Prod. Order Line`](10-uretim.md#prod-order-line) | Line No. ile eşleşir; Prod. Order No. = Prod. Order No. |
+| `Subc. Prod. Order No.` | [`Production Order`](10-uretim.md#production-order) | No. ile eşleşir |
+| `Subc. Prod. Order Line No.` | [`Prod. Order Line`](10-uretim.md#prod-order-line) | Line No. ile eşleşir; Prod. Order No. = Subc. Prod. Order No. |
+| `Subc. Routing No.` | [`Routing Header`](10-uretim.md#routing-header) | No. ile eşleşir |
+| `Subc. Operation No.` | [`Prod. Order Routing Line`](10-uretim.md#prod-order-routing-line) | Operation No. ile eşleşir; Prod. Order No. = Prod. Order No.; Routing No. = Subc. Routing No.; Routing Reference No. = Subc. Rtng Reference No. |
+| `Subc. Work Center No.` | [`Work Center`](10-uretim.md#work-center) | No. ile eşleşir |
 
 ## Purch. Comment Line
 
@@ -2487,6 +2831,8 @@ Satınalmada ek maliyetlerin (navlun, gümrük) satırlara dağıtımı
 
 > Tablo numarası 5805. SQL adı: Business Central'da `[ŞİRKET ADI$Item Charge Assignment (Purch)$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Item Charge Assignment (Purch)]`.
 
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`.
+
 **Birincil anahtar:** `Document Type`, `Document No.`, `Document Line No.`, `Line No.`
 
 **Alanlar**
@@ -2510,6 +2856,9 @@ Satınalmada ek maliyetlerin (navlun, gümrük) satırlara dağıtımı
 | `Applies-to Doc. Line Amount` | Decimal |  | Atanan belge satırının tutarı | 15 |
 | `Qty. to Handle` | Decimal |  | İşlenecek miktar | 16 |
 | `Amount to Handle` | Decimal |  | İşlenecek tutar | 17 |
+| `CO2e per Unit` | Decimal |  | Birim başına CO2 eşdeğeri; Sustainability eklentisi | 6210 |
+| `CO2e to Assign` | Decimal |  | Atanacak CO2 eşdeğeri; Sustainability eklentisi | 6211 |
+| `CO2e to Handle` | Decimal |  | İşlenecek CO2 eşdeğeri; Sustainability eklentisi | 6212 |
 
 **İlişkiler**
 
@@ -2670,7 +3019,7 @@ Satınalma ve borç kurulumu (tek satır)
 
 > Tablo numarası 312. SQL adı: Business Central'da `[ŞİRKET ADI$Purchases & Payables Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Purchases & Payables Setup]`.
 
-> Tablodaki 77 alandan öne çıkan 58 alan listelenir.
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Withholding Tax `$c31ee575-3fc7-4388-98ee-d75aa2fc5f87`.
 
 **Birincil anahtar:** `Primary Key`
 
@@ -2715,18 +3064,31 @@ Satınalma ve borç kurulumu (tek satır)
 | `Allow Document Deletion Before` | Date |  | Bu tarihten önceki belgelerin silinmesine izin | 46 |
 | `Report Output Type` | Enum |  | Rapor çıktı türü (0 PDF, 3 Yazdır) | 47 |
 | `Document Default Line Type` | Enum |  | Belgede varsayılan satır türü (0 boş, 1 Ana hesap, 2 Stok, 3 Kaynak, 4 Duran varlık, 5 Ek maliyet, 10 Dağıtım hesabı) | 49 |
+| `Default G/L Account Quantity` | Boolean |  | Ana hesap satırında miktar 1 gelsin | 51 |
 | `Archive Quotes` | Option |  | Teklifleri arşivle (0 Hiçbir zaman, 1 Soru, 2 Her zaman) | 52 |
 | `Archive Orders` | Boolean |  | Siparişleri arşivle | 53 |
 | `Archive Blanket Orders` | Boolean |  | Çerçeve siparişleri arşivle | 54 |
 | `Archive Return Orders` | Boolean |  | İade siparişlerini arşivle | 55 |
+| `Ignore Updated Addresses` | Boolean |  | Kart adresindeki değişiklikleri belgeye sorma | 56 |
+| `Create Item from Item No.` | Boolean |  | Stok numarası yazılınca kart oluştur; kaldırılacak | 57 |
 | `Copy Vendor Name to Entries` | Boolean |  | Satıcı adını hareketlere kopyala | 58 |
 | `Copy Inv. No. To Pmt. Ref.` | Boolean |  | Fatura numarasını ödeme referansına kopyala | 59 |
 | `Disable Search by Name` | Boolean |  | Ada göre aramayı kapat | 160 |
 | `Allow Multiple Posting Groups` | Boolean |  | Birden çok muhasebe grubuna izin ver | 175 |
 | `Check Multiple Posting Groups` | Enum |  | Birden çok muhasebe grubunu denetle | 176 |
+| `P. Invoice Template Name` | Code | 10 | Alış faturası günlük şablonu | 200 |
+| `P. Cr. Memo Template Name` | Code | 10 | Alış alacak dekontu günlük şablonu | 201 |
+| `P. Prep. Inv. Template Name` | Code | 10 | Ön ödeme alış faturası günlük şablonu | 202 |
+| `P. Prep. Cr.Memo Template Name` | Code | 10 | Ön ödeme alış dekontu günlük şablonu | 203 |
+| `IC Purch. Invoice Templ. Name` | Code | 10 | Şirketler arası alış faturası günlük şablonu | 204 |
+| `IC Purch. Cr. Memo Templ. Name` | Code | 10 | Şirketler arası alış dekontu günlük şablonu | 205 |
+| `Copy Line Descr. to G/L Entry` | Boolean |  | Satır açıklamasını muhasebe kaydına kopyala | 210 |
 | `Debit Acc. for Non-Item Lines` | Code | 20 | Stok dışı satırların borç hesabı | 1217 |
 | `Credit Acc. for Non-Item Lines` | Code | 20 | Stok dışı satırların alacak hesabı | 1218 |
+| `Auto Post Non-Invt. via Whse.` | Enum |  | Stok dışı satırları depo belgesiyle kaydet (0 Yok, 1 Ekli/atanmış, 2 Hepsi) | 5775 |
 | `Posted Return Shpt. Nos.` | Code | 20 | Kaydedilmiş iade sevkiyatı numara serisi | 5800 |
+| `Copy Cmts Ret.Ord. to Ret.Shpt` | Boolean |  | Yorumları iade siparişinden iade sevkiyatına kopyala | 5801 |
+| `Copy Cmts Ret.Ord. to Cr. Memo` | Boolean |  | Yorumları iade siparişinden dekonta kopyala | 5802 |
 | `Return Order Nos.` | Code | 20 | İade siparişi numara serisi | 6600 |
 | `Return Shipment on Credit Memo` | Boolean |  | Alacak dekontu kaydında iade sevkiyatı oluştur | 6601 |
 | `Exact Cost Reversing Mandatory` | Boolean |  | Aynı maliyetle ters kayıt zorunlu | 6602 |
@@ -2735,7 +3097,9 @@ Satınalma ve borç kurulumu (tek satır)
 | `Allow Editing Active Price` | Boolean |  | Etkin fiyatların düzenlenmesine izin ver | 7002 |
 | `Default Price List Code` | Code | 20 | Varsayılan fiyat listesi kodu | 7003 |
 | `Link Doc. Date To Posting Date` | Boolean |  | Belge tarihini kayıt tarihine bağla | 7004 |
+| `Posting Date Check on Posting` | Boolean |  | Kayıtta kayıt tarihini doğrulat | 10500 |
 | `Check Doc. Total Amounts` | Boolean |  | Belge toplamlarını denetle | 11320 |
+| `Wthldg. Tax Certificate Nos.` | Code | 20 | Stopaj belgesi numara serisi; Withholding Tax eklentisi | 6784 |
 
 **İlişkiler**
 
@@ -2754,9 +3118,38 @@ Satınalma ve borç kurulumu (tek satır)
 | `Posted Prepmt. Inv. Nos.` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
 | `Posted Prepmt. Cr. Memo Nos.` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
 | `Job Queue Category Code` | [`Job Queue Category`](21-sistem.md#job-queue-category) | Code ile eşleşir |
+| `P. Invoice Template Name` | [`Gen. Journal Template`](01-finans.md#gen-journal-template) | Name ile eşleşir |
+| `P. Cr. Memo Template Name` | [`Gen. Journal Template`](01-finans.md#gen-journal-template) | Name ile eşleşir |
+| `P. Prep. Inv. Template Name` | [`Gen. Journal Template`](01-finans.md#gen-journal-template) | Name ile eşleşir |
+| `P. Prep. Cr.Memo Template Name` | [`Gen. Journal Template`](01-finans.md#gen-journal-template) | Name ile eşleşir |
+| `IC Purch. Invoice Templ. Name` | [`Gen. Journal Template`](01-finans.md#gen-journal-template) | Name ile eşleşir |
+| `IC Purch. Cr. Memo Templ. Name` | [`Gen. Journal Template`](01-finans.md#gen-journal-template) | Name ile eşleşir |
 | `Debit Acc. for Non-Item Lines` | [`G/L Account`](01-finans.md#gl-account) | No. ile eşleşir |
 | `Credit Acc. for Non-Item Lines` | [`G/L Account`](01-finans.md#gl-account) | No. ile eşleşir |
 | `Posted Return Shpt. Nos.` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
 | `Return Order Nos.` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
 | `Price List Nos.` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
 | `Default Price List Code` | [`Price List Header`](07-fiyat.md#price-list-header) | Code ile eşleşir |
+| `Wthldg. Tax Certificate Nos.` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
+
+## Purch. Comment Line Archive
+
+Arşivlenen satınalma belgelerinin yorumları
+
+> Tablo numarası 5125. SQL adı: Business Central'da `[ŞİRKET ADI$Purch_ Comment Line Archive$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Purch_ Comment Line Archive]`.
+
+**Birincil anahtar:** `Document Type`, `No.`, `Doc. No. Occurrence`, `Version No.`, `Document Line No.`, `Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Document Type` | Enum |  | Belge türü (0 Teklif, 1 Sipariş, 2 Fatura, 3 Alacak dekontu, 4 Çerçeve sipariş, 5 İade siparişi, 6 Mal girişi, 7 Kaydedilmiş fatura, 8 Kaydedilmiş alacak dekontu, 9 Kaydedilmiş iade sevkiyatı) | 1 |
+| `No.` | Code | 20 | Numara | 2 |
+| `Line No.` | Integer |  | Satır numarası | 3 |
+| `Date` | Date |  | Tarih | 4 |
+| `Code` | Code | 10 | Kod | 5 |
+| `Comment` | Text | 80 | Yorum | 6 |
+| `Document Line No.` | Integer |  | Belge satır numarası | 7 |
+| `Doc. No. Occurrence` | Integer |  | Belge numarasının kaçıncı kullanımı | 8 |
+| `Version No.` | Integer |  | Sürüm numarası | 9 |

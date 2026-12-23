@@ -25,12 +25,12 @@
 <tr><td><code>Description</code></td><td>Açıklama</td><td>Text (250)</td></tr>
 <tr><td><code>Multiple Answers</code></td><td>Birden çok yanıt</td><td>Boolean</td></tr>
 <tr><td><code>Auto Contact Classification</code></td><td>Kendiliğinden sınıflama</td><td>Boolean</td></tr>
-<tr><td><code>Customer Class. Field</code></td><td>Müşteri sınıflama alanı</td><td>Enum</td></tr>
-<tr><td><code>Vendor Class. Field</code></td><td>Satıcı sınıflama alanı</td><td>Enum</td></tr>
-<tr><td><code>Contact Class. Field</code></td><td>İlgili kişi sınıflama alanı</td><td>Enum</td></tr>
+<tr><td><code>Customer Class. Field</code></td><td>Müşteri sınıflama alanı (0 boş, 1 Satış, 2 Kâr, 3 Satış sıklığı (yılda fatura), 4 Ortalama fatura tutarı, 5 İskonto (%), 6 Ortalama gecikme (gün))</td><td>Enum</td></tr>
+<tr><td><code>Vendor Class. Field</code></td><td>Satıcı sınıflama alanı (0 boş, 1 Alış, 2 Alış sıklığı (yılda fatura), 3 Ortalama alış tutarı, 4 İskonto (%), 5 Ortalama gecikme (gün))</td><td>Enum</td></tr>
+<tr><td><code>Contact Class. Field</code></td><td>İlgili kişi sınıflama alanı (0 boş, 1 Etkileşim sayısı, 2 Etkileşim sıklığı (yılda), 3 Ortalama etkileşim maliyeti, 4 Ortalama etkileşim süresi (dakika), 5 Kazanılan fırsat (%), 6 Puan)</td><td>Enum</td></tr>
 <tr><td><code>Starting Date Formula</code></td><td>Başlangıç tarihi formülü</td><td>DateFormula</td></tr>
 <tr><td><code>Ending Date Formula</code></td><td>Bitiş tarihi formülü</td><td>DateFormula</td></tr>
-<tr><td><code>Classification Method</code></td><td>Sınıflama yöntemi</td><td>Option</td></tr>
+<tr><td><code>Classification Method</code></td><td>Sınıflama yöntemi (0 boş, 1 Tanımlı değer, 2 Değerin yüzdesi, 3 Kişilerin yüzdesi)</td><td>Option</td></tr>
 <tr><td><code>Sorting Method</code></td><td>Sıralama yöntemi (0 boş, 1 Azalan, 2 Artan)</td><td>Option</td></tr>
 <tr><td><code>From Value</code></td><td>Alt değer</td><td>Decimal</td></tr>
 <tr><td><code>To Value</code></td><td>Üst değer</td><td>Decimal</td></tr>
@@ -40,7 +40,7 @@
 <tr><td><code>Min. % Questions Answered</code></td><td>Yanıtlanması gereken en az oran (%)</td><td>Decimal</td></tr>
 <tr><td><code>Wizard Step</code></td><td>Sihirbaz adımı</td><td>Option</td></tr>
 <tr><td><code>Interval Option</code></td><td>Aralık seçeneği (0 En az, 1 En çok, 2 Aralık)</td><td>Option</td></tr>
-<tr><td><code>Answer Option</code></td><td>Yanıt seçeneği</td><td>Option</td></tr>
+<tr><td><code>Answer Option</code></td><td>Yanıt seçeneği (0 Yüksek/düşük, 1 ABC, 2 Özel)</td><td>Option</td></tr>
 <tr><td><code>Answer Description</code></td><td>Yanıt açıklaması</td><td>Text (250)</td></tr>
 <tr><td><code>Wizard From Value</code></td><td>Sihirbaz: alt değer</td><td>Decimal</td></tr>
 <tr><td><code>Wizard To Value</code></td><td>Sihirbaz: üst değer</td><td>Decimal</td></tr>
@@ -51,7 +51,7 @@
 <tr><td><code>Profile Questionnaire Code</code></td><td><a href="Profile_Questionnaire_Header.html"><code>Profile Questionnaire Header</code></a></td><td>Code ile eşleşir</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="Contact_Profile_Answer.html"><code>Contact Profile Answer</code></a></p>
+<p><a href="Contact_Profile_Answer.html"><code>Contact Profile Answer</code></a>, <a href="Rating.html"><code>Rating</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/16-crm.md#profile-questionnaire-line">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>

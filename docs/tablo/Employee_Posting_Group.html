@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Employee Posting Group tablosu: Çalışan muhasebe grupları | Business Central</title>
-<meta name="description" content="Business Central Employee Posting Group tablosu: Çalışan muhasebe grupları. 6 alanın Türkçe açıklaması ve tipi: Code, Payables Account, Debit Curr. Appln. Rndg. Acc., Credit Curr. Appln. Rndg. Acc., Debit Rounding Account, Credit Rounding Account.">
+<meta name="description" content="Business Central Employee Posting Group tablosu: Çalışan muhasebe grupları. 10 alanın Türkçe açıklaması ve tipi: Code, Payables Account, Debit Curr. Appln. Rndg. Acc., Credit Curr. Appln. Rndg. Acc., Debit Rounding Account, Credit Rounding Account.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Employee_Posting_Group.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,6 +16,7 @@
 <h1><code>Employee Posting Group</code> tablosu</h1>
 <p>Çalışan muhasebe grupları. Business Central veritabanında, İnsan Kaynakları modülünde yer alır.</p>
 <p class="not">Tablo numarası 5221. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Employee Posting Group$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Employee Posting Group]</code>.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Expense Agent <code>$66efe10c-8033-403b-a86d-77c0887178ba</code>.</p>
 <p>Birincil anahtar: <code>Code</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -25,6 +26,10 @@
 <tr><td><code>Credit Curr. Appln. Rndg. Acc.</code></td><td>Kur kapama yuvarlaması alacak hesabı</td><td>Code (20)</td></tr>
 <tr><td><code>Debit Rounding Account</code></td><td>Yuvarlama borç hesabı</td><td>Code (20)</td></tr>
 <tr><td><code>Credit Rounding Account</code></td><td>Yuvarlama alacak hesabı</td><td>Code (20)</td></tr>
+<tr><td><code>Expense Report Payable Account</code></td><td>Masraf raporu borç hesabı; Expense Agent eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Exp. Report Prepayment Account</code></td><td>Masraf avansı hesabı; Expense Agent eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Expense Payable Bank Paid Acc.</code></td><td>Bankadan ödenen masraf borcu hesabı; Expense Agent eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Expense Payable Card Paid Acc.</code></td><td>Kartla ödenen masraf borcu hesabı; Expense Agent eklentisi</td><td>Code (20)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -33,9 +38,13 @@
 <tr><td><code>Credit Curr. Appln. Rndg. Acc.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir</td></tr>
 <tr><td><code>Debit Rounding Account</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir</td></tr>
 <tr><td><code>Credit Rounding Account</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Expense Report Payable Account</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Exp. Report Prepayment Account</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Expense Payable Bank Paid Acc.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Expense Payable Card Paid Acc.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="Gen_Journal_Line.html"><code>Gen. Journal Line</code></a>, <a href="Exch_Rate_Adjmt_Reg_.html"><code>Exch. Rate Adjmt. Reg.</code></a>, <a href="Employee.html"><code>Employee</code></a>, <a href="Employee_Ledger_Entry.html"><code>Employee Ledger Entry</code></a>, <a href="Detailed_Employee_Ledger_Entry.html"><code>Detailed Employee Ledger Entry</code></a>, <a href="Employee_Templ_.html"><code>Employee Templ.</code></a></p>
+<p><a href="Gen_Journal_Line.html"><code>Gen. Journal Line</code></a>, <a href="Exch_Rate_Adjmt_Reg_.html"><code>Exch. Rate Adjmt. Reg.</code></a>, <a href="Employee.html"><code>Employee</code></a>, <a href="Employee_Ledger_Entry.html"><code>Employee Ledger Entry</code></a>, <a href="Detailed_Employee_Ledger_Entry.html"><code>Detailed Employee Ledger Entry</code></a>, <a href="Employee_Templ_.html"><code>Employee Templ.</code></a>, <a href="Alt_Employee_Posting_Group.html"><code>Alt. Employee Posting Group</code></a>, <a href="Expense_Report_Header.html"><code>Expense Report Header</code></a>, <a href="Posted_Expense_Report_Header.html"><code>Posted Expense Report Header</code></a>, <a href="Expense_Ledger_Entry.html"><code>Expense Ledger Entry</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/14-insan-kaynaklari.md#employee-posting-group">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Financial Report tablosu: Mali rapor tanımları (satır ve sütun tanımlarını birleştirir) | Business Central</title>
-<meta name="description" content="Business Central Financial Report tablosu: Mali rapor tanımları (satır ve sütun tanımlarını birleştirir). 11 alanın Türkçe açıklaması ve tipi: Name, Excel Template Code, Description, Financial Report Row Group, Financial Report Column Group, Internal Description.">
+<meta name="description" content="Business Central Financial Report tablosu: Mali rapor tanımları (satır ve sütun tanımlarını birleştirir). 36 alanın Türkçe açıklaması ve tipi: Name, UseAmountsInAddCurrency, PeriodType, ShowLinesWithShowNo, Dim1Filter, Dim2Filter.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Financial_Report.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,29 +16,57 @@
 <h1><code>Financial Report</code> tablosu</h1>
 <p>Mali rapor tanımları (satır ve sütun tanımlarını birleştirir). Business Central veritabanında, Finans ve Genel Muhasebe modülünde yer alır.</p>
 <p class="not">Tablo numarası 88. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Financial Report$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Financial Report]</code>.</p>
-<p class="not">Tablodaki 36 alandan öne çıkan 11 alan listelenir.</p>
 <p>Birincil anahtar: <code>Name</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>Name</code></td><td>Ad</td><td>Code (10)</td></tr>
+<tr><td><code>UseAmountsInAddCurrency</code></td><td>Tutarları ek raporlama para biriminde göster</td><td>Boolean</td></tr>
+<tr><td><code>PeriodType</code></td><td>Dönem türü (0 Gün, 1 Hafta, 2 Ay, 3 Çeyrek, 4 Yıl, 5 Muhasebe dönemi); kaldırılacak</td><td>Enum</td></tr>
+<tr><td><code>ShowLinesWithShowNo</code></td><td>Gösterme seçeneği Hayır olan satırları da göster</td><td>Boolean</td></tr>
+<tr><td><code>Dim1Filter</code></td><td>1. boyut süzgeci</td><td>Text (2048)</td></tr>
+<tr><td><code>Dim2Filter</code></td><td>2. boyut süzgeci</td><td>Text (2048)</td></tr>
+<tr><td><code>Dim3Filter</code></td><td>3. boyut süzgeci</td><td>Text (2048)</td></tr>
+<tr><td><code>Dim4Filter</code></td><td>4. boyut süzgeci</td><td>Text (2048)</td></tr>
+<tr><td><code>CostCenterFilter</code></td><td>Maliyet merkezi süzgeci</td><td>Text (2048)</td></tr>
+<tr><td><code>CostObjectFilter</code></td><td>Maliyet nesnesi süzgeci</td><td>Text (2048)</td></tr>
+<tr><td><code>CashFlowFilter</code></td><td>Nakit akışı süzgeci</td><td>Text (2048)</td></tr>
+<tr><td><code>GLBudgetFilter</code></td><td>Muhasebe bütçesi süzgeci</td><td>Text (2048)</td></tr>
+<tr><td><code>CostBudgetFilter</code></td><td>Maliyet bütçesi süzgeci</td><td>Text (2048)</td></tr>
+<tr><td><code>DateFilter</code></td><td>Tarih süzgeci (saklanır)</td><td>Text (2048)</td></tr>
 <tr><td><code>Excel Template Code</code></td><td>Excel şablonu kodu</td><td>Code (50)</td></tr>
+<tr><td><code>NegativeAmountFormat</code></td><td>Eksi tutar gösterimi (0 Eksi işareti, 1 Parantez); kaldırılacak</td><td>Enum</td></tr>
+<tr><td><code>PeriodTypeDefault</code></td><td>Varsayılan dönem türünü kullan (0 Gün, 1 Hafta, 2 Ay, 3 Çeyrek, 4 Yıl, 5 Muhasebe dönemi, 99 Varsayılan)</td><td>Enum</td></tr>
+<tr><td><code>NegativeAmountFormatDefault</code></td><td>Varsayılan eksi tutar gösterimini kullan (0 Eksi işareti, 1 Parantez, 100 Varsayılan)</td><td>Enum</td></tr>
 <tr><td><code>Description</code></td><td>Açıklama</td><td>Text (80)</td></tr>
 <tr><td><code>Financial Report Row Group</code></td><td>Mali raporun satır grubu</td><td>Code (10)</td></tr>
 <tr><td><code>Financial Report Column Group</code></td><td>Mali raporun sütun grubu</td><td>Code (10)</td></tr>
 <tr><td><code>Internal Description</code></td><td>İç açıklama</td><td>Text (500)</td></tr>
 <tr><td><code>Introductory Paragraph</code></td><td>Giriş metni</td><td>Blob</td></tr>
 <tr><td><code>Closing Paragraph</code></td><td>Kapanış metni</td><td>Blob</td></tr>
+<tr><td><code>StartDateFilterFormula</code></td><td>Başlangıç tarihi formülü</td><td>DateFormula</td></tr>
+<tr><td><code>EndDateFilterFormula</code></td><td>Bitiş tarihi formülü</td><td>DateFormula</td></tr>
+<tr><td><code>DateFilterPeriodFormula</code></td><td>Dönem formülü</td><td>Code (20)</td></tr>
+<tr><td><code>DateFilterPeriodFormulaLID</code></td><td>Dönem formülünün yazıldığı dil (LCID)</td><td>Integer</td></tr>
+<tr><td><code>LogoPositionDefault</code></td><td>Varsayılan logo yerini kullan (0 Logo yok, 1 Sol, 2 Orta, 3 Sağ, 100 Varsayılan)</td><td>Enum</td></tr>
+<tr><td><code>DimPerspective</code></td><td>Boyut perspektifi</td><td>Code (10)</td></tr>
+<tr><td><code>Last Run by User</code></td><td>Son çalıştırma zamanı (bütün kullanıcılar); FlowField, SQL&#x27;de yok, kaynağı Financial Report Audit Log; kaldırılacak</td><td>DateTime</td></tr>
+<tr><td><code>CategoryCode</code></td><td>Rapor kategorisi kodu</td><td>Code (20)</td></tr>
 <tr><td><code>Status</code></td><td>Durum</td><td>Code (10)</td></tr>
 <tr><td><code>Status Blocked</code></td><td>Durum nedeniyle bloke; FlowField, SQL&#x27;de yok, kaynağı Financial Report Status</td><td>Boolean</td></tr>
+<tr><td><code>Last Run by Current User</code></td><td>Geçerli kullanıcının son çalıştırması; FlowField, SQL&#x27;de yok, kaynağı Financial Report Audit Log</td><td>DateTime</td></tr>
 <tr><td><code>User Security ID Filter</code></td><td>Kullanıcının güvenlik numarası (GUID) süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Guid</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Excel Template Code</code></td><td><a href="Fin_Report_Excel_Template.html"><code>Fin. Report Excel Template</code></a></td><td>Code ile eşleşir; Financial Report Name = Name</td></tr>
 <tr><td><code>Financial Report Row Group</code></td><td><a href="Acc_Schedule_Name.html"><code>Acc. Schedule Name</code></a></td><td>Name ile eşleşir</td></tr>
 <tr><td><code>Financial Report Column Group</code></td><td><a href="Column_Layout_Name.html"><code>Column Layout Name</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>DimPerspective</code></td><td><a href="Dimension_Perspective_Name.html"><code>Dimension Perspective Name</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>CategoryCode</code></td><td><a href="Financial_Report_Category.html"><code>Financial Report Category</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Status</code></td><td><a href="Financial_Report_Status.html"><code>Financial Report Status</code></a></td><td>Code ile eşleşir</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="General_Ledger_Setup.html"><code>General Ledger Setup</code></a></p>
+<p><a href="General_Ledger_Setup.html"><code>General Ledger Setup</code></a>, <a href="Financial_Report_Schedule.html"><code>Financial Report Schedule</code></a>, <a href="Financial_Report_Recipient.html"><code>Financial Report Recipient</code></a>, <a href="Financial_Report_Export_Log.html"><code>Financial Report Export Log</code></a>, <a href="Financial_Report_Audit_Log.html"><code>Financial Report Audit Log</code></a>, <a href="Fin_Report_Excel_Template.html"><code>Fin. Report Excel Template</code></a>, <a href="Fin_Report_Package_Report.html"><code>Fin. Report Package Report</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/01-finans.md#financial-report">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>

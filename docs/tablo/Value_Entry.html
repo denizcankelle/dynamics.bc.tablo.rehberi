@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Value Entry tablosu: Değer hareketleri: stok hareketlerinin maliyet ve satış tutarları | Business Central</title>
-<meta name="description" content="Business Central Value Entry tablosu: Değer hareketleri: stok hareketlerinin maliyet ve satış tutarları. 79 alanın Türkçe açıklaması ve tipi: Entry No., Item No., Posting Date, Item Ledger Entry Type, Source No., Document No..">
+<meta name="description" content="Business Central Value Entry tablosu: Değer hareketleri: stok hareketlerinin maliyet ve satış tutarları. 81 alanın Türkçe açıklaması ve tipi: Entry No., Item No., Posting Date, Item Ledger Entry Type, Source No., Document No..">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Value_Entry.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -18,6 +18,7 @@
 <p class="not">Tablo numarası 5802. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Value Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Value Entry]</code>.</p>
 <p class="not">Bir stok hareketinin birden çok değer hareketi olabilir: beklenen maliyet, fatura, yeniden değerleme, düzeltme.</p>
 <p class="not">Satışta <code>Sales Amount (Actual)</code> artı, <code>Cost Amount (Actual)</code> eksidir.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Service Declaration <code>$e2ae191d-8829-44c3-a373-3749a2742d4d</code>.</p>
 <p>Birincil anahtar: <code>Entry No.</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -100,6 +101,8 @@
 <tr><td><code>No.</code></td><td>Numara</td><td>Code (20)</td></tr>
 <tr><td><code>Return Reason Code</code></td><td>İade nedeni kodu</td><td>Code (10)</td></tr>
 <tr><td><code>Item Description</code></td><td>Stok açıklaması; FlowField, SQL&#x27;de yok, kaynağı Item</td><td>Text (100)</td></tr>
+<tr><td><code>Service Transaction Type Code</code></td><td>Hizmet işlem türü kodu; Service Declaration eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Applicable For Serv. Decl.</code></td><td>Hizmet beyanına girer; Service Declaration eklentisi</td><td>Boolean</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -115,6 +118,7 @@
 <tr><td><code>Item Ledger Entry No.</code></td><td><a href="Item_Ledger_Entry.html"><code>Item Ledger Entry</code></a></td><td>Entry No. ile eşleşir</td></tr>
 <tr><td><code>Item Register No.</code></td><td><a href="Item_Register.html"><code>Item Register</code></a></td><td>No. ile eşleşir</td></tr>
 <tr><td><code>Salespers./Purch. Code</code></td><td><a href="Salesperson_Purchaser.html"><code>Salesperson/Purchaser</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>User ID</code></td><td><a href="User.html"><code>User</code></a></td><td>User Name ile eşleşir</td></tr>
 <tr><td><code>Source Code</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Global Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 1</td></tr>
 <tr><td><code>Global Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 2</td></tr>
@@ -132,6 +136,7 @@
 <tr><td><code>No.</code></td><td><a href="Machine_Center.html"><code>Machine Center</code></a></td><td>No. ile eşleşir; Type = Machine Center iken</td></tr>
 <tr><td><code>No.</code></td><td><a href="Work_Center.html"><code>Work Center</code></a></td><td>No. ile eşleşir; Type = Work Center iken</td></tr>
 <tr><td><code>Return Reason Code</code></td><td><a href="Return_Reason.html"><code>Return Reason</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Service Transaction Type Code</code></td><td><a href="Service_Transaction_Type.html"><code>Service Transaction Type</code></a></td><td>Code ile eşleşir</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
 <p><a href="Item_Register.html"><code>Item Register</code></a>, <a href="Value_Entry_Relation.html"><code>Value Entry Relation</code></a>, <a href="G_L_Item_Ledger_Relation.html"><code>G/L - Item Ledger Relation</code></a>, <a href="Post_Value_Entry_to_G_L.html"><code>Post Value Entry to G/L</code></a></p>

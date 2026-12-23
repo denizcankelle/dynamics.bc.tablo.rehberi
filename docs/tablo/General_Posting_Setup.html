@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>General Posting Setup tablosu: Genel muhasebe kayıt kurulumu: iş ve ürün grubuna göre satış, alış ve maliyet hesapları | Business Central</title>
-<meta name="description" content="Business Central General Posting Setup tablosu: Genel muhasebe kayıt kurulumu: iş ve ürün grubuna göre satış, alış ve maliyet hesapları. 32 alanın Türkçe açıklaması ve tipi: Gen. Bus. Posting Group, Gen. Prod. Posting Group, Sales Account, Sales Line Disc. Account, Sales Inv. Disc. Account, Sales Pmt. Disc. Debit Acc..">
+<meta name="description" content="Business Central General Posting Setup tablosu: Genel muhasebe kayıt kurulumu: iş ve ürün grubuna göre satış, alış ve maliyet hesapları. 36 alanın Türkçe açıklaması ve tipi: Gen. Bus. Posting Group, Gen. Prod. Posting Group, Sales Account, Sales Line Disc. Account, Sales Inv. Disc. Account, Sales Pmt. Disc. Debit Acc..">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/General_Posting_Setup.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,6 +16,7 @@
 <h1><code>General Posting Setup</code> tablosu</h1>
 <p>Genel muhasebe kayıt kurulumu: iş ve ürün grubuna göre satış, alış ve maliyet hesapları. Business Central veritabanında, Finans ve Genel Muhasebe modülünde yer alır.</p>
 <p class="not">Tablo numarası 252. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$General Posting Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$General Posting Setup]</code>.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Subscription Billing <code>$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c</code>.</p>
 <p>Birincil anahtar: <code>Gen. Bus. Posting Group, Gen. Prod. Posting Group</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -51,6 +52,10 @@
 <tr><td><code>Direct Cost Applied Account</code></td><td>Yüklenen doğrudan maliyet hesabı</td><td>Code (20)</td></tr>
 <tr><td><code>Overhead Applied Account</code></td><td>Yüklenen genel gider hesabı</td><td>Code (20)</td></tr>
 <tr><td><code>Purchase Variance Account</code></td><td>Alış fiyat farkı hesabı</td><td>Code (20)</td></tr>
+<tr><td><code>Cust. Sub. Contract Account</code></td><td>Müşteri abonelik sözleşmesi gelir hesabı; Subscription Billing eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Cust. Sub. Contr. Def Account</code></td><td>Müşteri abonelik sözleşmesi erteleme hesabı; Subscription Billing eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Vend. Sub. Contract Account</code></td><td>Satıcı abonelik sözleşmesi gider hesabı; Subscription Billing eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Vend. Sub. Contr. Def. Account</code></td><td>Satıcı abonelik sözleşmesi erteleme hesabı; Subscription Billing eklentisi</td><td>Code (20)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -83,6 +88,10 @@
 <tr><td><code>Direct Cost Applied Account</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir</td></tr>
 <tr><td><code>Overhead Applied Account</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir</td></tr>
 <tr><td><code>Purchase Variance Account</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Cust. Sub. Contract Account</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Cust. Sub. Contr. Def Account</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Vend. Sub. Contract Account</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Vend. Sub. Contr. Def. Account</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/01-finans.md#general-posting-setup">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

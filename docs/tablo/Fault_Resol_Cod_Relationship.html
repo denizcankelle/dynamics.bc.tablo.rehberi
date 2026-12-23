@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fault/Resol. Cod. Relationship tablosu: Arıza ve çözüm kodlarının birlikte görülme sıklığı | Business Central</title>
+<meta name="description" content="Business Central Fault/Resol. Cod. Relationship tablosu: Arıza ve çözüm kodlarının birlikte görülme sıklığı. 8 alanın Türkçe açıklaması ve tipi: Fault Code, Symptom Code, Fault Area Code, Resolution Code, Occurrences, Description.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Fault_Resol_Cod_Relationship.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Fault/Resol. Cod. Relationship", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Fault_Resol_Cod_Relationship.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m14">Servis</a></nav>
+<h1><code>Fault/Resol. Cod. Relationship</code> tablosu</h1>
+<p>Arıza ve çözüm kodlarının birlikte görülme sıklığı. Business Central veritabanında, Servis modülünde yer alır.</p>
+<p class="not">Tablo numarası 5920. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Fault_Resol_ Cod_ Relationship$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Fault_Resol_ Cod_ Relationship]</code>.</p>
+<p>Birincil anahtar: <code>Fault Code, Fault Area Code, Symptom Code, Resolution Code, Service Item Group Code</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Fault Code</code></td><td>Arıza kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Symptom Code</code></td><td>Belirti kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Fault Area Code</code></td><td>Arıza bölgesi kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Resolution Code</code></td><td>Çözüm kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Occurrences</code></td><td>Kaç kez görüldü</td><td>Integer</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (80)</td></tr>
+<tr><td><code>Service Item Group Code</code></td><td>Servis ürünü grubu kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Created Manually</code></td><td>Elle oluşturuldu</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Fault Code</code></td><td><a href="Fault_Code.html"><code>Fault Code</code></a></td><td>Code ile eşleşir; Fault Area Code = Fault Area Code; Symptom Code = Symptom Code</td></tr>
+<tr><td><code>Symptom Code</code></td><td><a href="Symptom_Code.html"><code>Symptom Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Fault Area Code</code></td><td><a href="Fault_Area.html"><code>Fault Area</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Resolution Code</code></td><td><a href="Resolution_Code.html"><code>Resolution Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Service Item Group Code</code></td><td><a href="Service_Item_Group.html"><code>Service Item Group</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/15-servis.md#faultresol-cod-relationship">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

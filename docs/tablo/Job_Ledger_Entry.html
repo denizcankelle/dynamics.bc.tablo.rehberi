@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Job Ledger Entry tablosu: Proje hareketleri (kullanım ve satış) | Business Central</title>
-<meta name="description" content="Business Central Job Ledger Entry tablosu: Proje hareketleri (kullanım ve satış). 83 alanın Türkçe açıklaması ve tipi: Entry No., Job No., Posting Date, Document No., Type, No..">
+<meta name="description" content="Business Central Job Ledger Entry tablosu: Proje hareketleri (kullanım ve satış). 85 alanın Türkçe açıklaması ve tipi: Entry No., Job No., Posting Date, Document No., Type, No..">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Job_Ledger_Entry.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,6 +16,7 @@
 <h1><code>Job Ledger Entry</code> tablosu</h1>
 <p>Proje hareketleri (kullanım ve satış). Business Central veritabanında, Proje ve Kaynak modülünde yer alır.</p>
 <p class="not">Tablo numarası 169. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Job Ledger Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Job Ledger Entry]</code>.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Expense Agent <code>$66efe10c-8033-403b-a86d-77c0887178ba</code>.</p>
 <p>Birincil anahtar: <code>Entry No.</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -102,6 +103,8 @@
 <tr><td><code>Package No.</code></td><td>Paket numarası</td><td>Code (50)</td></tr>
 <tr><td><code>Service Order No.</code></td><td>Servis siparişi numarası</td><td>Code (20)</td></tr>
 <tr><td><code>Posted Service Shipment No.</code></td><td>Kaydedilmiş servis sevkiyatı numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Expense Report No.</code></td><td>Masraf raporu numarası; Expense Agent eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Expense Report Line No.</code></td><td>Masraf raporu satır numarası; Expense Agent eklentisi</td><td>Integer</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -119,6 +122,7 @@
 <tr><td><code>Global Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 2</td></tr>
 <tr><td><code>Work Type Code</code></td><td><a href="Work_Type.html"><code>Work Type</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Customer Price Group</code></td><td><a href="Customer_Price_Group.html"><code>Customer Price Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>User ID</code></td><td><a href="User.html"><code>User</code></a></td><td>User Name ile eşleşir</td></tr>
 <tr><td><code>Source Code</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Shpt. Method Code</code></td><td><a href="Shipment_Method.html"><code>Shipment Method</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Reason Code</code></td><td><a href="Reason_Code.html"><code>Reason Code</code></a></td><td>Code ile eşleşir</td></tr>
@@ -139,9 +143,11 @@
 <tr><td><code>Ledger Entry No.</code></td><td><a href="G_L_Entry.html"><code>G/L Entry</code></a></td><td>Entry No. ile eşleşir; Ledger Entry Type = G/L Account iken</td></tr>
 <tr><td><code>Variant Code</code></td><td><a href="Item_Variant.html"><code>Item Variant</code></a></td><td>Code ile eşleşir; Item No. = No.; Type = Item iken</td></tr>
 <tr><td><code>Bin Code</code></td><td><a href="Bin.html"><code>Bin</code></a></td><td>Code ile eşleşir; Location Code = Location Code</td></tr>
+<tr><td><code>Expense Report No.</code></td><td><a href="Posted_Expense_Report_Header.html"><code>Posted Expense Report Header</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Expense Report Line No.</code></td><td><a href="Posted_Expense_Report_Line.html"><code>Posted Expense Report Line</code></a></td><td>Line No. ile eşleşir; Document No. = Expense Report No.</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="Value_Entry.html"><code>Value Entry</code></a>, <a href="Job_Planning_Line.html"><code>Job Planning Line</code></a>, <a href="Job_Planning_Line_Invoice.html"><code>Job Planning Line Invoice</code></a>, <a href="Job_Register.html"><code>Job Register</code></a>, <a href="Job_Planning_Line_Archive.html"><code>Job Planning Line Archive</code></a></p>
+<p><a href="Value_Entry.html"><code>Value Entry</code></a>, <a href="Job_Planning_Line.html"><code>Job Planning Line</code></a>, <a href="Job_Planning_Line_Invoice.html"><code>Job Planning Line Invoice</code></a>, <a href="Job_Register.html"><code>Job Register</code></a>, <a href="Job_Planning_Line_Archive.html"><code>Job Planning Line Archive</code></a>, <a href="Posted_Expense_Report_Line.html"><code>Posted Expense Report Line</code></a>, <a href="Intrastat_Report_Line.html"><code>Intrastat Report Line</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/12-proje-kaynak.md#job-ledger-entry">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>

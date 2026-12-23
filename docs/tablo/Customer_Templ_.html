@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Customer Templ. tablosu: Yeni müşteri açarken kullanılan şablonlar | Business Central</title>
-<meta name="description" content="Business Central Customer Templ. tablosu: Yeni müşteri açarken kullanılan şablonlar. 79 alanın Türkçe açıklaması ve tipi: Code, Description, Address, Address 2, City, Phone No..">
+<meta name="description" content="Business Central Customer Templ. tablosu: Yeni müşteri açarken kullanılan şablonlar. 82 alanın Türkçe açıklaması ve tipi: Code, Description, Address, Address 2, City, Phone No..">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Customer_Templ_.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -17,6 +17,7 @@
 <p>Yeni müşteri açarken kullanılan şablonlar. Business Central veritabanında, Müşteri ve Alacaklar modülünde yer alır.</p>
 <p class="not">Tablo numarası 1381. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Customer Templ_$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Customer Templ_]</code>.</p>
 <p class="not">Eski sürümlerde <code>Customer Template</code> tablosu kullanılırdı.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Intrastat Core <code>$70912191-3c4c-49fc-a1de-bc6ea1ac9da6</code>.</p>
 <p>Birincil anahtar: <code>Code</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -99,6 +100,9 @@
 <tr><td><code>Validate EU Vat Reg. No.</code></td><td>AB vergi numarasını doğrula</td><td>Boolean</td></tr>
 <tr><td><code>Service Zone Code</code></td><td>Servis bölgesi kodu</td><td>Code (10)</td></tr>
 <tr><td><code>Combine Service Shipments</code></td><td>Servis sevkiyatları tek faturada birleştirilsin</td><td>Boolean</td></tr>
+<tr><td><code>Default Trans. Type</code></td><td>Varsayılan işlem türü (Intrastat); Intrastat Core eklentisi</td><td>Code (10)</td></tr>
+<tr><td><code>Default Trans. Type - Return</code></td><td>İadede varsayılan işlem türü (Intrastat); Intrastat Core eklentisi</td><td>Code (10)</td></tr>
+<tr><td><code>Def. Transport Method</code></td><td>Varsayılan taşıma yöntemi; Intrastat Core eklentisi</td><td>Code (10)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -132,9 +136,12 @@
 <tr><td><code>Shipping Agent Service Code</code></td><td><a href="Shipping_Agent_Services.html"><code>Shipping Agent Services</code></a></td><td>Code ile eşleşir; Shipping Agent Code = Shipping Agent Code</td></tr>
 <tr><td><code>Base Calendar Code</code></td><td><a href="Base_Calendar.html"><code>Base Calendar</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Service Zone Code</code></td><td><a href="Service_Zone.html"><code>Service Zone</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Default Trans. Type</code></td><td><a href="Transaction_Type.html"><code>Transaction Type</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Default Trans. Type - Return</code></td><td><a href="Transaction_Type.html"><code>Transaction Type</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Def. Transport Method</code></td><td><a href="Transport_Method.html"><code>Transport Method</code></a></td><td>Code ile eşleşir</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="Sales_Header.html"><code>Sales Header</code></a>, <a href="Sales_Header_Archive.html"><code>Sales Header Archive</code></a></p>
+<p><a href="Sales_Header.html"><code>Sales Header</code></a>, <a href="Sales_Header_Archive.html"><code>Sales Header Archive</code></a>, <a href="Shpfy_Shop.html"><code>Shpfy Shop</code></a>, <a href="Shpfy_Customer_Template.html"><code>Shpfy Customer Template</code></a>, <a href="Shpfy_Order_Header.html"><code>Shpfy Order Header</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/02-musteri.md#customer-templ">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>

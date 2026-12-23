@@ -1,6 +1,6 @@
 # Maliyet Muhasebesi ve Nakit Akışı Modülü
 
-[← Ana sayfa](../README.md) · 20 tablo
+[← Ana sayfa](../README.md) · 23 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
@@ -23,7 +23,10 @@
 | [`Cash Flow Worksheet Line`](#cash-flow-worksheet-line) | Nakit akışı çalışma sayfası satırları | 22 |
 | [`Cash Flow Manual Revenue`](#cash-flow-manual-revenue) | Elle girilen nakit girişleri | 9 |
 | [`Cash Flow Manual Expense`](#cash-flow-manual-expense) | Elle girilen nakit çıkışları | 9 |
-| [`Cash Flow Setup`](#cash-flow-setup) | Nakit akışı kurulumu (tek satır) | 18 |
+| [`Cash Flow Setup`](#cash-flow-setup) | Nakit akışı kurulumu (tek satır) | 28 |
+| [`Cost Budget Register`](#cost-budget-register) | Maliyet bütçesi kayıt defteri | 16 |
+| [`Cash Flow Account Comment`](#cash-flow-account-comment) | Nakit akışı hesaplarının yorumları | 6 |
+| [`Cash Flow Report Selection`](#cash-flow-report-selection) | Nakit akışında kullanılacak raporlar | 3 |
 
 ## Cost Type
 
@@ -49,7 +52,7 @@ Maliyet türleri planı
 | `Blank Line` | Boolean |  | Boş satır | 18 |
 | `Indentation` | Integer |  | Girinti düzeyi | 19 |
 | `Comment` | Text | 50 | Yorum | 20 |
-| `Cost Classification` | Option |  | Maliyet sınıfı (sabit, değişken, basamaklı) | 22 |
+| `Cost Classification` | Option |  | Maliyet sınıfı (0 boş, 1 Sabit, 2 Değişken, 3 Basamaklı değişken) | 22 |
 | `Fixed Share` | Text | 30 | Sabit pay | 23 |
 | `Modified Date` | Date |  | Değişiklik tarihi | 26 |
 | `Modified By` | Code | 50 | Değiştiren kullanıcı | 27 |
@@ -78,6 +81,7 @@ Maliyet türleri planı
 |---|---|---|
 | `Cost Center Code` | [`Cost Center`](#cost-center) | Code ile eşleşir |
 | `Cost Object Code` | [`Cost Object`](#cost-object) | Code ile eşleşir |
+| `Modified By` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Totaling` | [`Cost Type`](#cost-type) | No. ile eşleşir |
 | `G/L Account Range` | [`G/L Account`](01-finans.md#gl-account) | No. ile eşleşir |
 
@@ -95,7 +99,7 @@ Maliyet merkezleri
 |---|---|---|---|---|
 | `Code` | Code | 20 | Kod | 1 |
 | `Name` | Text | 50 | Ad | 2 |
-| `Cost Subtype` | Enum |  | Maliyet alt türü | 3 |
+| `Cost Subtype` | Enum |  | Maliyet alt türü (0 boş, 1 Hizmet maliyet merkezi, 2 Yardımcı maliyet merkezi, 3 Esas maliyet merkezi) | 3 |
 | `Cost Type Filter` | Code | 20 | Maliyet türü süzgeci; FlowFilter, SQL'de yok | 4 |
 | `Date Filter` | Date |  | Tarih süzgeci; FlowFilter, SQL'de yok | 5 |
 | `Net Change` | Decimal |  | Dönem net değişimi; FlowField, SQL'de yok, kaynağı Cost Entry | 6 |
@@ -110,6 +114,12 @@ Maliyet merkezleri
 | `Blank Line` | Boolean |  | Boş satır | 15 |
 | `Indentation` | Integer |  | Girinti düzeyi | 16 |
 | `Totaling` | Text | 250 | Toplanacak hesap aralığı | 17 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Responsible Person` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 
 ## Cost Object
 
@@ -186,6 +196,7 @@ Maliyet hareketleri
 | `G/L Account` | [`G/L Account`](01-finans.md#gl-account) | No. ile eşleşir |
 | `G/L Entry No.` | [`G/L Entry`](01-finans.md#gl-entry) | Entry No. ile eşleşir |
 | `Source Code` | [`Source Code`](20-genel.md#source-code) | Code ile eşleşir |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Batch Name` | [`Gen. Journal Batch`](01-finans.md#gen-journal-batch) | anahtarla eşleşir |
 | `Allocation ID` | [`Cost Allocation Source`](#cost-allocation-source) | ID ile eşleşir |
 
@@ -227,6 +238,7 @@ Maliyet kayıt defteri
 | `To G/L Entry No.` | [`G/L Entry`](01-finans.md#gl-entry) | Entry No. ile eşleşir |
 | `From Cost Entry No.` | [`Cost Entry`](#cost-entry) | Entry No. ile eşleşir |
 | `To Cost Entry No.` | [`Cost Entry`](#cost-entry) | Entry No. ile eşleşir |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Journal Batch Name` | [`Cost Journal Template`](#cost-journal-template) | Name ile eşleşir |
 
 ## Cost Journal Line
@@ -380,6 +392,7 @@ Maliyet dağıtımının kaynağı
 | `Cost Center Code` | [`Cost Center`](#cost-center) | Code ile eşleşir |
 | `Cost Object Code` | [`Cost Object`](#cost-object) | Code ile eşleşir |
 | `Credit to Cost Type` | [`Cost Type`](#cost-type) | No. ile eşleşir |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 
 ## Cost Allocation Target
 
@@ -403,7 +416,7 @@ Maliyet dağıtımının hedefleri
 | `Share` | Decimal |  | Pay | 10 |
 | `Percent` | Decimal |  | Yüzde | 11 |
 | `Comment` | Text | 50 | Yorum | 20 |
-| `Base` | Enum |  | Dağıtım ölçütü | 30 |
+| `Base` | Enum |  | Dağıtım ölçütü (0 Durağan, 1 Muhasebe kayıtları, 2 Bütçe kayıtları, 3 Maliyet türü kayıtları, 4 Maliyet bütçesi kayıtları, 9 Çalışan sayısı, 11 Satılan stok (miktar), 12 Alınan stok (miktar), 13 Satılan stok (tutar), 14 Alınan stok (tutar)) | 30 |
 | `No. Filter` | Text | 250 | Numara süzgeci | 31 |
 | `Cost Center Filter` | Text | 250 | Maliyet merkezi süzgeci | 32 |
 | `Cost Object Filter` | Text | 250 | Maliyet nesnesi süzgeci | 33 |
@@ -426,6 +439,7 @@ Maliyet dağıtımının hedefleri
 | `Target Cost Object` | [`Cost Object`](#cost-object) | Code ile eşleşir |
 | `Cost Center Filter` | [`Cost Center`](#cost-center) | Code ile eşleşir |
 | `Cost Object Filter` | [`Cost Object`](#cost-object) | Code ile eşleşir |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 
 ## Cost Budget Name
 
@@ -481,6 +495,7 @@ Maliyet bütçesi kayıtları
 | `Cost Center Code` | [`Cost Center`](#cost-center) | Code ile eşleşir |
 | `Cost Object Code` | [`Cost Object`](#cost-object) | Code ile eşleşir |
 | `Source Code` | [`Source Code`](20-genel.md#source-code) | Code ile eşleşir |
+| `Last Modified By User` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Allocation ID` | [`Cost Allocation Source`](#cost-allocation-source) | ID ile eşleşir |
 
 ## Cost Accounting Setup
@@ -641,6 +656,7 @@ Nakit akışı tahmini kayıtları
 
 | Alan | Tablo | Koşul |
 |---|---|---|
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Cash Flow Forecast No.` | [`Cash Flow Forecast`](#cash-flow-forecast) | No. ile eşleşir |
 | `Cash Flow Account No.` | [`Cash Flow Account`](#cash-flow-account) | No. ile eşleşir |
 | `Global Dimension 2 Code` | [`Dimension Value`](01-finans.md#dimension-value) | Code ile eşleşir; Global Dimension No. = 2 |
@@ -781,8 +797,6 @@ Nakit akışı kurulumu (tek satır)
 
 > Tablo numarası 843. SQL adı: Business Central'da `[ŞİRKET ADI$Cash Flow Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Cash Flow Setup]`.
 
-> Tablodaki 28 alandan öne çıkan 18 alan listelenir.
-
 **Birincil anahtar:** `Primary Key`
 
 **Alanlar**
@@ -805,7 +819,17 @@ Nakit akışı kurulumu (tek satır)
 | `Tax Payment Window` | DateFormula |  | Vergi ödeme süresi | 20 |
 | `Tax Bal. Account Type` | Option |  | Vergi karşı hesap türü (0 boş, 1 Satıcı, 2 Ana hesap) | 21 |
 | `Tax Bal. Account No.` | Code | 20 | Vergi karşı hesap numarası | 22 |
+| `API Key` | Text | 250 | API anahtarının saklandığı yer | 23 |
+| `API URL` | Text | 250 | Tahmin hizmetinin adresi | 24 |
+| `Variance %` | Integer |  | Kabul edilen sapma (%) | 25 |
+| `Historical Periods` | Integer |  | Geçmiş dönem sayısı | 26 |
+| `Horizon` | Integer |  | Tahmin edilecek dönem sayısı | 27 |
 | `Period Type` | Option |  | Dönem türü (0 Gün, 1 Hafta, 2 Ay, 3 Çeyrek, 4 Yıl) | 28 |
+| `TimeOut` | Integer |  | Zaman aşımı (saniye) | 29 |
+| `Service Pass API Key ID` | Guid |  | API anahtarının saklama kimliği | 30 |
+| `Time Series Model` | Option |  | Zaman serisi modeli (0 ARIMA, 1 ETS, 2 STL, 3 ETS+ARIMA, 4 ETS+STL, 5 Hepsi, 6 TBATS) | 33 |
+| `Azure AI Enabled` | Boolean |  | Azure AI tahmini açık | 34 |
+| `Show AzureAI Notification` | Boolean |  | Azure AI bildirimini göster | 35 |
 | `Service CF Account No.` | Code | 20 | Servis nakit akışı hesabı | 10 |
 
 **İlişkiler**
@@ -824,3 +848,86 @@ Nakit akışı kurulumu (tek satır)
 | `Tax Bal. Account No.` | [`G/L Account`](01-finans.md#gl-account) | No. ile eşleşir; Tax Bal. Account Type = G/L Account iken |
 | `Tax Bal. Account No.` | [`Vendor`](03-satici.md#vendor) | No. ile eşleşir; Tax Bal. Account Type = Vendor iken |
 | `Service CF Account No.` | [`Cash Flow Account`](#cash-flow-account) | No. ile eşleşir |
+
+## Cost Budget Register
+
+Maliyet bütçesi kayıt defteri
+
+> Tablo numarası 1111. SQL adı: Business Central'da `[ŞİRKET ADI$Cost Budget Register$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Cost Budget Register]`.
+
+**Birincil anahtar:** `No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `No.` | Integer |  | Numara | 1 |
+| `Source` | Option |  | Kaynak (0 Muhasebe bütçesinden aktarma, 1 Maliyet günlüğü, 2 Dağıtım, 3 Elle) | 2 |
+| `Description` | Text | 100 | Açıklama | 3 |
+| `From Budget Entry No.` | Integer |  | İlk muhasebe bütçesi kaydı | 4 |
+| `To Budget Entry No.` | Integer |  | Son muhasebe bütçesi kaydı | 5 |
+| `From Cost Budget Entry No.` | Integer |  | İlk maliyet bütçesi kaydı | 6 |
+| `To Cost Budget Entry No.` | Integer |  | Son maliyet bütçesi kaydı | 7 |
+| `No. of Entries` | Integer |  | Kayıt sayısı | 8 |
+| `Amount` | Decimal |  | Tutar | 15 |
+| `Processed Date` | Date |  | İşlenme tarihi | 20 |
+| `Posting Date` | Date |  | Kayıt (muhasebeleştirme) tarihi | 21 |
+| `Closed` | Boolean |  | Kapandı | 23 |
+| `Level` | Integer |  | Düzey | 25 |
+| `User ID` | Code | 50 | Kullanıcı | 31 |
+| `Journal Batch Name` | Code | 10 | Günlük grubu adı | 32 |
+| `Cost Budget Name` | Code | 10 | Maliyet bütçesi adı | 33 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `From Budget Entry No.` | [`G/L Budget Entry`](01-finans.md#gl-budget-entry) | Entry No. ile eşleşir |
+| `To Budget Entry No.` | [`G/L Budget Entry`](01-finans.md#gl-budget-entry) | Entry No. ile eşleşir |
+| `From Cost Budget Entry No.` | [`Cost Budget Entry`](#cost-budget-entry) | Entry No. ile eşleşir |
+| `To Cost Budget Entry No.` | [`Cost Budget Entry`](#cost-budget-entry) | Entry No. ile eşleşir |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
+| `Journal Batch Name` | [`Cost Journal Template`](#cost-journal-template) | Name ile eşleşir |
+| `Cost Budget Name` | [`Cost Budget Name`](#cost-budget-name) | Name ile eşleşir |
+
+## Cash Flow Account Comment
+
+Nakit akışı hesaplarının yorumları
+
+> Tablo numarası 842. SQL adı: Business Central'da `[ŞİRKET ADI$Cash Flow Account Comment$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Cash Flow Account Comment]`.
+
+**Birincil anahtar:** `Table Name`, `No.`, `Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Table Name` | Enum |  | Tablo adı (0 Nakit akışı tahmini, 1 Nakit akışı hesabı) | 1 |
+| `No.` | Code | 20 | Numara | 2 |
+| `Line No.` | Integer |  | Satır numarası | 3 |
+| `Date` | Date |  | Tarih | 4 |
+| `Code` | Code | 10 | Kod | 5 |
+| `Comment` | Text | 80 | Yorum | 6 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `No.` | [`Cash Flow Forecast`](#cash-flow-forecast) | No. ile eşleşir; Table Name = Cash Flow Forecast iken |
+| `No.` | [`Cash Flow Account`](#cash-flow-account) | No. ile eşleşir; Table Name = Cash Flow Account iken |
+
+## Cash Flow Report Selection
+
+Nakit akışında kullanılacak raporlar
+
+> Tablo numarası 856. SQL adı: Business Central'da `[ŞİRKET ADI$Cash Flow Report Selection$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Cash Flow Report Selection]`.
+
+**Birincil anahtar:** `Sequence`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Sequence` | Code | 10 | Sıra | 2 |
+| `Report ID` | Integer |  | Rapor numarası | 3 |
+| `Report Caption` | Text | 250 | Rapor adı; FlowField, SQL'de yok, kaynağı AllObjWithCaption | 4 |

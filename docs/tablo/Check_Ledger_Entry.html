@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Check Ledger Entry tablosu: Düzenlenen çeklerin hareketleri | Business Central</title>
-<meta name="description" content="Business Central Check Ledger Entry tablosu: Düzenlenen çeklerin hareketleri. 26 alanın Türkçe açıklaması ve tipi: Entry No., Bank Account No., Bank Account Ledger Entry No., Posting Date, Document Type, Document No..">
+<meta name="description" content="Business Central Check Ledger Entry tablosu: Düzenlenen çeklerin hareketleri. 28 alanın Türkçe açıklaması ve tipi: Entry No., Bank Account No., Bank Account Ledger Entry No., Posting Date, Document Type, Document No..">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Check_Ledger_Entry.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,6 +16,7 @@
 <h1><code>Check Ledger Entry</code> tablosu</h1>
 <p>Düzenlenen çeklerin hareketleri. Business Central veritabanında, Banka ve Ödeme modülünde yer alır.</p>
 <p class="not">Tablo numarası 272. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Check Ledger Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Check Ledger Entry]</code>.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Withholding Tax <code>$c31ee575-3fc7-4388-98ee-d75aa2fc5f87</code>.</p>
 <p>Birincil anahtar: <code>Entry No.</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -45,6 +46,8 @@
 <tr><td><code>Data Exch. Voided Entry No.</code></td><td>İptal edilen veri alışverişi kaydı</td><td>Integer</td></tr>
 <tr><td><code>Positive Pay Exported</code></td><td>Çek bildirimi dosyasına aktarıldı</td><td>Boolean</td></tr>
 <tr><td><code>Print Gen Jnl Line SystemId</code></td><td>Yazdırılan günlük satırının SystemId değeri</td><td>Guid</td></tr>
+<tr><td><code>Withholding Tax Amount</code></td><td>Stopaj tutarı; Withholding Tax eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>WHT Interest Amount</code></td><td>Faiz tutarı (stopajlı ödeme); Withholding Tax eklentisi</td><td>Decimal</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -57,6 +60,7 @@
 <tr><td><code>Bal. Account No.</code></td><td><a href="Fixed_Asset.html"><code>Fixed Asset</code></a></td><td>No. ile eşleşir; Bal. Account Type = Fixed Asset iken</td></tr>
 <tr><td><code>Statement No.</code></td><td><a href="Bank_Acc_Reconciliation_Line.html"><code>Bank Acc. Reconciliation Line</code></a></td><td>Statement No. ile eşleşir; Bank Account No. = Bank Account No.</td></tr>
 <tr><td><code>Statement Line No.</code></td><td><a href="Bank_Acc_Reconciliation_Line.html"><code>Bank Acc. Reconciliation Line</code></a></td><td>Statement Line No. ile eşleşir; Bank Account No. = Bank Account No.; Statement No. = Statement No.</td></tr>
+<tr><td><code>User ID</code></td><td><a href="User.html"><code>User</code></a></td><td>User Name ile eşleşir</td></tr>
 <tr><td><code>Data Exch. Entry No.</code></td><td><a href="Data_Exch_.html"><code>Data Exch.</code></a></td><td>Entry No. ile eşleşir</td></tr>
 <tr><td><code>Data Exch. Voided Entry No.</code></td><td><a href="Data_Exch_.html"><code>Data Exch.</code></a></td><td>Entry No. ile eşleşir</td></tr>
 </tbody></table>

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shpfy Order Transaction tablosu: Siparişin ödeme işlemleri | Business Central</title>
+<meta name="description" content="Business Central Shpfy Order Transaction tablosu: Siparişin ödeme işlemleri. 35 alanın Türkçe açıklaması ve tipi: Shopify Transaction Id, Shopify Order Id, Amount, Type, Gateway, Status.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Shpfy_Order_Transaction.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Shpfy Order Transaction", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Shpfy_Order_Transaction.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m23">Shopify Bağlantısı</a></nav>
+<h1><code>Shpfy Order Transaction</code> tablosu</h1>
+<p>Siparişin ödeme işlemleri. Business Central veritabanında, Shopify Bağlantısı modülünde yer alır.</p>
+<p class="not">Tablo numarası 30133. SQL adı: <code>[ŞİRKET ADI$Shpfy Order Transaction$ec255f57-31d0-4ca2-b751-f2fa7c745abb]</code> (Shopify Connector uygulaması).</p>
+<p>Birincil anahtar: <code>Shopify Transaction Id</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Shopify Transaction Id</code></td><td>Shopify ödeme işlemi kimliği</td><td>BigInteger</td></tr>
+<tr><td><code>Shopify Order Id</code></td><td>Shopify sipariş kimliği</td><td>BigInteger</td></tr>
+<tr><td><code>Amount</code></td><td>Tutar</td><td>Decimal</td></tr>
+<tr><td><code>Type</code></td><td>Tür (0 boş, 1 Provizyon, 2 Tahsilat, 3 Satış, 4 İptal, 5 Geri ödeme)</td><td>Enum</td></tr>
+<tr><td><code>Gateway</code></td><td>Ödeme geçidi</td><td>Text (30)</td></tr>
+<tr><td><code>Status</code></td><td>Durum (0 boş, 1 Bekliyor, 2 Başarısız, 3 Başarılı, 4 Hata, 5 Yanıt bekleniyor, 6 Bilinmiyor)</td><td>Enum</td></tr>
+<tr><td><code>Message</code></td><td>İleti</td><td>Text (250)</td></tr>
+<tr><td><code>Created At</code></td><td>Oluşturma zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Test</code></td><td>Deneme ortamı</td><td>Boolean</td></tr>
+<tr><td><code>Authorization</code></td><td>Yetkilendirme kodu</td><td>Code (50)</td></tr>
+<tr><td><code>Currency</code></td><td>Para birimi</td><td>Code (20)</td></tr>
+<tr><td><code>Presentment Currency</code></td><td>Müşteriye gösterilen para birimi</td><td>Code (20)</td></tr>
+<tr><td><code>Presentment Amount</code></td><td>Tutar, müşteriye gösterilen para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Gift Card Id</code></td><td>Hediye kartı kimliği</td><td>BigInteger</td></tr>
+<tr><td><code>Credit Card Bin</code></td><td>Kredi kartının ilk haneleri</td><td>Code (10)</td></tr>
+<tr><td><code>AVS Result Code</code></td><td>Adres doğrulama sonucu kodu</td><td>Code (1)</td></tr>
+<tr><td><code>CVV Result Code</code></td><td>Güvenlik kodu doğrulama sonucu</td><td>Code (1)</td></tr>
+<tr><td><code>Credit Card Number</code></td><td>Maskelenmiş kredi kartı numarası</td><td>Text (30)</td></tr>
+<tr><td><code>Credit Card Company</code></td><td>Kredi kartı şirketi</td><td>Text (50)</td></tr>
+<tr><td><code>Parent Id</code></td><td>Üst kaydın Shopify kimliği</td><td>BigInteger</td></tr>
+<tr><td><code>Error Code</code></td><td>Hata kodu</td><td>Text (30)</td></tr>
+<tr><td><code>Payment Id</code></td><td>Ödeme kimliği</td><td>Text (250)</td></tr>
+<tr><td><code>Rounding Amount</code></td><td>Yuvarlama tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Rounding Currency</code></td><td>Yuvarlama para birimi</td><td>Code (20)</td></tr>
+<tr><td><code>Refund Id</code></td><td>Geri ödeme kimliği</td><td>BigInteger</td></tr>
+<tr><td><code>Presentment Rounding Amount</code></td><td>Yuvarlama tutarı, müşteriye gösterilen para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Presentment Rounding Currency</code></td><td>Müşteriye gösterilen yuvarlama para birimi</td><td>Code (20)</td></tr>
+<tr><td><code>Sales Document No.</code></td><td>Satış belgesi numarası; FlowField, SQL&#x27;de yok, kaynağı Sales Header</td><td>Code (20)</td></tr>
+<tr><td><code>Posted Invoice No.</code></td><td>Kaydedilmiş fatura numarası; FlowField, SQL&#x27;de yok, kaynağı Sales Invoice Header</td><td>Code (20)</td></tr>
+<tr><td><code>Shop Code</code></td><td>Mağaza kodu; FlowField, SQL&#x27;de yok, kaynağı Shpfy Order Header; kaldırılacak</td><td>Code (20)</td></tr>
+<tr><td><code>Payment Method</code></td><td>Ödeme yöntemi; FlowField, SQL&#x27;de yok, kaynağı Shpfy Payment Method Mapping</td><td>Code (10)</td></tr>
+<tr><td><code>Used</code></td><td>Kullanıldı; FlowField, SQL&#x27;de yok, kaynağı Cust. Ledger Entry</td><td>Boolean</td></tr>
+<tr><td><code>Manual Payment Gateway</code></td><td>Elle ödeme geçidi</td><td>Boolean</td></tr>
+<tr><td><code>Shop</code></td><td>Mağaza</td><td>Code (20)</td></tr>
+<tr><td><code>Shpfy Order No.</code></td><td>Shopify sipariş numarası; FlowField, SQL&#x27;de yok, kaynağı Shpfy Order Header</td><td>Text (50)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Parent Id</code></td><td><a href="Shpfy_Order_Transaction.html"><code>Shpfy Order Transaction</code></a></td><td>Shopify Transaction Id ile eşleşir</td></tr>
+<tr><td><code>Shop</code></td><td><a href="Shpfy_Shop.html"><code>Shpfy Shop</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/24-shopify.md#shpfy-order-transaction">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

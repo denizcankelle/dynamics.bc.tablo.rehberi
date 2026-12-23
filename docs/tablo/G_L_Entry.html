@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>G/L Entry tablosu: Muhasebe kayıtları (yevmiye satırları, defter-i kebir hareketleri) | Business Central</title>
-<meta name="description" content="Business Central G/L Entry tablosu: Muhasebe kayıtları (yevmiye satırları, defter-i kebir hareketleri). 74 alanın Türkçe açıklaması ve tipi: Entry No., G/L Account No., Posting Date, Document Type, Document No., Description.">
+<meta name="description" content="Business Central G/L Entry tablosu: Muhasebe kayıtları (yevmiye satırları, defter-i kebir hareketleri). 82 alanın Türkçe açıklaması ve tipi: Entry No., G/L Account No., Posting Date, Document Type, Document No., Description.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/G_L_Entry.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -18,6 +18,7 @@
 <p class="not">Tablo numarası 17. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$G_L Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$G_L Entry]</code>.</p>
 <p class="not"><code>Amount</code> yerel para birimindedir; borç artı, alacak eksidir. <code>Debit Amount</code> ve <code>Credit Amount</code> de saklanır.</p>
 <p class="not">Yıl sonu kapanış kayıtları kapanış tarihiyle durur: SQL&#x27;de tarihin saat kısmı 23:59:59&#x27;dur.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Subscription Billing <code>$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c</code>; Review General Ledger Entries <code>$87990153-0e35-4e5d-ba61-2e93077d1699</code>.</p>
 <p>Birincil anahtar: <code>Entry No.</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -95,6 +96,14 @@
 <tr><td><code>Src. Curr. Non-Ded. VAT Amount</code></td><td>İndirilemeyen KDV tutarı, kaynak para biriminde</td><td>Decimal</td></tr>
 <tr><td><code>Account Id</code></td><td>Hesap kaydının SystemId değeri; FlowField, SQL&#x27;de yok, kaynağı G/L Account</td><td>Guid</td></tr>
 <tr><td><code>Last Modified DateTime</code></td><td>Son değişiklik tarihi ve saati</td><td>DateTime</td></tr>
+<tr><td><code>Subscription Contract No.</code></td><td>Abonelik sözleşmesi numarası; Subscription Billing eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Reviewed</code></td><td>İncelendi; FlowField, SQL&#x27;de yok, kaynağı G/L Entry Review Log; Review General Ledger Entries eklentisi</td><td>Boolean</td></tr>
+<tr><td><code>Reviewed By</code></td><td>İnceleyen kullanıcı; FlowField, SQL&#x27;de yok, kaynağı G/L Entry Review Log; Review General Ledger Entries eklentisi</td><td>Code (50)</td></tr>
+<tr><td><code>Reviewed Date</code></td><td>İnceleme tarihi; FlowField, SQL&#x27;de yok, kaynağı G/L Entry Review Log; Review General Ledger Entries eklentisi</td><td>DateTime</td></tr>
+<tr><td><code>Reviewed Identifier</code></td><td>İnceleme numarası; FlowField, SQL&#x27;de yok, kaynağı G/L Entry Review Log; Review General Ledger Entries eklentisi</td><td>Integer</td></tr>
+<tr><td><code>Reviewed Amount</code></td><td>İncelenen tutar; FlowField, SQL&#x27;de yok, kaynağı G/L Entry Review Log; Review General Ledger Entries eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Amount to Review</code></td><td>İncelenecek tutar; Review General Ledger Entries eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Review Policy</code></td><td>Kayıt inceleme kuralı; FlowField, SQL&#x27;de yok, kaynağı G/L Account; Review General Ledger Entries eklentisi</td><td>Enum</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -109,12 +118,14 @@
 <tr><td><code>Source Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Global Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 1</td></tr>
 <tr><td><code>Global Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 2</td></tr>
+<tr><td><code>User ID</code></td><td><a href="User.html"><code>User</code></a></td><td>User Name ile eşleşir</td></tr>
 <tr><td><code>Source Code</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Job No.</code></td><td><a href="Job.html"><code>Job</code></a></td><td>No. ile eşleşir</td></tr>
 <tr><td><code>Business Unit Code</code></td><td><a href="Business_Unit.html"><code>Business Unit</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Reason Code</code></td><td><a href="Reason_Code.html"><code>Reason Code</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Gen. Bus. Posting Group</code></td><td><a href="Gen_Business_Posting_Group.html"><code>Gen. Business Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Gen. Prod. Posting Group</code></td><td><a href="Gen_Product_Posting_Group.html"><code>Gen. Product Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Transaction No.</code></td><td><a href="G_L_Transaction.html"><code>G/L Transaction</code></a></td><td>No. ile eşleşir</td></tr>
 <tr><td><code>Source No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>No. ile eşleşir; Source Type = Customer iken</td></tr>
 <tr><td><code>Source No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>No. ile eşleşir; Source Type = Vendor iken</td></tr>
 <tr><td><code>Source No.</code></td><td><a href="Bank_Account.html"><code>Bank Account</code></a></td><td>No. ile eşleşir; Source Type = Bank Account iken</td></tr>
@@ -132,9 +143,11 @@
 <tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Dimension Set ID ile eşleşir</td></tr>
 <tr><td><code>FA Entry No.</code></td><td><a href="FA_Ledger_Entry.html"><code>FA Ledger Entry</code></a></td><td>Entry No. ile eşleşir; FA Entry Type = Fixed Asset iken</td></tr>
 <tr><td><code>FA Entry No.</code></td><td><a href="Maintenance_Ledger_Entry.html"><code>Maintenance Ledger Entry</code></a></td><td>Entry No. ile eşleşir; FA Entry Type = Maintenance iken</td></tr>
+<tr><td><code>Subscription Contract No.</code></td><td><a href="Customer_Subscription_Contract.html"><code>Customer Subscription Contract</code></a></td><td>No. ile eşleşir; Source Type = Customer iken</td></tr>
+<tr><td><code>Subscription Contract No.</code></td><td><a href="Vendor_Subscription_Contract.html"><code>Vendor Subscription Contract</code></a></td><td>No. ile eşleşir; Source Type = Vendor iken</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="G_L_Register.html"><code>G/L Register</code></a>, <a href="Reversal_Entry.html"><code>Reversal Entry</code></a>, <a href="Applied_Payment_Entry.html"><code>Applied Payment Entry</code></a>, <a href="G_L_Item_Ledger_Relation.html"><code>G/L - Item Ledger Relation</code></a>, <a href="Job_Planning_Line.html"><code>Job Planning Line</code></a>, <a href="Job_Ledger_Entry.html"><code>Job Ledger Entry</code></a>, <a href="Job_Journal_Line.html"><code>Job Journal Line</code></a>, <a href="Job_WIP_G_L_Entry.html"><code>Job WIP G/L Entry</code></a>, <a href="Job_Planning_Line_Archive.html"><code>Job Planning Line Archive</code></a>, <a href="FA_Ledger_Entry.html"><code>FA Ledger Entry</code></a>, <a href="Maintenance_Ledger_Entry.html"><code>Maintenance Ledger Entry</code></a>, <a href="G_L_Entry_VAT_Entry_Link.html"><code>G/L Entry - VAT Entry Link</code></a>, <a href="Cost_Entry.html"><code>Cost Entry</code></a>, <a href="Cost_Register.html"><code>Cost Register</code></a>, <a href="Cost_Journal_Line.html"><code>Cost Journal Line</code></a></p>
+<p><a href="G_L_Register.html"><code>G/L Register</code></a>, <a href="Reversal_Entry.html"><code>Reversal Entry</code></a>, <a href="Spend_Request_To_G_L_Link.html"><code>Spend Request To G/L Link</code></a>, <a href="Applied_Payment_Entry.html"><code>Applied Payment Entry</code></a>, <a href="G_L_Item_Ledger_Relation.html"><code>G/L - Item Ledger Relation</code></a>, <a href="Job_Planning_Line.html"><code>Job Planning Line</code></a>, <a href="Job_Ledger_Entry.html"><code>Job Ledger Entry</code></a>, <a href="Job_Journal_Line.html"><code>Job Journal Line</code></a>, <a href="Job_WIP_G_L_Entry.html"><code>Job WIP G/L Entry</code></a>, <a href="Job_Planning_Line_Archive.html"><code>Job Planning Line Archive</code></a>, <a href="FA_Ledger_Entry.html"><code>FA Ledger Entry</code></a>, <a href="Maintenance_Ledger_Entry.html"><code>Maintenance Ledger Entry</code></a>, <a href="G_L_Entry_VAT_Entry_Link.html"><code>G/L Entry - VAT Entry Link</code></a>, <a href="Cost_Entry.html"><code>Cost Entry</code></a>, <a href="Cost_Register.html"><code>Cost Register</code></a>, <a href="Cost_Journal_Line.html"><code>Cost Journal Line</code></a>, <a href="Cust_Sub_Contract_Deferral.html"><code>Cust. Sub. Contract Deferral</code></a>, <a href="Vend_Sub_Contract_Deferral.html"><code>Vend. Sub. Contract Deferral</code></a>, <a href="Sust_Jnl_Line_G_L_Entry.html"><code>Sust. Jnl. Line G/L Entry</code></a>, <a href="Sust_G_L_Sust_Ledger_Rel_.html"><code>Sust. G/L - Sust. Ledger Rel.</code></a>, <a href="Posted_Bank_Deposit_Line.html"><code>Posted Bank Deposit Line</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/01-finans.md#gl-entry">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Requisition Line tablosu: Talep ve planlama çalışma sayfası satırları | Business Central</title>
-<meta name="description" content="Business Central Requisition Line tablosu: Talep ve planlama çalışma sayfası satırları. 118 alanın Türkçe açıklaması ve tipi: Worksheet Template Name, Journal Batch Name, Line No., Type, No., Description.">
+<meta name="description" content="Business Central Requisition Line tablosu: Talep ve planlama çalışma sayfası satırları. 123 alanın Türkçe açıklaması ve tipi: Worksheet Template Name, Journal Batch Name, Line No., Type, No., Description.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Requisition_Line.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,6 +16,7 @@
 <h1><code>Requisition Line</code> tablosu</h1>
 <p>Talep ve planlama çalışma sayfası satırları. Business Central veritabanında, Planlama ve Rezervasyon modülünde yer alır.</p>
 <p class="not">Tablo numarası 246. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Requisition Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Requisition Line]</code>.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Subcontracting <code>$1f32a50d-0057-4b95-b5df-cc04d7e89470</code>.</p>
 <p>Birincil anahtar: <code>Worksheet Template Name, Journal Batch Name, Line No.</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -137,6 +138,11 @@
 <tr><td><code>Scrap %</code></td><td>Fire (%)</td><td>Decimal</td></tr>
 <tr><td><code>Production BOM No.</code></td><td>Üretim ürün ağacı numarası</td><td>Code (20)</td></tr>
 <tr><td><code>Expected Operation Cost Amt.</code></td><td>Beklenen operasyon maliyeti; FlowField, SQL&#x27;de yok, kaynağı Planning Routing Line</td><td>Decimal</td></tr>
+<tr><td><code>Subc. Standard Task Code</code></td><td>Standart görev kodu (fason); Subcontracting eklentisi</td><td>Code (10)</td></tr>
+<tr><td><code>Base UM Qty/PL UM Qty</code></td><td>Temel birim miktarının fiyat listesi birimine oranı; Subcontracting eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>PL UM Qty/Base UM Qty</code></td><td>Fiyat listesi birimi miktarının temel birime oranı; Subcontracting eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Subc. UoM for Pricelist</code></td><td>Fasoncu fiyatının ölçü birimi; Subcontracting eklentisi</td><td>Code (10)</td></tr>
+<tr><td><code>Subc. Pricelist Cost</code></td><td>Fasoncu fiyat listesindeki maliyet; Subcontracting eklentisi</td><td>Decimal</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -145,6 +151,7 @@
 <tr><td><code>No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir; Type = G/L Account iken</td></tr>
 <tr><td><code>No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>No. ile eşleşir; Type = Item iken</td></tr>
 <tr><td><code>Vendor No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Requester ID</code></td><td><a href="User.html"><code>User</code></a></td><td>User Name ile eşleşir</td></tr>
 <tr><td><code>Shortcut Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 1</td></tr>
 <tr><td><code>Shortcut Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 2</td></tr>
 <tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Code ile eşleşir</td></tr>
@@ -164,6 +171,7 @@
 <tr><td><code>Supply From</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Code ile eşleşir; Replenishment System = Transfer iken</td></tr>
 <tr><td><code>Original Item No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>No. ile eşleşir</td></tr>
 <tr><td><code>Original Variant Code</code></td><td><a href="Item_Variant.html"><code>Item Variant</code></a></td><td>Code ile eşleşir; Item No. = Original Item No.</td></tr>
+<tr><td><code>User ID</code></td><td><a href="User.html"><code>User</code></a></td><td>User Name ile eşleşir</td></tr>
 <tr><td><code>Item Category Code</code></td><td><a href="Item_Category.html"><code>Item Category</code></a></td><td>Code ile eşleşir; Type = Item iken</td></tr>
 <tr><td><code>Purchasing Code</code></td><td><a href="Purchasing.html"><code>Purchasing</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Transfer-from Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Code ile eşleşir</td></tr>
@@ -182,6 +190,8 @@
 <tr><td><code>Production BOM Version Code</code></td><td><a href="Production_BOM_Version.html"><code>Production BOM Version</code></a></td><td>Version Code ile eşleşir; Production BOM No. = Production BOM No.</td></tr>
 <tr><td><code>Routing Version Code</code></td><td><a href="Routing_Version.html"><code>Routing Version</code></a></td><td>Version Code ile eşleşir; Routing No. = Routing No.</td></tr>
 <tr><td><code>Production BOM No.</code></td><td><a href="Production_BOM_Header.html"><code>Production BOM Header</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Subc. Standard Task Code</code></td><td><a href="Standard_Task.html"><code>Standard Task</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Subc. UoM for Pricelist</code></td><td><a href="Unit_of_Measure.html"><code>Unit of Measure</code></a></td><td>Code ile eşleşir</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
 <p><a href="Prod_Order_Capacity_Need.html"><code>Prod. Order Capacity Need</code></a>, <a href="Planning_Component.html"><code>Planning Component</code></a>, <a href="Planning_Routing_Line.html"><code>Planning Routing Line</code></a>, <a href="Untracked_Planning_Element.html"><code>Untracked Planning Element</code></a></p>

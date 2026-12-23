@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Service Declaration Setup tablosu: AB hizmet beyanı kurulumu (tek satır) | Business Central</title>
+<meta name="description" content="Business Central Service Declaration Setup tablosu: AB hizmet beyanı kurulumu (tek satır). 13 alanın Türkçe açıklaması ve tipi: Primary Key, Declaration No. Series, Report Item Charges, Sell-To/Bill-To Customer No., Buy-From/Pay-To Vendor No., Data Exch. Def. Code.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Service_Declaration_Setup.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Service Declaration Setup", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Service_Declaration_Setup.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m28">Diğer Resmî Eklentiler</a></nav>
+<h1><code>Service Declaration Setup</code> tablosu</h1>
+<p>AB hizmet beyanı kurulumu (tek satır). Business Central veritabanında, Diğer Resmî Eklentiler modülünde yer alır.</p>
+<p class="not">Tablo numarası 5010. SQL adı: <code>[ŞİRKET ADI$Service Declaration Setup$e2ae191d-8829-44c3-a373-3749a2742d4d]</code> (Service Declaration uygulaması).</p>
+<p>Birincil anahtar: <code>Primary Key</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Primary Key</code></td><td>Birincil anahtar (tabloda tek satır vardır, değeri boştur)</td><td>Integer</td></tr>
+<tr><td><code>Declaration No. Series</code></td><td>Hizmet beyanı numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Report Item Charges</code></td><td>Ek maliyetleri raporla</td><td>Boolean</td></tr>
+<tr><td><code>Sell-To/Bill-To Customer No.</code></td><td>Müşterinin alınacağı alan (0 Fatura müşterisi/ödeme satıcısı, 1 Sipariş müşterisi/satıcısı)</td><td>Enum</td></tr>
+<tr><td><code>Buy-From/Pay-To Vendor No.</code></td><td>Satıcının alınacağı alan (0 Fatura müşterisi/ödeme satıcısı, 1 Sipariş müşterisi/satıcısı)</td><td>Enum</td></tr>
+<tr><td><code>Data Exch. Def. Code</code></td><td>Veri alışverişi tanımı kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Enable VAT Registration No.</code></td><td>Vergi numarasını kullan</td><td>Boolean</td></tr>
+<tr><td><code>Enable Serv. Trans. Types</code></td><td>Hizmet işlem türlerini kullan</td><td>Boolean</td></tr>
+<tr><td><code>Show Serv. Decl. Overview</code></td><td>Hizmet beyanı özetini göster</td><td>Boolean</td></tr>
+<tr><td><code>Cust. VAT Reg. No. Type</code></td><td>Müşteri vergi numarasının biçimi (0 Vergi numarası, 1 Ülke kodu + vergi numarası, 2 Ülke kodu olmadan vergi numarası)</td><td>Enum</td></tr>
+<tr><td><code>Vend. VAT Reg. No. Type</code></td><td>Satıcı vergi numarasının biçimi (0 Vergi numarası, 1 Ülke kodu + vergi numarası, 2 Ülke kodu olmadan vergi numarası)</td><td>Enum</td></tr>
+<tr><td><code>Def. Private Person VAT No.</code></td><td>Gerçek kişi için varsayılan vergi numarası</td><td>Text (50)</td></tr>
+<tr><td><code>Def. Customer/Vendor VAT No.</code></td><td>Varsayılan müşteri/satıcı vergi numarası</td><td>Text (50)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Declaration No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Data Exch. Def. Code</code></td><td><a href="Data_Exch_Def.html"><code>Data Exch. Def</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/29-diger-eklentiler.md#service-declaration-setup">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

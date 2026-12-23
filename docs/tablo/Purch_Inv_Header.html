@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Purch. Inv. Header tablosu: Kaydedilmiş satınalma faturası başlıkları | Business Central</title>
-<meta name="description" content="Business Central Purch. Inv. Header tablosu: Kaydedilmiş satınalma faturası başlıkları. 114 alanın Türkçe açıklaması ve tipi: Buy-from Vendor No., No., Pay-to Vendor No., Pay-to Name, Pay-to Name 2, Pay-to Address.">
+<meta name="description" content="Business Central Purch. Inv. Header tablosu: Kaydedilmiş satınalma faturası başlıkları. 127 alanın Türkçe açıklaması ve tipi: Buy-from Vendor No., No., Pay-to Vendor No., Pay-to Name, Pay-to Name 2, Pay-to Address.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Purch_Inv_Header.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -17,6 +17,7 @@
 <p>Kaydedilmiş satınalma faturası başlıkları. Business Central veritabanında, Satınalma modülünde yer alır.</p>
 <p class="not">Tablo numarası 122. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Purch_ Inv_ Header$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Purch_ Inv_ Header]</code>.</p>
 <p class="not">Belge tutarları (<code>Amount</code>, <code>Amount Including VAT</code>) FlowField&#x27;dır, <code>Purch. Inv. Line</code> toplanarak bulunur.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Subscription Billing <code>$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c</code>; Sustainability <code>$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af</code>; Service Declaration <code>$e2ae191d-8829-44c3-a373-3749a2742d4d</code>; Withholding Tax <code>$c31ee575-3fc7-4388-98ee-d75aa2fc5f87</code>.</p>
 <p>Birincil anahtar: <code>No.</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -134,6 +135,19 @@
 <tr><td><code>Responsibility Center</code></td><td>Sorumluluk merkezi</td><td>Code (10)</td></tr>
 <tr><td><code>Price Calculation Method</code></td><td>Fiyat hesaplama yöntemi (0 boş, 1 En düşük fiyat)</td><td>Enum</td></tr>
 <tr><td><code>Draft Invoice SystemId</code></td><td>Taslak faturanın SystemId değeri</td><td>Guid</td></tr>
+<tr><td><code>Recurring Billing</code></td><td>Abonelik faturalamasından oluştu; Subscription Billing eklentisi</td><td>Boolean</td></tr>
+<tr><td><code>Sustainability Lines Exist</code></td><td>Sürdürülebilirlik satırı var; FlowField, SQL&#x27;de yok, kaynağı Purch. Inv. Line; Sustainability eklentisi</td><td>Boolean</td></tr>
+<tr><td><code>Emission C02</code></td><td>CO2 emisyonu; FlowField, SQL&#x27;de yok, kaynağı Sustainability Ledger Entry; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Emission CH4</code></td><td>CH4 emisyonu; FlowField, SQL&#x27;de yok, kaynağı Sustainability Ledger Entry; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Emission N2O</code></td><td>N2O emisyonu; FlowField, SQL&#x27;de yok, kaynağı Sustainability Ledger Entry; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Energy Consumption</code></td><td>Enerji tüketimi; FlowField, SQL&#x27;de yok, kaynağı Sustainability Ledger Entry; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Applicable For Serv. Decl.</code></td><td>Hizmet beyanına girer; Service Declaration eklentisi</td><td>Boolean</td></tr>
+<tr><td><code>Wthldg. Tax Bus. Post. Group</code></td><td>Stopaj iş muhasebe grubu; Withholding Tax eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Rem. Wthldg. Tax Pre. Amt(LCY)</code></td><td>Kalan ön ödeme stopajı, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Withholding Tax Entry; Withholding Tax eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Paid Wthldg. Tax Pre. Amt(LCY)</code></td><td>Ödenen ön ödeme stopajı, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Withholding Tax Entry; Withholding Tax eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Tot. Wthldg. Tax Pre. Amt(LCY)</code></td><td>Toplam ön ödeme stopajı, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Withholding Tax Entry; Withholding Tax eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>WHT Actual Vendor No.</code></td><td>Stopajın gerçek satıcı numarası; Withholding Tax eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Wthldg. Tax Document Marked</code></td><td>Stopaj belgesi işaretlendi; Withholding Tax eklentisi</td><td>Boolean</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -174,10 +188,12 @@
 <tr><td><code>Pre-Assigned No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Order No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>User ID</code></td><td><a href="User.html"><code>User</code></a></td><td>User Name ile eşleşir</td></tr>
 <tr><td><code>Source Code</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Tax Area Code</code></td><td><a href="Tax_Area.html"><code>Tax Area</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>VAT Bus. Posting Group</code></td><td><a href="VAT_Business_Posting_Group.html"><code>VAT Business Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Prepayment No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Spend Request No.</code></td><td><a href="Spend_Request.html"><code>Spend Request</code></a></td><td>No. ile eşleşir</td></tr>
 <tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Dimension Set ID ile eşleşir</td></tr>
 <tr><td><code>Remit-to Code</code></td><td><a href="Remit_Address.html"><code>Remit Address</code></a></td><td>Code ile eşleşir; Vendor No. = Buy-from Vendor No.</td></tr>
 <tr><td><code>Vendor Ledger Entry No.</code></td><td><a href="Vendor_Ledger_Entry.html"><code>Vendor Ledger Entry</code></a></td><td>Entry No. ile eşleşir</td></tr>
@@ -185,9 +201,10 @@
 <tr><td><code>Buy-from Contact No.</code></td><td><a href="Contact.html"><code>Contact</code></a></td><td>No. ile eşleşir</td></tr>
 <tr><td><code>Pay-to Contact No.</code></td><td><a href="Contact.html"><code>Contact</code></a></td><td>No. ile eşleşir</td></tr>
 <tr><td><code>Responsibility Center</code></td><td><a href="Responsibility_Center.html"><code>Responsibility Center</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Wthldg. Tax Bus. Post. Group</code></td><td><a href="Wthldg_Tax_Bus_Post_Group.html"><code>Wthldg. Tax Bus. Post. Group</code></a></td><td>Code ile eşleşir</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="Cancelled_Document.html"><code>Cancelled Document</code></a>, <a href="Purchase_Header.html"><code>Purchase Header</code></a>, <a href="Purch_Inv_Line.html"><code>Purch. Inv. Line</code></a>, <a href="Purchase_Header_Archive.html"><code>Purchase Header Archive</code></a></p>
+<p><a href="Cancelled_Document.html"><code>Cancelled Document</code></a>, <a href="Purchase_Header.html"><code>Purchase Header</code></a>, <a href="Purch_Inv_Line.html"><code>Purch. Inv. Line</code></a>, <a href="Purchase_Header_Archive.html"><code>Purchase Header Archive</code></a>, <a href="E_Doc_Vendor_Assign_History.html"><code>E-Doc. Vendor Assign. History</code></a>, <a href="Billing_Line.html"><code>Billing Line</code></a>, <a href="Billing_Line_Archive.html"><code>Billing Line Archive</code></a>, <a href="Usage_Data_Billing.html"><code>Usage Data Billing</code></a>, <a href="Expense_Report_Line.html"><code>Expense Report Line</code></a>, <a href="Posted_Expense_Report_Line.html"><code>Posted Expense Report Line</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/06-satinalma.md#purch-inv-header">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>

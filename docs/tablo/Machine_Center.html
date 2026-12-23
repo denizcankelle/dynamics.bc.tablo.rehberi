@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Machine Center tablosu: Makineler | Business Central</title>
-<meta name="description" content="Business Central Machine Center tablosu: Makineler. 54 alanın Türkçe açıklaması ve tipi: No., Name, Search Name, Name 2, Address, Address 2.">
+<meta name="description" content="Business Central Machine Center tablosu: Makineler. 60 alanın Türkçe açıklaması ve tipi: No., Name, Search Name, Name 2, Address, Address 2.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Machine_Center.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,6 +16,7 @@
 <h1><code>Machine Center</code> tablosu</h1>
 <p>Makineler. Business Central veritabanında, Üretim ve Montaj modülünde yer alır.</p>
 <p class="not">Tablo numarası 99000758. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Machine Center$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Machine Center]</code>.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Sustainability <code>$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af</code>.</p>
 <p>Birincil anahtar: <code>No.</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -73,6 +74,12 @@
 <tr><td><code>To-Production Bin Code</code></td><td>Üretime giden raf kodu</td><td>Code (20)</td></tr>
 <tr><td><code>From-Production Bin Code</code></td><td>Üretimden çıkan raf kodu</td><td>Code (20)</td></tr>
 <tr><td><code>Calendar Entries Avail. Until</code></td><td>Takvimin hesaplandığı son tarih; FlowField, SQL&#x27;de yok, kaynağı Calendar Entry</td><td>Date</td></tr>
+<tr><td><code>Default Sust. Account</code></td><td>Varsayılan sürdürülebilirlik hesabı; Sustainability eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Default CO2 Emission</code></td><td>Varsayılan CO2 emisyonu; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Default CH4 Emission</code></td><td>Varsayılan CH4 emisyonu; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Default N2O Emission</code></td><td>Varsayılan N2O emisyonu; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>CO2e per Unit</code></td><td>Birim başına CO2 eşdeğeri; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>CO2e Last Date Modified</code></td><td>CO2 eşdeğerinin son değiştiği tarih; Sustainability eklentisi</td><td>Date</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -90,9 +97,10 @@
 <tr><td><code>Open Shop Floor Bin Code</code></td><td><a href="Bin.html"><code>Bin</code></a></td><td>Code ile eşleşir; Location Code = Location Code</td></tr>
 <tr><td><code>To-Production Bin Code</code></td><td><a href="Bin.html"><code>Bin</code></a></td><td>Code ile eşleşir; Location Code = Location Code</td></tr>
 <tr><td><code>From-Production Bin Code</code></td><td><a href="Bin.html"><code>Bin</code></a></td><td>Code ile eşleşir; Location Code = Location Code</td></tr>
+<tr><td><code>Default Sust. Account</code></td><td><a href="Sustainability_Account.html"><code>Sustainability Account</code></a></td><td>No. ile eşleşir</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="Value_Entry.html"><code>Value Entry</code></a>, <a href="Item_Journal_Line.html"><code>Item Journal Line</code></a>, <a href="Prod_Order_Routing_Line.html"><code>Prod. Order Routing Line</code></a>, <a href="Prod_Order_Capacity_Need.html"><code>Prod. Order Capacity Need</code></a>, <a href="Routing_Line.html"><code>Routing Line</code></a>, <a href="Capacity_Ledger_Entry.html"><code>Capacity Ledger Entry</code></a>, <a href="Calendar_Entry.html"><code>Calendar Entry</code></a>, <a href="Calendar_Absence_Entry.html"><code>Calendar Absence Entry</code></a>, <a href="Capacity_Constrained_Resource.html"><code>Capacity Constrained Resource</code></a>, <a href="Planning_Routing_Line.html"><code>Planning Routing Line</code></a></p>
+<p><a href="Value_Entry.html"><code>Value Entry</code></a>, <a href="Item_Journal_Line.html"><code>Item Journal Line</code></a>, <a href="Standard_Cost_Worksheet.html"><code>Standard Cost Worksheet</code></a>, <a href="Prod_Order_Routing_Line.html"><code>Prod. Order Routing Line</code></a>, <a href="Prod_Order_Capacity_Need.html"><code>Prod. Order Capacity Need</code></a>, <a href="Routing_Line.html"><code>Routing Line</code></a>, <a href="Capacity_Ledger_Entry.html"><code>Capacity Ledger Entry</code></a>, <a href="Calendar_Entry.html"><code>Calendar Entry</code></a>, <a href="Calendar_Absence_Entry.html"><code>Calendar Absence Entry</code></a>, <a href="Capacity_Constrained_Resource.html"><code>Capacity Constrained Resource</code></a>, <a href="Manufacturing_Comment_Line.html"><code>Manufacturing Comment Line</code></a>, <a href="Registered_Absence.html"><code>Registered Absence</code></a>, <a href="Planning_Routing_Line.html"><code>Planning Routing Line</code></a>, <a href="Sustainability_Value_Entry.html"><code>Sustainability Value Entry</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/10-uretim.md#machine-center">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>

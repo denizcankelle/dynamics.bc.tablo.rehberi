@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Expense Category tablosu: Masraf kategorileri | Business Central</title>
+<meta name="description" content="Business Central Expense Category tablosu: Masraf kategorileri. 16 alanın Türkçe açıklaması ve tipi: Code, Description, Posting Group, Attachment Enforcement, Default Payment Method, Prepayment-Cash Advance.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Expense_Category.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Expense Category", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Expense_Category.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m27">Çalışan Masrafları</a></nav>
+<h1><code>Expense Category</code> tablosu</h1>
+<p>Masraf kategorileri. Business Central veritabanında, Çalışan Masrafları modülünde yer alır.</p>
+<p class="not">Tablo numarası 6921. SQL adı: <code>[ŞİRKET ADI$Expense Category$66efe10c-8033-403b-a86d-77c0887178ba]</code> (Expense Agent uygulaması).</p>
+<p>Birincil anahtar: <code>Code</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Code</code></td><td>Kod</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (250)</td></tr>
+<tr><td><code>Posting Group</code></td><td>Muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Attachment Enforcement</code></td><td>Fiş ekleme zorunluluğu (0 boş, 1 Uyarı, 2 Hata, 3 Sınırın altında gerekmez)</td><td>Enum</td></tr>
+<tr><td><code>Default Payment Method</code></td><td>Varsayılan ödeme yöntemi</td><td>Code (10)</td></tr>
+<tr><td><code>Prepayment-Cash Advance</code></td><td>Ön ödeme veya nakit avans</td><td>Boolean</td></tr>
+<tr><td><code>Inactive</code></td><td>Etkin değil</td><td>Boolean</td></tr>
+<tr><td><code>Expense Group</code></td><td>Masraf grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Refundable</code></td><td>Geri ödenebilir</td><td>Boolean</td></tr>
+<tr><td><code>Reimbursement Type</code></td><td>Geri ödeme türü (0 boş, 1 Şirket ödedi, 2 Çalışan ödedi, 3 Şirket kartı)</td><td>Enum</td></tr>
+<tr><td><code>Expense Detail Required</code></td><td>Ayrıntı zorunlu (0 Yok, 1 Döküm, 2 Katılımcılar, 3 Harcırah, 4 Yol)</td><td>Enum</td></tr>
+<tr><td><code>VAT Prod. Posting Group</code></td><td>KDV ürün muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Default VAT %</code></td><td>Varsayılan KDV oranı (%)</td><td>Decimal</td></tr>
+<tr><td><code>Default VAT Reclaim %</code></td><td>Varsayılan KDV geri alma oranı (%)</td><td>Decimal</td></tr>
+<tr><td><code>Amount Limit for No Receipt</code></td><td>Fişsiz masraf için üst sınır</td><td>Decimal</td></tr>
+<tr><td><code>Posting Description</code></td><td>Kayıt açıklaması</td><td>Text (100)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Posting Group</code></td><td><a href="Expense_Posting_Group.html"><code>Expense Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Default Payment Method</code></td><td><a href="Expense_Payment_Method.html"><code>Expense Payment Method</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Expense Group</code></td><td><a href="Expense_Group.html"><code>Expense Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>VAT Prod. Posting Group</code></td><td><a href="VAT_Product_Posting_Group.html"><code>VAT Product Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Gen_Journal_Line.html"><code>Gen. Journal Line</code></a>, <a href="Spend_Request_Detail.html"><code>Spend Request Detail</code></a>, <a href="Expense.html"><code>Expense</code></a>, <a href="Expense_Itemization.html"><code>Expense Itemization</code></a>, <a href="Expense_VAT_Specification.html"><code>Expense VAT Specification</code></a>, <a href="Expense_Participant.html"><code>Expense Participant</code></a>, <a href="Expense_Per_Diem.html"><code>Expense Per Diem</code></a>, <a href="Expense_Report_Line.html"><code>Expense Report Line</code></a>, <a href="Expense_Report_Line_Item.html"><code>Expense Report Line Item</code></a>, <a href="Expense_Report_Line_VAT_Spec_.html"><code>Expense Report Line VAT Spec.</code></a>, <a href="Expense_Report_Line_Particip_.html"><code>Expense Report Line Particip.</code></a>, <a href="Posted_Expense_Report_Line.html"><code>Posted Expense Report Line</code></a>, <a href="Posted_Exp_Rep_Line_Item.html"><code>Posted Exp. Rep. Line Item</code></a>, <a href="Posted_Exp_Rep_Line_VAT_Spec.html"><code>Posted Exp. Rep. Line VAT Spec</code></a>, <a href="Posted_Exp_Rep_Line_Particip.html"><code>Posted Exp. Rep. Line Particip</code></a>, <a href="Expense_Ledger_Entry.html"><code>Expense Ledger Entry</code></a>, <a href="Expense_Subcategory.html"><code>Expense Subcategory</code></a>, <a href="Expense_Policy.html"><code>Expense Policy</code></a>, <a href="Expense_Rule_Header.html"><code>Expense Rule Header</code></a>, <a href="Expense_Rule_Condition.html"><code>Expense Rule Condition</code></a>, <a href="EA_Corp_Card_MCC_Map.html"><code>EA Corp Card MCC Map</code></a>, <a href="EA_Corp_Card_Merchant_Rule.html"><code>EA Corp Card Merchant Rule</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/28-masraf.md#expense-category">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Tariff Number tablosu: Gümrük tarife numaraları (GTİP) | Business Central</title>
-<meta name="description" content="Business Central Tariff Number tablosu: Gümrük tarife numaraları (GTİP). 3 alanın Türkçe açıklaması ve tipi: No., Description, Supplementary Units.">
+<meta name="description" content="Business Central Tariff Number tablosu: Gümrük tarife numaraları (GTİP). 5 alanın Türkçe açıklaması ve tipi: No., Description, Supplementary Units, Suppl. Conversion Factor, Suppl. Unit of Measure.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Tariff_Number.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,15 +16,22 @@
 <h1><code>Tariff Number</code> tablosu</h1>
 <p>Gümrük tarife numaraları (GTİP). Business Central veritabanında, Stok modülünde yer alır.</p>
 <p class="not">Tablo numarası 260. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Tariff Number$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Tariff Number]</code>.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Intrastat Core <code>$70912191-3c4c-49fc-a1de-bc6ea1ac9da6</code>.</p>
 <p>Birincil anahtar: <code>No.</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>No.</code></td><td>Numara</td><td>Code (20)</td></tr>
 <tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
 <tr><td><code>Supplementary Units</code></td><td>Ek ölçü birimi istenir</td><td>Boolean</td></tr>
+<tr><td><code>Suppl. Conversion Factor</code></td><td>Ek ölçü birimi çevrim katsayısı; Intrastat Core eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Suppl. Unit of Measure</code></td><td>Ek ölçü birimi; Intrastat Core eklentisi</td><td>Text (10)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Suppl. Unit of Measure</code></td><td><a href="Unit_of_Measure.html"><code>Unit of Measure</code></a></td><td>Code ile eşleşir</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="Item.html"><code>Item</code></a>, <a href="Item_Templ_.html"><code>Item Templ.</code></a></p>
+<p><a href="Item.html"><code>Item</code></a>, <a href="Item_Templ_.html"><code>Item Templ.</code></a>, <a href="Fixed_Asset.html"><code>Fixed Asset</code></a>, <a href="Intrastat_Report_Line.html"><code>Intrastat Report Line</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/08-stok.md#tariff-number">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>

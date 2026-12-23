@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shpfy Payment Transaction tablosu: Shopify Payments hesap hareketleri | Business Central</title>
+<meta name="description" content="Business Central Shpfy Payment Transaction tablosu: Shopify Payments hesap hareketleri. 15 alanın Türkçe açıklaması ve tipi: Id, Type, Test, Payout Id, Currency, Amount.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Shpfy_Payment_Transaction.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Shpfy Payment Transaction", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Shpfy_Payment_Transaction.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m23">Shopify Bağlantısı</a></nav>
+<h1><code>Shpfy Payment Transaction</code> tablosu</h1>
+<p>Shopify Payments hesap hareketleri. Business Central veritabanında, Shopify Bağlantısı modülünde yer alır.</p>
+<p class="not">Tablo numarası 30124. SQL adı: <code>[ŞİRKET ADI$Shpfy Payment Transaction$ec255f57-31d0-4ca2-b751-f2fa7c745abb]</code> (Shopify Connector uygulaması).</p>
+<p>Birincil anahtar: <code>Id</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Id</code></td><td>Shopify kimliği</td><td>BigInteger</td></tr>
+<tr><td><code>Type</code></td><td>Tür</td><td>Enum</td></tr>
+<tr><td><code>Test</code></td><td>Deneme ortamı</td><td>Boolean</td></tr>
+<tr><td><code>Payout Id</code></td><td>Aktarım (payout) kimliği</td><td>BigInteger</td></tr>
+<tr><td><code>Currency</code></td><td>Para birimi</td><td>Code (10)</td></tr>
+<tr><td><code>Amount</code></td><td>Tutar</td><td>Decimal</td></tr>
+<tr><td><code>Fee</code></td><td>Kesilen ücret</td><td>Decimal</td></tr>
+<tr><td><code>Net Amount</code></td><td>Net tutar</td><td>Decimal</td></tr>
+<tr><td><code>Source Id</code></td><td>Kaynak kaydın Shopify kimliği</td><td>BigInteger</td></tr>
+<tr><td><code>Source Type</code></td><td>Kaynak türü</td><td>Enum</td></tr>
+<tr><td><code>Source Order Transaction Id</code></td><td>Kaynak ödeme işleminin kimliği</td><td>BigInteger</td></tr>
+<tr><td><code>Source Order Id</code></td><td>İtiraz edilen siparişin kimliği</td><td>BigInteger</td></tr>
+<tr><td><code>Processed At</code></td><td>İşlenme zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Shop Code</code></td><td>Mağaza kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Invoice No.</code></td><td>Fatura numarası; FlowField, SQL&#x27;de yok, kaynağı Sales Invoice Header</td><td>Code (20)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Shop Code</code></td><td><a href="Shpfy_Shop.html"><code>Shpfy Shop</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/24-shopify.md#shpfy-payment-transaction">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

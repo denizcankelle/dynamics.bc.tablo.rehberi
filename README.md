@@ -1,6 +1,6 @@
 # Business Central Tablo Rehberi
 
-Microsoft Dynamics 365 Business Central (eski adıyla Navision, NAV) için modüllere ayrılmış Türkçe başvuru kaynağı. 675 tablo ve 17.674 alan; numaraları, anahtarları, tipleri, açıklamaları ve ilişkileriyle burada.
+Microsoft Dynamics 365 Business Central (eski adıyla Navision, NAV) için modüllere ayrılmış Türkçe başvuru kaynağı. 1396 tablo ve 28.160 alan; numaraları, anahtarları, tipleri, açıklamaları ve ilişkileriyle burada.
 
 > **Not:** Açıklamalar yapay zekâ yardımıyla hazırlanmıştır. Bu proje Microsoft'un resmî dokümanı değildir ve hata içerebilir. Tablolar sürüme ve yüklü eklentilere göre değişir; kullanmadan önce kendi sisteminizde kontrol edin.
 
@@ -16,37 +16,47 @@ SQL sorguları kendi sunucunuzdaki (on-premises) kurulum içindir. Bulut sürüm
 
 | Modül | Tablo sayısı |
 |---|---|
-| [Finans ve Genel Muhasebe](moduller/01-finans.md) | 51 |
-| [Müşteri ve Alacaklar](moduller/02-musteri.md) | 25 |
+| [Finans ve Genel Muhasebe](moduller/01-finans.md) | 87 |
+| [Müşteri ve Alacaklar](moduller/02-musteri.md) | 44 |
 | [Satıcı ve Borçlar](moduller/03-satici.md) | 10 |
-| [Banka ve Ödeme](moduller/04-banka-odeme.md) | 24 |
-| [Satış](moduller/05-satis.md) | 20 |
-| [Satınalma](moduller/06-satinalma.md) | 20 |
-| [Fiyat ve İskonto](moduller/07-fiyat.md) | 12 |
-| [Stok](moduller/08-stok.md) | 72 |
-| [Depo Yönetimi](moduller/09-depo.md) | 49 |
-| [Üretim ve Montaj](moduller/10-uretim.md) | 42 |
-| [Planlama ve Rezervasyon](moduller/11-planlama.md) | 13 |
-| [Proje ve Kaynak](moduller/12-proje-kaynak.md) | 35 |
-| [Duran Varlık](moduller/13-duran-varlik.md) | 27 |
-| [İnsan Kaynakları](moduller/14-insan-kaynaklari.md) | 24 |
-| [Servis](moduller/15-servis.md) | 48 |
-| [CRM ve İlişki Yönetimi](moduller/16-crm.md) | 42 |
-| [KDV ve Vergi](moduller/17-kdv-vergi.md) | 23 |
-| [Maliyet Muhasebesi ve Nakit Akışı](moduller/18-maliyet-nakit.md) | 20 |
-| [Şirketler Arası İşlemler ve Konsolidasyon](moduller/19-sirketler-arasi.md) | 22 |
-| [Genel Tanımlar ve Kurulum](moduller/20-genel.md) | 35 |
-| [Sistem, Onay ve Entegrasyon](moduller/21-sistem.md) | 54 |
-| [Elektronik Belge](moduller/22-e-belge.md) | 7 |
+| [Banka ve Ödeme](moduller/04-banka-odeme.md) | 34 |
+| [Satış](moduller/05-satis.md) | 22 |
+| [Satınalma](moduller/06-satinalma.md) | 21 |
+| [Fiyat ve İskonto](moduller/07-fiyat.md) | 13 |
+| [Stok](moduller/08-stok.md) | 108 |
+| [Depo Yönetimi](moduller/09-depo.md) | 62 |
+| [Üretim ve Montaj](moduller/10-uretim.md) | 57 |
+| [Planlama ve Rezervasyon](moduller/11-planlama.md) | 18 |
+| [Proje ve Kaynak](moduller/12-proje-kaynak.md) | 53 |
+| [Duran Varlık](moduller/13-duran-varlik.md) | 37 |
+| [İnsan Kaynakları](moduller/14-insan-kaynaklari.md) | 27 |
+| [Servis](moduller/15-servis.md) | 73 |
+| [CRM ve İlişki Yönetimi](moduller/16-crm.md) | 57 |
+| [KDV ve Vergi](moduller/17-kdv-vergi.md) | 43 |
+| [Maliyet Muhasebesi ve Nakit Akışı](moduller/18-maliyet-nakit.md) | 23 |
+| [Şirketler Arası İşlemler ve Konsolidasyon](moduller/19-sirketler-arasi.md) | 44 |
+| [Genel Tanımlar ve Kurulum](moduller/20-genel.md) | 48 |
+| [Sistem ve Onay](moduller/21-sistem.md) | 98 |
+| [Elektronik Belge](moduller/22-e-belge.md) | 50 |
+| [Veri Aktarımı ve Entegrasyon](moduller/23-veri-entegrasyon.md) | 61 |
+| [Shopify Bağlantısı](moduller/24-shopify.md) | 56 |
+| [Abonelik ve Sözleşme Faturalama](moduller/25-abonelik.md) | 40 |
+| [Kalite Yönetimi](moduller/26-kalite.md) | 13 |
+| [Sürdürülebilirlik](moduller/27-surdurulebilirlik.md) | 38 |
+| [Çalışan Masrafları](moduller/28-masraf.md) | 52 |
+| [Diğer Resmî Eklentiler](moduller/29-diger-eklentiler.md) | 84 |
+| [Platform (Sistem) Tabloları](moduller/30-platform.md) | 23 |
 
-Ana tablolar bütün alanlarıyla yer alır. 27 kurulum ve sistem tablosunda öne çıkan alanlar listelenir; bu tabloların sayfasında toplam alan sayısı yazar.
+Tablolar bütün alanlarıyla yer alır. 2 tabloda anlamı doğrulanamayan birkaç alan dışarıda bırakıldı; bu tabloların sayfasında toplam alan sayısı yazar.
+
+24-29 numaralı modüller Microsoft'un ek uygulamalarıdır, yalnızca kuruluysa bulunur. SQL adlarında Base Application yerine kendi uygulama numaraları vardır.
 
 ## Diğer dosyalar
 
 - [Bütün tabloların listesi](https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html): her tablo için ayrı sayfa
 - [Hızlı başlangıç: en çok kullanılan tablolar, SQL adları ve kod listeleri](bc/tablolar.md)
 - [NAV'dan Business Central'a neler değişti?](bc/nav-farklari.md)
-- [Hazır raporlar](bc/raporlar/README.md): yaşlandırma, açık kalemler, mizan, stok, açık siparişler, aylık satış, en çok satanlar, hareketsiz stok, KDV, boyut raporu
+- [Hazır raporlar](bc/raporlar/README.md): yaşlandırma, açık kalemler, mizan, stok, açık siparişler, aylık satış, en çok satanlar, hareketsiz stok, KDV, boyut raporu, bekleyen onaylar, değişiklik günlüğü, servis, kalite, abonelik, Shopify
 - [Tablo ilişki şeması](bc/iliski-semasi.md)
 - [Sık yapılan hatalar](bc/sik-yapilan-hatalar.md): FlowField, işaretler, boş tarih, birim, para birimi
 - [Kendi sisteminizle doğrulama](dogrulama/README.md)
@@ -63,12 +73,15 @@ Diğer programların rehberleri, ortak arama ve tablo karşılıkları: [ERP Tab
 - "Temel birim" stok kartındaki ana ölçü birimidir, kaynakta `(Base)` ile gösterilir.
 - "Muhasebe grubu" `Posting Group`, "günlük" `Journal`, "alacak dekontu" `Credit Memo` (iade faturası), "lokasyon" `Location` (depo) karşılığıdır.
 - Tablo adındaki "Archive" arşivlenen, "Posted" veya "Registered" kaydedilmiş belgeyi gösterir.
-- Ülkeye özel tablo ve alanlar, iş ortağı eklentileri ve geçici (Temporary) tablolar rehberde yoktur.
+- **"… eklentisi"** ile biten alan açıklaması, alanın o Microsoft uygulamasından geldiğini gösterir; uygulama kurulu değilse alan yoktur.
+- `*` işareti kaynakta doğrulanamayan bilgiyi gösterir; yalnızca platform tablolarında vardır.
+- Şunlar rehberde yoktur: ülkeye özel tablo ve alanlar, iş ortağı eklentileri, geçici (Temporary) tablolar, yalnızca ekran durumunu tutan tablolar (kutucuk ve sihirbaz ayarları gibi), Dataverse'e bağlı CRM tabloları. Excel Reports uygulamasının tabloları da geçicidir.
 - Örnek sorgular yalnızca okuma yapar.
 
 ## Kaynaklar
 
-- [microsoft/BCApps](https://github.com/microsoft/BCApps), MIT: `releases/29.x` dalı (`d5194e5c`). Tablo ve alan adları, numaralar, tipler, birincil anahtarlar, ilişkiler, FlowField kaynakları ve seçenek değerleri buradan bir betikle çıkarıldı. Türkçe açıklamalar bu rehber için yazıldı, kaynaktan açıklama metni alınmadı.
+- [microsoft/BCApps](https://github.com/microsoft/BCApps), MIT: `releases/29.x` dalı (`d5194e5c`). Tablo ve alan adları, numaralar, tipler, birincil anahtarlar, ilişkiler, FlowField kaynakları ve seçenek değerleri buradan bir betikle çıkarıldı; ana uygulama ile 39 resmî ek uygulama kapsanır. Türkçe açıklamalar bu rehber için yazıldı, kaynaktan açıklama metni alınmadı.
+- Platform (sistem) tablolarının numara, alan ve tipleri: Microsoft Learn'deki [platform başvuru sayfaları](https://learn.microsoft.com/dynamics365/business-central/application/system/namespace/system.environment).
 - SQL adları, `$ext` tablosu, veri tipleri ve bulut erişimi için [Microsoft Learn](https://learn.microsoft.com/dynamics365/business-central/) ve genel web araması.
 
 ## Katkı

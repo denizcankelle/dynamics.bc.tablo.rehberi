@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Item Journal Line tablosu: Kaydedilmemiş stok günlüğü satırları | Business Central</title>
-<meta name="description" content="Business Central Item Journal Line tablosu: Kaydedilmemiş stok günlüğü satırları. 169 alanın Türkçe açıklaması ve tipi: Journal Template Name, Line No., Item No., Posting Date, Entry Type, Source No..">
+<meta name="description" content="Business Central Item Journal Line tablosu: Kaydedilmemiş stok günlüğü satırları. 187 alanın Türkçe açıklaması ve tipi: Journal Template Name, Line No., Item No., Posting Date, Entry Type, Source No..">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Item_Journal_Line.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,6 +16,7 @@
 <h1><code>Item Journal Line</code> tablosu</h1>
 <p>Kaydedilmemiş stok günlüğü satırları. Business Central veritabanında, Stok modülünde yer alır.</p>
 <p class="not">Tablo numarası 83. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Item Journal Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Item Journal Line]</code>.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Sustainability <code>$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af</code>; Subcontracting <code>$1f32a50d-0057-4b95-b5df-cc04d7e89470</code>; Service Declaration <code>$e2ae191d-8829-44c3-a373-3749a2742d4d</code>.</p>
 <p>Birincil anahtar: <code>Journal Template Name, Journal Batch Name, Line No.</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -188,6 +189,24 @@
 <tr><td><code>Work Center Group Code</code></td><td>İş merkezi grubu kodu</td><td>Code (10)</td></tr>
 <tr><td><code>Work Shift Code</code></td><td>Vardiya kodu</td><td>Code (10)</td></tr>
 <tr><td><code>Rev. Capacity Ledger Entry No.</code></td><td>Ters çevrilen kapasite hareketi numarası</td><td>Integer</td></tr>
+<tr><td><code>Sust. Account No.</code></td><td>Sürdürülebilirlik hesabı numarası; Sustainability eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Sust. Account Name</code></td><td>Sürdürülebilirlik hesabı adı; Sustainability eklentisi</td><td>Text (100)</td></tr>
+<tr><td><code>Sust. Account Category</code></td><td>Sürdürülebilirlik hesabı kategorisi; Sustainability eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Sust. Account Subcategory</code></td><td>Sürdürülebilirlik hesabı alt kategorisi; Sustainability eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Emission CO2</code></td><td>CO2 emisyonu; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Emission CH4</code></td><td>CH4 emisyonu; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Emission N2O</code></td><td>N2O emisyonu; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>CO2e per Unit</code></td><td>Birim başına CO2 eşdeğeri; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Total CO2e</code></td><td>Toplam CO2 eşdeğeri; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>EPR Fee per Unit</code></td><td>Birim başına üretici sorumluluğu ücreti; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Total EPR Fee</code></td><td>Toplam üretici sorumluluğu ücreti; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Subc. Prod. Order No.</code></td><td>Üretim emri numarası (fason); Subcontracting eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Subc. Prod. Order Line No.</code></td><td>Üretim emri satır numarası (fason); Subcontracting eklentisi</td><td>Integer</td></tr>
+<tr><td><code>Subc. Purch. Order No.</code></td><td>Fason satınalma siparişi numarası; Subcontracting eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Subc. Purch. Order Line No.</code></td><td>Fason satınalma siparişi satır numarası; Subcontracting eklentisi</td><td>Integer</td></tr>
+<tr><td><code>Subc. Operation No.</code></td><td>Fason operasyon numarası; Subcontracting eklentisi</td><td>Code (10)</td></tr>
+<tr><td><code>Service Transaction Type Code</code></td><td>Hizmet işlem türü kodu; Service Declaration eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Applicable For Serv. Decl.</code></td><td>Hizmet beyanına girer; Service Declaration eklentisi</td><td>Boolean</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -255,6 +274,12 @@
 <tr><td><code>Work Center Group Code</code></td><td><a href="Work_Center_Group.html"><code>Work Center Group</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Work Shift Code</code></td><td><a href="Work_Shift.html"><code>Work Shift</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Rev. Capacity Ledger Entry No.</code></td><td><a href="Capacity_Ledger_Entry.html"><code>Capacity Ledger Entry</code></a></td><td>Entry No. ile eşleşir</td></tr>
+<tr><td><code>Sust. Account No.</code></td><td><a href="Sustainability_Account.html"><code>Sustainability Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Sust. Account Category</code></td><td><a href="Sustain_Account_Category.html"><code>Sustain. Account Category</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Sust. Account Subcategory</code></td><td><a href="Sustain_Account_Subcategory.html"><code>Sustain. Account Subcategory</code></a></td><td>Code ile eşleşir; Category Code = Sust. Account Category</td></tr>
+<tr><td><code>Subc. Purch. Order No.</code></td><td><a href="Purchase_Header.html"><code>Purchase Header</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Subc. Purch. Order Line No.</code></td><td><a href="Purchase_Line.html"><code>Purchase Line</code></a></td><td>Line No. ile eşleşir; Document No. = Subc. Purch. Order No.</td></tr>
+<tr><td><code>Service Transaction Type Code</code></td><td><a href="Service_Transaction_Type.html"><code>Service Transaction Type</code></a></td><td>Code ile eşleşir</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/08-stok.md#item-journal-line">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

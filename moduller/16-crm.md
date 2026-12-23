@@ -1,10 +1,10 @@
 # CRM ve İlişki Yönetimi Modülü
 
-[← Ana sayfa](../README.md) · 42 tablo
+[← Ana sayfa](../README.md) · 57 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`Contact`](#contact) | İlgili kişi ve şirket kartı (CRM) | 85 |
+| [`Contact`](#contact) | İlgili kişi ve şirket kartı (CRM) | 86 |
 | [`Contact Business Relation`](#contact-business-relation) | İlgili kişinin müşteri, satıcı, banka veya çalışanla bağı | 6 |
 | [`Business Relation`](#business-relation) | İş ilişkisi türleri | 3 |
 | [`Contact Alt. Address`](#contact-alt-address) | İlgili kişilerin alternatif adresleri | 21 |
@@ -45,13 +45,30 @@
 | [`Team Salesperson`](#team-salesperson) | Ekiplerin temsilcileri | 4 |
 | [`Salesperson/Purchaser`](#salespersonpurchaser) | Satış ve satınalma temsilcileri | 42 |
 | [`Rlshp. Mgt. Comment Line`](#rlshp-mgt-comment-line) | CRM yorumları | 8 |
-| [`Marketing Setup`](#marketing-setup) | Pazarlama kurulumu (tek satır) | 27 |
+| [`Marketing Setup`](#marketing-setup) | Pazarlama kurulumu (tek satır) | 36 |
+| [`Contact Alt. Addr. Date Range`](#contact-alt-addr-date-range) | İlgili kişinin alternatif adresinin geçerlilik tarihleri | 4 |
+| [`Contact Duplicate`](#contact-duplicate) | Yinelenme olasılığı bulunan ilgili kişiler | 6 |
+| [`Cont. Duplicate Search String`](#cont-duplicate-search-string) | Yinelenen kişi aramasında kullanılan metinler | 4 |
+| [`Duplicate Search String Setup`](#duplicate-search-string-setup) | Yinelenen kişi aramasında kullanılacak alanlar | 4 |
+| [`Rating`](#rating) | Profil puanlamasında yanıtların puanları | 6 |
+| [`Inter. Log Entry Comment Line`](#inter-log-entry-comment-line) | Etkileşim kayıtlarının yorumları | 6 |
+| [`Interaction Tmpl. Language`](#interaction-tmpl-language) | Etkileşim şablonunun dile göre ekleri | 9 |
+| [`Interaction Template Setup`](#interaction-template-setup) | Belge türüne göre etkileşim şablonları (tek satır) | 31 |
+| [`Segment Criteria Line`](#segment-criteria-line) | Segmenti oluşturan ölçütler | 13 |
+| [`Saved Segment Criteria`](#saved-segment-criteria) | Kaydedilmiş segment ölçütleri | 4 |
+| [`Saved Segment Criteria Line`](#saved-segment-criteria-line) | Kaydedilmiş segment ölçütünün satırları | 13 |
+| [`Segment Interaction Language`](#segment-interaction-language) | Segment etkileşiminin dile göre ekleri | 7 |
+| [`Segment History`](#segment-history) | Segmente ekleme ve çıkarma geçmişi | 5 |
+| [`Logged Segment`](#logged-segment) | Etkileşim olarak kaydedilen segmentler | 8 |
+| [`To-do Interaction Language`](#to-do-interaction-language) | Görevin dile göre ekleri | 4 |
 
 ## Contact
 
 İlgili kişi ve şirket kartı (CRM)
 
 > Tablo numarası 5050. SQL adı: Business Central'da `[ŞİRKET ADI$Contact$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Contact]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Subscription Billing `$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c`.
 
 **Birincil anahtar:** `No.`
 
@@ -144,6 +161,7 @@
 | `E-Mail 2` | Text | 80 | İkinci e-posta | 5105 |
 | `Job Responsibility Filter` | Code | 10 | Görev sorumluluğu süzgeci; FlowFilter, SQL'de yok | 5106 |
 | `Xrm Id` | Guid |  | Dataverse (CRM) kaydının GUID değeri | 8050 |
+| `Cust. Subscription Contracts` | Integer |  | Müşteri abonelik sözleşmesi sayısı; FlowField, SQL'de yok, kaynağı Customer Subscription Contract; Subscription Billing eklentisi | 8000 |
 
 **İlişkiler**
 
@@ -494,12 +512,12 @@ Profil anketi soru ve yanıtları
 | `Description` | Text | 250 | Açıklama | 4 |
 | `Multiple Answers` | Boolean |  | Birden çok yanıt | 5 |
 | `Auto Contact Classification` | Boolean |  | Kendiliğinden sınıflama | 6 |
-| `Customer Class. Field` | Enum |  | Müşteri sınıflama alanı | 7 |
-| `Vendor Class. Field` | Enum |  | Satıcı sınıflama alanı | 8 |
-| `Contact Class. Field` | Enum |  | İlgili kişi sınıflama alanı | 9 |
+| `Customer Class. Field` | Enum |  | Müşteri sınıflama alanı (0 boş, 1 Satış, 2 Kâr, 3 Satış sıklığı (yılda fatura), 4 Ortalama fatura tutarı, 5 İskonto (%), 6 Ortalama gecikme (gün)) | 7 |
+| `Vendor Class. Field` | Enum |  | Satıcı sınıflama alanı (0 boş, 1 Alış, 2 Alış sıklığı (yılda fatura), 3 Ortalama alış tutarı, 4 İskonto (%), 5 Ortalama gecikme (gün)) | 8 |
+| `Contact Class. Field` | Enum |  | İlgili kişi sınıflama alanı (0 boş, 1 Etkileşim sayısı, 2 Etkileşim sıklığı (yılda), 3 Ortalama etkileşim maliyeti, 4 Ortalama etkileşim süresi (dakika), 5 Kazanılan fırsat (%), 6 Puan) | 9 |
 | `Starting Date Formula` | DateFormula |  | Başlangıç tarihi formülü | 10 |
 | `Ending Date Formula` | DateFormula |  | Bitiş tarihi formülü | 11 |
-| `Classification Method` | Option |  | Sınıflama yöntemi | 12 |
+| `Classification Method` | Option |  | Sınıflama yöntemi (0 boş, 1 Tanımlı değer, 2 Değerin yüzdesi, 3 Kişilerin yüzdesi) | 12 |
 | `Sorting Method` | Option |  | Sıralama yöntemi (0 boş, 1 Azalan, 2 Artan) | 13 |
 | `From Value` | Decimal |  | Alt değer | 14 |
 | `To Value` | Decimal |  | Üst değer | 15 |
@@ -509,7 +527,7 @@ Profil anketi soru ve yanıtları
 | `Min. % Questions Answered` | Decimal |  | Yanıtlanması gereken en az oran (%) | 19 |
 | `Wizard Step` | Option |  | Sihirbaz adımı | 9501 |
 | `Interval Option` | Option |  | Aralık seçeneği (0 En az, 1 En çok, 2 Aralık) | 9502 |
-| `Answer Option` | Option |  | Yanıt seçeneği | 9503 |
+| `Answer Option` | Option |  | Yanıt seçeneği (0 Yüksek/düşük, 1 ABC, 2 Özel) | 9503 |
 | `Answer Description` | Text | 250 | Yanıt açıklaması | 9504 |
 | `Wizard From Value` | Decimal |  | Sihirbaz: alt değer | 9505 |
 | `Wizard To Value` | Decimal |  | Sihirbaz: üst değer | 9506 |
@@ -646,6 +664,7 @@ Etkileşim kayıtları (arama, e-posta, toplantı)
 | `Contact No.` | [`Contact`](#contact) | No. ile eşleşir |
 | `Contact Company No.` | [`Contact`](#contact) | No. ile eşleşir |
 | `Attachment No.` | [`Attachment`](#attachment) | No. ile eşleşir |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Interaction Group Code` | [`Interaction Group`](#interaction-group) | Code ile eşleşir |
 | `Interaction Template Code` | [`Interaction Template`](#interaction-template) | Code ile eşleşir |
 | `Campaign No.` | [`Campaign`](#campaign) | No. ile eşleşir |
@@ -653,6 +672,7 @@ Etkileşim kayıtları (arama, e-posta, toplantı)
 | `To-do No.` | [`To-do`](#to-do) | No. ile eşleşir |
 | `Salesperson Code` | [`Salesperson/Purchaser`](#salespersonpurchaser) | Code ile eşleşir |
 | `Contact Alt. Address Code` | [`Contact Alt. Address`](#contact-alt-address) | Code ile eşleşir; Contact No. = Contact No. |
+| `Logged Segment Entry No.` | [`Logged Segment`](#logged-segment) | Entry No. ile eşleşir |
 | `Interaction Language Code` | [`Language`](20-genel.md#language) | Code ile eşleşir |
 | `Opportunity No.` | [`Opportunity`](#opportunity) | No. ile eşleşir |
 
@@ -685,7 +705,7 @@ Etkileşim şablonları
 | `Cost (LCY)` | Decimal |  | Maliyet, yerel para biriminde; FlowField, SQL'de yok, kaynağı Interaction Log Entry | 15 |
 | `Duration (Min.)` | Decimal |  | Süre (dakika); FlowField, SQL'de yok, kaynağı Interaction Log Entry | 16 |
 | `Language Code (Default)` | Code | 10 | Varsayılan dil kodu | 17 |
-| `Wizard Action` | Enum |  | Sihirbaz işlemi | 18 |
+| `Wizard Action` | Enum |  | Sihirbaz işlemi (0 boş, 1 Açık, 2 İçe aktarma, 3 Birleştir) | 18 |
 | `Ignore Contact Corres. Type` | Boolean |  | İlgili kişinin yazışma türünü yok say | 19 |
 | `Word Template Code` | Code | 30 | Word şablonu kodu | 20 |
 
@@ -695,6 +715,8 @@ Etkileşim şablonları
 |---|---|---|
 | `Interaction Group Code` | [`Interaction Group`](#interaction-group) | Code ile eşleşir |
 | `Campaign No.` | [`Campaign`](#campaign) | No. ile eşleşir |
+| `Language Code (Default)` | [`Interaction Tmpl. Language`](#interaction-tmpl-language) | Language Code ile eşleşir; Interaction Template Code = Code |
+| `Word Template Code` | [`Word Template`](21-sistem.md#word-template) | Code ile eşleşir |
 
 ## Interaction Group
 
@@ -729,7 +751,7 @@ CRM ekleri
 |---|---|---|---|---|
 | `No.` | Integer |  | Numara | 1 |
 | `Attachment File` | Blob |  | Ek dosyası | 2 |
-| `Storage Type` | Enum |  | Saklama türü | 3 |
+| `Storage Type` | Enum |  | Saklama türü (0 Veritabanında, 1 Dosyada, 2 Exchange deposu) | 3 |
 | `Storage Pointer` | Text | 250 | Saklama yeri | 4 |
 | `File Extension` | Text | 250 | Dosya uzantısı | 5 |
 | `Read Only` | Boolean |  | Salt okunur | 6 |
@@ -833,8 +855,10 @@ Kampanya hareketleri
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `Campaign No.` | [`Campaign`](#campaign) | No. ile eşleşir |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Segment No.` | [`Segment Header`](#segment-header) | No. ile eşleşir |
 | `Salesperson Code` | [`Salesperson/Purchaser`](#salespersonpurchaser) | Code ile eşleşir |
+| `Register No.` | [`Logged Segment`](#logged-segment) | Entry No. ile eşleşir |
 
 ## Campaign Status
 
@@ -1006,7 +1030,7 @@ Satış döngüleri
 |---|---|---|---|---|
 | `Code` | Code | 10 | Kod | 1 |
 | `Description` | Text | 100 | Açıklama | 2 |
-| `Probability Calculation` | Option |  | Olasılık hesaplama yöntemi | 3 |
+| `Probability Calculation` | Option |  | Olasılık hesaplama yöntemi (0 Çarpma, 1 Toplama, 2 Başarı şansı %, 3 Tamamlanan %) | 3 |
 | `Blocked` | Boolean |  | Bloke | 4 |
 | `No. of Opportunities` | Integer |  | Fırsat sayısı; FlowField, SQL'de yok, kaynağı Opportunity Entry | 5 |
 | `Estimated Value (LCY)` | Decimal |  | Tahmini değer, yerel para biriminde; FlowField, SQL'de yok, kaynağı Opportunity Entry | 6 |
@@ -1116,6 +1140,7 @@ Segment başlıkları
 | `No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
 | `Language Code (Default)` | [`Language`](20-genel.md#language) | Code ile eşleşir |
 | `Interaction Group Code` | [`Interaction Group`](#interaction-group) | Code ile eşleşir |
+| `Word Template Code` | [`Word Template`](21-sistem.md#word-template) | Code ile eşleşir |
 
 ## Segment Line
 
@@ -1194,6 +1219,7 @@ Segmentteki ilgili kişiler
 | `Campaign Entry No.` | [`Campaign Entry`](#campaign-entry) | Entry No. ile eşleşir |
 | `Interaction Group Code` | [`Interaction Group`](#interaction-group) | Code ile eşleşir |
 | `Opportunity No.` | [`Opportunity`](#opportunity) | No. ile eşleşir |
+| `Word Template Code` | [`Word Template`](21-sistem.md#word-template) | Code ile eşleşir |
 
 ## To-do
 
@@ -1232,7 +1258,7 @@ Görevler
 | `Contact Company Name` | Text | 100 | İlgili kişinin şirketi; FlowField, SQL'de yok, kaynağı Contact | 23 |
 | `Recurring` | Boolean |  | Yinelenen | 24 |
 | `Recurring Date Interval` | DateFormula |  | Yineleme aralığı | 25 |
-| `Calc. Due Date From` | Option |  | Vadenin hesaplandığı tarih | 26 |
+| `Calc. Due Date From` | Option |  | Vadenin hesaplandığı tarih (0 boş, 1 Vade tarihi, 2 Kapanış tarihi) | 26 |
 | `Opportunity Description` | Text | 100 | Fırsat açıklaması; FlowField, SQL'de yok, kaynağı Opportunity | 27 |
 | `Start Time` | Time |  | Başlangıç saati | 28 |
 | `Duration` | Duration |  | Süre | 29 |
@@ -1250,7 +1276,7 @@ Görevler
 | `Unit Duration (Min.)` | Decimal |  | Birim süre (dakika) | 42 |
 | `No. of Attendees` | Integer |  | Katılımcı sayısı; FlowField, SQL'de yok, kaynağı Attendee | 43 |
 | `Attendees Accepted No.` | Integer |  | Kabul eden katılımcı sayısı; FlowField, SQL'de yok, kaynağı Attendee | 44 |
-| `System To-do Type` | Option |  | Sistem görev türü | 45 |
+| `System To-do Type` | Option |  | Sistem görev türü (0 Düzenleyici, 1 Katılımcı satış temsilcisi, 2 Katılımcı kişi, 3 Ekip) | 45 |
 | `Completed By` | Code | 20 | Tamamlayan | 46 |
 | `Ending Date` | Date |  | Bitiş tarihi | 47 |
 | `Ending Time` | Time |  | Bitiş saati | 48 |
@@ -1297,7 +1323,7 @@ Toplantı katılımcıları
 |---|---|---|---|---|
 | `To-do No.` | Code | 20 | Görev numarası | 1 |
 | `Line No.` | Integer |  | Satır numarası | 2 |
-| `Attendance Type` | Option |  | Katılım türü (zorunlu, isteğe bağlı) | 3 |
+| `Attendance Type` | Option |  | Katılım türü (0 Zorunlu, 1 İsteğe bağlı, 2 Görevi düzenleyen) | 3 |
 | `Attendee Type` | Option |  | Katılımcı türü (0 İlgili kişi, 1 Satış temsilcisi) | 4 |
 | `Attendee No.` | Code | 20 | Katılımcı numarası | 5 |
 | `Attendee Name` | Text | 100 | Katılımcı adı | 6 |
@@ -1476,7 +1502,7 @@ CRM yorumları
 
 | Alan | Tip | Uzunluk | Açıklama | No |
 |---|---|---|---|---|
-| `Table Name` | Enum |  | Tablo adı | 1 |
+| `Table Name` | Enum |  | Tablo adı (0 İlgili kişi, 1 Kampanya, 2 Görev, 3 Web kaynağı, 4 Satış döngüsü, 5 Satış döngüsü aşaması, 6 Fırsat) | 1 |
 | `No.` | Code | 20 | Numara | 2 |
 | `Sub No.` | Integer |  | Alt numara | 3 |
 | `Line No.` | Integer |  | Satır numarası | 4 |
@@ -1504,7 +1530,7 @@ Pazarlama kurulumu (tek satır)
 
 > Tablo numarası 5079. SQL adı: Business Central'da `[ŞİRKET ADI$Marketing Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Marketing Setup]`.
 
-> Tablodaki 38 alandan öne çıkan 27 alan listelenir.
+> Tablodaki 38 alandan öne çıkan 36 alan listelenir.
 
 **Birincil anahtar:** `Primary Key`
 
@@ -1532,13 +1558,22 @@ Pazarlama kurulumu (tek satır)
 | `Default Territory Code` | Code | 10 | Varsayılan satış bölgesi | 29 |
 | `Default Country/Region Code` | Code | 10 | Varsayılan ülke/bölge | 30 |
 | `Default Language Code` | Code | 10 | Varsayılan dil | 31 |
+| `Default Format Region` | Text | 80 | Varsayılan sayı ve tarih biçimi bölgesi | 32 |
 | `Default Sales Cycle Code` | Code | 10 | Varsayılan satış döngüsü | 33 |
 | `Attachment Storage Type` | Enum |  | Ek saklama türü (0 Veritabanında, 1 Dosyada) | 35 |
 | `Attachment Storage Location` | Text | 250 | Ek saklama yeri | 36 |
 | `Autosearch for Duplicates` | Boolean |  | Yinelenen kişileri kendiliğinden ara | 37 |
 | `Search Hit %` | Integer |  | Yinelenme eşiği (%) | 38 |
+| `Maintain Dupl. Search Strings` | Boolean |  | Yinelenme arama metinlerini güncel tut | 39 |
+| `Mergefield Language ID` | Integer |  | Birleştirme alanlarının dil numarası | 50 |
+| `Def. Company Salutation Code` | Code | 10 | Şirketler için varsayılan hitap kodu | 51 |
+| `Default Person Salutation Code` | Code | 10 | Kişiler için varsayılan hitap kodu | 52 |
 | `Default Correspondence Type` | Enum |  | Varsayılan yazışma türü (0 boş, 1 Kâğıt, 2 E-posta) | 53 |
 | `Default To-do Date Calculation` | DateFormula |  | Varsayılan görev tarihi formülü | 67 |
+| `WebHook Run Notification As` | Guid |  | Webhook bildirimini çalıştıran kullanıcı | 75 |
+| `Cust. Template Company Code` | Code | 10 | Şirketten müşteri oluşturma şablonu | 76 |
+| `Cust. Template Person Code` | Code | 10 | Kişiden müşteri oluşturma şablonu | 77 |
+| `Inherit Format Region` | Boolean |  | Biçim bölgesi şirketten alınsın | 83 |
 
 **İlişkiler**
 
@@ -1558,3 +1593,451 @@ Pazarlama kurulumu (tek satır)
 | `Default Country/Region Code` | [`Country/Region`](20-genel.md#countryregion) | Code ile eşleşir |
 | `Default Language Code` | [`Language`](20-genel.md#language) | Code ile eşleşir |
 | `Default Sales Cycle Code` | [`Sales Cycle`](#sales-cycle) | Code ile eşleşir |
+| `Def. Company Salutation Code` | [`Salutation`](#salutation) | Code ile eşleşir |
+| `Default Person Salutation Code` | [`Salutation`](#salutation) | Code ile eşleşir |
+
+## Contact Alt. Addr. Date Range
+
+İlgili kişinin alternatif adresinin geçerlilik tarihleri
+
+> Tablo numarası 5052. SQL adı: Business Central'da `[ŞİRKET ADI$Contact Alt_ Addr_ Date Range$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Contact Alt_ Addr_ Date Range]`.
+
+**Birincil anahtar:** `Contact No.`, `Starting Date`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Contact No.` | Code | 20 | İlgili kişi numarası | 1 |
+| `Contact Alt. Address Code` | Code | 10 | İlgili kişinin alternatif adres kodu | 2 |
+| `Starting Date` | Date |  | Başlangıç tarihi | 3 |
+| `Ending Date` | Date |  | Bitiş tarihi | 4 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Contact No.` | [`Contact`](#contact) | No. ile eşleşir |
+| `Contact Alt. Address Code` | [`Contact Alt. Address`](#contact-alt-address) | Code ile eşleşir; Contact No. = Contact No. |
+
+## Contact Duplicate
+
+Yinelenme olasılığı bulunan ilgili kişiler
+
+> Tablo numarası 5085. SQL adı: Business Central'da `[ŞİRKET ADI$Contact Duplicate$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Contact Duplicate]`.
+
+**Birincil anahtar:** `Contact No.`, `Duplicate Contact No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Contact No.` | Code | 20 | İlgili kişi numarası | 1 |
+| `Duplicate Contact No.` | Code | 20 | Yinelenen kişinin numarası | 2 |
+| `Separate Contacts` | Boolean |  | Ayrı kişiler olarak onaylandı | 3 |
+| `No. of Matching Strings` | Integer |  | Eşleşen metin sayısı | 4 |
+| `Contact Name` | Text | 100 | İlgili kişi adı; FlowField, SQL'de yok, kaynağı Contact | 5 |
+| `Duplicate Contact Name` | Text | 100 | Yinelenen kişinin adı; FlowField, SQL'de yok, kaynağı Contact | 6 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Contact No.` | [`Contact`](#contact) | No. ile eşleşir |
+| `Duplicate Contact No.` | [`Contact`](#contact) | No. ile eşleşir |
+
+## Cont. Duplicate Search String
+
+Yinelenen kişi aramasında kullanılan metinler
+
+> Tablo numarası 5086. SQL adı: Business Central'da `[ŞİRKET ADI$Cont_ Duplicate Search String$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Cont_ Duplicate Search String]`.
+
+**Birincil anahtar:** `Contact Company No.`, `Field No.`, `Part of Field`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Contact Company No.` | Code | 20 | İlgili kişinin şirket numarası | 1 |
+| `Field No.` | Integer |  | Alan numarası | 2 |
+| `Part of Field` | Enum |  | Alanın kullanılan bölümü (0 İlk, 1 Son) | 3 |
+| `Search String` | Text | 10 | Arama metni | 4 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Contact Company No.` | [`Contact`](#contact) | No. ile eşleşir |
+
+## Duplicate Search String Setup
+
+Yinelenen kişi aramasında kullanılacak alanlar
+
+> Tablo numarası 5095. SQL adı: Business Central'da `[ŞİRKET ADI$Duplicate Search String Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Duplicate Search String Setup]`.
+
+**Birincil anahtar:** `Field No.`, `Part of Field`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Field No.` | Integer |  | Alan numarası | 1 |
+| `Part of Field` | Enum |  | Alanın kullanılan bölümü (0 İlk, 1 Son) | 2 |
+| `Length` | Integer |  | Uzunluk | 3 |
+| `Field Name` | Text | 30 | Alan adı | 4 |
+
+## Rating
+
+Profil puanlamasında yanıtların puanları
+
+> Tablo numarası 5111. SQL adı: Business Central'da `[ŞİRKET ADI$Rating$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Rating]`.
+
+**Birincil anahtar:** `Profile Questionnaire Code`, `Profile Questionnaire Line No.`, `Rating Profile Quest. Code`, `Rating Profile Quest. Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Profile Questionnaire Code` | Code | 20 | Profil anketi kodu | 1 |
+| `Profile Questionnaire Line No.` | Integer |  | Profil anketi satır numarası | 2 |
+| `Rating Profile Quest. Code` | Code | 20 | Puanlanan anketin kodu | 3 |
+| `Rating Profile Quest. Line No.` | Integer |  | Puanlanan anketin satır numarası | 4 |
+| `Points` | Decimal |  | Puan | 5 |
+| `Profile Question Description` | Text | 250 | Sorunun açıklaması; FlowField, SQL'de yok, kaynağı Profile Questionnaire Line | 6 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Profile Questionnaire Code` | [`Profile Questionnaire Header`](#profile-questionnaire-header) | Code ile eşleşir |
+| `Profile Questionnaire Line No.` | [`Profile Questionnaire Line`](#profile-questionnaire-line) | Line No. ile eşleşir; Profile Questionnaire Code = Profile Questionnaire Code |
+| `Rating Profile Quest. Code` | [`Profile Questionnaire Header`](#profile-questionnaire-header) | Code ile eşleşir |
+| `Rating Profile Quest. Line No.` | [`Profile Questionnaire Line`](#profile-questionnaire-line) | Line No. ile eşleşir; Profile Questionnaire Code = Rating Profile Quest. Code |
+
+## Inter. Log Entry Comment Line
+
+Etkileşim kayıtlarının yorumları
+
+> Tablo numarası 5123. SQL adı: Business Central'da `[ŞİRKET ADI$Inter_ Log Entry Comment Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Inter_ Log Entry Comment Line]`.
+
+**Birincil anahtar:** `Entry No.`, `Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Entry No.` | Integer |  | Kayıt numarası | 1 |
+| `Line No.` | Integer |  | Satır numarası | 4 |
+| `Date` | Date |  | Tarih | 5 |
+| `Code` | Code | 10 | Kod | 6 |
+| `Comment` | Text | 80 | Yorum | 7 |
+| `Last Date Modified` | Date |  | Son değişiklik tarihi | 8 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Entry No.` | [`Interaction Log Entry`](#interaction-log-entry) | Entry No. ile eşleşir |
+
+## Interaction Tmpl. Language
+
+Etkileşim şablonunun dile göre ekleri
+
+> Tablo numarası 5103. SQL adı: Business Central'da `[ŞİRKET ADI$Interaction Tmpl_ Language$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Interaction Tmpl_ Language]`.
+
+**Birincil anahtar:** `Interaction Template Code`, `Language Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Interaction Template Code` | Code | 10 | Etkileşim şablonu kodu | 1 |
+| `Language Code` | Code | 10 | Dil kodu | 2 |
+| `Description` | Text | 100 | Açıklama | 3 |
+| `Attachment No.` | Integer |  | Ek numarası | 4 |
+| `Custom Layout Code` | Code | 20 | Özel düzen kodu | 5 |
+| `Custom Layout Description` | Text | 250 | Özel düzen açıklaması; FlowField, SQL'de yok, kaynağı Custom Report Layout | 6 |
+| `Word Template Code` | Code | 30 | Word şablonu kodu | 7 |
+| `Report Layout Name` | Text | 250 | Rapor düzeni adı | 8 |
+| `Report Layout AppID` | Guid |  | Rapor düzeninin uygulama kimliği | 9 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Interaction Template Code` | [`Interaction Template`](#interaction-template) | Code ile eşleşir |
+| `Language Code` | [`Language`](20-genel.md#language) | Code ile eşleşir |
+| `Custom Layout Code` | [`Custom Report Layout`](20-genel.md#custom-report-layout) | Code ile eşleşir |
+| `Word Template Code` | [`Word Template`](21-sistem.md#word-template) | Code ile eşleşir; Language Code = Language Code |
+
+## Interaction Template Setup
+
+Belge türüne göre etkileşim şablonları (tek satır)
+
+> Tablo numarası 5122. SQL adı: Business Central'da `[ŞİRKET ADI$Interaction Template Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Interaction Template Setup]`.
+
+**Birincil anahtar:** `Primary Key`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Primary Key` | Code | 10 | Birincil anahtar (tabloda tek satır vardır, değeri boştur) | 1 |
+| `Sales Invoices` | Code | 10 | Satış faturaları şablonu | 2 |
+| `Sales Cr. Memo` | Code | 10 | Satış alacak dekontu şablonu | 3 |
+| `Sales Ord. Cnfrmn.` | Code | 10 | Satış siparişi onayı şablonu | 4 |
+| `Sales Quotes` | Code | 10 | Satış teklifi şablonu | 5 |
+| `Purch Invoices` | Code | 10 | Satınalma faturası şablonu | 6 |
+| `Purch Cr Memos` | Code | 10 | Satınalma alacak dekontu şablonu | 7 |
+| `Purch. Orders` | Code | 10 | Satınalma siparişi şablonu | 8 |
+| `Purch. Quotes` | Code | 10 | Satınalma teklifi şablonu | 9 |
+| `E-Mails` | Code | 10 | E-posta şablonu | 10 |
+| `Cover Sheets` | Code | 10 | Kapak sayfası şablonu | 11 |
+| `Outg. Calls` | Code | 10 | Giden arama şablonu | 12 |
+| `Sales Blnkt. Ord` | Code | 10 | Çerçeve satış siparişi şablonu | 13 |
+| `Serv Ord Post` | Code | 10 | Servis siparişi kaydı şablonu | 14 |
+| `Sales Shpt. Note` | Code | 10 | Satış sevkiyatı şablonu | 15 |
+| `Sales Statement` | Code | 10 | Müşteri ekstresi şablonu | 16 |
+| `Sales Rmdr.` | Code | 10 | İhtar şablonu | 17 |
+| `Serv Ord Create` | Code | 10 | Servis siparişi oluşturma şablonu | 18 |
+| `Purch Blnkt Ord` | Code | 10 | Çerçeve satınalma siparişi şablonu | 19 |
+| `Purch. Rcpt.` | Code | 10 | Mal girişi şablonu | 20 |
+| `Sales Return Order` | Code | 10 | Satış iade siparişi için etkileşim şablonu | 21 |
+| `Sales Return Receipt` | Code | 10 | Satış iade girişi için etkileşim şablonu | 22 |
+| `Sales Finance Charge Memo` | Code | 10 | Gecikme faizi belgesi şablonu | 23 |
+| `Purch. Return Shipment` | Code | 10 | Satınalma iade sevkiyatı | 24 |
+| `Purch. Return Ord. Cnfrmn.` | Code | 10 | Satınalma iade siparişi onayı | 25 |
+| `Service Contract` | Code | 10 | Servis sözleşmesi | 27 |
+| `Service Contract Quote` | Code | 10 | Servis sözleşmesi teklifi | 28 |
+| `Service Quote` | Code | 10 | Servis teklifi için etkileşim şablonu | 29 |
+| `Meeting Invitation` | Code | 10 | Toplantı daveti şablonu | 30 |
+| `E-Mail Draft` | Code | 10 | E-posta taslağı şablonu | 35 |
+| `Sales Draft Invoices` | Code | 10 | Taslak satış faturası şablonu | 40 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Sales Invoices` | [`Interaction Template`](#interaction-template) | Code ile eşleşir |
+| `Sales Cr. Memo` | [`Interaction Template`](#interaction-template) | Code ile eşleşir |
+| `Sales Ord. Cnfrmn.` | [`Interaction Template`](#interaction-template) | Code ile eşleşir |
+| `Sales Quotes` | [`Interaction Template`](#interaction-template) | Code ile eşleşir |
+| `Purch Invoices` | [`Interaction Template`](#interaction-template) | Code ile eşleşir |
+| `Purch Cr Memos` | [`Interaction Template`](#interaction-template) | Code ile eşleşir |
+| `Purch. Orders` | [`Interaction Template`](#interaction-template) | Code ile eşleşir |
+| `Purch. Quotes` | [`Interaction Template`](#interaction-template) | Code ile eşleşir |
+| `E-Mails` | [`Interaction Template`](#interaction-template) | Code ile eşleşir |
+| `Cover Sheets` | [`Interaction Template`](#interaction-template) | Code ile eşleşir |
+| `Outg. Calls` | [`Interaction Template`](#interaction-template) | Code ile eşleşir |
+| `Sales Blnkt. Ord` | [`Interaction Template`](#interaction-template) | Code ile eşleşir |
+| `Serv Ord Post` | [`Interaction Template`](#interaction-template) | Code ile eşleşir |
+| `Sales Shpt. Note` | [`Interaction Template`](#interaction-template) | Code ile eşleşir |
+| `Sales Statement` | [`Interaction Template`](#interaction-template) | Code ile eşleşir |
+| `Sales Rmdr.` | [`Interaction Template`](#interaction-template) | Code ile eşleşir |
+| `Serv Ord Create` | [`Interaction Template`](#interaction-template) | Code ile eşleşir |
+| `Purch Blnkt Ord` | [`Interaction Template`](#interaction-template) | Code ile eşleşir |
+| `Purch. Rcpt.` | [`Interaction Template`](#interaction-template) | Code ile eşleşir |
+| `Sales Return Order` | [`Interaction Template`](#interaction-template) | Code ile eşleşir |
+| `Sales Return Receipt` | [`Interaction Template`](#interaction-template) | Code ile eşleşir |
+| `Sales Finance Charge Memo` | [`Interaction Template`](#interaction-template) | Code ile eşleşir |
+| `Purch. Return Shipment` | [`Interaction Template`](#interaction-template) | Code ile eşleşir |
+| `Purch. Return Ord. Cnfrmn.` | [`Interaction Template`](#interaction-template) | Code ile eşleşir |
+| `Service Contract` | [`Interaction Template`](#interaction-template) | Code ile eşleşir |
+| `Service Contract Quote` | [`Interaction Template`](#interaction-template) | Code ile eşleşir |
+| `Service Quote` | [`Interaction Template`](#interaction-template) | Code ile eşleşir |
+| `Meeting Invitation` | [`Interaction Template`](#interaction-template) | Code ile eşleşir |
+| `E-Mail Draft` | [`Interaction Template`](#interaction-template) | Code ile eşleşir |
+| `Sales Draft Invoices` | [`Interaction Template`](#interaction-template) | Code ile eşleşir |
+
+## Segment Criteria Line
+
+Segmenti oluşturan ölçütler
+
+> Tablo numarası 5097. SQL adı: Business Central'da `[ŞİRKET ADI$Segment Criteria Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Segment Criteria Line]`.
+
+**Birincil anahtar:** `Segment No.`, `Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Segment No.` | Code | 20 | Segment numarası | 1 |
+| `Line No.` | Integer |  | Satır numarası | 2 |
+| `Type` | Option |  | Tür (0 İşlem, 1 Süzgeç) | 3 |
+| `Action` | Enum |  | Eylem (0 boş, 1 Kişi ekle, 2 Kişi çıkar (azalt), 3 Kişi çıkar (daralt)) | 4 |
+| `Table No.` | Integer |  | Tablo numarası | 5 |
+| `Table View` | Text | 2048 | Uygulanan tablo süzgeci | 6 |
+| `Allow Existing Contacts` | Boolean |  | Var olan kişilere izin ver | 8 |
+| `Expand Contact` | Boolean |  | Kişileri de dahil et | 9 |
+| `Allow Company with Persons` | Boolean |  | Kişisi olan şirkete izin ver | 10 |
+| `Ignore Exclusion` | Boolean |  | Segment dışı işaretini yok say | 11 |
+| `Entire Companies` | Boolean |  | Şirketi bütün kişileriyle al | 12 |
+| `Table Caption` | Text | 250 | Tablo adı; FlowField, SQL'de yok, kaynağı AllObjWithCaption | 13 |
+| `No. of Filters` | Integer |  | Süzgeç sayısı | 14 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Segment No.` | [`Segment Header`](#segment-header) | No. ile eşleşir |
+
+## Saved Segment Criteria
+
+Kaydedilmiş segment ölçütleri
+
+> Tablo numarası 5098. SQL adı: Business Central'da `[ŞİRKET ADI$Saved Segment Criteria$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Saved Segment Criteria]`.
+
+**Birincil anahtar:** `Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Code` | Code | 10 | Kod | 1 |
+| `Description` | Text | 100 | Açıklama | 2 |
+| `User ID` | Code | 50 | Kullanıcı | 4 |
+| `No. of Actions` | Integer |  | Eylem sayısı; FlowField, SQL'de yok, kaynağı Saved Segment Criteria Line | 5 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
+
+## Saved Segment Criteria Line
+
+Kaydedilmiş segment ölçütünün satırları
+
+> Tablo numarası 5099. SQL adı: Business Central'da `[ŞİRKET ADI$Saved Segment Criteria Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Saved Segment Criteria Line]`.
+
+**Birincil anahtar:** `Segment Criteria Code`, `Line No.`, `Action`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Segment Criteria Code` | Code | 10 | Segment ölçütü kodu | 1 |
+| `Line No.` | Integer |  | Satır numarası | 2 |
+| `Type` | Option |  | Tür (0 İşlem, 1 Süzgeç) | 3 |
+| `Action` | Enum |  | Eylem (0 boş, 1 Kişi ekle, 2 Kişi çıkar (azalt), 3 Kişi çıkar (daralt)) | 4 |
+| `Table No.` | Integer |  | Tablo numarası | 5 |
+| `Table View` | Text | 2048 | Uygulanan tablo süzgeci | 6 |
+| `Allow Existing Contacts` | Boolean |  | Var olan kişilere izin ver | 8 |
+| `Expand Contact` | Boolean |  | Kişileri de dahil et | 9 |
+| `Allow Company with Persons` | Boolean |  | Kişisi olan şirkete izin ver | 10 |
+| `Ignore Exclusion` | Boolean |  | Segment dışı işaretini yok say | 11 |
+| `Entire Companies` | Boolean |  | Şirketi bütün kişileriyle al | 12 |
+| `Table Caption` | Text | 250 | Tablo adı; FlowField, SQL'de yok, kaynağı AllObjWithCaption | 13 |
+| `No. of Filters` | Integer |  | Süzgeç sayısı | 14 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Segment Criteria Code` | [`Saved Segment Criteria`](#saved-segment-criteria) | Code ile eşleşir |
+
+## Segment Interaction Language
+
+Segment etkileşiminin dile göre ekleri
+
+> Tablo numarası 5104. SQL adı: Business Central'da `[ŞİRKET ADI$Segment Interaction Language$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Segment Interaction Language]`.
+
+**Birincil anahtar:** `Segment No.`, `Segment Line No.`, `Language Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Segment No.` | Code | 20 | Segment numarası | 1 |
+| `Segment Line No.` | Integer |  | Segment satır numarası | 2 |
+| `Language Code` | Code | 10 | Dil kodu | 3 |
+| `Description` | Text | 100 | Açıklama | 4 |
+| `Attachment No.` | Integer |  | Ek numarası | 5 |
+| `Subject` | Text | 100 | Konu | 6 |
+| `Word Template Code` | Code | 30 | Word şablonu kodu | 7 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Segment No.` | [`Segment Header`](#segment-header) | No. ile eşleşir |
+| `Segment Line No.` | [`Segment Line`](#segment-line) | Line No. ile eşleşir; Segment No. = Segment No. |
+| `Language Code` | [`Language`](20-genel.md#language) | Code ile eşleşir |
+| `Word Template Code` | [`Word Template`](21-sistem.md#word-template) | Code ile eşleşir |
+
+## Segment History
+
+Segmente ekleme ve çıkarma geçmişi
+
+> Tablo numarası 5078. SQL adı: Business Central'da `[ŞİRKET ADI$Segment History$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Segment History]`.
+
+**Birincil anahtar:** `Segment No.`, `Segment Action No.`, `Segment Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Segment No.` | Code | 20 | Segment numarası | 1 |
+| `Segment Action No.` | Integer |  | Segment işlem numarası | 2 |
+| `Segment Line No.` | Integer |  | Segment satır numarası | 3 |
+| `Contact No.` | Code | 20 | İlgili kişi numarası | 4 |
+| `Action Taken` | Option |  | Yapılan işlem (0 Ekleme, 1 Silme) | 5 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Segment No.` | [`Segment Header`](#segment-header) | No. ile eşleşir |
+| `Contact No.` | [`Contact`](#contact) | No. ile eşleşir |
+
+## Logged Segment
+
+Etkileşim olarak kaydedilen segmentler
+
+> Tablo numarası 5075. SQL adı: Business Central'da `[ŞİRKET ADI$Logged Segment$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Logged Segment]`.
+
+**Birincil anahtar:** `Entry No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Entry No.` | Integer |  | Kayıt numarası | 1 |
+| `Segment No.` | Code | 20 | Segment numarası | 2 |
+| `Description` | Text | 100 | Açıklama | 3 |
+| `No. of Interactions` | Integer |  | Etkileşim sayısı; FlowField, SQL'de yok, kaynağı Interaction Log Entry | 4 |
+| `No. of Campaign Entries` | Integer |  | Kampanya hareketi sayısı; FlowField, SQL'de yok, kaynağı Campaign Entry | 5 |
+| `Creation Date` | Date |  | Oluşturma tarihi | 6 |
+| `User ID` | Code | 50 | Kullanıcı | 7 |
+| `Canceled` | Boolean |  | İptal edildi | 8 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
+
+## To-do Interaction Language
+
+Görevin dile göre ekleri
+
+> Tablo numarası 5196. SQL adı: Business Central'da `[ŞİRKET ADI$To-do Interaction Language$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$To-do Interaction Language]`.
+
+**Birincil anahtar:** `To-do No.`, `Language Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `To-do No.` | Code | 20 | Görev numarası | 1 |
+| `Language Code` | Code | 10 | Dil kodu | 2 |
+| `Description` | Text | 100 | Açıklama | 3 |
+| `Attachment No.` | Integer |  | Ek numarası | 4 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `To-do No.` | [`To-do`](#to-do) | No. ile eşleşir |
+| `Language Code` | [`Language`](20-genel.md#language) | Code ile eşleşir |
+| `Attachment No.` | [`Attachment`](#attachment) | No. ile eşleşir |

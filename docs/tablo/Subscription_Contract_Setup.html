@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Subscription Contract Setup tablosu: Abonelik kurulumu (tek satır) | Business Central</title>
+<meta name="description" content="Business Central Subscription Contract Setup tablosu: Abonelik kurulumu (tek satır). 22 alanın Türkçe açıklaması ve tipi: Primary Key, Cust. Sub. Contract Nos., Vend. Sub. Contract Nos., Subscription Header No., Aut. Insert C. Contr. DimValue, Sub. Line Start Date Inv. Pick.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Subscription_Contract_Setup.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Subscription Contract Setup", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Subscription_Contract_Setup.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m24">Abonelik ve Sözleşme Faturalama</a></nav>
+<h1><code>Subscription Contract Setup</code> tablosu</h1>
+<p>Abonelik kurulumu (tek satır). Business Central veritabanında, Abonelik ve Sözleşme Faturalama modülünde yer alır.</p>
+<p class="not">Tablo numarası 8051. SQL adı: <code>[ŞİRKET ADI$Subscription Contract Setup$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c]</code> (Subscription Billing uygulaması).</p>
+<p>Birincil anahtar: <code>Primary Key</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Primary Key</code></td><td>Birincil anahtar (tabloda tek satır vardır, değeri boştur)</td><td>Code (10)</td></tr>
+<tr><td><code>Cust. Sub. Contract Nos.</code></td><td>Müşteri abonelik sözleşmesi numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Vend. Sub. Contract Nos.</code></td><td>Satıcı abonelik sözleşmesi numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Subscription Header No.</code></td><td>Abonelik numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Aut. Insert C. Contr. DimValue</code></td><td>Müşteri sözleşmesi için boyut değeri oluştur</td><td>Boolean</td></tr>
+<tr><td><code>Sub. Line Start Date Inv. Pick</code></td><td>Depo toplamasında abonelik satırı başlangıç tarihi (0 Sevk tarihi, 1 Kayıt tarihi)</td><td>Enum</td></tr>
+<tr><td><code>Overdue Date Formula</code></td><td>Geciken satırlar için tarih formülü</td><td>DateFormula</td></tr>
+<tr><td><code>Contract Invoice Description</code></td><td>Sözleşme faturasında satır açıklaması (0 boş, 1 Abonelik, 2 Abonelik satırı, 3 Müşteri referansı, 4 Seri numarası, 5 Faturalama dönemi, 6 Birincil özellik)</td><td>Enum</td></tr>
+<tr><td><code>Contract Invoice Add. Line 1</code></td><td>Sözleşme faturasında 1. ek satır (0 boş, 1 Abonelik, 2 Abonelik satırı, 3 Müşteri referansı, 4 Seri numarası, 5 Faturalama dönemi, 6 Birincil özellik)</td><td>Enum</td></tr>
+<tr><td><code>Contract Invoice Add. Line 2</code></td><td>Sözleşme faturasında 2. ek satır (0 boş, 1 Abonelik, 2 Abonelik satırı, 3 Müşteri referansı, 4 Seri numarası, 5 Faturalama dönemi, 6 Birincil özellik)</td><td>Enum</td></tr>
+<tr><td><code>Contract Invoice Add. Line 3</code></td><td>Sözleşme faturasında 3. ek satır (0 boş, 1 Abonelik, 2 Abonelik satırı, 3 Müşteri referansı, 4 Seri numarası, 5 Faturalama dönemi, 6 Birincil özellik)</td><td>Enum</td></tr>
+<tr><td><code>Contract Invoice Add. Line 4</code></td><td>Sözleşme faturasında 4. ek satır (0 boş, 1 Abonelik, 2 Abonelik satırı, 3 Müşteri referansı, 4 Seri numarası, 5 Faturalama dönemi, 6 Birincil özellik)</td><td>Enum</td></tr>
+<tr><td><code>Contract Invoice Add. Line 5</code></td><td>Sözleşme faturasında 5. ek satır (0 boş, 1 Abonelik, 2 Abonelik satırı, 3 Müşteri referansı, 4 Seri numarası, 5 Faturalama dönemi, 6 Birincil özellik)</td><td>Enum</td></tr>
+<tr><td><code>Origin Name collective Invoice</code></td><td>Toplu faturada kullanılacak adın kaynağı (0 Yok, 1 Sipariş müşterisi, 2 Sevk adresi, 3 İkisi)</td><td>Enum</td></tr>
+<tr><td><code>Dimension Code Cust. Contr.</code></td><td>Müşteri sözleşmesi boyutunun kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Invoice Desc. (Surcharge)</code></td><td>Ek ücret satırının fatura açıklaması (0 Ürün adı (varsayılan), 1 Abonelik satırı)</td><td>Enum</td></tr>
+<tr><td><code>Default Period Calculation</code></td><td>Varsayılan dönem hesaplama yöntemi (0 Ay başına göre, 1 Ay sonuna göre)</td><td>Enum</td></tr>
+<tr><td><code>Default Billing Base Period</code></td><td>Varsayılan fatura matrahı dönemi</td><td>DateFormula</td></tr>
+<tr><td><code>Default Billing Rhythm</code></td><td>Varsayılan faturalama sıklığı</td><td>DateFormula</td></tr>
+<tr><td><code>Def. Rel. Jnl. Template Name</code></td><td>Erteleme çözme günlüğünün şablonu</td><td>Code (10)</td></tr>
+<tr><td><code>Def. Rel. Jnl. Batch Name</code></td><td>Erteleme çözme günlüğünün grubu</td><td>Code (10)</td></tr>
+<tr><td><code>Create Contract Deferrals</code></td><td>Sözleşme ertelemesi oluştur (0 Sözleşmeye göre, 1 Evet, 2 Hayır)</td><td>Enum</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Cust. Sub. Contract Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Vend. Sub. Contract Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Subscription Header No.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Dimension Code Cust. Contr.</code></td><td><a href="Dimension.html"><code>Dimension</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Def. Rel. Jnl. Template Name</code></td><td><a href="Gen_Journal_Template.html"><code>Gen. Journal Template</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>Def. Rel. Jnl. Batch Name</code></td><td><a href="Gen_Journal_Batch.html"><code>Gen. Journal Batch</code></a></td><td>Name ile eşleşir; Journal Template Name = Def. Rel. Jnl. Template Name; Def. Rel. Jnl. Template Name ≠ &#x27;&#x27; iken</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/25-abonelik.md#subscription-contract-setup">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

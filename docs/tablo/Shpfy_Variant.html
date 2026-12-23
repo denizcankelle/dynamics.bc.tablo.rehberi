@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shpfy Variant tablosu: Shopify ürün varyantları | Business Central</title>
+<meta name="description" content="Business Central Shpfy Variant tablosu: Shopify ürün varyantları. 35 alanın Türkçe açıklaması ve tipi: Id, Product Id, Created At, Updated At, Available For Sales, Barcode.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Shpfy_Variant.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Shpfy Variant", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Shpfy_Variant.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m23">Shopify Bağlantısı</a></nav>
+<h1><code>Shpfy Variant</code> tablosu</h1>
+<p>Shopify ürün varyantları. Business Central veritabanında, Shopify Bağlantısı modülünde yer alır.</p>
+<p class="not">Tablo numarası 30129. SQL adı: <code>[ŞİRKET ADI$Shpfy Variant$ec255f57-31d0-4ca2-b751-f2fa7c745abb]</code> (Shopify Connector uygulaması).</p>
+<p>Birincil anahtar: <code>Id</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Id</code></td><td>Shopify kimliği</td><td>BigInteger</td></tr>
+<tr><td><code>Product Id</code></td><td>Shopify ürün kimliği</td><td>BigInteger</td></tr>
+<tr><td><code>Created At</code></td><td>Oluşturma zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Updated At</code></td><td>Shopify&#x27;daki son güncelleme zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Available For Sales</code></td><td>Satışa açık</td><td>Boolean</td></tr>
+<tr><td><code>Barcode</code></td><td>Barkod</td><td>Text (50)</td></tr>
+<tr><td><code>Compare at Price</code></td><td>Karşılaştırma (eski) fiyatı</td><td>Decimal</td></tr>
+<tr><td><code>Display Name</code></td><td>Görünen ad</td><td>Text (250)</td></tr>
+<tr><td><code>Inventory Policy</code></td><td>Stok bitince satış kuralı (0 Satışı durdur, 1 Devam)</td><td>Enum</td></tr>
+<tr><td><code>Position</code></td><td>Sıra</td><td>Integer</td></tr>
+<tr><td><code>Price</code></td><td>Fiyat</td><td>Decimal</td></tr>
+<tr><td><code>SKU</code></td><td>SKU (stok kodu)</td><td>Text (50)</td></tr>
+<tr><td><code>Tax Code</code></td><td>Vergi kodu; kaldırılacak</td><td>Code (20)</td></tr>
+<tr><td><code>Taxable</code></td><td>Vergiye tabi</td><td>Boolean</td></tr>
+<tr><td><code>Title</code></td><td>Varyant adı</td><td>Text (100)</td></tr>
+<tr><td><code>Weight</code></td><td>Ağırlık</td><td>Decimal</td></tr>
+<tr><td><code>Option 1 Name</code></td><td>1. seçeneğin adı</td><td>Text (50)</td></tr>
+<tr><td><code>Option 1 Value</code></td><td>1. seçeneğin değeri</td><td>Text (50)</td></tr>
+<tr><td><code>Option 2 Name</code></td><td>2. seçeneğin adı</td><td>Text (50)</td></tr>
+<tr><td><code>Option 2 Value</code></td><td>2. seçeneğin değeri</td><td>Text (50)</td></tr>
+<tr><td><code>Option 3 Name</code></td><td>3. seçeneğin adı</td><td>Text (50)</td></tr>
+<tr><td><code>Option 3 Value</code></td><td>3. seçeneğin değeri</td><td>Text (50)</td></tr>
+<tr><td><code>Unit Cost</code></td><td>Birim maliyet</td><td>Decimal</td></tr>
+<tr><td><code>Image Id</code></td><td>Shopify resim (medya) kimliği</td><td>BigInteger</td></tr>
+<tr><td><code>Shop Code</code></td><td>Mağaza kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Item SystemId</code></td><td>Stok kartının SystemId değeri</td><td>Guid</td></tr>
+<tr><td><code>Item Variant SystemId</code></td><td>Stok varyantının SystemId değeri</td><td>Guid</td></tr>
+<tr><td><code>Last Updated by BC</code></td><td>Business Central&#x27;ın son güncelleme zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Item No.</code></td><td>Stok numarası; FlowField, SQL&#x27;de yok, kaynağı Item</td><td>Code (20)</td></tr>
+<tr><td><code>Variant Code</code></td><td>Varyant kodu; FlowField, SQL&#x27;de yok, kaynağı Item Variant</td><td>Code (10)</td></tr>
+<tr><td><code>UoM Option Id</code></td><td>Ölçü birimi olan seçeneğin sırası</td><td>Integer</td></tr>
+<tr><td><code>Mapped By Item</code></td><td>Stok kartıyla eşlendi</td><td>Boolean</td></tr>
+<tr><td><code>Image Hash</code></td><td>Resmin özet değeri</td><td>Integer</td></tr>
+<tr><td><code>Tariff No.</code></td><td>Gümrük tarife numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Country/Region of Origin Code</code></td><td>Menşe ülke/bölge kodu</td><td>Code (10)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Shop Code</code></td><td><a href="Shpfy_Shop.html"><code>Shpfy Shop</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/24-shopify.md#shpfy-variant">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

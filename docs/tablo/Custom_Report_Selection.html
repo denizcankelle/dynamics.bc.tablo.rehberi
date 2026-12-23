@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Custom Report Selection tablosu: Müşteri ve satıcıya özel rapor seçimleri | Business Central</title>
-<meta name="description" content="Business Central Custom Report Selection tablosu: Müşteri ve satıcıya özel rapor seçimleri. 16 alanın Türkçe açıklaması ve tipi: Source Type, Source No., Usage, Sequence, Report ID, Report Caption.">
+<meta name="description" content="Business Central Custom Report Selection tablosu: Müşteri ve satıcıya özel rapor seçimleri. 20 alanın Türkçe açıklaması ve tipi: Source Type, Source No., Usage, Sequence, Report ID, Report Caption.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Custom_Report_Selection.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,7 +16,6 @@
 <h1><code>Custom Report Selection</code> tablosu</h1>
 <p>Müşteri ve satıcıya özel rapor seçimleri. Business Central veritabanında, Genel Tanımlar ve Kurulum modülünde yer alır.</p>
 <p class="not">Tablo numarası 9657. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Custom Report Selection$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Custom Report Selection]</code>.</p>
-<p class="not">Tablodaki 20 alandan öne çıkan 16 alan listelenir.</p>
 <p>Birincil anahtar: <code>Source Type, Source No., Usage, Sequence</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -35,12 +34,18 @@
 <tr><td><code>Email Body Layout Description</code></td><td>E-posta gövdesi düzeni açıklaması; FlowField, SQL&#x27;de yok, kaynağı Custom Report Layout</td><td>Text (250)</td></tr>
 <tr><td><code>Use Email from Contact</code></td><td>İlgili kişinin e-postasını kullan</td><td>Boolean</td></tr>
 <tr><td><code>Selected Contacts Filter</code></td><td>Seçilen kişi sayısı süzgeci</td><td>Blob</td></tr>
+<tr><td><code>Email Attachment Layout Name</code></td><td>E-posta eki düzeni adı</td><td>Text (250)</td></tr>
+<tr><td><code>Email Attachment Layout AppID</code></td><td>E-posta eki düzeninin uygulama kimliği</td><td>Guid</td></tr>
 <tr><td><code>Email Body Layout Name</code></td><td>E-posta gövdesi düzeni adı</td><td>Text (250)</td></tr>
+<tr><td><code>Email Body Layout AppID</code></td><td>E-posta gövdesi düzeninin uygulama kimliği</td><td>Guid</td></tr>
+<tr><td><code>Email Body Layout Caption</code></td><td>E-posta gövdesi düzeninin başlığı; FlowField, SQL&#x27;de yok, kaynağı Report Layout List</td><td>Text (250)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>Source No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>No. ile eşleşir; Source Type = 18 iken</td></tr>
 <tr><td><code>Source No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>No. ile eşleşir; Source Type = 23 iken</td></tr>
+<tr><td><code>Custom Report Layout Code</code></td><td><a href="Custom_Report_Layout.html"><code>Custom Report Layout</code></a></td><td>Code ile eşleşir; Code = Custom Report Layout Code</td></tr>
+<tr><td><code>Email Body Layout Code</code></td><td><a href="Custom_Report_Layout.html"><code>Custom Report Layout</code></a></td><td>Code ile eşleşir; Code = Email Body Layout Code; Report ID = Report ID</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/20-genel.md#custom-report-selection">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

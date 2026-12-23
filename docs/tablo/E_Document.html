@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>E-Document tablosu: E-belgeler: gönderilen ve alınan elektronik faturalar | Business Central</title>
-<meta name="description" content="Business Central E-Document tablosu: E-belgeler: gönderilen ve alınan elektronik faturalar. 42 alanın Türkçe açıklaması ve tipi: Entry No, Document Record ID, Bill-to/Pay-to No., Bill-to/Pay-to Name, Document No., Document Type.">
+<meta name="description" content="Business Central E-Document tablosu: E-belgeler: gönderilen ve alınan elektronik faturalar. 57 alanın Türkçe açıklaması ve tipi: Entry No, Document Record ID, Bill-to/Pay-to No., Bill-to/Pay-to Name, Document No., Document Type.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/E_Document.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -17,7 +17,7 @@
 <p>E-belgeler: gönderilen ve alınan elektronik faturalar. Business Central veritabanında, Elektronik Belge modülünde yer alır.</p>
 <p class="not">Tablo numarası 6121. SQL adı: <code>[ŞİRKET ADI$E-Document$e1d97edc-c239-46b4-8d84-6368bdf67c8b]</code> (E-Document Core uygulaması).</p>
 <p class="not">E-Document Core uygulamasının tablosudur. Türkiye&#x27;deki e-Fatura çözümleri çoğunlukla iş ortağı eklentisidir ve kendi tablolarını kullanır.</p>
-<p class="not">Tablodaki 45 alandan öne çıkan 42 alan listelenir.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: E-Document Connector - Avalara <code>$f35c56a6-7c5f-4dbe-89c4-fef5145d00f4</code>; E-Document Connector - Continia <code>$31ef535a-1182-4354-98e8-e0e66a587055</code>; E-Document Connector - Pagero <code>$d852a468-263e-49e5-bfda-f09e33342b89</code>; E-Document Connector - SignUp <code>$b56171bd-9a8e-47ad-a527-99f476d5af83</code>; E-Document Connector - Logiq <code>$f4a198ad-cd8c-44bb-aff1-814e0e28ab79</code>; E-Document Connector - B2Brouter <code>$b4305a63-f987-425b-8520-ca9ccf7b22b6</code>; E-Document Connector - FORNAV <code>$0addc017-80c4-40ad-bac6-5852f4fc4c55</code>; E-Document Connector - Microsoft 365 <code>$ec6b3b0e-f983-408b-8476-bafb4368ecbc</code>.</p>
 <p>Birincil anahtar: <code>Entry No</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -56,13 +56,28 @@
 <tr><td><code>Structured Data Entry No.</code></td><td>Yapısal verinin (XML) veri kaydı numarası</td><td>Integer</td></tr>
 <tr><td><code>Service</code></td><td>E-belge hizmeti kodu</td><td>Code (20)</td></tr>
 <tr><td><code>File Name</code></td><td>Dosya adı</td><td>Text (256)</td></tr>
-<tr><td><code>Service Integration</code></td><td>Hizmet bağlantısı</td><td>Enum</td></tr>
+<tr><td><code>Service Integration</code></td><td>Hizmet bağlantısı (0 Bağlantı yok, 6361 Pagero, 6370 Avalara, 6381 OneDrive, 6382 SharePoint, 6383 Outlook, 6390 Continia, 6410 ForNAV, 6432 Logiq, 6440 ExFlow E-Invoicing, 6490 B2Brouter)</td><td>Enum</td></tr>
 <tr><td><code>Source Details</code></td><td>Kaynak ayrıntısı</td><td>Text (2048)</td></tr>
 <tr><td><code>Additional Source Details</code></td><td>Ek kaynak ayrıntısı</td><td>Text (2048)</td></tr>
 <tr><td><code>Import Processing Status</code></td><td>İçe alma aşaması (0 İşlenmedi, 1 Okunabilir, 2 Taslağa hazır, 3 Taslak hazır, 4 İşlendi); FlowField, SQL&#x27;de yok, kaynağı E-Document Service Status</td><td>Enum</td></tr>
+<tr><td><code>Structure Data Impl.</code></td><td>Yapısal veriye dönüştürme yöntemi (0 Belirtilmedi, 1 Zaten yapısal, 2 Azure Document Intelligence, 3 Dil modeliyle okuma)</td><td>Enum</td></tr>
+<tr><td><code>Read into Draft Impl.</code></td><td>Taslağa okuma yöntemi (0 Belirtilmedi, 1 Boş taslak, 2 Azure Document Intelligence, 3 PEPPOL, 4 Dil modeli, 5 Veri değişimi (alış))</td><td>Enum</td></tr>
+<tr><td><code>Process Draft Impl.</code></td><td>Taslağı işleme yöntemi (0 Satınalma belgesi, 1 Satınalma faturası, 2 Satınalma alacak dekontu, 3 Satış siparişi)</td><td>Enum</td></tr>
 <tr><td><code>Receiving Company Reg. No.</code></td><td>Alıcı şirketin sicil numarası</td><td>Text (20)</td></tr>
 <tr><td><code>Clearance Date</code></td><td>Vergi idaresi onay zamanı</td><td>DateTime</td></tr>
 <tr><td><code>Last Clearance Request Time</code></td><td>Son onay isteği zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Avalara Document Id</code></td><td>Avalara belge kimliği; E-Document Connector - Avalara eklentisi</td><td>Text (50)</td></tr>
+<tr><td><code>Avalara Response Value</code></td><td>Avalara yanıt değeri; E-Document Connector - Avalara eklentisi</td><td>Text (100)</td></tr>
+<tr><td><code>Continia Document Id</code></td><td>Continia belge kimliği; E-Document Connector - Continia eklentisi</td><td>Guid</td></tr>
+<tr><td><code>File Id</code></td><td>Dosya kimliği; E-Document Connector - Pagero eklentisi</td><td>Text (50)</td></tr>
+<tr><td><code>Document Id</code></td><td>Belge kimliği; E-Document Connector - Pagero eklentisi</td><td>Text (50)</td></tr>
+<tr><td><code>SignUp Document Id</code></td><td>SignUp belge kimliği; E-Document Connector - SignUp eklentisi</td><td>Text (50)</td></tr>
+<tr><td><code>Logiq External Document Id</code></td><td>Logiq belge kimliği; E-Document Connector - Logiq eklentisi</td><td>Text (50)</td></tr>
+<tr><td><code>B2Brouter File Id</code></td><td>B2Brouter dosya kimliği; E-Document Connector - B2Brouter eklentisi</td><td>Integer</td></tr>
+<tr><td><code>ForNAV Edoc. ID</code></td><td>ForNAV e-belge kimliği; E-Document Connector - FORNAV eklentisi</td><td>Text (80)</td></tr>
+<tr><td><code>Outlook Mail Message Id</code></td><td>Outlook ileti kimliği; E-Document Connector - Microsoft 365 eklentisi</td><td>Text (2048)</td></tr>
+<tr><td><code>Outlook Message Attachment Id</code></td><td>Outlook ek kimliği; E-Document Connector - Microsoft 365 eklentisi</td><td>Text (2048)</td></tr>
+<tr><td><code>Drive Item Id</code></td><td>OneDrive/SharePoint dosya kimliği; E-Document Connector - Microsoft 365 eklentisi</td><td>Text (2048)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -76,7 +91,7 @@
 <tr><td><code>Service</code></td><td><a href="E_Document_Service.html"><code>E-Document Service</code></a></td><td>Code ile eşleşir</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="Document_Attachment.html"><code>Document Attachment</code></a>, <a href="E_Document_Service_Status.html"><code>E-Document Service Status</code></a>, <a href="E_Document_Log.html"><code>E-Document Log</code></a>, <a href="E_Document_Integration_Log.html"><code>E-Document Integration Log</code></a></p>
+<p><a href="Sales_Header.html"><code>Sales Header</code></a>, <a href="Document_Attachment.html"><code>Document Attachment</code></a>, <a href="E_Document_Service_Status.html"><code>E-Document Service Status</code></a>, <a href="E_Document_Log.html"><code>E-Document Log</code></a>, <a href="E_Document_Integration_Log.html"><code>E-Document Integration Log</code></a>, <a href="E_Doc_Mapping_Log.html"><code>E-Doc. Mapping Log</code></a>, <a href="E_Document_Purchase_Header.html"><code>E-Document Purchase Header</code></a>, <a href="E_Document_Purchase_Line.html"><code>E-Document Purchase Line</code></a>, <a href="E_Document_Header_Mapping.html"><code>E-Document Header Mapping</code></a>, <a href="E_Document_Line_Mapping.html"><code>E-Document Line Mapping</code></a>, <a href="E_Document_Line_Field.html"><code>E-Document Line - Field</code></a>, <a href="E_Doc_Imported_Line.html"><code>E-Doc. Imported Line</code></a>, <a href="E_Doc_Order_Match.html"><code>E-Doc. Order Match</code></a>, <a href="E_Document_Sales_Header.html"><code>E-Document Sales Header</code></a>, <a href="E_Document_Sales_Line.html"><code>E-Document Sales Line</code></a>, <a href="E_Document_Message.html"><code>E-Document Message</code></a>, <a href="E_Doc_External_Reference.html"><code>E-Doc. External Reference</code></a>, <a href="E_Doc_Payment_Occurrence.html"><code>E-Doc. Payment Occurrence</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/22-e-belge.md#e-document">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>

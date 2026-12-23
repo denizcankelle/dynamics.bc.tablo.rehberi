@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VAT Rate Change Setup tablosu: KDV oranı değişikliği aracının ayarları (tek satır) | Business Central</title>
+<meta name="description" content="Business Central VAT Rate Change Setup tablosu: KDV oranı değişikliği aracının ayarları (tek satır). 34 alanın Türkçe açıklaması ve tipi: Primary Key, Update Gen. Prod. Post. Groups, Update G/L Accounts, Update Items, Update Item Templates, Update Item Charges.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/VAT_Rate_Change_Setup.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "VAT Rate Change Setup", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/VAT_Rate_Change_Setup.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m16">KDV ve Vergi</a></nav>
+<h1><code>VAT Rate Change Setup</code> tablosu</h1>
+<p>KDV oranı değişikliği aracının ayarları (tek satır). Business Central veritabanında, KDV ve Vergi modülünde yer alır.</p>
+<p class="not">Tablo numarası 550. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$VAT Rate Change Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$VAT Rate Change Setup]</code>.</p>
+<p>Birincil anahtar: <code>Primary Key</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Primary Key</code></td><td>Birincil anahtar (tabloda tek satır vardır, değeri boştur)</td><td>Code (10)</td></tr>
+<tr><td><code>Update Gen. Prod. Post. Groups</code></td><td>Genel ürün gruplarını güncelle (0 KDV ürün muhasebe grubu, 1 boş, 2 boş, 3 Hayır)</td><td>Option</td></tr>
+<tr><td><code>Update G/L Accounts</code></td><td>Ana hesapları güncelle (0 KDV ürün muhasebe grubu, 1 Genel ürün muhasebe grubu, 2 İkisi, 3 Hayır)</td><td>Option</td></tr>
+<tr><td><code>Update Items</code></td><td>Stok kartlarını güncelle (0 KDV ürün muhasebe grubu, 1 Genel ürün muhasebe grubu, 2 İkisi, 3 Hayır)</td><td>Option</td></tr>
+<tr><td><code>Update Item Templates</code></td><td>Stok şablonlarını güncelle (0 KDV ürün muhasebe grubu, 1 Genel ürün muhasebe grubu, 2 İkisi, 3 Hayır)</td><td>Option</td></tr>
+<tr><td><code>Update Item Charges</code></td><td>Ek maliyetleri güncelle (0 KDV ürün muhasebe grubu, 1 Genel ürün muhasebe grubu, 2 İkisi, 3 Hayır)</td><td>Option</td></tr>
+<tr><td><code>Update Resources</code></td><td>Kaynakları güncelle (0 KDV ürün muhasebe grubu, 1 Genel ürün muhasebe grubu, 2 İkisi, 3 Hayır)</td><td>Option</td></tr>
+<tr><td><code>Update Gen. Journal Lines</code></td><td>Genel günlük satırlarını güncelle (0 KDV ürün muhasebe grubu, 1 Genel ürün muhasebe grubu, 2 İkisi, 3 Hayır)</td><td>Option</td></tr>
+<tr><td><code>Update Gen. Journal Allocation</code></td><td>Günlük dağıtımlarını güncelle (0 KDV ürün muhasebe grubu, 1 Genel ürün muhasebe grubu, 2 İkisi, 3 Hayır)</td><td>Option</td></tr>
+<tr><td><code>Update Std. Gen. Jnl. Lines</code></td><td>Standart günlük satırlarını güncelle (0 KDV ürün muhasebe grubu, 1 Genel ürün muhasebe grubu, 2 İkisi, 3 Hayır)</td><td>Option</td></tr>
+<tr><td><code>Update Res. Journal Lines</code></td><td>Kaynak günlüğü satırlarını güncelle (0 boş, 1 Genel ürün muhasebe grubu, 2 boş, 3 Hayır)</td><td>Option</td></tr>
+<tr><td><code>Update Job Journal Lines</code></td><td>Proje günlüğü satırlarını güncelle (0 boş, 1 Genel ürün muhasebe grubu, 2 boş, 3 Hayır)</td><td>Option</td></tr>
+<tr><td><code>Update Requisition Lines</code></td><td>Talep satırlarını güncelle (0 boş, 1 Genel ürün muhasebe grubu, 2 boş, 3 Hayır)</td><td>Option</td></tr>
+<tr><td><code>Update Std. Item Jnl. Lines</code></td><td>Standart stok günlüğünü güncelle (0 boş, 1 Genel ürün muhasebe grubu, 2 boş, 3 Hayır)</td><td>Option</td></tr>
+<tr><td><code>Update Sales Documents</code></td><td>Satış belgelerini güncelle (0 KDV ürün muhasebe grubu, 1 Genel ürün muhasebe grubu, 2 İkisi, 3 Hayır)</td><td>Option</td></tr>
+<tr><td><code>Update Purchase Documents</code></td><td>Satınalma belgelerini güncelle (0 KDV ürün muhasebe grubu, 1 Genel ürün muhasebe grubu, 2 İkisi, 3 Hayır)</td><td>Option</td></tr>
+<tr><td><code>Update Reminders</code></td><td>İhtarları güncelle (0 KDV ürün muhasebe grubu, 1 boş, 2 boş, 3 Hayır)</td><td>Option</td></tr>
+<tr><td><code>Update Finance Charge Memos</code></td><td>Gecikme faizi belgelerini güncelle (0 KDV ürün muhasebe grubu, 1 boş, 2 boş, 3 Hayır)</td><td>Option</td></tr>
+<tr><td><code>VAT Rate Change Tool Completed</code></td><td>Oran değişikliği aracı tamamlandı</td><td>Boolean</td></tr>
+<tr><td><code>Ignore Status on Sales Docs.</code></td><td>Satış belgelerinde durumu yok say</td><td>Boolean</td></tr>
+<tr><td><code>Ignore Status on Purch. Docs.</code></td><td>Satınalma belgelerinde durumu yok say</td><td>Boolean</td></tr>
+<tr><td><code>Perform Conversion</code></td><td>Dönüştürmeyi gerçekten yap</td><td>Boolean</td></tr>
+<tr><td><code>Item Filter</code></td><td>Stok süzgeci</td><td>Text (250)</td></tr>
+<tr><td><code>Account Filter</code></td><td>Hesap süzgeci</td><td>Text (250)</td></tr>
+<tr><td><code>Resource Filter</code></td><td>Kaynak süzgeci</td><td>Text (250)</td></tr>
+<tr><td><code>Update Unit Price For G/L Acc.</code></td><td>Ana hesap satırlarında birim fiyatı güncelle</td><td>Boolean</td></tr>
+<tr><td><code>Upd. Unit Price For Item Chrg.</code></td><td>Ek maliyet satırlarında birim fiyatı güncelle</td><td>Boolean</td></tr>
+<tr><td><code>Upd. Unit Price For FA</code></td><td>Duran varlık satırlarında birim fiyatı güncelle</td><td>Boolean</td></tr>
+<tr><td><code>Update Production Orders</code></td><td>Üretim emirlerini güncelle (0 boş, 1 Genel ürün muhasebe grubu, 2 boş, 3 Hayır)</td><td>Option</td></tr>
+<tr><td><code>Update Work Centers</code></td><td>İş merkezlerini güncelle (0 boş, 1 Genel ürün muhasebe grubu, 2 boş, 3 Hayır)</td><td>Option</td></tr>
+<tr><td><code>Update Machine Centers</code></td><td>Makineleri güncelle (0 boş, 1 Genel ürün muhasebe grubu, 2 boş, 3 Hayır)</td><td>Option</td></tr>
+<tr><td><code>Update Service Docs.</code></td><td>Servis belgelerini güncelle (0 KDV ürün muhasebe grubu, 1 Genel ürün muhasebe grubu, 2 İkisi, 3 Hayır)</td><td>Option</td></tr>
+<tr><td><code>Update Serv. Price Adj. Detail</code></td><td>Servis fiyat düzeltmelerini güncelle (0 boş, 1 Genel ürün muhasebe grubu, 2 boş, 3 Hayır)</td><td>Option</td></tr>
+<tr><td><code>Ignore Status on Service Docs.</code></td><td>Servis belgelerinde durumu yok say</td><td>Boolean</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/17-kdv-vergi.md#vat-rate-change-setup">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

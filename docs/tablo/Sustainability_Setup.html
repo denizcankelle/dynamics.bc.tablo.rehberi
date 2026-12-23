@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sustainability Setup tablosu: Sürdürülebilirlik kurulumu (tek satır) | Business Central</title>
+<meta name="description" content="Business Central Sustainability Setup tablosu: Sürdürülebilirlik kurulumu (tek satır). 35 alanın Türkçe açıklaması ve tipi: Primary Key, Emission Unit of Measure Code, Emission Reporting UOM Code, Reporting UOM Factor, Emission Decimal Places, Emission Rounding Precision.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Sustainability_Setup.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Sustainability Setup", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Sustainability_Setup.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m26">Sürdürülebilirlik</a></nav>
+<h1><code>Sustainability Setup</code> tablosu</h1>
+<p>Sürdürülebilirlik kurulumu (tek satır). Business Central veritabanında, Sürdürülebilirlik modülünde yer alır.</p>
+<p class="not">Tablo numarası 6217. SQL adı: <code>[ŞİRKET ADI$Sustainability Setup$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af]</code> (Sustainability uygulaması).</p>
+<p>Birincil anahtar: <code>Primary Key</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Primary Key</code></td><td>Birincil anahtar (tabloda tek satır vardır, değeri boştur)</td><td>Code (10)</td></tr>
+<tr><td><code>Emission Unit of Measure Code</code></td><td>Emisyon ölçü birimi</td><td>Code (10)</td></tr>
+<tr><td><code>Emission Reporting UOM Code</code></td><td>Emisyon raporlama birimi</td><td>Code (10)</td></tr>
+<tr><td><code>Reporting UOM Factor</code></td><td>Raporlama birimi katsayısı</td><td>Decimal</td></tr>
+<tr><td><code>Emission Decimal Places</code></td><td>Emisyonun ondalık basamağı</td><td>Text (5)</td></tr>
+<tr><td><code>Emission Rounding Precision</code></td><td>Emisyon yuvarlama hassasiyeti</td><td>Decimal</td></tr>
+<tr><td><code>Emission Rounding Type</code></td><td>Emisyon yuvarlama türü (0 En yakın, 1 Yukarı, 2 Aşağı)</td><td>Enum</td></tr>
+<tr><td><code>Fuel/El. Decimal Places</code></td><td>Yakıt/elektrik ondalık basamağı</td><td>Text (5)</td></tr>
+<tr><td><code>Distance Decimal Places</code></td><td>Uzaklık ondalık basamağı</td><td>Text (5)</td></tr>
+<tr><td><code>Custom Amt. Decimal Places</code></td><td>Özel miktar ondalık basamağı</td><td>Text (5)</td></tr>
+<tr><td><code>CSRD Reporting Link</code></td><td>CSRD raporlama bağlantısı</td><td>Text (250)</td></tr>
+<tr><td><code>Country/Region Mandatory</code></td><td>Ülke/bölge zorunlu</td><td>Boolean</td></tr>
+<tr><td><code>Resp. Center Mandatory</code></td><td>Sorumluluk merkezi zorunlu</td><td>Boolean</td></tr>
+<tr><td><code>Block Change If Entry Exists</code></td><td>Hareketi olan hesabın değişmesini engelle</td><td>Boolean</td></tr>
+<tr><td><code>Enable Background Error Check</code></td><td>Arka planda hata denetimi</td><td>Boolean</td></tr>
+<tr><td><code>Use Emissions In Purch. Doc.</code></td><td>Satınalma belgelerinde emisyon kullan</td><td>Boolean</td></tr>
+<tr><td><code>Waste Unit of Measure Code</code></td><td>Atık ölçü birimi</td><td>Code (10)</td></tr>
+<tr><td><code>Water Unit of Measure Code</code></td><td>Su ölçü birimi</td><td>Code (10)</td></tr>
+<tr><td><code>Disch. Into Water Unit of Meas</code></td><td>Suya deşarj ölçü birimi</td><td>Code (10)</td></tr>
+<tr><td><code>G/L Account Emissions</code></td><td>Ana hesaplarda emisyon kullan</td><td>Boolean</td></tr>
+<tr><td><code>Item Emissions</code></td><td>Stoklarda emisyon kullan</td><td>Boolean</td></tr>
+<tr><td><code>Item Charge Emissions</code></td><td>Ek maliyetlerde emisyon kullan</td><td>Boolean</td></tr>
+<tr><td><code>Resource Emissions</code></td><td>Kaynaklarda emisyon kullan</td><td>Boolean</td></tr>
+<tr><td><code>Work/Machine Center Emissions</code></td><td>İş merkezi ve makinelerde emisyon kullan</td><td>Boolean</td></tr>
+<tr><td><code>Enable Value Chain Tracking</code></td><td>Değer zinciri izlemesi açık</td><td>Boolean</td></tr>
+<tr><td><code>Energy Unit of Measure Code</code></td><td>Enerji ölçü birimi</td><td>Code (10)</td></tr>
+<tr><td><code>Energy Reporting UOM Code</code></td><td>Enerji raporlama birimi</td><td>Code (10)</td></tr>
+<tr><td><code>Energy Reporting UOM Factor</code></td><td>Enerji raporlama birimi katsayısı</td><td>Decimal</td></tr>
+<tr><td><code>Use All Gases As CO2e</code></td><td>Bütün gazları CO2 eşdeğeri say</td><td>Boolean</td></tr>
+<tr><td><code>Posted ESG Reporting Nos.</code></td><td>Kaydedilmiş ESG raporu numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Item Material Composition Nos.</code></td><td>Malzeme bileşimi numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>ESG Standard Reporting Nos.</code></td><td>ESG standart raporu numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Is Dataverse Int. Enabled</code></td><td>Dataverse bütünleşmesi açık</td><td>Boolean</td></tr>
+<tr><td><code>Use Formulas In Purch. Docs</code></td><td>Satınalma belgelerinde formül kullan</td><td>Boolean</td></tr>
+<tr><td><code>Fixed Asset Emissions</code></td><td>Duran varlıklarda emisyon kullan</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Emission Unit of Measure Code</code></td><td><a href="Unit_of_Measure.html"><code>Unit of Measure</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Emission Reporting UOM Code</code></td><td><a href="Unit_of_Measure.html"><code>Unit of Measure</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Waste Unit of Measure Code</code></td><td><a href="Unit_of_Measure.html"><code>Unit of Measure</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Water Unit of Measure Code</code></td><td><a href="Unit_of_Measure.html"><code>Unit of Measure</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Disch. Into Water Unit of Meas</code></td><td><a href="Unit_of_Measure.html"><code>Unit of Measure</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Energy Unit of Measure Code</code></td><td><a href="Unit_of_Measure.html"><code>Unit of Measure</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Energy Reporting UOM Code</code></td><td><a href="Unit_of_Measure.html"><code>Unit of Measure</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Posted ESG Reporting Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Item Material Composition Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>ESG Standard Reporting Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/27-surdurulebilirlik.md#sustainability-setup">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

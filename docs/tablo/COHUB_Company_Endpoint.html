@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>COHUB Company Endpoint tablosu: Company Hub&#x27;daki şirketler | Business Central</title>
+<meta name="description" content="Business Central COHUB Company Endpoint tablosu: Company Hub&#x27;daki şirketler. 6 alanın Türkçe açıklaması ve tipi: Enviroment No., Company Name, ODATA Company URL, Company Display Name, Assigned To, Evaulation Company.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/COHUB_Company_Endpoint.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "COHUB Company Endpoint", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/COHUB_Company_Endpoint.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m28">Diğer Resmî Eklentiler</a></nav>
+<h1><code>COHUB Company Endpoint</code> tablosu</h1>
+<p>Company Hub&#x27;daki şirketler. Business Central veritabanında, Diğer Resmî Eklentiler modülünde yer alır.</p>
+<p class="not">Tablo numarası 1153. SQL adı: <code>[COHUB Company Endpoint$c512d720-63b9-4b26-b062-a0c09b4ed322]</code> (Company Hub uygulaması).</p>
+<p class="not">Şirketten bağımsızdır, bütün şirketler aynı tabloyu kullanır; SQL adında şirket adı yoktur.</p>
+<p>Birincil anahtar: <code>Enviroment No., Company Name, Assigned To</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Enviroment No.</code></td><td>Ortam numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Company Name</code></td><td>Şirket adı</td><td>Text (50)</td></tr>
+<tr><td><code>ODATA Company URL</code></td><td>Şirketin OData adresi</td><td>Text (250)</td></tr>
+<tr><td><code>Company Display Name</code></td><td>Şirketin görünen adı</td><td>Text (50)</td></tr>
+<tr><td><code>Assigned To</code></td><td>Atanan kullanıcı</td><td>Guid</td></tr>
+<tr><td><code>Evaulation Company</code></td><td>Tanıtım (deneme) şirketi</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Enviroment No.</code></td><td><a href="COHUB_Enviroment.html"><code>COHUB Enviroment</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Assigned To</code></td><td><a href="User.html"><code>User</code></a></td><td>User Security ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/29-diger-eklentiler.md#cohub-company-endpoint">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

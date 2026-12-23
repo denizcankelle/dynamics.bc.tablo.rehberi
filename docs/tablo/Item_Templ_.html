@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Item Templ. tablosu: Yeni stok açarken kullanılan şablonlar | Business Central</title>
-<meta name="description" content="Business Central Item Templ. tablosu: Yeni stok açarken kullanılan şablonlar. 107 alanın Türkçe açıklaması ve tipi: Code, Description, Base Unit of Measure, Price Unit Conversion, Type, Inventory Posting Group.">
+<meta name="description" content="Business Central Item Templ. tablosu: Yeni stok açarken kullanılan şablonlar. 109 alanın Türkçe açıklaması ve tipi: Code, Description, Base Unit of Measure, Price Unit Conversion, Type, Inventory Posting Group.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Item_Templ_.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,6 +16,7 @@
 <h1><code>Item Templ.</code> tablosu</h1>
 <p>Yeni stok açarken kullanılan şablonlar. Business Central veritabanında, Stok modülünde yer alır.</p>
 <p class="not">Tablo numarası 1382. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Item Templ_$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Item Templ_]</code>.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Subscription Billing <code>$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c</code>; Intrastat Core <code>$70912191-3c4c-49fc-a1de-bc6ea1ac9da6</code>.</p>
 <p>Birincil anahtar: <code>Code</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -126,6 +127,8 @@
 <tr><td><code>Single-Lvl Mat. Non-Invt. Cost</code></td><td>Tek düzey stok dışı malzeme maliyeti</td><td>Decimal</td></tr>
 <tr><td><code>Allow Whse. Overpick</code></td><td>Depoda fazla toplamaya izin ver</td><td>Boolean</td></tr>
 <tr><td><code>Service Item Group</code></td><td>Servis ürünü grubu</td><td>Code (10)</td></tr>
+<tr><td><code>Subscription Option</code></td><td>Stokun abonelikte kullanımı; Subscription Billing eklentisi</td><td>Enum</td></tr>
+<tr><td><code>Exclude from Intrastat Report</code></td><td>Intrastat bildirimi dışında tut; Intrastat Core eklentisi</td><td>Boolean</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -161,7 +164,7 @@
 <tr><td><code>Service Item Group</code></td><td><a href="Service_Item_Group.html"><code>Service Item Group</code></a></td><td>Code ile eşleşir</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="Nonstock_Item.html"><code>Nonstock Item</code></a></p>
+<p><a href="Nonstock_Item.html"><code>Nonstock Item</code></a>, <a href="Shpfy_Shop.html"><code>Shpfy Shop</code></a>, <a href="Shpfy_Shop_Collection_Map.html"><code>Shpfy Shop Collection Map</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/08-stok.md#item-templ">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>

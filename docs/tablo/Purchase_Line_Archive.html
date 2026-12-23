@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Purchase Line Archive tablosu: Arşivlenen satınalma belgesi sürümlerinin satırları | Business Central</title>
-<meta name="description" content="Business Central Purchase Line Archive tablosu: Arşivlenen satınalma belgesi sürümlerinin satırları. 189 alanın Türkçe açıklaması ve tipi: Document Type, Buy-from Vendor No., Document No., Line No., Type, No..">
+<meta name="description" content="Business Central Purchase Line Archive tablosu: Arşivlenen satınalma belgesi sürümlerinin satırları. 195 alanın Türkçe açıklaması ve tipi: Document Type, Buy-from Vendor No., Document No., Line No., Type, No..">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Purchase_Line_Archive.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,6 +16,7 @@
 <h1><code>Purchase Line Archive</code> tablosu</h1>
 <p>Arşivlenen satınalma belgesi sürümlerinin satırları. Business Central veritabanında, Satınalma modülünde yer alır.</p>
 <p class="not">Tablo numarası 5110. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Purchase Line Archive$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Purchase Line Archive]</code>.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Subcontracting <code>$1f32a50d-0057-4b95-b5df-cc04d7e89470</code>.</p>
 <p>Birincil anahtar: <code>Document Type, Document No., Doc. No. Occurrence, Version No., Line No.</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -208,6 +209,12 @@
 <tr><td><code>Finished</code></td><td>Bitti</td><td>Boolean</td></tr>
 <tr><td><code>Prod. Order Line No.</code></td><td>Üretim emri satır numarası</td><td>Integer</td></tr>
 <tr><td><code>Routing Reference No.</code></td><td>Rota referans numarası</td><td>Integer</td></tr>
+<tr><td><code>Subc. Prod. Order No.</code></td><td>Üretim emri numarası (fason); Subcontracting eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Subc. Prod. Order Line No.</code></td><td>Üretim emri satır numarası (fason); Subcontracting eklentisi</td><td>Integer</td></tr>
+<tr><td><code>Subc. Routing No.</code></td><td>Rota numarası (fason); Subcontracting eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Subc. Rtng Reference No.</code></td><td>Rota referans numarası (fason); Subcontracting eklentisi</td><td>Integer</td></tr>
+<tr><td><code>Subc. Operation No.</code></td><td>Fason operasyon numarası; Subcontracting eklentisi</td><td>Code (10)</td></tr>
+<tr><td><code>Subc. Work Center No.</code></td><td>Fason iş merkezi numarası; Subcontracting eklentisi</td><td>Code (20)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -264,11 +271,17 @@
 <tr><td><code>Special Order Sales Line No.</code></td><td><a href="Sales_Line.html"><code>Sales Line</code></a></td><td>Line No. ile eşleşir; Document No. = Special Order Sales No.; Special Order = true iken</td></tr>
 <tr><td><code>Item Reference Unit of Measure</code></td><td><a href="Item_Unit_of_Measure.html"><code>Item Unit of Measure</code></a></td><td>Code ile eşleşir; Item No. = No.; Type = Item iken</td></tr>
 <tr><td><code>Return Reason Code</code></td><td><a href="Return_Reason.html"><code>Return Reason</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Spend Request No.</code></td><td><a href="Spend_Request.html"><code>Spend Request</code></a></td><td>No. ile eşleşir</td></tr>
 <tr><td><code>Prod. Order No.</code></td><td><a href="Production_Order.html"><code>Production Order</code></a></td><td>No. ile eşleşir</td></tr>
 <tr><td><code>Routing No.</code></td><td><a href="Routing_Header.html"><code>Routing Header</code></a></td><td>No. ile eşleşir</td></tr>
 <tr><td><code>Operation No.</code></td><td><a href="Prod_Order_Routing_Line.html"><code>Prod. Order Routing Line</code></a></td><td>Operation No. ile eşleşir; Prod. Order No. = Prod. Order No.; Routing No. = Routing No.</td></tr>
 <tr><td><code>Work Center No.</code></td><td><a href="Work_Center.html"><code>Work Center</code></a></td><td>No. ile eşleşir</td></tr>
 <tr><td><code>Prod. Order Line No.</code></td><td><a href="Prod_Order_Line.html"><code>Prod. Order Line</code></a></td><td>Line No. ile eşleşir; Prod. Order No. = Prod. Order No.</td></tr>
+<tr><td><code>Subc. Prod. Order No.</code></td><td><a href="Production_Order.html"><code>Production Order</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Subc. Prod. Order Line No.</code></td><td><a href="Prod_Order_Line.html"><code>Prod. Order Line</code></a></td><td>Line No. ile eşleşir; Prod. Order No. = Subc. Prod. Order No.</td></tr>
+<tr><td><code>Subc. Routing No.</code></td><td><a href="Routing_Header.html"><code>Routing Header</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Subc. Operation No.</code></td><td><a href="Prod_Order_Routing_Line.html"><code>Prod. Order Routing Line</code></a></td><td>Operation No. ile eşleşir; Prod. Order No. = Prod. Order No.; Routing No. = Subc. Routing No.; Routing Reference No. = Subc. Rtng Reference No.</td></tr>
+<tr><td><code>Subc. Work Center No.</code></td><td><a href="Work_Center.html"><code>Work Center</code></a></td><td>No. ile eşleşir</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/06-satinalma.md#purchase-line-archive">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

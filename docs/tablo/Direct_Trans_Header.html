@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Direct Trans. Header tablosu: Kaydedilmiş doğrudan transfer başlıkları | Business Central</title>
-<meta name="description" content="Business Central Direct Trans. Header tablosu: Kaydedilmiş doğrudan transfer başlıkları. 30 alanın Türkçe açıklaması ve tipi: No., Transfer-from Code, Transfer-from Name, Transfer-from Name 2, Transfer-from Address, Transfer-from Address 2.">
+<meta name="description" content="Business Central Direct Trans. Header tablosu: Kaydedilmiş doğrudan transfer başlıkları. 38 alanın Türkçe açıklaması ve tipi: No., Transfer-from Code, Transfer-from Name, Transfer-from Name 2, Transfer-from Address, Transfer-from Address 2.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Direct_Trans_Header.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,6 +16,7 @@
 <h1><code>Direct Trans. Header</code> tablosu</h1>
 <p>Kaydedilmiş doğrudan transfer başlıkları. Business Central veritabanında, Stok modülünde yer alır.</p>
 <p class="not">Tablo numarası 5856. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Direct Trans_ Header$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Direct Trans_ Header]</code>.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Quality Management <code>$bc7b3891-f61b-4883-bbb3-384cdef88bec</code>; Subcontracting <code>$1f32a50d-0057-4b95-b5df-cc04d7e89470</code>.</p>
 <p>Birincil anahtar: <code>No.</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -49,6 +50,14 @@
 <tr><td><code>Transfer-to Contact</code></td><td>Varış lokasyonu: ilgili kişi</td><td>Text (100)</td></tr>
 <tr><td><code>External Document No.</code></td><td>Dış belge numarası</td><td>Code (35)</td></tr>
 <tr><td><code>Dimension Set ID</code></td><td>Boyut kümesi numarası</td><td>Integer</td></tr>
+<tr><td><code>Qlty. Inspection No.</code></td><td>Kalite muayenesi numarası; Quality Management eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Qlty. Re-inspection No.</code></td><td>Yeniden muayene numarası; Quality Management eklentisi</td><td>Integer</td></tr>
+<tr><td><code>Subcontr. Purch. Order No.</code></td><td>Fason satınalma siparişi numarası; Subcontracting eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Subcontr. PO Line No.</code></td><td>Fason satınalma siparişi satır numarası; Subcontracting eklentisi</td><td>Integer</td></tr>
+<tr><td><code>Source ID</code></td><td>Kaynak belge numarası; Subcontracting eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Source Ref. No.</code></td><td>Kaynak satır numarası; Subcontracting eklentisi</td><td>Integer</td></tr>
+<tr><td><code>Source Type</code></td><td>Kaynak türü; Subcontracting eklentisi</td><td>Enum</td></tr>
+<tr><td><code>Return Order</code></td><td>İade siparişi mi; Subcontracting eklentisi</td><td>Boolean</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -63,6 +72,8 @@
 <tr><td><code>Transfer Order No.</code></td><td><a href="Transfer_Header.html"><code>Transfer Header</code></a></td><td>No. ile eşleşir</td></tr>
 <tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Dimension Set ID ile eşleşir</td></tr>
+<tr><td><code>Qlty. Inspection No.</code></td><td><a href="Qlty_Inspection_Header.html"><code>Qlty. Inspection Header</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Qlty. Re-inspection No.</code></td><td><a href="Qlty_Inspection_Header.html"><code>Qlty. Inspection Header</code></a></td><td>Re-inspection No. ile eşleşir; No. = Qlty. Inspection No.</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/08-stok.md#direct-trans-header">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

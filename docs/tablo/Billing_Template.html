@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Billing Template tablosu: Faturalama önerisi şablonları | Business Central</title>
+<meta name="description" content="Business Central Billing Template tablosu: Faturalama önerisi şablonları. 15 alanın Türkçe açıklaması ve tipi: Code, Description, Partner, Billing Date Formula, Billing to Date Formula, My Suggestions Only.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Billing_Template.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Billing Template", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Billing_Template.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m24">Abonelik ve Sözleşme Faturalama</a></nav>
+<h1><code>Billing Template</code> tablosu</h1>
+<p>Faturalama önerisi şablonları. Business Central veritabanında, Abonelik ve Sözleşme Faturalama modülünde yer alır.</p>
+<p class="not">Tablo numarası 8060. SQL adı: <code>[ŞİRKET ADI$Billing Template$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c]</code> (Subscription Billing uygulaması).</p>
+<p>Birincil anahtar: <code>Code</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Code</code></td><td>Kod</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (80)</td></tr>
+<tr><td><code>Partner</code></td><td>Taraf (0 Müşteri, 1 Satıcı)</td><td>Enum</td></tr>
+<tr><td><code>Billing Date Formula</code></td><td>Faturalama tarihi formülü</td><td>DateFormula</td></tr>
+<tr><td><code>Billing to Date Formula</code></td><td>Faturalama sonu formülü</td><td>DateFormula</td></tr>
+<tr><td><code>My Suggestions Only</code></td><td>Yalnızca benim önerilerim</td><td>Boolean</td></tr>
+<tr><td><code>Group by</code></td><td>Gruplama (0 Yok, 1 Sözleşme, 2 Sözleşme tarafı)</td><td>Enum</td></tr>
+<tr><td><code>Filter</code></td><td>Süzgeç</td><td>Blob</td></tr>
+<tr><td><code>Posting Date Formula</code></td><td>Kayıt tarihi formülü</td><td>DateFormula</td></tr>
+<tr><td><code>Document Date Formula</code></td><td>Belge tarihi formülü</td><td>DateFormula</td></tr>
+<tr><td><code>Customer Document per</code></td><td>Müşteri belgesinin birleştirilme ölçütü (0 Sözleşme, 1 Sözleşme tarafı (sipariş müşterisi), 2 Fatura müşterisi)</td><td>Enum</td></tr>
+<tr><td><code>Automation</code></td><td>Otomatik faturalama (0 Yok, 1 Faturalama önerisi ve belge oluştur)</td><td>Enum</td></tr>
+<tr><td><code>Minutes between runs</code></td><td>Çalışmalar arası dakika</td><td>Integer</td></tr>
+<tr><td><code>Batch Recurrent Job Id</code></td><td>Toplu gönderim işinin kimliği</td><td>Guid</td></tr>
+<tr><td><code>Batch Rec. Job Description</code></td><td>Yinelenen işin açıklaması; FlowField, SQL&#x27;de yok, kaynağı Job Queue Entry</td><td>Text (250)</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Billing_Line.html"><code>Billing Line</code></a>, <a href="Billing_Line_Archive.html"><code>Billing Line Archive</code></a>, <a href="Contract_Billing_Err_Log.html"><code>Contract Billing Err. Log</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/25-abonelik.md#billing-template">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

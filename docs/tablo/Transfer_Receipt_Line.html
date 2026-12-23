@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Transfer Receipt Line tablosu: Kaydedilmiş transfer girişi satırları | Business Central</title>
-<meta name="description" content="Business Central Transfer Receipt Line tablosu: Kaydedilmiş transfer girişi satırları. 31 alanın Türkçe açıklaması ve tipi: Document No., Line No., Item No., Quantity, Unit of Measure, Description.">
+<meta name="description" content="Business Central Transfer Receipt Line tablosu: Kaydedilmiş transfer girişi satırları. 42 alanın Türkçe açıklaması ve tipi: Document No., Line No., Item No., Quantity, Unit of Measure, Description.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Transfer_Receipt_Line.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,6 +16,7 @@
 <h1><code>Transfer Receipt Line</code> tablosu</h1>
 <p>Kaydedilmiş transfer girişi satırları. Business Central veritabanında, Stok modülünde yer alır.</p>
 <p class="not">Tablo numarası 5747. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Transfer Receipt Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Transfer Receipt Line]</code>.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Subcontracting <code>$1f32a50d-0057-4b95-b5df-cc04d7e89470</code>.</p>
 <p>Birincil anahtar: <code>Document No., Line No.</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -50,6 +51,17 @@
 <tr><td><code>Dimension Set ID</code></td><td>Boyut kümesi numarası</td><td>Integer</td></tr>
 <tr><td><code>Item Category Code</code></td><td>Stok kategorisi kodu</td><td>Code (20)</td></tr>
 <tr><td><code>Transfer-To Bin Code</code></td><td>Varış rafı (bin) kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Subc. Purch. Order No.</code></td><td>Fason satınalma siparişi numarası; Subcontracting eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Subc. Purch. Order Line No.</code></td><td>Fason satınalma siparişi satır numarası; Subcontracting eklentisi</td><td>Integer</td></tr>
+<tr><td><code>Subc. Prod. Order No.</code></td><td>Üretim emri numarası (fason); Subcontracting eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Subc. Prod. Order Line No.</code></td><td>Üretim emri satır numarası (fason); Subcontracting eklentisi</td><td>Integer</td></tr>
+<tr><td><code>Subc. Prod. Ord. Comp Line No.</code></td><td>Üretim emri bileşen satır numarası (fason); Subcontracting eklentisi</td><td>Integer</td></tr>
+<tr><td><code>Subc. Routing No.</code></td><td>Rota numarası (fason); Subcontracting eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Subc. Routing Reference No.</code></td><td>Rota referans numarası (fason); Subcontracting eklentisi</td><td>Integer</td></tr>
+<tr><td><code>Subc. Work Center No.</code></td><td>Fason iş merkezi numarası; Subcontracting eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Subc. Operation No.</code></td><td>Fason operasyon numarası; Subcontracting eklentisi</td><td>Code (10)</td></tr>
+<tr><td><code>Subc. Return Order</code></td><td>Fason iade siparişi mi; Subcontracting eklentisi</td><td>Boolean</td></tr>
+<tr><td><code>Transfer WIP Item</code></td><td>Yarı mamul transferi; Subcontracting eklentisi</td><td>Boolean</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -69,6 +81,12 @@
 <tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Dimension Set ID ile eşleşir</td></tr>
 <tr><td><code>Item Category Code</code></td><td><a href="Item_Category.html"><code>Item Category</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Transfer-To Bin Code</code></td><td><a href="Bin.html"><code>Bin</code></a></td><td>Code ile eşleşir; Location Code = Transfer-to Code; Item Filter = Item No.; Variant Filter = Variant Code</td></tr>
+<tr><td><code>Subc. Prod. Order No.</code></td><td><a href="Production_Order.html"><code>Production Order</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Subc. Prod. Order Line No.</code></td><td><a href="Prod_Order_Line.html"><code>Prod. Order Line</code></a></td><td>Line No. ile eşleşir; Prod. Order No. = Subc. Prod. Order No.</td></tr>
+<tr><td><code>Subc. Prod. Ord. Comp Line No.</code></td><td><a href="Prod_Order_Component.html"><code>Prod. Order Component</code></a></td><td>Line No. ile eşleşir; Prod. Order No. = Subc. Prod. Order No.; Prod. Order Line No. = Subc. Prod. Order Line No.</td></tr>
+<tr><td><code>Subc. Routing No.</code></td><td><a href="Routing_Header.html"><code>Routing Header</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Subc. Work Center No.</code></td><td><a href="Work_Center.html"><code>Work Center</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Subc. Operation No.</code></td><td><a href="Prod_Order_Routing_Line.html"><code>Prod. Order Routing Line</code></a></td><td>Operation No. ile eşleşir; Prod. Order No. = Subc. Prod. Order No.; Routing No. = Subc. Routing No.</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/08-stok.md#transfer-receipt-line">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sales Shipment Line tablosu: Kaydedilmiş satış sevkiyatı (irsaliye) satırları | Business Central</title>
-<meta name="description" content="Business Central Sales Shipment Line tablosu: Kaydedilmiş satış sevkiyatı (irsaliye) satırları. 98 alanın Türkçe açıklaması ve tipi: Sell-to Customer No., Document No., Line No., Type, No., Location Code.">
+<meta name="description" content="Business Central Sales Shipment Line tablosu: Kaydedilmiş satış sevkiyatı (irsaliye) satırları. 111 alanın Türkçe açıklaması ve tipi: Sell-to Customer No., Document No., Line No., Type, No., Location Code.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Sales_Shipment_Line.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,13 +16,14 @@
 <h1><code>Sales Shipment Line</code> tablosu</h1>
 <p>Kaydedilmiş satış sevkiyatı (irsaliye) satırları. Business Central veritabanında, Satış modülünde yer alır.</p>
 <p class="not">Tablo numarası 111. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Sales Shipment Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Sales Shipment Line]</code>.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Shopify Connector <code>$ec255f57-31d0-4ca2-b751-f2fa7c745abb</code>; Sustainability <code>$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af</code>; Expense Agent <code>$66efe10c-8033-403b-a86d-77c0887178ba</code>; Automatic Account Codes <code>$639580c8-7356-11ed-a1eb-0242ac120002</code>.</p>
 <p>Birincil anahtar: <code>Document No., Line No.</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>Sell-to Customer No.</code></td><td>Siparişi veren müşteri numarası</td><td>Code (20)</td></tr>
 <tr><td><code>Document No.</code></td><td>Belge numarası</td><td>Code (20)</td></tr>
 <tr><td><code>Line No.</code></td><td>Satır numarası</td><td>Integer</td></tr>
-<tr><td><code>Type</code></td><td>Tür (0 boş, 1 Ana hesap, 2 Stok, 3 Kaynak, 4 Duran varlık, 5 Ek maliyet, 10 Dağıtım hesabı)</td><td>Enum</td></tr>
+<tr><td><code>Type</code></td><td>Tür (0 boş, 1 Ana hesap, 2 Stok, 3 Kaynak, 4 Duran varlık, 5 Ek maliyet, 10 Dağıtım hesabı, 8000 Abonelik)</td><td>Enum</td></tr>
 <tr><td><code>No.</code></td><td>Stok, hesap veya kaynak numarası (Type alanına göre)</td><td>Code (20)</td></tr>
 <tr><td><code>Location Code</code></td><td>Lokasyon (depo) kodu</td><td>Code (10)</td></tr>
 <tr><td><code>Posting Group</code></td><td>Muhasebe grubu</td><td>Code (20)</td></tr>
@@ -117,6 +118,19 @@
 <tr><td><code>Allow Line Disc.</code></td><td>Satır iskontosuna izin ver</td><td>Boolean</td></tr>
 <tr><td><code>Customer Disc. Group</code></td><td>Müşteri iskonto grubu</td><td>Code (20)</td></tr>
 <tr><td><code>Document Id</code></td><td>Belgenin SystemId değeri</td><td>Guid</td></tr>
+<tr><td><code>Shpfy Order Line Id</code></td><td>Shopify sipariş satırı kimliği; Shopify Connector eklentisi</td><td>BigInteger</td></tr>
+<tr><td><code>Shpfy Order No.</code></td><td>Shopify sipariş numarası; Shopify Connector eklentisi</td><td>Code (50)</td></tr>
+<tr><td><code>Sust. Account No.</code></td><td>Sürdürülebilirlik hesabı numarası; Sustainability eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Sust. Account Name</code></td><td>Sürdürülebilirlik hesabı adı; Sustainability eklentisi</td><td>Text (100)</td></tr>
+<tr><td><code>Sust. Account Category</code></td><td>Sürdürülebilirlik hesabı kategorisi; Sustainability eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Sust. Account Subcategory</code></td><td>Sürdürülebilirlik hesabı alt kategorisi; Sustainability eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>CO2e per Unit</code></td><td>Birim başına CO2 eşdeğeri; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Total CO2e</code></td><td>Toplam CO2 eşdeğeri; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>EPR Fee per Unit</code></td><td>Birim başına üretici sorumluluğu ücreti; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Total EPR Fee</code></td><td>Toplam üretici sorumluluğu ücreti; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Posted Exp. Report No.</code></td><td>Kaydedilmiş masraf raporu numarası; Expense Agent eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Posted Exp. Report Line No.</code></td><td>Kaydedilmiş masraf raporu satır numarası; Expense Agent eklentisi</td><td>Integer</td></tr>
+<tr><td><code>Automatic Account Group</code></td><td>Otomatik hesap dağıtımı grubu; Automatic Account Codes eklentisi</td><td>Code (10)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -164,9 +178,14 @@
 <tr><td><code>Item Reference Unit of Measure</code></td><td><a href="Item_Unit_of_Measure.html"><code>Item Unit of Measure</code></a></td><td>Code ile eşleşir; Item No. = No.; Type = Item iken</td></tr>
 <tr><td><code>Return Reason Code</code></td><td><a href="Return_Reason.html"><code>Return Reason</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Customer Disc. Group</code></td><td><a href="Customer_Discount_Group.html"><code>Customer Discount Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Sust. Account No.</code></td><td><a href="Sustainability_Account.html"><code>Sustainability Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Sust. Account Category</code></td><td><a href="Sustain_Account_Category.html"><code>Sustain. Account Category</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Sust. Account Subcategory</code></td><td><a href="Sustain_Account_Subcategory.html"><code>Sustain. Account Subcategory</code></a></td><td>Code ile eşleşir; Category Code = Sust. Account Category</td></tr>
+<tr><td><code>Posted Exp. Report No.</code></td><td><a href="Expense_Report_Header.html"><code>Expense Report Header</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Automatic Account Group</code></td><td><a href="Automatic_Account_Header.html"><code>Automatic Account Header</code></a></td><td>No. ile eşleşir</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="Item_Charge_Assignment_Sales_.html"><code>Item Charge Assignment (Sales)</code></a>, <a href="Service_Item.html"><code>Service Item</code></a></p>
+<p><a href="Item_Charge_Assignment_Sales_.html"><code>Item Charge Assignment (Sales)</code></a>, <a href="Posted_Assemble_to_Order_Link.html"><code>Posted Assemble-to-Order Link</code></a>, <a href="Service_Item.html"><code>Service Item</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/05-satis.md#sales-shipment-line">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>

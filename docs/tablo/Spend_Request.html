@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Spend Request tablosu: Harcama talepleri (kayıttan önce onaylanan harcamalar) | Business Central</title>
+<meta name="description" content="Business Central Spend Request tablosu: Harcama talepleri (kayıttan önce onaylanan harcamalar). 44 alanın Türkçe açıklaması ve tipi: No., Document Type, Requested By, Status, G/L Account No., Purpose.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Spend_Request.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Spend Request", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Spend_Request.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m0">Finans ve Genel Muhasebe</a></nav>
+<h1><code>Spend Request</code> tablosu</h1>
+<p>Harcama talepleri (kayıttan önce onaylanan harcamalar). Business Central veritabanında, Finans ve Genel Muhasebe modülünde yer alır.</p>
+<p class="not">Tablo numarası 6840. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Spend Request$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Spend Request]</code>.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Expense Agent <code>$66efe10c-8033-403b-a86d-77c0887178ba</code>.</p>
+<p>Birincil anahtar: <code>No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Numara</td><td>Code (20)</td></tr>
+<tr><td><code>Document Type</code></td><td>Belge türü (0 boş, 6900 Seyahat talebi)</td><td>Enum</td></tr>
+<tr><td><code>Requested By</code></td><td>Talep eden</td><td>Code (20)</td></tr>
+<tr><td><code>Status</code></td><td>Durum (0 Açık, 1 Gönderildi, 2 Onaylandı, 3 Reddedildi, 4 Kapandı)</td><td>Enum</td></tr>
+<tr><td><code>G/L Account No.</code></td><td>Ana hesap numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Purpose</code></td><td>Harcamanın amacı</td><td>Text (1000)</td></tr>
+<tr><td><code>Currency Code</code></td><td>Para birimi kodu (boş: yerel para birimi)</td><td>Code (10)</td></tr>
+<tr><td><code>Total Expected Amount</code></td><td>Beklenen toplam tutar</td><td>Decimal</td></tr>
+<tr><td><code>Currency Exchange Rate</code></td><td>Döviz kuru</td><td>Decimal</td></tr>
+<tr><td><code>Total Expected Amount (LCY)</code></td><td>Beklenen toplam tutar, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Expected Start Date</code></td><td>Beklenen başlangıç tarihi</td><td>Date</td></tr>
+<tr><td><code>Expected End Date</code></td><td>Beklenen bitiş tarihi</td><td>Date</td></tr>
+<tr><td><code>Approved/Rejected by User ID</code></td><td>Onaylayan veya reddeden kullanıcı</td><td>Guid</td></tr>
+<tr><td><code>Approved/Rejected by User Name</code></td><td>Onaylayan veya reddeden kullanıcının adı</td><td>Code (50)</td></tr>
+<tr><td><code>Approved/Rejected At</code></td><td>Onay veya ret zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Closed At</code></td><td>Kapanma zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Closed By Document No.</code></td><td>Kapatan belge numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Total Spent Amount (LCY)</code></td><td>Harcanan toplam tutar, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Spend Request To G/L Link</td><td>Decimal</td></tr>
+<tr><td><code>Total Line Amount (LCY)</code></td><td>Satırların toplam tutarı, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Spend Request Detail</td><td>Decimal</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td>1. kısayol boyutu değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td>2. kısayol boyutu değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td>Boyut kümesi numarası</td><td>Integer</td></tr>
+<tr><td><code>Requested For</code></td><td>Kimin için istendi; Expense Agent eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Business Justification</code></td><td>İş gerekçesi; Expense Agent eklentisi</td><td>Text (2048)</td></tr>
+<tr><td><code>Travel Policy Acknowledgment</code></td><td>Seyahat kuralları onayı; Expense Agent eklentisi</td><td>Boolean</td></tr>
+<tr><td><code>International Travel</code></td><td>Yurt dışı seyahat; Expense Agent eklentisi</td><td>Boolean</td></tr>
+<tr><td><code>Origin Country/Region Code</code></td><td>Menşe ülke/bölge kodu; Expense Agent eklentisi</td><td>Code (10)</td></tr>
+<tr><td><code>Dest. Country/Region Code</code></td><td>Varış ülkesi/bölgesi kodu; Expense Agent eklentisi</td><td>Code (10)</td></tr>
+<tr><td><code>Expense Location</code></td><td>Masraf yeri; Expense Agent eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Requested For Name</code></td><td>Kimin için istendiği (ad); FlowField, SQL&#x27;de yok, kaynağı Expense User; Expense Agent eklentisi</td><td>Text (100)</td></tr>
+<tr><td><code>Actual Start Date and Time</code></td><td>Gerçekleşen başlangıç tarihi ve saati; Expense Agent eklentisi</td><td>DateTime</td></tr>
+<tr><td><code>Actual End Date and Time</code></td><td>Gerçekleşen bitiş tarihi ve saati; Expense Agent eklentisi</td><td>DateTime</td></tr>
+<tr><td><code>Submitted By Expense User No.</code></td><td>Gönderen masraf kullanıcısının numarası; Expense Agent eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Submitted At</code></td><td>Gönderilme zamanı; Expense Agent eklentisi</td><td>DateTime</td></tr>
+<tr><td><code>Approval Expense User No.</code></td><td>Onaylayan masraf kullanıcısının numarası; Expense Agent eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Rejection Reason</code></td><td>Ret nedeni; Expense Agent eklentisi</td><td>Text (2048)</td></tr>
+<tr><td><code>Approval Expense User Name</code></td><td>Onaylayan masraf kullanıcısının adı; FlowField, SQL&#x27;de yok, kaynağı Expense User; Expense Agent eklentisi</td><td>Text (100)</td></tr>
+<tr><td><code>Submitter Comment</code></td><td>Gönderenin yorumu; Expense Agent eklentisi</td><td>Text (2048)</td></tr>
+<tr><td><code>Approver Expense User No.</code></td><td>Onaylayacak masraf kullanıcısı numarası; Expense Agent eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Alternate Approver No.</code></td><td>Yedek onaylayan numarası; Expense Agent eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Alternate Approver Name</code></td><td>Yedek onaylayanın adı; FlowField, SQL&#x27;de yok, kaynağı Expense User; Expense Agent eklentisi</td><td>Text (100)</td></tr>
+<tr><td><code>Primary Approver No.</code></td><td>Asıl onaylayanın numarası; Expense Agent eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Start Time Zone</code></td><td>Başlangıç saat dilimi; Expense Agent eklentisi</td><td>Text (180)</td></tr>
+<tr><td><code>End Time Zone</code></td><td>Bitiş saat dilimi; Expense Agent eklentisi</td><td>Text (180)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Requested By</code></td><td><a href="Employee.html"><code>Employee</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>G/L Account No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Approved/Rejected by User ID</code></td><td><a href="User.html"><code>User</code></a></td><td>User Security ID ile eşleşir</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 1</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 2</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Dimension Set ID ile eşleşir</td></tr>
+<tr><td><code>Requested For</code></td><td><a href="Expense_User.html"><code>Expense User</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Origin Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Dest. Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Expense Location</code></td><td><a href="Expense_Location.html"><code>Expense Location</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Submitted By Expense User No.</code></td><td><a href="Expense_User.html"><code>Expense User</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Approval Expense User No.</code></td><td><a href="Expense_User.html"><code>Expense User</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Approver Expense User No.</code></td><td><a href="Expense_User.html"><code>Expense User</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Alternate Approver No.</code></td><td><a href="Expense_User.html"><code>Expense User</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Primary Approver No.</code></td><td><a href="Expense_User.html"><code>Expense User</code></a></td><td>No. ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Gen_Journal_Line.html"><code>Gen. Journal Line</code></a>, <a href="Posted_Gen_Journal_Line.html"><code>Posted Gen. Journal Line</code></a>, <a href="Spend_Request_Detail.html"><code>Spend Request Detail</code></a>, <a href="Spend_Request_To_G_L_Link.html"><code>Spend Request To G/L Link</code></a>, <a href="Purchase_Header.html"><code>Purchase Header</code></a>, <a href="Purchase_Line.html"><code>Purchase Line</code></a>, <a href="Purch_Inv_Header.html"><code>Purch. Inv. Header</code></a>, <a href="Purch_Inv_Line.html"><code>Purch. Inv. Line</code></a>, <a href="Purch_Cr_Memo_Hdr_.html"><code>Purch. Cr. Memo Hdr.</code></a>, <a href="Purchase_Header_Archive.html"><code>Purchase Header Archive</code></a>, <a href="Purchase_Line_Archive.html"><code>Purchase Line Archive</code></a>, <a href="Expense_Report_Header.html"><code>Expense Report Header</code></a>, <a href="Expense_Report_Line.html"><code>Expense Report Line</code></a>, <a href="Posted_Expense_Report_Header.html"><code>Posted Expense Report Header</code></a>, <a href="Posted_Expense_Report_Line.html"><code>Posted Expense Report Line</code></a>, <a href="Traveler.html"><code>Traveler</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/01-finans.md#spend-request">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

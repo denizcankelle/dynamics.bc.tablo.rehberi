@@ -24,7 +24,7 @@
 <tr><td><code>Row No.</code></td><td>Satırın raporda görünen numarası</td><td>Code (10)</td></tr>
 <tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
 <tr><td><code>Totaling</code></td><td>Toplanacak hesap aralığı</td><td>Text (250)</td></tr>
-<tr><td><code>Totaling Type</code></td><td>Toplama türü (0 Kayıt hesapları, 1 Toplam hesapları, 2 Formül, 5 Yüzde matrahını belirle, 6 Maliyet türü, 7 Maliyet türü toplamı, 8 Nakit akışı kayıt hesapları, 9 Nakit akışı toplam hesapları, 10 Hesap kategorisi)</td><td>Enum</td></tr>
+<tr><td><code>Totaling Type</code></td><td>Toplama türü (0 Kayıt hesapları, 1 Toplam hesapları, 2 Formül, 5 Yüzde matrahını belirle, 6 Maliyet türü, 7 Maliyet türü toplamı, 8 Nakit akışı kayıt hesapları, 9 Nakit akışı toplam hesapları, 10 Hesap kategorisi, 2620 İstatistik hesabı, 6210 Sürdürülebilirlik hesapları)</td><td>Enum</td></tr>
 <tr><td><code>New Page</code></td><td>Raporda yeni sayfadan başla</td><td>Boolean</td></tr>
 <tr><td><code>Indentation</code></td><td>Girinti düzeyi</td><td>Integer</td></tr>
 <tr><td><code>Date Filter</code></td><td>Tarih süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Date</td></tr>
@@ -44,7 +44,7 @@
 <tr><td><code>Underline</code></td><td>Altı çizili</td><td>Boolean</td></tr>
 <tr><td><code>Show Opposite Sign</code></td><td>Ters işaretle göster</td><td>Boolean</td></tr>
 <tr><td><code>Row Type</code></td><td>Satır türü (0 Net değişim, 1 Tarih itibarıyla bakiye, 2 Açılış bakiyesi)</td><td>Option</td></tr>
-<tr><td><code>Amount Type</code></td><td>Tutar türü (0 Net tutar, 1 Borç tutarı, 2 Alacak tutarı)</td><td>Enum</td></tr>
+<tr><td><code>Amount Type</code></td><td>Tutar türü (0 Net tutar, 1 Borç tutarı, 2 Alacak tutarı, 6210 Karbon ücreti, 6211 CO2 eşdeğeri)</td><td>Enum</td></tr>
 <tr><td><code>Double Underline</code></td><td>Çift altı çizili</td><td>Boolean</td></tr>
 <tr><td><code>Hide Currency Symbol</code></td><td>Para birimi simgesini gizle</td><td>Boolean</td></tr>
 <tr><td><code>Dimension 5 Filter</code></td><td>5. boyut süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Text (250)</td></tr>
@@ -67,6 +67,8 @@
 <tr><td><code>Totaling</code></td><td><a href="Cash_Flow_Account.html"><code>Cash Flow Account</code></a></td><td>No. ile eşleşir; Totaling Type = Cash Flow Entry Accounts iken</td></tr>
 <tr><td><code>Totaling</code></td><td><a href="Cost_Type.html"><code>Cost Type</code></a></td><td>No. ile eşleşir; Totaling Type = Cost Type iken</td></tr>
 </tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Acc_Sched_Chart_Setup_Line.html"><code>Acc. Sched. Chart Setup Line</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/01-finans.md#acc-schedule-line">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>

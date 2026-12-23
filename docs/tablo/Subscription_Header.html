@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Subscription Header tablosu: Abonelikler (müşteriye verilen ürün veya hizmet) | Business Central</title>
+<meta name="description" content="Business Central Subscription Header tablosu: Abonelikler (müşteriye verilen ürün veya hizmet). 64 alanın Türkçe açıklaması ve tipi: End-User Customer No., No., Bill-to Customer No., Bill-to Name, Bill-to Name 2, Bill-to Address.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Subscription_Header.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Subscription Header", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Subscription_Header.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m24">Abonelik ve Sözleşme Faturalama</a></nav>
+<h1><code>Subscription Header</code> tablosu</h1>
+<p>Abonelikler (müşteriye verilen ürün veya hizmet). Business Central veritabanında, Abonelik ve Sözleşme Faturalama modülünde yer alır.</p>
+<p class="not">Tablo numarası 8057. SQL adı: <code>[ŞİRKET ADI$Subscription Header$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c]</code> (Subscription Billing uygulaması).</p>
+<p>Birincil anahtar: <code>No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>End-User Customer No.</code></td><td>Son kullanıcı müşteri numarası</td><td>Code (20)</td></tr>
+<tr><td><code>No.</code></td><td>Numara</td><td>Code (20)</td></tr>
+<tr><td><code>Bill-to Customer No.</code></td><td>Fatura kesilen müşteri numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Bill-to Name</code></td><td>Fatura müşterisi: ad</td><td>Text (100)</td></tr>
+<tr><td><code>Bill-to Name 2</code></td><td>Fatura müşterisi: adın devamı</td><td>Text (50)</td></tr>
+<tr><td><code>Bill-to Address</code></td><td>Fatura müşterisi: adres</td><td>Text (100)</td></tr>
+<tr><td><code>Bill-to Address 2</code></td><td>Fatura müşterisi: adresin devamı</td><td>Text (50)</td></tr>
+<tr><td><code>Bill-to City</code></td><td>Fatura müşterisi: il/ilçe</td><td>Text (30)</td></tr>
+<tr><td><code>Bill-to Contact</code></td><td>Fatura müşterisi: ilgili kişi</td><td>Text (100)</td></tr>
+<tr><td><code>Ship-to Code</code></td><td>Sevk adresi kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Ship-to Name</code></td><td>Sevk adresi: ad</td><td>Text (100)</td></tr>
+<tr><td><code>Ship-to Name 2</code></td><td>Sevk adresi: adın devamı</td><td>Text (50)</td></tr>
+<tr><td><code>Ship-to Address</code></td><td>Sevk adresi: adres</td><td>Text (100)</td></tr>
+<tr><td><code>Ship-to Address 2</code></td><td>Sevk adresi: adresin devamı</td><td>Text (50)</td></tr>
+<tr><td><code>Ship-to City</code></td><td>Sevk adresi: il/ilçe</td><td>Text (30)</td></tr>
+<tr><td><code>Ship-to Contact</code></td><td>Sevk adresi: ilgili kişi</td><td>Text (100)</td></tr>
+<tr><td><code>Item No.</code></td><td>Stok numarası; kaldırılacak</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Serial No.</code></td><td>Seri numarası</td><td>Code (50)</td></tr>
+<tr><td><code>Version</code></td><td>Ürün sürümü</td><td>Text (100)</td></tr>
+<tr><td><code>Key</code></td><td>Lisans veya ürün anahtarı</td><td>Text (100)</td></tr>
+<tr><td><code>Provision Start Date</code></td><td>Kullanımın başlangıç tarihi</td><td>Date</td></tr>
+<tr><td><code>Provision End Date</code></td><td>Kullanımın bitiş tarihi</td><td>Date</td></tr>
+<tr><td><code>Quantity</code></td><td>Miktar</td><td>Decimal</td></tr>
+<tr><td><code>Customer Price Group</code></td><td>Müşteri fiyat grubu</td><td>Code (10)</td></tr>
+<tr><td><code>Type</code></td><td>Tür (0 Stok, 1 Ana hesap)</td><td>Enum</td></tr>
+<tr><td><code>Source No.</code></td><td>Kaynak numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Created in Contract line</code></td><td>Sözleşme satırında oluşturuldu</td><td>Boolean</td></tr>
+<tr><td><code>End-User Customer Name</code></td><td>Son kullanıcı müşteri adı</td><td>Text (100)</td></tr>
+<tr><td><code>End-User Customer Name 2</code></td><td>Son kullanıcı müşteri adının devamı</td><td>Text (50)</td></tr>
+<tr><td><code>End-User Address</code></td><td>Son kullanıcının adresi</td><td>Text (100)</td></tr>
+<tr><td><code>End-User Address 2</code></td><td>Son kullanıcı adresinin devamı</td><td>Text (50)</td></tr>
+<tr><td><code>End-User City</code></td><td>Son kullanıcının ili/ilçesi</td><td>Text (30)</td></tr>
+<tr><td><code>End-User Contact</code></td><td>Son kullanıcının ilgili kişisi</td><td>Text (100)</td></tr>
+<tr><td><code>Bill-to Post Code</code></td><td>Fatura müşterisi: posta kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Bill-to County</code></td><td>Fatura müşterisi: bölge/eyalet</td><td>Text (30)</td></tr>
+<tr><td><code>Bill-to Country/Region Code</code></td><td>Fatura müşterisi: ülke/bölge kodu</td><td>Code (10)</td></tr>
+<tr><td><code>End-User Post Code</code></td><td>Son kullanıcının posta kodu</td><td>Code (20)</td></tr>
+<tr><td><code>End-User County</code></td><td>Son kullanıcının bölgesi/eyaleti</td><td>Text (30)</td></tr>
+<tr><td><code>End-User Country/Region Code</code></td><td>Son kullanıcının ülke/bölge kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Ship-to Post Code</code></td><td>Sevk adresi: posta kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Ship-to County</code></td><td>Sevk adresi: bölge/eyalet</td><td>Text (30)</td></tr>
+<tr><td><code>Ship-to Country/Region Code</code></td><td>Sevk adresi: ülke/bölge kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Customer Reference</code></td><td>Müşteri referansı</td><td>Text (35)</td></tr>
+<tr><td><code>Archived Sub. Lines exist</code></td><td>Arşivlenmiş satırı var; FlowField, SQL&#x27;de yok, kaynağı Subscription Line Archive</td><td>Boolean</td></tr>
+<tr><td><code>Variant Code</code></td><td>Varyant kodu</td><td>Code (10)</td></tr>
+<tr><td><code>No. Series</code></td><td>Numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>End-User Phone No.</code></td><td>Son kullanıcının telefonu</td><td>Text (30)</td></tr>
+<tr><td><code>End-User E-Mail</code></td><td>Son kullanıcının e-postası</td><td>Text (80)</td></tr>
+<tr><td><code>End-User Fax No.</code></td><td>Son kullanıcının faksı</td><td>Text (30)</td></tr>
+<tr><td><code>Planned Sub. Lines exist</code></td><td>Planlanan satırı var; FlowField, SQL&#x27;de yok, kaynağı Planned Subscription Line</td><td>Boolean</td></tr>
+<tr><td><code>End-User Contact No.</code></td><td>Son kullanıcının ilgili kişi numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Bill-to Contact No.</code></td><td>Fatura kesilen ilgili kişi numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Unit of Measure</code></td><td>Ölçü birimi</td><td>Code (10)</td></tr>
+<tr><td><code>Vendor No.</code></td><td>Satıcı numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Vendor Name</code></td><td>Satıcı adı</td><td>Text (100)</td></tr>
+<tr><td><code>Vendor Name 2</code></td><td>Satıcı adının devamı</td><td>Text (50)</td></tr>
+<tr><td><code>Vendor Item No.</code></td><td>Satıcının ürün numarası</td><td>Text (50)</td></tr>
+<tr><td><code>Manufacturer Code</code></td><td>Üretici firma kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Manufacturer Name</code></td><td>Üretici firma adı</td><td>Text (50)</td></tr>
+<tr><td><code>Salesperson Code</code></td><td>Satış temsilcisi kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Sales Order No.</code></td><td>Satış siparişi numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Item Ledger Entry No.</code></td><td>Stok hareketi numarası</td><td>Integer</td></tr>
+<tr><td><code>Last Sales Invoice No.</code></td><td>Son satış faturası numarası</td><td>Code (20)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>End-User Customer No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Bill-to Customer No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Bill-to Name</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>Bill-to City</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>City ile eşleşir; Bill-to Country/Region Code = &#x27;&#x27; iken</td></tr>
+<tr><td><code>Ship-to Code</code></td><td><a href="Ship_to_Address.html"><code>Ship-to Address</code></a></td><td>Code ile eşleşir; Customer No. = End-User Customer No.</td></tr>
+<tr><td><code>Ship-to City</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>City ile eşleşir; Ship-to Country/Region Code = &#x27;&#x27; iken</td></tr>
+<tr><td><code>Item No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Customer Price Group</code></td><td><a href="Customer_Price_Group.html"><code>Customer Price Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>No. ile eşleşir; Type = Item iken</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir; Type = G/L Account iken</td></tr>
+<tr><td><code>End-User Customer Name</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>End-User City</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>City ile eşleşir; End-User Country/Region Code = &#x27;&#x27; iken</td></tr>
+<tr><td><code>Bill-to Post Code</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>anahtarla eşleşir</td></tr>
+<tr><td><code>Bill-to Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>End-User Post Code</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>anahtarla eşleşir; End-User Country/Region Code = &#x27;&#x27; iken</td></tr>
+<tr><td><code>End-User Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Ship-to Post Code</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>anahtarla eşleşir; Ship-to Country/Region Code = &#x27;&#x27; iken</td></tr>
+<tr><td><code>Ship-to Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Variant Code</code></td><td><a href="Item_Variant.html"><code>Item Variant</code></a></td><td>Code ile eşleşir; Item No. = Source No.</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>End-User Contact No.</code></td><td><a href="Contact.html"><code>Contact</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Bill-to Contact No.</code></td><td><a href="Contact.html"><code>Contact</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Unit of Measure</code></td><td><a href="Item_Unit_of_Measure.html"><code>Item Unit of Measure</code></a></td><td>Code ile eşleşir; Item No. = Source No.; Type = Item iken</td></tr>
+<tr><td><code>Unit of Measure</code></td><td><a href="Unit_of_Measure.html"><code>Unit of Measure</code></a></td><td>Code ile eşleşir; Type = G/L Account iken</td></tr>
+<tr><td><code>Vendor No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Vendor Name</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>Manufacturer Code</code></td><td><a href="Manufacturer.html"><code>Manufacturer</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Manufacturer Name</code></td><td><a href="Manufacturer.html"><code>Manufacturer</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>Salesperson Code</code></td><td><a href="Salesperson_Purchaser.html"><code>Salesperson/Purchaser</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Item Ledger Entry No.</code></td><td><a href="Item_Ledger_Entry.html"><code>Item Ledger Entry</code></a></td><td>Entry No. ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Billing_Line.html"><code>Billing Line</code></a>, <a href="Billing_Line_Archive.html"><code>Billing Line Archive</code></a>, <a href="Contract_Billing_Err_Log.html"><code>Contract Billing Err. Log</code></a>, <a href="Sub_Contr_Price_Update_Line.html"><code>Sub. Contr. Price Update Line</code></a>, <a href="Planned_Subscription_Line.html"><code>Planned Subscription Line</code></a>, <a href="Sub_Contract_Renewal_Line.html"><code>Sub. Contract Renewal Line</code></a>, <a href="Sub_Contr_Analysis_Entry.html"><code>Sub. Contr. Analysis Entry</code></a>, <a href="Cust_Sub_Contract_Line.html"><code>Cust. Sub. Contract Line</code></a>, <a href="Imported_Subscription_Header.html"><code>Imported Subscription Header</code></a>, <a href="Imported_Subscription_Line.html"><code>Imported Subscription Line</code></a>, <a href="Sales_Subscription_Line.html"><code>Sales Subscription Line</code></a>, <a href="Subscription_Line.html"><code>Subscription Line</code></a>, <a href="Subscription_Line_Archive.html"><code>Subscription Line Archive</code></a>, <a href="Usage_Data_Billing.html"><code>Usage Data Billing</code></a>, <a href="Usage_Data_Generic_Import.html"><code>Usage Data Generic Import</code></a>, <a href="Usage_Data_Supp_Subscription.html"><code>Usage Data Supp. Subscription</code></a>, <a href="Vend_Sub_Contract_Line.html"><code>Vend. Sub. Contract Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/25-abonelik.md#subscription-header">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

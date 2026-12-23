@@ -12,9 +12,9 @@
 </head>
 <body>
 <main>
-<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m20">Sistem, Onay ve Entegrasyon</a></nav>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m22">Veri Aktarımı ve Entegrasyon</a></nav>
 <h1><code>Integration Field Mapping</code> tablosu</h1>
-<p>Dataverse/CRM alan eşlemeleri. Business Central veritabanında, Sistem, Onay ve Entegrasyon modülünde yer alır.</p>
+<p>Dataverse/CRM alan eşlemeleri. Business Central veritabanında, Veri Aktarımı ve Entegrasyon modülünde yer alır.</p>
 <p class="not">Tablo numarası 5336. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Integration Field Mapping$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Integration Field Mapping]</code>.</p>
 <p>Birincil anahtar: <code>No.</code></p>
 <h2>Alanlar</h2>
@@ -31,7 +31,7 @@
 <tr><td><code>Status</code></td><td>Durum (0 Açık, 1 Kapalı)</td><td>Option</td></tr>
 <tr><td><code>Not Null</code></td><td>Boş olamaz</td><td>Boolean</td></tr>
 <tr><td><code>Transformation Rule</code></td><td>Dönüştürme kuralı</td><td>Code (20)</td></tr>
-<tr><td><code>Transformation Direction</code></td><td>Dönüştürme yönü</td><td>Enum</td></tr>
+<tr><td><code>Transformation Direction</code></td><td>Dönüştürme yönü (0 Dış tabloya, 1 Dış tablodan)</td><td>Enum</td></tr>
 <tr><td><code>Use For Match-Based Coupling</code></td><td>Alan eşleştirmesinde kullan</td><td>Boolean</td></tr>
 <tr><td><code>Case-Sensitive Matching</code></td><td>Büyük/küçük harfe duyarlı</td><td>Boolean</td></tr>
 <tr><td><code>Match Priority</code></td><td>Eşleştirme önceliği</td><td>Integer</td></tr>
@@ -42,8 +42,9 @@
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>Integration Table Mapping Name</code></td><td><a href="Integration_Table_Mapping.html"><code>Integration Table Mapping</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>Transformation Rule</code></td><td><a href="Transformation_Rule.html"><code>Transformation Rule</code></a></td><td>Code ile eşleşir</td></tr>
 </tbody></table>
-<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/21-sistem.md#integration-field-mapping">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/23-veri-entegrasyon.md#integration-field-mapping">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>

@@ -1,14 +1,14 @@
 # Planlama ve Rezervasyon Modülü
 
-[← Ana sayfa](../README.md) · 13 tablo
+[← Ana sayfa](../README.md) · 18 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`Requisition Line`](#requisition-line) | Talep ve planlama çalışma sayfası satırları | 118 |
+| [`Requisition Line`](#requisition-line) | Talep ve planlama çalışma sayfası satırları | 123 |
 | [`Requisition Wksh. Name`](#requisition-wksh-name) | Talep ve planlama çalışma sayfası adları | 6 |
 | [`Req. Wksh. Template`](#req-wksh-template) | Talep ve planlama çalışma sayfası şablonları | 7 |
-| [`Planning Component`](#planning-component) | Planlama satırının bileşenleri | 56 |
-| [`Planning Routing Line`](#planning-routing-line) | Planlama satırının operasyonları | 52 |
+| [`Planning Component`](#planning-component) | Planlama satırının bileşenleri | 59 |
+| [`Planning Routing Line`](#planning-routing-line) | Planlama satırının operasyonları | 53 |
 | [`Planning Assignment`](#planning-assignment) | Yeniden planlanacak stoklar | 7 |
 | [`Planning Error Log`](#planning-error-log) | Planlama çalıştırmasının hataları | 7 |
 | [`Untracked Planning Element`](#untracked-planning-element) | Planlama satırının izlenmeyen kaynakları | 15 |
@@ -17,12 +17,19 @@
 | [`Production Forecast Name`](#production-forecast-name) | Talep tahmini başlıkları | 11 |
 | [`Production Forecast Entry`](#production-forecast-entry) | Talep tahmini kayıtları | 12 |
 | [`Order Promising Setup`](#order-promising-setup) | Teslim sözü kurulumu (tek satır) | 5 |
+| [`Manufacturing User Template`](#manufacturing-user-template) | Sipariş planlamada kullanıcının emir oluşturma ayarları | 12 |
+| [`Reservation Wksh. Batch`](#reservation-wksh-batch) | Rezervasyon çalışma sayfası grupları | 9 |
+| [`Reservation Wksh. Line`](#reservation-wksh-line) | Rezervasyon çalışma sayfası satırları | 36 |
+| [`Reservation Worksheet Log`](#reservation-worksheet-log) | Rezervasyon sayfasında yapılan rezervasyonların günlüğü | 4 |
+| [`Allocation Policy`](#allocation-policy) | Kısıtlı stoku taleplere dağıtma kuralları | 3 |
 
 ## Requisition Line
 
 Talep ve planlama çalışma sayfası satırları
 
 > Tablo numarası 246. SQL adı: Business Central'da `[ŞİRKET ADI$Requisition Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Requisition Line]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Subcontracting `$1f32a50d-0057-4b95-b5df-cc04d7e89470`.
 
 **Birincil anahtar:** `Worksheet Template Name`, `Journal Batch Name`, `Line No.`
 
@@ -148,6 +155,11 @@ Talep ve planlama çalışma sayfası satırları
 | `Scrap %` | Decimal |  | Fire (%) | 99000892 |
 | `Production BOM No.` | Code | 20 | Üretim ürün ağacı numarası | 99000898 |
 | `Expected Operation Cost Amt.` | Decimal |  | Beklenen operasyon maliyeti; FlowField, SQL'de yok, kaynağı Planning Routing Line | 99000909 |
+| `Subc. Standard Task Code` | Code | 10 | Standart görev kodu (fason); Subcontracting eklentisi | 20516 |
+| `Base UM Qty/PL UM Qty` | Decimal |  | Temel birim miktarının fiyat listesi birimine oranı; Subcontracting eklentisi | 20517 |
+| `PL UM Qty/Base UM Qty` | Decimal |  | Fiyat listesi birimi miktarının temel birime oranı; Subcontracting eklentisi | 20518 |
+| `Subc. UoM for Pricelist` | Code | 10 | Fasoncu fiyatının ölçü birimi; Subcontracting eklentisi | 20519 |
+| `Subc. Pricelist Cost` | Decimal |  | Fasoncu fiyat listesindeki maliyet; Subcontracting eklentisi | 20520 |
 
 **İlişkiler**
 
@@ -158,6 +170,7 @@ Talep ve planlama çalışma sayfası satırları
 | `No.` | [`G/L Account`](01-finans.md#gl-account) | No. ile eşleşir; Type = G/L Account iken |
 | `No.` | [`Item`](08-stok.md#item) | No. ile eşleşir; Type = Item iken |
 | `Vendor No.` | [`Vendor`](03-satici.md#vendor) | No. ile eşleşir |
+| `Requester ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Shortcut Dimension 1 Code` | [`Dimension Value`](01-finans.md#dimension-value) | Code ile eşleşir; Global Dimension No. = 1 |
 | `Shortcut Dimension 2 Code` | [`Dimension Value`](01-finans.md#dimension-value) | Code ile eşleşir; Global Dimension No. = 2 |
 | `Location Code` | [`Location`](08-stok.md#location) | Code ile eşleşir |
@@ -177,6 +190,7 @@ Talep ve planlama çalışma sayfası satırları
 | `Supply From` | [`Location`](08-stok.md#location) | Code ile eşleşir; Replenishment System = Transfer iken |
 | `Original Item No.` | [`Item`](08-stok.md#item) | No. ile eşleşir |
 | `Original Variant Code` | [`Item Variant`](08-stok.md#item-variant) | Code ile eşleşir; Item No. = Original Item No. |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Item Category Code` | [`Item Category`](08-stok.md#item-category) | Code ile eşleşir; Type = Item iken |
 | `Purchasing Code` | [`Purchasing`](08-stok.md#purchasing) | Code ile eşleşir |
 | `Transfer-from Code` | [`Location`](08-stok.md#location) | Code ile eşleşir |
@@ -195,6 +209,8 @@ Talep ve planlama çalışma sayfası satırları
 | `Production BOM Version Code` | [`Production BOM Version`](10-uretim.md#production-bom-version) | Version Code ile eşleşir; Production BOM No. = Production BOM No. |
 | `Routing Version Code` | [`Routing Version`](10-uretim.md#routing-version) | Version Code ile eşleşir; Routing No. = Routing No. |
 | `Production BOM No.` | [`Production BOM Header`](10-uretim.md#production-bom-header) | No. ile eşleşir |
+| `Subc. Standard Task Code` | [`Standard Task`](10-uretim.md#standard-task) | Code ile eşleşir |
+| `Subc. UoM for Pricelist` | [`Unit of Measure`](08-stok.md#unit-of-measure) | Code ile eşleşir |
 
 ## Requisition Wksh. Name
 
@@ -211,7 +227,7 @@ Talep ve planlama çalışma sayfası adları
 | `Worksheet Template Name` | Code | 10 | Çalışma sayfası şablonu adı | 1 |
 | `Name` | Code | 10 | Ad | 2 |
 | `Description` | Text | 100 | Açıklama | 3 |
-| `Template Type` | Enum |  | Şablon türü (0 Talep, 1 Fason (kullanılmıyor), 2 Planlama); FlowField, SQL'de yok, kaynağı Req. Wksh. Template | 21 |
+| `Template Type` | Enum |  | Şablon türü (0 Talep, 1 Fason (kullanılmıyor), 2 Planlama, 20500 Fason); FlowField, SQL'de yok, kaynağı Req. Wksh. Template | 21 |
 | `Recurring` | Boolean |  | Yinelenen; FlowField, SQL'de yok, kaynağı Req. Wksh. Template | 22 |
 | `No. of Lines` | Integer |  | Satır sayısı; FlowField, SQL'de yok, kaynağı Requisition Line | 40 |
 
@@ -239,13 +255,15 @@ Talep ve planlama çalışma sayfası şablonları
 | `Recurring` | Boolean |  | Yinelenen | 12 |
 | `Page Caption` | Text | 250 | Sayfa adı; FlowField, SQL'de yok, kaynağı AllObjWithCaption | 16 |
 | `Increment Batch Name` | Boolean |  | Grup adını artır | 30 |
-| `Type` | Enum |  | Tür (0 Talep, 1 Fason (kullanılmıyor), 2 Planlama) | 99000750 |
+| `Type` | Enum |  | Tür (0 Talep, 1 Fason (kullanılmıyor), 2 Planlama, 20500 Fason) | 99000750 |
 
 ## Planning Component
 
 Planlama satırının bileşenleri
 
 > Tablo numarası 99000829. SQL adı: Business Central'da `[ŞİRKET ADI$Planning Component$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Planning Component]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Subcontracting `$1f32a50d-0057-4b95-b5df-cc04d7e89470`.
 
 **Birincil anahtar:** `Worksheet Template Name`, `Worksheet Batch Name`, `Worksheet Line No.`, `Line No.`
 
@@ -309,6 +327,9 @@ Planlama satırının bileşenleri
 | `Planning Line Origin` | Enum |  | Planlama satırının kaynağı (0 boş, 1 Eylem mesajı, 2 Planlama, 3 Sipariş planlama) | 99000915 |
 | `Routing Link Code` | Code | 10 | Rota bağlantı kodu | 19 |
 | `Scrap %` | Decimal |  | Fire (%) | 20 |
+| `Component Supply Method` | Enum |  | Fasoncuya bileşen verme yöntemi; Subcontracting eklentisi | 20524 |
+| `Orig. Location Code` | Code | 10 | Özgün lokasyon kodu; Subcontracting eklentisi | 20525 |
+| `Orig. Bin Code` | Code | 20 | Özgün raf kodu; Subcontracting eklentisi | 20526 |
 
 **İlişkiler**
 
@@ -327,12 +348,16 @@ Planlama satırının bileşenleri
 | `Supplied-by Line No.` | [`Requisition Line`](#requisition-line) | Line No. ile eşleşir; Worksheet Template Name = Worksheet Template Name; Journal Batch Name = Worksheet Batch Name; Line No. = Supplied-by Line No. |
 | `Dimension Set ID` | [`Dimension Set Entry`](01-finans.md#dimension-set-entry) | Dimension Set ID ile eşleşir |
 | `Routing Link Code` | [`Routing Link`](10-uretim.md#routing-link) | Code ile eşleşir |
+| `Orig. Location Code` | [`Location`](08-stok.md#location) | Code ile eşleşir |
+| `Orig. Bin Code` | [`Bin`](09-depo.md#bin) | anahtarla eşleşir |
 
 ## Planning Routing Line
 
 Planlama satırının operasyonları
 
 > Tablo numarası 99000830. SQL adı: Business Central'da `[ŞİRKET ADI$Planning Routing Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Planning Routing Line]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Subcontracting `$1f32a50d-0057-4b95-b5df-cc04d7e89470`.
 
 **Birincil anahtar:** `Worksheet Template Name`, `Worksheet Batch Name`, `Worksheet Line No.`, `Operation No.`
 
@@ -392,6 +417,7 @@ Planlama satırının operasyonları
 | `Expected Operation Cost Amt.` | Decimal |  | Beklenen operasyon maliyeti | 99000909 |
 | `Expected Capacity Ovhd. Cost` | Decimal |  | Beklenen kapasite genel gideri | 99000910 |
 | `Expected Capacity Need` | Decimal |  | Beklenen kapasite ihtiyacı | 99000911 |
+| `Transfer WIP Item` | Boolean |  | Yarı mamul transferi; Subcontracting eklentisi | 20560 |
 
 **İlişkiler**
 
@@ -523,7 +549,7 @@ Sipariş izlemedeki eylem mesajları
 | `Reservation Entry` | Integer |  | Rezervasyon kaydı | 3 |
 | `Quantity` | Decimal |  | Miktar | 4 |
 | `New Date` | Date |  | Yeni tarih | 5 |
-| `Calculation` | Option |  | Hesaplama | 6 |
+| `Calculation` | Option |  | Hesaplama (0 Toplam, 1 Yok) | 6 |
 | `Suppressed Action Msg.` | Boolean |  | Gösterilmeyen eylem mesajı | 7 |
 | `Source Type` | Integer |  | Kaynak türü | 10 |
 | `Source Subtype` | Option |  | Kaynak alt türü (belge türü) | 11 |
@@ -614,6 +640,8 @@ Rezervasyonlar, izleme kayıtları ve belge satırlarındaki seri/lot bilgisi
 | `Location Code` | [`Location`](08-stok.md#location) | Code ile eşleşir |
 | `Transferred from Entry No.` | [`Reservation Entry`](#reservation-entry) | anahtarla eşleşir |
 | `Item Ledger Entry No.` | [`Item Ledger Entry`](08-stok.md#item-ledger-entry) | Entry No. ile eşleşir |
+| `Created By` | [`User`](30-platform.md#user) | User Name ile eşleşir |
+| `Changed By` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Variant Code` | [`Item Variant`](08-stok.md#item-variant) | Code ile eşleşir; Item No. = Item No. |
 
 ## Production Forecast Name
@@ -700,3 +728,168 @@ Teslim sözü kurulumu (tek satır)
 | `Order Promising Nos.` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
 | `Order Promising Template` | [`Req. Wksh. Template`](#req-wksh-template) | Name ile eşleşir |
 | `Order Promising Worksheet` | [`Requisition Wksh. Name`](#requisition-wksh-name) | Name ile eşleşir; Worksheet Template Name = Order Promising Template |
+
+## Manufacturing User Template
+
+Sipariş planlamada kullanıcının emir oluşturma ayarları
+
+> Tablo numarası 5525. SQL adı: Business Central'da `[ŞİRKET ADI$Manufacturing User Template$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Manufacturing User Template]`.
+
+**Birincil anahtar:** `User ID`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `User ID` | Code | 50 | Kullanıcı | 1 |
+| `Create Purchase Order` | Enum |  | Satınalma siparişi oluşturma seçeneği (0 boş, 1 Satınalma siparişi oluştur, 2 Satınalma siparişi oluştur ve yazdır, 3 Talep çalışma sayfasına kopyala) | 2 |
+| `Create Production Order` | Enum |  | Üretim emri oluşturma seçeneği (0 boş, 1 Planlandı, 2 Kesin planlandı, 3 Kesin planlı oluştur ve yazdır, 4 Planlama çalışma sayfasına kopyala, 5 Serbest bırakıldı, 6 Serbest oluştur ve yazdır) | 3 |
+| `Create Transfer Order` | Enum |  | Transfer siparişi oluşturma seçeneği (0 boş, 1 Transfer siparişi oluştur, 2 Transfer siparişi oluştur ve yazdır, 3 Talep çalışma sayfasına kopyala) | 4 |
+| `Create Assembly Order` | Enum |  | Montaj emri oluşturma seçeneği (0 boş, 1 Montaj emri oluştur, 2 Montaj emri oluştur ve yazdır) | 5 |
+| `Purchase Req. Wksh. Template` | Code | 10 | Satınalma talep şablonu | 11 |
+| `Purchase Wksh. Name` | Code | 10 | Satınalma talep sayfası adı | 12 |
+| `Prod. Req. Wksh. Template` | Code | 10 | Üretim talep şablonu | 15 |
+| `Prod. Wksh. Name` | Code | 10 | Üretim talep sayfası adı | 16 |
+| `Transfer Req. Wksh. Template` | Code | 10 | Transfer talep şablonu | 19 |
+| `Transfer Wksh. Name` | Code | 10 | Transfer talep sayfası adı | 20 |
+| `Make Orders` | Option |  | Hangi emirler oluşturulsun (0 Geçerli satır, 1 Geçerli sipariş, 2 Bütün satırlar) | 21 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
+| `Purchase Req. Wksh. Template` | [`Req. Wksh. Template`](#req-wksh-template) | Name ile eşleşir |
+| `Purchase Wksh. Name` | [`Requisition Wksh. Name`](#requisition-wksh-name) | Name ile eşleşir; Worksheet Template Name = Purchase Req. Wksh. Template |
+| `Prod. Req. Wksh. Template` | [`Req. Wksh. Template`](#req-wksh-template) | Name ile eşleşir |
+| `Prod. Wksh. Name` | [`Requisition Wksh. Name`](#requisition-wksh-name) | Name ile eşleşir; Worksheet Template Name = Prod. Req. Wksh. Template |
+| `Transfer Req. Wksh. Template` | [`Req. Wksh. Template`](#req-wksh-template) | Name ile eşleşir |
+| `Transfer Wksh. Name` | [`Requisition Wksh. Name`](#requisition-wksh-name) | Name ile eşleşir; Worksheet Template Name = Transfer Req. Wksh. Template |
+
+## Reservation Wksh. Batch
+
+Rezervasyon çalışma sayfası grupları
+
+> Tablo numarası 345. SQL adı: Business Central'da `[ŞİRKET ADI$Reservation Wksh_ Batch$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Reservation Wksh_ Batch]`.
+
+**Birincil anahtar:** `Name`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Name` | Code | 10 | Ad | 1 |
+| `Description` | Text | 100 | Açıklama | 2 |
+| `Demand Type` | Enum |  | İhtiyacın kaynak türü (0 Hepsi, 1 Satış siparişleri, 2 Transfer siparişleri, 3 Servis siparişleri, 4 Proje kullanımı, 5 Üretim bileşenleri, 6 Montaj bileşenleri) | 11 |
+| `Start Date Formula` | DateFormula |  | Başlangıç tarihi formülü | 12 |
+| `End Date Formula` | DateFormula |  | Bitiş tarihi formülü | 13 |
+| `Item Filter` | Blob |  | Stok süzgeci | 21 |
+| `Variant Filter` | Blob |  | Varyant süzgeci | 22 |
+| `Location Filter` | Blob |  | Lokasyon süzgeci | 23 |
+| `No. of Lines` | Integer |  | Satır sayısı; FlowField, SQL'de yok, kaynağı Reservation Wksh. Line | 40 |
+
+## Reservation Wksh. Line
+
+Rezervasyon çalışma sayfası satırları
+
+> Tablo numarası 346. SQL adı: Business Central'da `[ŞİRKET ADI$Reservation Wksh_ Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Reservation Wksh_ Line]`.
+
+**Birincil anahtar:** `Journal Batch Name`, `Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Journal Batch Name` | Code | 10 | Günlük grubu adı | 1 |
+| `Line No.` | Integer |  | Satır numarası | 2 |
+| `Source Type` | Integer |  | Kaynak türü | 10 |
+| `Source Subtype` | Integer |  | Kaynak alt türü (belge türü) | 11 |
+| `Source ID` | Code | 20 | Kaynak belge numarası | 12 |
+| `Source Batch Name` | Code | 10 | Kaynak grup adı | 13 |
+| `Source Prod. Order Line` | Integer |  | Kaynak üretim emri satırı | 14 |
+| `Source Ref. No.` | Integer |  | Kaynak satır numarası | 15 |
+| `Record ID` | RecordId |  | Kaydın RecordID değeri | 17 |
+| `Item No.` | Code | 20 | Stok numarası | 21 |
+| `Variant Code` | Code | 10 | Varyant kodu | 22 |
+| `Location Code` | Code | 10 | Lokasyon (depo) kodu | 23 |
+| `Sell-to Customer No.` | Code | 20 | Siparişi veren müşteri numarası | 24 |
+| `Sell-to Customer Name` | Text | 100 | Sipariş müşterisi: müşteri adı | 25 |
+| `Priority` | Integer |  | Öncelik | 26 |
+| `Description` | Text | 100 | Açıklama | 29 |
+| `Description 2` | Text | 100 | Açıklamanın devamı | 30 |
+| `Demand Date` | Date |  | İhtiyaç tarihi | 31 |
+| `Unit of Measure Code` | Code | 10 | Ölçü birimi kodu | 32 |
+| `Qty. per Unit of Measure` | Decimal |  | Ölçü birimindeki temel miktar | 33 |
+| `Remaining Qty. to Reserve` | Decimal |  | Rezerve edilmeyi bekleyen miktar | 41 |
+| `Rem. Qty. to Reserve (Base)` | Decimal |  | Rezerve edilmeyi bekleyen miktar (temel birimde) | 42 |
+| `Qty. to Reserve` | Decimal |  | Rezerve edilecek miktar | 43 |
+| `Qty. to Reserve (Base)` | Decimal |  | Rezerve edilecek miktar (temel birimde) | 44 |
+| `Available Qty. to Reserve` | Decimal |  | Rezerve edilebilecek miktar | 51 |
+| `Avail. Qty. to Reserve (Base)` | Decimal |  | Rezerve edilebilecek miktar (temel birimde) | 52 |
+| `Qty. in Stock` | Decimal |  | Stoktaki miktar | 61 |
+| `Qty. in Stock (Base)` | Decimal |  | Stoktaki miktar (temel birimde) | 62 |
+| `Qty. Reserved in Stock` | Decimal |  | Stoktan rezerve miktar | 63 |
+| `Qty. Reserv. in Stock (Base)` | Decimal |  | Stoktan rezerve miktar (temel birimde) | 64 |
+| `Qty. in Whse. Handling` | Decimal |  | Depo işlemindeki miktar | 65 |
+| `Qty. in Whse. Handling (Base)` | Decimal |  | Depo işlemindeki miktar (temel birimde) | 66 |
+| `Accept` | Boolean |  | Kabul et | 100 |
+| `Serial No.` | Code | 50 | Seri numarası | 6501 |
+| `Lot No.` | Code | 50 | Lot numarası | 6502 |
+| `Package No.` | Code | 50 | Paket numarası | 6503 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Journal Batch Name` | [`Reservation Wksh. Batch`](#reservation-wksh-batch) | Name ile eşleşir |
+| `Item No.` | [`Item`](08-stok.md#item) | No. ile eşleşir |
+| `Variant Code` | [`Item Variant`](08-stok.md#item-variant) | Code ile eşleşir; Item No. = Item No. |
+| `Location Code` | [`Location`](08-stok.md#location) | Code ile eşleşir |
+| `Sell-to Customer No.` | [`Customer`](02-musteri.md#customer) | No. ile eşleşir |
+| `Sell-to Customer Name` | [`Customer`](02-musteri.md#customer) | Name ile eşleşir |
+| `Unit of Measure Code` | [`Item Unit of Measure`](08-stok.md#item-unit-of-measure) | Code ile eşleşir; Item No. = Item No. |
+
+## Reservation Worksheet Log
+
+Rezervasyon sayfasında yapılan rezervasyonların günlüğü
+
+> Tablo numarası 359. SQL adı: Business Central'da `[ŞİRKET ADI$Reservation Worksheet Log$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Reservation Worksheet Log]`.
+
+**Birincil anahtar:** `Journal Batch Name`, `Entry No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Journal Batch Name` | Code | 10 | Günlük grubu adı | 1 |
+| `Entry No.` | Integer |  | Kayıt numarası | 2 |
+| `Record ID` | RecordId |  | Kaydın RecordID değeri | 17 |
+| `Quantity` | Decimal |  | Miktar | 20 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Journal Batch Name` | [`Reservation Wksh. Batch`](#reservation-wksh-batch) | Name ile eşleşir |
+
+## Allocation Policy
+
+Kısıtlı stoku taleplere dağıtma kuralları
+
+> Tablo numarası 387. SQL adı: Business Central'da `[ŞİRKET ADI$Allocation Policy$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Allocation Policy]`.
+
+**Birincil anahtar:** `Journal Batch Name`, `Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Journal Batch Name` | Text | 10 | Günlük grubu adı | 1 |
+| `Line No.` | Integer |  | Satır numarası | 2 |
+| `Allocation Rule` | Enum |  | Dağıtım kuralı (0 boş, 1 Temel (çakışma yok), 2 Eşit, 3 Müşteri önceliğine göre) | 3 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Journal Batch Name` | [`Reservation Wksh. Batch`](#reservation-wksh-batch) | Name ile eşleşir |

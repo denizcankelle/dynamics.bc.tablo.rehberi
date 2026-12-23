@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Billing Line tablosu: Faturalanacak dönemler (faturalama önerisi satırları) | Business Central</title>
+<meta name="description" content="Business Central Billing Line tablosu: Faturalanacak dönemler (faturalama önerisi satırları). 35 alanın Türkçe açıklaması ve tipi: Entry No., User ID, Partner No., Subscription Contract No., Subscription Contract Line No., Subscription Header No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Billing_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Billing Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Billing_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m24">Abonelik ve Sözleşme Faturalama</a></nav>
+<h1><code>Billing Line</code> tablosu</h1>
+<p>Faturalanacak dönemler (faturalama önerisi satırları). Business Central veritabanında, Abonelik ve Sözleşme Faturalama modülünde yer alır.</p>
+<p class="not">Tablo numarası 8061. SQL adı: <code>[ŞİRKET ADI$Billing Line$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c]</code> (Subscription Billing uygulaması).</p>
+<p>Birincil anahtar: <code>Entry No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Entry No.</code></td><td>Kayıt numarası</td><td>Integer</td></tr>
+<tr><td><code>User ID</code></td><td>Kullanıcı</td><td>Code (50)</td></tr>
+<tr><td><code>Partner No.</code></td><td>Müşteri veya satıcı numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Subscription Contract No.</code></td><td>Abonelik sözleşmesi numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Subscription Contract Line No.</code></td><td>Abonelik sözleşmesi satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Subscription Header No.</code></td><td>Abonelik numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Subscription Line Entry No.</code></td><td>Abonelik satırı kayıt numarası</td><td>Integer</td></tr>
+<tr><td><code>Subscription Description</code></td><td>Abonelik açıklaması; FlowField, SQL&#x27;de yok, kaynağı Subscription Header</td><td>Text (100)</td></tr>
+<tr><td><code>Subscription Line Description</code></td><td>Abonelik satırı açıklaması</td><td>Text (100)</td></tr>
+<tr><td><code>Subscription Line Start Date</code></td><td>Abonelik satırı başlangıcı</td><td>Date</td></tr>
+<tr><td><code>Subscription Line End Date</code></td><td>Abonelik satırı bitişi</td><td>Date</td></tr>
+<tr><td><code>Partner</code></td><td>Taraf (0 Müşteri, 1 Satıcı)</td><td>Enum</td></tr>
+<tr><td><code>Discount</code></td><td>İskonto satırı</td><td>Boolean</td></tr>
+<tr><td><code>Service Object Quantity</code></td><td>Abonelik miktarı</td><td>Decimal</td></tr>
+<tr><td><code>Billing from</code></td><td>Faturalanan dönemin başı</td><td>Date</td></tr>
+<tr><td><code>Billing to</code></td><td>Faturalanan dönemin sonu</td><td>Date</td></tr>
+<tr><td><code>Amount</code></td><td>Tutar</td><td>Decimal</td></tr>
+<tr><td><code>Billing Rhythm</code></td><td>Faturalama sıklığı</td><td>DateFormula</td></tr>
+<tr><td><code>Update Required</code></td><td>Güncelleme gerekli</td><td>Boolean</td></tr>
+<tr><td><code>Document Type</code></td><td>Belge türü (0 Yok, 1 Fatura, 2 Alacak dekontu)</td><td>Enum</td></tr>
+<tr><td><code>Document No.</code></td><td>Belge numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Unit Price</code></td><td>Birim satış fiyatı</td><td>Decimal</td></tr>
+<tr><td><code>Discount %</code></td><td>İskonto (%)</td><td>Decimal</td></tr>
+<tr><td><code>Correction Document Type</code></td><td>Düzeltilen belgenin türü (0 Yok, 1 Fatura, 2 Alacak dekontu)</td><td>Enum</td></tr>
+<tr><td><code>Correction Document No.</code></td><td>Düzeltilen belgenin numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Document Line No.</code></td><td>Belge satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Billing Reference Date Changed</code></td><td>Faturalama referans tarihi değişti</td><td>Boolean</td></tr>
+<tr><td><code>Billing Error Log Entry No.</code></td><td>Faturalama hata kaydı numarası</td><td>Integer</td></tr>
+<tr><td><code>Billing Template Code</code></td><td>Faturalama şablonu kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Currency Code</code></td><td>Para birimi kodu (boş: yerel para birimi)</td><td>Code (20)</td></tr>
+<tr><td><code>Unit Cost</code></td><td>Birim maliyet</td><td>Decimal</td></tr>
+<tr><td><code>Unit Cost (LCY)</code></td><td>Birim maliyet, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Indent</code></td><td>Girinti</td><td>Integer</td></tr>
+<tr><td><code>Detail Overview</code></td><td>Ayrıntı dökümü (0 Yok, 1 Fiyatsız, 2 Tam)</td><td>Enum</td></tr>
+<tr><td><code>Rebilling</code></td><td>Yeniden faturalama</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>User ID</code></td><td><a href="User_Setup.html"><code>User Setup</code></a></td><td>User ID ile eşleşir</td></tr>
+<tr><td><code>Partner No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>No. ile eşleşir; Partner = Customer iken</td></tr>
+<tr><td><code>Partner No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>No. ile eşleşir; Partner = Vendor iken</td></tr>
+<tr><td><code>Subscription Contract No.</code></td><td><a href="Customer_Subscription_Contract.html"><code>Customer Subscription Contract</code></a></td><td>No. ile eşleşir; Partner = Customer iken</td></tr>
+<tr><td><code>Subscription Contract No.</code></td><td><a href="Vendor_Subscription_Contract.html"><code>Vendor Subscription Contract</code></a></td><td>No. ile eşleşir; Partner = Vendor iken</td></tr>
+<tr><td><code>Subscription Contract Line No.</code></td><td><a href="Cust_Sub_Contract_Line.html"><code>Cust. Sub. Contract Line</code></a></td><td>Line No. ile eşleşir; Subscription Contract No. = Subscription Contract No.; Partner = Customer iken</td></tr>
+<tr><td><code>Subscription Contract Line No.</code></td><td><a href="Vend_Sub_Contract_Line.html"><code>Vend. Sub. Contract Line</code></a></td><td>Line No. ile eşleşir; Subscription Contract No. = Subscription Contract No.; Partner = Vendor iken</td></tr>
+<tr><td><code>Subscription Header No.</code></td><td><a href="Subscription_Header.html"><code>Subscription Header</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Subscription Line Entry No.</code></td><td><a href="Subscription_Line.html"><code>Subscription Line</code></a></td><td>Entry No. ile eşleşir</td></tr>
+<tr><td><code>Document No.</code></td><td><a href="Sales_Header.html"><code>Sales Header</code></a></td><td>No. ile eşleşir; Document Type = Invoice iken; Partner = Customer iken</td></tr>
+<tr><td><code>Document No.</code></td><td><a href="Purchase_Header.html"><code>Purchase Header</code></a></td><td>No. ile eşleşir; Document Type = Credit Memo iken; Partner = Vendor iken</td></tr>
+<tr><td><code>Correction Document No.</code></td><td><a href="Sales_Invoice_Header.html"><code>Sales Invoice Header</code></a></td><td>No. ile eşleşir; Correction Document Type = Invoice iken; Partner = Customer iken</td></tr>
+<tr><td><code>Correction Document No.</code></td><td><a href="Sales_Cr_Memo_Header.html"><code>Sales Cr.Memo Header</code></a></td><td>No. ile eşleşir; Correction Document Type = Credit Memo iken; Partner = Customer iken</td></tr>
+<tr><td><code>Correction Document No.</code></td><td><a href="Purch_Inv_Header.html"><code>Purch. Inv. Header</code></a></td><td>No. ile eşleşir; Correction Document Type = Invoice iken; Partner = Vendor iken</td></tr>
+<tr><td><code>Correction Document No.</code></td><td><a href="Purch_Cr_Memo_Hdr_.html"><code>Purch. Cr. Memo Hdr.</code></a></td><td>No. ile eşleşir; Correction Document Type = Credit Memo iken; Partner = Vendor iken</td></tr>
+<tr><td><code>Document Line No.</code></td><td><a href="Sales_Line.html"><code>Sales Line</code></a></td><td>Line No. ile eşleşir; Document No. = Document No.; Partner = Customer iken; Document Type = Invoice iken</td></tr>
+<tr><td><code>Document Line No.</code></td><td><a href="Purchase_Line.html"><code>Purchase Line</code></a></td><td>Line No. ile eşleşir; Document No. = Document No.; Partner = Vendor iken; Document Type = Invoice iken</td></tr>
+<tr><td><code>Billing Template Code</code></td><td><a href="Billing_Template.html"><code>Billing Template</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Usage_Data_Billing.html"><code>Usage Data Billing</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/25-abonelik.md#billing-line">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

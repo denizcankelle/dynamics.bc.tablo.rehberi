@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Vendor Ledger Entry tablosu: Satıcı hareketleri (cari hareket) | Business Central</title>
-<meta name="description" content="Business Central Vendor Ledger Entry tablosu: Satıcı hareketleri (cari hareket). 87 alanın Türkçe açıklaması ve tipi: Entry No., Vendor No., Posting Date, Document Type, Document No., Description.">
+<meta name="description" content="Business Central Vendor Ledger Entry tablosu: Satıcı hareketleri (cari hareket). 93 alanın Türkçe açıklaması ve tipi: Entry No., Vendor No., Posting Date, Document Type, Document No., Description.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Vendor_Ledger_Entry.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -18,6 +18,7 @@
 <p class="not">Tablo numarası 25. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Vendor Ledger Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Vendor Ledger Entry]</code>.</p>
 <p class="not">Satıcıya borç eksi, satıcıya ödeme artı tutardır.</p>
 <p class="not">Tutar ve kalan tutar FlowField&#x27;dır. SQL&#x27;de <code>Detailed Vendor Ledg. Entry</code> tablosundan hesaplayın.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Subscription Billing <code>$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c</code>; Payment Practices <code>$64977288-facd-4b48-aaaa-bb0e288edfb3</code>; Withholding Tax <code>$c31ee575-3fc7-4388-98ee-d75aa2fc5f87</code>.</p>
 <p>Birincil anahtar: <code>Entry No.</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -108,6 +109,12 @@
 <tr><td><code>Shortcut Dimension 8 Code</code></td><td>8. kısayol boyutu değeri kodu; FlowField, SQL&#x27;de yok, kaynağı Dimension Set Entry</td><td>Code (20)</td></tr>
 <tr><td><code>Remit-to Code</code></td><td>Ödeme adresi: kod</td><td>Code (20)</td></tr>
 <tr><td><code>Dispute Status</code></td><td>Uyuşmazlık durumu</td><td>Code (10)</td></tr>
+<tr><td><code>Recurring Billing</code></td><td>Abonelik faturalamasından oluştu; Subscription Billing eklentisi</td><td>Boolean</td></tr>
+<tr><td><code>SCF Payment Date</code></td><td>Tedarik zinciri finansmanı ödeme tarihi; Payment Practices eklentisi</td><td>Date</td></tr>
+<tr><td><code>Rem. Amt for Withholding Tax</code></td><td>Stopaj için kalan tutar; Withholding Tax eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>WHT Rem. Amt</code></td><td>Stopaj için kalan tutar; Withholding Tax eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Withholding Tax Amount</code></td><td>Stopaj tutarı; FlowField, SQL&#x27;de yok, kaynağı Withholding Tax Entry; Withholding Tax eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Withholding Tax Amount (LCY)</code></td><td>Stopaj tutarı, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Withholding Tax Entry; Withholding Tax eklentisi</td><td>Decimal</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -118,6 +125,7 @@
 <tr><td><code>Global Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 1</td></tr>
 <tr><td><code>Global Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 2</td></tr>
 <tr><td><code>Purchaser Code</code></td><td><a href="Salesperson_Purchaser.html"><code>Salesperson/Purchaser</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>User ID</code></td><td><a href="User.html"><code>User</code></a></td><td>User Name ile eşleşir</td></tr>
 <tr><td><code>Source Code</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Closed by Entry No.</code></td><td><a href="Vendor_Ledger_Entry.html"><code>Vendor Ledger Entry</code></a></td><td>Entry No. ile eşleşir</td></tr>
 <tr><td><code>Reason Code</code></td><td><a href="Reason_Code.html"><code>Reason Code</code></a></td><td>Code ile eşleşir</td></tr>
@@ -126,6 +134,7 @@
 <tr><td><code>Bal. Account No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>No. ile eşleşir; Bal. Account Type = Vendor iken</td></tr>
 <tr><td><code>Bal. Account No.</code></td><td><a href="Bank_Account.html"><code>Bank Account</code></a></td><td>No. ile eşleşir; Bal. Account Type = Bank Account iken</td></tr>
 <tr><td><code>Bal. Account No.</code></td><td><a href="Fixed_Asset.html"><code>Fixed Asset</code></a></td><td>No. ile eşleşir; Bal. Account Type = Fixed Asset iken</td></tr>
+<tr><td><code>Transaction No.</code></td><td><a href="G_L_Transaction.html"><code>G/L Transaction</code></a></td><td>No. ile eşleşir</td></tr>
 <tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Closed by Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>IC Partner Code</code></td><td><a href="IC_Partner.html"><code>IC Partner</code></a></td><td>Code ile eşleşir</td></tr>
@@ -138,7 +147,7 @@
 <tr><td><code>Remit-to Code</code></td><td><a href="Remit_Address.html"><code>Remit Address</code></a></td><td>Code ile eşleşir; Vendor No. = Vendor No.</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="Reversal_Entry.html"><code>Reversal Entry</code></a>, <a href="Detailed_Vendor_Ledg_Entry.html"><code>Detailed Vendor Ledg. Entry</code></a>, <a href="Applied_Payment_Entry.html"><code>Applied Payment Entry</code></a>, <a href="Credit_Transfer_Entry.html"><code>Credit Transfer Entry</code></a>, <a href="Purch_Inv_Header.html"><code>Purch. Inv. Header</code></a>, <a href="Purch_Cr_Memo_Hdr_.html"><code>Purch. Cr. Memo Hdr.</code></a>, <a href="Cash_Flow_Forecast_Entry.html"><code>Cash Flow Forecast Entry</code></a>, <a href="Cash_Flow_Worksheet_Line.html"><code>Cash Flow Worksheet Line</code></a></p>
+<p><a href="Reversal_Entry.html"><code>Reversal Entry</code></a>, <a href="Detailed_Vendor_Ledg_Entry.html"><code>Detailed Vendor Ledg. Entry</code></a>, <a href="Applied_Payment_Entry.html"><code>Applied Payment Entry</code></a>, <a href="Credit_Transfer_Entry.html"><code>Credit Transfer Entry</code></a>, <a href="Purch_Inv_Header.html"><code>Purch. Inv. Header</code></a>, <a href="Purch_Cr_Memo_Hdr_.html"><code>Purch. Cr. Memo Hdr.</code></a>, <a href="Cash_Flow_Forecast_Entry.html"><code>Cash Flow Forecast Entry</code></a>, <a href="Cash_Flow_Worksheet_Line.html"><code>Cash Flow Worksheet Line</code></a>, <a href="Posted_Bank_Deposit_Line.html"><code>Posted Bank Deposit Line</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/03-satici.md#vendor-ledger-entry">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>

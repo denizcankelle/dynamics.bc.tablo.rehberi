@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Usage Data Blob tablosu: İçe alınan kullanım dosyaları | Business Central</title>
+<meta name="description" content="Business Central Usage Data Blob tablosu: İçe alınan kullanım dosyaları. 10 alanın Türkçe açıklaması ve tipi: Entry No., Usage Data Import Entry No., Description, Import Date, Import Status, Reason (Preview).">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Usage_Data_Blob.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Usage Data Blob", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Usage_Data_Blob.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m24">Abonelik ve Sözleşme Faturalama</a></nav>
+<h1><code>Usage Data Blob</code> tablosu</h1>
+<p>İçe alınan kullanım dosyaları. Business Central veritabanında, Abonelik ve Sözleşme Faturalama modülünde yer alır.</p>
+<p class="not">Tablo numarası 8011. SQL adı: <code>[ŞİRKET ADI$Usage Data Blob$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c]</code> (Subscription Billing uygulaması).</p>
+<p>Birincil anahtar: <code>Entry No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Entry No.</code></td><td>Kayıt numarası</td><td>Integer</td></tr>
+<tr><td><code>Usage Data Import Entry No.</code></td><td>Kullanım verisi içe alma numarası</td><td>Integer</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (250)</td></tr>
+<tr><td><code>Import Date</code></td><td>İçe alma tarihi</td><td>Date</td></tr>
+<tr><td><code>Import Status</code></td><td>İçe aktarma durumu (0 Yok, 1 Tamam, 2 Hata, 3 Kapandı)</td><td>Enum</td></tr>
+<tr><td><code>Reason (Preview)</code></td><td>Hata nedeninin önizlemesi</td><td>Text (80)</td></tr>
+<tr><td><code>Reason</code></td><td>Neden</td><td>Blob</td></tr>
+<tr><td><code>Source</code></td><td>Kaynak</td><td>Text (250)</td></tr>
+<tr><td><code>Data Hash Value</code></td><td>Dosyanın özet değeri</td><td>Text (50)</td></tr>
+<tr><td><code>Data</code></td><td>Dosya içeriği</td><td>Blob</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Usage Data Import Entry No.</code></td><td><a href="Usage_Data_Import.html"><code>Usage Data Import</code></a></td><td>Entry No. ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/25-abonelik.md#usage-data-blob">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

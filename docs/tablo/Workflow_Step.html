@@ -12,9 +12,9 @@
 </head>
 <body>
 <main>
-<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m20">Sistem, Onay ve Entegrasyon</a></nav>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m20">Sistem ve Onay</a></nav>
 <h1><code>Workflow Step</code> tablosu</h1>
-<p>İş akışının adımları. Business Central veritabanında, Sistem, Onay ve Entegrasyon modülünde yer alır.</p>
+<p>İş akışının adımları. Business Central veritabanında, Sistem ve Onay modülünde yer alır.</p>
 <p class="not">Tablo numarası 1502. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Workflow Step$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Workflow Step]</code>.</p>
 <p>Birincil anahtar: <code>Workflow Code, ID</code></p>
 <h2>Alanlar</h2>
@@ -25,7 +25,7 @@
 <tr><td><code>Entry Point</code></td><td>Başlangıç adımı mı</td><td>Boolean</td></tr>
 <tr><td><code>Previous Workflow Step ID</code></td><td>Önceki adım numarası</td><td>Integer</td></tr>
 <tr><td><code>Next Workflow Step ID</code></td><td>Sonraki adım numarası</td><td>Integer</td></tr>
-<tr><td><code>Type</code></td><td>Tür</td><td>Option</td></tr>
+<tr><td><code>Type</code></td><td>Tür (0 Olay, 1 Yanıt, 2 Alt iş akışı)</td><td>Option</td></tr>
 <tr><td><code>Function Name</code></td><td>İşlev adı</td><td>Code (128)</td></tr>
 <tr><td><code>Argument</code></td><td>Adım bağımsız değişkeni (GUID)</td><td>Guid</td></tr>
 <tr><td><code>Sequence No.</code></td><td>Sıra numarası</td><td>Integer</td></tr>
@@ -38,9 +38,10 @@
 <tr><td><code>Function Name</code></td><td><a href="Workflow_Event.html"><code>Workflow Event</code></a></td><td>Function Name ile eşleşir; Type = Event iken</td></tr>
 <tr><td><code>Function Name</code></td><td><a href="Workflow_Response.html"><code>Workflow Response</code></a></td><td>Function Name ile eşleşir; Type = Response iken</td></tr>
 <tr><td><code>Function Name</code></td><td><a href="Workflow.html"><code>Workflow</code></a></td><td>Code ile eşleşir; Type = Sub-Workflow iken</td></tr>
+<tr><td><code>Argument</code></td><td><a href="Workflow_Step_Argument.html"><code>Workflow Step Argument</code></a></td><td>ID ile eşleşir; Type = Type</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="Workflow_Step_Instance.html"><code>Workflow Step Instance</code></a></p>
+<p><a href="Workflow_Step_Instance.html"><code>Workflow Step Instance</code></a>, <a href="Workflow_Step_Argument.html"><code>Workflow Step Argument</code></a>, <a href="Workflow_Rule.html"><code>Workflow Rule</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/21-sistem.md#workflow-step">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>

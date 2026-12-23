@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Service Item tablosu: Servis ürünü kartı (müşterideki cihaz) | Business Central</title>
-<meta name="description" content="Business Central Service Item tablosu: Servis ürünü kartı (müşterideki cihaz). 81 alanın Türkçe açıklaması ve tipi: No., Serial No., Service Item Group Code, Description, Description 2, Status.">
+<meta name="description" content="Business Central Service Item tablosu: Servis ürünü kartı (müşterideki cihaz). 82 alanın Türkçe açıklaması ve tipi: No., Serial No., Service Item Group Code, Description, Description 2, Status.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Service_Item.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,6 +16,7 @@
 <h1><code>Service Item</code> tablosu</h1>
 <p>Servis ürünü kartı (müşterideki cihaz). Business Central veritabanında, Servis modülünde yer alır.</p>
 <p class="not">Tablo numarası 5940. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Service Item$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Service Item]</code>.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Field Service Integration <code>$1ba1031e-eae9-4f20-b9d2-d19b6d1e3f29</code>.</p>
 <p>Birincil anahtar: <code>No.</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -100,6 +101,7 @@
 <tr><td><code>Sales/Serv. Shpt. Line No.</code></td><td>Satış/servis sevkiyatı satır numarası</td><td>Integer</td></tr>
 <tr><td><code>Shipment Type</code></td><td>Sevkiyat türü (0 Satış, 1 Servis)</td><td>Enum</td></tr>
 <tr><td><code>Ship-to E-Mail</code></td><td>Sevk adresi: e-posta; FlowField, SQL&#x27;de yok, kaynağı Ship-to Address</td><td>Text (80)</td></tr>
+<tr><td><code>Coupled to FS</code></td><td>Field Service kaydıyla eşlendi; FlowField, SQL&#x27;de yok, kaynağı CRM Integration Record; Field Service Integration eklentisi</td><td>Boolean</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -120,7 +122,7 @@
 <tr><td><code>Sales/Serv. Shpt. Line No.</code></td><td><a href="Service_Shipment_Line.html"><code>Service Shipment Line</code></a></td><td>Line No. ile eşleşir; Document No. = Sales/Serv. Shpt. Document No.; Shipment Type = Service iken</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="Sales_Line_Archive.html"><code>Sales Line Archive</code></a>, <a href="Service_Item_Line.html"><code>Service Item Line</code></a>, <a href="Service_Line.html"><code>Service Line</code></a>, <a href="Service_Shipment_Item_Line.html"><code>Service Shipment Item Line</code></a>, <a href="Service_Shipment_Line.html"><code>Service Shipment Line</code></a>, <a href="Service_Invoice_Line.html"><code>Service Invoice Line</code></a>, <a href="Service_Cr_Memo_Line.html"><code>Service Cr.Memo Line</code></a>, <a href="Service_Item_Component.html"><code>Service Item Component</code></a>, <a href="Service_Item_Log.html"><code>Service Item Log</code></a>, <a href="Service_Ledger_Entry.html"><code>Service Ledger Entry</code></a>, <a href="Warranty_Ledger_Entry.html"><code>Warranty Ledger Entry</code></a>, <a href="Service_Contract_Line.html"><code>Service Contract Line</code></a>, <a href="Service_Order_Allocation.html"><code>Service Order Allocation</code></a>, <a href="Loaner_Entry.html"><code>Loaner Entry</code></a>, <a href="Resource_Skill.html"><code>Resource Skill</code></a>, <a href="Service_Comment_Line.html"><code>Service Comment Line</code></a></p>
+<p><a href="Sales_Line_Archive.html"><code>Sales Line Archive</code></a>, <a href="Service_Item_Line.html"><code>Service Item Line</code></a>, <a href="Service_Line.html"><code>Service Line</code></a>, <a href="Service_Shipment_Item_Line.html"><code>Service Shipment Item Line</code></a>, <a href="Service_Shipment_Line.html"><code>Service Shipment Line</code></a>, <a href="Service_Invoice_Line.html"><code>Service Invoice Line</code></a>, <a href="Service_Cr_Memo_Line.html"><code>Service Cr.Memo Line</code></a>, <a href="Service_Item_Component.html"><code>Service Item Component</code></a>, <a href="Service_Item_Log.html"><code>Service Item Log</code></a>, <a href="Service_Ledger_Entry.html"><code>Service Ledger Entry</code></a>, <a href="Warranty_Ledger_Entry.html"><code>Warranty Ledger Entry</code></a>, <a href="Service_Contract_Line.html"><code>Service Contract Line</code></a>, <a href="Service_Order_Allocation.html"><code>Service Order Allocation</code></a>, <a href="Loaner_Entry.html"><code>Loaner Entry</code></a>, <a href="Resource_Skill.html"><code>Resource Skill</code></a>, <a href="Service_Comment_Line.html"><code>Service Comment Line</code></a>, <a href="Service_Item_Line_Archive.html"><code>Service Item Line Archive</code></a>, <a href="Service_Line_Archive.html"><code>Service Line Archive</code></a>, <a href="Service_Order_Allocat_Archive.html"><code>Service Order Allocat. Archive</code></a>, <a href="Filed_Contract_Line.html"><code>Filed Contract Line</code></a>, <a href="Service_Line_Price_Adjmt_.html"><code>Service Line Price Adjmt.</code></a>, <a href="Troubleshooting_Setup.html"><code>Troubleshooting Setup</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/15-servis.md#service-item">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
