@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bank Account table: Bank account card (cash accounts are usually kept here too) | Business Central</title>
+<meta name="description" content="Business Central table Bank Account: Bank account card (cash accounts are usually kept here too). Descriptions and types of its 80 fields: No., Name, Search Name, Name 2, Address, Address 2.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Bank_Account.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Bank_Account.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Bank_Account.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Bank Account", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Bank_Account.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m3">Banking and Payments</a></nav>
+<h1><code>Bank Account</code> table</h1>
+<p>Bank account card (cash accounts are usually kept here too). Part of the Banking and Payments module in the Business Central database.</p>
+<p class="not">Table number 270. SQL name: <code>[COMPANY NAME$Bank Account$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Bank Account]</code> in NAV (if that version has it).</p>
+<p class="not">The balance is a FlowField: sum <code>Amount</code> in <code>Bank Account Ledger Entry</code>. There is no separate table for cash accounts.</p>
+<p>Primary key: <code>No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Number of the bank account</td><td>Code (20)</td></tr>
+<tr><td><code>Name</code></td><td>Name shown for the record</td><td>Text (100)</td></tr>
+<tr><td><code>Search Name</code></td><td>Alternative name used when searching</td><td>Code (100)</td></tr>
+<tr><td><code>Name 2</code></td><td>Second name line</td><td>Text (50)</td></tr>
+<tr><td><code>Address</code></td><td>Street address</td><td>Text (100)</td></tr>
+<tr><td><code>Address 2</code></td><td>Second address line</td><td>Text (50)</td></tr>
+<tr><td><code>City</code></td><td>City in the address</td><td>Text (30)</td></tr>
+<tr><td><code>Contact</code></td><td>Name of the contact person</td><td>Text (100)</td></tr>
+<tr><td><code>Phone No.</code></td><td>Phone</td><td>Text (30)</td></tr>
+<tr><td><code>Telex No.</code></td><td>Telex number (old field)</td><td>Text (20)</td></tr>
+<tr><td><code>Bank Account No.</code></td><td>Number of the bank account</td><td>Text (30)</td></tr>
+<tr><td><code>Transit No.</code></td><td>Transit number</td><td>Text (20)</td></tr>
+<tr><td><code>Territory Code</code></td><td>Sales territory it belongs to</td><td>Code (10)</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td>Value code of global dimension 1</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td>Value code of global dimension 2</td><td>Code (20)</td></tr>
+<tr><td><code>Chain Name</code></td><td>Chain name</td><td>Code (10)</td></tr>
+<tr><td><code>Min. Balance</code></td><td>Minimum balance</td><td>Decimal</td></tr>
+<tr><td><code>Bank Acc. Posting Group</code></td><td>Bank account posting group</td><td>Code (20)</td></tr>
+<tr><td><code>Currency Code</code></td><td>Currency code (blank: local currency)</td><td>Code (10)</td></tr>
+<tr><td><code>Language Code</code></td><td>Language used for texts and documents</td><td>Code (10)</td></tr>
+<tr><td><code>Format Region</code></td><td>Region for number and date formats</td><td>Text (80)</td></tr>
+<tr><td><code>Statistics Group</code></td><td>Group used in statistics</td><td>Integer</td></tr>
+<tr><td><code>Our Contact Code</code></td><td>Code of our responsible person</td><td>Code (20)</td></tr>
+<tr><td><code>Country/Region Code</code></td><td>Country or region in the address</td><td>Code (10)</td></tr>
+<tr><td><code>Amount</code></td><td>Amount, usually in the document currency</td><td>Decimal</td></tr>
+<tr><td><code>Comment</code></td><td>Has comments; FlowField, not in SQL, calculated from Comment Line</td><td>Boolean</td></tr>
+<tr><td><code>Blocked</code></td><td>Not allowed to be used in new transactions</td><td>Boolean</td></tr>
+<tr><td><code>Last Statement No.</code></td><td>Number of the last statement</td><td>Code (20)</td></tr>
+<tr><td><code>Last Payment Statement No.</code></td><td>Last payment statement number</td><td>Code (20)</td></tr>
+<tr><td><code>Pmt. Rec. No. Series</code></td><td>Number series for payment reconciliations</td><td>Code (20)</td></tr>
+<tr><td><code>Last Date Modified</code></td><td>Date last changed</td><td>Date</td></tr>
+<tr><td><code>Date Filter</code></td><td>Date filter; FlowFilter, not in SQL</td><td>Date</td></tr>
+<tr><td><code>Global Dimension 1 Filter</code></td><td>Filter on global dimension 1; FlowFilter, not in SQL</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 2 Filter</code></td><td>Filter on global dimension 2; FlowFilter, not in SQL</td><td>Code (20)</td></tr>
+<tr><td><code>Balance</code></td><td>Balance; FlowField, not in SQL, calculated from Bank Account Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Balance (LCY)</code></td><td>Balance, in local currency; FlowField, not in SQL, calculated from Bank Account Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Net Change</code></td><td>Net change in the period; FlowField, not in SQL, calculated from Bank Account Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Net Change (LCY)</code></td><td>Net change in the period, in local currency; FlowField, not in SQL, calculated from Bank Account Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Total on Checks</code></td><td>Total of the checks; FlowField, not in SQL, calculated from Check Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Use as Default for Currency</code></td><td>Default for this currency</td><td>Boolean</td></tr>
+<tr><td><code>Fax No.</code></td><td>Fax</td><td>Text (30)</td></tr>
+<tr><td><code>Telex Answer Back</code></td><td>Telex answer back code</td><td>Text (20)</td></tr>
+<tr><td><code>Post Code</code></td><td>Postal code</td><td>Code (20)</td></tr>
+<tr><td><code>County</code></td><td>County or state</td><td>Text (30)</td></tr>
+<tr><td><code>Last Check No.</code></td><td>Last check number</td><td>Code (20)</td></tr>
+<tr><td><code>Balance Last Statement</code></td><td>Balance on the last statement</td><td>Decimal</td></tr>
+<tr><td><code>Balance at Date</code></td><td>Balance at date; FlowField, not in SQL, calculated from Bank Account Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Balance at Date (LCY)</code></td><td>Balance at date, in local currency; FlowField, not in SQL, calculated from Bank Account Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Debit Amount</code></td><td>Amount if the entry is a debit; FlowField, not in SQL, calculated from Bank Account Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Credit Amount</code></td><td>Amount if the entry is a credit; FlowField, not in SQL, calculated from Bank Account Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Debit Amount (LCY)</code></td><td>Debit amount, in local currency; FlowField, not in SQL, calculated from Bank Account Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Credit Amount (LCY)</code></td><td>Credit amount, in local currency; FlowField, not in SQL, calculated from Bank Account Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Bank Branch No.</code></td><td>Bank branch code</td><td>Text (20)</td></tr>
+<tr><td><code>E-Mail</code></td><td>Email address</td><td>Text (80)</td></tr>
+<tr><td><code>Home Page</code></td><td>Website</td><td>Text (255)</td></tr>
+<tr><td><code>No. Series</code></td><td>Number series the number was taken from</td><td>Code (20)</td></tr>
+<tr><td><code>Check Report ID</code></td><td>Number of the check report</td><td>Integer</td></tr>
+<tr><td><code>Check Report Name</code></td><td>Name of the check report; FlowField, not in SQL, calculated from AllObjWithCaption</td><td>Text (250)</td></tr>
+<tr><td><code>IBAN</code></td><td>IBAN</td><td>Code (50)</td></tr>
+<tr><td><code>SWIFT Code</code></td><td>International bank code (BIC)</td><td>Code (20)</td></tr>
+<tr><td><code>Bank Statement Import Format</code></td><td>Format for importing bank statements</td><td>Code (20)</td></tr>
+<tr><td><code>Credit Transfer Msg. Nos.</code></td><td>Number series for credit transfer messages</td><td>Code (20)</td></tr>
+<tr><td><code>Direct Debit Msg. Nos.</code></td><td>Number series for direct debit messages</td><td>Code (20)</td></tr>
+<tr><td><code>SEPA Direct Debit Exp. Format</code></td><td>SEPA direct debit file format</td><td>Code (20)</td></tr>
+<tr><td><code>Bank Stmt. Service Record ID</code></td><td>Registration for the bank statement service</td><td>RecordId</td></tr>
+<tr><td><code>Transaction Import Timespan</code></td><td>Range of days to import</td><td>Integer</td></tr>
+<tr><td><code>Automatic Stmt. Import Enabled</code></td><td>Import statements automatically</td><td>Boolean</td></tr>
+<tr><td><code>IntercompanyEnable</code></td><td>Open for intercompany use</td><td>Boolean</td></tr>
+<tr><td><code>Image</code></td><td>Image (media)</td><td>Media</td></tr>
+<tr><td><code>Creditor No.</code></td><td>Number that identifies the vendor in payments</td><td>Code (35)</td></tr>
+<tr><td><code>Payment Export Format</code></td><td>Payment file format</td><td>Code (20)</td></tr>
+<tr><td><code>Bank Clearing Code</code></td><td>Bank clearing code</td><td>Text (50)</td></tr>
+<tr><td><code>Bank Clearing Standard</code></td><td>Bank clearing standard</td><td>Text (50)</td></tr>
+<tr><td><code>Match Tolerance Type</code></td><td>Match tolerance type (0 Percentage, 1 Amount)</td><td>Option</td></tr>
+<tr><td><code>Match Tolerance Value</code></td><td>Match tolerance value</td><td>Decimal</td></tr>
+<tr><td><code>Disable Automatic Pmt Matching</code></td><td>Turn off automatic payment application</td><td>Boolean</td></tr>
+<tr><td><code>Disable Bank Rec. Optimization</code></td><td>Turn off the bank reconciliation improvement</td><td>Boolean</td></tr>
+<tr><td><code>Positive Pay Export Code</code></td><td>Positive Pay file code</td><td>Code (20)</td></tr>
+<tr><td><code>Check Transmitted</code></td><td>Check has been transmitted</td><td>Boolean</td></tr>
+<tr><td><code>Mobile Phone No.</code></td><td>Mobile phone</td><td>Text (30)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>City</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>Matches City; when Country/Region Code = &#x27;&#x27;</td></tr>
+<tr><td><code>Territory Code</code></td><td><a href="Territory.html"><code>Territory</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 1</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 2</td></tr>
+<tr><td><code>Bank Acc. Posting Group</code></td><td><a href="Bank_Account_Posting_Group.html"><code>Bank Account Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Language Code</code></td><td><a href="Language.html"><code>Language</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Our Contact Code</code></td><td><a href="Salesperson_Purchaser.html"><code>Salesperson/Purchaser</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Pmt. Rec. No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Post Code</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>Matches the key; when Country/Region Code = &#x27;&#x27;</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>SWIFT Code</code></td><td><a href="SWIFT_Code.html"><code>SWIFT Code</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Bank Statement Import Format</code></td><td><a href="Bank_Export_Import_Setup.html"><code>Bank Export/Import Setup</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Credit Transfer Msg. Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Direct Debit Msg. Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>SEPA Direct Debit Exp. Format</code></td><td><a href="Bank_Export_Import_Setup.html"><code>Bank Export/Import Setup</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Payment Export Format</code></td><td><a href="Bank_Export_Import_Setup.html"><code>Bank Export/Import Setup</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Bank Clearing Standard</code></td><td><a href="Bank_Clearing_Standard.html"><code>Bank Clearing Standard</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Positive Pay Export Code</code></td><td><a href="Bank_Export_Import_Setup.html"><code>Bank Export/Import Setup</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="G_L_Entry.html"><code>G/L Entry</code></a>, <a href="Gen_Journal_Line.html"><code>Gen. Journal Line</code></a>, <a href="Gen_Journal_Batch.html"><code>Gen. Journal Batch</code></a>, <a href="Gen_Journal_Template.html"><code>Gen. Journal Template</code></a>, <a href="Posted_Gen_Journal_Batch.html"><code>Posted Gen. Journal Batch</code></a>, <a href="Posted_Gen_Journal_Line.html"><code>Posted Gen. Journal Line</code></a>, <a href="Standard_General_Journal_Line.html"><code>Standard General Journal Line</code></a>, <a href="Reversal_Entry.html"><code>Reversal Entry</code></a>, <a href="Exch_Rate_Adjmt_Ledg_Entry.html"><code>Exch. Rate Adjmt. Ledg. Entry</code></a>, <a href="Alloc_Account_Distribution.html"><code>Alloc. Account Distribution</code></a>, <a href="Cust_Ledger_Entry.html"><code>Cust. Ledger Entry</code></a>, <a href="Reminder_Header.html"><code>Reminder Header</code></a>, <a href="Issued_Reminder_Header.html"><code>Issued Reminder Header</code></a>, <a href="Finance_Charge_Memo_Header.html"><code>Finance Charge Memo Header</code></a>, <a href="Issued_Fin_Charge_Memo_Header.html"><code>Issued Fin. Charge Memo Header</code></a>, <a href="Vendor_Ledger_Entry.html"><code>Vendor Ledger Entry</code></a>, <a href="Bank_Account_Ledger_Entry.html"><code>Bank Account Ledger Entry</code></a>, <a href="Check_Ledger_Entry.html"><code>Check Ledger Entry</code></a>, <a href="Bank_Acc_Reconciliation.html"><code>Bank Acc. Reconciliation</code></a>, <a href="Bank_Acc_Reconciliation_Line.html"><code>Bank Acc. Reconciliation Line</code></a>, <a href="Bank_Account_Statement.html"><code>Bank Account Statement</code></a>, <a href="Bank_Account_Statement_Line.html"><code>Bank Account Statement Line</code></a>, <a href="Applied_Payment_Entry.html"><code>Applied Payment Entry</code></a>, <a href="Posted_Payment_Recon_Hdr.html"><code>Posted Payment Recon. Hdr</code></a>, <a href="Posted_Payment_Recon_Line.html"><code>Posted Payment Recon. Line</code></a>, <a href="Text_to_Account_Mapping.html"><code>Text-to-Account Mapping</code></a>, <a href="Payment_Method.html"><code>Payment Method</code></a>, <a href="Payment_Registration_Setup.html"><code>Payment Registration Setup</code></a>, <a href="Credit_Transfer_Register.html"><code>Credit Transfer Register</code></a>, <a href="Direct_Debit_Collection.html"><code>Direct Debit Collection</code></a>, <a href="Online_Bank_Acc_Link.html"><code>Online Bank Acc. Link</code></a>, <a href="Positive_Pay_Entry.html"><code>Positive Pay Entry</code></a>, <a href="Positive_Pay_Entry_Detail.html"><code>Positive Pay Entry Detail</code></a>, <a href="Payment_Matching_Details.html"><code>Payment Matching Details</code></a>, <a href="Sales_Header.html"><code>Sales Header</code></a>, <a href="Sales_Shipment_Header.html"><code>Sales Shipment Header</code></a>, <a href="Sales_Invoice_Header.html"><code>Sales Invoice Header</code></a>, <a href="Sales_Cr_Memo_Header.html"><code>Sales Cr.Memo Header</code></a>, <a href="Return_Receipt_Header.html"><code>Return Receipt Header</code></a>, <a href="Sales_Header_Archive.html"><code>Sales Header Archive</code></a>, <a href="Purchase_Header.html"><code>Purchase Header</code></a>, <a href="Purch_Rcpt_Header.html"><code>Purch. Rcpt. Header</code></a>, <a href="Purch_Inv_Header.html"><code>Purch. Inv. Header</code></a>, <a href="Purch_Cr_Memo_Hdr_.html"><code>Purch. Cr. Memo Hdr.</code></a>, <a href="Return_Shipment_Header.html"><code>Return Shipment Header</code></a>, <a href="Purchase_Header_Archive.html"><code>Purchase Header Archive</code></a>, <a href="FA_Ledger_Entry.html"><code>FA Ledger Entry</code></a>, <a href="Maintenance_Ledger_Entry.html"><code>Maintenance Ledger Entry</code></a>, <a href="Employee_Ledger_Entry.html"><code>Employee Ledger Entry</code></a>, <a href="Service_Header.html"><code>Service Header</code></a>, <a href="Service_Shipment_Header.html"><code>Service Shipment Header</code></a>, <a href="Service_Invoice_Header.html"><code>Service Invoice Header</code></a>, <a href="Service_Cr_Memo_Header.html"><code>Service Cr.Memo Header</code></a>, <a href="Service_Header_Archive.html"><code>Service Header Archive</code></a>, <a href="Contact_Business_Relation.html"><code>Contact Business Relation</code></a>, <a href="IC_Inbox_Jnl_Line.html"><code>IC Inbox Jnl. Line</code></a>, <a href="Handled_IC_Inbox_Jnl_Line.html"><code>Handled IC Inbox Jnl. Line</code></a>, <a href="Comment_Line.html"><code>Comment Line</code></a>, <a href="Expense_Report_Line.html"><code>Expense Report Line</code></a>, <a href="Posted_Expense_Report_Line.html"><code>Posted Expense Report Line</code></a>, <a href="EA_Corp_Card_Provider.html"><code>EA Corp Card Provider</code></a>, <a href="EA_Corp_Card_Settlement.html"><code>EA Corp Card Settlement</code></a>, <a href="Withholding_Tax_Posting_Setup.html"><code>Withholding Tax Posting Setup</code></a>, <a href="Bank_Deposit_Header.html"><code>Bank Deposit Header</code></a>, <a href="Posted_Bank_Deposit_Header.html"><code>Posted Bank Deposit Header</code></a>, <a href="Posted_Bank_Deposit_Line.html"><code>Posted Bank Deposit Line</code></a>, <a href="Bank_Acc_Comment_Line.html"><code>Bank Acc. Comment Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/04-banka-odeme.md#bank-account">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Bank_Account.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Usage Data Supp. Subscription table: Subscriptions at the supplier and what they are matched to | Business Central</title>
+<meta name="description" content="Business Central table Usage Data Supp. Subscription: Subscriptions at the supplier and what they are matched to. Descriptions and types of its 25 fields: Entry No., Supplier No., Supplier Description, Customer No., Customer Name, Subscription Header No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Usage_Data_Supp_Subscription.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Usage_Data_Supp_Subscription.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Usage_Data_Supp_Subscription.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Usage Data Supp. Subscription", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Usage_Data_Supp_Subscription.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m24">Subscription and Contract Billing</a></nav>
+<h1><code>Usage Data Supp. Subscription</code> table</h1>
+<p>Subscriptions at the supplier and what they are matched to. Part of the Subscription and Contract Billing module in the Business Central database.</p>
+<p class="not">Table number 8016. SQL name: <code>[COMPANY NAME$Usage Data Supp_ Subscription$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c]</code> (Subscription Billing app).</p>
+<p>Primary key: <code>Entry No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Entry No.</code></td><td>Running number that identifies the entry</td><td>Integer</td></tr>
+<tr><td><code>Supplier No.</code></td><td>Supplier of the usage data</td><td>Code (20)</td></tr>
+<tr><td><code>Supplier Description</code></td><td>Supplier description; FlowField, not in SQL, calculated from Usage Data Supplier</td><td>Text (80)</td></tr>
+<tr><td><code>Customer No.</code></td><td>Number of the customer card</td><td>Code (20)</td></tr>
+<tr><td><code>Customer Name</code></td><td>Customer name; FlowField, not in SQL, calculated from Customer</td><td>Text (100)</td></tr>
+<tr><td><code>Subscription Header No.</code></td><td>Subscription number</td><td>Code (20)</td></tr>
+<tr><td><code>Subscription Line Entry No.</code></td><td>Entry number of the subscription line</td><td>Integer</td></tr>
+<tr><td><code>Product Name</code></td><td>Product name</td><td>Text (100)</td></tr>
+<tr><td><code>Status</code></td><td>Stage the record is in (0 None, 1 Active, 2 Suspended, 3 Deleted, 4 Inactive, 5 Waiting for cancellation)</td><td>Enum</td></tr>
+<tr><td><code>Billing Cycle</code></td><td>Billing period (0 None, 1 Month, 2 Year)</td><td>Enum</td></tr>
+<tr><td><code>Quantity</code></td><td>Number of units</td><td>Decimal</td></tr>
+<tr><td><code>Start Date</code></td><td>First day it is valid or takes place</td><td>Date</td></tr>
+<tr><td><code>End Date</code></td><td>Last day it is valid or takes place</td><td>Date</td></tr>
+<tr><td><code>Supplier Reference Entry No.</code></td><td>Entry number of the supplier reference</td><td>Integer</td></tr>
+<tr><td><code>Supplier Reference</code></td><td>Supplier reference</td><td>Text (80)</td></tr>
+<tr><td><code>Customer ID</code></td><td>Customer ID</td><td>Text (80)</td></tr>
+<tr><td><code>Customer Description</code></td><td>Customer description</td><td>Text (100)</td></tr>
+<tr><td><code>Product ID</code></td><td>Product ID</td><td>Text (80)</td></tr>
+<tr><td><code>Processing Status</code></td><td>Processing stage (0 None, 1 Ok, 2 Error, 3 Closed)</td><td>Enum</td></tr>
+<tr><td><code>Unit Type</code></td><td>Unit type</td><td>Text (80)</td></tr>
+<tr><td><code>Connect to Sub. Header No.</code></td><td>Subscription to connect</td><td>Code (20)</td></tr>
+<tr><td><code>Connect to Sub. Header Method</code></td><td>How it is linked to a subscription (0 None, 1 Existing Subscription Lines, 2 New Subscription Lines)</td><td>Enum</td></tr>
+<tr><td><code>Connect to Sub. Header at Date</code></td><td>Date it was linked to the subscription</td><td>Date</td></tr>
+<tr><td><code>Reason (Preview)</code></td><td>Preview of the error cause</td><td>Text (80)</td></tr>
+<tr><td><code>Reason</code></td><td>Explanation of why it happened</td><td>Blob</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Supplier No.</code></td><td><a href="Usage_Data_Supplier.html"><code>Usage Data Supplier</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Customer No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Subscription Line Entry No.</code></td><td><a href="Subscription_Line.html"><code>Subscription Line</code></a></td><td>Matches Entry No.</td></tr>
+<tr><td><code>Supplier Reference Entry No.</code></td><td><a href="Usage_Data_Supplier_Reference.html"><code>Usage Data Supplier Reference</code></a></td><td>Matches Entry No.</td></tr>
+<tr><td><code>Connect to Sub. Header No.</code></td><td><a href="Subscription_Header.html"><code>Subscription Header</code></a></td><td>Matches No.; End-User Customer No. = Customer No.</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/25-abonelik.md#usage-data-supp-subscription">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Usage_Data_Supp_Subscription.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

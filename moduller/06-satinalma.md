@@ -445,7 +445,7 @@ Açık satınalma belgesi satırları
 | `Deferral Code` | Code | 10 | Erteleme şablonu kodu | 1700 |
 | `Returns Deferral Start Date` | Date |  | İadede erteleme başlangıç tarihi | 1702 |
 | `Selected Alloc. Account No.` | Code | 20 | Seçilen dağıtım hesabı | 2675 |
-| `Alloc. Acc. Modified by User` | Boolean |  | Dağıtım kullanıcı tarafından değiştirildi; FlowField, SQL'de yok, kaynağı Microsoft | 2677 |
+| `Alloc. Acc. Modified by User` | Boolean |  | Dağıtım kullanıcı tarafından değiştirildi; FlowField, SQL'de yok | 2677 |
 | `Allocation Account No.` | Code | 20 | Dağıtım hesabı numarası | 2678 |
 | `Alloc. Purch. Line SystemId` | Guid |  | Dağıtılan alış satırının SystemId değeri | 2679 |
 | `Invoicing From Line SystemId` | Guid |  | Faturalanan satırın SystemId değeri | 2700 |

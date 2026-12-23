@@ -2186,7 +2186,7 @@ Zaman çizelgesi satırları
 | `Posted` | Boolean |  | Kaydedildi | 23 |
 | `Comment` | Boolean |  | Yorum var mı; FlowField, SQL'de yok, kaynağı Time Sheet Comment Line | 26 |
 | `Dimension Set ID` | Integer |  | Boyut kümesi numarası | 480 |
-| `Job Id` | Guid |  | Projede kaydının SystemId değeri | 8002 |
+| `Job Id` | Guid |  | Proje kaydının SystemId değeri | 8002 |
 
 **İlişkiler**
 
@@ -2231,7 +2231,7 @@ Zaman çizelgesinin günlük saatleri
 | `Posted` | Boolean |  | Kaydedildi | 23 |
 | `Dimension Set ID` | Integer |  | Boyut kümesi numarası | 480 |
 | `Last Modified DateTime` | DateTime |  | Son değişiklik tarihi ve saati | 8001 |
-| `Job Id` | Guid |  | Projede kaydının SystemId değeri | 8002 |
+| `Job Id` | Guid |  | Proje kaydının SystemId değeri | 8002 |
 | `Service Order No.` | Code | 20 | Servis siparişi numarası | 13 |
 | `Service Order Line No.` | Integer |  | Servis siparişi satır numarası | 14 |
 

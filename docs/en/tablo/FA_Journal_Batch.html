@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FA Journal Batch table: Fixed asset journal batches | Business Central</title>
+<meta name="description" content="Business Central table FA Journal Batch: Fixed asset journal batches. Descriptions and types of its 8 fields: Journal Template Name, Name, Description, Reason Code, No. Series, Posting No. Series.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/FA_Journal_Batch.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/FA_Journal_Batch.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/FA_Journal_Batch.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "FA Journal Batch", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/FA_Journal_Batch.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m12">Fixed Assets</a></nav>
+<h1><code>FA Journal Batch</code> table</h1>
+<p>Fixed asset journal batches. Part of the Fixed Assets module in the Business Central database.</p>
+<p class="not">Table number 5620. SQL name: <code>[COMPANY NAME$FA Journal Batch$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$FA Journal Batch]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Journal Template Name, Name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Journal Template Name</code></td><td>Name of the journal template</td><td>Code (10)</td></tr>
+<tr><td><code>Name</code></td><td>Name shown for the record</td><td>Code (10)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Reason Code</code></td><td>Code that explains why the entry was made</td><td>Code (10)</td></tr>
+<tr><td><code>No. Series</code></td><td>Number series the number was taken from</td><td>Code (20)</td></tr>
+<tr><td><code>Posting No. Series</code></td><td>Number series for posting</td><td>Code (20)</td></tr>
+<tr><td><code>Recurring</code></td><td>Recurring or duplicate; FlowField, not in SQL, calculated from FA Journal Template</td><td>Boolean</td></tr>
+<tr><td><code>No. of Lines</code></td><td>Number of lines; FlowField, not in SQL, calculated from FA Journal Line</td><td>Integer</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Journal Template Name</code></td><td><a href="FA_Journal_Template.html"><code>FA Journal Template</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>Reason Code</code></td><td><a href="Reason_Code.html"><code>Reason Code</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Posting No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="FA_Journal_Line.html"><code>FA Journal Line</code></a>, <a href="FA_Journal_Setup.html"><code>FA Journal Setup</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/13-duran-varlik.md#fa-journal-batch">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/FA_Journal_Batch.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

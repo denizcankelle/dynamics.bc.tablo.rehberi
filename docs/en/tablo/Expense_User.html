@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Expense User table: Users who can enter expenses | Business Central</title>
+<meta name="description" content="Business Central table Expense User: Users who can enter expenses. Descriptions and types of its 22 fields: No., Employee No., Name, E-mail, Job Title, Expense Team Code.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Expense_User.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Expense_User.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Expense_User.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Expense User", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Expense_User.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m27">Employee Expenses</a></nav>
+<h1><code>Expense User</code> table</h1>
+<p>Users who can enter expenses. Part of the Employee Expenses module in the Business Central database.</p>
+<p class="not">Table number 6923. SQL name: <code>[COMPANY NAME$Expense User$66efe10c-8033-403b-a86d-77c0887178ba]</code> (Expense Agent app).</p>
+<p>Primary key: <code>No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Number that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Employee No.</code></td><td>Number of the employee card</td><td>Code (20)</td></tr>
+<tr><td><code>Name</code></td><td>Name shown for the record</td><td>Text (100)</td></tr>
+<tr><td><code>E-mail</code></td><td>Email address</td><td>Text (80)</td></tr>
+<tr><td><code>Job Title</code></td><td>Position of the person in the company</td><td>Text (30)</td></tr>
+<tr><td><code>Expense Team Code</code></td><td>Expense team code</td><td>Code (20)</td></tr>
+<tr><td><code>Team Manager</code></td><td>Team manager</td><td>Boolean</td></tr>
+<tr><td><code>Entra Id</code></td><td>Microsoft Entra ID</td><td>Guid</td></tr>
+<tr><td><code>Can Approve</code></td><td>Can approve</td><td>Boolean</td></tr>
+<tr><td><code>Is a System User</code></td><td>Whether the person is a system user; FlowField, not in SQL, calculated from User</td><td>Boolean</td></tr>
+<tr><td><code>Resource No.</code></td><td>Number of the source or resource; FlowField, not in SQL, calculated from Employee</td><td>Code (20)</td></tr>
+<tr><td><code>User Id For Approvals</code></td><td>User ID used for approvals</td><td>Code (50)</td></tr>
+<tr><td><code>Employee Status</code></td><td>Status of the employee (0 Active, 1 Inactive, 2 Terminated); FlowField, not in SQL, calculated from Employee</td><td>Enum</td></tr>
+<tr><td><code>Approver No.</code></td><td>Number of the approver; FlowField, not in SQL, calculated from Expense Approval Setup</td><td>Code (20)</td></tr>
+<tr><td><code>Approver Name</code></td><td>Name of the approver; FlowField, not in SQL, calculated from Expense User</td><td>Text (100)</td></tr>
+<tr><td><code>No. Series</code></td><td>Number series the number was taken from</td><td>Code (20)</td></tr>
+<tr><td><code>Welcome Email Sent</code></td><td>Welcome email has been sent; to be removed</td><td>Boolean</td></tr>
+<tr><td><code>Welcome Email Sent At</code></td><td>Time the welcome email was sent</td><td>DateTime</td></tr>
+<tr><td><code>Welcome Email Status</code></td><td>Status of the welcome email</td><td>Option</td></tr>
+<tr><td><code>Welcome Correlation Id</code></td><td>Tracking ID of the welcome email</td><td>Guid</td></tr>
+<tr><td><code>Approval Limit (LCY)</code></td><td>Approval limit, in local currency</td><td>Integer</td></tr>
+<tr><td><code>Unlimited Approval</code></td><td>Unlimited approval</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Employee No.</code></td><td><a href="Employee.html"><code>Employee</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Expense Team Code</code></td><td><a href="Expense_Team.html"><code>Expense Team</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>User Id For Approvals</code></td><td><a href="User_Setup.html"><code>User Setup</code></a></td><td>Matches User ID</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Gen_Journal_Line.html"><code>Gen. Journal Line</code></a>, <a href="Spend_Request.html"><code>Spend Request</code></a>, <a href="Expense.html"><code>Expense</code></a>, <a href="Expense_Report_Header.html"><code>Expense Report Header</code></a>, <a href="Expense_Report_Line.html"><code>Expense Report Line</code></a>, <a href="Posted_Expense_Report_Header.html"><code>Posted Expense Report Header</code></a>, <a href="Posted_Expense_Report_Line.html"><code>Posted Expense Report Line</code></a>, <a href="Expense_Ledger_Entry.html"><code>Expense Ledger Entry</code></a>, <a href="Traveler.html"><code>Traveler</code></a>, <a href="Expense_Approval_Setup.html"><code>Expense Approval Setup</code></a>, <a href="Expense_Alternate_Approver.html"><code>Expense Alternate Approver</code></a>, <a href="Expense_Agent_Setup.html"><code>Expense Agent Setup</code></a>, <a href="EA_Corp_Card.html"><code>EA Corp Card</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/28-masraf.md#expense-user">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Expense_User.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

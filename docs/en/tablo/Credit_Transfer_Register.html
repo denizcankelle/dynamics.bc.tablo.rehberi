@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Credit Transfer Register table: Register of credit transfer files | Business Central</title>
+<meta name="description" content="Business Central table Credit Transfer Register: Register of credit transfer files. Descriptions and types of its 9 fields: No., Identifier, Created Date-Time, Created by User, Status, No. of Transfers.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Credit_Transfer_Register.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Credit_Transfer_Register.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Credit_Transfer_Register.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Credit Transfer Register", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Credit_Transfer_Register.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m3">Banking and Payments</a></nav>
+<h1><code>Credit Transfer Register</code> table</h1>
+<p>Register of credit transfer files. Part of the Banking and Payments module in the Business Central database.</p>
+<p class="not">Table number 1205. SQL name: <code>[COMPANY NAME$Credit Transfer Register$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Credit Transfer Register]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Number that identifies the record</td><td>Integer</td></tr>
+<tr><td><code>Identifier</code></td><td>Identifier</td><td>Code (20)</td></tr>
+<tr><td><code>Created Date-Time</code></td><td>Date and time created</td><td>DateTime</td></tr>
+<tr><td><code>Created by User</code></td><td>User who created it</td><td>Code (50)</td></tr>
+<tr><td><code>Status</code></td><td>Stage the record is in (0 Canceled, 1 File Created, 2 File Re-exported)</td><td>Option</td></tr>
+<tr><td><code>No. of Transfers</code></td><td>Number of transfers; FlowField, not in SQL, calculated from Credit Transfer Entry</td><td>Integer</td></tr>
+<tr><td><code>From Bank Account No.</code></td><td>Number of the sender&#x27;s bank account</td><td>Code (20)</td></tr>
+<tr><td><code>From Bank Account Name</code></td><td>Name of the sender&#x27;s bank account; FlowField, not in SQL, calculated from Bank Account</td><td>Text (100)</td></tr>
+<tr><td><code>Exported File</code></td><td>File that was generated</td><td>Blob</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Created by User</code></td><td><a href="User.html"><code>User</code></a></td><td>Matches User Name</td></tr>
+<tr><td><code>From Bank Account No.</code></td><td><a href="Bank_Account.html"><code>Bank Account</code></a></td><td>Matches No.</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Credit_Transfer_Entry.html"><code>Credit Transfer Entry</code></a>, <a href="Credit_Trans_Re_export_History.html"><code>Credit Trans Re-export History</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/04-banka-odeme.md#credit-transfer-register">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Credit_Transfer_Register.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

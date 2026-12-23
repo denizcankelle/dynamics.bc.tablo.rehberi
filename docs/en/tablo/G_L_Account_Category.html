@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>G/L Account Category table: G/L account categories and subcategories | Business Central</title>
+<meta name="description" content="Business Central table G/L Account Category: G/L account categories and subcategories. Descriptions and types of its 11 fields: Entry No., Parent Entry No., Sibling Sequence No., Presentation Order, Indentation, Description.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/G_L_Account_Category.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/G_L_Account_Category.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/G_L_Account_Category.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "G/L Account Category", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/G_L_Account_Category.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m0">Finance and General Ledger</a></nav>
+<h1><code>G/L Account Category</code> table</h1>
+<p>G/L account categories and subcategories. Part of the Finance and General Ledger module in the Business Central database.</p>
+<p class="not">Table number 570. SQL name: <code>[COMPANY NAME$G_L Account Category$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$G_L Account Category]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Entry No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Entry No.</code></td><td>Running number that identifies the entry</td><td>Integer</td></tr>
+<tr><td><code>Parent Entry No.</code></td><td>Number of the parent record</td><td>Integer</td></tr>
+<tr><td><code>Sibling Sequence No.</code></td><td>Sequence number within the same level</td><td>Integer</td></tr>
+<tr><td><code>Presentation Order</code></td><td>Display order</td><td>Text (100)</td></tr>
+<tr><td><code>Indentation</code></td><td>Indentation level</td><td>Integer</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (80)</td></tr>
+<tr><td><code>Account Category</code></td><td>Category of the account in reports (0 blank, 1 Assets, 2 Liabilities, 3 Equity, 4 Income, 5 Cost of Goods Sold, 6 Expense)</td><td>Option</td></tr>
+<tr><td><code>Income/Balance</code></td><td>Income statement or balance sheet account (0 Income Statement, 1 Balance Sheet)</td><td>Enum</td></tr>
+<tr><td><code>Additional Report Definition</code></td><td>Additional report definition (0 blank, 1 Operating Activities, 2 Investing Activities, 3 Financing Activities, 4 Cash Accounts, 5 Retained Earnings, 6 Distribution to Shareholders)</td><td>Option</td></tr>
+<tr><td><code>System Generated</code></td><td>Created by the system</td><td>Boolean</td></tr>
+<tr><td><code>Has Children</code></td><td>Has child records; FlowField, not in SQL, calculated from G/L Account Category</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="G_L_Account.html"><code>G/L Account</code></a>, <a href="General_Ledger_Setup.html"><code>General Ledger Setup</code></a>, <a href="Acc_Schedule_Line.html"><code>Acc. Schedule Line</code></a>, <a href="Account_Category.html"><code>Account Category</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/01-finans.md#gl-account-category">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/G_L_Account_Category.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

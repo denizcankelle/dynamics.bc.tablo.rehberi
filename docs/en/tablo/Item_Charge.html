@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Item Charge table: Item charge types (freight, insurance, customs) | Business Central</title>
+<meta name="description" content="Business Central table Item Charge: Item charge types (freight, insurance, customs). Descriptions and types of its 18 fields: No., Description, Gen. Prod. Posting Group, Tax Group Code, VAT Prod. Posting Group, Search Description.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Item_Charge.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Item_Charge.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Item_Charge.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Item Charge", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Item_Charge.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m7">Inventory</a></nav>
+<h1><code>Item Charge</code> table</h1>
+<p>Item charge types (freight, insurance, customs). Part of the Inventory module in the Business Central database.</p>
+<p class="not">Table number 5800. SQL name: <code>[COMPANY NAME$Item Charge$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Item Charge]</code> in NAV (if that version has it).</p>
+<p class="not">Fields added by official extensions are at the end of the list; they exist only if the extension is installed. In SQL, the app ID is appended to the column name: E-Document Core <code>$e1d97edc-c239-46b4-8d84-6368bdf67c8b</code>; Sustainability <code>$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af</code>; Service Declaration <code>$e2ae191d-8829-44c3-a373-3749a2742d4d</code>.</p>
+<p>Primary key: <code>No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Item charge such as freight or insurance</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Gen. Prod. Posting Group</code></td><td>General product posting group</td><td>Code (20)</td></tr>
+<tr><td><code>Tax Group Code</code></td><td>Sales tax group of the product (US and Canada)</td><td>Code (20)</td></tr>
+<tr><td><code>VAT Prod. Posting Group</code></td><td>VAT product posting group</td><td>Code (20)</td></tr>
+<tr><td><code>Search Description</code></td><td>Alternative description used when searching</td><td>Code (100)</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td>Value code of global dimension 1</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td>Value code of global dimension 2</td><td>Code (20)</td></tr>
+<tr><td><code>E-Invoice Mapping</code></td><td>How it is shown on e-invoices (0 blank, 1 Automatic, 2 Document Level Allowance/Charge, 3 Invoice Line Allowance/Charge, 4 Invoice Line with Unit Code); added by E-Document Core</td><td>Enum</td></tr>
+<tr><td><code>E-Invoice Reason Text</code></td><td>Reason text for e-invoices; added by E-Document Core</td><td>Text (100)</td></tr>
+<tr><td><code>E-Invoice Reason Code</code></td><td>Reason code for e-invoices; added by E-Document Core</td><td>Code (10)</td></tr>
+<tr><td><code>E-Invoice Unit Code</code></td><td>Unit code for e-invoices; added by E-Document Core</td><td>Code (10)</td></tr>
+<tr><td><code>Default Sust. Account</code></td><td>Default sustainability account; added by Sustainability</td><td>Code (20)</td></tr>
+<tr><td><code>Default CO2 Emission</code></td><td>Default CO2 emission; added by Sustainability</td><td>Decimal</td></tr>
+<tr><td><code>Default CH4 Emission</code></td><td>Default CH4 emission; added by Sustainability</td><td>Decimal</td></tr>
+<tr><td><code>Default N2O Emission</code></td><td>Default N2O emission; added by Sustainability</td><td>Decimal</td></tr>
+<tr><td><code>Service Transaction Type Code</code></td><td>Service transaction type code; added by Service Declaration</td><td>Code (20)</td></tr>
+<tr><td><code>Exclude From Service Decl.</code></td><td>Leave out of the service declaration; added by Service Declaration</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Gen. Prod. Posting Group</code></td><td><a href="Gen_Product_Posting_Group.html"><code>Gen. Product Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Tax Group Code</code></td><td><a href="Tax_Group.html"><code>Tax Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>VAT Prod. Posting Group</code></td><td><a href="VAT_Product_Posting_Group.html"><code>VAT Product Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 1</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 2</td></tr>
+<tr><td><code>Default Sust. Account</code></td><td><a href="Sustainability_Account.html"><code>Sustainability Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Service Transaction Type Code</code></td><td><a href="Service_Transaction_Type.html"><code>Service Transaction Type</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Sales_Line.html"><code>Sales Line</code></a>, <a href="Sales_Shipment_Line.html"><code>Sales Shipment Line</code></a>, <a href="Sales_Invoice_Line.html"><code>Sales Invoice Line</code></a>, <a href="Sales_Cr_Memo_Line.html"><code>Sales Cr.Memo Line</code></a>, <a href="Return_Receipt_Line.html"><code>Return Receipt Line</code></a>, <a href="Sales_Line_Archive.html"><code>Sales Line Archive</code></a>, <a href="Item_Charge_Assignment_Sales_.html"><code>Item Charge Assignment (Sales)</code></a>, <a href="Standard_Sales_Line.html"><code>Standard Sales Line</code></a>, <a href="Purchase_Line.html"><code>Purchase Line</code></a>, <a href="Purch_Rcpt_Line.html"><code>Purch. Rcpt. Line</code></a>, <a href="Purch_Inv_Line.html"><code>Purch. Inv. Line</code></a>, <a href="Purch_Cr_Memo_Line.html"><code>Purch. Cr. Memo Line</code></a>, <a href="Return_Shipment_Line.html"><code>Return Shipment Line</code></a>, <a href="Purchase_Line_Archive.html"><code>Purchase Line Archive</code></a>, <a href="Item_Charge_Assignment_Purch_.html"><code>Item Charge Assignment (Purch)</code></a>, <a href="Standard_Purchase_Line.html"><code>Standard Purchase Line</code></a>, <a href="Value_Entry.html"><code>Value Entry</code></a>, <a href="Item_Journal_Line.html"><code>Item Journal Line</code></a>, <a href="Standard_Item_Journal_Line.html"><code>Standard Item Journal Line</code></a>, <a href="Invt_Document_Line.html"><code>Invt. Document Line</code></a>, <a href="IC_Inbox_Sales_Line.html"><code>IC Inbox Sales Line</code></a>, <a href="IC_Inbox_Purchase_Line.html"><code>IC Inbox Purchase Line</code></a>, <a href="IC_Outbox_Sales_Line.html"><code>IC Outbox Sales Line</code></a>, <a href="IC_Outbox_Purchase_Line.html"><code>IC Outbox Purchase Line</code></a>, <a href="Handled_IC_Inbox_Sales_Line.html"><code>Handled IC Inbox Sales Line</code></a>, <a href="Handled_IC_Inbox_Purch_Line.html"><code>Handled IC Inbox Purch. Line</code></a>, <a href="Handled_IC_Outbox_Sales_Line.html"><code>Handled IC Outbox Sales Line</code></a>, <a href="Handled_IC_Outbox_Purch_Line.html"><code>Handled IC Outbox Purch. Line</code></a>, <a href="E_Document_Purchase_Line.html"><code>E-Document Purchase Line</code></a>, <a href="E_Document_Line_Mapping.html"><code>E-Document Line Mapping</code></a>, <a href="E_Document_Sales_Line.html"><code>E-Document Sales Line</code></a>, <a href="Shpfy_Shipment_Method_Mapping.html"><code>Shpfy Shipment Method Mapping</code></a>, <a href="Sust_Excise_Jnl_Line.html"><code>Sust. Excise Jnl. Line</code></a>, <a href="Sust_Excise_Taxes_Trans_Log.html"><code>Sust. Excise Taxes Trans. Log</code></a>, <a href="Sustainability_Value_Entry.html"><code>Sustainability Value Entry</code></a>, <a href="Expense_Report_Line.html"><code>Expense Report Line</code></a>, <a href="Posted_Expense_Report_Line.html"><code>Posted Expense Report Line</code></a>, <a href="Service_Declaration_Line.html"><code>Service Declaration Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/08-stok.md#item-charge">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Item_Charge.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

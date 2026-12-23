@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Business Unit table: Business units (companies) that are consolidated | Business Central</title>
+<meta name="description" content="Business Central table Business Unit: Business units (companies) that are consolidated. Descriptions and types of its 30 fields: Code, Consolidate, Consolidation %, Starting Date, Ending Date, Income Currency Factor.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Business_Unit.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Business_Unit.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Business_Unit.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Business Unit", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Business_Unit.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m18">Intercompany Transactions and Consolidation</a></nav>
+<h1><code>Business Unit</code> table</h1>
+<p>Business units (companies) that are consolidated. Part of the Intercompany Transactions and Consolidation module in the Business Central database.</p>
+<p class="not">Table number 220. SQL name: <code>[COMPANY NAME$Business Unit$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Business Unit]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Code</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Code</code></td><td>Short code that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Consolidate</code></td><td>Include in the consolidation</td><td>Boolean</td></tr>
+<tr><td><code>Consolidation %</code></td><td>Consolidation percentage</td><td>Decimal</td></tr>
+<tr><td><code>Starting Date</code></td><td>First day it is valid or takes place</td><td>Date</td></tr>
+<tr><td><code>Ending Date</code></td><td>Last day it is valid or takes place</td><td>Date</td></tr>
+<tr><td><code>Income Currency Factor</code></td><td>Income statement exchange rate factor</td><td>Decimal</td></tr>
+<tr><td><code>Balance Currency Factor</code></td><td>Balance sheet exchange rate factor</td><td>Decimal</td></tr>
+<tr><td><code>Exch. Rate Losses Acc.</code></td><td>Account for exchange losses</td><td>Code (20)</td></tr>
+<tr><td><code>Exch. Rate Gains Acc.</code></td><td>Account for exchange gains</td><td>Code (20)</td></tr>
+<tr><td><code>Residual Account</code></td><td>Account for residual differences</td><td>Code (20)</td></tr>
+<tr><td><code>Last Balance Currency Factor</code></td><td>Last balance sheet currency factor</td><td>Decimal</td></tr>
+<tr><td><code>Name</code></td><td>Name shown for the record</td><td>Text (100)</td></tr>
+<tr><td><code>Company Name</code></td><td>Name of the company the record belongs to</td><td>Text (30)</td></tr>
+<tr><td><code>Currency Code</code></td><td>Currency code (blank: local currency)</td><td>Code (10)</td></tr>
+<tr><td><code>Comp. Exch. Rate Gains Acc.</code></td><td>Account for composite exchange gains</td><td>Code (20)</td></tr>
+<tr><td><code>Comp. Exch. Rate Losses Acc.</code></td><td>Account for composite exchange losses</td><td>Code (20)</td></tr>
+<tr><td><code>Equity Exch. Rate Gains Acc.</code></td><td>Account for equity exchange rate gains</td><td>Code (20)</td></tr>
+<tr><td><code>Equity Exch. Rate Losses Acc.</code></td><td>Account for equity exchange rate losses</td><td>Code (20)</td></tr>
+<tr><td><code>Minority Exch. Rate Gains Acc.</code></td><td>Account for minority interest exchange gains</td><td>Code (20)</td></tr>
+<tr><td><code>Minority Exch. Rate Losses Acc</code></td><td>Account for minority interest exchange losses</td><td>Code (20)</td></tr>
+<tr><td><code>Currency Exchange Rate Table</code></td><td>Exchange rate table to use (0 Local, 1 Business Unit)</td><td>Option</td></tr>
+<tr><td><code>Data Source</code></td><td>Data source (0 Local Curr. (LCY), 1 Add. Rep. Curr. (ACY))</td><td>Option</td></tr>
+<tr><td><code>File Format</code></td><td>File format (0 Version 4.00 or Later (.xml), 1 Version 3.70 or Earlier (.txt))</td><td>Enum</td></tr>
+<tr><td><code>Last Run</code></td><td>Date last run</td><td>Date</td></tr>
+<tr><td><code>Default Data Import Method</code></td><td>Default method for getting data (0 Database, 1 API)</td><td>Option</td></tr>
+<tr><td><code>BC API URL</code></td><td>Address of the Business Central API data is read from</td><td>Text (2048)</td></tr>
+<tr><td><code>AAD Tenant ID</code></td><td>Microsoft Entra tenant ID</td><td>Guid</td></tr>
+<tr><td><code>External Company Id</code></td><td>GUID of the external company</td><td>Guid</td></tr>
+<tr><td><code>External Company Name</code></td><td>Name of the external company</td><td>Text (1024)</td></tr>
+<tr><td><code>Log Requests</code></td><td>Write requests to the log</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Exch. Rate Losses Acc.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Exch. Rate Gains Acc.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Residual Account</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Company Name</code></td><td><a href="Company.html"><code>Company</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Comp. Exch. Rate Gains Acc.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Comp. Exch. Rate Losses Acc.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Equity Exch. Rate Gains Acc.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Equity Exch. Rate Losses Acc.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Minority Exch. Rate Gains Acc.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Minority Exch. Rate Losses Acc</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="G_L_Entry.html"><code>G/L Entry</code></a>, <a href="Gen_Journal_Line.html"><code>Gen. Journal Line</code></a>, <a href="Posted_Gen_Journal_Line.html"><code>Posted Gen. Journal Line</code></a>, <a href="Standard_General_Journal_Line.html"><code>Standard General Journal Line</code></a>, <a href="G_L_Budget_Entry.html"><code>G/L Budget Entry</code></a>, <a href="Analysis_View.html"><code>Analysis View</code></a>, <a href="Analysis_View_Entry.html"><code>Analysis View Entry</code></a>, <a href="Analysis_View_Budget_Entry.html"><code>Analysis View Budget Entry</code></a>, <a href="Column_Layout.html"><code>Column Layout</code></a>, <a href="Dimension_Perspective_Line.html"><code>Dimension Perspective Line</code></a>, <a href="Bus_Unit_In_Cons_Process.html"><code>Bus. Unit In Cons. Process</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/19-sirketler-arasi.md#business-unit">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Business_Unit.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

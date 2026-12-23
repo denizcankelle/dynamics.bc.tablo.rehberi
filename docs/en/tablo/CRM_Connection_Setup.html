@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CRM Connection Setup table: Dynamics 365 Sales connection setup (single row) | Business Central</title>
+<meta name="description" content="Business Central table CRM Connection Setup: Dynamics 365 Sales connection setup (single row). Descriptions and types of its 28 fields: Primary Key, Server Address, User Name, User Password Key, Restore Connection, Is Enabled.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/CRM_Connection_Setup.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/CRM_Connection_Setup.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/CRM_Connection_Setup.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "CRM Connection Setup", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/CRM_Connection_Setup.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m22">Data Transfer and Integration</a></nav>
+<h1><code>CRM Connection Setup</code> table</h1>
+<p>Dynamics 365 Sales connection setup (single row). Part of the Data Transfer and Integration module in the Business Central database.</p>
+<p class="not">Table number 5330. SQL name: <code>[COMPANY NAME$CRM Connection Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$CRM Connection Setup]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Primary Key</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Primary Key</code></td><td>Primary key (the table has a single row, the value is blank)</td><td>Code (20)</td></tr>
+<tr><td><code>Server Address</code></td><td>Dataverse address</td><td>Text (250)</td></tr>
+<tr><td><code>User Name</code></td><td>Sign-in name of the user</td><td>Text (250)</td></tr>
+<tr><td><code>User Password Key</code></td><td>Storage ID of the user password</td><td>Guid</td></tr>
+<tr><td><code>Restore Connection</code></td><td>Restore the connection</td><td>Boolean</td></tr>
+<tr><td><code>Is Enabled</code></td><td>Connection is on</td><td>Boolean</td></tr>
+<tr><td><code>CRM Version</code></td><td>CRM version</td><td>Text (30)</td></tr>
+<tr><td><code>Use Newest UI</code></td><td>Use the new user interface</td><td>Boolean</td></tr>
+<tr><td><code>Newest UI AppModuleId</code></td><td>App ID of the new user interface</td><td>Text (50)</td></tr>
+<tr><td><code>Is S.Order Integration Enabled</code></td><td>Sales order integration is on</td><td>Boolean</td></tr>
+<tr><td><code>Is CRM Solution Installed</code></td><td>CRM solution is installed</td><td>Boolean</td></tr>
+<tr><td><code>Dynamics NAV URL</code></td><td>Business Central address</td><td>Text (250)</td></tr>
+<tr><td><code>Default CRM Price List ID</code></td><td>Default CRM price list</td><td>Guid</td></tr>
+<tr><td><code>Proxy Version</code></td><td>Connector version</td><td>Integer</td></tr>
+<tr><td><code>Auto Create Sales Orders</code></td><td>Create sales orders automatically</td><td>Boolean</td></tr>
+<tr><td><code>Auto Process Sales Quotes</code></td><td>Process sales quotes automatically</td><td>Boolean</td></tr>
+<tr><td><code>CurrencyDecimalPrecision</code></td><td>Decimal places in amounts</td><td>Integer</td></tr>
+<tr><td><code>BaseCurrencyId</code></td><td>ID of the base currency</td><td>Guid</td></tr>
+<tr><td><code>BaseCurrencyPrecision</code></td><td>Precision of the base currency</td><td>Integer</td></tr>
+<tr><td><code>BaseCurrencySymbol</code></td><td>Symbol of the base currency</td><td>Text (5)</td></tr>
+<tr><td><code>Authentication Type</code></td><td>Authentication type (0 OAuth 2.0, 1 AD, 2 IFD, 3 OAuth)</td><td>Option</td></tr>
+<tr><td><code>Connection String</code></td><td>Connection string</td><td>Text (250)</td></tr>
+<tr><td><code>Domain</code></td><td>Domain</td><td>Text (250)</td></tr>
+<tr><td><code>Server Connection String</code></td><td>Server connection string</td><td>Blob</td></tr>
+<tr><td><code>Disable Reason</code></td><td>Reason for closing</td><td>Text (250)</td></tr>
+<tr><td><code>Item Availability Enabled</code></td><td>Item availability is shown</td><td>Boolean</td></tr>
+<tr><td><code>Bidirectional Sales Order Int.</code></td><td>Two-way synchronization of sales orders</td><td>Boolean</td></tr>
+<tr><td><code>Unit Group Mapping Enabled</code></td><td>Unit group mapping is on</td><td>Boolean</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/23-veri-entegrasyon.md#crm-connection-setup">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/CRM_Connection_Setup.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

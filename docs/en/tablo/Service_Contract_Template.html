@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Service Contract Template table: Service contract templates | Business Central</title>
+<meta name="description" content="Business Central table Service Contract Template: Service contract templates. Descriptions and types of its 20 fields: No., Description, Invoice Period, Max. Labor Unit Price, Combine Invoices, Prepaid.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Service_Contract_Template.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Service_Contract_Template.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Service_Contract_Template.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Service Contract Template", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Service_Contract_Template.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m14">Service</a></nav>
+<h1><code>Service Contract Template</code> table</h1>
+<p>Service contract templates. Part of the Service module in the Business Central database.</p>
+<p class="not">Table number 5968. SQL name: <code>[COMPANY NAME$Service Contract Template$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Service Contract Template]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Number that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Invoice Period</code></td><td>Invoice period (0 Month, 1 Two Months, 2 Quarter, 3 Half Year, 4 Year, 5 None)</td><td>Option</td></tr>
+<tr><td><code>Max. Labor Unit Price</code></td><td>Highest unit price for labor</td><td>Decimal</td></tr>
+<tr><td><code>Combine Invoices</code></td><td>Combine invoices</td><td>Boolean</td></tr>
+<tr><td><code>Prepaid</code></td><td>Prepaid</td><td>Boolean</td></tr>
+<tr><td><code>Service Zone Code</code></td><td>Geographic service area</td><td>Code (10)</td></tr>
+<tr><td><code>Language Code</code></td><td>Language used for texts and documents</td><td>Code (10)</td></tr>
+<tr><td><code>Default Response Time (Hours)</code></td><td>Response time used unless another is entered</td><td>Decimal</td></tr>
+<tr><td><code>Contract Lines on Invoice</code></td><td>Show contract lines on the invoice</td><td>Boolean</td></tr>
+<tr><td><code>Default Service Period</code></td><td>Default service period</td><td>DateFormula</td></tr>
+<tr><td><code>Invoice after Service</code></td><td>Invoice after service</td><td>Boolean</td></tr>
+<tr><td><code>Allow Unbalanced Amounts</code></td><td>Allow amounts that do not balance</td><td>Boolean</td></tr>
+<tr><td><code>Contract Group Code</code></td><td>Group the contract belongs to</td><td>Code (10)</td></tr>
+<tr><td><code>Service Order Type</code></td><td>Classification of service orders</td><td>Code (10)</td></tr>
+<tr><td><code>Automatic Credit Memos</code></td><td>Create credit memos automatically</td><td>Boolean</td></tr>
+<tr><td><code>No. Series</code></td><td>Number series the number was taken from</td><td>Code (20)</td></tr>
+<tr><td><code>Price Update Period</code></td><td>Price update interval</td><td>DateFormula</td></tr>
+<tr><td><code>Price Inv. Increase Code</code></td><td>Text code for the price increase</td><td>Code (20)</td></tr>
+<tr><td><code>Serv. Contract Acc. Gr. Code</code></td><td>Account group code of the service contract</td><td>Code (10)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Service Zone Code</code></td><td><a href="Service_Zone.html"><code>Service Zone</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Language Code</code></td><td><a href="Language.html"><code>Language</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Contract Group Code</code></td><td><a href="Contract_Group.html"><code>Contract Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Service Order Type</code></td><td><a href="Service_Order_Type.html"><code>Service Order Type</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Price Inv. Increase Code</code></td><td><a href="Standard_Text.html"><code>Standard Text</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Serv. Contract Acc. Gr. Code</code></td><td><a href="Service_Contract_Account_Group.html"><code>Service Contract Account Group</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Contract_Service_Discount.html"><code>Contract/Service Discount</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/15-servis.md#service-contract-template">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Service_Contract_Template.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

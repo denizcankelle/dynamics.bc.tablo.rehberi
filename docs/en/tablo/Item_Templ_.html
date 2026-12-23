@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Item Templ. table: Templates for creating new items | Business Central</title>
+<meta name="description" content="Business Central table Item Templ.: Templates for creating new items. Descriptions and types of its 109 fields: Code, Description, Base Unit of Measure, Price Unit Conversion, Type, Inventory Posting Group.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Item_Templ_.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Item_Templ_.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Item_Templ_.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Item Templ.", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Item_Templ_.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m7">Inventory</a></nav>
+<h1><code>Item Templ.</code> table</h1>
+<p>Templates for creating new items. Part of the Inventory module in the Business Central database.</p>
+<p class="not">Table number 1382. SQL name: <code>[COMPANY NAME$Item Templ_$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Item Templ_]</code> in NAV (if that version has it).</p>
+<p class="not">Fields added by official extensions are at the end of the list; they exist only if the extension is installed. In SQL, the app ID is appended to the column name: Subscription Billing <code>$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c</code>; Intrastat Core <code>$70912191-3c4c-49fc-a1de-bc6ea1ac9da6</code>.</p>
+<p>Primary key: <code>Code</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Code</code></td><td>Short code that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Base Unit of Measure</code></td><td>Unit the inventory is kept in</td><td>Code (10)</td></tr>
+<tr><td><code>Price Unit Conversion</code></td><td>Price unit conversion</td><td>Integer</td></tr>
+<tr><td><code>Type</code></td><td>Kind of record (0 Inventory, 1 Service, 2 Non-Inventory)</td><td>Enum</td></tr>
+<tr><td><code>Inventory Posting Group</code></td><td>Group that decides the inventory account</td><td>Code (20)</td></tr>
+<tr><td><code>Shelf No.</code></td><td>Where the item is kept on the shelf</td><td>Code (10)</td></tr>
+<tr><td><code>Item Disc. Group</code></td><td>Item discount group</td><td>Code (20)</td></tr>
+<tr><td><code>Allow Invoice Disc.</code></td><td>Allow invoice discount</td><td>Boolean</td></tr>
+<tr><td><code>Statistics Group</code></td><td>Group used in statistics</td><td>Integer</td></tr>
+<tr><td><code>Commission Group</code></td><td>Commission group</td><td>Integer</td></tr>
+<tr><td><code>Unit Price</code></td><td>Unit sales price</td><td>Decimal</td></tr>
+<tr><td><code>Price/Profit Calculation</code></td><td>Relation used to calculate price and profit (0 Profit=Price-Cost, 1 Price=Cost+Profit, 2 No Relationship)</td><td>Enum</td></tr>
+<tr><td><code>Profit %</code></td><td>Profit percentage</td><td>Decimal</td></tr>
+<tr><td><code>Costing Method</code></td><td>Costing method (0 FIFO, 1 LIFO, 2 Specific, 3 Average, 4 Standard)</td><td>Enum</td></tr>
+<tr><td><code>Unit Cost</code></td><td>Cost of one unit</td><td>Decimal</td></tr>
+<tr><td><code>Standard Cost</code></td><td>Standard cost</td><td>Decimal</td></tr>
+<tr><td><code>Indirect Cost %</code></td><td>Percentage added to the purchase cost for overhead</td><td>Decimal</td></tr>
+<tr><td><code>Vendor No.</code></td><td>Number of the vendor card</td><td>Code (20)</td></tr>
+<tr><td><code>Vendor Item No.</code></td><td>Item number used by the vendor</td><td>Text (50)</td></tr>
+<tr><td><code>Lead Time Calculation</code></td><td>Lead time formula</td><td>DateFormula</td></tr>
+<tr><td><code>Reorder Point</code></td><td>Reorder point</td><td>Decimal</td></tr>
+<tr><td><code>Maximum Inventory</code></td><td>Maximum inventory</td><td>Decimal</td></tr>
+<tr><td><code>Reorder Quantity</code></td><td>Reorder quantity</td><td>Decimal</td></tr>
+<tr><td><code>Alternative Item No.</code></td><td>Alternative item number</td><td>Code (20)</td></tr>
+<tr><td><code>Unit List Price</code></td><td>List price per unit</td><td>Decimal</td></tr>
+<tr><td><code>Duty Due %</code></td><td>Customs duty (%)</td><td>Decimal</td></tr>
+<tr><td><code>Duty Code</code></td><td>Customs duty code</td><td>Code (10)</td></tr>
+<tr><td><code>Gross Weight</code></td><td>Weight including packaging</td><td>Decimal</td></tr>
+<tr><td><code>Net Weight</code></td><td>Weight without packaging</td><td>Decimal</td></tr>
+<tr><td><code>Units per Parcel</code></td><td>Number of units packed in one parcel</td><td>Decimal</td></tr>
+<tr><td><code>Unit Volume</code></td><td>Volume of one unit</td><td>Decimal</td></tr>
+<tr><td><code>Durability</code></td><td>Durability</td><td>Code (10)</td></tr>
+<tr><td><code>Freight Type</code></td><td>Freight type</td><td>Code (10)</td></tr>
+<tr><td><code>Tariff No.</code></td><td>Customs tariff number</td><td>Code (20)</td></tr>
+<tr><td><code>Duty Unit Conversion</code></td><td>Conversion to the customs unit</td><td>Decimal</td></tr>
+<tr><td><code>Country/Region Purchased Code</code></td><td>Country/region code it was purchased from</td><td>Code (10)</td></tr>
+<tr><td><code>Budget Quantity</code></td><td>Budget quantity</td><td>Decimal</td></tr>
+<tr><td><code>Budgeted Amount</code></td><td>Amount planned in the budget</td><td>Decimal</td></tr>
+<tr><td><code>Budget Profit</code></td><td>Budget profit</td><td>Decimal</td></tr>
+<tr><td><code>Blocked</code></td><td>Not allowed to be used in new transactions</td><td>Boolean</td></tr>
+<tr><td><code>Block Reason</code></td><td>Reason it is blocked</td><td>Text (250)</td></tr>
+<tr><td><code>Price Includes VAT</code></td><td>The price already contains VAT</td><td>Boolean</td></tr>
+<tr><td><code>VAT Bus. Posting Gr. (Price)</code></td><td>VAT business posting group used for the price</td><td>Code (20)</td></tr>
+<tr><td><code>Gen. Prod. Posting Group</code></td><td>General product posting group</td><td>Code (20)</td></tr>
+<tr><td><code>Country/Region of Origin Code</code></td><td>Country/region code of origin</td><td>Code (10)</td></tr>
+<tr><td><code>Automatic Ext. Texts</code></td><td>Whether extended texts are added automatically</td><td>Boolean</td></tr>
+<tr><td><code>No. Series</code></td><td>Number series the number was taken from</td><td>Code (20)</td></tr>
+<tr><td><code>Tax Group Code</code></td><td>Sales tax group of the product (US and Canada)</td><td>Code (20)</td></tr>
+<tr><td><code>VAT Prod. Posting Group</code></td><td>VAT product posting group</td><td>Code (20)</td></tr>
+<tr><td><code>Reserve</code></td><td>Reservation setting (0 Never, 1 Optional, 2 Always)</td><td>Enum</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td>Value code of global dimension 1</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td>Value code of global dimension 2</td><td>Code (20)</td></tr>
+<tr><td><code>Stockout Warning</code></td><td>Stockout warning (0 Default, 1 No, 2 Yes)</td><td>Option</td></tr>
+<tr><td><code>Prevent Negative Inventory</code></td><td>Prevent negative inventory (0 Default, 1 No, 2 Yes)</td><td>Option</td></tr>
+<tr><td><code>Variant Mandatory if Exists</code></td><td>Mandatory if variants exist (0 Default, 1 No, 2 Yes)</td><td>Option</td></tr>
+<tr><td><code>Assembly Policy</code></td><td>Assembly policy (0 Assemble-to-Stock, 1 Assemble-to-Order)</td><td>Enum</td></tr>
+<tr><td><code>GTIN</code></td><td>Global Trade Item Number (GTIN, barcode)</td><td>Code (14)</td></tr>
+<tr><td><code>Default Deferral Template Code</code></td><td>Default deferral template code</td><td>Code (10)</td></tr>
+<tr><td><code>Lot Size</code></td><td>Quantity the production times or costs are based on</td><td>Decimal</td></tr>
+<tr><td><code>Serial Nos.</code></td><td>Number series for serial numbers</td><td>Code (20)</td></tr>
+<tr><td><code>Scrap %</code></td><td>Share of material expected to be lost</td><td>Decimal</td></tr>
+<tr><td><code>Rolled-up Mat. Non-Invt. Cost</code></td><td>Rolled-up non-inventory material cost</td><td>Decimal</td></tr>
+<tr><td><code>Inventory Value Zero</code></td><td>Inventory value is zero</td><td>Boolean</td></tr>
+<tr><td><code>Discrete Order Quantity</code></td><td>Quantity on special orders</td><td>Integer</td></tr>
+<tr><td><code>Minimum Order Quantity</code></td><td>Minimum order quantity</td><td>Decimal</td></tr>
+<tr><td><code>Maximum Order Quantity</code></td><td>Maximum order quantity</td><td>Decimal</td></tr>
+<tr><td><code>Safety Stock Quantity</code></td><td>Safety stock quantity</td><td>Decimal</td></tr>
+<tr><td><code>Order Multiple</code></td><td>Order multiple</td><td>Decimal</td></tr>
+<tr><td><code>Safety Lead Time</code></td><td>Extra time added to protect against delays</td><td>DateFormula</td></tr>
+<tr><td><code>Flushing Method</code></td><td>Flushing method (0 Manual, 1 Forward, 2 Backward, 3 Pick + Forward, 4 Pick + Backward, 6 Pick + Manual)</td><td>Enum</td></tr>
+<tr><td><code>Replenishment System</code></td><td>Replenishment system (0 Purchase, 1 Prod. Order, 2 Transfer, 3 Assembly, 4 blank)</td><td>Enum</td></tr>
+<tr><td><code>Rounding Precision</code></td><td>Rounding precision</td><td>Decimal</td></tr>
+<tr><td><code>Time Bucket</code></td><td>Time bucket</td><td>DateFormula</td></tr>
+<tr><td><code>Reordering Policy</code></td><td>Reordering policy (0 blank, 1 Fixed Reorder Qty., 2 Maximum Qty., 3 Order, 4 Lot-for-Lot)</td><td>Enum</td></tr>
+<tr><td><code>Include Inventory</code></td><td>Consider inventory on hand in planning</td><td>Boolean</td></tr>
+<tr><td><code>Manufacturing Policy</code></td><td>Manufacturing policy (0 Make-to-Stock, 1 Make-to-Order)</td><td>Enum</td></tr>
+<tr><td><code>Rescheduling Period</code></td><td>Rescheduling period</td><td>DateFormula</td></tr>
+<tr><td><code>Lot Accumulation Period</code></td><td>Lot accumulation period</td><td>DateFormula</td></tr>
+<tr><td><code>Dampener Period</code></td><td>Threshold for small changes (time)</td><td>DateFormula</td></tr>
+<tr><td><code>Dampener Quantity</code></td><td>Threshold for small changes (quantity)</td><td>Decimal</td></tr>
+<tr><td><code>Overflow Level</code></td><td>Overflow level</td><td>Decimal</td></tr>
+<tr><td><code>Manufacturer Code</code></td><td>Manufacturer code</td><td>Code (10)</td></tr>
+<tr><td><code>Item Category Code</code></td><td>Category the item belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Purchasing Code</code></td><td>Marks drop shipments and special orders</td><td>Code (10)</td></tr>
+<tr><td><code>Expiration Calculation</code></td><td>Expiration date formula</td><td>DateFormula</td></tr>
+<tr><td><code>Item Tracking Code</code></td><td>Item tracking code</td><td>Code (10)</td></tr>
+<tr><td><code>Lot Nos.</code></td><td>Number series for lots</td><td>Code (20)</td></tr>
+<tr><td><code>Special Equipment Code</code></td><td>Equipment needed for handling, such as a forklift</td><td>Code (10)</td></tr>
+<tr><td><code>Put-away Template Code</code></td><td>Rules for choosing the put-away bin</td><td>Code (10)</td></tr>
+<tr><td><code>Warehouse Class Code</code></td><td>Storage class, such as cold or hazardous</td><td>Code (10)</td></tr>
+<tr><td><code>Phys Invt Counting Period Code</code></td><td>Counting period code</td><td>Code (10)</td></tr>
+<tr><td><code>Use Cross-Docking</code></td><td>Use cross-docking</td><td>Boolean</td></tr>
+<tr><td><code>Sales Blocked</code></td><td>Blocked for sales</td><td>Boolean</td></tr>
+<tr><td><code>Purchasing Blocked</code></td><td>Blocked for purchasing</td><td>Boolean</td></tr>
+<tr><td><code>Service Blocked</code></td><td>Blocked for service</td><td>Boolean</td></tr>
+<tr><td><code>Over-Receipt Code</code></td><td>Rule that allows receiving more than ordered</td><td>Code (20)</td></tr>
+<tr><td><code>Overhead Rate</code></td><td>Fixed overhead amount added per unit</td><td>Decimal</td></tr>
+<tr><td><code>Order Tracking Policy</code></td><td>Order tracking policy (0 None, 1 Tracking Only, 2 Tracking &amp; Action Msg.)</td><td>Enum</td></tr>
+<tr><td><code>Critical</code></td><td>Critical component</td><td>Boolean</td></tr>
+<tr><td><code>Common Item No.</code></td><td>Common item number</td><td>Code (20)</td></tr>
+<tr><td><code>Production Blocked</code></td><td>Blocked for production (0 blank, 1 Output)</td><td>Enum</td></tr>
+<tr><td><code>Routing No.</code></td><td>Routing (list of operations) used in production</td><td>Code (20)</td></tr>
+<tr><td><code>Production BOM No.</code></td><td>Bill of materials used in production</td><td>Code (20)</td></tr>
+<tr><td><code>Single-Lvl Mat. Non-Invt. Cost</code></td><td>Single-level non-inventory material cost</td><td>Decimal</td></tr>
+<tr><td><code>Allow Whse. Overpick</code></td><td>Allow overpicking in the warehouse</td><td>Boolean</td></tr>
+<tr><td><code>Service Item Group</code></td><td>Service item group</td><td>Code (10)</td></tr>
+<tr><td><code>Subscription Option</code></td><td>How the item is used in subscriptions; added by Subscription Billing</td><td>Enum</td></tr>
+<tr><td><code>Exclude from Intrastat Report</code></td><td>Leave out of the Intrastat report; added by Intrastat Core</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Base Unit of Measure</code></td><td><a href="Unit_of_Measure.html"><code>Unit of Measure</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Inventory Posting Group</code></td><td><a href="Inventory_Posting_Group.html"><code>Inventory Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Item Disc. Group</code></td><td><a href="Item_Discount_Group.html"><code>Item Discount Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Vendor No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Alternative Item No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Tariff No.</code></td><td><a href="Tariff_Number.html"><code>Tariff Number</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Country/Region Purchased Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>VAT Bus. Posting Gr. (Price)</code></td><td><a href="VAT_Business_Posting_Group.html"><code>VAT Business Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Gen. Prod. Posting Group</code></td><td><a href="Gen_Product_Posting_Group.html"><code>Gen. Product Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Country/Region of Origin Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Tax Group Code</code></td><td><a href="Tax_Group.html"><code>Tax Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>VAT Prod. Posting Group</code></td><td><a href="VAT_Product_Posting_Group.html"><code>VAT Product Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 1</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 2</td></tr>
+<tr><td><code>Default Deferral Template Code</code></td><td><a href="Deferral_Template.html"><code>Deferral Template</code></a></td><td>Matches Deferral Code</td></tr>
+<tr><td><code>Serial Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Manufacturer Code</code></td><td><a href="Manufacturer.html"><code>Manufacturer</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Item Category Code</code></td><td><a href="Item_Category.html"><code>Item Category</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Purchasing Code</code></td><td><a href="Purchasing.html"><code>Purchasing</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Item Tracking Code</code></td><td><a href="Item_Tracking_Code.html"><code>Item Tracking Code</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Lot Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Special Equipment Code</code></td><td><a href="Special_Equipment.html"><code>Special Equipment</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Put-away Template Code</code></td><td><a href="Put_away_Template_Header.html"><code>Put-away Template Header</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Warehouse Class Code</code></td><td><a href="Warehouse_Class.html"><code>Warehouse Class</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Phys Invt Counting Period Code</code></td><td><a href="Phys_Invt_Counting_Period.html"><code>Phys. Invt. Counting Period</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Over-Receipt Code</code></td><td><a href="Over_Receipt_Code.html"><code>Over-Receipt Code</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Routing No.</code></td><td><a href="Routing_Header.html"><code>Routing Header</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Production BOM No.</code></td><td><a href="Production_BOM_Header.html"><code>Production BOM Header</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Service Item Group</code></td><td><a href="Service_Item_Group.html"><code>Service Item Group</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Nonstock_Item.html"><code>Nonstock Item</code></a>, <a href="Shpfy_Shop.html"><code>Shpfy Shop</code></a>, <a href="Shpfy_Shop_Collection_Map.html"><code>Shpfy Shop Collection Map</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/08-stok.md#item-templ">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Item_Templ_.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shpfy Refund Line table: Shopify refund lines | Business Central</title>
+<meta name="description" content="Business Central table Shpfy Refund Line: Shopify refund lines. Descriptions and types of its 20 fields: Refund Line Id, Refund Id, Order Line Id, Quantity, Restock Type, Restocked.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Shpfy_Refund_Line.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Shpfy_Refund_Line.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Shpfy_Refund_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Shpfy Refund Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Shpfy_Refund_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m23">Shopify Connector</a></nav>
+<h1><code>Shpfy Refund Line</code> table</h1>
+<p>Shopify refund lines. Part of the Shopify Connector module in the Business Central database.</p>
+<p class="not">Table number 30145. SQL name: <code>[COMPANY NAME$Shpfy Refund Line$ec255f57-31d0-4ca2-b751-f2fa7c745abb]</code> (Shopify Connector app).</p>
+<p>Primary key: <code>Refund Id, Refund Line Id</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Refund Line Id</code></td><td>Refund line ID</td><td>BigInteger</td></tr>
+<tr><td><code>Refund Id</code></td><td>Refund ID</td><td>BigInteger</td></tr>
+<tr><td><code>Order Line Id</code></td><td>Shopify order line ID</td><td>BigInteger</td></tr>
+<tr><td><code>Quantity</code></td><td>Number of units</td><td>Integer</td></tr>
+<tr><td><code>Restock Type</code></td><td>Restock type (0 blank, 1 Cancel, 2 Legacy Restock, 3 No Restock, 4 Return)</td><td>Enum</td></tr>
+<tr><td><code>Restocked</code></td><td>Restocked</td><td>Boolean</td></tr>
+<tr><td><code>Amount</code></td><td>Amount, usually in the document currency</td><td>Decimal</td></tr>
+<tr><td><code>Presentment Amount</code></td><td>Amount, in the currency shown to the customer</td><td>Decimal</td></tr>
+<tr><td><code>Subtotal Amount</code></td><td>Subtotal</td><td>Decimal</td></tr>
+<tr><td><code>Presentment Subtotal Amount</code></td><td>Subtotal, in the currency shown to the customer</td><td>Decimal</td></tr>
+<tr><td><code>Total Tax Amount</code></td><td>Total tax amount</td><td>Decimal</td></tr>
+<tr><td><code>Presentment Total Tax Amount</code></td><td>Total tax amount, in the currency shown to the customer</td><td>Decimal</td></tr>
+<tr><td><code>Can Create Credit Memo</code></td><td>Credit memo can be created</td><td>Boolean</td></tr>
+<tr><td><code>Is Exchange Item</code></td><td>Whether it is an exchange item</td><td>Boolean</td></tr>
+<tr><td><code>Item No.</code></td><td>Number of the item card; FlowField, not in SQL, calculated from Shpfy Order Line</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record; FlowField, not in SQL, calculated from Shpfy Order Line</td><td>Text (100)</td></tr>
+<tr><td><code>Variant Code</code></td><td>Code of the item variant (color, size and so on); FlowField, not in SQL, calculated from Shpfy Order Line</td><td>Code (10)</td></tr>
+<tr><td><code>Gift Card</code></td><td>Gift card; FlowField, not in SQL, calculated from Shpfy Order Line</td><td>Boolean</td></tr>
+<tr><td><code>Location Id</code></td><td>Shopify location ID</td><td>BigInteger</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td>Code of the unit the quantity is in; FlowField, not in SQL, calculated from Shpfy Order Line</td><td>Code (10)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Refund Id</code></td><td><a href="Shpfy_Refund_Header.html"><code>Shpfy Refund Header</code></a></td><td>Matches Refund Id</td></tr>
+<tr><td><code>Order Line Id</code></td><td><a href="Shpfy_Order_Line.html"><code>Shpfy Order Line</code></a></td><td>Matches Line Id</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/24-shopify.md#shpfy-refund-line">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Shpfy_Refund_Line.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

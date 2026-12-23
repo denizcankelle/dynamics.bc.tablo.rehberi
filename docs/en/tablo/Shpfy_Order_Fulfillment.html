@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shpfy Order Fulfillment table: Fulfillments and shipment tracking of Shopify orders | Business Central</title>
+<meta name="description" content="Business Central table Shpfy Order Fulfillment: Fulfillments and shipment tracking of Shopify orders. Descriptions and types of its 19 fields: Shopify Fulfillment Id, Shopify Order Id, Created At, Updated At, Tracking Number, Tracking URL.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Shpfy_Order_Fulfillment.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Shpfy_Order_Fulfillment.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Shpfy_Order_Fulfillment.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Shpfy Order Fulfillment", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Shpfy_Order_Fulfillment.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m23">Shopify Connector</a></nav>
+<h1><code>Shpfy Order Fulfillment</code> table</h1>
+<p>Fulfillments and shipment tracking of Shopify orders. Part of the Shopify Connector module in the Business Central database.</p>
+<p class="not">Table number 30111. SQL name: <code>[COMPANY NAME$Shpfy Order Fulfillment$ec255f57-31d0-4ca2-b751-f2fa7c745abb]</code> (Shopify Connector app).</p>
+<p>Primary key: <code>Shopify Fulfillment Id</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Shopify Fulfillment Id</code></td><td>Fulfillment ID</td><td>BigInteger</td></tr>
+<tr><td><code>Shopify Order Id</code></td><td>Order ID in Shopify</td><td>BigInteger</td></tr>
+<tr><td><code>Created At</code></td><td>Date and time created</td><td>DateTime</td></tr>
+<tr><td><code>Updated At</code></td><td>Time last updated in Shopify</td><td>DateTime</td></tr>
+<tr><td><code>Tracking Number</code></td><td>Tracking number</td><td>Text (30)</td></tr>
+<tr><td><code>Tracking URL</code></td><td>Tracking URL</td><td>Text (250)</td></tr>
+<tr><td><code>Status</code></td><td>Stage the record is in (0 blank, 1 Pending, 2 Open, 3 Success, 4 Cancelled, 5 Error, 6 Failure)</td><td>Enum</td></tr>
+<tr><td><code>Tracking Company</code></td><td>Shipping company</td><td>Text (50)</td></tr>
+<tr><td><code>Name</code></td><td>Name shown for the record</td><td>Code (20)</td></tr>
+<tr><td><code>Notify Customer</code></td><td>Customer has been notified</td><td>Boolean</td></tr>
+<tr><td><code>Test Case</code></td><td>Test record</td><td>Boolean</td></tr>
+<tr><td><code>Authorization</code></td><td>Authorization code</td><td>Code (20)</td></tr>
+<tr><td><code>Service</code></td><td>Shipping service</td><td>Text (30)</td></tr>
+<tr><td><code>Shipment Status</code></td><td>Shipment status (0 blank, 1 Label Printed, 2 Label Purchased, 3 Ready for Pickup, 4 Confirmed, 5 In Transit, 6 Out for Delivery, 7 Delivered, 8 Failure, 9 Attempted Delivery)</td><td>Enum</td></tr>
+<tr><td><code>Tracking Numbers</code></td><td>All tracking numbers</td><td>Text (250)</td></tr>
+<tr><td><code>Tracking URLs</code></td><td>All tracking URLs</td><td>Text (2048)</td></tr>
+<tr><td><code>Tracking Companies</code></td><td>All shipping companies</td><td>Text (2048)</td></tr>
+<tr><td><code>Contains Gift Cards</code></td><td>Contains gift cards; FlowField, not in SQL, calculated from Shpfy Fulfillment Line</td><td>Boolean</td></tr>
+<tr><td><code>Delivered At</code></td><td>Time of delivery</td><td>DateTime</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Shpfy_Fulfillment_Line.html"><code>Shpfy Fulfillment Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/24-shopify.md#shpfy-order-fulfillment">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Shpfy_Order_Fulfillment.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

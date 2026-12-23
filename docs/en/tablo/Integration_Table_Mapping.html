@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Integration Table Mapping table: Dataverse/CRM table mappings | Business Central</title>
+<meta name="description" content="Business Central table Integration Table Mapping: Dataverse/CRM table mappings. Descriptions and types of its 42 fields: Name, Table ID, Integration Table ID, Synch. Codeunit ID, Integration Table UID Fld. No., Int. Tbl. Modified On Fld. No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Integration_Table_Mapping.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Integration_Table_Mapping.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Integration_Table_Mapping.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Integration Table Mapping", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Integration_Table_Mapping.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m22">Data Transfer and Integration</a></nav>
+<h1><code>Integration Table Mapping</code> table</h1>
+<p>Dataverse/CRM table mappings. Part of the Data Transfer and Integration module in the Business Central database.</p>
+<p class="not">Table number 5335. SQL name: <code>[COMPANY NAME$Integration Table Mapping$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Integration Table Mapping]</code> in NAV (if that version has it).</p>
+<p class="not">Fields added by official extensions are at the end of the list; they exist only if the extension is installed. In SQL, the app ID is appended to the column name: Master Data Management <code>$a01864f8-9c3f-42f6-8328-8d7be1ce3e20</code>.</p>
+<p>Primary key: <code>Name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Name</code></td><td>Name shown for the record</td><td>Code (20)</td></tr>
+<tr><td><code>Table ID</code></td><td>Number of the table referred to</td><td>Integer</td></tr>
+<tr><td><code>Integration Table ID</code></td><td>Number of the integration (Dataverse) table</td><td>Integer</td></tr>
+<tr><td><code>Synch. Codeunit ID</code></td><td>Number of the synchronization codeunit</td><td>Integer</td></tr>
+<tr><td><code>Integration Table UID Fld. No.</code></td><td>Number of the key field in the integration table</td><td>Integer</td></tr>
+<tr><td><code>Int. Tbl. Modified On Fld. No.</code></td><td>Number of the modification field in the integration table</td><td>Integer</td></tr>
+<tr><td><code>Int. Table UID Field Type</code></td><td>Type of the key field in the integration table</td><td>Integer</td></tr>
+<tr><td><code>Table Config Template Code</code></td><td>Record template on this side</td><td>Code (10)</td></tr>
+<tr><td><code>Int. Tbl. Config Template Code</code></td><td>Record template on the other side</td><td>Code (10)</td></tr>
+<tr><td><code>Direction</code></td><td>Direction (0 Bidirectional, 1 ToIntegrationTable, 2 FromIntegrationTable)</td><td>Option</td></tr>
+<tr><td><code>Int. Tbl. Caption Prefix</code></td><td>Prefix of the integration table name</td><td>Text (30)</td></tr>
+<tr><td><code>Synch. Int. Tbl. Mod. On Fltr.</code></td><td>Filter on modification time on the other side</td><td>DateTime</td></tr>
+<tr><td><code>Synch. Modified On Filter</code></td><td>Filter on the last synchronized change</td><td>DateTime</td></tr>
+<tr><td><code>Table Filter</code></td><td>Filter on table name</td><td>Blob</td></tr>
+<tr><td><code>Integration Table Filter</code></td><td>Filter on the integration table name</td><td>Blob</td></tr>
+<tr><td><code>Synch. Only Coupled Records</code></td><td>Synchronize only coupled records</td><td>Boolean</td></tr>
+<tr><td><code>Parent Name</code></td><td>Name of the parent mapping</td><td>Code (20)</td></tr>
+<tr><td><code>Graph Delta Token</code></td><td>Change token from Microsoft Graph</td><td>Text (250)</td></tr>
+<tr><td><code>Int. Tbl. Delta Token Fld. No.</code></td><td>Change token field of the integration table</td><td>Integer</td></tr>
+<tr><td><code>Int. Tbl. ChangeKey Fld. No.</code></td><td>Version key field of the integration table</td><td>Integer</td></tr>
+<tr><td><code>Int. Tbl. State Fld. No.</code></td><td>Status field of the integration table</td><td>Integer</td></tr>
+<tr><td><code>Delete After Synchronization</code></td><td>Delete after synchronization</td><td>Boolean</td></tr>
+<tr><td><code>BC Rec Page Id</code></td><td>Number of the Business Central record page</td><td>Integer</td></tr>
+<tr><td><code>CDS Rec Page Id</code></td><td>Number of the Dataverse record page</td><td>Integer</td></tr>
+<tr><td><code>Deletion-Conflict Resolution</code></td><td>How deletion conflicts are resolved (0 None, 1 Restore records, 2 Delete coupling)</td><td>Enum</td></tr>
+<tr><td><code>Update-Conflict Resolution</code></td><td>How update conflicts are resolved (0 None, 1 Send data update to integration table, 2 Get data update from integration table)</td><td>Enum</td></tr>
+<tr><td><code>Uncouple Codeunit ID</code></td><td>Number of the uncoupling codeunit</td><td>Integer</td></tr>
+<tr><td><code>Coupling Codeunit ID</code></td><td>Number of the coupling codeunit</td><td>Integer</td></tr>
+<tr><td><code>Synch. After Bulk Coupling</code></td><td>Synchronize after bulk coupling</td><td>Boolean</td></tr>
+<tr><td><code>Dependency Filter</code></td><td>Filter on dependent mappings</td><td>Text (250)</td></tr>
+<tr><td><code>Create New in Case of No Match</code></td><td>Create a new record if there is no match</td><td>Boolean</td></tr>
+<tr><td><code>Type</code></td><td>Kind of record (0 Dataverse, 7230 Master Data Management)</td><td>Enum</td></tr>
+<tr><td><code>Disable Event Job Resch.</code></td><td>Turn off rescheduling when an event arrives</td><td>Boolean</td></tr>
+<tr><td><code>Multi Company Synch. Enabled</code></td><td>Multi-company synchronization is on</td><td>Boolean</td></tr>
+<tr><td><code>Table Caption</code></td><td>Name of the table referred to</td><td>Text (250)</td></tr>
+<tr><td><code>No. of Errors</code></td><td>Number of errors; FlowField, not in SQL, calculated from Integration Synch. Job</td><td>Integer</td></tr>
+<tr><td><code>No. of Skipped</code></td><td>Number of records skipped; FlowField, not in SQL, calculated from CRM Integration Record</td><td>Integer</td></tr>
+<tr><td><code>Full Sync is Running</code></td><td>Full synchronization is running</td><td>Boolean</td></tr>
+<tr><td><code>Full Sync Session ID</code></td><td>Session of the full synchronization</td><td>Integer</td></tr>
+<tr><td><code>Last Full Sync Start DateTime</code></td><td>Time the last full synchronization started</td><td>DateTime</td></tr>
+<tr><td><code>User Defined</code></td><td>User-defined</td><td>Boolean</td></tr>
+<tr><td><code>Status</code></td><td>Stage the record is in (0 Enabled, 1 Disabled); added by Master Data Management</td><td>Option</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Table Config Template Code</code></td><td><a href="Config_Template_Header.html"><code>Config. Template Header</code></a></td><td>Matches Code; Table ID = Table ID</td></tr>
+<tr><td><code>Int. Tbl. Config Template Code</code></td><td><a href="Config_Template_Header.html"><code>Config. Template Header</code></a></td><td>Matches Code; Table ID = Integration Table ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Integration_Field_Mapping.html"><code>Integration Field Mapping</code></a>, <a href="Integration_Synch_Job.html"><code>Integration Synch. Job</code></a>, <a href="Table_Config_Template.html"><code>Table Config Template</code></a>, <a href="Int_Table_Config_Template.html"><code>Int. Table Config Template</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/23-veri-entegrasyon.md#integration-table-mapping">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Integration_Table_Mapping.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

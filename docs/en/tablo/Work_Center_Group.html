@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Work Center Group table: Work center groups | Business Central</title>
+<meta name="description" content="Business Central table Work Center Group: Work center groups. Descriptions and types of its 8 fields: Code, Name, Date Filter, Work Shift Filter, Capacity (Total), Capacity (Effective).">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Work_Center_Group.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Work_Center_Group.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Work_Center_Group.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Work Center Group", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Work_Center_Group.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m9">Production and Assembly</a></nav>
+<h1><code>Work Center Group</code> table</h1>
+<p>Work center groups. Part of the Production and Assembly module in the Business Central database.</p>
+<p class="not">Table number 99000756. SQL name: <code>[COMPANY NAME$Work Center Group$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Work Center Group]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Code</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Code</code></td><td>Short code that identifies the record</td><td>Code (10)</td></tr>
+<tr><td><code>Name</code></td><td>Name shown for the record</td><td>Text (50)</td></tr>
+<tr><td><code>Date Filter</code></td><td>Date filter; FlowFilter, not in SQL</td><td>Date</td></tr>
+<tr><td><code>Work Shift Filter</code></td><td>Filter on work shifts; FlowFilter, not in SQL</td><td>Code (10)</td></tr>
+<tr><td><code>Capacity (Total)</code></td><td>Total capacity; FlowField, not in SQL, calculated from Calendar Entry</td><td>Decimal</td></tr>
+<tr><td><code>Capacity (Effective)</code></td><td>Effective capacity; FlowField, not in SQL, calculated from Calendar Entry</td><td>Decimal</td></tr>
+<tr><td><code>Prod. Order Need (Qty.)</code></td><td>Capacity need of the production order; FlowField, not in SQL, calculated from Prod. Order Capacity Need</td><td>Decimal</td></tr>
+<tr><td><code>Prod. Order Status Filter</code></td><td>Filter on production order status (0 Simulated, 1 Planned, 2 Firm Planned, 3 Released, 4 Finished); FlowFilter, not in SQL</td><td>Enum</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Item_Journal_Line.html"><code>Item Journal Line</code></a>, <a href="Prod_Order_Routing_Line.html"><code>Prod. Order Routing Line</code></a>, <a href="Prod_Order_Capacity_Need.html"><code>Prod. Order Capacity Need</code></a>, <a href="Routing_Line.html"><code>Routing Line</code></a>, <a href="Work_Center.html"><code>Work Center</code></a>, <a href="Capacity_Ledger_Entry.html"><code>Capacity Ledger Entry</code></a>, <a href="Calendar_Entry.html"><code>Calendar Entry</code></a>, <a href="Calendar_Absence_Entry.html"><code>Calendar Absence Entry</code></a>, <a href="Planning_Routing_Line.html"><code>Planning Routing Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/10-uretim.md#work-center-group">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Work_Center_Group.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

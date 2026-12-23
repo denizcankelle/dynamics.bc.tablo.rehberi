@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Service Invoice Header table: Posted service invoice headers | Business Central</title>
+<meta name="description" content="Business Central table Service Invoice Header: Posted service invoice headers. Descriptions and types of its 152 fields: Customer No., No., Bill-to Customer No., Bill-to Name, Bill-to Name 2, Bill-to Address.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Service_Invoice_Header.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Service_Invoice_Header.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Service_Invoice_Header.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Service Invoice Header", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Service_Invoice_Header.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m14">Service</a></nav>
+<h1><code>Service Invoice Header</code> table</h1>
+<p>Posted service invoice headers. Part of the Service module in the Business Central database.</p>
+<p class="not">Table number 5992. SQL name: <code>[COMPANY NAME$Service Invoice Header$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Service Invoice Header]</code> in NAV (if that version has it).</p>
+<p class="not">Fields added by official extensions are at the end of the list; they exist only if the extension is installed. In SQL, the app ID is appended to the column name: E-Document Core <code>$e1d97edc-c239-46b4-8d84-6368bdf67c8b</code>; Sustainability <code>$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af</code>; Service Declaration <code>$e2ae191d-8829-44c3-a373-3749a2742d4d</code>.</p>
+<p>Primary key: <code>No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Customer No.</code></td><td>Number of the customer card</td><td>Code (20)</td></tr>
+<tr><td><code>No.</code></td><td>Number that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Bill-to Customer No.</code></td><td>Number of the customer that is billed</td><td>Code (20)</td></tr>
+<tr><td><code>Bill-to Name</code></td><td>Bill-to customer: name</td><td>Text (100)</td></tr>
+<tr><td><code>Bill-to Name 2</code></td><td>Bill-to customer: second name line</td><td>Text (50)</td></tr>
+<tr><td><code>Bill-to Address</code></td><td>Bill-to customer: street address</td><td>Text (100)</td></tr>
+<tr><td><code>Bill-to Address 2</code></td><td>Bill-to customer: second address line</td><td>Text (50)</td></tr>
+<tr><td><code>Bill-to City</code></td><td>Bill-to customer: city</td><td>Text (30)</td></tr>
+<tr><td><code>Bill-to Contact</code></td><td>Bill-to customer: contact</td><td>Text (100)</td></tr>
+<tr><td><code>Your Reference</code></td><td>The other party&#x27;s reference</td><td>Text (35)</td></tr>
+<tr><td><code>Ship-to Code</code></td><td>Ship-to address code</td><td>Code (10)</td></tr>
+<tr><td><code>Ship-to Name</code></td><td>Ship-to address: name</td><td>Text (100)</td></tr>
+<tr><td><code>Ship-to Name 2</code></td><td>Ship-to address: second name line</td><td>Text (50)</td></tr>
+<tr><td><code>Ship-to Address</code></td><td>Ship-to address: street address</td><td>Text (100)</td></tr>
+<tr><td><code>Ship-to Address 2</code></td><td>Ship-to address: second address line</td><td>Text (50)</td></tr>
+<tr><td><code>Ship-to City</code></td><td>Ship-to address: city</td><td>Text (30)</td></tr>
+<tr><td><code>Ship-to Contact</code></td><td>Ship-to address: contact</td><td>Text (100)</td></tr>
+<tr><td><code>Order Date</code></td><td>Date the order was placed</td><td>Date</td></tr>
+<tr><td><code>Posting Date</code></td><td>Date the entry is posted on</td><td>Date</td></tr>
+<tr><td><code>Posting Description</code></td><td>Description copied to the posted entries</td><td>Text (100)</td></tr>
+<tr><td><code>Payment Terms Code</code></td><td>Terms that set the due date and payment discount</td><td>Code (10)</td></tr>
+<tr><td><code>Due Date</code></td><td>Date the payment or delivery is due</td><td>Date</td></tr>
+<tr><td><code>Payment Discount %</code></td><td>Discount percentage for early payment</td><td>Decimal</td></tr>
+<tr><td><code>Pmt. Discount Date</code></td><td>Date until which the payment discount applies</td><td>Date</td></tr>
+<tr><td><code>Shipment Method Code</code></td><td>Delivery terms (Incoterms) code</td><td>Code (10)</td></tr>
+<tr><td><code>Location Code</code></td><td>Location (warehouse) code</td><td>Code (10)</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td>Value code of shortcut dimension 1</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td>Value code of shortcut dimension 2</td><td>Code (20)</td></tr>
+<tr><td><code>Customer Posting Group</code></td><td>Group that decides the receivables account</td><td>Code (20)</td></tr>
+<tr><td><code>Currency Code</code></td><td>Currency code (blank: local currency)</td><td>Code (10)</td></tr>
+<tr><td><code>Currency Factor</code></td><td>Currency factor (foreign amount / local amount)</td><td>Decimal</td></tr>
+<tr><td><code>Customer Price Group</code></td><td>Price group that decides which sales prices apply</td><td>Code (10)</td></tr>
+<tr><td><code>Prices Including VAT</code></td><td>Prices include VAT</td><td>Boolean</td></tr>
+<tr><td><code>Invoice Disc. Code</code></td><td>Invoice discount code</td><td>Code (20)</td></tr>
+<tr><td><code>Customer Disc. Group</code></td><td>Customer discount group</td><td>Code (20)</td></tr>
+<tr><td><code>Language Code</code></td><td>Language used for texts and documents</td><td>Code (10)</td></tr>
+<tr><td><code>Format Region</code></td><td>Region for number and date formats</td><td>Text (80)</td></tr>
+<tr><td><code>Salesperson Code</code></td><td>Salesperson responsible</td><td>Code (20)</td></tr>
+<tr><td><code>Order No.</code></td><td>Number of the order it belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Comment</code></td><td>Has comments; FlowField, not in SQL, calculated from Service Comment Line</td><td>Boolean</td></tr>
+<tr><td><code>No. Printed</code></td><td>Number of times printed</td><td>Integer</td></tr>
+<tr><td><code>Applies-to Doc. Type</code></td><td>Type of the document to apply to (0 blank, 1 Payment, 2 Invoice, 3 Credit Memo, 4 Finance Charge Memo, 5 Reminder, 6 Refund)</td><td>Enum</td></tr>
+<tr><td><code>Applies-to Doc. No.</code></td><td>Number of the document to apply to</td><td>Code (20)</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td>Balancing account number</td><td>Code (20)</td></tr>
+<tr><td><code>Amount</code></td><td>Amount, usually in the document currency; FlowField, not in SQL, calculated from Service Invoice Line</td><td>Decimal</td></tr>
+<tr><td><code>Amount Including VAT</code></td><td>Total with VAT added; FlowField, not in SQL, calculated from Service Invoice Line</td><td>Decimal</td></tr>
+<tr><td><code>Shipping No.</code></td><td>Number of the shipment to be created</td><td>Code (20)</td></tr>
+<tr><td><code>Posting No.</code></td><td>Number of the posted document to be created</td><td>Code (20)</td></tr>
+<tr><td><code>Last Shipping No.</code></td><td>Last shipment number</td><td>Code (20)</td></tr>
+<tr><td><code>Last Posting No.</code></td><td>Number of the last posted document</td><td>Code (20)</td></tr>
+<tr><td><code>VAT Registration No.</code></td><td>VAT registration number (tax number)</td><td>Text (20)</td></tr>
+<tr><td><code>Reason Code</code></td><td>Code that explains why the entry was made</td><td>Code (10)</td></tr>
+<tr><td><code>Gen. Bus. Posting Group</code></td><td>General business posting group</td><td>Code (20)</td></tr>
+<tr><td><code>EU 3-Party Trade</code></td><td>EU 3-party (triangular) trade</td><td>Boolean</td></tr>
+<tr><td><code>Transaction Type</code></td><td>Transaction type (Intrastat)</td><td>Code (10)</td></tr>
+<tr><td><code>Transport Method</code></td><td>Transport method (Intrastat)</td><td>Code (10)</td></tr>
+<tr><td><code>VAT Country/Region Code</code></td><td>Country or region that decides the VAT treatment</td><td>Code (10)</td></tr>
+<tr><td><code>Name</code></td><td>Name shown for the record</td><td>Text (100)</td></tr>
+<tr><td><code>Name 2</code></td><td>Second name line</td><td>Text (50)</td></tr>
+<tr><td><code>Address</code></td><td>Street address</td><td>Text (100)</td></tr>
+<tr><td><code>Address 2</code></td><td>Second address line</td><td>Text (50)</td></tr>
+<tr><td><code>City</code></td><td>City in the address</td><td>Text (30)</td></tr>
+<tr><td><code>Contact Name</code></td><td>Name of the contact person</td><td>Text (100)</td></tr>
+<tr><td><code>Bill-to Post Code</code></td><td>Bill-to customer: postal code</td><td>Code (20)</td></tr>
+<tr><td><code>Bill-to County</code></td><td>Bill-to customer: county or state</td><td>Text (30)</td></tr>
+<tr><td><code>Bill-to Country/Region Code</code></td><td>Bill-to customer: country/region code</td><td>Code (10)</td></tr>
+<tr><td><code>Post Code</code></td><td>Postal code</td><td>Code (20)</td></tr>
+<tr><td><code>County</code></td><td>County or state</td><td>Text (30)</td></tr>
+<tr><td><code>Country/Region Code</code></td><td>Country or region in the address</td><td>Code (10)</td></tr>
+<tr><td><code>Ship-to Post Code</code></td><td>Ship-to address: postal code</td><td>Code (20)</td></tr>
+<tr><td><code>Ship-to County</code></td><td>Ship-to address: county or state</td><td>Text (30)</td></tr>
+<tr><td><code>Ship-to Country/Region Code</code></td><td>Ship-to address: country/region code</td><td>Code (10)</td></tr>
+<tr><td><code>Bal. Account Type</code></td><td>Balancing account type (0 G/L Account, 1 Bank Account)</td><td>Enum</td></tr>
+<tr><td><code>Exit Point</code></td><td>Port or airport the goods leave the country from</td><td>Code (10)</td></tr>
+<tr><td><code>Correction</code></td><td>Corrective entry (debit/credit posted with a negative amount)</td><td>Boolean</td></tr>
+<tr><td><code>Document Date</code></td><td>Date on the document itself</td><td>Date</td></tr>
+<tr><td><code>External Document No.</code></td><td>Document number used by the other party</td><td>Code (35)</td></tr>
+<tr><td><code>Area</code></td><td>Area (Intrastat)</td><td>Code (10)</td></tr>
+<tr><td><code>Transaction Specification</code></td><td>Transaction specification (Intrastat)</td><td>Code (10)</td></tr>
+<tr><td><code>Payment Method Code</code></td><td>How it is paid: cash, bank transfer, check</td><td>Code (10)</td></tr>
+<tr><td><code>Shipping Agent Code</code></td><td>Carrier that ships the goods</td><td>Code (10)</td></tr>
+<tr><td><code>Pre-Assigned No. Series</code></td><td>Number series of the draft document</td><td>Code (20)</td></tr>
+<tr><td><code>No. Series</code></td><td>Number series the number was taken from</td><td>Code (20)</td></tr>
+<tr><td><code>Shipping No. Series</code></td><td>Number series for shipments</td><td>Code (20)</td></tr>
+<tr><td><code>Order No. Series</code></td><td>Number series for orders</td><td>Code (20)</td></tr>
+<tr><td><code>Pre-Assigned No.</code></td><td>Number of the draft document</td><td>Code (20)</td></tr>
+<tr><td><code>User ID</code></td><td>User the record belongs to or who created it</td><td>Code (50)</td></tr>
+<tr><td><code>Source Code</code></td><td>Code of the process that created the entry</td><td>Code (10)</td></tr>
+<tr><td><code>Tax Area Code</code></td><td>Sales tax area (US and Canada)</td><td>Code (20)</td></tr>
+<tr><td><code>Tax Liable</code></td><td>Whether it is liable for sales tax</td><td>Boolean</td></tr>
+<tr><td><code>VAT Bus. Posting Group</code></td><td>VAT business posting group</td><td>Code (20)</td></tr>
+<tr><td><code>VAT Base Discount %</code></td><td>Discount deducted before VAT is calculated</td><td>Decimal</td></tr>
+<tr><td><code>Company Bank Account Code</code></td><td>Code of the company bank account</td><td>Code (20)</td></tr>
+<tr><td><code>VAT Reporting Date</code></td><td>Date that decides the VAT period</td><td>Date</td></tr>
+<tr><td><code>Payment Reference</code></td><td>Reference text or number for the payment</td><td>Code (50)</td></tr>
+<tr><td><code>Work Description</code></td><td>Description of the work printed on the document</td><td>Blob</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td>Dimension set number</td><td>Integer</td></tr>
+<tr><td><code>Document Exchange Identifier</code></td><td>Document exchange identifier</td><td>Text (50)</td></tr>
+<tr><td><code>Document Exchange Status</code></td><td>Document exchange status (0 Not Sent, 1 Sent to Document Exchange Service, 2 Delivered to Recipient, 3 Delivery Failed, 4 Pending Connection to Recipient)</td><td>Enum</td></tr>
+<tr><td><code>Doc. Exch. Original Identifier</code></td><td>Original document exchange identifier</td><td>Text (50)</td></tr>
+<tr><td><code>Direct Debit Mandate ID</code></td><td>Direct debit mandate number</td><td>Code (35)</td></tr>
+<tr><td><code>Contact No.</code></td><td>Number of the contact card</td><td>Code (20)</td></tr>
+<tr><td><code>Bill-to Contact No.</code></td><td>Number of the contact that is billed</td><td>Code (20)</td></tr>
+<tr><td><code>Responsibility Center</code></td><td>Branch or unit responsible for the record</td><td>Code (10)</td></tr>
+<tr><td><code>Shipping Agent Service Code</code></td><td>Service level of the carrier, such as overnight</td><td>Code (10)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Service Order Type</code></td><td>Classification of service orders</td><td>Code (10)</td></tr>
+<tr><td><code>Link Service to Service Item</code></td><td>Link the service to the service item</td><td>Boolean</td></tr>
+<tr><td><code>Priority</code></td><td>Order of importance (0 Low, 1 Medium, 2 High)</td><td>Option</td></tr>
+<tr><td><code>Allocated Hours</code></td><td>Allocated hours; FlowField, not in SQL, calculated from Service Order Allocation</td><td>Decimal</td></tr>
+<tr><td><code>Phone No.</code></td><td>Phone</td><td>Text (30)</td></tr>
+<tr><td><code>E-Mail</code></td><td>Email address</td><td>Text (80)</td></tr>
+<tr><td><code>Phone No. 2</code></td><td>Second phone number</td><td>Text (30)</td></tr>
+<tr><td><code>Fax No.</code></td><td>Fax</td><td>Text (30)</td></tr>
+<tr><td><code>No. of Unallocated Items</code></td><td>Number of unallocated items; FlowField, not in SQL, calculated from Service Item Line</td><td>Integer</td></tr>
+<tr><td><code>Order Time</code></td><td>Time of the order</td><td>Time</td></tr>
+<tr><td><code>Default Response Time (Hours)</code></td><td>Response time used unless another is entered</td><td>Decimal</td></tr>
+<tr><td><code>Actual Response Time (Hours)</code></td><td>Time it really took to respond</td><td>Decimal</td></tr>
+<tr><td><code>Service Time (Hours)</code></td><td>Time spent on the service</td><td>Decimal</td></tr>
+<tr><td><code>Response Date</code></td><td>Date the response is due</td><td>Date</td></tr>
+<tr><td><code>Response Time</code></td><td>Time of day the response is due</td><td>Time</td></tr>
+<tr><td><code>Starting Date</code></td><td>First day it is valid or takes place</td><td>Date</td></tr>
+<tr><td><code>Starting Time</code></td><td>Time of day it starts</td><td>Time</td></tr>
+<tr><td><code>Finishing Date</code></td><td>Last day it is valid or takes place</td><td>Date</td></tr>
+<tr><td><code>Finishing Time</code></td><td>Time of day it ends</td><td>Time</td></tr>
+<tr><td><code>Contract Serv. Hours Exist</code></td><td>Contract has service hours; FlowField, not in SQL, calculated from Service Hour</td><td>Boolean</td></tr>
+<tr><td><code>Reallocation Needed</code></td><td>Reallocation is needed; FlowField, not in SQL, calculated from Service Order Allocation</td><td>Boolean</td></tr>
+<tr><td><code>Notify Customer</code></td><td>How the customer is notified (0 No, 1 By Phone 1, 2 By Phone 2, 3 By Fax, 4 By Email)</td><td>Option</td></tr>
+<tr><td><code>Max. Labor Unit Price</code></td><td>Highest unit price for labor</td><td>Decimal</td></tr>
+<tr><td><code>Warning Status</code></td><td>Warning status (0 blank, 1 First Warning, 2 Second Warning, 3 Third Warning)</td><td>Option</td></tr>
+<tr><td><code>No. of Allocations</code></td><td>Number of allocations; FlowField, not in SQL, calculated from Service Order Allocation</td><td>Integer</td></tr>
+<tr><td><code>Contract No.</code></td><td>Number of the contract it belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Type Filter</code></td><td>Filter on type (0 blank, 1 Resource, 2 Item, 3 Service Cost, 4 Service Contract); FlowFilter, not in SQL</td><td>Option</td></tr>
+<tr><td><code>Customer Filter</code></td><td>Filter on customers; FlowFilter, not in SQL</td><td>Code (20)</td></tr>
+<tr><td><code>Resource Filter</code></td><td>Filter on resources; FlowFilter, not in SQL</td><td>Code (20)</td></tr>
+<tr><td><code>Contract Filter</code></td><td>Filter on contracts; FlowFilter, not in SQL</td><td>Code (20)</td></tr>
+<tr><td><code>Ship-to Fax No.</code></td><td>Ship-to address: fax</td><td>Text (30)</td></tr>
+<tr><td><code>Ship-to E-Mail</code></td><td>Ship-to address: email address</td><td>Text (80)</td></tr>
+<tr><td><code>Resource Group Filter</code></td><td>Filter on resource groups; FlowFilter, not in SQL</td><td>Code (20)</td></tr>
+<tr><td><code>Ship-to Phone</code></td><td>Ship-to address: phone</td><td>Text (30)</td></tr>
+<tr><td><code>Ship-to Phone 2</code></td><td>Ship-to address: second phone number</td><td>Text (30)</td></tr>
+<tr><td><code>Service Zone Filter</code></td><td>Filter on service zones; FlowFilter, not in SQL</td><td>Code (10)</td></tr>
+<tr><td><code>Service Zone Code</code></td><td>Geographic service area</td><td>Code (10)</td></tr>
+<tr><td><code>Expected Finishing Date</code></td><td>Expected ending date</td><td>Date</td></tr>
+<tr><td><code>Price Calculation Method</code></td><td>Price calculation method (0 blank, 1 Lowest Price)</td><td>Enum</td></tr>
+<tr><td><code>Allow Line Disc.</code></td><td>Allow line discount</td><td>Boolean</td></tr>
+<tr><td><code>Quote No.</code></td><td>Quote it was created from</td><td>Code (20)</td></tr>
+<tr><td><code>QR Code Image</code></td><td>QR code image; added by E-Document Core</td><td>MediaSet</td></tr>
+<tr><td><code>QR Code Base64</code></td><td>QR code (Base64 text); added by E-Document Core</td><td>Blob</td></tr>
+<tr><td><code>Sustainability Lines Exist</code></td><td>Has sustainability lines; FlowField, not in SQL, calculated from Service Invoice Line; added by Sustainability</td><td>Boolean</td></tr>
+<tr><td><code>Total CO2e</code></td><td>Total CO2 equivalent; FlowField, not in SQL, calculated from Sustainability Value Entry; added by Sustainability</td><td>Decimal</td></tr>
+<tr><td><code>Applicable For Serv. Decl.</code></td><td>Applicable for the service declaration; added by Service Declaration</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Customer No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Bill-to Customer No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Bill-to City</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>Matches City</td></tr>
+<tr><td><code>Ship-to Code</code></td><td><a href="Ship_to_Address.html"><code>Ship-to Address</code></a></td><td>Matches Code; Customer No. = Customer No.</td></tr>
+<tr><td><code>Ship-to City</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>Matches City</td></tr>
+<tr><td><code>Payment Terms Code</code></td><td><a href="Payment_Terms.html"><code>Payment Terms</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Shipment Method Code</code></td><td><a href="Shipment_Method.html"><code>Shipment Method</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 1</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 2</td></tr>
+<tr><td><code>Customer Posting Group</code></td><td><a href="Customer_Posting_Group.html"><code>Customer Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Customer Price Group</code></td><td><a href="Customer_Price_Group.html"><code>Customer Price Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Customer Disc. Group</code></td><td><a href="Customer_Discount_Group.html"><code>Customer Discount Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Language Code</code></td><td><a href="Language.html"><code>Language</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Salesperson Code</code></td><td><a href="Salesperson_Purchaser.html"><code>Salesperson/Purchaser</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.; when Bal. Account Type = G/L Account</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="Bank_Account.html"><code>Bank Account</code></a></td><td>Matches No.; when Bal. Account Type = Bank Account</td></tr>
+<tr><td><code>Last Shipping No.</code></td><td><a href="Sales_Shipment_Header.html"><code>Sales Shipment Header</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Last Posting No.</code></td><td><a href="Sales_Invoice_Header.html"><code>Sales Invoice Header</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Reason Code</code></td><td><a href="Reason_Code.html"><code>Reason Code</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Gen. Bus. Posting Group</code></td><td><a href="Gen_Business_Posting_Group.html"><code>Gen. Business Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Transaction Type</code></td><td><a href="Transaction_Type.html"><code>Transaction Type</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Transport Method</code></td><td><a href="Transport_Method.html"><code>Transport Method</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>VAT Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>City</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>Matches City</td></tr>
+<tr><td><code>Bill-to Post Code</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>Matches the key</td></tr>
+<tr><td><code>Bill-to Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Post Code</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>Matches the key</td></tr>
+<tr><td><code>Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Ship-to Post Code</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>Matches the key</td></tr>
+<tr><td><code>Ship-to Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Exit Point</code></td><td><a href="Entry_Exit_Point.html"><code>Entry/Exit Point</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Area</code></td><td><a href="Area.html"><code>Area</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Transaction Specification</code></td><td><a href="Transaction_Specification.html"><code>Transaction Specification</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Payment Method Code</code></td><td><a href="Payment_Method.html"><code>Payment Method</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Shipping Agent Code</code></td><td><a href="Shipping_Agent.html"><code>Shipping Agent</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Pre-Assigned No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Shipping No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Order No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>User ID</code></td><td><a href="User.html"><code>User</code></a></td><td>Matches User Name</td></tr>
+<tr><td><code>Source Code</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Tax Area Code</code></td><td><a href="Tax_Area.html"><code>Tax Area</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>VAT Bus. Posting Group</code></td><td><a href="VAT_Business_Posting_Group.html"><code>VAT Business Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Company Bank Account Code</code></td><td><a href="Bank_Account.html"><code>Bank Account</code></a></td><td>Matches No.; Currency Code = Currency Code</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Matches Dimension Set ID</td></tr>
+<tr><td><code>Direct Debit Mandate ID</code></td><td><a href="SEPA_Direct_Debit_Mandate.html"><code>SEPA Direct Debit Mandate</code></a></td><td>Matches ID; Customer No. = Bill-to Customer No.</td></tr>
+<tr><td><code>Contact No.</code></td><td><a href="Contact.html"><code>Contact</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Bill-to Contact No.</code></td><td><a href="Contact.html"><code>Contact</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Responsibility Center</code></td><td><a href="Responsibility_Center.html"><code>Responsibility Center</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Shipping Agent Service Code</code></td><td><a href="Shipping_Agent_Services.html"><code>Shipping Agent Services</code></a></td><td>Matches Code; Shipping Agent Code = Shipping Agent Code</td></tr>
+<tr><td><code>Service Order Type</code></td><td><a href="Service_Order_Type.html"><code>Service Order Type</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Contract No.</code></td><td><a href="Service_Contract_Header.html"><code>Service Contract Header</code></a></td><td>Matches Contract No.; Customer No. = Customer No.; Ship-to Code = Ship-to Code; Bill-to Customer No. = Bill-to Customer No.</td></tr>
+<tr><td><code>Service Zone Code</code></td><td><a href="Service_Zone.html"><code>Service Zone</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Service_Header.html"><code>Service Header</code></a>, <a href="Service_Invoice_Line.html"><code>Service Invoice Line</code></a>, <a href="Service_Document_Log.html"><code>Service Document Log</code></a>, <a href="Service_Header_Archive.html"><code>Service Header Archive</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/15-servis.md#service-invoice-header">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Service_Invoice_Header.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

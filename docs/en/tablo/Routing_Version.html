@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Routing Version table: Routing versions | Business Central</title>
+<meta name="description" content="Business Central table Routing Version: Routing versions. Descriptions and types of its 8 fields: Routing No., Version Code, Description, Starting Date, Status, Type.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Routing_Version.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Routing_Version.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Routing_Version.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Routing Version", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Routing_Version.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m9">Production and Assembly</a></nav>
+<h1><code>Routing Version</code> table</h1>
+<p>Routing versions. Part of the Production and Assembly module in the Business Central database.</p>
+<p class="not">Table number 99000786. SQL name: <code>[COMPANY NAME$Routing Version$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Routing Version]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Routing No., Version Code</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Routing No.</code></td><td>Routing (list of operations) used in production</td><td>Code (20)</td></tr>
+<tr><td><code>Version Code</code></td><td>Code of the version</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Starting Date</code></td><td>First day it is valid or takes place</td><td>Date</td></tr>
+<tr><td><code>Status</code></td><td>Stage the record is in (0 New, 1 Certified, 2 Under Development, 3 Closed)</td><td>Enum</td></tr>
+<tr><td><code>Type</code></td><td>Kind of record (0 Serial, 1 Parallel)</td><td>Option</td></tr>
+<tr><td><code>Last Date Modified</code></td><td>Date last changed</td><td>Date</td></tr>
+<tr><td><code>No. Series</code></td><td>Number series the number was taken from</td><td>Code (20)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Routing No.</code></td><td><a href="Routing_Header.html"><code>Routing Header</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Prod_Order_Line.html"><code>Prod. Order Line</code></a>, <a href="Routing_Line.html"><code>Routing Line</code></a>, <a href="Routing_Quality_Measure.html"><code>Routing Quality Measure</code></a>, <a href="Routing_Tool.html"><code>Routing Tool</code></a>, <a href="Routing_Personnel.html"><code>Routing Personnel</code></a>, <a href="Routing_Comment_Line.html"><code>Routing Comment Line</code></a>, <a href="Requisition_Line.html"><code>Requisition Line</code></a>, <a href="Subc_Routing_Comment_Line.html"><code>Subc. Routing Comment Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/10-uretim.md#routing-version">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Routing_Version.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Production BOM Line table: Production BOM lines (components) | Business Central</title>
+<meta name="description" content="Business Central table Production BOM Line: Production BOM lines (components). Descriptions and types of its 28 fields: Production BOM No., Line No., Version Code, Type, No., Description.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Production_BOM_Line.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Production_BOM_Line.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Production_BOM_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Production BOM Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Production_BOM_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m9">Production and Assembly</a></nav>
+<h1><code>Production BOM Line</code> table</h1>
+<p>Production BOM lines (components). Part of the Production and Assembly module in the Business Central database.</p>
+<p class="not">Table number 99000772. SQL name: <code>[COMPANY NAME$Production BOM Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Production BOM Line]</code> in NAV (if that version has it).</p>
+<p class="not">Fields added by official extensions are at the end of the list; they exist only if the extension is installed. In SQL, the app ID is appended to the column name: Sustainability <code>$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af</code>; Subcontracting <code>$1f32a50d-0057-4b95-b5df-cc04d7e89470</code>.</p>
+<p>Primary key: <code>Production BOM No., Version Code, Line No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Production BOM No.</code></td><td>Bill of materials used in production</td><td>Code (20)</td></tr>
+<tr><td><code>Line No.</code></td><td>Line number that keeps the lines in order</td><td>Integer</td></tr>
+<tr><td><code>Version Code</code></td><td>Code of the version</td><td>Code (20)</td></tr>
+<tr><td><code>Type</code></td><td>Kind of record (0 blank, 1 Item, 2 Production BOM)</td><td>Enum</td></tr>
+<tr><td><code>No.</code></td><td>Number that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td>Code of the unit the quantity is in</td><td>Code (10)</td></tr>
+<tr><td><code>Quantity</code></td><td>Number of units</td><td>Decimal</td></tr>
+<tr><td><code>Position</code></td><td>Position in the assembly</td><td>Code (10)</td></tr>
+<tr><td><code>Position 2</code></td><td>Second location</td><td>Code (10)</td></tr>
+<tr><td><code>Position 3</code></td><td>Third location</td><td>Code (10)</td></tr>
+<tr><td><code>Lead-Time Offset</code></td><td>Days a component is needed later than the start</td><td>DateFormula</td></tr>
+<tr><td><code>Routing Link Code</code></td><td>Links a component to a routing operation</td><td>Code (10)</td></tr>
+<tr><td><code>Scrap %</code></td><td>Share of material expected to be lost</td><td>Decimal</td></tr>
+<tr><td><code>Variant Code</code></td><td>Code of the item variant (color, size and so on)</td><td>Code (10)</td></tr>
+<tr><td><code>Comment</code></td><td>Has comments; FlowField, not in SQL, calculated from Production BOM Comment Line</td><td>Boolean</td></tr>
+<tr><td><code>Description 2</code></td><td>Second description line</td><td>Text (50)</td></tr>
+<tr><td><code>Starting Date</code></td><td>First day it is valid or takes place</td><td>Date</td></tr>
+<tr><td><code>Ending Date</code></td><td>Last day it is valid or takes place</td><td>Date</td></tr>
+<tr><td><code>Length</code></td><td>Number of characters or the measured length</td><td>Decimal</td></tr>
+<tr><td><code>Width</code></td><td>Width</td><td>Decimal</td></tr>
+<tr><td><code>Weight</code></td><td>Weight of one unit or of the line</td><td>Decimal</td></tr>
+<tr><td><code>Depth</code></td><td>Depth</td><td>Decimal</td></tr>
+<tr><td><code>Calculation Formula</code></td><td>Formula for calculating the quantity (0 blank, 1 Length, 2 Length * Width, 3 Length * Width * Depth, 4 Weight, 5 Fixed Quantity)</td><td>Enum</td></tr>
+<tr><td><code>Quantity per</code></td><td>Quantity per unit</td><td>Decimal</td></tr>
+<tr><td><code>CO2e per Unit</code></td><td>CO2 equivalent per unit; added by Sustainability</td><td>Decimal</td></tr>
+<tr><td><code>CO2e Last Date Modified</code></td><td>Date the CO2 equivalent was last changed; added by Sustainability</td><td>Date</td></tr>
+<tr><td><code>Component Supply Method</code></td><td>How components are supplied to the subcontractor; added by Subcontracting</td><td>Enum</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Production BOM No.</code></td><td><a href="Production_BOM_Header.html"><code>Production BOM Header</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Version Code</code></td><td><a href="Production_BOM_Version.html"><code>Production BOM Version</code></a></td><td>Matches Version Code; Production BOM No. = Production BOM No.</td></tr>
+<tr><td><code>No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>Matches No.; when Type = Item</td></tr>
+<tr><td><code>No.</code></td><td><a href="Production_BOM_Header.html"><code>Production BOM Header</code></a></td><td>Matches No.; when Type = Production BOM</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td><a href="Item_Unit_of_Measure.html"><code>Item Unit of Measure</code></a></td><td>Matches Code; Item No. = No.; when Type = Item</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td><a href="Unit_of_Measure.html"><code>Unit of Measure</code></a></td><td>Matches Code; when Type = Production BOM</td></tr>
+<tr><td><code>Routing Link Code</code></td><td><a href="Routing_Link.html"><code>Routing Link</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Variant Code</code></td><td><a href="Item_Variant.html"><code>Item Variant</code></a></td><td>Matches Code; Item No. = No.; when Type = Item</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Production_BOM_Comment_Line.html"><code>Production BOM Comment Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/10-uretim.md#production-bom-line">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Production_BOM_Line.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

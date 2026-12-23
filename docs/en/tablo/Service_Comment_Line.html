@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Service Comment Line table: Comments on service documents | Business Central</title>
+<meta name="description" content="Business Central table Service Comment Line: Comments on service documents. Descriptions and types of its 8 fields: Type, No., Table Line No., Line No., Comment, Date.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Service_Comment_Line.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Service_Comment_Line.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Service_Comment_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Service Comment Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Service_Comment_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m14">Service</a></nav>
+<h1><code>Service Comment Line</code> table</h1>
+<p>Comments on service documents. Part of the Service module in the Business Central database.</p>
+<p class="not">Table number 5906. SQL name: <code>[COMPANY NAME$Service Comment Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Service Comment Line]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Table Name, Table Subtype, No., Type, Table Line No., Line No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Type</code></td><td>Kind of record (0 General, 1 Fault, 2 Resolution, 3 Accessory, 4 Internal, 5 Service Item Loaner)</td><td>Enum</td></tr>
+<tr><td><code>No.</code></td><td>Number that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Table Line No.</code></td><td>Line number in the table</td><td>Integer</td></tr>
+<tr><td><code>Line No.</code></td><td>Line number that keeps the lines in order</td><td>Integer</td></tr>
+<tr><td><code>Comment</code></td><td>Free text comment</td><td>Text (80)</td></tr>
+<tr><td><code>Date</code></td><td>Date of the record</td><td>Date</td></tr>
+<tr><td><code>Table Subtype</code></td><td>Table subtype</td><td>Enum</td></tr>
+<tr><td><code>Table Name</code></td><td>Name of the table referred to (0 Service Contract, 1 Service Header, 2 Service Item, 3 Loaner, 4 Service Shipment Header, 5 Service Invoice Header, 6 Service Cr.Memo Header)</td><td>Enum</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td><a href="Service_Contract_Header.html"><code>Service Contract Header</code></a></td><td>Matches Contract No.; when Table Name = Service Contract</td></tr>
+<tr><td><code>No.</code></td><td><a href="Service_Header.html"><code>Service Header</code></a></td><td>Matches No.; when Table Name = Service Header</td></tr>
+<tr><td><code>No.</code></td><td><a href="Service_Item.html"><code>Service Item</code></a></td><td>Matches No.; when Table Name = Service Item</td></tr>
+<tr><td><code>No.</code></td><td><a href="Loaner.html"><code>Loaner</code></a></td><td>Matches No.; when Table Name = Loaner</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/15-servis.md#service-comment-line">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Service_Comment_Line.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

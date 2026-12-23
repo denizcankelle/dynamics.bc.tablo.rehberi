@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vendor table: Vendor (supplier) card | Business Central</title>
+<meta name="description" content="Business Central table Vendor: Vendor (supplier) card. Descriptions and types of its 162 fields: No., Name, Search Name, Name 2, Address, Address 2.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Vendor.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Vendor.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Vendor.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Vendor", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Vendor.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m2">Vendors and Payables</a></nav>
+<h1><code>Vendor</code> table</h1>
+<p>Vendor (supplier) card. Part of the Vendors and Payables module in the Business Central database.</p>
+<p class="not">Table number 23. SQL name: <code>[COMPANY NAME$Vendor$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Vendor]</code> in NAV (if that version has it).</p>
+<p class="not">The balance (<code>Balance (LCY)</code>) is a FlowField and has no SQL column. Sum <code>Amount (LCY)</code> in <code>Detailed Vendor Ledg. Entry</code>; the program shows it with the opposite sign.</p>
+<p class="not">Fields added by official extensions are at the end of the list; they exist only if the extension is installed. In SQL, the app ID is appended to the column name: E-Document Core <code>$e1d97edc-c239-46b4-8d84-6368bdf67c8b</code>; Subscription Billing <code>$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c</code>; Sustainability <code>$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af</code>; Intrastat Core <code>$70912191-3c4c-49fc-a1de-bc6ea1ac9da6</code>; Subcontracting <code>$1f32a50d-0057-4b95-b5df-cc04d7e89470</code>; Withholding Tax <code>$c31ee575-3fc7-4388-98ee-d75aa2fc5f87</code>.</p>
+<p>Primary key: <code>No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Number of the vendor card</td><td>Code (20)</td></tr>
+<tr><td><code>Name</code></td><td>Name shown for the record</td><td>Text (100)</td></tr>
+<tr><td><code>Search Name</code></td><td>Alternative name used when searching</td><td>Code (100)</td></tr>
+<tr><td><code>Name 2</code></td><td>Second name line</td><td>Text (50)</td></tr>
+<tr><td><code>Address</code></td><td>Street address</td><td>Text (100)</td></tr>
+<tr><td><code>Address 2</code></td><td>Second address line</td><td>Text (50)</td></tr>
+<tr><td><code>City</code></td><td>City in the address</td><td>Text (30)</td></tr>
+<tr><td><code>Contact</code></td><td>Name of the contact person</td><td>Text (100)</td></tr>
+<tr><td><code>Phone No.</code></td><td>Phone</td><td>Text (30)</td></tr>
+<tr><td><code>Telex No.</code></td><td>Telex number (old field)</td><td>Text (20)</td></tr>
+<tr><td><code>Our Account No.</code></td><td>Our account number with the other party</td><td>Text (20)</td></tr>
+<tr><td><code>Territory Code</code></td><td>Sales territory it belongs to</td><td>Code (10)</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td>Value code of global dimension 1</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td>Value code of global dimension 2</td><td>Code (20)</td></tr>
+<tr><td><code>Budgeted Amount</code></td><td>Amount planned in the budget</td><td>Decimal</td></tr>
+<tr><td><code>Vendor Posting Group</code></td><td>Group that decides the payables account</td><td>Code (20)</td></tr>
+<tr><td><code>Currency Code</code></td><td>Currency code (blank: local currency)</td><td>Code (10)</td></tr>
+<tr><td><code>Language Code</code></td><td>Language used for texts and documents</td><td>Code (10)</td></tr>
+<tr><td><code>Registration Number</code></td><td>Official registration number of the company</td><td>Text (50)</td></tr>
+<tr><td><code>Statistics Group</code></td><td>Group used in statistics</td><td>Integer</td></tr>
+<tr><td><code>Payment Terms Code</code></td><td>Terms that set the due date and payment discount</td><td>Code (10)</td></tr>
+<tr><td><code>Fin. Charge Terms Code</code></td><td>Finance charge terms code</td><td>Code (10)</td></tr>
+<tr><td><code>Purchaser Code</code></td><td>Purchaser responsible</td><td>Code (20)</td></tr>
+<tr><td><code>Shipment Method Code</code></td><td>Delivery terms (Incoterms) code</td><td>Code (10)</td></tr>
+<tr><td><code>Shipping Agent Code</code></td><td>Carrier that ships the goods</td><td>Code (10)</td></tr>
+<tr><td><code>Invoice Disc. Code</code></td><td>Invoice discount code</td><td>Code (20)</td></tr>
+<tr><td><code>Country/Region Code</code></td><td>Country or region in the address</td><td>Code (10)</td></tr>
+<tr><td><code>Comment</code></td><td>Has comments; FlowField, not in SQL, calculated from Comment Line</td><td>Boolean</td></tr>
+<tr><td><code>Blocked</code></td><td>Not allowed to be used in new transactions (0 blank, 1 Payment, 2 All)</td><td>Enum</td></tr>
+<tr><td><code>Pay-to Vendor No.</code></td><td>Number of the vendor that is paid</td><td>Code (20)</td></tr>
+<tr><td><code>Priority</code></td><td>Order of importance</td><td>Integer</td></tr>
+<tr><td><code>Payment Method Code</code></td><td>How it is paid: cash, bank transfer, check</td><td>Code (10)</td></tr>
+<tr><td><code>Format Region</code></td><td>Region for number and date formats</td><td>Text (80)</td></tr>
+<tr><td><code>First Transaction Date</code></td><td>Date of the first transaction; FlowField, not in SQL, calculated from Vendor Ledger Entry</td><td>Date</td></tr>
+<tr><td><code>Last Modified Date Time</code></td><td>Date and time last changed</td><td>DateTime</td></tr>
+<tr><td><code>Last Date Modified</code></td><td>Date last changed</td><td>Date</td></tr>
+<tr><td><code>Date Filter</code></td><td>Date filter; FlowFilter, not in SQL</td><td>Date</td></tr>
+<tr><td><code>Global Dimension 1 Filter</code></td><td>Filter on global dimension 1; FlowFilter, not in SQL</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 2 Filter</code></td><td>Filter on global dimension 2; FlowFilter, not in SQL</td><td>Code (20)</td></tr>
+<tr><td><code>Balance</code></td><td>Balance; FlowField, not in SQL, calculated from Detailed Vendor Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Balance (LCY)</code></td><td>Balance, in local currency; FlowField, not in SQL, calculated from Detailed Vendor Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Net Change</code></td><td>Net change in the period; FlowField, not in SQL, calculated from Detailed Vendor Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Net Change (LCY)</code></td><td>Net change in the period, in local currency; FlowField, not in SQL, calculated from Detailed Vendor Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Purchases (LCY)</code></td><td>Purchase amount, in local currency; FlowField, not in SQL, calculated from Vendor Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Inv. Discounts (LCY)</code></td><td>Invoice discounts, in local currency; FlowField, not in SQL, calculated from Vendor Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Pmt. Discounts (LCY)</code></td><td>Payment discounts, in local currency; FlowField, not in SQL, calculated from Detailed Vendor Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Balance Due</code></td><td>Balance due; FlowField, not in SQL, calculated from Detailed Vendor Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Balance Due (LCY)</code></td><td>Balance due, in local currency; FlowField, not in SQL, calculated from Detailed Vendor Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Payments</code></td><td>Payments; FlowField, not in SQL, calculated from Detailed Vendor Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Invoice Amounts</code></td><td>Invoice amounts; FlowField, not in SQL, calculated from Detailed Vendor Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Cr. Memo Amounts</code></td><td>Amounts of credit memos; FlowField, not in SQL, calculated from Detailed Vendor Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Finance Charge Memo Amounts</code></td><td>Amount of finance charge memos; FlowField, not in SQL, calculated from Detailed Vendor Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Payments (LCY)</code></td><td>Payments, in local currency; FlowField, not in SQL, calculated from Detailed Vendor Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Inv. Amounts (LCY)</code></td><td>Invoice amounts, in local currency; FlowField, not in SQL, calculated from Detailed Vendor Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Cr. Memo Amounts (LCY)</code></td><td>Amounts of credit memos, in local currency; FlowField, not in SQL, calculated from Detailed Vendor Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Fin. Charge Memo Amounts (LCY)</code></td><td>Amount of finance charge memos, in local currency; FlowField, not in SQL, calculated from Detailed Vendor Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Outstanding Orders</code></td><td>Amount on open orders; FlowField, not in SQL, calculated from Purchase Line</td><td>Decimal</td></tr>
+<tr><td><code>Amt. Rcd. Not Invoiced</code></td><td>Amount received but not invoiced; FlowField, not in SQL, calculated from Purchase Line</td><td>Decimal</td></tr>
+<tr><td><code>Application Method</code></td><td>Application method (0 Manual, 1 Apply to Oldest)</td><td>Enum</td></tr>
+<tr><td><code>Prices Including VAT</code></td><td>Prices include VAT</td><td>Boolean</td></tr>
+<tr><td><code>Fax No.</code></td><td>Fax</td><td>Text (30)</td></tr>
+<tr><td><code>Telex Answer Back</code></td><td>Telex answer back code</td><td>Text (20)</td></tr>
+<tr><td><code>VAT Registration No.</code></td><td>VAT registration number (tax number)</td><td>Text (20)</td></tr>
+<tr><td><code>Gen. Bus. Posting Group</code></td><td>General business posting group</td><td>Code (20)</td></tr>
+<tr><td><code>GLN</code></td><td>Global Location Number (GLN)</td><td>Code (13)</td></tr>
+<tr><td><code>Post Code</code></td><td>Postal code</td><td>Code (20)</td></tr>
+<tr><td><code>County</code></td><td>County or state</td><td>Text (30)</td></tr>
+<tr><td><code>EORI Number</code></td><td>EORI (customs) number</td><td>Text (40)</td></tr>
+<tr><td><code>Debit Amount</code></td><td>Amount if the entry is a debit; FlowField, not in SQL, calculated from Detailed Vendor Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Credit Amount</code></td><td>Amount if the entry is a credit; FlowField, not in SQL, calculated from Detailed Vendor Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Debit Amount (LCY)</code></td><td>Debit amount, in local currency; FlowField, not in SQL, calculated from Detailed Vendor Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Credit Amount (LCY)</code></td><td>Credit amount, in local currency; FlowField, not in SQL, calculated from Detailed Vendor Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>E-Mail</code></td><td>Email address</td><td>Text (80)</td></tr>
+<tr><td><code>Home Page</code></td><td>Website</td><td>Text (255)</td></tr>
+<tr><td><code>Reminder Amounts</code></td><td>Reminder amounts; FlowField, not in SQL, calculated from Detailed Vendor Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Reminder Amounts (LCY)</code></td><td>Reminder amounts, in local currency; FlowField, not in SQL, calculated from Detailed Vendor Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>No. Series</code></td><td>Number series the number was taken from</td><td>Code (20)</td></tr>
+<tr><td><code>Tax Area Code</code></td><td>Sales tax area (US and Canada)</td><td>Code (20)</td></tr>
+<tr><td><code>Tax Liable</code></td><td>Whether it is liable for sales tax</td><td>Boolean</td></tr>
+<tr><td><code>VAT Bus. Posting Group</code></td><td>VAT business posting group</td><td>Code (20)</td></tr>
+<tr><td><code>Currency Filter</code></td><td>Filter on currencies; FlowFilter, not in SQL</td><td>Code (10)</td></tr>
+<tr><td><code>Outstanding Orders (LCY)</code></td><td>Amount on open orders, in local currency; FlowField, not in SQL, calculated from Purchase Line</td><td>Decimal</td></tr>
+<tr><td><code>Amt. Rcd. Not Invoiced (LCY)</code></td><td>Amount received but not invoiced, in local currency; FlowField, not in SQL, calculated from Purchase Line</td><td>Decimal</td></tr>
+<tr><td><code>Block Payment Tolerance</code></td><td>Block payment tolerance</td><td>Boolean</td></tr>
+<tr><td><code>Pmt. Disc. Tolerance (LCY)</code></td><td>Payment discount tolerance, in local currency; FlowField, not in SQL, calculated from Detailed Vendor Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Pmt. Tolerance (LCY)</code></td><td>Payment tolerance, in local currency; FlowField, not in SQL, calculated from Detailed Vendor Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>IC Partner Code</code></td><td>Intercompany partner code</td><td>Code (20)</td></tr>
+<tr><td><code>Refunds</code></td><td>Refunds; FlowField, not in SQL, calculated from Detailed Vendor Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Refunds (LCY)</code></td><td>Refunds, in local currency; FlowField, not in SQL, calculated from Detailed Vendor Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Other Amounts</code></td><td>Other amounts; FlowField, not in SQL, calculated from Detailed Vendor Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Other Amounts (LCY)</code></td><td>Other amounts, in local currency; FlowField, not in SQL, calculated from Detailed Vendor Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Prepayment %</code></td><td>Prepayment percentage</td><td>Decimal</td></tr>
+<tr><td><code>Outstanding Invoices</code></td><td>Amount of unposted invoices; FlowField, not in SQL, calculated from Purchase Line</td><td>Decimal</td></tr>
+<tr><td><code>Outstanding Invoices (LCY)</code></td><td>Amount of unposted invoices, in local currency; FlowField, not in SQL, calculated from Purchase Line</td><td>Decimal</td></tr>
+<tr><td><code>Pay-to No. Of Archived Doc.</code></td><td>Pay-to vendor: number of archived documents; FlowField, not in SQL, calculated from Purchase Header Archive</td><td>Integer</td></tr>
+<tr><td><code>Buy-from No. Of Archived Doc.</code></td><td>Buy-from vendor: number of archived documents; FlowField, not in SQL, calculated from Purchase Header Archive</td><td>Integer</td></tr>
+<tr><td><code>Partner Type</code></td><td>Partner type (0 blank, 1 Company, 2 Person)</td><td>Enum</td></tr>
+<tr><td><code>Intrastat Partner Type</code></td><td>Intrastat partner type (0 blank, 1 Company, 2 Person)</td><td>Enum</td></tr>
+<tr><td><code>Exclude from Pmt. Practices</code></td><td>Excluded from the payment practices report</td><td>Boolean</td></tr>
+<tr><td><code>Company Size Code</code></td><td>Company size code</td><td>Code (20)</td></tr>
+<tr><td><code>Image</code></td><td>Image (media)</td><td>Media</td></tr>
+<tr><td><code>Privacy Blocked</code></td><td>Blocked for privacy reasons</td><td>Boolean</td></tr>
+<tr><td><code>Disable Search by Name</code></td><td>Turn off search by name</td><td>Boolean</td></tr>
+<tr><td><code>Creditor No.</code></td><td>Number that identifies the vendor in payments</td><td>Code (20)</td></tr>
+<tr><td><code>Allow Multiple Posting Groups</code></td><td>Lets one card use more than one posting group</td><td>Boolean</td></tr>
+<tr><td><code>Self-Billing Agreement</code></td><td>Self-billing agreement</td><td>Boolean</td></tr>
+<tr><td><code>Self-Billing Invoice Nos.</code></td><td>Number series for self-billing</td><td>Code (20)</td></tr>
+<tr><td><code>Preferred Bank Account Code</code></td><td>Code of the preferred bank account</td><td>Code (20)</td></tr>
+<tr><td><code>Coupled to Dataverse</code></td><td>Coupled to Dataverse; FlowField, not in SQL, calculated from CRM Integration Record</td><td>Boolean</td></tr>
+<tr><td><code>Cash Flow Payment Terms Code</code></td><td>Payment terms code for cash flow</td><td>Code (10)</td></tr>
+<tr><td><code>Primary Contact No.</code></td><td>Number of the primary contact</td><td>Code (20)</td></tr>
+<tr><td><code>Mobile Phone No.</code></td><td>Mobile phone</td><td>Text (30)</td></tr>
+<tr><td><code>Responsibility Center</code></td><td>Branch or unit responsible for the record</td><td>Code (10)</td></tr>
+<tr><td><code>Location Code</code></td><td>Location (warehouse) code</td><td>Code (10)</td></tr>
+<tr><td><code>Lead Time Calculation</code></td><td>Lead time formula</td><td>DateFormula</td></tr>
+<tr><td><code>Price Calculation Method</code></td><td>Price calculation method (0 blank, 1 Lowest Price)</td><td>Enum</td></tr>
+<tr><td><code>No. of Pstd. Receipts</code></td><td>Number of posted receipts; FlowField, not in SQL, calculated from Purch. Rcpt. Header</td><td>Integer</td></tr>
+<tr><td><code>No. of Pstd. Invoices</code></td><td>Number of posted invoices; FlowField, not in SQL, calculated from Purch. Inv. Header</td><td>Integer</td></tr>
+<tr><td><code>No. of Pstd. Return Shipments</code></td><td>Number of posted return shipments; FlowField, not in SQL, calculated from Return Shipment Header</td><td>Integer</td></tr>
+<tr><td><code>No. of Pstd. Credit Memos</code></td><td>Number of posted credit memos; FlowField, not in SQL, calculated from Purch. Cr. Memo Hdr.</td><td>Integer</td></tr>
+<tr><td><code>Pay-to No. of Orders</code></td><td>Pay-to vendor: number of orders; FlowField, not in SQL, calculated from Purchase Header</td><td>Integer</td></tr>
+<tr><td><code>Pay-to No. of Invoices</code></td><td>Pay-to vendor: number of invoices; FlowField, not in SQL, calculated from Purchase Header</td><td>Integer</td></tr>
+<tr><td><code>Pay-to No. of Return Orders</code></td><td>Pay-to vendor: number of return orders; FlowField, not in SQL, calculated from Purchase Header</td><td>Integer</td></tr>
+<tr><td><code>Pay-to No. of Credit Memos</code></td><td>Pay-to vendor: number of credit memos; FlowField, not in SQL, calculated from Purchase Header</td><td>Integer</td></tr>
+<tr><td><code>Pay-to No. of Pstd. Receipts</code></td><td>Pay-to vendor: number of posted receipts; FlowField, not in SQL, calculated from Purch. Rcpt. Header</td><td>Integer</td></tr>
+<tr><td><code>Pay-to No. of Pstd. Invoices</code></td><td>Pay-to vendor: number of posted invoices; FlowField, not in SQL, calculated from Purch. Inv. Header</td><td>Integer</td></tr>
+<tr><td><code>Pay-to No. of Pstd. Return S.</code></td><td>Pay-to vendor: number of posted return shipments; FlowField, not in SQL, calculated from Return Shipment Header</td><td>Integer</td></tr>
+<tr><td><code>Pay-to No. of Pstd. Cr. Memos</code></td><td>Pay-to vendor: number of posted credit memos; FlowField, not in SQL, calculated from Purch. Cr. Memo Hdr.</td><td>Integer</td></tr>
+<tr><td><code>No. of Quotes</code></td><td>Number of quotes; FlowField, not in SQL, calculated from Purchase Header</td><td>Integer</td></tr>
+<tr><td><code>No. of Blanket Orders</code></td><td>Number of blanket orders; FlowField, not in SQL, calculated from Purchase Header</td><td>Integer</td></tr>
+<tr><td><code>No. of Orders</code></td><td>Number of orders; FlowField, not in SQL, calculated from Purchase Header</td><td>Integer</td></tr>
+<tr><td><code>No. of Invoices</code></td><td>Number of invoices; FlowField, not in SQL, calculated from Purchase Header</td><td>Integer</td></tr>
+<tr><td><code>No. of Return Orders</code></td><td>Number of return orders; FlowField, not in SQL, calculated from Purchase Header</td><td>Integer</td></tr>
+<tr><td><code>No. of Credit Memos</code></td><td>Number of credit memos; FlowField, not in SQL, calculated from Purchase Header</td><td>Integer</td></tr>
+<tr><td><code>No. of Order Addresses</code></td><td>Number of order addresses; FlowField, not in SQL, calculated from Order Address</td><td>Integer</td></tr>
+<tr><td><code>Pay-to No. of Quotes</code></td><td>Pay-to vendor: number of quotes; FlowField, not in SQL, calculated from Purchase Header</td><td>Integer</td></tr>
+<tr><td><code>Pay-to No. of Blanket Orders</code></td><td>Pay-to vendor: number of blanket orders; FlowField, not in SQL, calculated from Purchase Header</td><td>Integer</td></tr>
+<tr><td><code>No. of Incoming Documents</code></td><td>Number of incoming documents; FlowField, not in SQL, calculated from Incoming Document</td><td>Integer</td></tr>
+<tr><td><code>Base Calendar Code</code></td><td>Calendar that defines working days</td><td>Code (10)</td></tr>
+<tr><td><code>Document Sending Profile</code></td><td>How documents are sent: printer, email, e-document</td><td>Code (20)</td></tr>
+<tr><td><code>Validate EU Vat Reg. No.</code></td><td>Validate the EU VAT registration number</td><td>Boolean</td></tr>
+<tr><td><code>Copy Buy-from Add. to Qte From</code></td><td>Where the vendor address on quotes is copied from (0 Company, 1 Person)</td><td>Enum</td></tr>
+<tr><td><code>Currency Id</code></td><td>SystemId of the currency</td><td>Guid</td></tr>
+<tr><td><code>Payment Terms Id</code></td><td>SystemId of the payment terms</td><td>Guid</td></tr>
+<tr><td><code>Payment Method Id</code></td><td>SystemId of the payment method</td><td>Guid</td></tr>
+<tr><td><code>Over-Receipt Code</code></td><td>Rule that allows receiving more than ordered</td><td>Code (20)</td></tr>
+<tr><td><code>Receipt on Invoice Policy</code></td><td>Receipt handling for invoices (0 Manual, 1 Automatic)</td><td>Enum</td></tr>
+<tr><td><code>Receive E-Document To</code></td><td>What incoming e-documents are turned into; added by E-Document Core</td><td>Enum</td></tr>
+<tr><td><code>Use Reg. No. in E-Document</code></td><td>Use the registration number in e-documents; added by E-Document Core</td><td>Boolean</td></tr>
+<tr><td><code>Vendor Contracts</code></td><td>Number of vendor contracts; FlowField, not in SQL, calculated from Vendor Subscription Contract; added by Subscription Billing</td><td>Integer</td></tr>
+<tr><td><code>Sust. Cert. No.</code></td><td>Number of the sustainability certificate; added by Sustainability</td><td>Code (50)</td></tr>
+<tr><td><code>Sust. Cert. Name</code></td><td>Name of the sustainability certificate; added by Sustainability</td><td>Text (100)</td></tr>
+<tr><td><code>Carbon Pricing Paid</code></td><td>Carbon price already paid; added by Sustainability</td><td>Boolean</td></tr>
+<tr><td><code>Default Trans. Type</code></td><td>Default transaction type (Intrastat); added by Intrastat Core</td><td>Code (10)</td></tr>
+<tr><td><code>Default Trans. Type - Return</code></td><td>Default transaction type for returns (Intrastat); added by Intrastat Core</td><td>Code (10)</td></tr>
+<tr><td><code>Def. Transport Method</code></td><td>Default transport method; added by Intrastat Core</td><td>Code (10)</td></tr>
+<tr><td><code>Subc. Location Code</code></td><td>Location code of the subcontractor; added by Subcontracting</td><td>Code (10)</td></tr>
+<tr><td><code>Subc. Linked to Work Center</code></td><td>Linked to a subcontracting work center; FlowField, not in SQL, calculated from Work Center; added by Subcontracting</td><td>Boolean</td></tr>
+<tr><td><code>Subc. Work Center No.</code></td><td>Number of the subcontracting work center; added by Subcontracting</td><td>Code (20)</td></tr>
+<tr><td><code>Wthldg. Tax Bus. Post. Group</code></td><td>Withholding tax business posting group; added by Withholding Tax</td><td>Code (20)</td></tr>
+<tr><td><code>Withholding Tax Reg. ID</code></td><td>Withholding tax registration ID; added by Withholding Tax</td><td>Text (20)</td></tr>
+<tr><td><code>Withholding Tax Liable</code></td><td>Subject to withholding tax; added by Withholding Tax</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>City</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>Matches City; when Country/Region Code = &#x27;&#x27;</td></tr>
+<tr><td><code>Territory Code</code></td><td><a href="Territory.html"><code>Territory</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 1</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 2</td></tr>
+<tr><td><code>Vendor Posting Group</code></td><td><a href="Vendor_Posting_Group.html"><code>Vendor Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Language Code</code></td><td><a href="Language.html"><code>Language</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Payment Terms Code</code></td><td><a href="Payment_Terms.html"><code>Payment Terms</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Fin. Charge Terms Code</code></td><td><a href="Finance_Charge_Terms.html"><code>Finance Charge Terms</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Purchaser Code</code></td><td><a href="Salesperson_Purchaser.html"><code>Salesperson/Purchaser</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Shipment Method Code</code></td><td><a href="Shipment_Method.html"><code>Shipment Method</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Shipping Agent Code</code></td><td><a href="Shipping_Agent.html"><code>Shipping Agent</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Invoice Disc. Code</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Pay-to Vendor No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Payment Method Code</code></td><td><a href="Payment_Method.html"><code>Payment Method</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Gen. Bus. Posting Group</code></td><td><a href="Gen_Business_Posting_Group.html"><code>Gen. Business Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Post Code</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>Matches the key; when Country/Region Code = &#x27;&#x27;</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Tax Area Code</code></td><td><a href="Tax_Area.html"><code>Tax Area</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>VAT Bus. Posting Group</code></td><td><a href="VAT_Business_Posting_Group.html"><code>VAT Business Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>IC Partner Code</code></td><td><a href="IC_Partner.html"><code>IC Partner</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Self-Billing Invoice Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Preferred Bank Account Code</code></td><td><a href="Vendor_Bank_Account.html"><code>Vendor Bank Account</code></a></td><td>Matches Code; Vendor No. = No.</td></tr>
+<tr><td><code>Cash Flow Payment Terms Code</code></td><td><a href="Payment_Terms.html"><code>Payment Terms</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Primary Contact No.</code></td><td><a href="Contact.html"><code>Contact</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Responsibility Center</code></td><td><a href="Responsibility_Center.html"><code>Responsibility Center</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Base Calendar Code</code></td><td><a href="Base_Calendar.html"><code>Base Calendar</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Document Sending Profile</code></td><td><a href="Document_Sending_Profile.html"><code>Document Sending Profile</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Currency Id</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Matches SystemId</td></tr>
+<tr><td><code>Payment Terms Id</code></td><td><a href="Payment_Terms.html"><code>Payment Terms</code></a></td><td>Matches SystemId</td></tr>
+<tr><td><code>Payment Method Id</code></td><td><a href="Payment_Method.html"><code>Payment Method</code></a></td><td>Matches SystemId</td></tr>
+<tr><td><code>Over-Receipt Code</code></td><td><a href="Over_Receipt_Code.html"><code>Over-Receipt Code</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Sust. Cert. No.</code></td><td><a href="Sustainability_Certificate.html"><code>Sustainability Certificate</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Default Trans. Type</code></td><td><a href="Transaction_Type.html"><code>Transaction Type</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Default Trans. Type - Return</code></td><td><a href="Transaction_Type.html"><code>Transaction Type</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Def. Transport Method</code></td><td><a href="Transport_Method.html"><code>Transport Method</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Subc. Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Subc. Work Center No.</code></td><td><a href="Work_Center.html"><code>Work Center</code></a></td><td>Matches No.; Subcontractor No. = No.</td></tr>
+<tr><td><code>Wthldg. Tax Bus. Post. Group</code></td><td><a href="Wthldg_Tax_Bus_Post_Group.html"><code>Wthldg. Tax Bus. Post. Group</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="G_L_Entry.html"><code>G/L Entry</code></a>, <a href="Gen_Journal_Line.html"><code>Gen. Journal Line</code></a>, <a href="Gen_Journal_Batch.html"><code>Gen. Journal Batch</code></a>, <a href="Gen_Journal_Template.html"><code>Gen. Journal Template</code></a>, <a href="Posted_Gen_Journal_Batch.html"><code>Posted Gen. Journal Batch</code></a>, <a href="Posted_Gen_Journal_Line.html"><code>Posted Gen. Journal Line</code></a>, <a href="Standard_General_Journal_Line.html"><code>Standard General Journal Line</code></a>, <a href="Reversal_Entry.html"><code>Reversal Entry</code></a>, <a href="Default_Dimension.html"><code>Default Dimension</code></a>, <a href="Exch_Rate_Adjmt_Ledg_Entry.html"><code>Exch. Rate Adjmt. Ledg. Entry</code></a>, <a href="Cust_Ledger_Entry.html"><code>Cust. Ledger Entry</code></a>, <a href="Vendor_Ledger_Entry.html"><code>Vendor Ledger Entry</code></a>, <a href="Detailed_Vendor_Ledg_Entry.html"><code>Detailed Vendor Ledg. Entry</code></a>, <a href="Vendor_Bank_Account.html"><code>Vendor Bank Account</code></a>, <a href="Order_Address.html"><code>Order Address</code></a>, <a href="Remit_Address.html"><code>Remit Address</code></a>, <a href="Vendor_Templ_.html"><code>Vendor Templ.</code></a>, <a href="Bank_Account_Ledger_Entry.html"><code>Bank Account Ledger Entry</code></a>, <a href="Check_Ledger_Entry.html"><code>Check Ledger Entry</code></a>, <a href="Bank_Acc_Reconciliation_Line.html"><code>Bank Acc. Reconciliation Line</code></a>, <a href="Applied_Payment_Entry.html"><code>Applied Payment Entry</code></a>, <a href="Posted_Payment_Recon_Line.html"><code>Posted Payment Recon. Line</code></a>, <a href="Text_to_Account_Mapping.html"><code>Text-to-Account Mapping</code></a>, <a href="Credit_Transfer_Entry.html"><code>Credit Transfer Entry</code></a>, <a href="Purchase_Header.html"><code>Purchase Header</code></a>, <a href="Purchase_Line.html"><code>Purchase Line</code></a>, <a href="Purch_Rcpt_Header.html"><code>Purch. Rcpt. Header</code></a>, <a href="Purch_Rcpt_Line.html"><code>Purch. Rcpt. Line</code></a>, <a href="Purch_Inv_Header.html"><code>Purch. Inv. Header</code></a>, <a href="Purch_Inv_Line.html"><code>Purch. Inv. Line</code></a>, <a href="Purch_Cr_Memo_Hdr_.html"><code>Purch. Cr. Memo Hdr.</code></a>, <a href="Purch_Cr_Memo_Line.html"><code>Purch. Cr. Memo Line</code></a>, <a href="Return_Shipment_Header.html"><code>Return Shipment Header</code></a>, <a href="Return_Shipment_Line.html"><code>Return Shipment Line</code></a>, <a href="Purchase_Header_Archive.html"><code>Purchase Header Archive</code></a>, <a href="Purchase_Line_Archive.html"><code>Purchase Line Archive</code></a>, <a href="Standard_Vendor_Purchase_Code.html"><code>Standard Vendor Purchase Code</code></a>, <a href="Purchase_Prepayment_.html"><code>Purchase Prepayment %</code></a>, <a href="Price_List_Header.html"><code>Price List Header</code></a>, <a href="Price_List_Line.html"><code>Price List Line</code></a>, <a href="Price_Worksheet_Line.html"><code>Price Worksheet Line</code></a>, <a href="Dtld_Price_Calculation_Setup.html"><code>Dtld. Price Calculation Setup</code></a>, <a href="Purchase_Price.html"><code>Purchase Price</code></a>, <a href="Purchase_Line_Discount.html"><code>Purchase Line Discount</code></a>, <a href="Item.html"><code>Item</code></a>, <a href="Item_Ledger_Entry.html"><code>Item Ledger Entry</code></a>, <a href="Value_Entry.html"><code>Value Entry</code></a>, <a href="Item_Journal_Line.html"><code>Item Journal Line</code></a>, <a href="Item_Reference.html"><code>Item Reference</code></a>, <a href="Item_Vendor.html"><code>Item Vendor</code></a>, <a href="Item_Templ_.html"><code>Item Templ.</code></a>, <a href="Nonstock_Item.html"><code>Nonstock Item</code></a>, <a href="Stockkeeping_Unit.html"><code>Stockkeeping Unit</code></a>, <a href="Item_Budget_Entry.html"><code>Item Budget Entry</code></a>, <a href="Item_Analysis_View_Entry.html"><code>Item Analysis View Entry</code></a>, <a href="Item_Analysis_View_Budg_Entry.html"><code>Item Analysis View Budg. Entry</code></a>, <a href="Analysis_Line.html"><code>Analysis Line</code></a>, <a href="Warehouse_Shipment_Line.html"><code>Warehouse Shipment Line</code></a>, <a href="Posted_Whse_Shipment_Line.html"><code>Posted Whse. Shipment Line</code></a>, <a href="Warehouse_Activity_Header.html"><code>Warehouse Activity Header</code></a>, <a href="Warehouse_Activity_Line.html"><code>Warehouse Activity Line</code></a>, <a href="Registered_Whse_Activity_Line.html"><code>Registered Whse. Activity Line</code></a>, <a href="Warehouse_Request.html"><code>Warehouse Request</code></a>, <a href="Whse_Worksheet_Line.html"><code>Whse. Worksheet Line</code></a>, <a href="Posted_Invt_Pick_Header.html"><code>Posted Invt. Pick Header</code></a>, <a href="Posted_Invt_Pick_Line.html"><code>Posted Invt. Pick Line</code></a>, <a href="Posted_Invt_Put_away_Header.html"><code>Posted Invt. Put-away Header</code></a>, <a href="Posted_Invt_Put_away_Line.html"><code>Posted Invt. Put-away Line</code></a>, <a href="Registered_Invt_Movement_Hdr_.html"><code>Registered Invt. Movement Hdr.</code></a>, <a href="Registered_Invt_Movement_Line.html"><code>Registered Invt. Movement Line</code></a>, <a href="Warehouse_Source_Filter.html"><code>Warehouse Source Filter</code></a>, <a href="Prod_Order_Routing_Line.html"><code>Prod. Order Routing Line</code></a>, <a href="Work_Center.html"><code>Work Center</code></a>, <a href="Requisition_Line.html"><code>Requisition Line</code></a>, <a href="Resource.html"><code>Resource</code></a>, <a href="Res_Ledger_Entry.html"><code>Res. Ledger Entry</code></a>, <a href="Fixed_Asset.html"><code>Fixed Asset</code></a>, <a href="FA_Ledger_Entry.html"><code>FA Ledger Entry</code></a>, <a href="Maintenance_Ledger_Entry.html"><code>Maintenance Ledger Entry</code></a>, <a href="Maintenance_Registration.html"><code>Maintenance Registration</code></a>, <a href="Insurance.html"><code>Insurance</code></a>, <a href="Employee_Ledger_Entry.html"><code>Employee Ledger Entry</code></a>, <a href="Service_Item_Line.html"><code>Service Item Line</code></a>, <a href="Service_Shipment_Item_Line.html"><code>Service Shipment Item Line</code></a>, <a href="Service_Item.html"><code>Service Item</code></a>, <a href="Warranty_Ledger_Entry.html"><code>Warranty Ledger Entry</code></a>, <a href="Service_Item_Line_Archive.html"><code>Service Item Line Archive</code></a>, <a href="Contact_Business_Relation.html"><code>Contact Business Relation</code></a>, <a href="VAT_Entry.html"><code>VAT Entry</code></a>, <a href="VAT_Report_Line.html"><code>VAT Report Line</code></a>, <a href="VAT_Registration_Log.html"><code>VAT Registration Log</code></a>, <a href="Cash_Flow_Setup.html"><code>Cash Flow Setup</code></a>, <a href="IC_Partner.html"><code>IC Partner</code></a>, <a href="IC_Inbox_Jnl_Line.html"><code>IC Inbox Jnl. Line</code></a>, <a href="IC_Outbox_Jnl_Line.html"><code>IC Outbox Jnl. Line</code></a>, <a href="IC_Inbox_Purchase_Header.html"><code>IC Inbox Purchase Header</code></a>, <a href="IC_Outbox_Purchase_Header.html"><code>IC Outbox Purchase Header</code></a>, <a href="Handled_IC_Inbox_Jnl_Line.html"><code>Handled IC Inbox Jnl. Line</code></a>, <a href="Handled_IC_Inbox_Purch_Header.html"><code>Handled IC Inbox Purch. Header</code></a>, <a href="Handled_IC_Outbox_Jnl_Line.html"><code>Handled IC Outbox Jnl. Line</code></a>, <a href="Handled_IC_Outbox_Purch_Hdr.html"><code>Handled IC Outbox Purch. Hdr</code></a>, <a href="Comment_Line.html"><code>Comment Line</code></a>, <a href="Custom_Report_Selection.html"><code>Custom Report Selection</code></a>, <a href="Incoming_Document.html"><code>Incoming Document</code></a>, <a href="E_Document_Purchase_Header.html"><code>E-Document Purchase Header</code></a>, <a href="E_Document_Header_Mapping.html"><code>E-Document Header Mapping</code></a>, <a href="E_Doc_Purchase_Line_History.html"><code>E-Doc. Purchase Line History</code></a>, <a href="E_Doc_PO_Matching_Setup.html"><code>E-Doc. PO Matching Setup</code></a>, <a href="Service_Participant.html"><code>Service Participant</code></a>, <a href="Billing_Line.html"><code>Billing Line</code></a>, <a href="Billing_Line_Archive.html"><code>Billing Line Archive</code></a>, <a href="Sub_Contr_Analysis_Entry.html"><code>Sub. Contr. Analysis Entry</code></a>, <a href="Vend_Sub_Contract_Deferral.html"><code>Vend. Sub. Contract Deferral</code></a>, <a href="Subscription_Header.html"><code>Subscription Header</code></a>, <a href="Usage_Data_Supplier.html"><code>Usage Data Supplier</code></a>, <a href="Vendor_Subscription_Contract.html"><code>Vendor Subscription Contract</code></a>, <a href="Sust_Excise_Jnl_Line.html"><code>Sust. Excise Jnl. Line</code></a>, <a href="Sust_Excise_Taxes_Trans_Log.html"><code>Sust. Excise Taxes Trans. Log</code></a>, <a href="Expense_Vendor.html"><code>Expense Vendor</code></a>, <a href="Expense_Report_Line.html"><code>Expense Report Line</code></a>, <a href="Posted_Expense_Report_Line.html"><code>Posted Expense Report Line</code></a>, <a href="Withholding_Tax_Entry.html"><code>Withholding Tax Entry</code></a>, <a href="Intrastat_Report_Setup.html"><code>Intrastat Report Setup</code></a>, <a href="Subcontractor_Price.html"><code>Subcontractor Price</code></a>, <a href="Posted_Bank_Deposit_Line.html"><code>Posted Bank Deposit Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/03-satici.md#vendor">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Vendor.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

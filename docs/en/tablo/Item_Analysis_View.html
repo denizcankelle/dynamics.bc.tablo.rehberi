@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Item Analysis View table: Item analysis views | Business Central</title>
+<meta name="description" content="Business Central table Item Analysis View: Item analysis views. Descriptions and types of its 17 fields: Analysis Area, Code, Name, Last Entry No., Last Budget Entry No., Last Date Updated.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Item_Analysis_View.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Item_Analysis_View.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Item_Analysis_View.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Item Analysis View", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Item_Analysis_View.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m7">Inventory</a></nav>
+<h1><code>Item Analysis View</code> table</h1>
+<p>Item analysis views. Part of the Inventory module in the Business Central database.</p>
+<p class="not">Table number 7152. SQL name: <code>[COMPANY NAME$Item Analysis View$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Item Analysis View]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Analysis Area, Code</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Analysis Area</code></td><td>Analysis area (0 Sales, 1 Purchase, 2 Inventory)</td><td>Enum</td></tr>
+<tr><td><code>Code</code></td><td>Short code that identifies the record</td><td>Code (10)</td></tr>
+<tr><td><code>Name</code></td><td>Name shown for the record</td><td>Text (50)</td></tr>
+<tr><td><code>Last Entry No.</code></td><td>Last record processed</td><td>Integer</td></tr>
+<tr><td><code>Last Budget Entry No.</code></td><td>Last budget entry processed</td><td>Integer</td></tr>
+<tr><td><code>Last Date Updated</code></td><td>Date last updated</td><td>Date</td></tr>
+<tr><td><code>Update on Posting</code></td><td>Update when posting</td><td>Boolean</td></tr>
+<tr><td><code>Blocked</code></td><td>Not allowed to be used in new transactions</td><td>Boolean</td></tr>
+<tr><td><code>Item Filter</code></td><td>Filter on items</td><td>Code (250)</td></tr>
+<tr><td><code>Location Filter</code></td><td>Filter on locations</td><td>Code (250)</td></tr>
+<tr><td><code>Starting Date</code></td><td>First day it is valid or takes place</td><td>Date</td></tr>
+<tr><td><code>Date Compression</code></td><td>Date compression period (0 None, 1 Day, 2 Week, 3 Month, 4 Quarter, 5 Year, 6 Period)</td><td>Option</td></tr>
+<tr><td><code>Dimension 1 Code</code></td><td>Code of dimension 1</td><td>Code (20)</td></tr>
+<tr><td><code>Dimension 2 Code</code></td><td>Code of dimension 2</td><td>Code (20)</td></tr>
+<tr><td><code>Dimension 3 Code</code></td><td>Code of dimension 3</td><td>Code (20)</td></tr>
+<tr><td><code>Include Budgets</code></td><td>Includes budgets</td><td>Boolean</td></tr>
+<tr><td><code>Refresh When Unblocked</code></td><td>Renew when unblocked</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Item Filter</code></td><td><a href="Item.html"><code>Item</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Location Filter</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Dimension 1 Code</code></td><td><a href="Dimension.html"><code>Dimension</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Dimension 2 Code</code></td><td><a href="Dimension.html"><code>Dimension</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Dimension 3 Code</code></td><td><a href="Dimension.html"><code>Dimension</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Item_Analysis_View_Entry.html"><code>Item Analysis View Entry</code></a>, <a href="Item_Analysis_View_Filter.html"><code>Item Analysis View Filter</code></a>, <a href="Item_Analysis_View_Budg_Entry.html"><code>Item Analysis View Budg. Entry</code></a>, <a href="Analysis_Line_Template.html"><code>Analysis Line Template</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/08-stok.md#item-analysis-view">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Item_Analysis_View.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

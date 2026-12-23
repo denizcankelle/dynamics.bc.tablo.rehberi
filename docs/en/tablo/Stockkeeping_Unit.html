@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stockkeeping Unit table: Stockkeeping units: item settings by location and variant | Business Central</title>
+<meta name="description" content="Business Central table Stockkeeping Unit: Stockkeeping units: item settings by location and variant. Descriptions and types of its 91 fields: Item No., Variant Code, Location Code, Description, Description 2, Assembly BOM.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Stockkeeping_Unit.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Stockkeeping_Unit.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Stockkeeping_Unit.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Stockkeeping Unit", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Stockkeeping_Unit.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m7">Inventory</a></nav>
+<h1><code>Stockkeeping Unit</code> table</h1>
+<p>Stockkeeping units: item settings by location and variant. Part of the Inventory module in the Business Central database.</p>
+<p class="not">Table number 5700. SQL name: <code>[COMPANY NAME$Stockkeeping Unit$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Stockkeeping Unit]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Location Code, Item No., Variant Code</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Item No.</code></td><td>Number of the item card</td><td>Code (20)</td></tr>
+<tr><td><code>Variant Code</code></td><td>Code of the item variant (color, size and so on)</td><td>Code (10)</td></tr>
+<tr><td><code>Location Code</code></td><td>Location (warehouse) code</td><td>Code (10)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record; FlowField, not in SQL, calculated from Item</td><td>Text (100)</td></tr>
+<tr><td><code>Description 2</code></td><td>Second description line; FlowField, not in SQL, calculated from Item</td><td>Text (50)</td></tr>
+<tr><td><code>Assembly BOM</code></td><td>Has an assembly BOM; FlowField, not in SQL, calculated from BOM Component</td><td>Boolean</td></tr>
+<tr><td><code>Shelf No.</code></td><td>Where the item is kept on the shelf</td><td>Code (10)</td></tr>
+<tr><td><code>Unit Cost</code></td><td>Cost of one unit</td><td>Decimal</td></tr>
+<tr><td><code>Standard Cost</code></td><td>Standard cost</td><td>Decimal</td></tr>
+<tr><td><code>Last Direct Cost</code></td><td>Last direct cost</td><td>Decimal</td></tr>
+<tr><td><code>Vendor No.</code></td><td>Number of the vendor card</td><td>Code (20)</td></tr>
+<tr><td><code>Vendor Item No.</code></td><td>Item number used by the vendor</td><td>Text (50)</td></tr>
+<tr><td><code>Lead Time Calculation</code></td><td>Lead time formula</td><td>DateFormula</td></tr>
+<tr><td><code>Reorder Point</code></td><td>Reorder point</td><td>Decimal</td></tr>
+<tr><td><code>Maximum Inventory</code></td><td>Maximum inventory</td><td>Decimal</td></tr>
+<tr><td><code>Reorder Quantity</code></td><td>Reorder quantity</td><td>Decimal</td></tr>
+<tr><td><code>Comment</code></td><td>Has comments; FlowField, not in SQL, calculated from Stockkeeping Unit Comment Line</td><td>Boolean</td></tr>
+<tr><td><code>Last Date Modified</code></td><td>Date last changed</td><td>Date</td></tr>
+<tr><td><code>Date Filter</code></td><td>Date filter; FlowFilter, not in SQL</td><td>Date</td></tr>
+<tr><td><code>Global Dimension 1 Filter</code></td><td>Filter on global dimension 1; FlowFilter, not in SQL</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 2 Filter</code></td><td>Filter on global dimension 2; FlowFilter, not in SQL</td><td>Code (20)</td></tr>
+<tr><td><code>Inventory</code></td><td>Quantity on hand; FlowField, not in SQL, calculated from Item Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Qty. on Purch. Order</code></td><td>Quantity on purchase orders; FlowField, not in SQL, calculated from Purchase Line</td><td>Decimal</td></tr>
+<tr><td><code>Qty. on Sales Order</code></td><td>Quantity on sales orders; FlowField, not in SQL, calculated from Sales Line</td><td>Decimal</td></tr>
+<tr><td><code>Drop Shipment Filter</code></td><td>Filter on drop shipments (vendor to customer); FlowFilter, not in SQL</td><td>Boolean</td></tr>
+<tr><td><code>Assembly Policy</code></td><td>Assembly policy (0 Assemble-to-Stock, 1 Assemble-to-Order)</td><td>Enum</td></tr>
+<tr><td><code>Qty. on Assembly Order</code></td><td>Quantity on assembly orders; FlowField, not in SQL, calculated from Assembly Header</td><td>Decimal</td></tr>
+<tr><td><code>Qty. on Asm. Component</code></td><td>Quantity on assembly components; FlowField, not in SQL, calculated from Assembly Line</td><td>Decimal</td></tr>
+<tr><td><code>Qty. on Job Order</code></td><td>Quantity on projects; FlowField, not in SQL, calculated from Job Planning Line</td><td>Decimal</td></tr>
+<tr><td><code>Transfer-Level Code</code></td><td>Transfer level code</td><td>Integer</td></tr>
+<tr><td><code>Lot Size</code></td><td>Quantity the production times or costs are based on</td><td>Decimal</td></tr>
+<tr><td><code>Discrete Order Quantity</code></td><td>Quantity on special orders</td><td>Integer</td></tr>
+<tr><td><code>Minimum Order Quantity</code></td><td>Minimum order quantity</td><td>Decimal</td></tr>
+<tr><td><code>Maximum Order Quantity</code></td><td>Maximum order quantity</td><td>Decimal</td></tr>
+<tr><td><code>Safety Stock Quantity</code></td><td>Safety stock quantity</td><td>Decimal</td></tr>
+<tr><td><code>Order Multiple</code></td><td>Order multiple</td><td>Decimal</td></tr>
+<tr><td><code>Safety Lead Time</code></td><td>Extra time added to protect against delays</td><td>DateFormula</td></tr>
+<tr><td><code>Components at Location</code></td><td>Location where the components are held</td><td>Code (10)</td></tr>
+<tr><td><code>Flushing Method</code></td><td>Flushing method (0 Manual, 1 Forward, 2 Backward, 3 Pick + Forward, 4 Pick + Backward, 6 Pick + Manual)</td><td>Enum</td></tr>
+<tr><td><code>Replenishment System</code></td><td>Replenishment system (0 Purchase, 1 Prod. Order, 2 Transfer, 3 Assembly, 4 blank)</td><td>Enum</td></tr>
+<tr><td><code>Bin Filter</code></td><td>Filter on bins; FlowFilter, not in SQL</td><td>Code (20)</td></tr>
+<tr><td><code>Time Bucket</code></td><td>Time bucket</td><td>DateFormula</td></tr>
+<tr><td><code>Reordering Policy</code></td><td>Reordering policy (0 blank, 1 Fixed Reorder Qty., 2 Maximum Qty., 3 Order, 4 Lot-for-Lot)</td><td>Enum</td></tr>
+<tr><td><code>Include Inventory</code></td><td>Consider inventory on hand in planning</td><td>Boolean</td></tr>
+<tr><td><code>Manufacturing Policy</code></td><td>Manufacturing policy (0 Make-to-Stock, 1 Make-to-Order)</td><td>Enum</td></tr>
+<tr><td><code>Rescheduling Period</code></td><td>Rescheduling period</td><td>DateFormula</td></tr>
+<tr><td><code>Lot Accumulation Period</code></td><td>Lot accumulation period</td><td>DateFormula</td></tr>
+<tr><td><code>Dampener Period</code></td><td>Threshold for small changes (time)</td><td>DateFormula</td></tr>
+<tr><td><code>Dampener Quantity</code></td><td>Threshold for small changes (quantity)</td><td>Decimal</td></tr>
+<tr><td><code>Overflow Level</code></td><td>Overflow level</td><td>Decimal</td></tr>
+<tr><td><code>Plan Minimal Supply</code></td><td>Plan the minimum supply</td><td>Boolean</td></tr>
+<tr><td><code>Transfer-from Code</code></td><td>Location code the goods are taken from</td><td>Code (10)</td></tr>
+<tr><td><code>Qty. in Transit</code></td><td>Quantity in transit; FlowField, not in SQL, calculated from Transfer Line</td><td>Decimal</td></tr>
+<tr><td><code>Trans. Ord. Receipt (Qty.)</code></td><td>Receipt quantity on transfer orders; FlowField, not in SQL, calculated from Transfer Line</td><td>Decimal</td></tr>
+<tr><td><code>Trans. Ord. Shipment (Qty.)</code></td><td>Shipment quantity on transfer orders; FlowField, not in SQL, calculated from Transfer Line</td><td>Decimal</td></tr>
+<tr><td><code>Special Equipment Code</code></td><td>Equipment needed for handling, such as a forklift</td><td>Code (10)</td></tr>
+<tr><td><code>Put-away Template Code</code></td><td>Rules for choosing the put-away bin</td><td>Code (10)</td></tr>
+<tr><td><code>Put-away Unit of Measure Code</code></td><td>Put-away unit of measure code</td><td>Code (10)</td></tr>
+<tr><td><code>Phys Invt Counting Period Code</code></td><td>Counting period code</td><td>Code (10)</td></tr>
+<tr><td><code>Last Counting Period Update</code></td><td>Last update of the counting period</td><td>Date</td></tr>
+<tr><td><code>Last Phys. Invt. Date</code></td><td>Last physical inventory date; FlowField, not in SQL, calculated from Phys. Inventory Ledger Entry</td><td>Date</td></tr>
+<tr><td><code>Use Cross-Docking</code></td><td>Use cross-docking</td><td>Boolean</td></tr>
+<tr><td><code>Next Counting Start Date</code></td><td>Start of the next count</td><td>Date</td></tr>
+<tr><td><code>Next Counting End Date</code></td><td>End of the next count</td><td>Date</td></tr>
+<tr><td><code>Qty. on Blanket Sales Order</code></td><td>Quantity on blanket sales orders; FlowField, not in SQL, calculated from Sales Line</td><td>Decimal</td></tr>
+<tr><td><code>Qty. on Blanket Purch. Order</code></td><td>Quantity on blanket purchase orders; FlowField, not in SQL, calculated from Purchase Line</td><td>Decimal</td></tr>
+<tr><td><code>Purch. Req. Receipt (Qty.)</code></td><td>Receipt quantity from purchase requisitions; FlowField, not in SQL, calculated from Requisition Line</td><td>Decimal</td></tr>
+<tr><td><code>Purch. Req. Release (Qty.)</code></td><td>Release quantity from purchase requisitions; FlowField, not in SQL, calculated from Requisition Line</td><td>Decimal</td></tr>
+<tr><td><code>Rolled-up Material Cost</code></td><td>Rolled-up material cost</td><td>Decimal</td></tr>
+<tr><td><code>Rolled-up Capacity Cost</code></td><td>Rolled-up capacity cost</td><td>Decimal</td></tr>
+<tr><td><code>Scrap %</code></td><td>Share of material expected to be lost</td><td>Decimal</td></tr>
+<tr><td><code>Rolled-up Mat. Non-Invt. Cost</code></td><td>Rolled-up non-inventory material cost</td><td>Decimal</td></tr>
+<tr><td><code>Single-Level Material Cost</code></td><td>Single-level material cost</td><td>Decimal</td></tr>
+<tr><td><code>Single-Level Capacity Cost</code></td><td>Single-level capacity cost</td><td>Decimal</td></tr>
+<tr><td><code>Single-Level Subcontrd. Cost</code></td><td>Single-level subcontracting cost</td><td>Decimal</td></tr>
+<tr><td><code>Single-Level Cap. Ovhd Cost</code></td><td>Single-level capacity overhead</td><td>Decimal</td></tr>
+<tr><td><code>Single-Level Mfg. Ovhd Cost</code></td><td>Single-level manufacturing overhead</td><td>Decimal</td></tr>
+<tr><td><code>Rolled-up Subcontracted Cost</code></td><td>Rolled-up subcontracting cost</td><td>Decimal</td></tr>
+<tr><td><code>Rolled-up Mfg. Ovhd Cost</code></td><td>Rolled-up manufacturing overhead</td><td>Decimal</td></tr>
+<tr><td><code>Rolled-up Cap. Overhead Cost</code></td><td>Rolled-up capacity overhead</td><td>Decimal</td></tr>
+<tr><td><code>Single-Lvl Mat. Non-Invt. Cost</code></td><td>Single-level non-inventory material cost</td><td>Decimal</td></tr>
+<tr><td><code>Scheduled Receipt (Qty.)</code></td><td>Receipt quantity expected from production; FlowField, not in SQL, calculated from Prod. Order Line</td><td>Decimal</td></tr>
+<tr><td><code>Routing No.</code></td><td>Routing (list of operations) used in production</td><td>Code (20)</td></tr>
+<tr><td><code>Production BOM No.</code></td><td>Bill of materials used in production</td><td>Code (20)</td></tr>
+<tr><td><code>Planned Order Receipt (Qty.)</code></td><td>Planned order receipt; FlowField, not in SQL, calculated from Prod. Order Line</td><td>Decimal</td></tr>
+<tr><td><code>FP Order Receipt (Qty.)</code></td><td>Receipt quantity from firm planned orders; FlowField, not in SQL, calculated from Prod. Order Line</td><td>Decimal</td></tr>
+<tr><td><code>Rel. Order Receipt (Qty.)</code></td><td>Receipt quantity from released orders; FlowField, not in SQL, calculated from Prod. Order Line</td><td>Decimal</td></tr>
+<tr><td><code>Planned Order Release (Qty.)</code></td><td>Release quantity of planned orders; FlowField, not in SQL, calculated from Prod. Order Line</td><td>Decimal</td></tr>
+<tr><td><code>Qty. on Prod. Order</code></td><td>Quantity on production orders; FlowField, not in SQL, calculated from Prod. Order Line</td><td>Decimal</td></tr>
+<tr><td><code>Qty. on Component Lines</code></td><td>Quantity on production component lines; FlowField, not in SQL, calculated from Prod. Order Component</td><td>Decimal</td></tr>
+<tr><td><code>Qty. on Service Order</code></td><td>Quantity on service orders; FlowField, not in SQL, calculated from Service Line</td><td>Decimal</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Item No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Variant Code</code></td><td><a href="Item_Variant.html"><code>Item Variant</code></a></td><td>Matches Code; Item No. = Item No.</td></tr>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Vendor No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Components at Location</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Transfer-from Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Special Equipment Code</code></td><td><a href="Special_Equipment.html"><code>Special Equipment</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Put-away Template Code</code></td><td><a href="Put_away_Template_Header.html"><code>Put-away Template Header</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Put-away Unit of Measure Code</code></td><td><a href="Item_Unit_of_Measure.html"><code>Item Unit of Measure</code></a></td><td>Matches Code; Item No. = Item No.</td></tr>
+<tr><td><code>Phys Invt Counting Period Code</code></td><td><a href="Phys_Invt_Counting_Period.html"><code>Phys. Invt. Counting Period</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Routing No.</code></td><td><a href="Routing_Header.html"><code>Routing Header</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Production BOM No.</code></td><td><a href="Production_BOM_Header.html"><code>Production BOM Header</code></a></td><td>Matches No.</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/08-stok.md#stockkeeping-unit">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Stockkeeping_Unit.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

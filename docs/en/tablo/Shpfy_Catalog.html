@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shpfy Catalog table: Shopify catalogs (B2B and market prices) | Business Central</title>
+<meta name="description" content="Business Central table Shpfy Catalog: Shopify catalogs (B2B and market prices). Descriptions and types of its 19 fields: Id, Company SystemId, Company Name, Name, Shop Code, Customer Price Group.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Shpfy_Catalog.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Shpfy_Catalog.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Shpfy_Catalog.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Shpfy Catalog", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Shpfy_Catalog.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m23">Shopify Connector</a></nav>
+<h1><code>Shpfy Catalog</code> table</h1>
+<p>Shopify catalogs (B2B and market prices). Part of the Shopify Connector module in the Business Central database.</p>
+<p class="not">Table number 30152. SQL name: <code>[COMPANY NAME$Shpfy Catalog$ec255f57-31d0-4ca2-b751-f2fa7c745abb]</code> (Shopify Connector app).</p>
+<p>Primary key: <code>Id, Company SystemId</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Id</code></td><td>Shopify ID</td><td>BigInteger</td></tr>
+<tr><td><code>Company SystemId</code></td><td>SystemId of the company record</td><td>Guid</td></tr>
+<tr><td><code>Company Name</code></td><td>Name of the company; FlowField, not in SQL, calculated from Shpfy Company</td><td>Text (500)</td></tr>
+<tr><td><code>Name</code></td><td>Name shown for the record</td><td>Text (500)</td></tr>
+<tr><td><code>Shop Code</code></td><td>Shopify shop it belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Customer Price Group</code></td><td>Price group that decides which sales prices apply</td><td>Code (10)</td></tr>
+<tr><td><code>Customer Discount Group</code></td><td>Customer discount group</td><td>Code (20)</td></tr>
+<tr><td><code>Gen. Bus. Posting Group</code></td><td>General business posting group</td><td>Code (20)</td></tr>
+<tr><td><code>VAT Bus. Posting Group</code></td><td>VAT business posting group</td><td>Code (20)</td></tr>
+<tr><td><code>Tax Area Code</code></td><td>Sales tax area (US and Canada)</td><td>Code (20)</td></tr>
+<tr><td><code>Tax Liable</code></td><td>Whether it is liable for sales tax</td><td>Boolean</td></tr>
+<tr><td><code>VAT Country/Region Code</code></td><td>Country or region that decides the VAT treatment</td><td>Code (10)</td></tr>
+<tr><td><code>Customer Posting Group</code></td><td>Group that decides the receivables account</td><td>Code (20)</td></tr>
+<tr><td><code>Prices Including VAT</code></td><td>Prices include VAT</td><td>Boolean</td></tr>
+<tr><td><code>Allow Line Disc.</code></td><td>Allow line discount</td><td>Boolean</td></tr>
+<tr><td><code>Sync Prices</code></td><td>Synchronize prices together with the product</td><td>Boolean</td></tr>
+<tr><td><code>Customer No.</code></td><td>Number of the customer card</td><td>Code (20)</td></tr>
+<tr><td><code>Catalog Type</code></td><td>Catalog type (0 blank, 1 Company, 2 Market)</td><td>Enum</td></tr>
+<tr><td><code>Currency Code</code></td><td>Currency code (blank: local currency)</td><td>Code (10)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Shop Code</code></td><td><a href="Shpfy_Shop.html"><code>Shpfy Shop</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Customer Price Group</code></td><td><a href="Customer_Price_Group.html"><code>Customer Price Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Customer Discount Group</code></td><td><a href="Customer_Discount_Group.html"><code>Customer Discount Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Gen. Bus. Posting Group</code></td><td><a href="Gen_Business_Posting_Group.html"><code>Gen. Business Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>VAT Bus. Posting Group</code></td><td><a href="VAT_Business_Posting_Group.html"><code>VAT Business Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Tax Area Code</code></td><td><a href="Tax_Area.html"><code>Tax Area</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>VAT Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Customer Posting Group</code></td><td><a href="Customer_Posting_Group.html"><code>Customer Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Customer No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/24-shopify.md#shpfy-catalog">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Shpfy_Catalog.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

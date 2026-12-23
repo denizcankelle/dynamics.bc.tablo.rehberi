@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Document Sending Profile table: Document sending profiles (printer, email, electronic document) | Business Central</title>
+<meta name="description" content="Business Central table Document Sending Profile: Document sending profiles (printer, email, electronic document). Descriptions and types of its 16 fields: Code, Description, Printer, E-Mail, E-Mail Attachment, E-Mail Format.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Document_Sending_Profile.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Document_Sending_Profile.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Document_Sending_Profile.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Document Sending Profile", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Document_Sending_Profile.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m19">General Setup and Master Data</a></nav>
+<h1><code>Document Sending Profile</code> table</h1>
+<p>Document sending profiles (printer, email, electronic document). Part of the General Setup and Master Data module in the Business Central database.</p>
+<p class="not">Table number 60. SQL name: <code>[COMPANY NAME$Document Sending Profile$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Document Sending Profile]</code> in NAV (if that version has it).</p>
+<p class="not">Fields added by official extensions are at the end of the list; they exist only if the extension is installed. In SQL, the app ID is appended to the column name: E-Document Core <code>$e1d97edc-c239-46b4-8d84-6368bdf67c8b</code>.</p>
+<p>Primary key: <code>Code</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Code</code></td><td>Short code that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Printer</code></td><td>Printer usage (0 No, 1 Yes (Prompt for Settings), 2 Yes (Use Default Settings))</td><td>Option</td></tr>
+<tr><td><code>E-Mail</code></td><td>Sending by email (0 No, 1 Yes (Prompt for Settings), 2 Yes (Use Default Settings))</td><td>Option</td></tr>
+<tr><td><code>E-Mail Attachment</code></td><td>Email attachment (0 PDF, 1 Electronic Document, 2 PDF &amp; Electronic Document, 6100 E-Document, 6101 PDF &amp; E-Document)</td><td>Enum</td></tr>
+<tr><td><code>E-Mail Format</code></td><td>Email format</td><td>Code (20)</td></tr>
+<tr><td><code>Disk</code></td><td>Saving to file (0 No, 1 PDF, 2 Electronic Document, 3 PDF &amp; Electronic Document)</td><td>Enum</td></tr>
+<tr><td><code>Disk Format</code></td><td>File format</td><td>Code (20)</td></tr>
+<tr><td><code>Electronic Document</code></td><td>Electronic document (0 No, 1 Through Document Exchange Service, 6102 E-Document Workflow)</td><td>Enum</td></tr>
+<tr><td><code>Electronic Format</code></td><td>Electronic document format</td><td>Code (20)</td></tr>
+<tr><td><code>Default</code></td><td>Used when nothing else is chosen</td><td>Boolean</td></tr>
+<tr><td><code>Send To</code></td><td>Sent through (0 Disk, 1 Email, 2 Print, 3 Electronic Document)</td><td>Enum</td></tr>
+<tr><td><code>Usage</code></td><td>Where it is used (0 Sales Invoice, 1 Sales Credit Memo, 3 Service Invoice, 4 Service Credit Memo, 5 Project Quote)</td><td>Enum</td></tr>
+<tr><td><code>One Related Party Selected</code></td><td>Single party is selected</td><td>Boolean</td></tr>
+<tr><td><code>Combine Email Documents</code></td><td>Combine documents in one email</td><td>Boolean</td></tr>
+<tr><td><code>Electronic Service Flow</code></td><td>Code of the workflow that sends e-documents; added by E-Document Core</td><td>Code (20)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>E-Mail Format</code></td><td><a href="Electronic_Document_Format.html"><code>Electronic Document Format</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Disk Format</code></td><td><a href="Electronic_Document_Format.html"><code>Electronic Document Format</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Electronic Format</code></td><td><a href="Electronic_Document_Format.html"><code>Electronic Document Format</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Electronic Service Flow</code></td><td><a href="Workflow.html"><code>Workflow</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Customer.html"><code>Customer</code></a>, <a href="Customer_Templ_.html"><code>Customer Templ.</code></a>, <a href="Vendor.html"><code>Vendor</code></a>, <a href="Vendor_Templ_.html"><code>Vendor Templ.</code></a>, <a href="Location.html"><code>Location</code></a>, <a href="E_Document.html"><code>E-Document</code></a>, <a href="ForNAV_Peppol_Setup.html"><code>ForNAV Peppol Setup</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/20-genel.md#document-sending-profile">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Document_Sending_Profile.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

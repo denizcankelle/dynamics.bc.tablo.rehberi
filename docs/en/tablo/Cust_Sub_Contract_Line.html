@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cust. Sub. Contract Line table: Customer subscription contract lines | Business Central</title>
+<meta name="description" content="Business Central table Cust. Sub. Contract Line: Customer subscription contract lines. Descriptions and types of its 11 fields: Subscription Contract No., Line No., Contract Line Type, No., Subscription Header No., Subscription Line Entry No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Cust_Sub_Contract_Line.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Cust_Sub_Contract_Line.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Cust_Sub_Contract_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Cust. Sub. Contract Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Cust_Sub_Contract_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m24">Subscription and Contract Billing</a></nav>
+<h1><code>Cust. Sub. Contract Line</code> table</h1>
+<p>Customer subscription contract lines. Part of the Subscription and Contract Billing module in the Business Central database.</p>
+<p class="not">Table number 8062. SQL name: <code>[COMPANY NAME$Cust_ Sub_ Contract Line$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c]</code> (Subscription Billing app).</p>
+<p>Primary key: <code>Subscription Contract No., Line No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Subscription Contract No.</code></td><td>Subscription contract it belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Line No.</code></td><td>Line number that keeps the lines in order</td><td>Integer</td></tr>
+<tr><td><code>Contract Line Type</code></td><td>Contract line type (0 Comment, 1 Subscription Line, 10 Item, 20 G/L Account)</td><td>Enum</td></tr>
+<tr><td><code>No.</code></td><td>Number that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Subscription Header No.</code></td><td>Subscription number</td><td>Code (20)</td></tr>
+<tr><td><code>Subscription Line Entry No.</code></td><td>Entry number of the subscription line</td><td>Integer</td></tr>
+<tr><td><code>Subscription Description</code></td><td>Description of the subscription</td><td>Text (100)</td></tr>
+<tr><td><code>Subscription Line Description</code></td><td>Description of the subscription line</td><td>Text (100)</td></tr>
+<tr><td><code>Closed</code></td><td>No longer open for processing</td><td>Boolean</td></tr>
+<tr><td><code>Service Object Quantity</code></td><td>Quantity of the subscription; FlowField, not in SQL, calculated from Subscription Header</td><td>Decimal</td></tr>
+<tr><td><code>Planned Sub. Line exists</code></td><td>Has planned lines; FlowField, not in SQL, calculated from Planned Subscription Line</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Subscription Contract No.</code></td><td><a href="Customer_Subscription_Contract.html"><code>Customer Subscription Contract</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>Matches No.; when Contract Line Type = Item</td></tr>
+<tr><td><code>No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.; when Contract Line Type = G/L Account</td></tr>
+<tr><td><code>Subscription Header No.</code></td><td><a href="Subscription_Header.html"><code>Subscription Header</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Subscription Line Entry No.</code></td><td><a href="Subscription_Line.html"><code>Subscription Line</code></a></td><td>Matches Entry No.</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Sales_Invoice_Line.html"><code>Sales Invoice Line</code></a>, <a href="Sales_Cr_Memo_Line.html"><code>Sales Cr.Memo Line</code></a>, <a href="Billing_Line.html"><code>Billing Line</code></a>, <a href="Billing_Line_Archive.html"><code>Billing Line Archive</code></a>, <a href="Contract_Billing_Err_Log.html"><code>Contract Billing Err. Log</code></a>, <a href="Planned_Subscription_Line.html"><code>Planned Subscription Line</code></a>, <a href="Sub_Contract_Renewal_Line.html"><code>Sub. Contract Renewal Line</code></a>, <a href="Sub_Contr_Analysis_Entry.html"><code>Sub. Contr. Analysis Entry</code></a>, <a href="Cust_Sub_Contract_Deferral.html"><code>Cust. Sub. Contract Deferral</code></a>, <a href="Imported_Subscription_Line.html"><code>Imported Subscription Line</code></a>, <a href="Subscription_Line.html"><code>Subscription Line</code></a>, <a href="Subscription_Line_Archive.html"><code>Subscription Line Archive</code></a>, <a href="Usage_Data_Billing.html"><code>Usage Data Billing</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/25-abonelik.md#cust-sub-contract-line">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Cust_Sub_Contract_Line.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

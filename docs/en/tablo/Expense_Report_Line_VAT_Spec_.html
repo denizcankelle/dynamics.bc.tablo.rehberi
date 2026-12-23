@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Expense Report Line VAT Spec. table: VAT breakdown of an expense report line | Business Central</title>
+<meta name="description" content="Business Central table Expense Report Line VAT Spec.: VAT breakdown of an expense report line. Descriptions and types of its 34 fields: Document No., Document Line No., Line No., VAT %, VAT Base Amount, VAT Amount.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Expense_Report_Line_VAT_Spec_.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Expense_Report_Line_VAT_Spec_.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Expense_Report_Line_VAT_Spec_.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Expense Report Line VAT Spec.", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Expense_Report_Line_VAT_Spec_.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m27">Employee Expenses</a></nav>
+<h1><code>Expense Report Line VAT Spec.</code> table</h1>
+<p>VAT breakdown of an expense report line. Part of the Employee Expenses module in the Business Central database.</p>
+<p class="not">Table number 6922. SQL name: <code>[COMPANY NAME$Expense Report Line VAT Spec_$66efe10c-8033-403b-a86d-77c0887178ba]</code> (Expense Agent app).</p>
+<p>Primary key: <code>Document No., Document Line No., Line No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Document No.</code></td><td>Number of the document the record belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Document Line No.</code></td><td>Line in the document it belongs to</td><td>Integer</td></tr>
+<tr><td><code>Line No.</code></td><td>Line number that keeps the lines in order</td><td>Integer</td></tr>
+<tr><td><code>VAT %</code></td><td>VAT rate (%)</td><td>Decimal</td></tr>
+<tr><td><code>VAT Base Amount</code></td><td>Amount VAT is calculated on</td><td>Decimal</td></tr>
+<tr><td><code>VAT Amount</code></td><td>Amount of VAT</td><td>Decimal</td></tr>
+<tr><td><code>Amount</code></td><td>Amount, usually in the document currency</td><td>Decimal</td></tr>
+<tr><td><code>VAT Difference</code></td><td>Manual correction of the calculated VAT</td><td>Decimal</td></tr>
+<tr><td><code>Currency Code</code></td><td>Currency code (blank: local currency)</td><td>Code (10)</td></tr>
+<tr><td><code>Currency Factor</code></td><td>Currency factor (foreign amount / local amount)</td><td>Decimal</td></tr>
+<tr><td><code>VAT Bus. Posting Group</code></td><td>VAT business posting group</td><td>Code (20)</td></tr>
+<tr><td><code>VAT Prod. Posting Group</code></td><td>VAT product posting group</td><td>Code (20)</td></tr>
+<tr><td><code>VAT Amount (LCY)</code></td><td>VAT amount, in local currency</td><td>Decimal</td></tr>
+<tr><td><code>VAT Base Amount (LCY)</code></td><td>VAT base amount, in local currency</td><td>Decimal</td></tr>
+<tr><td><code>Amount (LCY)</code></td><td>Amount, in local currency</td><td>Decimal</td></tr>
+<tr><td><code>Expense Category</code></td><td>Category of the expense, such as travel</td><td>Code (20)</td></tr>
+<tr><td><code>Expense Subcategory</code></td><td>Expense subcategory</td><td>Code (20)</td></tr>
+<tr><td><code>Reclaimable</code></td><td>VAT can be reclaimed</td><td>Boolean</td></tr>
+<tr><td><code>Reclaim %</code></td><td>VAT reclaim percentage</td><td>Decimal</td></tr>
+<tr><td><code>Reclaim Reason</code></td><td>Reason for the VAT reclaim</td><td>Text (250)</td></tr>
+<tr><td><code>Reclaim Approved</code></td><td>VAT reclaim is approved; to be removed</td><td>Boolean</td></tr>
+<tr><td><code>Reclaim Approved By</code></td><td>User who approved the VAT reclaim</td><td>Code (50)</td></tr>
+<tr><td><code>Reclaim Approved At</code></td><td>Time the VAT reclaim was approved</td><td>DateTime</td></tr>
+<tr><td><code>Reclaim Justification</code></td><td>Justification for the VAT reclaim</td><td>Blob</td></tr>
+<tr><td><code>Reclaim VAT Amount</code></td><td>VAT amount to reclaim</td><td>Decimal</td></tr>
+<tr><td><code>Reclaim VAT Amount (LCY)</code></td><td>VAT amount to reclaim, in local currency</td><td>Decimal</td></tr>
+<tr><td><code>Source</code></td><td>Where the data comes from (0 Agent, 1 Manual, 2 Override)</td><td>Enum</td></tr>
+<tr><td><code>Source Spec Line No.</code></td><td>Line number in the source breakdown</td><td>Integer</td></tr>
+<tr><td><code>Confidence</code></td><td>Confidence of the data read</td><td>Decimal</td></tr>
+<tr><td><code>Reclaim Status</code></td><td>Status of the VAT reclaim (0 Pending, 1 Approved, 2 Rejected)</td><td>Enum</td></tr>
+<tr><td><code>VAT Base Amount (RCY)</code></td><td>VAT base amount, in reimbursement currency</td><td>Decimal</td></tr>
+<tr><td><code>VAT Amount (RCY)</code></td><td>VAT amount, in reimbursement currency</td><td>Decimal</td></tr>
+<tr><td><code>Amount (RCY)</code></td><td>Amount, in reimbursement currency</td><td>Decimal</td></tr>
+<tr><td><code>Reclaim VAT Amount (RCY)</code></td><td>VAT amount to reclaim, in reimbursement currency</td><td>Decimal</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Document No.</code></td><td><a href="Expense_Report_Header.html"><code>Expense Report Header</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>VAT Bus. Posting Group</code></td><td><a href="VAT_Business_Posting_Group.html"><code>VAT Business Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>VAT Prod. Posting Group</code></td><td><a href="VAT_Product_Posting_Group.html"><code>VAT Product Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Expense Category</code></td><td><a href="Expense_Category.html"><code>Expense Category</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Expense Subcategory</code></td><td><a href="Expense_Subcategory.html"><code>Expense Subcategory</code></a></td><td>Matches Code; Expense Category Code = Expense Category</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/28-masraf.md#expense-report-line-vat-spec">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Expense_Report_Line_VAT_Spec_.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

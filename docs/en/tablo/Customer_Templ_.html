@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Customer Templ. table: Templates for creating new customers | Business Central</title>
+<meta name="description" content="Business Central table Customer Templ.: Templates for creating new customers. Descriptions and types of its 82 fields: Code, Description, Address, Address 2, City, Phone No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Customer_Templ_.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Customer_Templ_.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Customer_Templ_.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Customer Templ.", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Customer_Templ_.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m1">Customers and Receivables</a></nav>
+<h1><code>Customer Templ.</code> table</h1>
+<p>Templates for creating new customers. Part of the Customers and Receivables module in the Business Central database.</p>
+<p class="not">Table number 1381. SQL name: <code>[COMPANY NAME$Customer Templ_$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Customer Templ_]</code> in NAV (if that version has it).</p>
+<p class="not">Older versions used the <code>Customer Template</code> table.</p>
+<p class="not">Fields added by official extensions are at the end of the list; they exist only if the extension is installed. In SQL, the app ID is appended to the column name: Intrastat Core <code>$70912191-3c4c-49fc-a1de-bc6ea1ac9da6</code>.</p>
+<p>Primary key: <code>Code</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Code</code></td><td>Short code that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Address</code></td><td>Street address</td><td>Text (100)</td></tr>
+<tr><td><code>Address 2</code></td><td>Second address line</td><td>Text (50)</td></tr>
+<tr><td><code>City</code></td><td>City in the address</td><td>Text (30)</td></tr>
+<tr><td><code>Phone No.</code></td><td>Phone</td><td>Text (30)</td></tr>
+<tr><td><code>Telex No.</code></td><td>Telex number (old field)</td><td>Text (20)</td></tr>
+<tr><td><code>Document Sending Profile</code></td><td>How documents are sent: printer, email, e-document</td><td>Code (20)</td></tr>
+<tr><td><code>Our Account No.</code></td><td>Our account number with the other party</td><td>Text (20)</td></tr>
+<tr><td><code>Territory Code</code></td><td>Sales territory it belongs to</td><td>Code (10)</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td>Value code of global dimension 1</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td>Value code of global dimension 2</td><td>Code (20)</td></tr>
+<tr><td><code>Chain Name</code></td><td>Chain name</td><td>Code (10)</td></tr>
+<tr><td><code>Budgeted Amount</code></td><td>Amount planned in the budget</td><td>Decimal</td></tr>
+<tr><td><code>Credit Limit (LCY)</code></td><td>Credit limit, in local currency</td><td>Decimal</td></tr>
+<tr><td><code>Customer Posting Group</code></td><td>Group that decides the receivables account</td><td>Code (20)</td></tr>
+<tr><td><code>Currency Code</code></td><td>Currency code (blank: local currency)</td><td>Code (10)</td></tr>
+<tr><td><code>Customer Price Group</code></td><td>Price group that decides which sales prices apply</td><td>Code (10)</td></tr>
+<tr><td><code>Language Code</code></td><td>Language used for texts and documents</td><td>Code (10)</td></tr>
+<tr><td><code>Statistics Group</code></td><td>Group used in statistics</td><td>Integer</td></tr>
+<tr><td><code>Payment Terms Code</code></td><td>Terms that set the due date and payment discount</td><td>Code (10)</td></tr>
+<tr><td><code>Fin. Charge Terms Code</code></td><td>Finance charge terms code</td><td>Code (10)</td></tr>
+<tr><td><code>Salesperson Code</code></td><td>Salesperson responsible</td><td>Code (20)</td></tr>
+<tr><td><code>Shipment Method Code</code></td><td>Delivery terms (Incoterms) code</td><td>Code (10)</td></tr>
+<tr><td><code>Shipping Agent Code</code></td><td>Carrier that ships the goods</td><td>Code (10)</td></tr>
+<tr><td><code>Place of Export</code></td><td>Place of export</td><td>Code (20)</td></tr>
+<tr><td><code>Invoice Disc. Code</code></td><td>Invoice discount code</td><td>Code (20)</td></tr>
+<tr><td><code>Customer Disc. Group</code></td><td>Customer discount group</td><td>Code (20)</td></tr>
+<tr><td><code>Country/Region Code</code></td><td>Country or region in the address</td><td>Code (10)</td></tr>
+<tr><td><code>Collection Method</code></td><td>Collection method</td><td>Code (20)</td></tr>
+<tr><td><code>Amount</code></td><td>Amount, usually in the document currency</td><td>Decimal</td></tr>
+<tr><td><code>Blocked</code></td><td>Not allowed to be used in new transactions (0 blank, 1 Ship, 2 Invoice, 3 All)</td><td>Enum</td></tr>
+<tr><td><code>Print Statements</code></td><td>Whether statements are printed</td><td>Boolean</td></tr>
+<tr><td><code>Bill-to Customer No.</code></td><td>Number of the customer that is billed</td><td>Code (20)</td></tr>
+<tr><td><code>Payment Method Code</code></td><td>How it is paid: cash, bank transfer, check</td><td>Code (10)</td></tr>
+<tr><td><code>Format Region</code></td><td>Region for number and date formats</td><td>Text (80)</td></tr>
+<tr><td><code>Application Method</code></td><td>Application method (0 Manual, 1 Apply to Oldest)</td><td>Enum</td></tr>
+<tr><td><code>Prices Including VAT</code></td><td>Prices include VAT</td><td>Boolean</td></tr>
+<tr><td><code>Location Code</code></td><td>Location (warehouse) code</td><td>Code (10)</td></tr>
+<tr><td><code>Fax No.</code></td><td>Fax</td><td>Text (30)</td></tr>
+<tr><td><code>Telex Answer Back</code></td><td>Telex answer back code</td><td>Text (20)</td></tr>
+<tr><td><code>VAT Registration No.</code></td><td>VAT registration number (tax number)</td><td>Text (20)</td></tr>
+<tr><td><code>Combine Shipments</code></td><td>Combine shipments in one invoice</td><td>Boolean</td></tr>
+<tr><td><code>Gen. Bus. Posting Group</code></td><td>General business posting group</td><td>Code (20)</td></tr>
+<tr><td><code>GLN</code></td><td>Global Location Number (GLN)</td><td>Code (13)</td></tr>
+<tr><td><code>Post Code</code></td><td>Postal code</td><td>Code (20)</td></tr>
+<tr><td><code>County</code></td><td>County or state</td><td>Text (30)</td></tr>
+<tr><td><code>EORI Number</code></td><td>EORI (customs) number</td><td>Text (40)</td></tr>
+<tr><td><code>Use GLN in Electronic Document</code></td><td>Use the GLN in electronic documents</td><td>Boolean</td></tr>
+<tr><td><code>E-Mail</code></td><td>Email address</td><td>Text (80)</td></tr>
+<tr><td><code>Home Page</code></td><td>Website</td><td>Text (255)</td></tr>
+<tr><td><code>Reminder Terms Code</code></td><td>Terms that decide when reminders are sent</td><td>Code (10)</td></tr>
+<tr><td><code>No. Series</code></td><td>Number series the number was taken from</td><td>Code (20)</td></tr>
+<tr><td><code>Tax Area Code</code></td><td>Sales tax area (US and Canada)</td><td>Code (20)</td></tr>
+<tr><td><code>Tax Liable</code></td><td>Whether it is liable for sales tax</td><td>Boolean</td></tr>
+<tr><td><code>VAT Bus. Posting Group</code></td><td>VAT business posting group</td><td>Code (20)</td></tr>
+<tr><td><code>Reserve</code></td><td>Reservation setting (0 Never, 1 Optional, 2 Always)</td><td>Enum</td></tr>
+<tr><td><code>Block Payment Tolerance</code></td><td>Block payment tolerance</td><td>Boolean</td></tr>
+<tr><td><code>IC Partner Code</code></td><td>Intercompany partner code</td><td>Code (20)</td></tr>
+<tr><td><code>Prepayment %</code></td><td>Prepayment percentage</td><td>Decimal</td></tr>
+<tr><td><code>Partner Type</code></td><td>Partner type (0 blank, 1 Company, 2 Person)</td><td>Enum</td></tr>
+<tr><td><code>Intrastat Partner Type</code></td><td>Intrastat partner type (0 blank, 1 Company, 2 Person)</td><td>Enum</td></tr>
+<tr><td><code>Privacy Blocked</code></td><td>Blocked for privacy reasons</td><td>Boolean</td></tr>
+<tr><td><code>Disable Search by Name</code></td><td>Turn off search by name</td><td>Boolean</td></tr>
+<tr><td><code>Allow Multiple Posting Groups</code></td><td>Lets one card use more than one posting group</td><td>Boolean</td></tr>
+<tr><td><code>Cash Flow Payment Terms Code</code></td><td>Payment terms code for cash flow</td><td>Code (10)</td></tr>
+<tr><td><code>Contact Type</code></td><td>Contact type (0 Company, 1 Person)</td><td>Enum</td></tr>
+<tr><td><code>Mobile Phone No.</code></td><td>Mobile phone</td><td>Text (30)</td></tr>
+<tr><td><code>Responsibility Center</code></td><td>Branch or unit responsible for the record</td><td>Code (10)</td></tr>
+<tr><td><code>Shipping Advice</code></td><td>Shipping advice (0 Partial, 1 Complete)</td><td>Enum</td></tr>
+<tr><td><code>Shipping Time</code></td><td>Time from shipment to delivery</td><td>DateFormula</td></tr>
+<tr><td><code>Shipping Agent Service Code</code></td><td>Service level of the carrier, such as overnight</td><td>Code (10)</td></tr>
+<tr><td><code>Price Calculation Method</code></td><td>Price calculation method (0 blank, 1 Lowest Price)</td><td>Enum</td></tr>
+<tr><td><code>Allow Line Disc.</code></td><td>Allow line discount</td><td>Boolean</td></tr>
+<tr><td><code>Base Calendar Code</code></td><td>Calendar that defines working days</td><td>Code (10)</td></tr>
+<tr><td><code>Copy Sell-to Addr. to Qte From</code></td><td>Where the customer address on quotes is copied from (0 Company, 1 Person)</td><td>Enum</td></tr>
+<tr><td><code>Validate EU Vat Reg. No.</code></td><td>Validate the EU VAT registration number</td><td>Boolean</td></tr>
+<tr><td><code>Service Zone Code</code></td><td>Geographic service area</td><td>Code (10)</td></tr>
+<tr><td><code>Combine Service Shipments</code></td><td>Combine service shipments in one invoice</td><td>Boolean</td></tr>
+<tr><td><code>Default Trans. Type</code></td><td>Default transaction type (Intrastat); added by Intrastat Core</td><td>Code (10)</td></tr>
+<tr><td><code>Default Trans. Type - Return</code></td><td>Default transaction type for returns (Intrastat); added by Intrastat Core</td><td>Code (10)</td></tr>
+<tr><td><code>Def. Transport Method</code></td><td>Default transport method; added by Intrastat Core</td><td>Code (10)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Document Sending Profile</code></td><td><a href="Document_Sending_Profile.html"><code>Document Sending Profile</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Territory Code</code></td><td><a href="Territory.html"><code>Territory</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 1</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 2</td></tr>
+<tr><td><code>Customer Posting Group</code></td><td><a href="Customer_Posting_Group.html"><code>Customer Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Customer Price Group</code></td><td><a href="Customer_Price_Group.html"><code>Customer Price Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Language Code</code></td><td><a href="Language.html"><code>Language</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Payment Terms Code</code></td><td><a href="Payment_Terms.html"><code>Payment Terms</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Fin. Charge Terms Code</code></td><td><a href="Finance_Charge_Terms.html"><code>Finance Charge Terms</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Salesperson Code</code></td><td><a href="Salesperson_Purchaser.html"><code>Salesperson/Purchaser</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Shipment Method Code</code></td><td><a href="Shipment_Method.html"><code>Shipment Method</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Shipping Agent Code</code></td><td><a href="Shipping_Agent.html"><code>Shipping Agent</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Invoice Disc. Code</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Customer Disc. Group</code></td><td><a href="Customer_Discount_Group.html"><code>Customer Discount Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Bill-to Customer No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Payment Method Code</code></td><td><a href="Payment_Method.html"><code>Payment Method</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Gen. Bus. Posting Group</code></td><td><a href="Gen_Business_Posting_Group.html"><code>Gen. Business Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Reminder Terms Code</code></td><td><a href="Reminder_Terms.html"><code>Reminder Terms</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Tax Area Code</code></td><td><a href="Tax_Area.html"><code>Tax Area</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>VAT Bus. Posting Group</code></td><td><a href="VAT_Business_Posting_Group.html"><code>VAT Business Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>IC Partner Code</code></td><td><a href="IC_Partner.html"><code>IC Partner</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Cash Flow Payment Terms Code</code></td><td><a href="Payment_Terms.html"><code>Payment Terms</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Responsibility Center</code></td><td><a href="Responsibility_Center.html"><code>Responsibility Center</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Shipping Agent Service Code</code></td><td><a href="Shipping_Agent_Services.html"><code>Shipping Agent Services</code></a></td><td>Matches Code; Shipping Agent Code = Shipping Agent Code</td></tr>
+<tr><td><code>Base Calendar Code</code></td><td><a href="Base_Calendar.html"><code>Base Calendar</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Service Zone Code</code></td><td><a href="Service_Zone.html"><code>Service Zone</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Default Trans. Type</code></td><td><a href="Transaction_Type.html"><code>Transaction Type</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Default Trans. Type - Return</code></td><td><a href="Transaction_Type.html"><code>Transaction Type</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Def. Transport Method</code></td><td><a href="Transport_Method.html"><code>Transport Method</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Sales_Header.html"><code>Sales Header</code></a>, <a href="Sales_Header_Archive.html"><code>Sales Header Archive</code></a>, <a href="Shpfy_Shop.html"><code>Shpfy Shop</code></a>, <a href="Shpfy_Customer_Template.html"><code>Shpfy Customer Template</code></a>, <a href="Shpfy_Order_Header.html"><code>Shpfy Order Header</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/02-musteri.md#customer-templ">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Customer_Templ_.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

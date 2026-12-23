@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Item Tracking Code table: Rules for tracking serial, lot and package numbers | Business Central</title>
+<meta name="description" content="Business Central table Item Tracking Code: Rules for tracking serial, lot and package numbers. Descriptions and types of its 60 fields: Code, Description, Warranty Date Formula, Man. Warranty Date Entry Reqd., Man. Expir. Date Entry Reqd., Strict Expiration Posting.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Item_Tracking_Code.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Item_Tracking_Code.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Item_Tracking_Code.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Item Tracking Code", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Item_Tracking_Code.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m7">Inventory</a></nav>
+<h1><code>Item Tracking Code</code> table</h1>
+<p>Rules for tracking serial, lot and package numbers. Part of the Inventory module in the Business Central database.</p>
+<p class="not">Table number 6502. SQL name: <code>[COMPANY NAME$Item Tracking Code$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Item Tracking Code]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Code</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Code</code></td><td>Short code that identifies the record</td><td>Code (10)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Warranty Date Formula</code></td><td>Warranty date formula</td><td>DateFormula</td></tr>
+<tr><td><code>Man. Warranty Date Entry Reqd.</code></td><td>Warranty date must be entered manually</td><td>Boolean</td></tr>
+<tr><td><code>Man. Expir. Date Entry Reqd.</code></td><td>Expiration date must be entered manually</td><td>Boolean</td></tr>
+<tr><td><code>Strict Expiration Posting</code></td><td>Strict check of expiration dates when posting</td><td>Boolean</td></tr>
+<tr><td><code>Use Expiration Dates</code></td><td>Use expiration dates</td><td>Boolean</td></tr>
+<tr><td><code>SN Specific Tracking</code></td><td>Specific tracking by serial number</td><td>Boolean</td></tr>
+<tr><td><code>SN Info. Inbound Must Exist</code></td><td>Serial number information card is required for inbound goods</td><td>Boolean</td></tr>
+<tr><td><code>SN Info. Outbound Must Exist</code></td><td>Serial number information card is required for outbound goods</td><td>Boolean</td></tr>
+<tr><td><code>SN Warehouse Tracking</code></td><td>Serial number tracking in the warehouse</td><td>Boolean</td></tr>
+<tr><td><code>SN Purchase Inbound Tracking</code></td><td>Serial number tracking: purchase inbound</td><td>Boolean</td></tr>
+<tr><td><code>SN Purchase Outbound Tracking</code></td><td>Serial number tracking: purchase outbound</td><td>Boolean</td></tr>
+<tr><td><code>SN Sales Inbound Tracking</code></td><td>Serial number tracking: sales inbound</td><td>Boolean</td></tr>
+<tr><td><code>SN Sales Outbound Tracking</code></td><td>Serial number tracking: sales outbound</td><td>Boolean</td></tr>
+<tr><td><code>SN Pos. Adjmt. Inb. Tracking</code></td><td>Serial number tracking: positive adjustment inbound</td><td>Boolean</td></tr>
+<tr><td><code>SN Pos. Adjmt. Outb. Tracking</code></td><td>Serial number tracking: positive adjustment outbound</td><td>Boolean</td></tr>
+<tr><td><code>SN Neg. Adjmt. Inb. Tracking</code></td><td>Serial number tracking: negative adjustment inbound</td><td>Boolean</td></tr>
+<tr><td><code>SN Neg. Adjmt. Outb. Tracking</code></td><td>Serial number tracking: negative adjustment outbound</td><td>Boolean</td></tr>
+<tr><td><code>SN Transfer Tracking</code></td><td>Serial number tracking: transfer</td><td>Boolean</td></tr>
+<tr><td><code>Create SN Info on Posting</code></td><td>Create a serial number information card when posting</td><td>Boolean</td></tr>
+<tr><td><code>Lot Specific Tracking</code></td><td>Specific tracking by lot number</td><td>Boolean</td></tr>
+<tr><td><code>Lot Info. Inbound Must Exist</code></td><td>Lot information card is required for inbound goods</td><td>Boolean</td></tr>
+<tr><td><code>Lot Info. Outbound Must Exist</code></td><td>Lot information card is required for outbound goods</td><td>Boolean</td></tr>
+<tr><td><code>Lot Warehouse Tracking</code></td><td>Lot tracking in the warehouse</td><td>Boolean</td></tr>
+<tr><td><code>Lot Purchase Inbound Tracking</code></td><td>Lot tracking: purchase inbound</td><td>Boolean</td></tr>
+<tr><td><code>Lot Purchase Outbound Tracking</code></td><td>Lot tracking: purchase outbound</td><td>Boolean</td></tr>
+<tr><td><code>Lot Sales Inbound Tracking</code></td><td>Lot tracking: sales inbound</td><td>Boolean</td></tr>
+<tr><td><code>Lot Sales Outbound Tracking</code></td><td>Lot tracking: sales outbound</td><td>Boolean</td></tr>
+<tr><td><code>Lot Pos. Adjmt. Inb. Tracking</code></td><td>Lot tracking: positive adjustment inbound</td><td>Boolean</td></tr>
+<tr><td><code>Lot Pos. Adjmt. Outb. Tracking</code></td><td>Lot tracking: positive adjustment outbound</td><td>Boolean</td></tr>
+<tr><td><code>Lot Neg. Adjmt. Inb. Tracking</code></td><td>Lot tracking: negative adjustment inbound</td><td>Boolean</td></tr>
+<tr><td><code>Lot Neg. Adjmt. Outb. Tracking</code></td><td>Lot tracking: negative adjustment outbound</td><td>Boolean</td></tr>
+<tr><td><code>Lot Transfer Tracking</code></td><td>Lot tracking: transfer</td><td>Boolean</td></tr>
+<tr><td><code>Create Lot No. Info on posting</code></td><td>Create a lot information card when posting</td><td>Boolean</td></tr>
+<tr><td><code>Package Specific Tracking</code></td><td>Specific tracking by package number</td><td>Boolean</td></tr>
+<tr><td><code>Package Warehouse Tracking</code></td><td>Package tracking in the warehouse</td><td>Boolean</td></tr>
+<tr><td><code>Package Info. Inb. Must Exist</code></td><td>Package information card is required for inbound goods</td><td>Boolean</td></tr>
+<tr><td><code>Package Info. Outb. Must Exist</code></td><td>Package information card is required for outbound goods</td><td>Boolean</td></tr>
+<tr><td><code>Package Purchase Inb. Tracking</code></td><td>Package tracking: purchase inbound</td><td>Boolean</td></tr>
+<tr><td><code>Package Purch. Outb. Tracking</code></td><td>Package tracking: purchase outbound</td><td>Boolean</td></tr>
+<tr><td><code>Package Sales Inbound Tracking</code></td><td>Package tracking: sales inbound</td><td>Boolean</td></tr>
+<tr><td><code>Package Sales Outb. Tracking</code></td><td>Package tracking: sales outbound</td><td>Boolean</td></tr>
+<tr><td><code>Package Pos. Inb. Tracking</code></td><td>Package tracking: positive adjustment inbound</td><td>Boolean</td></tr>
+<tr><td><code>Package Pos. Outb. Tracking</code></td><td>Package tracking: positive adjustment outbound</td><td>Boolean</td></tr>
+<tr><td><code>Package Neg. Inb. Tracking</code></td><td>Package tracking: negative adjustment inbound</td><td>Boolean</td></tr>
+<tr><td><code>Package Neg. Outb. Tracking</code></td><td>Package tracking: negative adjustment outbound</td><td>Boolean</td></tr>
+<tr><td><code>Package Transfer Tracking</code></td><td>Package tracking: transfer</td><td>Boolean</td></tr>
+<tr><td><code>SN Assembly Inbound Tracking</code></td><td>Serial number tracking: assembly inbound</td><td>Boolean</td></tr>
+<tr><td><code>SN Assembly Outbound Tracking</code></td><td>Serial number tracking: assembly outbound</td><td>Boolean</td></tr>
+<tr><td><code>Lot Assembly Inbound Tracking</code></td><td>Lot tracking: assembly inbound</td><td>Boolean</td></tr>
+<tr><td><code>Lot Assembly Outbound Tracking</code></td><td>Lot tracking: assembly outbound</td><td>Boolean</td></tr>
+<tr><td><code>Package Assembly Inb. Tracking</code></td><td>Package tracking: assembly inbound</td><td>Boolean</td></tr>
+<tr><td><code>Package Assembly Out. Tracking</code></td><td>Package tracking: assembly outbound</td><td>Boolean</td></tr>
+<tr><td><code>SN Manuf. Inbound Tracking</code></td><td>Serial number tracking: production inbound</td><td>Boolean</td></tr>
+<tr><td><code>SN Manuf. Outbound Tracking</code></td><td>Serial number tracking: production outbound</td><td>Boolean</td></tr>
+<tr><td><code>Lot Manuf. Inbound Tracking</code></td><td>Lot tracking: production inbound</td><td>Boolean</td></tr>
+<tr><td><code>Lot Manuf. Outbound Tracking</code></td><td>Lot tracking: production outbound</td><td>Boolean</td></tr>
+<tr><td><code>Package Manuf. Inb. Tracking</code></td><td>Package tracking: production inbound</td><td>Boolean</td></tr>
+<tr><td><code>Package Manuf. Outb. Tracking</code></td><td>Package tracking: production outbound</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Item.html"><code>Item</code></a>, <a href="Item_Templ_.html"><code>Item Templ.</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/08-stok.md#item-tracking-code">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Item_Tracking_Code.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Posted Assembly Line table: Posted assembly order lines | Business Central</title>
+<meta name="description" content="Business Central table Posted Assembly Line: Posted assembly order lines. Descriptions and types of its 37 fields: Document No., Line No., Order No., Order Line No., Type, No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Posted_Assembly_Line.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Posted_Assembly_Line.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Posted_Assembly_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Posted Assembly Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Posted_Assembly_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m9">Production and Assembly</a></nav>
+<h1><code>Posted Assembly Line</code> table</h1>
+<p>Posted assembly order lines. Part of the Production and Assembly module in the Business Central database.</p>
+<p class="not">Table number 911. SQL name: <code>[COMPANY NAME$Posted Assembly Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Posted Assembly Line]</code> in NAV (if that version has it).</p>
+<p class="not">Fields added by official extensions are at the end of the list; they exist only if the extension is installed. In SQL, the app ID is appended to the column name: Sustainability <code>$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af</code>.</p>
+<p>Primary key: <code>Document No., Line No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Document No.</code></td><td>Number of the document the record belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Line No.</code></td><td>Line number that keeps the lines in order</td><td>Integer</td></tr>
+<tr><td><code>Order No.</code></td><td>Number of the order it belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Order Line No.</code></td><td>Line in the order it belongs to</td><td>Integer</td></tr>
+<tr><td><code>Type</code></td><td>Kind of record (0 blank, 1 Item, 2 Resource)</td><td>Enum</td></tr>
+<tr><td><code>No.</code></td><td>Number that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Variant Code</code></td><td>Code of the item variant (color, size and so on)</td><td>Code (10)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Description 2</code></td><td>Second description line</td><td>Text (50)</td></tr>
+<tr><td><code>Lead-Time Offset</code></td><td>Days a component is needed later than the start</td><td>DateFormula</td></tr>
+<tr><td><code>Resource Usage Type</code></td><td>How resource usage is handled (0 blank, 1 Direct, 2 Fixed)</td><td>Option</td></tr>
+<tr><td><code>Location Code</code></td><td>Location (warehouse) code</td><td>Code (10)</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td>Value code of shortcut dimension 1</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td>Value code of shortcut dimension 2</td><td>Code (20)</td></tr>
+<tr><td><code>Bin Code</code></td><td>Bin (storage place) in the warehouse</td><td>Code (20)</td></tr>
+<tr><td><code>Position</code></td><td>Position in the assembly</td><td>Code (10)</td></tr>
+<tr><td><code>Position 2</code></td><td>Second location</td><td>Code (10)</td></tr>
+<tr><td><code>Position 3</code></td><td>Third location</td><td>Code (10)</td></tr>
+<tr><td><code>Item Shpt. Entry No.</code></td><td>Number of the item entry for the shipment</td><td>Integer</td></tr>
+<tr><td><code>Quantity</code></td><td>Number of units</td><td>Decimal</td></tr>
+<tr><td><code>Quantity (Base)</code></td><td>Quantity (in base unit)</td><td>Decimal</td></tr>
+<tr><td><code>Due Date</code></td><td>Date the payment or delivery is due</td><td>Date</td></tr>
+<tr><td><code>Quantity per</code></td><td>Quantity per unit</td><td>Decimal</td></tr>
+<tr><td><code>Qty. per Unit of Measure</code></td><td>Base quantity per unit of measure</td><td>Decimal</td></tr>
+<tr><td><code>Inventory Posting Group</code></td><td>Group that decides the inventory account</td><td>Code (20)</td></tr>
+<tr><td><code>Gen. Prod. Posting Group</code></td><td>General product posting group</td><td>Code (20)</td></tr>
+<tr><td><code>Gen. Bus. Posting Group</code></td><td>General business posting group</td><td>Code (20)</td></tr>
+<tr><td><code>Unit Cost</code></td><td>Cost of one unit</td><td>Decimal</td></tr>
+<tr><td><code>Cost Amount</code></td><td>Total cost of the quantity</td><td>Decimal</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td>Code of the unit the quantity is in</td><td>Code (10)</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td>Dimension set number</td><td>Integer</td></tr>
+<tr><td><code>Sust. Account No.</code></td><td>Sustainability account number; added by Sustainability</td><td>Code (20)</td></tr>
+<tr><td><code>Sust. Account Name</code></td><td>Sustainability account name; added by Sustainability</td><td>Text (100)</td></tr>
+<tr><td><code>Sust. Account Category</code></td><td>Sustainability account category; added by Sustainability</td><td>Code (20)</td></tr>
+<tr><td><code>Sust. Account Subcategory</code></td><td>Sustainability account subcategory; added by Sustainability</td><td>Code (20)</td></tr>
+<tr><td><code>CO2e per Unit</code></td><td>CO2 equivalent per unit; added by Sustainability</td><td>Decimal</td></tr>
+<tr><td><code>Total CO2e</code></td><td>Total CO2 equivalent; added by Sustainability</td><td>Decimal</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>Matches No.; when Type = Item</td></tr>
+<tr><td><code>No.</code></td><td><a href="Resource.html"><code>Resource</code></a></td><td>Matches No.; when Type = Resource</td></tr>
+<tr><td><code>Variant Code</code></td><td><a href="Item_Variant.html"><code>Item Variant</code></a></td><td>Matches Code; Item No. = No.; Code = Variant Code; when Type = Item</td></tr>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 1</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 2</td></tr>
+<tr><td><code>Inventory Posting Group</code></td><td><a href="Inventory_Posting_Group.html"><code>Inventory Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Gen. Prod. Posting Group</code></td><td><a href="Gen_Product_Posting_Group.html"><code>Gen. Product Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Gen. Bus. Posting Group</code></td><td><a href="Gen_Business_Posting_Group.html"><code>Gen. Business Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td><a href="Item_Unit_of_Measure.html"><code>Item Unit of Measure</code></a></td><td>Matches Code; Item No. = No.; when Type = Item</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td><a href="Resource_Unit_of_Measure.html"><code>Resource Unit of Measure</code></a></td><td>Matches Code; Resource No. = No.; when Type = Resource</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Matches Dimension Set ID</td></tr>
+<tr><td><code>Sust. Account No.</code></td><td><a href="Sustainability_Account.html"><code>Sustainability Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Sust. Account Category</code></td><td><a href="Sustain_Account_Category.html"><code>Sustain. Account Category</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Sust. Account Subcategory</code></td><td><a href="Sustain_Account_Subcategory.html"><code>Sustain. Account Subcategory</code></a></td><td>Matches Code; Category Code = Sust. Account Category</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/10-uretim.md#posted-assembly-line">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Posted_Assembly_Line.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

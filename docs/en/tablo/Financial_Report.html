@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Financial Report table: Financial report definitions (combine a row and a column definition) | Business Central</title>
+<meta name="description" content="Business Central table Financial Report: Financial report definitions (combine a row and a column definition). Descriptions and types of its 36 fields: Name, UseAmountsInAddCurrency, PeriodType, ShowLinesWithShowNo, Dim1Filter, Dim2Filter.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Financial_Report.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Financial_Report.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Financial_Report.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Financial Report", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Financial_Report.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m0">Finance and General Ledger</a></nav>
+<h1><code>Financial Report</code> table</h1>
+<p>Financial report definitions (combine a row and a column definition). Part of the Finance and General Ledger module in the Business Central database.</p>
+<p class="not">Table number 88. SQL name: <code>[COMPANY NAME$Financial Report$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Financial Report]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Name</code></td><td>Name shown for the record</td><td>Code (10)</td></tr>
+<tr><td><code>UseAmountsInAddCurrency</code></td><td>Show amounts in the additional reporting currency</td><td>Boolean</td></tr>
+<tr><td><code>PeriodType</code></td><td>Period type (0 Day, 1 Week, 2 Month, 3 Quarter, 4 Year, 5 Accounting Period); to be removed</td><td>Enum</td></tr>
+<tr><td><code>ShowLinesWithShowNo</code></td><td>Also print lines whose Show option is No</td><td>Boolean</td></tr>
+<tr><td><code>Dim1Filter</code></td><td>Filter on dimension 1</td><td>Text (2048)</td></tr>
+<tr><td><code>Dim2Filter</code></td><td>Filter on dimension 2</td><td>Text (2048)</td></tr>
+<tr><td><code>Dim3Filter</code></td><td>Filter on dimension 3</td><td>Text (2048)</td></tr>
+<tr><td><code>Dim4Filter</code></td><td>Filter on dimension 4</td><td>Text (2048)</td></tr>
+<tr><td><code>CostCenterFilter</code></td><td>Filter on cost centers</td><td>Text (2048)</td></tr>
+<tr><td><code>CostObjectFilter</code></td><td>Filter on cost objects</td><td>Text (2048)</td></tr>
+<tr><td><code>CashFlowFilter</code></td><td>Filter on cash flow</td><td>Text (2048)</td></tr>
+<tr><td><code>GLBudgetFilter</code></td><td>Filter on G/L budgets</td><td>Text (2048)</td></tr>
+<tr><td><code>CostBudgetFilter</code></td><td>Filter on cost budgets</td><td>Text (2048)</td></tr>
+<tr><td><code>DateFilter</code></td><td>Date filter (stored)</td><td>Text (2048)</td></tr>
+<tr><td><code>Excel Template Code</code></td><td>Excel template code</td><td>Code (50)</td></tr>
+<tr><td><code>NegativeAmountFormat</code></td><td>How negative amounts are shown (0 Minus Sign, 1 Parentheses); to be removed</td><td>Enum</td></tr>
+<tr><td><code>PeriodTypeDefault</code></td><td>Use the default period type (0 Day, 1 Week, 2 Month, 3 Quarter, 4 Year, 5 Accounting Period, 99 Default)</td><td>Enum</td></tr>
+<tr><td><code>NegativeAmountFormatDefault</code></td><td>Use the default format for negative amounts (0 Minus Sign, 1 Parentheses, 100 Default)</td><td>Enum</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (80)</td></tr>
+<tr><td><code>Financial Report Row Group</code></td><td>Row group of the financial report</td><td>Code (10)</td></tr>
+<tr><td><code>Financial Report Column Group</code></td><td>Column group of the financial report</td><td>Code (10)</td></tr>
+<tr><td><code>Internal Description</code></td><td>Description seen only inside the company</td><td>Text (500)</td></tr>
+<tr><td><code>Introductory Paragraph</code></td><td>Introductory paragraph</td><td>Blob</td></tr>
+<tr><td><code>Closing Paragraph</code></td><td>Closing text</td><td>Blob</td></tr>
+<tr><td><code>StartDateFilterFormula</code></td><td>Starting date formula</td><td>DateFormula</td></tr>
+<tr><td><code>EndDateFilterFormula</code></td><td>Ending date formula</td><td>DateFormula</td></tr>
+<tr><td><code>DateFilterPeriodFormula</code></td><td>Period formula</td><td>Code (20)</td></tr>
+<tr><td><code>DateFilterPeriodFormulaLID</code></td><td>Language the period formula is written in (LCID)</td><td>Integer</td></tr>
+<tr><td><code>LogoPositionDefault</code></td><td>Use the default logo position (0 No Logo, 1 Left, 2 Center, 3 Right, 100 Default)</td><td>Enum</td></tr>
+<tr><td><code>DimPerspective</code></td><td>Dimension perspective</td><td>Code (10)</td></tr>
+<tr><td><code>Last Run by User</code></td><td>Time last run (all users); FlowField, not in SQL, calculated from Financial Report Audit Log; to be removed</td><td>DateTime</td></tr>
+<tr><td><code>CategoryCode</code></td><td>Report category code</td><td>Code (20)</td></tr>
+<tr><td><code>Status</code></td><td>Stage the record is in</td><td>Code (10)</td></tr>
+<tr><td><code>Status Blocked</code></td><td>Blocked because of its status; FlowField, not in SQL, calculated from Financial Report Status</td><td>Boolean</td></tr>
+<tr><td><code>Last Run by Current User</code></td><td>Last run by the current user; FlowField, not in SQL, calculated from Financial Report Audit Log</td><td>DateTime</td></tr>
+<tr><td><code>User Security ID Filter</code></td><td>Filter on the user&#x27;s security ID (GUID); FlowFilter, not in SQL</td><td>Guid</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Excel Template Code</code></td><td><a href="Fin_Report_Excel_Template.html"><code>Fin. Report Excel Template</code></a></td><td>Matches Code; Financial Report Name = Name</td></tr>
+<tr><td><code>Financial Report Row Group</code></td><td><a href="Acc_Schedule_Name.html"><code>Acc. Schedule Name</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>Financial Report Column Group</code></td><td><a href="Column_Layout_Name.html"><code>Column Layout Name</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>DimPerspective</code></td><td><a href="Dimension_Perspective_Name.html"><code>Dimension Perspective Name</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>CategoryCode</code></td><td><a href="Financial_Report_Category.html"><code>Financial Report Category</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Status</code></td><td><a href="Financial_Report_Status.html"><code>Financial Report Status</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="General_Ledger_Setup.html"><code>General Ledger Setup</code></a>, <a href="Financial_Report_Schedule.html"><code>Financial Report Schedule</code></a>, <a href="Financial_Report_Recipient.html"><code>Financial Report Recipient</code></a>, <a href="Financial_Report_Export_Log.html"><code>Financial Report Export Log</code></a>, <a href="Financial_Report_Audit_Log.html"><code>Financial Report Audit Log</code></a>, <a href="Fin_Report_Excel_Template.html"><code>Fin. Report Excel Template</code></a>, <a href="Fin_Report_Package_Report.html"><code>Fin. Report Package Report</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/01-finans.md#financial-report">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Financial_Report.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

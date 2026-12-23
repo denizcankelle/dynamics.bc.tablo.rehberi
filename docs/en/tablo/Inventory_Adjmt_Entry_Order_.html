@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Inventory Adjmt. Entry (Order) table: Cost adjustment status of production and assembly orders | Business Central</title>
+<meta name="description" content="Business Central table Inventory Adjmt. Entry (Order): Cost adjustment status of production and assembly orders. Descriptions and types of its 31 fields: Order Type, Order No., Order Line No., Item No., Indirect Cost %, Overhead Rate.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Inventory_Adjmt_Entry_Order_.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Inventory_Adjmt_Entry_Order_.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Inventory_Adjmt_Entry_Order_.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Inventory Adjmt. Entry (Order)", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Inventory_Adjmt_Entry_Order_.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m7">Inventory</a></nav>
+<h1><code>Inventory Adjmt. Entry (Order)</code> table</h1>
+<p>Cost adjustment status of production and assembly orders. Part of the Inventory module in the Business Central database.</p>
+<p class="not">Table number 5896. SQL name: <code>[COMPANY NAME$Inventory Adjmt_ Entry (Order)$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Inventory Adjmt_ Entry (Order)]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Order Type, Order No., Order Line No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Order Type</code></td><td>Order type (0 blank, 1 Production, 2 Transfer, 3 Service, 4 Assembly)</td><td>Enum</td></tr>
+<tr><td><code>Order No.</code></td><td>Number of the order it belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Order Line No.</code></td><td>Line in the order it belongs to</td><td>Integer</td></tr>
+<tr><td><code>Item No.</code></td><td>Number of the item card</td><td>Code (20)</td></tr>
+<tr><td><code>Indirect Cost %</code></td><td>Percentage added to the purchase cost for overhead</td><td>Decimal</td></tr>
+<tr><td><code>Overhead Rate</code></td><td>Fixed overhead amount added per unit</td><td>Decimal</td></tr>
+<tr><td><code>Cost is Adjusted</code></td><td>Cost has been adjusted</td><td>Boolean</td></tr>
+<tr><td><code>Allow Online Adjustment</code></td><td>Allow online cost adjustment</td><td>Boolean</td></tr>
+<tr><td><code>Unit Cost</code></td><td>Cost of one unit</td><td>Decimal</td></tr>
+<tr><td><code>Direct Cost</code></td><td>Direct cost</td><td>Decimal</td></tr>
+<tr><td><code>Indirect Cost</code></td><td>Indirect cost</td><td>Decimal</td></tr>
+<tr><td><code>Single-Level Material Cost</code></td><td>Single-level material cost</td><td>Decimal</td></tr>
+<tr><td><code>Single-Level Capacity Cost</code></td><td>Single-level capacity cost</td><td>Decimal</td></tr>
+<tr><td><code>Single-Level Subcontrd. Cost</code></td><td>Single-level subcontracting cost</td><td>Decimal</td></tr>
+<tr><td><code>Single-Level Cap. Ovhd Cost</code></td><td>Single-level capacity overhead</td><td>Decimal</td></tr>
+<tr><td><code>Single-Level Mfg. Ovhd Cost</code></td><td>Single-level manufacturing overhead</td><td>Decimal</td></tr>
+<tr><td><code>Direct Cost (ACY)</code></td><td>Direct cost, in additional reporting currency</td><td>Decimal</td></tr>
+<tr><td><code>Indirect Cost (ACY)</code></td><td>Indirect cost, in additional reporting currency</td><td>Decimal</td></tr>
+<tr><td><code>Single-Lvl Material Cost (ACY)</code></td><td>Single-level material cost, in additional reporting currency</td><td>Decimal</td></tr>
+<tr><td><code>Single-Lvl Capacity Cost (ACY)</code></td><td>Single-level capacity cost, in additional reporting currency</td><td>Decimal</td></tr>
+<tr><td><code>Single-Lvl Subcontrd Cost(ACY)</code></td><td>Single-level subcontracting cost, in additional reporting currency</td><td>Decimal</td></tr>
+<tr><td><code>Single-Lvl Cap. Ovhd Cost(ACY)</code></td><td>Single-level capacity overhead, in additional reporting currency</td><td>Decimal</td></tr>
+<tr><td><code>Single-Lvl Mfg. Ovhd Cost(ACY)</code></td><td>Single-level manufacturing overhead, in additional reporting currency</td><td>Decimal</td></tr>
+<tr><td><code>Completely Invoiced</code></td><td>Completely invoiced</td><td>Boolean</td></tr>
+<tr><td><code>Is Finished</code></td><td>Finished</td><td>Boolean</td></tr>
+<tr><td><code>Direct Cost Non-Inventory</code></td><td>Direct cost of non-inventory items</td><td>Decimal</td></tr>
+<tr><td><code>Direct Cost Non-Inv. (ACY)</code></td><td>Direct cost of non-inventory items, in additional reporting currency</td><td>Decimal</td></tr>
+<tr><td><code>Single-Lvl Mat. Non-Invt. Cost</code></td><td>Single-level non-inventory material cost</td><td>Decimal</td></tr>
+<tr><td><code>Single-Lvl Mat.NonInvCost(ACY)</code></td><td>Single-level non-inventory material cost, in additional reporting currency</td><td>Decimal</td></tr>
+<tr><td><code>Routing No.</code></td><td>Routing (list of operations) used in production</td><td>Code (20)</td></tr>
+<tr><td><code>Routing Reference No.</code></td><td>Links the operation to the production order lines</td><td>Integer</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Item No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Routing No.</code></td><td><a href="Routing_Header.html"><code>Routing Header</code></a></td><td>Matches No.</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/08-stok.md#inventory-adjmt-entry-order">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Inventory_Adjmt_Entry_Order_.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

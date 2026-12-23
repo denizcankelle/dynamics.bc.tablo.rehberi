@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Workflow Step Instance Archive table: Steps of completed workflows | Business Central</title>
+<meta name="description" content="Business Central table Workflow Step Instance Archive: Steps of completed workflows. Descriptions and types of its 19 fields: ID, Workflow Code, Workflow Step ID, Description, Entry Point, Record ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Workflow_Step_Instance_Archive.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Workflow_Step_Instance_Archive.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Workflow_Step_Instance_Archive.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Workflow Step Instance Archive", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Workflow_Step_Instance_Archive.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m20">System and Approvals</a></nav>
+<h1><code>Workflow Step Instance Archive</code> table</h1>
+<p>Steps of completed workflows. Part of the System and Approvals module in the Business Central database.</p>
+<p class="not">Table number 1530. SQL name: <code>[COMPANY NAME$Workflow Step Instance Archive$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Workflow Step Instance Archive]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>ID, Workflow Code, Workflow Step ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ID</code></td><td>Identification number</td><td>Guid</td></tr>
+<tr><td><code>Workflow Code</code></td><td>Workflow it belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Workflow Step ID</code></td><td>Workflow step number</td><td>Integer</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Entry Point</code></td><td>Port or airport the goods enter the country through</td><td>Boolean</td></tr>
+<tr><td><code>Record ID</code></td><td>RecordID of the record</td><td>RecordId</td></tr>
+<tr><td><code>Created Date-Time</code></td><td>Date and time created</td><td>DateTime</td></tr>
+<tr><td><code>Created By User ID</code></td><td>User who created it</td><td>Code (50)</td></tr>
+<tr><td><code>Last Modified Date-Time</code></td><td>Date and time of the last change</td><td>DateTime</td></tr>
+<tr><td><code>Last Modified By User ID</code></td><td>User who last changed it</td><td>Code (50)</td></tr>
+<tr><td><code>Status</code></td><td>Stage the record is in (0 Inactive, 1 Active, 2 Completed, 3 Ignored, 4 Processing)</td><td>Option</td></tr>
+<tr><td><code>Previous Workflow Step ID</code></td><td>Number of the previous step</td><td>Integer</td></tr>
+<tr><td><code>Next Workflow Step ID</code></td><td>Number of the next step</td><td>Integer</td></tr>
+<tr><td><code>Type</code></td><td>Kind of record (0 Event, 1 Response)</td><td>Option</td></tr>
+<tr><td><code>Function Name</code></td><td>Name of the workflow event or response function</td><td>Code (128)</td></tr>
+<tr><td><code>Argument</code></td><td>Argument of the step (GUID)</td><td>Guid</td></tr>
+<tr><td><code>Original Workflow Code</code></td><td>Code of the first workflow</td><td>Code (20)</td></tr>
+<tr><td><code>Original Workflow Step ID</code></td><td>Number of the first workflow step</td><td>Integer</td></tr>
+<tr><td><code>Sequence No.</code></td><td>Position in the order</td><td>Integer</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Last Modified By User ID</code></td><td><a href="User.html"><code>User</code></a></td><td>Matches User Name</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/21-sistem.md#workflow-step-instance-archive">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Workflow_Step_Instance_Archive.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

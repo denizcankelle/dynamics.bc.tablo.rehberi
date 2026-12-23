@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sales Subscription Line table: Subscription lines linked to a sales line | Business Central</title>
+<meta name="description" content="Business Central table Sales Subscription Line: Subscription lines linked to a sales line. Descriptions and types of its 41 fields: Document Type, Document No., Document Line No., Line No., Item No., Item Description.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Sales_Subscription_Line.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Sales_Subscription_Line.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Sales_Subscription_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Sales Subscription Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Sales_Subscription_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m24">Subscription and Contract Billing</a></nav>
+<h1><code>Sales Subscription Line</code> table</h1>
+<p>Subscription lines linked to a sales line. Part of the Subscription and Contract Billing module in the Business Central database.</p>
+<p class="not">Table number 8068. SQL name: <code>[COMPANY NAME$Sales Subscription Line$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c]</code> (Subscription Billing app).</p>
+<p>Primary key: <code>Line No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Document Type</code></td><td>Type of document the record belongs to (0 Quote, 1 Order, 2 Invoice, 3 Credit Memo, 4 Blanket Order, 5 Return Order)</td><td>Enum</td></tr>
+<tr><td><code>Document No.</code></td><td>Number of the document the record belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Document Line No.</code></td><td>Line in the document it belongs to</td><td>Integer</td></tr>
+<tr><td><code>Line No.</code></td><td>Line number that keeps the lines in order</td><td>Integer</td></tr>
+<tr><td><code>Item No.</code></td><td>Number of the item card</td><td>Code (20)</td></tr>
+<tr><td><code>Item Description</code></td><td>Item description; FlowField, not in SQL, calculated from Sales Line</td><td>Text (100)</td></tr>
+<tr><td><code>Partner</code></td><td>Partner (0 Customer, 1 Vendor)</td><td>Enum</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Calculation Base Type</code></td><td>Calculation base type (0 Item Price, 1 Document Price, 2 Document Price And Discount)</td><td>Enum</td></tr>
+<tr><td><code>Calculation Base Amount</code></td><td>Amount the price is calculated from</td><td>Decimal</td></tr>
+<tr><td><code>Calculation Base %</code></td><td>Percentage taken of the base (%)</td><td>Decimal</td></tr>
+<tr><td><code>Price</code></td><td>Price of one unit</td><td>Decimal</td></tr>
+<tr><td><code>Discount %</code></td><td>Discount as a percentage</td><td>Decimal</td></tr>
+<tr><td><code>Discount Amount</code></td><td>Discount as an amount</td><td>Decimal</td></tr>
+<tr><td><code>Amount</code></td><td>Amount, usually in the document currency</td><td>Decimal</td></tr>
+<tr><td><code>Sub. Line Start Formula</code></td><td>Start date formula of the subscription line</td><td>DateFormula</td></tr>
+<tr><td><code>Agreed Sub. Line Start Date</code></td><td>Agreed starting date</td><td>Date</td></tr>
+<tr><td><code>Initial Term</code></td><td>Minimum length of the contract at the start</td><td>DateFormula</td></tr>
+<tr><td><code>Notice Period</code></td><td>Notice needed to cancel the contract</td><td>DateFormula</td></tr>
+<tr><td><code>Extension Term</code></td><td>Length of each automatic extension</td><td>DateFormula</td></tr>
+<tr><td><code>Billing Base Period</code></td><td>Period the amount covers</td><td>DateFormula</td></tr>
+<tr><td><code>Billing Rhythm</code></td><td>Billing rhythm (how often it is billed)</td><td>DateFormula</td></tr>
+<tr><td><code>Invoicing via</code></td><td>Invoiced through (0 Sales, 1 Subscription Contract)</td><td>Enum</td></tr>
+<tr><td><code>Template</code></td><td>Template it is based on</td><td>Code (20)</td></tr>
+<tr><td><code>Subscription Package Code</code></td><td>Code of the subscription package</td><td>Code (20)</td></tr>
+<tr><td><code>Customer Price Group</code></td><td>Price group that decides which sales prices apply</td><td>Code (10)</td></tr>
+<tr><td><code>Discount</code></td><td>Discount line</td><td>Boolean</td></tr>
+<tr><td><code>Create Contract Deferrals</code></td><td>Create contract deferrals (0 Contract-dependent, 1 Yes, 2 No)</td><td>Enum</td></tr>
+<tr><td><code>Subscription Header No.</code></td><td>Subscription number</td><td>Code (20)</td></tr>
+<tr><td><code>Subscription Line Entry No.</code></td><td>Entry number of the subscription line</td><td>Integer</td></tr>
+<tr><td><code>Price Binding Period</code></td><td>How long the price stays fixed</td><td>DateFormula</td></tr>
+<tr><td><code>Period Calculation</code></td><td>How periods are calculated (0 Align to Start of Month, 1 Align to End of Month)</td><td>Enum</td></tr>
+<tr><td><code>Linked to No.</code></td><td>Number of the linked document</td><td>Code (20)</td></tr>
+<tr><td><code>Linked to Line No.</code></td><td>Line number in the linked document</td><td>Integer</td></tr>
+<tr><td><code>Process</code></td><td>Process (0 No Contract Assigned, 1 Contract Assigned, 2 Contract Renewal)</td><td>Enum</td></tr>
+<tr><td><code>Unit Cost</code></td><td>Cost of one unit</td><td>Decimal</td></tr>
+<tr><td><code>Unit Cost (LCY)</code></td><td>Unit cost, in local currency</td><td>Decimal</td></tr>
+<tr><td><code>Currency Code</code></td><td>Currency code (blank: local currency); FlowField, not in SQL, calculated from Sales Header</td><td>Code (10)</td></tr>
+<tr><td><code>Usage Based Billing</code></td><td>Billed by actual usage</td><td>Boolean</td></tr>
+<tr><td><code>Usage Based Pricing</code></td><td>Pricing method for usage-based billing (0 None, 1 Usage Quantity, 2 Fixed Quantity, 3 Unit Cost Surcharge)</td><td>Enum</td></tr>
+<tr><td><code>Pricing Unit Cost Surcharge %</code></td><td>Surcharge on the unit cost (%)</td><td>Decimal</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Document No.</code></td><td><a href="Sales_Header.html"><code>Sales Header</code></a></td><td>Matches No.; Document Type = Document Type</td></tr>
+<tr><td><code>Item No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Template</code></td><td><a href="Sub_Package_Line_Template.html"><code>Sub. Package Line Template</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Subscription Package Code</code></td><td><a href="Subscription_Package.html"><code>Subscription Package</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Customer Price Group</code></td><td><a href="Customer_Price_Group.html"><code>Customer Price Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Subscription Header No.</code></td><td><a href="Subscription_Header.html"><code>Subscription Header</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Subscription Line Entry No.</code></td><td><a href="Subscription_Line.html"><code>Subscription Line</code></a></td><td>Matches Entry No.</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/25-abonelik.md#sales-subscription-line">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Sales_Subscription_Line.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

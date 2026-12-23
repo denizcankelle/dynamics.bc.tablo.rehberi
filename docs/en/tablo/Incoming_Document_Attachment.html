@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Incoming Document Attachment table: Files of incoming documents | Business Central</title>
+<meta name="description" content="Business Central table Incoming Document Attachment: Files of incoming documents. Descriptions and types of its 23 fields: Incoming Document Entry No., Line No., Created Date-Time, Created By User Name, Name, Type.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Incoming_Document_Attachment.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Incoming_Document_Attachment.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Incoming_Document_Attachment.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Incoming Document Attachment", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Incoming_Document_Attachment.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m20">System and Approvals</a></nav>
+<h1><code>Incoming Document Attachment</code> table</h1>
+<p>Files of incoming documents. Part of the System and Approvals module in the Business Central database.</p>
+<p class="not">Table number 133. SQL name: <code>[COMPANY NAME$Incoming Document Attachment$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Incoming Document Attachment]</code> in NAV (if that version has it).</p>
+<p class="not">Fields added by official extensions are at the end of the list; they exist only if the extension is installed. In SQL, the app ID is appended to the column name: Enforced Digital Vouchers <code>$e2ae191d-8829-44c3-a373-3749a2742d4e</code>.</p>
+<p>Primary key: <code>Incoming Document Entry No., Line No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Incoming Document Entry No.</code></td><td>Entry number of the incoming document</td><td>Integer</td></tr>
+<tr><td><code>Line No.</code></td><td>Line number that keeps the lines in order</td><td>Integer</td></tr>
+<tr><td><code>Created Date-Time</code></td><td>Date and time created</td><td>DateTime</td></tr>
+<tr><td><code>Created By User Name</code></td><td>Name of the user who created it</td><td>Code (50)</td></tr>
+<tr><td><code>Name</code></td><td>Name shown for the record</td><td>Text (250)</td></tr>
+<tr><td><code>Type</code></td><td>Kind of record (0 blank, 1 Image, 2 PDF, 3 Word, 4 Excel, 5 PowerPoint, 6 Email, 7 XML, 8 Other)</td><td>Option</td></tr>
+<tr><td><code>File Extension</code></td><td>File name extension</td><td>Text (30)</td></tr>
+<tr><td><code>Content</code></td><td>Content</td><td>Blob</td></tr>
+<tr><td><code>Document No.</code></td><td>Number of the document the record belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Posting Date</code></td><td>Date the entry is posted on</td><td>Date</td></tr>
+<tr><td><code>Document Table No. Filter</code></td><td>Filter on the document&#x27;s table number; FlowFilter, not in SQL</td><td>Integer</td></tr>
+<tr><td><code>Document Type Filter</code></td><td>Filter on document type (0 Quote, 1 Order, 2 Invoice, 3 Credit Memo, 4 Blanket Order, 5 Return Order); FlowFilter, not in SQL</td><td>Enum</td></tr>
+<tr><td><code>Document No. Filter</code></td><td>Filter on document numbers; FlowFilter, not in SQL</td><td>Code (20)</td></tr>
+<tr><td><code>Journal Template Name Filter</code></td><td>Filter on journal template name; FlowFilter, not in SQL</td><td>Code (20)</td></tr>
+<tr><td><code>Journal Batch Name Filter</code></td><td>Filter on journal batch name; FlowFilter, not in SQL</td><td>Code (20)</td></tr>
+<tr><td><code>Journal Line No. Filter</code></td><td>Filter on journal line number; FlowFilter, not in SQL</td><td>Integer</td></tr>
+<tr><td><code>Default</code></td><td>Used when nothing else is chosen</td><td>Boolean</td></tr>
+<tr><td><code>Use for OCR</code></td><td>Use for OCR</td><td>Boolean</td></tr>
+<tr><td><code>External Document Reference</code></td><td>Link to the external document</td><td>Text (50)</td></tr>
+<tr><td><code>OCR Service Document Reference</code></td><td>Document reference in the OCR service</td><td>Text (50)</td></tr>
+<tr><td><code>Generated from OCR</code></td><td>Created by OCR</td><td>Boolean</td></tr>
+<tr><td><code>Main Attachment</code></td><td>Main attachment</td><td>Boolean</td></tr>
+<tr><td><code>Is E-Document</code></td><td>Whether it is an e-document; added by Enforced Digital Vouchers</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Incoming Document Entry No.</code></td><td><a href="Incoming_Document.html"><code>Incoming Document</code></a></td><td>Matches Entry No.</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/21-sistem.md#incoming-document-attachment">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Incoming_Document_Attachment.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

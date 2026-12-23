@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Transfer Receipt Line table: Posted transfer receipt lines | Business Central</title>
+<meta name="description" content="Business Central table Transfer Receipt Line: Posted transfer receipt lines. Descriptions and types of its 42 fields: Document No., Line No., Item No., Quantity, Unit of Measure, Description.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Transfer_Receipt_Line.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Transfer_Receipt_Line.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Transfer_Receipt_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Transfer Receipt Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Transfer_Receipt_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m7">Inventory</a></nav>
+<h1><code>Transfer Receipt Line</code> table</h1>
+<p>Posted transfer receipt lines. Part of the Inventory module in the Business Central database.</p>
+<p class="not">Table number 5747. SQL name: <code>[COMPANY NAME$Transfer Receipt Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Transfer Receipt Line]</code> in NAV (if that version has it).</p>
+<p class="not">Fields added by official extensions are at the end of the list; they exist only if the extension is installed. In SQL, the app ID is appended to the column name: Subcontracting <code>$1f32a50d-0057-4b95-b5df-cc04d7e89470</code>.</p>
+<p>Primary key: <code>Document No., Line No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Document No.</code></td><td>Number of the document the record belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Line No.</code></td><td>Line number that keeps the lines in order</td><td>Integer</td></tr>
+<tr><td><code>Item No.</code></td><td>Number of the item card</td><td>Code (20)</td></tr>
+<tr><td><code>Quantity</code></td><td>Number of units</td><td>Decimal</td></tr>
+<tr><td><code>Unit of Measure</code></td><td>Unit the quantity is in</td><td>Text (50)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td>Value code of shortcut dimension 1</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td>Value code of shortcut dimension 2</td><td>Code (20)</td></tr>
+<tr><td><code>Gen. Prod. Posting Group</code></td><td>General product posting group</td><td>Code (20)</td></tr>
+<tr><td><code>Inventory Posting Group</code></td><td>Group that decides the inventory account</td><td>Code (20)</td></tr>
+<tr><td><code>Quantity (Base)</code></td><td>Quantity (in base unit)</td><td>Decimal</td></tr>
+<tr><td><code>Qty. per Unit of Measure</code></td><td>Base quantity per unit of measure</td><td>Decimal</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td>Code of the unit the quantity is in</td><td>Code (10)</td></tr>
+<tr><td><code>Gross Weight</code></td><td>Weight including packaging</td><td>Decimal</td></tr>
+<tr><td><code>Net Weight</code></td><td>Weight without packaging</td><td>Decimal</td></tr>
+<tr><td><code>Unit Volume</code></td><td>Volume of one unit</td><td>Decimal</td></tr>
+<tr><td><code>Variant Code</code></td><td>Code of the item variant (color, size and so on)</td><td>Code (10)</td></tr>
+<tr><td><code>Units per Parcel</code></td><td>Number of units packed in one parcel</td><td>Decimal</td></tr>
+<tr><td><code>Description 2</code></td><td>Second description line</td><td>Text (50)</td></tr>
+<tr><td><code>Transfer Order No.</code></td><td>Transfer order it belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Receipt Date</code></td><td>Date the goods are received</td><td>Date</td></tr>
+<tr><td><code>Shipping Agent Code</code></td><td>Carrier that ships the goods</td><td>Code (10)</td></tr>
+<tr><td><code>Shipping Agent Service Code</code></td><td>Service level of the carrier, such as overnight</td><td>Code (10)</td></tr>
+<tr><td><code>In-Transit Code</code></td><td>In-transit location code</td><td>Code (10)</td></tr>
+<tr><td><code>Transfer-from Code</code></td><td>Location code the goods are taken from</td><td>Code (10)</td></tr>
+<tr><td><code>Transfer-to Code</code></td><td>Destination location code</td><td>Code (10)</td></tr>
+<tr><td><code>Item Rcpt. Entry No.</code></td><td>Number of the item ledger entry for the receipt</td><td>Integer</td></tr>
+<tr><td><code>Shipping Time</code></td><td>Time from shipment to delivery</td><td>DateFormula</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td>Dimension set number</td><td>Integer</td></tr>
+<tr><td><code>Item Category Code</code></td><td>Category the item belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Transfer-To Bin Code</code></td><td>Destination bin code</td><td>Code (20)</td></tr>
+<tr><td><code>Subc. Purch. Order No.</code></td><td>Number of the subcontracting purchase order; added by Subcontracting</td><td>Code (20)</td></tr>
+<tr><td><code>Subc. Purch. Order Line No.</code></td><td>Line number of the subcontracting purchase order; added by Subcontracting</td><td>Integer</td></tr>
+<tr><td><code>Subc. Prod. Order No.</code></td><td>Production order number (subcontracting); added by Subcontracting</td><td>Code (20)</td></tr>
+<tr><td><code>Subc. Prod. Order Line No.</code></td><td>Production order line number (subcontracting); added by Subcontracting</td><td>Integer</td></tr>
+<tr><td><code>Subc. Prod. Ord. Comp Line No.</code></td><td>Component line number of the production order (subcontracting); added by Subcontracting</td><td>Integer</td></tr>
+<tr><td><code>Subc. Routing No.</code></td><td>Routing number (subcontracting); added by Subcontracting</td><td>Code (20)</td></tr>
+<tr><td><code>Subc. Routing Reference No.</code></td><td>Routing reference number (subcontracting); added by Subcontracting</td><td>Integer</td></tr>
+<tr><td><code>Subc. Work Center No.</code></td><td>Number of the subcontracting work center; added by Subcontracting</td><td>Code (20)</td></tr>
+<tr><td><code>Subc. Operation No.</code></td><td>Operation number for subcontracting; added by Subcontracting</td><td>Code (10)</td></tr>
+<tr><td><code>Subc. Return Order</code></td><td>Whether it is a subcontracting return order; added by Subcontracting</td><td>Boolean</td></tr>
+<tr><td><code>Transfer WIP Item</code></td><td>Transfer of work in process; added by Subcontracting</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Item No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 1</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 2</td></tr>
+<tr><td><code>Gen. Prod. Posting Group</code></td><td><a href="Gen_Product_Posting_Group.html"><code>Gen. Product Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Inventory Posting Group</code></td><td><a href="Inventory_Posting_Group.html"><code>Inventory Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td><a href="Item_Unit_of_Measure.html"><code>Item Unit of Measure</code></a></td><td>Matches Code; Item No. = Item No.</td></tr>
+<tr><td><code>Variant Code</code></td><td><a href="Item_Variant.html"><code>Item Variant</code></a></td><td>Matches Code; Item No. = Item No.</td></tr>
+<tr><td><code>Transfer Order No.</code></td><td><a href="Transfer_Header.html"><code>Transfer Header</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Shipping Agent Code</code></td><td><a href="Shipping_Agent.html"><code>Shipping Agent</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Shipping Agent Service Code</code></td><td><a href="Shipping_Agent_Services.html"><code>Shipping Agent Services</code></a></td><td>Matches Code; Shipping Agent Code = Shipping Agent Code</td></tr>
+<tr><td><code>In-Transit Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Transfer-from Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Transfer-to Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Matches Dimension Set ID</td></tr>
+<tr><td><code>Item Category Code</code></td><td><a href="Item_Category.html"><code>Item Category</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Transfer-To Bin Code</code></td><td><a href="Bin.html"><code>Bin</code></a></td><td>Matches Code; Location Code = Transfer-to Code; Item Filter = Item No.; Variant Filter = Variant Code</td></tr>
+<tr><td><code>Subc. Prod. Order No.</code></td><td><a href="Production_Order.html"><code>Production Order</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Subc. Prod. Order Line No.</code></td><td><a href="Prod_Order_Line.html"><code>Prod. Order Line</code></a></td><td>Matches Line No.; Prod. Order No. = Subc. Prod. Order No.</td></tr>
+<tr><td><code>Subc. Prod. Ord. Comp Line No.</code></td><td><a href="Prod_Order_Component.html"><code>Prod. Order Component</code></a></td><td>Matches Line No.; Prod. Order No. = Subc. Prod. Order No.; Prod. Order Line No. = Subc. Prod. Order Line No.</td></tr>
+<tr><td><code>Subc. Routing No.</code></td><td><a href="Routing_Header.html"><code>Routing Header</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Subc. Work Center No.</code></td><td><a href="Work_Center.html"><code>Work Center</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Subc. Operation No.</code></td><td><a href="Prod_Order_Routing_Line.html"><code>Prod. Order Routing Line</code></a></td><td>Matches Operation No.; Prod. Order No. = Subc. Prod. Order No.; Routing No. = Subc. Routing No.</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/08-stok.md#transfer-receipt-line">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Transfer_Receipt_Line.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

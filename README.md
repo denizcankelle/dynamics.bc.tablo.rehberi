@@ -1,3 +1,5 @@
+[English](en/README.md)
+
 # Business Central Tablo Rehberi
 
 Microsoft Dynamics 365 Business Central (eski adıyla Navision, NAV) için modüllere ayrılmış Türkçe başvuru kaynağı. 1396 tablo ve 28.160 alan; numaraları, anahtarları, tipleri, açıklamaları ve ilişkileriyle burada.
@@ -86,7 +88,7 @@ Diğer programların rehberleri, ortak arama ve tablo karşılıkları: [ERP Tab
 
 ## Katkı
 
-Eksik veya hatalı bir açıklama görürseniz [düzeltme formunu](https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml) doldurun ya da Pull Request açın. Gerçek şirket verisi, şifre veya bağlantı bilgisi paylaşmayın; Microsoft dokümanından metin kopyalamayın. Modül sayfalarını veya raporları değiştirdikten sonra `python arac/veri_uret.py`, `python arac/sayfa_uret.py` ve `python arac/denetle.py` komutlarını sırayla çalıştırın; aynı denetim GitHub'da da kendiliğinden yapılır. Değişikliği [DEGISIKLIKLER.md](DEGISIKLIKLER.md) dosyasına yazın.
+Eksik veya hatalı bir açıklama görürseniz [düzeltme formunu](https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml) doldurun ya da Pull Request açın. Gerçek şirket verisi, şifre veya bağlantı bilgisi paylaşmayın; Microsoft dokümanından metin kopyalamayın. Modül sayfalarını veya raporları değiştirdikten sonra `python arac/veri_uret.py`, `python arac/en_uret.py`, `python arac/sayfa_uret.py` ve `python arac/denetle.py` komutlarını sırayla çalıştırın; aynı denetim GitHub'da da kendiliğinden yapılır. Değişikliği [DEGISIKLIKLER.md](DEGISIKLIKLER.md) dosyasına yazın.
 
 ## Lisans
 

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shpfy Company table: Shopify business customers (B2B companies) | Business Central</title>
+<meta name="description" content="Business Central table Shpfy Company: Shopify business customers (B2B companies). Descriptions and types of its 14 fields: Id, Name, Note, Created At, Updated At, Last Updated by BC.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Shpfy_Company.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Shpfy_Company.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Shpfy_Company.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Shpfy Company", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Shpfy_Company.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m23">Shopify Connector</a></nav>
+<h1><code>Shpfy Company</code> table</h1>
+<p>Shopify business customers (B2B companies). Part of the Shopify Connector module in the Business Central database.</p>
+<p class="not">Table number 30150. SQL name: <code>[COMPANY NAME$Shpfy Company$ec255f57-31d0-4ca2-b751-f2fa7c745abb]</code> (Shopify Connector app).</p>
+<p>Primary key: <code>Id</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Id</code></td><td>Shopify ID</td><td>BigInteger</td></tr>
+<tr><td><code>Name</code></td><td>Name shown for the record</td><td>Text (500)</td></tr>
+<tr><td><code>Note</code></td><td>Free text note</td><td>Blob</td></tr>
+<tr><td><code>Created At</code></td><td>Date and time created</td><td>DateTime</td></tr>
+<tr><td><code>Updated At</code></td><td>Time last updated in Shopify</td><td>DateTime</td></tr>
+<tr><td><code>Last Updated by BC</code></td><td>Time last updated by Business Central</td><td>DateTime</td></tr>
+<tr><td><code>Customer SystemId</code></td><td>SystemId of the customer card</td><td>Guid</td></tr>
+<tr><td><code>Customer No.</code></td><td>Number of the customer card; FlowField, not in SQL, calculated from Customer</td><td>Code (20)</td></tr>
+<tr><td><code>Shop Id</code></td><td>Internal number of the Shopify shop</td><td>Integer</td></tr>
+<tr><td><code>Shop Code</code></td><td>Shopify shop it belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Main Contact Customer Id</code></td><td>Customer ID of the main contact</td><td>BigInteger</td></tr>
+<tr><td><code>Main Contact Id</code></td><td>ID of the main contact</td><td>BigInteger</td></tr>
+<tr><td><code>Location Id</code></td><td>Shopify location ID</td><td>BigInteger</td></tr>
+<tr><td><code>External Id</code></td><td>External identifier</td><td>Text (500)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Shop Code</code></td><td><a href="Shpfy_Shop.html"><code>Shpfy Shop</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Main Contact Customer Id</code></td><td><a href="Shpfy_Customer.html"><code>Shpfy Customer</code></a></td><td>Matches Id</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/24-shopify.md#shpfy-company">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Shpfy_Company.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

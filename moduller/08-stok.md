@@ -327,7 +327,7 @@ Stok (malzeme, hizmet) kartı
 | `Purch. Req. Receipt (Qty.)` | Decimal |  | Satınalma talebi giriş miktarı; FlowField, SQL'de yok, kaynağı Requisition Line | 99000770 |
 | `Purch. Req. Release (Qty.)` | Decimal |  | Satınalma talebi serbest bırakma miktarı; FlowField, SQL'de yok, kaynağı Requisition Line | 99000771 |
 | `Order Tracking Policy` | Enum |  | Sipariş izleme politikası (0 Yok, 1 Yalnızca izleme, 2 İzleme ve eylem mesajı) | 99000773 |
-| `Prod. Forecast Quantity (Base)` | Decimal |  | Üretim tahmini miktarı (temel birimde); FlowField, SQL'de yok, kaynağı Microsoft | 99000774 |
+| `Prod. Forecast Quantity (Base)` | Decimal |  | Üretim tahmini miktarı (temel birimde); FlowField, SQL'de yok | 99000774 |
 | `Production Forecast Name` | Code | 10 | Üretim tahmini adı; FlowFilter, SQL'de yok | 99000775 |
 | `Component Forecast` | Boolean |  | Bileşen tahmini; FlowFilter, SQL'de yok | 99000776 |
 | `Critical` | Boolean |  | Kritik bileşen | 99000875 |

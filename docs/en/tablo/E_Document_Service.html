@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>E-Document Service table: E-document services (connected provider and format) | Business Central</title>
+<meta name="description" content="Business Central table E-Document Service: E-document services (connected provider and format). Descriptions and types of its 35 fields: Code, Description, Document Format, Service Integration, Use Batch Processing, Update Order.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/E_Document_Service.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/E_Document_Service.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/E_Document_Service.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "E-Document Service", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/E_Document_Service.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m21">Electronic Documents</a></nav>
+<h1><code>E-Document Service</code> table</h1>
+<p>E-document services (connected provider and format). Part of the Electronic Documents module in the Business Central database.</p>
+<p class="not">Table number 6103. SQL name: <code>[COMPANY NAME$E-Document Service$e1d97edc-c239-46b4-8d84-6368bdf67c8b]</code> (E-Document Core app).</p>
+<p>Primary key: <code>Code</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Code</code></td><td>Short code that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (250)</td></tr>
+<tr><td><code>Document Format</code></td><td>Document format (0 Data Exchange, 1 PEPPOL BIS 3.0)</td><td>Enum</td></tr>
+<tr><td><code>Service Integration</code></td><td>Service connection; to be removed</td><td>Enum</td></tr>
+<tr><td><code>Use Batch Processing</code></td><td>Process in batches</td><td>Boolean</td></tr>
+<tr><td><code>Update Order</code></td><td>Update the order</td><td>Boolean</td></tr>
+<tr><td><code>Create Journal Lines</code></td><td>Create a journal line</td><td>Boolean</td></tr>
+<tr><td><code>Validate Receiving Company</code></td><td>Validate the receiving company</td><td>Boolean</td></tr>
+<tr><td><code>Resolve Unit Of Measure</code></td><td>Look up the unit of measure</td><td>Boolean</td></tr>
+<tr><td><code>Lookup Item Reference</code></td><td>Look up the item reference</td><td>Boolean</td></tr>
+<tr><td><code>Lookup Item GTIN</code></td><td>Match on GTIN (barcode)</td><td>Boolean</td></tr>
+<tr><td><code>Lookup Account Mapping</code></td><td>Use the account mapping</td><td>Boolean</td></tr>
+<tr><td><code>Validate Line Discount</code></td><td>Validate line discounts</td><td>Boolean</td></tr>
+<tr><td><code>Apply Invoice Discount</code></td><td>Apply the invoice discount</td><td>Boolean</td></tr>
+<tr><td><code>Verify Totals</code></td><td>Validate totals</td><td>Boolean</td></tr>
+<tr><td><code>General Journal Template Name</code></td><td>Name of the general journal template</td><td>Code (10)</td></tr>
+<tr><td><code>General Journal Batch Name</code></td><td>Name of the general journal batch</td><td>Code (10)</td></tr>
+<tr><td><code>Auto Import</code></td><td>Import automatically</td><td>Boolean</td></tr>
+<tr><td><code>Import Start Time</code></td><td>Starting time of the import</td><td>Time</td></tr>
+<tr><td><code>Import Minutes between runs</code></td><td>Minutes between imports</td><td>Integer</td></tr>
+<tr><td><code>Batch Mode</code></td><td>Batch sending mode (1 Threshold, 2 Recurrent)</td><td>Enum</td></tr>
+<tr><td><code>Batch Threshold</code></td><td>Threshold for batch sending</td><td>Integer</td></tr>
+<tr><td><code>Batch Start Time</code></td><td>Start time of batch sending</td><td>Time</td></tr>
+<tr><td><code>Batch Minutes between runs</code></td><td>Minutes between batches</td><td>Integer</td></tr>
+<tr><td><code>Batch Recurrent Job Id</code></td><td>ID of the batch sending job</td><td>Guid</td></tr>
+<tr><td><code>Import Recurrent Job Id</code></td><td>ID of the import job</td><td>Guid</td></tr>
+<tr><td><code>Service Integration V2</code></td><td>Service connection (0 No Integration, 6361 Pagero, 6370 Avalara, 6381 OneDrive, 6382 SharePoint, 6383 Outlook, 6390 Continia, 6410 FORNAV, 6432 Logiq, 6440 ExFlow E-Invoicing, 6490 B2Brouter)</td><td>Enum</td></tr>
+<tr><td><code>Import Process</code></td><td>Import process (0 Version 1.0, 1 Version 2.0)</td><td>Enum</td></tr>
+<tr><td><code>Automatic Import Processing</code></td><td>Process incoming documents automatically (0 Yes, 1 No)</td><td>Enum</td></tr>
+<tr><td><code>Read into Draft Impl.</code></td><td>How it is read into a draft (0 Unspecified, 1 Blank Draft, 2 ADI, 3 PEPPOL, 4 MLLM, 5 Data Exchange Purchase)</td><td>Enum</td></tr>
+<tr><td><code>Embed PDF in export</code></td><td>Embed the PDF in the file</td><td>Boolean</td></tr>
+<tr><td><code>Export Eligibility Evaluator</code></td><td>App that selects the document to send</td><td>Enum</td></tr>
+<tr><td><code>Item Charge E-Invoice Mapping</code></td><td>How the item charge is shown on e-invoices (0 Automatic, 1 Document Level Allowance/Charge, 2 Invoice Line Allowance/Charge, 3 Invoice Line with Unit Code)</td><td>Enum</td></tr>
+<tr><td><code>Verify Purch. Total Amounts</code></td><td>Validate purchase totals</td><td>Boolean</td></tr>
+<tr><td><code>Processing Customizations</code></td><td>Processing customization</td><td>Enum</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>General Journal Template Name</code></td><td><a href="Gen_Journal_Template.html"><code>Gen. Journal Template</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>General Journal Batch Name</code></td><td><a href="Gen_Journal_Batch.html"><code>Gen. Journal Batch</code></a></td><td>Matches Name; Journal Template Name = General Journal Template Name</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Workflow_Step_Argument.html"><code>Workflow Step Argument</code></a>, <a href="Workflow_Step_Argument_Archive.html"><code>Workflow Step Argument Archive</code></a>, <a href="E_Document.html"><code>E-Document</code></a>, <a href="E_Document_Service_Status.html"><code>E-Document Service Status</code></a>, <a href="E_Document_Log.html"><code>E-Document Log</code></a>, <a href="E_Document_Integration_Log.html"><code>E-Document Integration Log</code></a>, <a href="E_Doc_Service_Supported_Type.html"><code>E-Doc. Service Supported Type</code></a>, <a href="E_Doc_Mapping.html"><code>E-Doc. Mapping</code></a>, <a href="ED_Purchase_Line_Field_Setup.html"><code>ED Purchase Line Field Setup</code></a>, <a href="E_Document_Message.html"><code>E-Document Message</code></a>, <a href="E_Doc_External_Reference.html"><code>E-Doc. External Reference</code></a>, <a href="Service_Participant.html"><code>Service Participant</code></a>, <a href="Continia_Activated_Net_Prof_.html"><code>Continia Activated Net. Prof.</code></a>, <a href="E_Doc_Ext_Connection_Setup.html"><code>E-Doc. Ext. Connection Setup</code></a>, <a href="ForNAV_Peppol_Setup.html"><code>ForNAV Peppol Setup</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/22-e-belge.md#e-document-service">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/E_Document_Service.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Employee Templ. table: Templates for creating new employees | Business Central</title>
+<meta name="description" content="Business Central table Employee Templ.: Templates for creating new employees. Descriptions and types of its 19 fields: Code, Description, City, Post Code, County, Gender.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Employee_Templ_.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Employee_Templ_.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Employee_Templ_.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Employee Templ.", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Employee_Templ_.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m13">Human Resources</a></nav>
+<h1><code>Employee Templ.</code> table</h1>
+<p>Templates for creating new employees. Part of the Human Resources module in the Business Central database.</p>
+<p class="not">Table number 1384. SQL name: <code>[COMPANY NAME$Employee Templ_$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Employee Templ_]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Code</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Code</code></td><td>Short code that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>City</code></td><td>City in the address</td><td>Text (30)</td></tr>
+<tr><td><code>Post Code</code></td><td>Postal code</td><td>Code (20)</td></tr>
+<tr><td><code>County</code></td><td>County or state</td><td>Text (30)</td></tr>
+<tr><td><code>Gender</code></td><td>Gender (0 blank, 1 Female, 2 Male, 3 Non-binary/gender diverse, 4 Self-Described, 5 I don&#x27;t wish to answer)</td><td>Enum</td></tr>
+<tr><td><code>Country/Region Code</code></td><td>Country or region in the address</td><td>Code (10)</td></tr>
+<tr><td><code>Manager No.</code></td><td>Employee number of the manager</td><td>Code (20)</td></tr>
+<tr><td><code>Emplymt. Contract Code</code></td><td>Employment contract code</td><td>Code (10)</td></tr>
+<tr><td><code>Statistics Group Code</code></td><td>Statistics group code</td><td>Code (10)</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td>Value code of global dimension 1</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td>Value code of global dimension 2</td><td>Code (20)</td></tr>
+<tr><td><code>Company E-Mail</code></td><td>Company email</td><td>Text (80)</td></tr>
+<tr><td><code>No. Series</code></td><td>Number series the number was taken from</td><td>Code (20)</td></tr>
+<tr><td><code>Employee Posting Group</code></td><td>Group that decides the employee payables account</td><td>Code (20)</td></tr>
+<tr><td><code>Application Method</code></td><td>Application method (0 Manual, 1 Apply to Oldest)</td><td>Enum</td></tr>
+<tr><td><code>Allow Multiple Posting Groups</code></td><td>Lets one card use more than one posting group</td><td>Boolean</td></tr>
+<tr><td><code>Cost Center Code</code></td><td>Cost center in cost accounting</td><td>Code (20)</td></tr>
+<tr><td><code>Cost Object Code</code></td><td>Cost object in cost accounting</td><td>Code (20)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Manager No.</code></td><td><a href="Employee.html"><code>Employee</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Emplymt. Contract Code</code></td><td><a href="Employment_Contract.html"><code>Employment Contract</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Statistics Group Code</code></td><td><a href="Employee_Statistics_Group.html"><code>Employee Statistics Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 1</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 2</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Employee Posting Group</code></td><td><a href="Employee_Posting_Group.html"><code>Employee Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Cost Center Code</code></td><td><a href="Cost_Center.html"><code>Cost Center</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Cost Object Code</code></td><td><a href="Cost_Object.html"><code>Cost Object</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/14-insan-kaynaklari.md#employee-templ">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Employee_Templ_.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

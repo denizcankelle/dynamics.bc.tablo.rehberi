@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Check Ledger Entry table: Entries of issued checks | Business Central</title>
+<meta name="description" content="Business Central table Check Ledger Entry: Entries of issued checks. Descriptions and types of its 28 fields: Entry No., Bank Account No., Bank Account Ledger Entry No., Posting Date, Document Type, Document No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Check_Ledger_Entry.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Check_Ledger_Entry.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Check_Ledger_Entry.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Check Ledger Entry", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Check_Ledger_Entry.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m3">Banking and Payments</a></nav>
+<h1><code>Check Ledger Entry</code> table</h1>
+<p>Entries of issued checks. Part of the Banking and Payments module in the Business Central database.</p>
+<p class="not">Table number 272. SQL name: <code>[COMPANY NAME$Check Ledger Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Check Ledger Entry]</code> in NAV (if that version has it).</p>
+<p class="not">Fields added by official extensions are at the end of the list; they exist only if the extension is installed. In SQL, the app ID is appended to the column name: Withholding Tax <code>$c31ee575-3fc7-4388-98ee-d75aa2fc5f87</code>.</p>
+<p>Primary key: <code>Entry No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Entry No.</code></td><td>Running number that identifies the entry</td><td>Integer</td></tr>
+<tr><td><code>Bank Account No.</code></td><td>Number of the bank account</td><td>Code (20)</td></tr>
+<tr><td><code>Bank Account Ledger Entry No.</code></td><td>Number of the bank account ledger entry</td><td>Integer</td></tr>
+<tr><td><code>Posting Date</code></td><td>Date the entry is posted on</td><td>Date</td></tr>
+<tr><td><code>Document Type</code></td><td>Type of document the record belongs to (0 blank, 1 Payment, 2 Invoice, 3 Credit Memo, 4 Finance Charge Memo, 5 Reminder, 6 Refund)</td><td>Enum</td></tr>
+<tr><td><code>Document No.</code></td><td>Number of the document the record belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Amount</code></td><td>Amount, usually in the document currency</td><td>Decimal</td></tr>
+<tr><td><code>Check Date</code></td><td>Check date</td><td>Date</td></tr>
+<tr><td><code>Check No.</code></td><td>Number printed on the check</td><td>Code (20)</td></tr>
+<tr><td><code>Check Type</code></td><td>Check type (0 Total Check, 1 Partial Check)</td><td>Option</td></tr>
+<tr><td><code>Bank Payment Type</code></td><td>Bank payment type (0 blank, 1 Computer Check, 2 Manual Check, 3 Electronic Payment, 4 Electronic Payment-IAT)</td><td>Enum</td></tr>
+<tr><td><code>Entry Status</code></td><td>Status of the check (0 blank, 1 Printed, 2 Voided, 3 Posted, 4 Financially Voided, 5 Test Print, 6 Exported, 7 Transmitted)</td><td>Option</td></tr>
+<tr><td><code>Original Entry Status</code></td><td>Previous status of the check (0 blank, 1 Printed, 2 Voided, 3 Posted, 4 Financially Voided)</td><td>Option</td></tr>
+<tr><td><code>Bal. Account Type</code></td><td>Balancing account type (0 G/L Account, 1 Customer, 2 Vendor, 3 Bank Account, 4 Fixed Asset, 5 IC Partner, 6 Employee, 10 Allocation Account)</td><td>Enum</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td>Balancing account number</td><td>Code (20)</td></tr>
+<tr><td><code>Open</code></td><td>Whether it is open</td><td>Boolean</td></tr>
+<tr><td><code>Statement Status</code></td><td>Reconciliation status of the statement (0 Open, 1 Bank Acc. Entry Applied, 2 Check Entry Applied, 3 Closed)</td><td>Option</td></tr>
+<tr><td><code>Statement No.</code></td><td>Bank statement it belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Statement Line No.</code></td><td>Line on the bank statement</td><td>Integer</td></tr>
+<tr><td><code>User ID</code></td><td>User the record belongs to or who created it</td><td>Code (50)</td></tr>
+<tr><td><code>External Document No.</code></td><td>Document number used by the other party</td><td>Code (35)</td></tr>
+<tr><td><code>Data Exch. Entry No.</code></td><td>Data exchange entry number</td><td>Integer</td></tr>
+<tr><td><code>Data Exch. Voided Entry No.</code></td><td>Data exchange entry that was voided</td><td>Integer</td></tr>
+<tr><td><code>Positive Pay Exported</code></td><td>Exported to the Positive Pay file</td><td>Boolean</td></tr>
+<tr><td><code>Print Gen Jnl Line SystemId</code></td><td>SystemId of the journal line that was printed</td><td>Guid</td></tr>
+<tr><td><code>Withholding Tax Amount</code></td><td>Withholding tax amount; added by Withholding Tax</td><td>Decimal</td></tr>
+<tr><td><code>WHT Interest Amount</code></td><td>Interest amount (payment with withholding tax); added by Withholding Tax</td><td>Decimal</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Bank Account No.</code></td><td><a href="Bank_Account.html"><code>Bank Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Bank Account Ledger Entry No.</code></td><td><a href="Bank_Account_Ledger_Entry.html"><code>Bank Account Ledger Entry</code></a></td><td>Matches Entry No.</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.; when Bal. Account Type = G/L Account</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches No.; when Bal. Account Type = Customer</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>Matches No.; when Bal. Account Type = Vendor</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="Bank_Account.html"><code>Bank Account</code></a></td><td>Matches No.; when Bal. Account Type = Bank Account</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="Fixed_Asset.html"><code>Fixed Asset</code></a></td><td>Matches No.; when Bal. Account Type = Fixed Asset</td></tr>
+<tr><td><code>Statement No.</code></td><td><a href="Bank_Acc_Reconciliation_Line.html"><code>Bank Acc. Reconciliation Line</code></a></td><td>Matches Statement No.; Bank Account No. = Bank Account No.</td></tr>
+<tr><td><code>Statement Line No.</code></td><td><a href="Bank_Acc_Reconciliation_Line.html"><code>Bank Acc. Reconciliation Line</code></a></td><td>Matches Statement Line No.; Bank Account No. = Bank Account No.; Statement No. = Statement No.</td></tr>
+<tr><td><code>User ID</code></td><td><a href="User.html"><code>User</code></a></td><td>Matches User Name</td></tr>
+<tr><td><code>Data Exch. Entry No.</code></td><td><a href="Data_Exch_.html"><code>Data Exch.</code></a></td><td>Matches Entry No.</td></tr>
+<tr><td><code>Data Exch. Voided Entry No.</code></td><td><a href="Data_Exch_.html"><code>Data Exch.</code></a></td><td>Matches Entry No.</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/04-banka-odeme.md#check-ledger-entry">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Check_Ledger_Entry.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

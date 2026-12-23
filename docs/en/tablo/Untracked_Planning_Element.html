@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Untracked Planning Element table: Untracked sources of a planning line | Business Central</title>
+<meta name="description" content="Business Central table Untracked Planning Element: Untracked sources of a planning line. Descriptions and types of its 15 fields: Worksheet Template Name, Worksheet Batch Name, Worksheet Line No., Track Line No., Item No., Variant Code.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Untracked_Planning_Element.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Untracked_Planning_Element.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Untracked_Planning_Element.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Untracked Planning Element", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Untracked_Planning_Element.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m10">Planning and Reservations</a></nav>
+<h1><code>Untracked Planning Element</code> table</h1>
+<p>Untracked sources of a planning line. Part of the Planning and Reservations module in the Business Central database.</p>
+<p class="not">Table number 99000855. SQL name: <code>[COMPANY NAME$Untracked Planning Element$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Untracked Planning Element]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Worksheet Template Name, Worksheet Batch Name, Worksheet Line No., Track Line No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Worksheet Template Name</code></td><td>Name of the worksheet template</td><td>Code (10)</td></tr>
+<tr><td><code>Worksheet Batch Name</code></td><td>Name of the worksheet batch</td><td>Code (10)</td></tr>
+<tr><td><code>Worksheet Line No.</code></td><td>Worksheet line number</td><td>Integer</td></tr>
+<tr><td><code>Track Line No.</code></td><td>Tracking line number</td><td>Integer</td></tr>
+<tr><td><code>Item No.</code></td><td>Number of the item card</td><td>Code (20)</td></tr>
+<tr><td><code>Variant Code</code></td><td>Code of the item variant (color, size and so on)</td><td>Code (10)</td></tr>
+<tr><td><code>Location Code</code></td><td>Location (warehouse) code</td><td>Code (10)</td></tr>
+<tr><td><code>Source Type</code></td><td>Type of record it comes from</td><td>Integer</td></tr>
+<tr><td><code>Source ID</code></td><td>Number of the source document</td><td>Code (20)</td></tr>
+<tr><td><code>Parameter Value</code></td><td>Parameter value</td><td>Decimal</td></tr>
+<tr><td><code>Untracked Quantity</code></td><td>Untracked quantity</td><td>Decimal</td></tr>
+<tr><td><code>Track Quantity From</code></td><td>Start of the tracked quantity</td><td>Decimal</td></tr>
+<tr><td><code>Track Quantity To</code></td><td>End of the tracked quantity</td><td>Decimal</td></tr>
+<tr><td><code>Source</code></td><td>Where the data comes from</td><td>Text (200)</td></tr>
+<tr><td><code>Warning Level</code></td><td>Warning level (0 blank, 1 Emergency, 2 Exception, 3 Attention)</td><td>Option</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Worksheet Template Name</code></td><td><a href="Req_Wksh_Template.html"><code>Req. Wksh. Template</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>Worksheet Batch Name</code></td><td><a href="Requisition_Wksh_Name.html"><code>Requisition Wksh. Name</code></a></td><td>Matches Name; Worksheet Template Name = Worksheet Template Name</td></tr>
+<tr><td><code>Worksheet Line No.</code></td><td><a href="Requisition_Line.html"><code>Requisition Line</code></a></td><td>Matches Line No.; Worksheet Template Name = Worksheet Template Name; Journal Batch Name = Worksheet Batch Name</td></tr>
+<tr><td><code>Item No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Variant Code</code></td><td><a href="Item_Variant.html"><code>Item Variant</code></a></td><td>Matches Code; Item No. = Item No.; Code = Variant Code</td></tr>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/11-planlama.md#untracked-planning-element">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Untracked_Planning_Element.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Job WIP G/L Entry table: WIP entries posted to G/L | Business Central</title>
+<meta name="description" content="Business Central table Job WIP G/L Entry: WIP entries posted to G/L. Descriptions and types of its 29 fields: Entry No., Job No., Document No., G/L Account No., Posting Date, WIP Entry Amount.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Job_WIP_G_L_Entry.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Job_WIP_G_L_Entry.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Job_WIP_G_L_Entry.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Job WIP G/L Entry", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Job_WIP_G_L_Entry.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m11">Projects and Resources</a></nav>
+<h1><code>Job WIP G/L Entry</code> table</h1>
+<p>WIP entries posted to G/L. Part of the Projects and Resources module in the Business Central database.</p>
+<p class="not">Table number 1005. SQL name: <code>[COMPANY NAME$Job WIP G_L Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Job WIP G_L Entry]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Entry No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Entry No.</code></td><td>Running number that identifies the entry</td><td>Integer</td></tr>
+<tr><td><code>Job No.</code></td><td>Project number</td><td>Code (20)</td></tr>
+<tr><td><code>Document No.</code></td><td>Number of the document the record belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>G/L Account No.</code></td><td>Account in the chart of accounts</td><td>Code (20)</td></tr>
+<tr><td><code>Posting Date</code></td><td>Date the entry is posted on</td><td>Date</td></tr>
+<tr><td><code>WIP Entry Amount</code></td><td>WIP amount</td><td>Decimal</td></tr>
+<tr><td><code>Job Posting Group</code></td><td>Project posting group</td><td>Code (20)</td></tr>
+<tr><td><code>Type</code></td><td>Kind of record (0 Applied Costs, 1 Applied Sales, 2 Recognized Costs, 3 Recognized Sales, 4 Accrued Costs, 5 Accrued Sales)</td><td>Enum</td></tr>
+<tr><td><code>G/L Bal. Account No.</code></td><td>Balancing G/L account number</td><td>Code (20)</td></tr>
+<tr><td><code>WIP Method Used</code></td><td>WIP method used</td><td>Code (20)</td></tr>
+<tr><td><code>WIP Posting Method Used</code></td><td>Posting method used (0 Per Project, 1 Per Project Ledger Entry)</td><td>Option</td></tr>
+<tr><td><code>WIP Posting Date</code></td><td>Date work in process was posted</td><td>Date</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>G/L Entry No.</code></td><td>Entry in the general ledger</td><td>Integer</td></tr>
+<tr><td><code>Reversed</code></td><td>The entry has been reversed</td><td>Boolean</td></tr>
+<tr><td><code>Reverse</code></td><td>Reversal</td><td>Boolean</td></tr>
+<tr><td><code>WIP Transaction No.</code></td><td>WIP transaction number</td><td>Integer</td></tr>
+<tr><td><code>Reverse Date</code></td><td>Reversal date</td><td>Date</td></tr>
+<tr><td><code>Job Complete</code></td><td>Project is complete</td><td>Boolean</td></tr>
+<tr><td><code>Job WIP Total Entry No.</code></td><td>Entry number of the WIP total</td><td>Integer</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td>Value code of global dimension 1</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td>Value code of global dimension 2</td><td>Code (20)</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td>Dimension set number</td><td>Integer</td></tr>
+<tr><td><code>Shortcut Dimension 3 Code</code></td><td>Value code of shortcut dimension 3; FlowField, not in SQL, calculated from Dimension Set Entry</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 4 Code</code></td><td>Value code of shortcut dimension 4; FlowField, not in SQL, calculated from Dimension Set Entry</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 5 Code</code></td><td>Value code of shortcut dimension 5; FlowField, not in SQL, calculated from Dimension Set Entry</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 6 Code</code></td><td>Value code of shortcut dimension 6; FlowField, not in SQL, calculated from Dimension Set Entry</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 7 Code</code></td><td>Value code of shortcut dimension 7; FlowField, not in SQL, calculated from Dimension Set Entry</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 8 Code</code></td><td>Value code of shortcut dimension 8; FlowField, not in SQL, calculated from Dimension Set Entry</td><td>Code (20)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Job No.</code></td><td><a href="Job.html"><code>Job</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>G/L Account No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Job Posting Group</code></td><td><a href="Job_Posting_Group.html"><code>Job Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>G/L Bal. Account No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>WIP Method Used</code></td><td><a href="Job_WIP_Method.html"><code>Job WIP Method</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>G/L Entry No.</code></td><td><a href="G_L_Entry.html"><code>G/L Entry</code></a></td><td>Matches Entry No.</td></tr>
+<tr><td><code>Job WIP Total Entry No.</code></td><td><a href="Job_WIP_Total.html"><code>Job WIP Total</code></a></td><td>Matches Entry No.</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 1</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 2</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Matches Dimension Set ID</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/12-proje-kaynak.md#job-wip-gl-entry">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Job_WIP_G_L_Entry.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bus. Unit In Cons. Process table: Business units in a consolidation run | Business Central</title>
+<meta name="description" content="Business Central table Bus. Unit In Cons. Process: Business units in a consolidation run. Descriptions and types of its 11 fields: Consolidation Process Id, Business Unit Code, Default Data Import Method, Status, Average Exchange Rate, Closing Exchange Rate.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Bus_Unit_In_Cons_Process.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Bus_Unit_In_Cons_Process.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Bus_Unit_In_Cons_Process.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Bus. Unit In Cons. Process", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Bus_Unit_In_Cons_Process.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m18">Intercompany Transactions and Consolidation</a></nav>
+<h1><code>Bus. Unit In Cons. Process</code> table</h1>
+<p>Business units in a consolidation run. Part of the Intercompany Transactions and Consolidation module in the Business Central database.</p>
+<p class="not">Table number 1831. SQL name: <code>[COMPANY NAME$Bus_ Unit In Cons_ Process$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Bus_ Unit In Cons_ Process]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Consolidation Process Id, Business Unit Code</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Consolidation Process Id</code></td><td>Number of the consolidation run</td><td>Integer</td></tr>
+<tr><td><code>Business Unit Code</code></td><td>Business unit (company) in the consolidation</td><td>Code (20)</td></tr>
+<tr><td><code>Default Data Import Method</code></td><td>Default method for getting data (0 Database, 1 API); FlowField, not in SQL, calculated from Business Unit</td><td>Option</td></tr>
+<tr><td><code>Status</code></td><td>Stage the record is in (0 Not started, 1 Importing data, 2 Consolidating, 3 Finished, 4 Error)</td><td>Option</td></tr>
+<tr><td><code>Average Exchange Rate</code></td><td>Average rate</td><td>Decimal</td></tr>
+<tr><td><code>Closing Exchange Rate</code></td><td>Closing rate</td><td>Decimal</td></tr>
+<tr><td><code>Last Closing Exchange Rate</code></td><td>Previous closing rate</td><td>Decimal</td></tr>
+<tr><td><code>Currency Exchange Rate Table</code></td><td>Exchange rate table to use (0 Local, 1 Business Unit)</td><td>Option</td></tr>
+<tr><td><code>Starting Date</code></td><td>First day it is valid or takes place; FlowField, not in SQL, calculated from Consolidation Process</td><td>Date</td></tr>
+<tr><td><code>Ending Date</code></td><td>Last day it is valid or takes place; FlowField, not in SQL, calculated from Consolidation Process</td><td>Date</td></tr>
+<tr><td><code>Currency Code</code></td><td>Currency code (blank: local currency)</td><td>Code (10)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Consolidation Process Id</code></td><td><a href="Consolidation_Process.html"><code>Consolidation Process</code></a></td><td>Matches Id</td></tr>
+<tr><td><code>Business Unit Code</code></td><td><a href="Business_Unit.html"><code>Business Unit</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/19-sirketler-arasi.md#bus-unit-in-cons-process">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Bus_Unit_In_Cons_Process.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

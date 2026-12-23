@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SEPA Direct Debit Mandate table: SEPA direct debit mandates of customers | Business Central</title>
+<meta name="description" content="Business Central table SEPA Direct Debit Mandate: SEPA direct debit mandates of customers. Descriptions and types of its 13 fields: ID, Customer No., Customer Bank Account Code, Valid From, Valid To, Date of Signature.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/SEPA_Direct_Debit_Mandate.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/SEPA_Direct_Debit_Mandate.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/SEPA_Direct_Debit_Mandate.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "SEPA Direct Debit Mandate", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/SEPA_Direct_Debit_Mandate.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m3">Banking and Payments</a></nav>
+<h1><code>SEPA Direct Debit Mandate</code> table</h1>
+<p>SEPA direct debit mandates of customers. Part of the Banking and Payments module in the Business Central database.</p>
+<p class="not">Table number 1230. SQL name: <code>[COMPANY NAME$SEPA Direct Debit Mandate$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$SEPA Direct Debit Mandate]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ID</code></td><td>Identification number</td><td>Code (35)</td></tr>
+<tr><td><code>Customer No.</code></td><td>Number of the customer card</td><td>Code (20)</td></tr>
+<tr><td><code>Customer Bank Account Code</code></td><td>Code of the customer&#x27;s bank account</td><td>Code (20)</td></tr>
+<tr><td><code>Valid From</code></td><td>Valid from</td><td>Date</td></tr>
+<tr><td><code>Valid To</code></td><td>Valid to</td><td>Date</td></tr>
+<tr><td><code>Date of Signature</code></td><td>Date of signature</td><td>Date</td></tr>
+<tr><td><code>Type of Payment</code></td><td>Payment type (0 One Off, 1 Recurrent)</td><td>Option</td></tr>
+<tr><td><code>Blocked</code></td><td>Not allowed to be used in new transactions</td><td>Boolean</td></tr>
+<tr><td><code>Expected Number of Debits</code></td><td>Expected number of collections</td><td>Integer</td></tr>
+<tr><td><code>Debit Counter</code></td><td>Number of collections made</td><td>Integer</td></tr>
+<tr><td><code>No. Series</code></td><td>Number series the number was taken from</td><td>Code (20)</td></tr>
+<tr><td><code>Closed</code></td><td>No longer open for processing</td><td>Boolean</td></tr>
+<tr><td><code>Ignore Exp. Number of Debits</code></td><td>Ignore the expected number of collections</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Customer No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Customer Bank Account Code</code></td><td><a href="Customer_Bank_Account.html"><code>Customer Bank Account</code></a></td><td>Matches Code; Customer No. = Customer No.</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Gen_Journal_Line.html"><code>Gen. Journal Line</code></a>, <a href="Posted_Gen_Journal_Line.html"><code>Posted Gen. Journal Line</code></a>, <a href="Cust_Ledger_Entry.html"><code>Cust. Ledger Entry</code></a>, <a href="Direct_Debit_Collection_Entry.html"><code>Direct Debit Collection Entry</code></a>, <a href="Sales_Header.html"><code>Sales Header</code></a>, <a href="Sales_Invoice_Header.html"><code>Sales Invoice Header</code></a>, <a href="Standard_Customer_Sales_Code.html"><code>Standard Customer Sales Code</code></a>, <a href="Service_Header.html"><code>Service Header</code></a>, <a href="Service_Invoice_Header.html"><code>Service Invoice Header</code></a>, <a href="Service_Contract_Header.html"><code>Service Contract Header</code></a>, <a href="Service_Header_Archive.html"><code>Service Header Archive</code></a>, <a href="Filed_Service_Contract_Header.html"><code>Filed Service Contract Header</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/04-banka-odeme.md#sepa-direct-debit-mandate">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/SEPA_Direct_Debit_Mandate.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

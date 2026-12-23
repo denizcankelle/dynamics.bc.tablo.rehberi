@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Custom Report Selection table: Report selections specific to customers and vendors | Business Central</title>
+<meta name="description" content="Business Central table Custom Report Selection: Report selections specific to customers and vendors. Descriptions and types of its 20 fields: Source Type, Source No., Usage, Sequence, Report ID, Report Caption.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Custom_Report_Selection.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Custom_Report_Selection.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Custom_Report_Selection.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Custom Report Selection", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Custom_Report_Selection.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m19">General Setup and Master Data</a></nav>
+<h1><code>Custom Report Selection</code> table</h1>
+<p>Report selections specific to customers and vendors. Part of the General Setup and Master Data module in the Business Central database.</p>
+<p class="not">Table number 9657. SQL name: <code>[COMPANY NAME$Custom Report Selection$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Custom Report Selection]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Source Type, Source No., Usage, Sequence</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Source Type</code></td><td>Type of record it comes from</td><td>Integer</td></tr>
+<tr><td><code>Source No.</code></td><td>Number of the source or resource</td><td>Code (20)</td></tr>
+<tr><td><code>Usage</code></td><td>Where it is used</td><td>Enum</td></tr>
+<tr><td><code>Sequence</code></td><td>Position in the order</td><td>Integer</td></tr>
+<tr><td><code>Report ID</code></td><td>Report number</td><td>Integer</td></tr>
+<tr><td><code>Report Caption</code></td><td>Name of the report object; FlowField, not in SQL, calculated from Report Metadata</td><td>Text (250)</td></tr>
+<tr><td><code>Custom Report Layout Code</code></td><td>Custom report layout code</td><td>Code (20)</td></tr>
+<tr><td><code>Custom Report Description</code></td><td>Description of the custom report; FlowField, not in SQL, calculated from Custom Report Layout</td><td>Text (250)</td></tr>
+<tr><td><code>Send To Email</code></td><td>Email to send</td><td>Text (200)</td></tr>
+<tr><td><code>Use for Email Attachment</code></td><td>Use as an email attachment</td><td>Boolean</td></tr>
+<tr><td><code>Use for Email Body</code></td><td>Use as the email body</td><td>Boolean</td></tr>
+<tr><td><code>Email Body Layout Code</code></td><td>Code of the email body layout</td><td>Code (20)</td></tr>
+<tr><td><code>Email Body Layout Description</code></td><td>Description of the email body layout; FlowField, not in SQL, calculated from Custom Report Layout</td><td>Text (250)</td></tr>
+<tr><td><code>Use Email from Contact</code></td><td>Use the contact&#x27;s email address</td><td>Boolean</td></tr>
+<tr><td><code>Selected Contacts Filter</code></td><td>Filter on the number of selected contacts</td><td>Blob</td></tr>
+<tr><td><code>Email Attachment Layout Name</code></td><td>Name of the email attachment layout</td><td>Text (250)</td></tr>
+<tr><td><code>Email Attachment Layout AppID</code></td><td>App ID of the email attachment layout</td><td>Guid</td></tr>
+<tr><td><code>Email Body Layout Name</code></td><td>Name of the email body layout</td><td>Text (250)</td></tr>
+<tr><td><code>Email Body Layout AppID</code></td><td>App ID of the email body layout</td><td>Guid</td></tr>
+<tr><td><code>Email Body Layout Caption</code></td><td>Caption of the email body layout; FlowField, not in SQL, calculated from Report Layout List</td><td>Text (250)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Source No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches No.; when Source Type = 18</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>Matches No.; when Source Type = 23</td></tr>
+<tr><td><code>Custom Report Layout Code</code></td><td><a href="Custom_Report_Layout.html"><code>Custom Report Layout</code></a></td><td>Matches Code; Code = Custom Report Layout Code</td></tr>
+<tr><td><code>Email Body Layout Code</code></td><td><a href="Custom_Report_Layout.html"><code>Custom Report Layout</code></a></td><td>Matches Code; Code = Email Body Layout Code; Report ID = Report ID</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/20-genel.md#custom-report-selection">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Custom_Report_Selection.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sub. Package Line Template table: Line templates for subscription packages | Business Central</title>
+<meta name="description" content="Business Central table Sub. Package Line Template: Line templates for subscription packages. Descriptions and types of its 12 fields: Code, Description, Invoicing via, Invoicing Item No., Calculation Base Type, Calculation Base %.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Sub_Package_Line_Template.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Sub_Package_Line_Template.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Sub_Package_Line_Template.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Sub. Package Line Template", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Sub_Package_Line_Template.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m24">Subscription and Contract Billing</a></nav>
+<h1><code>Sub. Package Line Template</code> table</h1>
+<p>Line templates for subscription packages. Part of the Subscription and Contract Billing module in the Business Central database.</p>
+<p class="not">Table number 8054. SQL name: <code>[COMPANY NAME$Sub_ Package Line Template$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c]</code> (Subscription Billing app).</p>
+<p>Primary key: <code>Code</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Code</code></td><td>Short code that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Invoicing via</code></td><td>Invoiced through (0 Sales, 1 Subscription Contract)</td><td>Enum</td></tr>
+<tr><td><code>Invoicing Item No.</code></td><td>Item number to use on the invoice</td><td>Code (20)</td></tr>
+<tr><td><code>Calculation Base Type</code></td><td>Calculation base type (0 Item Price, 1 Document Price, 2 Document Price And Discount)</td><td>Enum</td></tr>
+<tr><td><code>Calculation Base %</code></td><td>Percentage taken of the base (%)</td><td>Decimal</td></tr>
+<tr><td><code>Billing Base Period</code></td><td>Period the amount covers</td><td>DateFormula</td></tr>
+<tr><td><code>Discount</code></td><td>Discount line</td><td>Boolean</td></tr>
+<tr><td><code>Create Contract Deferrals</code></td><td>Create contract deferrals (0 Contract-dependent, 1 Yes, 2 No)</td><td>Enum</td></tr>
+<tr><td><code>Usage Based Billing</code></td><td>Billed by actual usage</td><td>Boolean</td></tr>
+<tr><td><code>Usage Based Pricing</code></td><td>Pricing method for usage-based billing (0 None, 1 Usage Quantity, 2 Fixed Quantity, 3 Unit Cost Surcharge)</td><td>Enum</td></tr>
+<tr><td><code>Pricing Unit Cost Surcharge %</code></td><td>Surcharge on the unit cost (%)</td><td>Decimal</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Invoicing Item No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>Matches No.</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Planned_Subscription_Line.html"><code>Planned Subscription Line</code></a>, <a href="Sub_Contr_Analysis_Entry.html"><code>Sub. Contr. Analysis Entry</code></a>, <a href="Imported_Subscription_Line.html"><code>Imported Subscription Line</code></a>, <a href="Sales_Sub_Line_Archive.html"><code>Sales Sub. Line Archive</code></a>, <a href="Sales_Subscription_Line.html"><code>Sales Subscription Line</code></a>, <a href="Subscription_Line.html"><code>Subscription Line</code></a>, <a href="Subscription_Line_Archive.html"><code>Subscription Line Archive</code></a>, <a href="Subscription_Package_Line.html"><code>Subscription Package Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/25-abonelik.md#sub-package-line-template">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Sub_Package_Line_Template.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

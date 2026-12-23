@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Qlty. Management Setup table: Quality management setup (single row) | Business Central</title>
+<meta name="description" content="Business Central table Qlty. Management Setup: Quality management setup (single row). Descriptions and types of its 26 fields: Primary Key, Quality Inspection Nos., Inspection Creation Option, Inspection Search Criteria, Certificate Contact No., Production Order Trigger.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Qlty_Management_Setup.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Qlty_Management_Setup.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Qlty_Management_Setup.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Qlty. Management Setup", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Qlty_Management_Setup.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m25">Quality Management</a></nav>
+<h1><code>Qlty. Management Setup</code> table</h1>
+<p>Quality management setup (single row). Part of the Quality Management module in the Business Central database.</p>
+<p class="not">Table number 20400. SQL name: <code>[COMPANY NAME$Qlty_ Management Setup$bc7b3891-f61b-4883-bbb3-384cdef88bec]</code> (Quality Management app).</p>
+<p>Primary key: <code>Primary Key</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Primary Key</code></td><td>Primary key (the table has a single row, the value is blank)</td><td>Code (10)</td></tr>
+<tr><td><code>Quality Inspection Nos.</code></td><td>Number series for quality inspections</td><td>Code (20)</td></tr>
+<tr><td><code>Inspection Creation Option</code></td><td>What to do if an inspection already exists (0 Always create a new inspection, 1 Create a re-inspection if a matching inspection is finished, 2 Always create a re-inspection, 3 Use existing open inspection if available, 4 Use any existing inspection if available)</td><td>Enum</td></tr>
+<tr><td><code>Inspection Search Criteria</code></td><td>Criteria for finding an existing inspection (0 By Standard Source Fields, 1 By Source Record, 2 By Item Tracking, 3 By Document and Item only)</td><td>Enum</td></tr>
+<tr><td><code>Certificate Contact No.</code></td><td>Contact shown on the certificate</td><td>Code (20)</td></tr>
+<tr><td><code>Production Order Trigger</code></td><td>Trigger for production (0 Never, 1 When Production Output is posted, 2 When Production Order is released, 3 When a Released Production Order is refreshed)</td><td>Enum</td></tr>
+<tr><td><code>Production Update Control</code></td><td>Updating the inspection when production changes (0 Update when source changes, 1 Do not update)</td><td>Enum</td></tr>
+<tr><td><code>Item Tracking Before Finishing</code></td><td>Item tracking requirement before finishing (0 Allow without Item Tracking, 1 Allow only posted Item Tracking, 2 Allow reserved or posted Item Tracking, 3 Allow any non-empty value)</td><td>Enum</td></tr>
+<tr><td><code>Scheduler Template Code</code></td><td>Scheduled job template</td><td>Code (20)</td></tr>
+<tr><td><code>Additional Picture Handling</code></td><td>Where else the image is attached (0 None, 1 Save as attachment, 2 Save as attachment and upload to OneDrive)</td><td>Enum</td></tr>
+<tr><td><code>Inspection Selection Criteria</code></td><td>Inspection criterion that determines the result (0 Any inspection that matches, 1 Only the most recently modified inspection, 2 Only the newest inspection/re-inspection, 3 Any finished inspection that matches, 4 Only the most recently modified finished inspection, 5 Only the newest finished inspection/re-inspection)</td><td>Enum</td></tr>
+<tr><td><code>Warehouse Trigger</code></td><td>Triggered by warehouse posting (0 Never, 1 When Warehouse Movement is registered)</td><td>Enum</td></tr>
+<tr><td><code>Item Reclass. Batch Name</code></td><td>Batch of the item reclassification journal</td><td>Code (10)</td></tr>
+<tr><td><code>Whse. Reclass. Batch Name</code></td><td>Batch of the warehouse reclassification journal</td><td>Code (10)</td></tr>
+<tr><td><code>Max Rows Field Lookups</code></td><td>Maximum number of rows in a search</td><td>Integer</td></tr>
+<tr><td><code>Prod. Trigger Output Condition</code></td><td>Condition for triggering on output (0 Any Output Entry (time or quantity), 1 Any Quantity Output, 2 Only with Quantity, 3 Only with Scrap)</td><td>Enum</td></tr>
+<tr><td><code>Movement Worksheet Name</code></td><td>Name of the movement worksheet</td><td>Code (10)</td></tr>
+<tr><td><code>Item Journal Batch Name</code></td><td>Name of the item journal batch</td><td>Code (10)</td></tr>
+<tr><td><code>Whse. Item Journal Batch Name</code></td><td>Name of the warehouse journal batch</td><td>Code (10)</td></tr>
+<tr><td><code>Warehouse Receipt Trigger</code></td><td>Trigger for warehouse receipts (0 Never, 1 When Warehouse Receipt is created, 2 When Warehouse Receipt is posted)</td><td>Enum</td></tr>
+<tr><td><code>Purchase Order Trigger</code></td><td>Trigger for purchase receipts (0 Never, 1 When Purchase Order is received, 2 When Purchase Order is released)</td><td>Enum</td></tr>
+<tr><td><code>Sales Return Trigger</code></td><td>Trigger for sales returns (0 Never, 1 When Sales Return Order is received)</td><td>Enum</td></tr>
+<tr><td><code>Transfer Order Trigger</code></td><td>Trigger for transfer receipts (0 Never, 1 When Transfer Order is received)</td><td>Enum</td></tr>
+<tr><td><code>Assembly Trigger</code></td><td>Trigger for assembly (0 Never, 1 When Assembly Output is posted)</td><td>Enum</td></tr>
+<tr><td><code>Checklist Items Registered</code></td><td>Setup steps have been recorded</td><td>Boolean</td></tr>
+<tr><td><code>Guided Experience Registered</code></td><td>Assisted setup has been recorded</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Quality Inspection Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Certificate Contact No.</code></td><td><a href="Contact.html"><code>Contact</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Scheduler Template Code</code></td><td><a href="Qlty_Inspection_Template_Hdr_.html"><code>Qlty. Inspection Template Hdr.</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/26-kalite.md#qlty-management-setup">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Qlty_Management_Setup.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

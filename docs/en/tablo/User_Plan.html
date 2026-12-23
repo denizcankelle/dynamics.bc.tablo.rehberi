@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>User Plan table: License plans of users | Business Central</title>
+<meta name="description" content="Business Central table User Plan: License plans of users. Descriptions and types of its 5 fields: User Security ID, Plan ID, User Name, User Full Name, Plan Name.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/User_Plan.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/User_Plan.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/User_Plan.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "User Plan", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/User_Plan.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m20">System and Approvals</a></nav>
+<h1><code>User Plan</code> table</h1>
+<p>License plans of users. Part of the System and Approvals module in the Business Central database.</p>
+<p class="not">Table number 9005. SQL name: <code>[User Plan$63ca2fa4-4f03-4f2b-a480-172fef340d3f]</code> (System Application app).</p>
+<p class="not">It is independent of companies: all companies use the same table, and the SQL name has no company name.</p>
+<p>Primary key: <code>Plan ID, User Security ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>User Security ID</code></td><td>Security ID (GUID) of the user</td><td>Guid</td></tr>
+<tr><td><code>Plan ID</code></td><td>License plan ID</td><td>Guid</td></tr>
+<tr><td><code>User Name</code></td><td>Sign-in name of the user; FlowField, not in SQL, calculated from User</td><td>Code (50)</td></tr>
+<tr><td><code>User Full Name</code></td><td>Full name of the user; FlowField, not in SQL, calculated from User</td><td>Text (80)</td></tr>
+<tr><td><code>Plan Name</code></td><td>License plan name; FlowField, not in SQL, calculated from Plan</td><td>Text (50)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>User Security ID</code></td><td><a href="User.html"><code>User</code></a></td><td>Matches User Security ID</td></tr>
+<tr><td><code>Plan ID</code></td><td><a href="Plan.html"><code>Plan</code></a></td><td>Matches Plan ID</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/21-sistem.md#user-plan">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/User_Plan.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

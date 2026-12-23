@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Item Journal Line table: Unposted item journal lines | Business Central</title>
+<meta name="description" content="Business Central table Item Journal Line: Unposted item journal lines. Descriptions and types of its 187 fields: Journal Template Name, Line No., Item No., Posting Date, Entry Type, Source No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Item_Journal_Line.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Item_Journal_Line.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Item_Journal_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Item Journal Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Item_Journal_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m7">Inventory</a></nav>
+<h1><code>Item Journal Line</code> table</h1>
+<p>Unposted item journal lines. Part of the Inventory module in the Business Central database.</p>
+<p class="not">Table number 83. SQL name: <code>[COMPANY NAME$Item Journal Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Item Journal Line]</code> in NAV (if that version has it).</p>
+<p class="not">Fields added by official extensions are at the end of the list; they exist only if the extension is installed. In SQL, the app ID is appended to the column name: Sustainability <code>$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af</code>; Subcontracting <code>$1f32a50d-0057-4b95-b5df-cc04d7e89470</code>; Service Declaration <code>$e2ae191d-8829-44c3-a373-3749a2742d4d</code>.</p>
+<p>Primary key: <code>Journal Template Name, Journal Batch Name, Line No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Journal Template Name</code></td><td>Name of the journal template</td><td>Code (10)</td></tr>
+<tr><td><code>Line No.</code></td><td>Line number that keeps the lines in order</td><td>Integer</td></tr>
+<tr><td><code>Item No.</code></td><td>Number of the item card</td><td>Code (20)</td></tr>
+<tr><td><code>Posting Date</code></td><td>Date the entry is posted on</td><td>Date</td></tr>
+<tr><td><code>Entry Type</code></td><td>Entry type (0 Purchase, 1 Sale, 2 Positive Adjmt., 3 Negative Adjmt., 4 Transfer, 5 Consumption, 6 Output, 7 blank, 8 Assembly Consumption, 9 Assembly Output)</td><td>Enum</td></tr>
+<tr><td><code>Source No.</code></td><td>Number of the source or resource</td><td>Code (20)</td></tr>
+<tr><td><code>Document No.</code></td><td>Number of the document the record belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Location Code</code></td><td>Location (warehouse) code</td><td>Code (10)</td></tr>
+<tr><td><code>Inventory Posting Group</code></td><td>Group that decides the inventory account</td><td>Code (20)</td></tr>
+<tr><td><code>Source Posting Group</code></td><td>Posting group of the source</td><td>Code (20)</td></tr>
+<tr><td><code>Quantity</code></td><td>Number of units</td><td>Decimal</td></tr>
+<tr><td><code>Invoiced Quantity</code></td><td>Quantity that has been invoiced</td><td>Decimal</td></tr>
+<tr><td><code>Unit Amount</code></td><td>Amount for one unit</td><td>Decimal</td></tr>
+<tr><td><code>Unit Cost</code></td><td>Cost of one unit</td><td>Decimal</td></tr>
+<tr><td><code>Amount</code></td><td>Amount, usually in the document currency</td><td>Decimal</td></tr>
+<tr><td><code>Discount Amount</code></td><td>Discount as an amount</td><td>Decimal</td></tr>
+<tr><td><code>Salespers./Purch. Code</code></td><td>Salesperson or purchaser code</td><td>Code (20)</td></tr>
+<tr><td><code>Source Code</code></td><td>Code of the process that created the entry</td><td>Code (10)</td></tr>
+<tr><td><code>Applies-to Entry</code></td><td>Number of the inbound entry it is applied to</td><td>Integer</td></tr>
+<tr><td><code>Item Shpt. Entry No.</code></td><td>Number of the item entry for the shipment</td><td>Integer</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td>Value code of shortcut dimension 1</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td>Value code of shortcut dimension 2</td><td>Code (20)</td></tr>
+<tr><td><code>Indirect Cost %</code></td><td>Percentage added to the purchase cost for overhead</td><td>Decimal</td></tr>
+<tr><td><code>Source Type</code></td><td>Type of record it comes from (0 blank, 1 Customer, 2 Vendor, 3 Item)</td><td>Enum</td></tr>
+<tr><td><code>Shpt. Method Code</code></td><td>Delivery terms (Incoterms) code</td><td>Code (10)</td></tr>
+<tr><td><code>Journal Batch Name</code></td><td>Name of the journal batch</td><td>Code (10)</td></tr>
+<tr><td><code>Reason Code</code></td><td>Code that explains why the entry was made</td><td>Code (10)</td></tr>
+<tr><td><code>Recurring Method</code></td><td>Recurring method (0 blank, 1 Fixed, 2 Variable)</td><td>Option</td></tr>
+<tr><td><code>Expiration Date</code></td><td>End date or expiration date</td><td>Date</td></tr>
+<tr><td><code>Recurring Frequency</code></td><td>How often it is repeated, as a date formula</td><td>DateFormula</td></tr>
+<tr><td><code>Drop Shipment</code></td><td>Drop shipment (vendor to customer)</td><td>Boolean</td></tr>
+<tr><td><code>Transaction Type</code></td><td>Transaction type (Intrastat)</td><td>Code (10)</td></tr>
+<tr><td><code>Transport Method</code></td><td>Transport method (Intrastat)</td><td>Code (10)</td></tr>
+<tr><td><code>Country/Region Code</code></td><td>Country or region in the address</td><td>Code (10)</td></tr>
+<tr><td><code>New Location Code</code></td><td>New location code</td><td>Code (10)</td></tr>
+<tr><td><code>New Shortcut Dimension 1 Code</code></td><td>New value code of shortcut dimension 1</td><td>Code (20)</td></tr>
+<tr><td><code>New Shortcut Dimension 2 Code</code></td><td>New value code of shortcut dimension 2</td><td>Code (20)</td></tr>
+<tr><td><code>Qty. (Calculated)</code></td><td>Calculated quantity</td><td>Decimal</td></tr>
+<tr><td><code>Qty. (Phys. Inventory)</code></td><td>Quantity counted</td><td>Decimal</td></tr>
+<tr><td><code>Last Item Ledger Entry No.</code></td><td>Last item ledger entry included</td><td>Integer</td></tr>
+<tr><td><code>Phys. Inventory</code></td><td>Physical inventory line</td><td>Boolean</td></tr>
+<tr><td><code>Gen. Bus. Posting Group</code></td><td>General business posting group</td><td>Code (20)</td></tr>
+<tr><td><code>Gen. Prod. Posting Group</code></td><td>General product posting group</td><td>Code (20)</td></tr>
+<tr><td><code>Entry/Exit Point</code></td><td>Port or airport the goods pass through</td><td>Code (10)</td></tr>
+<tr><td><code>Document Date</code></td><td>Date on the document itself</td><td>Date</td></tr>
+<tr><td><code>External Document No.</code></td><td>Document number used by the other party</td><td>Code (35)</td></tr>
+<tr><td><code>Area</code></td><td>Area (Intrastat)</td><td>Code (10)</td></tr>
+<tr><td><code>Transaction Specification</code></td><td>Transaction specification (Intrastat)</td><td>Code (10)</td></tr>
+<tr><td><code>Posting No. Series</code></td><td>Number series for posting</td><td>Code (20)</td></tr>
+<tr><td><code>Reserved Quantity</code></td><td>Reserved quantity; FlowField, not in SQL, calculated from Reservation Entry</td><td>Decimal</td></tr>
+<tr><td><code>Unit Cost (ACY)</code></td><td>Unit cost, in additional reporting currency</td><td>Decimal</td></tr>
+<tr><td><code>Source Currency Code</code></td><td>Currency of the original transaction</td><td>Code (10)</td></tr>
+<tr><td><code>Document Type</code></td><td>Type of document the record belongs to</td><td>Enum</td></tr>
+<tr><td><code>Document Line No.</code></td><td>Line in the document it belongs to</td><td>Integer</td></tr>
+<tr><td><code>VAT Reporting Date</code></td><td>Date that decides the VAT period</td><td>Date</td></tr>
+<tr><td><code>Order Type</code></td><td>Order type (0 blank, 1 Production, 2 Transfer, 3 Service, 4 Assembly)</td><td>Enum</td></tr>
+<tr><td><code>Order No.</code></td><td>Number of the order it belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Order Line No.</code></td><td>Line in the order it belongs to</td><td>Integer</td></tr>
+<tr><td><code>Applies-to Rem. Quantity</code></td><td>Remaining quantity of the entry to apply; FlowField, not in SQL, calculated from Item Application Entry</td><td>Decimal</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td>Dimension set number</td><td>Integer</td></tr>
+<tr><td><code>New Dimension Set ID</code></td><td>Number of the new dimension set</td><td>Integer</td></tr>
+<tr><td><code>Assemble to Order</code></td><td>Assembled to order</td><td>Boolean</td></tr>
+<tr><td><code>Job No.</code></td><td>Project number</td><td>Code (20)</td></tr>
+<tr><td><code>Job Task No.</code></td><td>Project task number</td><td>Code (20)</td></tr>
+<tr><td><code>Job Purchase</code></td><td>Purchase for the project</td><td>Boolean</td></tr>
+<tr><td><code>Job Contract Entry No.</code></td><td>Project contract entry number</td><td>Integer</td></tr>
+<tr><td><code>Variant Code</code></td><td>Code of the item variant (color, size and so on)</td><td>Code (10)</td></tr>
+<tr><td><code>Bin Code</code></td><td>Bin (storage place) in the warehouse</td><td>Code (20)</td></tr>
+<tr><td><code>Qty. per Unit of Measure</code></td><td>Base quantity per unit of measure</td><td>Decimal</td></tr>
+<tr><td><code>New Bin Code</code></td><td>New bin code</td><td>Code (20)</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td>Code of the unit the quantity is in</td><td>Code (10)</td></tr>
+<tr><td><code>Derived from Blanket Order</code></td><td>Derived from a blanket order</td><td>Boolean</td></tr>
+<tr><td><code>Qty. Rounding Precision</code></td><td>Rounding precision for quantities</td><td>Decimal</td></tr>
+<tr><td><code>Qty. Rounding Precision (Base)</code></td><td>Rounding precision for quantities (in base unit)</td><td>Decimal</td></tr>
+<tr><td><code>Quantity (Base)</code></td><td>Quantity (in base unit)</td><td>Decimal</td></tr>
+<tr><td><code>Invoiced Qty. (Base)</code></td><td>Invoiced quantity (in base unit)</td><td>Decimal</td></tr>
+<tr><td><code>Reserved Qty. (Base)</code></td><td>Reserved quantity (in base unit); FlowField, not in SQL, calculated from Reservation Entry</td><td>Decimal</td></tr>
+<tr><td><code>Level</code></td><td>Position in the hierarchy</td><td>Integer</td></tr>
+<tr><td><code>Flushing Method</code></td><td>Flushing method (0 Manual, 1 Forward, 2 Backward, 3 Pick + Forward, 4 Pick + Backward, 6 Pick + Manual)</td><td>Enum</td></tr>
+<tr><td><code>Changed by User</code></td><td>Changed by the user</td><td>Boolean</td></tr>
+<tr><td><code>Originally Ordered No.</code></td><td>Item number ordered originally</td><td>Code (20)</td></tr>
+<tr><td><code>Originally Ordered Var. Code</code></td><td>Variant code ordered originally</td><td>Code (10)</td></tr>
+<tr><td><code>Out-of-Stock Substitution</code></td><td>Substituted because the item was not available</td><td>Boolean</td></tr>
+<tr><td><code>Item Category Code</code></td><td>Category the item belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Nonstock</code></td><td>Catalog item</td><td>Boolean</td></tr>
+<tr><td><code>Purchasing Code</code></td><td>Marks drop shipments and special orders</td><td>Code (10)</td></tr>
+<tr><td><code>Item Reference No.</code></td><td>Barcode or the customer&#x27;s or vendor&#x27;s own item number</td><td>Code (50)</td></tr>
+<tr><td><code>Item Reference Unit of Measure</code></td><td>Unit of measure of the item reference</td><td>Code (10)</td></tr>
+<tr><td><code>Item Reference Type</code></td><td>Item reference type (0 blank, 1 Customer, 2 Vendor, 3 Bar Code)</td><td>Enum</td></tr>
+<tr><td><code>Item Reference Type No.</code></td><td>Number for the item reference type</td><td>Code (30)</td></tr>
+<tr><td><code>Planned Delivery Date</code></td><td>Date the goods are planned to reach the customer</td><td>Date</td></tr>
+<tr><td><code>Order Date</code></td><td>Date the order was placed</td><td>Date</td></tr>
+<tr><td><code>Value Entry Type</code></td><td>Type of the value entry (0 Direct Cost, 1 Revaluation, 2 Rounding, 3 Indirect Cost, 4 Variance, 5 Total, 10 Direct Cost - Non Inventory)</td><td>Enum</td></tr>
+<tr><td><code>Item Charge No.</code></td><td>Item charge such as freight or insurance</td><td>Code (20)</td></tr>
+<tr><td><code>Inventory Value (Calculated)</code></td><td>Calculated inventory value</td><td>Decimal</td></tr>
+<tr><td><code>Inventory Value (Revalued)</code></td><td>Revalued inventory value</td><td>Decimal</td></tr>
+<tr><td><code>Variance Type</code></td><td>Variance type (0 blank, 1 Purchase, 2 Material, 3 Capacity, 4 Capacity Overhead, 5 Manufacturing Overhead, 6 Subcontracted, 7 Material - Non Inventory)</td><td>Enum</td></tr>
+<tr><td><code>Inventory Value Per</code></td><td>Level of detail for the inventory value (0 blank, 1 Item, 2 Location, 3 Variant, 4 Location and Variant)</td><td>Option</td></tr>
+<tr><td><code>Partial Revaluation</code></td><td>Partial revaluation</td><td>Boolean</td></tr>
+<tr><td><code>Applies-from Entry</code></td><td>Number of the entry it is applied from</td><td>Integer</td></tr>
+<tr><td><code>Invoice No.</code></td><td>Invoice number</td><td>Code (20)</td></tr>
+<tr><td><code>Unit Cost (Calculated)</code></td><td>Calculated unit cost</td><td>Decimal</td></tr>
+<tr><td><code>Unit Cost (Revalued)</code></td><td>Revalued unit cost</td><td>Decimal</td></tr>
+<tr><td><code>Applied Amount</code></td><td>Amount settled against other entries</td><td>Decimal</td></tr>
+<tr><td><code>Update Standard Cost</code></td><td>Update the standard cost</td><td>Boolean</td></tr>
+<tr><td><code>Amount (ACY)</code></td><td>Amount, in additional reporting currency</td><td>Decimal</td></tr>
+<tr><td><code>Correction</code></td><td>Corrective entry (debit/credit posted with a negative amount)</td><td>Boolean</td></tr>
+<tr><td><code>Adjustment</code></td><td>Adjustment entry for costs</td><td>Boolean</td></tr>
+<tr><td><code>Applies-to Value Entry</code></td><td>Value entry to apply to</td><td>Integer</td></tr>
+<tr><td><code>Invoice-to Source No.</code></td><td>Number of the billed party</td><td>Code (20)</td></tr>
+<tr><td><code>Type</code></td><td>Kind of record (0 Work Center, 1 Machine Center, 2 blank, 3 Resource)</td><td>Enum</td></tr>
+<tr><td><code>No.</code></td><td>Number that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Cap. Unit of Measure Code</code></td><td>Capacity unit of measure code</td><td>Code (10)</td></tr>
+<tr><td><code>Qty. per Cap. Unit of Measure</code></td><td>Base quantity per capacity unit of measure</td><td>Decimal</td></tr>
+<tr><td><code>Unit Cost Calculation</code></td><td>Account for unit cost (0 Time, 1 Units)</td><td>Enum</td></tr>
+<tr><td><code>Subcontracting</code></td><td>Subcontracting</td><td>Boolean</td></tr>
+<tr><td><code>Serial No.</code></td><td>Serial number of the individual unit</td><td>Code (50)</td></tr>
+<tr><td><code>Lot No.</code></td><td>Lot (batch) the goods belong to</td><td>Code (50)</td></tr>
+<tr><td><code>Warranty Date</code></td><td>Warranty expiration date</td><td>Date</td></tr>
+<tr><td><code>New Serial No.</code></td><td>Serial number after reclassification</td><td>Code (50)</td></tr>
+<tr><td><code>New Lot No.</code></td><td>Lot number after reclassification</td><td>Code (50)</td></tr>
+<tr><td><code>New Item Expiration Date</code></td><td>New expiration date</td><td>Date</td></tr>
+<tr><td><code>Item Expiration Date</code></td><td>Expiration date</td><td>Date</td></tr>
+<tr><td><code>Package No.</code></td><td>Package used in item tracking</td><td>Code (50)</td></tr>
+<tr><td><code>New Package No.</code></td><td>Package number after reclassification</td><td>Code (50)</td></tr>
+<tr><td><code>Return Reason Code</code></td><td>Code that explains why goods were returned</td><td>Code (10)</td></tr>
+<tr><td><code>Price Calculation Method</code></td><td>Price calculation method (0 blank, 1 Lowest Price)</td><td>Enum</td></tr>
+<tr><td><code>Warehouse Adjustment</code></td><td>Warehouse adjustment</td><td>Boolean</td></tr>
+<tr><td><code>Direct Transfer</code></td><td>Moved without an in-transit location</td><td>Boolean</td></tr>
+<tr><td><code>Phys Invt Counting Period Code</code></td><td>Counting period code</td><td>Code (10)</td></tr>
+<tr><td><code>Phys Invt Counting Period Type</code></td><td>Type of the counting period (0 blank, 1 Item, 2 SKU)</td><td>Option</td></tr>
+<tr><td><code>Overhead Rate</code></td><td>Fixed overhead amount added per unit</td><td>Decimal</td></tr>
+<tr><td><code>Single-Level Material Cost</code></td><td>Single-level material cost</td><td>Decimal</td></tr>
+<tr><td><code>Single-Level Capacity Cost</code></td><td>Single-level capacity cost</td><td>Decimal</td></tr>
+<tr><td><code>Single-Level Subcontrd. Cost</code></td><td>Single-level subcontracting cost</td><td>Decimal</td></tr>
+<tr><td><code>Single-Level Cap. Ovhd Cost</code></td><td>Single-level capacity overhead</td><td>Decimal</td></tr>
+<tr><td><code>Single-Level Mfg. Ovhd Cost</code></td><td>Single-level manufacturing overhead</td><td>Decimal</td></tr>
+<tr><td><code>Rolled-up Material Cost</code></td><td>Rolled-up material cost</td><td>Decimal</td></tr>
+<tr><td><code>Rolled-up Capacity Cost</code></td><td>Rolled-up capacity cost</td><td>Decimal</td></tr>
+<tr><td><code>Rolled-up Subcontracted Cost</code></td><td>Rolled-up subcontracting cost</td><td>Decimal</td></tr>
+<tr><td><code>Rolled-up Mfg. Ovhd Cost</code></td><td>Rolled-up manufacturing overhead</td><td>Decimal</td></tr>
+<tr><td><code>Rolled-up Cap. Overhead Cost</code></td><td>Rolled-up capacity overhead</td><td>Decimal</td></tr>
+<tr><td><code>Single-Lvl Mat. Non-Invt. Cost</code></td><td>Single-level non-inventory material cost</td><td>Decimal</td></tr>
+<tr><td><code>Rolled-up Mat. Non-Invt. Cost</code></td><td>Rolled-up non-inventory material cost</td><td>Decimal</td></tr>
+<tr><td><code>Operation No.</code></td><td>Step in the routing</td><td>Code (10)</td></tr>
+<tr><td><code>Concurrent Capacity</code></td><td>Concurrent capacities</td><td>Decimal</td></tr>
+<tr><td><code>Work Center No.</code></td><td>Work center where the operation is done</td><td>Code (20)</td></tr>
+<tr><td><code>Setup Time</code></td><td>Time needed to prepare the operation</td><td>Decimal</td></tr>
+<tr><td><code>Run Time</code></td><td>Time needed per unit or lot</td><td>Decimal</td></tr>
+<tr><td><code>Stop Time</code></td><td>Stop time</td><td>Decimal</td></tr>
+<tr><td><code>Output Quantity</code></td><td>Output quantity</td><td>Decimal</td></tr>
+<tr><td><code>Scrap Quantity</code></td><td>Scrap quantity</td><td>Decimal</td></tr>
+<tr><td><code>Setup Time (Base)</code></td><td>Setup time (in base unit)</td><td>Decimal</td></tr>
+<tr><td><code>Run Time (Base)</code></td><td>Run time (in base unit)</td><td>Decimal</td></tr>
+<tr><td><code>Stop Time (Base)</code></td><td>Stop time (in base unit)</td><td>Decimal</td></tr>
+<tr><td><code>Output Quantity (Base)</code></td><td>Output quantity (in base unit)</td><td>Decimal</td></tr>
+<tr><td><code>Scrap Quantity (Base)</code></td><td>Scrap quantity (in base unit)</td><td>Decimal</td></tr>
+<tr><td><code>Starting Time</code></td><td>Time of day it starts</td><td>Time</td></tr>
+<tr><td><code>Ending Time</code></td><td>Time of day it ends</td><td>Time</td></tr>
+<tr><td><code>Routing No.</code></td><td>Routing (list of operations) used in production</td><td>Code (20)</td></tr>
+<tr><td><code>Routing Reference No.</code></td><td>Links the operation to the production order lines</td><td>Integer</td></tr>
+<tr><td><code>Prod. Order Comp. Line No.</code></td><td>Component line number of the production order</td><td>Integer</td></tr>
+<tr><td><code>Finished</code></td><td>Finished</td><td>Boolean</td></tr>
+<tr><td><code>Stop Code</code></td><td>Stop code</td><td>Code (10)</td></tr>
+<tr><td><code>Scrap Code</code></td><td>Scrap code</td><td>Code (10)</td></tr>
+<tr><td><code>Work Center Group Code</code></td><td>Group the work center belongs to</td><td>Code (10)</td></tr>
+<tr><td><code>Work Shift Code</code></td><td>Work shift code</td><td>Code (10)</td></tr>
+<tr><td><code>Rev. Capacity Ledger Entry No.</code></td><td>Number of the capacity entry that was reversed</td><td>Integer</td></tr>
+<tr><td><code>Sust. Account No.</code></td><td>Sustainability account number; added by Sustainability</td><td>Code (20)</td></tr>
+<tr><td><code>Sust. Account Name</code></td><td>Sustainability account name; added by Sustainability</td><td>Text (100)</td></tr>
+<tr><td><code>Sust. Account Category</code></td><td>Sustainability account category; added by Sustainability</td><td>Code (20)</td></tr>
+<tr><td><code>Sust. Account Subcategory</code></td><td>Sustainability account subcategory; added by Sustainability</td><td>Code (20)</td></tr>
+<tr><td><code>Emission CO2</code></td><td>CO2 emission; added by Sustainability</td><td>Decimal</td></tr>
+<tr><td><code>Emission CH4</code></td><td>CH4 emission; added by Sustainability</td><td>Decimal</td></tr>
+<tr><td><code>Emission N2O</code></td><td>N2O emission; added by Sustainability</td><td>Decimal</td></tr>
+<tr><td><code>CO2e per Unit</code></td><td>CO2 equivalent per unit; added by Sustainability</td><td>Decimal</td></tr>
+<tr><td><code>Total CO2e</code></td><td>Total CO2 equivalent; added by Sustainability</td><td>Decimal</td></tr>
+<tr><td><code>EPR Fee per Unit</code></td><td>Extended producer responsibility fee per unit; added by Sustainability</td><td>Decimal</td></tr>
+<tr><td><code>Total EPR Fee</code></td><td>Total extended producer responsibility fee; added by Sustainability</td><td>Decimal</td></tr>
+<tr><td><code>Subc. Prod. Order No.</code></td><td>Production order number (subcontracting); added by Subcontracting</td><td>Code (20)</td></tr>
+<tr><td><code>Subc. Prod. Order Line No.</code></td><td>Production order line number (subcontracting); added by Subcontracting</td><td>Integer</td></tr>
+<tr><td><code>Subc. Purch. Order No.</code></td><td>Number of the subcontracting purchase order; added by Subcontracting</td><td>Code (20)</td></tr>
+<tr><td><code>Subc. Purch. Order Line No.</code></td><td>Line number of the subcontracting purchase order; added by Subcontracting</td><td>Integer</td></tr>
+<tr><td><code>Subc. Operation No.</code></td><td>Operation number for subcontracting; added by Subcontracting</td><td>Code (10)</td></tr>
+<tr><td><code>Service Transaction Type Code</code></td><td>Service transaction type code; added by Service Declaration</td><td>Code (20)</td></tr>
+<tr><td><code>Applicable For Serv. Decl.</code></td><td>Applicable for the service declaration; added by Service Declaration</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Journal Template Name</code></td><td><a href="Item_Journal_Template.html"><code>Item Journal Template</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>Item No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches No.; when Source Type = Customer</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>Matches No.; when Source Type = Vendor</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>Matches No.; when Source Type = Item</td></tr>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Inventory Posting Group</code></td><td><a href="Inventory_Posting_Group.html"><code>Inventory Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Source Posting Group</code></td><td><a href="Customer_Posting_Group.html"><code>Customer Posting Group</code></a></td><td>Matches Code; when Source Type = Customer</td></tr>
+<tr><td><code>Source Posting Group</code></td><td><a href="Vendor_Posting_Group.html"><code>Vendor Posting Group</code></a></td><td>Matches Code; when Source Type = Vendor</td></tr>
+<tr><td><code>Source Posting Group</code></td><td><a href="Inventory_Posting_Group.html"><code>Inventory Posting Group</code></a></td><td>Matches Code; when Source Type = Item</td></tr>
+<tr><td><code>Salespers./Purch. Code</code></td><td><a href="Salesperson_Purchaser.html"><code>Salesperson/Purchaser</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Source Code</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 1</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 2</td></tr>
+<tr><td><code>Shpt. Method Code</code></td><td><a href="Shipment_Method.html"><code>Shipment Method</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Journal Batch Name</code></td><td><a href="Item_Journal_Batch.html"><code>Item Journal Batch</code></a></td><td>Matches Name; Journal Template Name = Journal Template Name</td></tr>
+<tr><td><code>Reason Code</code></td><td><a href="Reason_Code.html"><code>Reason Code</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Transaction Type</code></td><td><a href="Transaction_Type.html"><code>Transaction Type</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Transport Method</code></td><td><a href="Transport_Method.html"><code>Transport Method</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>New Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>New Shortcut Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 1</td></tr>
+<tr><td><code>New Shortcut Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 2</td></tr>
+<tr><td><code>Last Item Ledger Entry No.</code></td><td><a href="Item_Ledger_Entry.html"><code>Item Ledger Entry</code></a></td><td>Matches Entry No.</td></tr>
+<tr><td><code>Gen. Bus. Posting Group</code></td><td><a href="Gen_Business_Posting_Group.html"><code>Gen. Business Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Gen. Prod. Posting Group</code></td><td><a href="Gen_Product_Posting_Group.html"><code>Gen. Product Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Entry/Exit Point</code></td><td><a href="Entry_Exit_Point.html"><code>Entry/Exit Point</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Area</code></td><td><a href="Area.html"><code>Area</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Transaction Specification</code></td><td><a href="Transaction_Specification.html"><code>Transaction Specification</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Posting No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Source Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Order No.</code></td><td><a href="Production_Order.html"><code>Production Order</code></a></td><td>Matches No.; when Order Type = Production</td></tr>
+<tr><td><code>Order Line No.</code></td><td><a href="Prod_Order_Line.html"><code>Prod. Order Line</code></a></td><td>Matches Line No.; Prod. Order No. = Order No.; when Order Type = Production</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Matches Dimension Set ID</td></tr>
+<tr><td><code>New Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Matches the key</td></tr>
+<tr><td><code>Variant Code</code></td><td><a href="Item_Variant.html"><code>Item Variant</code></a></td><td>Matches Code; Item No. = Item No.</td></tr>
+<tr><td><code>Bin Code</code></td><td><a href="Bin.html"><code>Bin</code></a></td><td>Matches Code; Location Code = Location Code; Item Filter = Item No.; Variant Filter = Variant Code; Entry Type = Purchase</td></tr>
+<tr><td><code>Bin Code</code></td><td><a href="Bin_Content.html"><code>Bin Content</code></a></td><td>Matches Bin Code; Location Code = Location Code; Item No. = Item No.; Variant Code = Variant Code; Entry Type = Purchase</td></tr>
+<tr><td><code>New Bin Code</code></td><td><a href="Bin.html"><code>Bin</code></a></td><td>Matches Code; Location Code = New Location Code; Item Filter = Item No.; Variant Filter = Variant Code</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td><a href="Item_Unit_of_Measure.html"><code>Item Unit of Measure</code></a></td><td>Matches Code; Item No. = Item No.</td></tr>
+<tr><td><code>Originally Ordered No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Originally Ordered Var. Code</code></td><td><a href="Item_Variant.html"><code>Item Variant</code></a></td><td>Matches Code; Item No. = Originally Ordered No.</td></tr>
+<tr><td><code>Item Category Code</code></td><td><a href="Item_Category.html"><code>Item Category</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Purchasing Code</code></td><td><a href="Purchasing.html"><code>Purchasing</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Item Reference Unit of Measure</code></td><td><a href="Item_Unit_of_Measure.html"><code>Item Unit of Measure</code></a></td><td>Matches Code; Item No. = Item No.</td></tr>
+<tr><td><code>Item Charge No.</code></td><td><a href="Item_Charge.html"><code>Item Charge</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Invoice-to Source No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches No.; when Source Type = Customer</td></tr>
+<tr><td><code>Invoice-to Source No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>Matches No.; when Source Type = Vendor</td></tr>
+<tr><td><code>No.</code></td><td><a href="Resource.html"><code>Resource</code></a></td><td>Matches No.; when Type = Resource</td></tr>
+<tr><td><code>No.</code></td><td><a href="Machine_Center.html"><code>Machine Center</code></a></td><td>Matches No.; when Type = Machine Center</td></tr>
+<tr><td><code>No.</code></td><td><a href="Work_Center.html"><code>Work Center</code></a></td><td>Matches No.; when Type = Work Center</td></tr>
+<tr><td><code>Cap. Unit of Measure Code</code></td><td><a href="Resource_Unit_of_Measure.html"><code>Resource Unit of Measure</code></a></td><td>Matches Code; Resource No. = No.; when Type = Resource</td></tr>
+<tr><td><code>Cap. Unit of Measure Code</code></td><td><a href="Capacity_Unit_of_Measure.html"><code>Capacity Unit of Measure</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Return Reason Code</code></td><td><a href="Return_Reason.html"><code>Return Reason</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Phys Invt Counting Period Code</code></td><td><a href="Phys_Invt_Counting_Period.html"><code>Phys. Invt. Counting Period</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Operation No.</code></td><td><a href="Prod_Order_Routing_Line.html"><code>Prod. Order Routing Line</code></a></td><td>Matches Operation No.; Prod. Order No. = Order No.; Routing No. = Routing No.; Routing Reference No. = Routing Reference No.; when Order Type = Production</td></tr>
+<tr><td><code>Work Center No.</code></td><td><a href="Work_Center.html"><code>Work Center</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Routing No.</code></td><td><a href="Routing_Header.html"><code>Routing Header</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Prod. Order Comp. Line No.</code></td><td><a href="Prod_Order_Component.html"><code>Prod. Order Component</code></a></td><td>Matches Line No.; Prod. Order No. = Order No.; Prod. Order Line No. = Order Line No.; when Order Type = Production</td></tr>
+<tr><td><code>Stop Code</code></td><td><a href="Stop.html"><code>Stop</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Scrap Code</code></td><td><a href="Scrap.html"><code>Scrap</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Work Center Group Code</code></td><td><a href="Work_Center_Group.html"><code>Work Center Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Work Shift Code</code></td><td><a href="Work_Shift.html"><code>Work Shift</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Rev. Capacity Ledger Entry No.</code></td><td><a href="Capacity_Ledger_Entry.html"><code>Capacity Ledger Entry</code></a></td><td>Matches Entry No.</td></tr>
+<tr><td><code>Sust. Account No.</code></td><td><a href="Sustainability_Account.html"><code>Sustainability Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Sust. Account Category</code></td><td><a href="Sustain_Account_Category.html"><code>Sustain. Account Category</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Sust. Account Subcategory</code></td><td><a href="Sustain_Account_Subcategory.html"><code>Sustain. Account Subcategory</code></a></td><td>Matches Code; Category Code = Sust. Account Category</td></tr>
+<tr><td><code>Subc. Purch. Order No.</code></td><td><a href="Purchase_Header.html"><code>Purchase Header</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Subc. Purch. Order Line No.</code></td><td><a href="Purchase_Line.html"><code>Purchase Line</code></a></td><td>Matches Line No.; Document No. = Subc. Purch. Order No.</td></tr>
+<tr><td><code>Service Transaction Type Code</code></td><td><a href="Service_Transaction_Type.html"><code>Service Transaction Type</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/08-stok.md#item-journal-line">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Item_Journal_Line.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

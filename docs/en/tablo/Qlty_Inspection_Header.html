@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Qlty. Inspection Header table: Quality inspections | Business Central</title>
+<meta name="description" content="Business Central table Qlty. Inspection Header: Quality inspections. Descriptions and types of its 50 fields: No., Re-inspection No., Most Recent Re-inspection, Template Code, Description, Status.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Qlty_Inspection_Header.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Qlty_Inspection_Header.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Qlty_Inspection_Header.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Qlty. Inspection Header", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Qlty_Inspection_Header.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m25">Quality Management</a></nav>
+<h1><code>Qlty. Inspection Header</code> table</h1>
+<p>Quality inspections. Part of the Quality Management module in the Business Central database.</p>
+<p class="not">Table number 20405. SQL name: <code>[COMPANY NAME$Qlty_ Inspection Header$bc7b3891-f61b-4883-bbb3-384cdef88bec]</code> (Quality Management app).</p>
+<p>Primary key: <code>No., Re-inspection No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Number that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Re-inspection No.</code></td><td>Sequence of the re-inspection (0: first inspection)</td><td>Integer</td></tr>
+<tr><td><code>Most Recent Re-inspection</code></td><td>Most recent re-inspection</td><td>Boolean</td></tr>
+<tr><td><code>Template Code</code></td><td>Template it is based on</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (250)</td></tr>
+<tr><td><code>Status</code></td><td>Stage the record is in (0 Open, 1 Finished)</td><td>Enum</td></tr>
+<tr><td><code>Source Quantity (Base)</code></td><td>Quantity on the source document (in base unit)</td><td>Decimal</td></tr>
+<tr><td><code>Pass Quantity</code></td><td>Quantity that passed</td><td>Decimal</td></tr>
+<tr><td><code>Fail Quantity</code></td><td>Quantity that failed</td><td>Decimal</td></tr>
+<tr><td><code>Sample Size</code></td><td>Sample size</td><td>Integer</td></tr>
+<tr><td><code>Assigned User ID</code></td><td>Assigned user</td><td>Code (50)</td></tr>
+<tr><td><code>Planned Start Date</code></td><td>Planned starting date</td><td>DateTime</td></tr>
+<tr><td><code>Finished Date</code></td><td>Date it was finished</td><td>DateTime</td></tr>
+<tr><td><code>Finished By User ID</code></td><td>User who finished it</td><td>Code (50)</td></tr>
+<tr><td><code>Result Code</code></td><td>Result code</td><td>Code (20)</td></tr>
+<tr><td><code>Result Description</code></td><td>Description of the result; FlowField, not in SQL, calculated from Qlty. Inspection Result</td><td>Text (100)</td></tr>
+<tr><td><code>Evaluation Sequence</code></td><td>Evaluation sequence</td><td>Integer</td></tr>
+<tr><td><code>Location Code</code></td><td>Location (warehouse) code</td><td>Code (10)</td></tr>
+<tr><td><code>Most Recent Picture</code></td><td>Most recent image</td><td>Media</td></tr>
+<tr><td><code>Existing Inspections This Rec.</code></td><td>Number of inspections for this record; FlowField, not in SQL, calculated from Qlty. Inspection Header</td><td>Integer</td></tr>
+<tr><td><code>Existing Inspections This Item</code></td><td>Number of inspections for this item; FlowField, not in SQL, calculated from Qlty. Inspection Header</td><td>Integer</td></tr>
+<tr><td><code>Source Table No.</code></td><td>Number of the source table</td><td>Integer</td></tr>
+<tr><td><code>Source Table Name</code></td><td>Name of the source table; FlowField, not in SQL, calculated from AllObjWithCaption</td><td>Text (249)</td></tr>
+<tr><td><code>Source Type</code></td><td>Type of record it comes from</td><td>Integer</td></tr>
+<tr><td><code>Source Sub Type</code></td><td>Source subtype</td><td>Integer</td></tr>
+<tr><td><code>Source Document No.</code></td><td>Number of the source document</td><td>Code (20)</td></tr>
+<tr><td><code>Source Document Line No.</code></td><td>Line number in the source document</td><td>Integer</td></tr>
+<tr><td><code>Source Task No.</code></td><td>Operation number in the source</td><td>Code (20)</td></tr>
+<tr><td><code>Source Item No.</code></td><td>Item number in the source</td><td>Code (20)</td></tr>
+<tr><td><code>Source Variant Code</code></td><td>Variant code in the source</td><td>Code (10)</td></tr>
+<tr><td><code>Source Serial No.</code></td><td>Serial number in the source</td><td>Code (50)</td></tr>
+<tr><td><code>Source Lot No.</code></td><td>Lot number in the source</td><td>Code (50)</td></tr>
+<tr><td><code>Source Package No.</code></td><td>Package number in the source</td><td>Code (50)</td></tr>
+<tr><td><code>Trigger Record Table No.</code></td><td>Number of the table that triggered the inspection</td><td>Integer</td></tr>
+<tr><td><code>Trigger RecordId</code></td><td>RecordID of the record that triggered the inspection</td><td>RecordId</td></tr>
+<tr><td><code>Source Record Table No.</code></td><td>Table number of the source record</td><td>Integer</td></tr>
+<tr><td><code>Source RecordId</code></td><td>RecordID of the source record</td><td>RecordId</td></tr>
+<tr><td><code>Source RecordId 2</code></td><td>RecordID of the second source record</td><td>RecordId</td></tr>
+<tr><td><code>Source RecordId 3</code></td><td>RecordID of the third source record</td><td>RecordId</td></tr>
+<tr><td><code>Source RecordId 4</code></td><td>RecordID of the fourth source record</td><td>RecordId</td></tr>
+<tr><td><code>Source Custom 1</code></td><td>Custom value 1 from the source</td><td>Text (60)</td></tr>
+<tr><td><code>Source Custom 2</code></td><td>Custom value 2 from the source</td><td>Text (60)</td></tr>
+<tr><td><code>Source Custom 3</code></td><td>Custom value 3 from the source</td><td>Text (60)</td></tr>
+<tr><td><code>Source Custom 4</code></td><td>Custom value 4 from the source</td><td>Text (60)</td></tr>
+<tr><td><code>Source Custom 5</code></td><td>Custom value 5 from the source</td><td>Text (60)</td></tr>
+<tr><td><code>Source Custom 6</code></td><td>Custom value 6 from the source</td><td>Text (60)</td></tr>
+<tr><td><code>Source Custom 7</code></td><td>Custom value 7 from the source</td><td>Integer</td></tr>
+<tr><td><code>Source Custom 8</code></td><td>Custom value 8 from the source</td><td>Integer</td></tr>
+<tr><td><code>Source Custom 9</code></td><td>Custom value 9 from the source</td><td>Decimal</td></tr>
+<tr><td><code>Source Custom 10</code></td><td>Custom value 10 from the source</td><td>Decimal</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Template Code</code></td><td><a href="Qlty_Inspection_Template_Hdr_.html"><code>Qlty. Inspection Template Hdr.</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Assigned User ID</code></td><td><a href="User.html"><code>User</code></a></td><td>Matches User Name</td></tr>
+<tr><td><code>Result Code</code></td><td><a href="Qlty_Inspection_Result.html"><code>Qlty. Inspection Result</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Source Item No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Source Variant Code</code></td><td><a href="Item_Variant.html"><code>Item Variant</code></a></td><td>Matches Code; Item No. = Source Item No.</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Transfer_Header.html"><code>Transfer Header</code></a>, <a href="Transfer_Shipment_Header.html"><code>Transfer Shipment Header</code></a>, <a href="Transfer_Receipt_Header.html"><code>Transfer Receipt Header</code></a>, <a href="Direct_Trans_Header.html"><code>Direct Trans. Header</code></a>, <a href="Qlty_I_Result_Condit_Conf_.html"><code>Qlty. I. Result Condit. Conf.</code></a>, <a href="Qlty_Inspection_Line.html"><code>Qlty. Inspection Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/26-kalite.md#qlty-inspection-header">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Qlty_Inspection_Header.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

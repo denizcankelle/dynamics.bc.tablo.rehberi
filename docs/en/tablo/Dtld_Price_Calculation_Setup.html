@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dtld. Price Calculation Setup table: Details of a price calculation method by customer or product | Business Central</title>
+<meta name="description" content="Business Central table Dtld. Price Calculation Setup: Details of a price calculation method by customer or product. Descriptions and types of its 14 fields: Line No., Setup Code, Method, Type, Asset Type, Asset No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Dtld_Price_Calculation_Setup.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Dtld_Price_Calculation_Setup.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Dtld_Price_Calculation_Setup.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Dtld. Price Calculation Setup", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Dtld_Price_Calculation_Setup.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m6">Pricing and Discounts</a></nav>
+<h1><code>Dtld. Price Calculation Setup</code> table</h1>
+<p>Details of a price calculation method by customer or product. Part of the Pricing and Discounts module in the Business Central database.</p>
+<p class="not">Table number 7008. SQL name: <code>[COMPANY NAME$Dtld_ Price Calculation Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Dtld_ Price Calculation Setup]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Line No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Line No.</code></td><td>Line number that keeps the lines in order</td><td>Integer</td></tr>
+<tr><td><code>Setup Code</code></td><td>Setup code</td><td>Code (100)</td></tr>
+<tr><td><code>Method</code></td><td>Method (0 blank, 1 Lowest Price)</td><td>Enum</td></tr>
+<tr><td><code>Type</code></td><td>Kind of record (0 Any, 1 Sale, 2 Purchase)</td><td>Enum</td></tr>
+<tr><td><code>Asset Type</code></td><td>Product type (0 (All), 10 Item, 20 Item Discount Group, 30 Resource, 40 Resource Group, 50 Service Cost, 60 G/L Account)</td><td>Enum</td></tr>
+<tr><td><code>Asset No.</code></td><td>Product number</td><td>Code (20)</td></tr>
+<tr><td><code>Source Group</code></td><td>Source group (0 (All), 11 Customer, 21 Vendor, 31 Project)</td><td>Enum</td></tr>
+<tr><td><code>Source Type</code></td><td>Type of record it comes from (0 (All), 10 All Customers, 11 Customer, 12 Customer Price Group, 13 Customer Disc. Group, 20 All Vendors, 21 Vendor, 30 All Projects, 31 Project, 32 Project Task, 50 Campaign, 51 Contact)</td><td>Enum</td></tr>
+<tr><td><code>Source No.</code></td><td>Number of the source or resource</td><td>Code (20)</td></tr>
+<tr><td><code>Implementation</code></td><td>Implementation used (0 Not Defined, 7002 Business Central (Version 16.0), 7003 Business Central (Version 15.0))</td><td>Enum</td></tr>
+<tr><td><code>Group Id</code></td><td>Group identifier</td><td>Code (100)</td></tr>
+<tr><td><code>Enabled</code></td><td>In use at the moment</td><td>Boolean</td></tr>
+<tr><td><code>Product No.</code></td><td>Product number (selection field)</td><td>Code (20)</td></tr>
+<tr><td><code>Assign-to No.</code></td><td>Number of the assigned party</td><td>Code (20)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Setup Code</code></td><td><a href="Price_Calculation_Setup.html"><code>Price Calculation Setup</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Product No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>Matches No.; No. = Product No.; when Asset Type = Item</td></tr>
+<tr><td><code>Product No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.; when Asset Type = G/L Account</td></tr>
+<tr><td><code>Product No.</code></td><td><a href="Resource.html"><code>Resource</code></a></td><td>Matches No.; when Asset Type = Resource</td></tr>
+<tr><td><code>Product No.</code></td><td><a href="Resource_Group.html"><code>Resource Group</code></a></td><td>Matches No.; when Asset Type = Resource Group</td></tr>
+<tr><td><code>Product No.</code></td><td><a href="Item_Discount_Group.html"><code>Item Discount Group</code></a></td><td>Matches Code; when Asset Type = Item Discount Group</td></tr>
+<tr><td><code>Product No.</code></td><td><a href="Service_Cost.html"><code>Service Cost</code></a></td><td>Matches Code; when Asset Type = Service Cost</td></tr>
+<tr><td><code>Assign-to No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches No.; when Source Type = Customer</td></tr>
+<tr><td><code>Assign-to No.</code></td><td><a href="Job.html"><code>Job</code></a></td><td>Matches No.; when Source Type = Job</td></tr>
+<tr><td><code>Assign-to No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>Matches No.; when Source Type = Vendor</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/07-fiyat.md#dtld-price-calculation-setup">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Dtld_Price_Calculation_Setup.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

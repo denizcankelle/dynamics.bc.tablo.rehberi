@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Master Data Management Setup table: Setup for synchronizing master data between companies (single row) | Business Central</title>
+<meta name="description" content="Business Central table Master Data Management Setup: Setup for synchronizing master data between companies (single row). Descriptions and types of its 13 fields: Primary Key, Is Enabled, Company Name, Delay Job Scheduling, Source Environment Name, Source Environment URL.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Master_Data_Management_Setup.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Master_Data_Management_Setup.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Master_Data_Management_Setup.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Master Data Management Setup", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Master_Data_Management_Setup.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m28">Other Official Extensions</a></nav>
+<h1><code>Master Data Management Setup</code> table</h1>
+<p>Setup for synchronizing master data between companies (single row). Part of the Other Official Extensions module in the Business Central database.</p>
+<p class="not">Table number 7230. SQL name: <code>[COMPANY NAME$Master Data Management Setup$a01864f8-9c3f-42f6-8328-8d7be1ce3e20]</code> (Master Data Management app).</p>
+<p>Primary key: <code>Primary Key</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Primary Key</code></td><td>Primary key (the table has a single row, the value is blank)</td><td>Code (20)</td></tr>
+<tr><td><code>Is Enabled</code></td><td>Connection is on</td><td>Boolean</td></tr>
+<tr><td><code>Company Name</code></td><td>Name of the company the record belongs to</td><td>Text (30)</td></tr>
+<tr><td><code>Delay Job Scheduling</code></td><td>Delay the synchronization job</td><td>Boolean</td></tr>
+<tr><td><code>Source Environment Name</code></td><td>Name of the source environment</td><td>Text (100)</td></tr>
+<tr><td><code>Source Environment URL</code></td><td>Address of the source environment</td><td>Text (250)</td></tr>
+<tr><td><code>Source Company Name</code></td><td>Name of the source company</td><td>Text (100)</td></tr>
+<tr><td><code>Source OAuth Client Id</code></td><td>OAuth client ID for the source environment</td><td>Text (100)</td></tr>
+<tr><td><code>Source Client Secret Key</code></td><td>Storage ID of the client secret</td><td>Guid</td></tr>
+<tr><td><code>Source Client Certificate Key</code></td><td>Storage ID of the client certificate</td><td>Guid</td></tr>
+<tr><td><code>Source Cert. Password Key</code></td><td>Storage ID of the certificate password</td><td>Guid</td></tr>
+<tr><td><code>Source Cert. Thumbprint</code></td><td>Thumbprint of the certificate</td><td>Text (50)</td></tr>
+<tr><td><code>Source Cert. Expiration Date</code></td><td>Expiration date of the certificate</td><td>DateTime</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Company Name</code></td><td><a href="Company.html"><code>Company</code></a></td><td>Matches Name</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/29-diger-eklentiler.md#master-data-management-setup">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Master_Data_Management_Setup.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

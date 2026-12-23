@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Attachment table: CRM attachments | Business Central</title>
+<meta name="description" content="Business Central table Attachment: CRM attachments. Descriptions and types of its 13 fields: No., Attachment File, Storage Type, Storage Pointer, File Extension, Read Only.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Attachment.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Attachment.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Attachment.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Attachment", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Attachment.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m15">CRM and Relationship Management</a></nav>
+<h1><code>Attachment</code> table</h1>
+<p>CRM attachments. Part of the CRM and Relationship Management module in the Business Central database.</p>
+<p class="not">Table number 5062. SQL name: <code>[COMPANY NAME$Attachment$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Attachment]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Number that identifies the record</td><td>Integer</td></tr>
+<tr><td><code>Attachment File</code></td><td>Attachment file</td><td>Blob</td></tr>
+<tr><td><code>Storage Type</code></td><td>Storage type (0 Embedded, 1 Disk File, 2 Exchange Storage)</td><td>Enum</td></tr>
+<tr><td><code>Storage Pointer</code></td><td>Storage location</td><td>Text (250)</td></tr>
+<tr><td><code>File Extension</code></td><td>File name extension</td><td>Text (250)</td></tr>
+<tr><td><code>Read Only</code></td><td>Read-only</td><td>Boolean</td></tr>
+<tr><td><code>Last Date Modified</code></td><td>Date last changed</td><td>Date</td></tr>
+<tr><td><code>Last Time Modified</code></td><td>Time last changed</td><td>Time</td></tr>
+<tr><td><code>Merge Source</code></td><td>Merge source</td><td>Blob</td></tr>
+<tr><td><code>Email Message ID</code></td><td>Email message number</td><td>Blob</td></tr>
+<tr><td><code>Email Entry ID</code></td><td>Email entry number</td><td>Blob</td></tr>
+<tr><td><code>Email Message Checksum</code></td><td>Email checksum value</td><td>Integer</td></tr>
+<tr><td><code>Email Message Url</code></td><td>Email link</td><td>Blob</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Interaction_Log_Entry.html"><code>Interaction Log Entry</code></a>, <a href="Segment_Line.html"><code>Segment Line</code></a>, <a href="To_do_Interaction_Language.html"><code>To-do Interaction Language</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/16-crm.md#attachment">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Attachment.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

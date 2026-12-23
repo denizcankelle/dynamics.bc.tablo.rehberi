@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Price Calculation Setup table: Settings of the price calculation methods | Business Central</title>
+<meta name="description" content="Business Central table Price Calculation Setup: Settings of the price calculation methods. Descriptions and types of its 9 fields: Code, Method, Type, Asset Type, Details, Group Id.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Price_Calculation_Setup.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Price_Calculation_Setup.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Price_Calculation_Setup.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Price Calculation Setup", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Price_Calculation_Setup.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m6">Pricing and Discounts</a></nav>
+<h1><code>Price Calculation Setup</code> table</h1>
+<p>Settings of the price calculation methods. Part of the Pricing and Discounts module in the Business Central database.</p>
+<p class="not">Table number 7006. SQL name: <code>[COMPANY NAME$Price Calculation Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Price Calculation Setup]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Code</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Code</code></td><td>Short code that identifies the record</td><td>Code (100)</td></tr>
+<tr><td><code>Method</code></td><td>Method (0 blank, 1 Lowest Price)</td><td>Enum</td></tr>
+<tr><td><code>Type</code></td><td>Kind of record (0 Any, 1 Sale, 2 Purchase)</td><td>Enum</td></tr>
+<tr><td><code>Asset Type</code></td><td>Product type (0 (All), 10 Item, 20 Item Discount Group, 30 Resource, 40 Resource Group, 50 Service Cost, 60 G/L Account)</td><td>Enum</td></tr>
+<tr><td><code>Details</code></td><td>Number of detail lines; FlowField, not in SQL, calculated from Dtld. Price Calculation Setup</td><td>Integer</td></tr>
+<tr><td><code>Group Id</code></td><td>Group identifier</td><td>Code (100)</td></tr>
+<tr><td><code>Implementation</code></td><td>Implementation used (0 Not Defined, 7002 Business Central (Version 16.0), 7003 Business Central (Version 15.0))</td><td>Enum</td></tr>
+<tr><td><code>Enabled</code></td><td>In use at the moment</td><td>Boolean</td></tr>
+<tr><td><code>Default</code></td><td>Used when nothing else is chosen</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Dtld_Price_Calculation_Setup.html"><code>Dtld. Price Calculation Setup</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/07-fiyat.md#price-calculation-setup">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Price_Calculation_Setup.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

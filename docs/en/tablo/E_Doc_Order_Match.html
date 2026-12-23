@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>E-Doc. Order Match table: Matching of e-document lines to order lines | Business Central</title>
+<meta name="description" content="Business Central table E-Doc. Order Match: Matching of e-document lines to order lines. Descriptions and types of its 14 fields: Document Order No., Document Line No., E-Document Entry No., E-Document Line No., Quantity, E-Document Direct Unit Cost.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/E_Doc_Order_Match.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/E_Doc_Order_Match.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/E_Doc_Order_Match.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "E-Doc. Order Match", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/E_Doc_Order_Match.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m21">Electronic Documents</a></nav>
+<h1><code>E-Doc. Order Match</code> table</h1>
+<p>Matching of e-document lines to order lines. Part of the Electronic Documents module in the Business Central database.</p>
+<p class="not">Table number 6164. SQL name: <code>[COMPANY NAME$E-Doc_ Order Match$e1d97edc-c239-46b4-8d84-6368bdf67c8b]</code> (E-Document Core app).</p>
+<p>Primary key: <code>Document Order No., Document Line No., E-Document Entry No., E-Document Line No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Document Order No.</code></td><td>Number of the order it belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Document Line No.</code></td><td>Line in the document it belongs to</td><td>Integer</td></tr>
+<tr><td><code>E-Document Entry No.</code></td><td>Entry of the e-document it belongs to</td><td>Integer</td></tr>
+<tr><td><code>E-Document Line No.</code></td><td>E-document line number</td><td>Integer</td></tr>
+<tr><td><code>Quantity</code></td><td>Number of units; to be removed</td><td>Integer</td></tr>
+<tr><td><code>E-Document Direct Unit Cost</code></td><td>Unit price in the e-document</td><td>Decimal</td></tr>
+<tr><td><code>PO Direct Unit Cost</code></td><td>Unit price on the order</td><td>Decimal</td></tr>
+<tr><td><code>Line Discount %</code></td><td>Discount percentage on the line</td><td>Decimal</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td>Code of the unit the quantity is in</td><td>Code (20)</td></tr>
+<tr><td><code>E-Document Description</code></td><td>Description in the e-document</td><td>Text (100)</td></tr>
+<tr><td><code>PO Description</code></td><td>Description on the order</td><td>Text (100)</td></tr>
+<tr><td><code>Fully Matched</code></td><td>Fully matched</td><td>Boolean</td></tr>
+<tr><td><code>Precise Quantity</code></td><td>Unrounded quantity</td><td>Decimal</td></tr>
+<tr><td><code>Learn Matching Rule</code></td><td>Learn the match as a rule</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Document Order No.</code></td><td><a href="Purchase_Header.html"><code>Purchase Header</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Document Line No.</code></td><td><a href="Purchase_Line.html"><code>Purchase Line</code></a></td><td>Matches Line No.; Document No. = Document Order No.</td></tr>
+<tr><td><code>E-Document Entry No.</code></td><td><a href="E_Document.html"><code>E-Document</code></a></td><td>Matches Entry No</td></tr>
+<tr><td><code>E-Document Line No.</code></td><td><a href="E_Doc_Imported_Line.html"><code>E-Doc. Imported Line</code></a></td><td>Matches Line No.; E-Document Entry No. = E-Document Entry No.</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/22-e-belge.md#e-doc-order-match">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/E_Doc_Order_Match.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

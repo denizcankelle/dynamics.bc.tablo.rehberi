@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>General Ledger Setup table: General ledger setup (single row) | Business Central</title>
+<meta name="description" content="Business Central table General Ledger Setup: General ledger setup (single row). Descriptions and types of its 116 fields: Primary Key, Allow Posting From, Allow Posting To, Register Time, Allow Deferral Posting From, Allow Deferral Posting To.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/General_Ledger_Setup.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/General_Ledger_Setup.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/General_Ledger_Setup.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "General Ledger Setup", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/General_Ledger_Setup.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m0">Finance and General Ledger</a></nav>
+<h1><code>General Ledger Setup</code> table</h1>
+<p>General ledger setup (single row). Part of the Finance and General Ledger module in the Business Central database.</p>
+<p class="not">Table number 98. SQL name: <code>[COMPANY NAME$General Ledger Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$General Ledger Setup]</code> in NAV (if that version has it).</p>
+<p class="not">Fields added by official extensions are at the end of the list; they exist only if the extension is installed. In SQL, the app ID is appended to the column name: Subscription Billing <code>$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c</code>; Withholding Tax <code>$c31ee575-3fc7-4388-98ee-d75aa2fc5f87</code>.</p>
+<p>Primary key: <code>Primary Key</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Primary Key</code></td><td>Primary key (the table has a single row, the value is blank)</td><td>Code (10)</td></tr>
+<tr><td><code>Allow Posting From</code></td><td>First date posting is allowed</td><td>Date</td></tr>
+<tr><td><code>Allow Posting To</code></td><td>Last date posting is allowed</td><td>Date</td></tr>
+<tr><td><code>Register Time</code></td><td>Register the user&#x27;s time</td><td>Boolean</td></tr>
+<tr><td><code>Allow Deferral Posting From</code></td><td>First date deferral posting is allowed</td><td>Date</td></tr>
+<tr><td><code>Allow Deferral Posting To</code></td><td>Last date deferral posting is allowed</td><td>Date</td></tr>
+<tr><td><code>VAT Reporting Date</code></td><td>Default for the VAT reporting date (0 Posting Date, 1 Document Date)</td><td>Enum</td></tr>
+<tr><td><code>VAT Reporting Date Usage</code></td><td>How the VAT reporting date is used (0 Enabled, 1 Enabled (Prevent modification), 2 Disabled)</td><td>Enum</td></tr>
+<tr><td><code>Pmt. Disc. Excl. VAT</code></td><td>Payment discount is calculated excluding VAT</td><td>Boolean</td></tr>
+<tr><td><code>Date Filter</code></td><td>Date filter; FlowFilter, not in SQL</td><td>Date</td></tr>
+<tr><td><code>Global Dimension 1 Filter</code></td><td>Filter on global dimension 1; FlowFilter, not in SQL</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 2 Filter</code></td><td>Filter on global dimension 2; FlowFilter, not in SQL</td><td>Code (20)</td></tr>
+<tr><td><code>Cust. Balances Due</code></td><td>Customer balance due; FlowField, not in SQL, calculated from Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Vendor Balances Due</code></td><td>Vendor balance due; FlowField, not in SQL, calculated from Detailed Vendor Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Unrealized VAT</code></td><td>Unrealized VAT is used</td><td>Boolean</td></tr>
+<tr><td><code>Adjust for Payment Disc.</code></td><td>VAT is adjusted for payment discounts</td><td>Boolean</td></tr>
+<tr><td><code>Post with Job Queue</code></td><td>Post with the job queue</td><td>Boolean</td></tr>
+<tr><td><code>Job Queue Category Code</code></td><td>Jobs in the same category do not run at the same time</td><td>Code (10)</td></tr>
+<tr><td><code>Job Queue Priority for Post</code></td><td>Priority of the posting job</td><td>Integer</td></tr>
+<tr><td><code>Post &amp; Print with Job Queue</code></td><td>Post and print with the job queue</td><td>Boolean</td></tr>
+<tr><td><code>Job Q. Prio. for Post &amp; Print</code></td><td>Priority of the post-and-print job</td><td>Integer</td></tr>
+<tr><td><code>Notify On Success</code></td><td>Notify on success</td><td>Boolean</td></tr>
+<tr><td><code>Mark Cr. Memos as Corrections</code></td><td>Post credit memos as corrections</td><td>Boolean</td></tr>
+<tr><td><code>Local Address Format</code></td><td>Local address format (0 Post Code+City, 1 City+Post Code, 2 City+County+Post Code, 3 Blank Line+Post Code+City)</td><td>Option</td></tr>
+<tr><td><code>Inv. Rounding Precision (LCY)</code></td><td>Rounding precision for invoices, in local currency</td><td>Decimal</td></tr>
+<tr><td><code>Inv. Rounding Type (LCY)</code></td><td>Rounding type for invoices (0 Nearest, 1 Up, 2 Down), in local currency</td><td>Option</td></tr>
+<tr><td><code>Local Cont. Addr. Format</code></td><td>Contact address format for the local country (0 First, 1 After Company Name, 2 Last)</td><td>Option</td></tr>
+<tr><td><code>Report Output Type</code></td><td>Report output type (0 PDF, 3 Print)</td><td>Enum</td></tr>
+<tr><td><code>Bank Account Nos.</code></td><td>Number series for bank accounts</td><td>Code (20)</td></tr>
+<tr><td><code>Spend Request No. Series</code></td><td>Number series for spend requests</td><td>Code (20)</td></tr>
+<tr><td><code>Summarize G/L Entries</code></td><td>Summarize G/L entries</td><td>Boolean</td></tr>
+<tr><td><code>Amount Decimal Places</code></td><td>Decimal places in amounts</td><td>Text (5)</td></tr>
+<tr><td><code>Unit-Amount Decimal Places</code></td><td>Decimal places in unit amounts</td><td>Text (5)</td></tr>
+<tr><td><code>Additional Reporting Currency</code></td><td>Additional reporting currency</td><td>Code (10)</td></tr>
+<tr><td><code>VAT Tolerance %</code></td><td>VAT tolerance (%)</td><td>Decimal</td></tr>
+<tr><td><code>EMU Currency</code></td><td>Member of the euro area</td><td>Boolean</td></tr>
+<tr><td><code>LCY Code</code></td><td>Code of the local currency</td><td>Code (10)</td></tr>
+<tr><td><code>VAT Exchange Rate Adjustment</code></td><td>VAT exchange rate adjustment (0 No Adjustment, 1 Adjust Amount, 2 Adjust Additional-Currency Amount)</td><td>Enum</td></tr>
+<tr><td><code>Amount Rounding Precision</code></td><td>Rounding precision for amounts</td><td>Decimal</td></tr>
+<tr><td><code>Unit-Amount Rounding Precision</code></td><td>Rounding precision for unit amounts</td><td>Decimal</td></tr>
+<tr><td><code>Appln. Rounding Precision</code></td><td>Rounding precision for applications</td><td>Decimal</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td>Value code of global dimension 1</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td>Value code of global dimension 2</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td>Value code of shortcut dimension 1</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td>Value code of shortcut dimension 2</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 3 Code</code></td><td>Value code of shortcut dimension 3</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 4 Code</code></td><td>Value code of shortcut dimension 4</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 5 Code</code></td><td>Value code of shortcut dimension 5</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 6 Code</code></td><td>Value code of shortcut dimension 6</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 7 Code</code></td><td>Value code of shortcut dimension 7</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 8 Code</code></td><td>Value code of shortcut dimension 8</td><td>Code (20)</td></tr>
+<tr><td><code>Max. VAT Difference Allowed</code></td><td>Maximum VAT difference allowed</td><td>Decimal</td></tr>
+<tr><td><code>VAT Rounding Type</code></td><td>VAT rounding type (0 Nearest, 1 Up, 2 Down)</td><td>Option</td></tr>
+<tr><td><code>Pmt. Disc. Tolerance Posting</code></td><td>Payment discount tolerance posting (0 Payment Tolerance Accounts, 1 Payment Discount Accounts)</td><td>Option</td></tr>
+<tr><td><code>Payment Discount Grace Period</code></td><td>Grace period for payment discounts</td><td>DateFormula</td></tr>
+<tr><td><code>Payment Tolerance %</code></td><td>Payment tolerance (%)</td><td>Decimal</td></tr>
+<tr><td><code>Max. Payment Tolerance Amount</code></td><td>Maximum payment tolerance amount</td><td>Decimal</td></tr>
+<tr><td><code>Allow G/L Acc. Deletion Before</code></td><td>Accounts with entries before this date can be deleted</td><td>Date</td></tr>
+<tr><td><code>Check G/L Account Usage</code></td><td>Check account usage before deleting</td><td>Boolean</td></tr>
+<tr><td><code>Payment Tolerance Posting</code></td><td>Payment tolerance posting (0 Payment Tolerance Accounts, 1 Payment Discount Accounts)</td><td>Option</td></tr>
+<tr><td><code>Pmt. Disc. Tolerance Warning</code></td><td>Payment discount tolerance warning</td><td>Boolean</td></tr>
+<tr><td><code>Payment Tolerance Warning</code></td><td>Payment tolerance warning</td><td>Boolean</td></tr>
+<tr><td><code>Last IC Transaction No.</code></td><td>Last intercompany transaction number</td><td>Integer</td></tr>
+<tr><td><code>Bill-to/Sell-to VAT Calc.</code></td><td>Whether VAT follows the bill-to or the sell-to customer (0 Bill-to/Pay-to No., 1 Sell-to/Buy-from No.)</td><td>Enum</td></tr>
+<tr><td><code>Block Deletion of G/L Accounts</code></td><td>Block deletion of G/L accounts</td><td>Boolean</td></tr>
+<tr><td><code>Fin. Rep. for Balance Sheet</code></td><td>Financial report for the balance sheet</td><td>Code (10)</td></tr>
+<tr><td><code>Fin. Rep. for Income Stmt.</code></td><td>Financial report for the income statement</td><td>Code (10)</td></tr>
+<tr><td><code>Fin. Rep. for Cash Flow Stmt</code></td><td>Financial report for the cash flow statement</td><td>Code (10)</td></tr>
+<tr><td><code>Fin. Rep. for Retained Earn.</code></td><td>Financial report for retained earnings</td><td>Code (10)</td></tr>
+<tr><td><code>Tax Invoice Renaming Threshold</code></td><td>Renaming threshold for tax invoices</td><td>Decimal</td></tr>
+<tr><td><code>Req.Country/Reg. Code in Addr.</code></td><td>Country/region code is mandatory in addresses</td><td>Boolean</td></tr>
+<tr><td><code>Print VAT specification in LCY</code></td><td>Print the VAT breakdown in local currency</td><td>Boolean</td></tr>
+<tr><td><code>Prepayment Unrealized VAT</code></td><td>Unrealized VAT on prepayments</td><td>Boolean</td></tr>
+<tr><td><code>Payroll Trans. Import Format</code></td><td>Format for importing payroll transactions</td><td>Code (20)</td></tr>
+<tr><td><code>Local Currency Symbol</code></td><td>Symbol of the local currency</td><td>Text (10)</td></tr>
+<tr><td><code>Local Currency Description</code></td><td>Description of the local currency</td><td>Text (60)</td></tr>
+<tr><td><code>Show Amounts</code></td><td>Amounts to show (0 Amount Only, 1 Debit/Credit Only, 2 All Amounts)</td><td>Option</td></tr>
+<tr><td><code>Posting Preview Type</code></td><td>Type of posting preview (0 Standard, 1 Extended)</td><td>Enum</td></tr>
+<tr><td><code>SEPA Non-Euro Export</code></td><td>Allow SEPA files in currencies other than euro</td><td>Boolean</td></tr>
+<tr><td><code>SEPA Export w/o Bank Acc. Data</code></td><td>Allow SEPA files without bank account data</td><td>Boolean</td></tr>
+<tr><td><code>Journal Templ. Name Mandatory</code></td><td>Journal template name is mandatory</td><td>Boolean</td></tr>
+<tr><td><code>Hide Payment Method Code</code></td><td>Hide the payment method code</td><td>Boolean</td></tr>
+<tr><td><code>Enable Data Check</code></td><td>Data check is on</td><td>Boolean</td></tr>
+<tr><td><code>Document Retention Period</code></td><td>Document retention period</td><td>Enum</td></tr>
+<tr><td><code>Apply Jnl. Template Name</code></td><td>Journal template for application entries</td><td>Code (10)</td></tr>
+<tr><td><code>Apply Jnl. Batch Name</code></td><td>Journal batch for application entries</td><td>Code (10)</td></tr>
+<tr><td><code>Job WIP Jnl. Template Name</code></td><td>Journal template for project WIP entries</td><td>Code (10)</td></tr>
+<tr><td><code>Job WIP Jnl. Batch Name</code></td><td>Journal batch for project WIP entries</td><td>Code (10)</td></tr>
+<tr><td><code>Adjust ARC Jnl. Template Name</code></td><td>Journal template for the additional currency adjustment</td><td>Code (10)</td></tr>
+<tr><td><code>Adjust ARC Jnl. Batch Name</code></td><td>Journal batch for the additional currency adjustment</td><td>Code (10)</td></tr>
+<tr><td><code>Bank Acc. Recon. Template Name</code></td><td>Journal template of the bank reconciliation</td><td>Code (10)</td></tr>
+<tr><td><code>Bank Acc. Recon. Batch Name</code></td><td>Journal batch of the bank reconciliation</td><td>Code (10)</td></tr>
+<tr><td><code>Control VAT Period</code></td><td>VAT period check (0 Block posting within closed and warn for released period, 1 Block posting within closed period, 2 Warn when posting in closed period, 3 Disabled)</td><td>Enum</td></tr>
+<tr><td><code>Allow Query From Consolid.</code></td><td>Allow outside queries for consolidation</td><td>Boolean</td></tr>
+<tr><td><code>Acc. Receivables Category</code></td><td>Category for trade receivables</td><td>Integer</td></tr>
+<tr><td><code>App. Dimension Posting</code></td><td>Dimensions to use on application entries (0 Source Entry Dimensions, 1 No Dimensions, 2 G/L Account Dimensions)</td><td>Enum</td></tr>
+<tr><td><code>Hide Company Bank Account</code></td><td>Hide the company bank account on documents</td><td>Boolean</td></tr>
+<tr><td><code>Check Source Curr. Consistency</code></td><td>Check consistency of source currency amounts</td><td>Boolean</td></tr>
+<tr><td><code>Acc. Payables Category</code></td><td>Category for trade payables</td><td>Integer</td></tr>
+<tr><td><code>Fin. Rep. Period Type</code></td><td>Default period type for financial reports (0 Day, 1 Week, 2 Month, 3 Quarter, 4 Year, 5 Accounting Period)</td><td>Enum</td></tr>
+<tr><td><code>Fin. Rep. Neg. Amount Format</code></td><td>How negative amounts are shown in financial reports (0 Minus Sign, 1 Parentheses)</td><td>Enum</td></tr>
+<tr><td><code>Fin. Rep. Company Logo Pos.</code></td><td>Position of the logo in financial reports (0 No Logo, 1 Left, 2 Center, 3 Right)</td><td>Enum</td></tr>
+<tr><td><code>Fin. Rep. Bal. Sheet Row</code></td><td>Default row definition for the balance sheet</td><td>Code (10)</td></tr>
+<tr><td><code>Fin. Rep. Income Stmt. Row</code></td><td>Default row definition for the income statement</td><td>Code (10)</td></tr>
+<tr><td><code>Fin. Rep. Cash Flow Stmt. Row</code></td><td>Default row definition for the cash flow statement</td><td>Code (10)</td></tr>
+<tr><td><code>Fin. Rep. Retained Earn. Row</code></td><td>Default row definition for retained earnings</td><td>Code (10)</td></tr>
+<tr><td><code>Fin. Rep. Bal. Sheet Column</code></td><td>Default column definition for the balance sheet</td><td>Code (10)</td></tr>
+<tr><td><code>Fin. Rep. Net Change Column</code></td><td>Default column definition for net change</td><td>Code (10)</td></tr>
+<tr><td><code>DefaultFinancialReportStatus</code></td><td>Default status of the financial report</td><td>Code (10)</td></tr>
+<tr><td><code>Allow Posting From DateFormula</code></td><td>Formula for the first date allowed</td><td>DateFormula</td></tr>
+<tr><td><code>Allow Posting To DateFormula</code></td><td>Formula for the last date allowed</td><td>DateFormula</td></tr>
+<tr><td><code>Use Concurrent Posting</code></td><td>Allow concurrent posting</td><td>Boolean</td></tr>
+<tr><td><code>Show Currency</code></td><td>How the currency is shown (0 Never, 1 FCY Symbol Only, 2 FCY Currency Code Only, 3 LCY and FCY Symbol, 4 LCY and FCY Currency Code)</td><td>Enum</td></tr>
+<tr><td><code>Currency Symbol Position</code></td><td>Position of the currency symbol (0 Before Amount, 1 After Amount)</td><td>Enum</td></tr>
+<tr><td><code>Dimension Code Cust. Contr.</code></td><td>Code of the customer contract dimension; added by Subscription Billing</td><td>Code (20)</td></tr>
+<tr><td><code>Enable Withholding Tax</code></td><td>Withholding tax is used; added by Withholding Tax</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Job Queue Category Code</code></td><td><a href="Job_Queue_Category.html"><code>Job Queue Category</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Bank Account Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Spend Request No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Additional Reporting Currency</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td><a href="Dimension.html"><code>Dimension</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td><a href="Dimension.html"><code>Dimension</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td><a href="Dimension.html"><code>Dimension</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td><a href="Dimension.html"><code>Dimension</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Shortcut Dimension 3 Code</code></td><td><a href="Dimension.html"><code>Dimension</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Shortcut Dimension 4 Code</code></td><td><a href="Dimension.html"><code>Dimension</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Shortcut Dimension 5 Code</code></td><td><a href="Dimension.html"><code>Dimension</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Shortcut Dimension 6 Code</code></td><td><a href="Dimension.html"><code>Dimension</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Shortcut Dimension 7 Code</code></td><td><a href="Dimension.html"><code>Dimension</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Shortcut Dimension 8 Code</code></td><td><a href="Dimension.html"><code>Dimension</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Fin. Rep. for Balance Sheet</code></td><td><a href="Financial_Report.html"><code>Financial Report</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>Fin. Rep. for Income Stmt.</code></td><td><a href="Financial_Report.html"><code>Financial Report</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>Fin. Rep. for Cash Flow Stmt</code></td><td><a href="Financial_Report.html"><code>Financial Report</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>Fin. Rep. for Retained Earn.</code></td><td><a href="Financial_Report.html"><code>Financial Report</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>Payroll Trans. Import Format</code></td><td><a href="Data_Exch_Def.html"><code>Data Exch. Def</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Apply Jnl. Template Name</code></td><td><a href="Gen_Journal_Template.html"><code>Gen. Journal Template</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>Apply Jnl. Batch Name</code></td><td><a href="Gen_Journal_Batch.html"><code>Gen. Journal Batch</code></a></td><td>Matches Name; Journal Template Name = Apply Jnl. Template Name; when Apply Jnl. Template Name ≠ &#x27;&#x27;</td></tr>
+<tr><td><code>Job WIP Jnl. Template Name</code></td><td><a href="Gen_Journal_Template.html"><code>Gen. Journal Template</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>Job WIP Jnl. Batch Name</code></td><td><a href="Gen_Journal_Batch.html"><code>Gen. Journal Batch</code></a></td><td>Matches Name; Journal Template Name = Job WIP Jnl. Template Name; when Job WIP Jnl. Template Name ≠ &#x27;&#x27;</td></tr>
+<tr><td><code>Adjust ARC Jnl. Template Name</code></td><td><a href="Gen_Journal_Template.html"><code>Gen. Journal Template</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>Adjust ARC Jnl. Batch Name</code></td><td><a href="Gen_Journal_Batch.html"><code>Gen. Journal Batch</code></a></td><td>Matches Name; Journal Template Name = Adjust ARC Jnl. Template Name; when Adjust ARC Jnl. Template Name ≠ &#x27;&#x27;</td></tr>
+<tr><td><code>Bank Acc. Recon. Template Name</code></td><td><a href="Gen_Journal_Template.html"><code>Gen. Journal Template</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>Bank Acc. Recon. Batch Name</code></td><td><a href="Gen_Journal_Batch.html"><code>Gen. Journal Batch</code></a></td><td>Matches Name; Journal Template Name = Bank Acc. Recon. Template Name; when Bank Acc. Recon. Template Name ≠ &#x27;&#x27;</td></tr>
+<tr><td><code>Acc. Receivables Category</code></td><td><a href="G_L_Account_Category.html"><code>G/L Account Category</code></a></td><td>Matches Entry No.</td></tr>
+<tr><td><code>Acc. Payables Category</code></td><td><a href="G_L_Account_Category.html"><code>G/L Account Category</code></a></td><td>Matches Entry No.</td></tr>
+<tr><td><code>Fin. Rep. Bal. Sheet Row</code></td><td><a href="Acc_Schedule_Name.html"><code>Acc. Schedule Name</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>Fin. Rep. Income Stmt. Row</code></td><td><a href="Acc_Schedule_Name.html"><code>Acc. Schedule Name</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>Fin. Rep. Cash Flow Stmt. Row</code></td><td><a href="Acc_Schedule_Name.html"><code>Acc. Schedule Name</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>Fin. Rep. Retained Earn. Row</code></td><td><a href="Acc_Schedule_Name.html"><code>Acc. Schedule Name</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>Fin. Rep. Bal. Sheet Column</code></td><td><a href="Column_Layout_Name.html"><code>Column Layout Name</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>Fin. Rep. Net Change Column</code></td><td><a href="Column_Layout_Name.html"><code>Column Layout Name</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>DefaultFinancialReportStatus</code></td><td><a href="Financial_Report_Status.html"><code>Financial Report Status</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Dimension Code Cust. Contr.</code></td><td><a href="Dimension.html"><code>Dimension</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/01-finans.md#general-ledger-setup">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/General_Ledger_Setup.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

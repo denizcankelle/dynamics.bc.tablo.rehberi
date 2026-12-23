@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>To-do table: To-dos | Business Central</title>
+<meta name="description" content="Business Central table To-do: To-dos. Descriptions and types of its 56 fields: No., Team Code, Salesperson Code, Campaign No., Contact No., Opportunity No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/To_do.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/To_do.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/To_do.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "To-do", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/To_do.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m15">CRM and Relationship Management</a></nav>
+<h1><code>To-do</code> table</h1>
+<p>To-dos. Part of the CRM and Relationship Management module in the Business Central database.</p>
+<p class="not">Table number 5080. SQL name: <code>[COMPANY NAME$To-do$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$To-do]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Number that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Team Code</code></td><td>Team code</td><td>Code (10)</td></tr>
+<tr><td><code>Salesperson Code</code></td><td>Salesperson responsible</td><td>Code (20)</td></tr>
+<tr><td><code>Campaign No.</code></td><td>Marketing campaign it is linked to</td><td>Code (20)</td></tr>
+<tr><td><code>Contact No.</code></td><td>Number of the contact card</td><td>Code (20)</td></tr>
+<tr><td><code>Opportunity No.</code></td><td>Sales opportunity it is linked to</td><td>Code (20)</td></tr>
+<tr><td><code>Segment No.</code></td><td>Segment of contacts it belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Type</code></td><td>Kind of record (0 blank, 1 Meeting, 2 Phone Call)</td><td>Enum</td></tr>
+<tr><td><code>Date</code></td><td>Date of the record</td><td>Date</td></tr>
+<tr><td><code>Status</code></td><td>Stage the record is in (0 Not Started, 1 In Progress, 2 Completed, 3 Waiting, 4 Postponed)</td><td>Enum</td></tr>
+<tr><td><code>Priority</code></td><td>Order of importance (0 Low, 1 Normal, 2 High)</td><td>Option</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Closed</code></td><td>No longer open for processing</td><td>Boolean</td></tr>
+<tr><td><code>Date Closed</code></td><td>Closing date</td><td>Date</td></tr>
+<tr><td><code>No. Series</code></td><td>Number series the number was taken from</td><td>Code (20)</td></tr>
+<tr><td><code>Comment</code></td><td>Has comments; FlowField, not in SQL, calculated from Rlshp. Mgt. Comment Line</td><td>Boolean</td></tr>
+<tr><td><code>Canceled</code></td><td>The document has been canceled</td><td>Boolean</td></tr>
+<tr><td><code>Contact Name</code></td><td>Name of the contact person; FlowField, not in SQL, calculated from Contact</td><td>Text (100)</td></tr>
+<tr><td><code>Team Name</code></td><td>Team name; FlowField, not in SQL, calculated from Team</td><td>Text (50)</td></tr>
+<tr><td><code>Salesperson Name</code></td><td>Salesperson name; FlowField, not in SQL, calculated from Salesperson/Purchaser</td><td>Text (50)</td></tr>
+<tr><td><code>Campaign Description</code></td><td>Campaign description; FlowField, not in SQL, calculated from Campaign</td><td>Text (100)</td></tr>
+<tr><td><code>Contact Company No.</code></td><td>Number of the contact&#x27;s company</td><td>Code (20)</td></tr>
+<tr><td><code>Contact Company Name</code></td><td>Company of the contact; FlowField, not in SQL, calculated from Contact</td><td>Text (100)</td></tr>
+<tr><td><code>Recurring</code></td><td>Recurring or duplicate</td><td>Boolean</td></tr>
+<tr><td><code>Recurring Date Interval</code></td><td>Recurrence interval</td><td>DateFormula</td></tr>
+<tr><td><code>Calc. Due Date From</code></td><td>Date the due date is calculated from (0 blank, 1 Due Date, 2 Closing Date)</td><td>Option</td></tr>
+<tr><td><code>Opportunity Description</code></td><td>Opportunity description; FlowField, not in SQL, calculated from Opportunity</td><td>Text (100)</td></tr>
+<tr><td><code>Start Time</code></td><td>Time of day it starts</td><td>Time</td></tr>
+<tr><td><code>Duration</code></td><td>Duration</td><td>Duration</td></tr>
+<tr><td><code>Opportunity Entry No.</code></td><td>Number of the opportunity entry</td><td>Integer</td></tr>
+<tr><td><code>Last Date Modified</code></td><td>Date last changed</td><td>Date</td></tr>
+<tr><td><code>Last Time Modified</code></td><td>Time last changed</td><td>Time</td></tr>
+<tr><td><code>All Day Event</code></td><td>All-day event</td><td>Boolean</td></tr>
+<tr><td><code>Location</code></td><td>Location</td><td>Text (100)</td></tr>
+<tr><td><code>Organizer To-do No.</code></td><td>To-do number of the organizer</td><td>Code (20)</td></tr>
+<tr><td><code>Interaction Template Code</code></td><td>Template used to log the interaction</td><td>Code (10)</td></tr>
+<tr><td><code>Language Code</code></td><td>Language used for texts and documents</td><td>Code (10)</td></tr>
+<tr><td><code>Attachment No.</code></td><td>Attachment linked to the record</td><td>Integer</td></tr>
+<tr><td><code>Subject</code></td><td>Subject line of the message</td><td>Text (100)</td></tr>
+<tr><td><code>Unit Cost (LCY)</code></td><td>Unit cost, in local currency</td><td>Decimal</td></tr>
+<tr><td><code>Unit Duration (Min.)</code></td><td>Time per unit (minutes)</td><td>Decimal</td></tr>
+<tr><td><code>No. of Attendees</code></td><td>Number of attendees; FlowField, not in SQL, calculated from Attendee</td><td>Integer</td></tr>
+<tr><td><code>Attendees Accepted No.</code></td><td>Number of attendees who accepted; FlowField, not in SQL, calculated from Attendee</td><td>Integer</td></tr>
+<tr><td><code>System To-do Type</code></td><td>System to-do type (0 Organizer, 1 Salesperson Attendee, 2 Contact Attendee, 3 Team)</td><td>Option</td></tr>
+<tr><td><code>Completed By</code></td><td>Completed by</td><td>Code (20)</td></tr>
+<tr><td><code>Ending Date</code></td><td>Last day it is valid or takes place</td><td>Date</td></tr>
+<tr><td><code>Ending Time</code></td><td>Time of day it ends</td><td>Time</td></tr>
+<tr><td><code>Wizard Step</code></td><td>Step the wizard is on</td><td>Option</td></tr>
+<tr><td><code>Team To-do</code></td><td>Team to-do</td><td>Boolean</td></tr>
+<tr><td><code>Send on finish</code></td><td>Send when finished</td><td>Boolean</td></tr>
+<tr><td><code>Segment Description</code></td><td>Segment description</td><td>Text (100)</td></tr>
+<tr><td><code>Team Meeting Organizer</code></td><td>Organizer of the team meeting</td><td>Code (20)</td></tr>
+<tr><td><code>Activity Code</code></td><td>Activity code</td><td>Code (10)</td></tr>
+<tr><td><code>Wizard Contact Name</code></td><td>Wizard: contact name</td><td>Text (100)</td></tr>
+<tr><td><code>Wizard Campaign Description</code></td><td>Wizard: campaign description</td><td>Text (100)</td></tr>
+<tr><td><code>Wizard Opportunity Description</code></td><td>Wizard: opportunity description</td><td>Text (100)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Team Code</code></td><td><a href="Team.html"><code>Team</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Salesperson Code</code></td><td><a href="Salesperson_Purchaser.html"><code>Salesperson/Purchaser</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Campaign No.</code></td><td><a href="Campaign.html"><code>Campaign</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Contact No.</code></td><td><a href="Contact.html"><code>Contact</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Opportunity No.</code></td><td><a href="Opportunity.html"><code>Opportunity</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Segment No.</code></td><td><a href="Segment_Header.html"><code>Segment Header</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Contact Company No.</code></td><td><a href="Contact.html"><code>Contact</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Opportunity Entry No.</code></td><td><a href="Opportunity_Entry.html"><code>Opportunity Entry</code></a></td><td>Matches Entry No.</td></tr>
+<tr><td><code>Organizer To-do No.</code></td><td><a href="To_do.html"><code>To-do</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Interaction Template Code</code></td><td><a href="Interaction_Template.html"><code>Interaction Template</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Language Code</code></td><td><a href="Language.html"><code>Language</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Completed By</code></td><td><a href="Salesperson_Purchaser.html"><code>Salesperson/Purchaser</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Activity Code</code></td><td><a href="Activity.html"><code>Activity</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Interaction_Log_Entry.html"><code>Interaction Log Entry</code></a>, <a href="Segment_Line.html"><code>Segment Line</code></a>, <a href="Attendee.html"><code>Attendee</code></a>, <a href="Rlshp_Mgt_Comment_Line.html"><code>Rlshp. Mgt. Comment Line</code></a>, <a href="To_do_Interaction_Language.html"><code>To-do Interaction Language</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/16-crm.md#to-do">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/To_do.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Job Planning Line table: Project planning lines (budget and billable) | Business Central</title>
+<meta name="description" content="Business Central table Job Planning Line: Project planning lines (budget and billable). Descriptions and types of its 102 fields: Line No., Job No., Planning Date, Document No., Type, No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Job_Planning_Line.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Job_Planning_Line.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Job_Planning_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Job Planning Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Job_Planning_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m11">Projects and Resources</a></nav>
+<h1><code>Job Planning Line</code> table</h1>
+<p>Project planning lines (budget and billable). Part of the Projects and Resources module in the Business Central database.</p>
+<p class="not">Table number 1003. SQL name: <code>[COMPANY NAME$Job Planning Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Job Planning Line]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Job No., Job Task No., Line No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Line No.</code></td><td>Line number that keeps the lines in order</td><td>Integer</td></tr>
+<tr><td><code>Job No.</code></td><td>Project number</td><td>Code (20)</td></tr>
+<tr><td><code>Planning Date</code></td><td>Planning date</td><td>Date</td></tr>
+<tr><td><code>Document No.</code></td><td>Number of the document the record belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Type</code></td><td>Kind of record (0 Resource, 1 Item, 2 G/L Account, 3 Text)</td><td>Enum</td></tr>
+<tr><td><code>No.</code></td><td>Number that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Quantity</code></td><td>Number of units</td><td>Decimal</td></tr>
+<tr><td><code>Direct Unit Cost (LCY)</code></td><td>Direct unit cost (purchase price), in local currency</td><td>Decimal</td></tr>
+<tr><td><code>Unit Cost (LCY)</code></td><td>Unit cost, in local currency</td><td>Decimal</td></tr>
+<tr><td><code>Total Cost (LCY)</code></td><td>Total cost, in local currency</td><td>Decimal</td></tr>
+<tr><td><code>Unit Price (LCY)</code></td><td>Unit sales price, in local currency</td><td>Decimal</td></tr>
+<tr><td><code>Total Price (LCY)</code></td><td>Total price, in local currency</td><td>Decimal</td></tr>
+<tr><td><code>Resource Group No.</code></td><td>Group the resource belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td>Code of the unit the quantity is in</td><td>Code (10)</td></tr>
+<tr><td><code>Qty. Rounding Precision</code></td><td>Rounding precision for quantities</td><td>Decimal</td></tr>
+<tr><td><code>Qty. Rounding Precision (Base)</code></td><td>Rounding precision for quantities (in base unit)</td><td>Decimal</td></tr>
+<tr><td><code>Location Code</code></td><td>Location (warehouse) code</td><td>Code (10)</td></tr>
+<tr><td><code>Last Date Modified</code></td><td>Date last changed</td><td>Date</td></tr>
+<tr><td><code>User ID</code></td><td>User the record belongs to or who created it</td><td>Code (50)</td></tr>
+<tr><td><code>Work Type Code</code></td><td>Type of work, such as overtime</td><td>Code (10)</td></tr>
+<tr><td><code>Customer Price Group</code></td><td>Price group that decides which sales prices apply</td><td>Code (10)</td></tr>
+<tr><td><code>Country/Region Code</code></td><td>Country or region in the address</td><td>Code (10)</td></tr>
+<tr><td><code>Gen. Bus. Posting Group</code></td><td>General business posting group</td><td>Code (20)</td></tr>
+<tr><td><code>Gen. Prod. Posting Group</code></td><td>General product posting group</td><td>Code (20)</td></tr>
+<tr><td><code>Document Date</code></td><td>Date on the document itself</td><td>Date</td></tr>
+<tr><td><code>Planning Due Date</code></td><td>Planned due date</td><td>Date</td></tr>
+<tr><td><code>Qty. to Assemble</code></td><td>Quantity to assemble</td><td>Decimal</td></tr>
+<tr><td><code>Qty. to Assemble (Base)</code></td><td>Quantity to assemble (in base unit)</td><td>Decimal</td></tr>
+<tr><td><code>Assemble to Order</code></td><td>Assembled to order</td><td>Boolean</td></tr>
+<tr><td><code>BOM Item No.</code></td><td>Item number of the parent BOM it belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Attached to Line No.</code></td><td>Number of the line it is attached to</td><td>Integer</td></tr>
+<tr><td><code>Job Task No.</code></td><td>Project task number</td><td>Code (20)</td></tr>
+<tr><td><code>Line Amount (LCY)</code></td><td>Line amount, in local currency</td><td>Decimal</td></tr>
+<tr><td><code>Unit Cost</code></td><td>Cost of one unit</td><td>Decimal</td></tr>
+<tr><td><code>Total Cost</code></td><td>Cost of the whole quantity</td><td>Decimal</td></tr>
+<tr><td><code>Unit Price</code></td><td>Unit sales price</td><td>Decimal</td></tr>
+<tr><td><code>Total Price</code></td><td>Price of the whole quantity</td><td>Decimal</td></tr>
+<tr><td><code>Line Amount</code></td><td>Line total after the line discount</td><td>Decimal</td></tr>
+<tr><td><code>Line Discount Amount</code></td><td>Discount on the line as an amount</td><td>Decimal</td></tr>
+<tr><td><code>Line Discount Amount (LCY)</code></td><td>Line discount amount, in local currency</td><td>Decimal</td></tr>
+<tr><td><code>Cost Factor</code></td><td>Factor the cost is multiplied by</td><td>Decimal</td></tr>
+<tr><td><code>Serial No.</code></td><td>Serial number of the individual unit</td><td>Code (50)</td></tr>
+<tr><td><code>Lot No.</code></td><td>Lot (batch) the goods belong to</td><td>Code (50)</td></tr>
+<tr><td><code>Line Discount %</code></td><td>Discount percentage on the line</td><td>Decimal</td></tr>
+<tr><td><code>Line Type</code></td><td>Line type (0 Budget, 1 Billable, 2 Both Budget and Billable)</td><td>Enum</td></tr>
+<tr><td><code>Currency Code</code></td><td>Currency code (blank: local currency)</td><td>Code (10)</td></tr>
+<tr><td><code>Currency Date</code></td><td>Date of the exchange rate</td><td>Date</td></tr>
+<tr><td><code>Currency Factor</code></td><td>Currency factor (foreign amount / local amount)</td><td>Decimal</td></tr>
+<tr><td><code>Schedule Line</code></td><td>Budget line</td><td>Boolean</td></tr>
+<tr><td><code>Contract Line</code></td><td>Billable line</td><td>Boolean</td></tr>
+<tr><td><code>Job Contract Entry No.</code></td><td>Project contract entry number</td><td>Integer</td></tr>
+<tr><td><code>Invoiced Amount (LCY)</code></td><td>Invoiced amount, in local currency; FlowField, not in SQL, calculated from Job Planning Line Invoice</td><td>Decimal</td></tr>
+<tr><td><code>Invoiced Cost Amount (LCY)</code></td><td>Invoiced cost amount, in local currency; FlowField, not in SQL, calculated from Job Planning Line Invoice</td><td>Decimal</td></tr>
+<tr><td><code>VAT Unit Price</code></td><td>Unit price including VAT</td><td>Decimal</td></tr>
+<tr><td><code>VAT Line Discount Amount</code></td><td>Line discount amount including VAT</td><td>Decimal</td></tr>
+<tr><td><code>VAT Line Amount</code></td><td>Line amount including VAT</td><td>Decimal</td></tr>
+<tr><td><code>VAT %</code></td><td>VAT rate (%)</td><td>Decimal</td></tr>
+<tr><td><code>Description 2</code></td><td>Second description line</td><td>Text (50)</td></tr>
+<tr><td><code>Job Ledger Entry No.</code></td><td>Project ledger entry number</td><td>Integer</td></tr>
+<tr><td><code>Status</code></td><td>Stage the record is in (0 Planning, 1 Quote, 2 Order, 3 Completed)</td><td>Enum</td></tr>
+<tr><td><code>Ledger Entry Type</code></td><td>Source of the entry (0 blank, 1 Resource, 2 Item, 3 G/L Account)</td><td>Enum</td></tr>
+<tr><td><code>Ledger Entry No.</code></td><td>Number of the entry</td><td>Integer</td></tr>
+<tr><td><code>System-Created Entry</code></td><td>Created by the system</td><td>Boolean</td></tr>
+<tr><td><code>Usage Link</code></td><td>Linked to usage</td><td>Boolean</td></tr>
+<tr><td><code>Remaining Qty.</code></td><td>Quantity that is still open</td><td>Decimal</td></tr>
+<tr><td><code>Remaining Qty. (Base)</code></td><td>Remaining quantity (in base unit)</td><td>Decimal</td></tr>
+<tr><td><code>Remaining Total Cost</code></td><td>Remaining total cost</td><td>Decimal</td></tr>
+<tr><td><code>Remaining Total Cost (LCY)</code></td><td>Remaining total cost, in local currency</td><td>Decimal</td></tr>
+<tr><td><code>Remaining Line Amount</code></td><td>Remaining line amount</td><td>Decimal</td></tr>
+<tr><td><code>Remaining Line Amount (LCY)</code></td><td>Remaining line amount, in local currency</td><td>Decimal</td></tr>
+<tr><td><code>Qty. Posted</code></td><td>Quantity posted</td><td>Decimal</td></tr>
+<tr><td><code>Qty. to Transfer to Journal</code></td><td>Quantity to transfer to the journal</td><td>Decimal</td></tr>
+<tr><td><code>Posted Total Cost</code></td><td>Total cost posted</td><td>Decimal</td></tr>
+<tr><td><code>Posted Total Cost (LCY)</code></td><td>Total cost posted, in local currency</td><td>Decimal</td></tr>
+<tr><td><code>Posted Line Amount</code></td><td>Line amount posted</td><td>Decimal</td></tr>
+<tr><td><code>Posted Line Amount (LCY)</code></td><td>Line amount posted, in local currency</td><td>Decimal</td></tr>
+<tr><td><code>Qty. Transferred to Invoice</code></td><td>Quantity transferred to the invoice; FlowField, not in SQL, calculated from Job Planning Line Invoice</td><td>Decimal</td></tr>
+<tr><td><code>Qty. to Transfer to Invoice</code></td><td>Quantity to transfer to the invoice</td><td>Decimal</td></tr>
+<tr><td><code>Qty. Invoiced</code></td><td>Quantity that has been invoiced; FlowField, not in SQL, calculated from Job Planning Line Invoice</td><td>Decimal</td></tr>
+<tr><td><code>Qty. to Invoice</code></td><td>Quantity to invoice</td><td>Decimal</td></tr>
+<tr><td><code>Reserved Quantity</code></td><td>Reserved quantity; FlowField, not in SQL, calculated from Reservation Entry</td><td>Decimal</td></tr>
+<tr><td><code>Reserved Qty. (Base)</code></td><td>Reserved quantity (in base unit); FlowField, not in SQL, calculated from Reservation Entry</td><td>Decimal</td></tr>
+<tr><td><code>Reserve</code></td><td>Reservation setting (0 Never, 1 Optional, 2 Always)</td><td>Enum</td></tr>
+<tr><td><code>Planned</code></td><td>Created by planning</td><td>Boolean</td></tr>
+<tr><td><code>Variant Code</code></td><td>Code of the item variant (color, size and so on)</td><td>Code (10)</td></tr>
+<tr><td><code>Bin Code</code></td><td>Bin (storage place) in the warehouse</td><td>Code (20)</td></tr>
+<tr><td><code>Qty. per Unit of Measure</code></td><td>Base quantity per unit of measure</td><td>Decimal</td></tr>
+<tr><td><code>Quantity (Base)</code></td><td>Quantity (in base unit)</td><td>Decimal</td></tr>
+<tr><td><code>Requested Delivery Date</code></td><td>Delivery date the customer asked for</td><td>Date</td></tr>
+<tr><td><code>Promised Delivery Date</code></td><td>Delivery date promised to the customer</td><td>Date</td></tr>
+<tr><td><code>Planned Delivery Date</code></td><td>Date the goods are planned to reach the customer</td><td>Date</td></tr>
+<tr><td><code>Package No.</code></td><td>Package used in item tracking</td><td>Code (50)</td></tr>
+<tr><td><code>Price Calculation Method</code></td><td>Price calculation method (0 blank, 1 Lowest Price)</td><td>Enum</td></tr>
+<tr><td><code>Cost Calculation Method</code></td><td>Cost calculation method (0 blank, 1 Lowest Price)</td><td>Enum</td></tr>
+<tr><td><code>Pick Qty.</code></td><td>Pick quantity; FlowField, not in SQL, calculated from Warehouse Activity Line</td><td>Decimal</td></tr>
+<tr><td><code>Qty. Picked</code></td><td>Quantity picked</td><td>Decimal</td></tr>
+<tr><td><code>Qty. Picked (Base)</code></td><td>Quantity picked (in base unit)</td><td>Decimal</td></tr>
+<tr><td><code>Completely Picked</code></td><td>Everything on the line has been picked</td><td>Boolean</td></tr>
+<tr><td><code>Pick Qty. (Base)</code></td><td>Pick quantity (in base unit); FlowField, not in SQL, calculated from Warehouse Activity Line</td><td>Decimal</td></tr>
+<tr><td><code>Qty. on Journal</code></td><td>Quantity on the journal; FlowField, not in SQL, calculated from Job Journal Line</td><td>Decimal</td></tr>
+<tr><td><code>Service Order No.</code></td><td>Service order it belongs to</td><td>Code (20)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Job No.</code></td><td><a href="Job.html"><code>Job</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>No.</code></td><td><a href="Resource.html"><code>Resource</code></a></td><td>Matches No.; when Type = Resource</td></tr>
+<tr><td><code>No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>Matches No.; when Type = Item</td></tr>
+<tr><td><code>No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.; when Type = G/L Account</td></tr>
+<tr><td><code>No.</code></td><td><a href="Standard_Text.html"><code>Standard Text</code></a></td><td>Matches Code; when Type = Text</td></tr>
+<tr><td><code>Resource Group No.</code></td><td><a href="Resource_Group.html"><code>Resource Group</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td><a href="Item_Unit_of_Measure.html"><code>Item Unit of Measure</code></a></td><td>Matches Code; Item No. = No.; when Type = Item</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td><a href="Resource_Unit_of_Measure.html"><code>Resource Unit of Measure</code></a></td><td>Matches Code; Resource No. = No.; when Type = Resource</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td><a href="Unit_of_Measure.html"><code>Unit of Measure</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>User ID</code></td><td><a href="User.html"><code>User</code></a></td><td>Matches User Name</td></tr>
+<tr><td><code>Work Type Code</code></td><td><a href="Work_Type.html"><code>Work Type</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Customer Price Group</code></td><td><a href="Customer_Price_Group.html"><code>Customer Price Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Gen. Bus. Posting Group</code></td><td><a href="Gen_Business_Posting_Group.html"><code>Gen. Business Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Gen. Prod. Posting Group</code></td><td><a href="Gen_Product_Posting_Group.html"><code>Gen. Product Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>BOM Item No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Attached to Line No.</code></td><td><a href="Job_Planning_Line.html"><code>Job Planning Line</code></a></td><td>Matches Line No.; Job No. = Job No.; Job Task No. = Job Task No.</td></tr>
+<tr><td><code>Job Task No.</code></td><td><a href="Job_Task.html"><code>Job Task</code></a></td><td>Matches Job Task No.; Job No. = Job No.</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Job Ledger Entry No.</code></td><td><a href="Job_Ledger_Entry.html"><code>Job Ledger Entry</code></a></td><td>Matches Entry No.</td></tr>
+<tr><td><code>Ledger Entry No.</code></td><td><a href="Res_Ledger_Entry.html"><code>Res. Ledger Entry</code></a></td><td>Matches Entry No.; when Ledger Entry Type = Resource</td></tr>
+<tr><td><code>Ledger Entry No.</code></td><td><a href="Item_Ledger_Entry.html"><code>Item Ledger Entry</code></a></td><td>Matches Entry No.; when Ledger Entry Type = Item</td></tr>
+<tr><td><code>Ledger Entry No.</code></td><td><a href="G_L_Entry.html"><code>G/L Entry</code></a></td><td>Matches Entry No.; when Ledger Entry Type = G/L Account</td></tr>
+<tr><td><code>Variant Code</code></td><td><a href="Item_Variant.html"><code>Item Variant</code></a></td><td>Matches Code; Item No. = No.; when Type = Item</td></tr>
+<tr><td><code>Bin Code</code></td><td><a href="Bin.html"><code>Bin</code></a></td><td>Matches Code; Location Code = Location Code</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Warehouse_Activity_Line.html"><code>Warehouse Activity Line</code></a>, <a href="Whse_Worksheet_Line.html"><code>Whse. Worksheet Line</code></a>, <a href="Assemble_to_Order_Link.html"><code>Assemble-to-Order Link</code></a>, <a href="Job_Planning_Line_Invoice.html"><code>Job Planning Line Invoice</code></a>, <a href="Job_Usage_Link.html"><code>Job Usage Link</code></a>, <a href="Job_Planning_Line_Calendar.html"><code>Job Planning Line - Calendar</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/12-proje-kaynak.md#job-planning-line">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Job_Planning_Line.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

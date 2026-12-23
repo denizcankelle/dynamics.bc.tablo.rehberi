@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FA Ledger Entry table: Fixed asset ledger entries | Business Central</title>
+<meta name="description" content="Business Central table FA Ledger Entry: Fixed asset ledger entries. Descriptions and types of its 90 fields: Entry No., G/L Entry No., FA No., FA Posting Date, Posting Date, Document Type.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/FA_Ledger_Entry.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/FA_Ledger_Entry.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/FA_Ledger_Entry.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "FA Ledger Entry", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/FA_Ledger_Entry.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m12">Fixed Assets</a></nav>
+<h1><code>FA Ledger Entry</code> table</h1>
+<p>Fixed asset ledger entries. Part of the Fixed Assets module in the Business Central database.</p>
+<p class="not">Table number 5601. SQL name: <code>[COMPANY NAME$FA Ledger Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$FA Ledger Entry]</code> in NAV (if that version has it).</p>
+<p class="not">Fields added by official extensions are at the end of the list; they exist only if the extension is installed. In SQL, the app ID is appended to the column name: Sustainability <code>$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af</code>; Excise Taxes <code>$a7bd3b4e-5469-4185-88b5-06745dd4c153</code>.</p>
+<p>Primary key: <code>Entry No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Entry No.</code></td><td>Running number that identifies the entry</td><td>Integer</td></tr>
+<tr><td><code>G/L Entry No.</code></td><td>Entry in the general ledger</td><td>Integer</td></tr>
+<tr><td><code>FA No.</code></td><td>Fixed asset number</td><td>Code (20)</td></tr>
+<tr><td><code>FA Posting Date</code></td><td>Fixed asset posting date</td><td>Date</td></tr>
+<tr><td><code>Posting Date</code></td><td>Date the entry is posted on</td><td>Date</td></tr>
+<tr><td><code>Document Type</code></td><td>Type of document the record belongs to (0 blank, 1 Payment, 2 Invoice, 3 Credit Memo, 4 Finance Charge Memo, 5 Reminder, 6 Refund)</td><td>Enum</td></tr>
+<tr><td><code>Document Date</code></td><td>Date on the document itself</td><td>Date</td></tr>
+<tr><td><code>Document No.</code></td><td>Number of the document the record belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>External Document No.</code></td><td>Document number used by the other party</td><td>Code (35)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Depreciation Book Code</code></td><td>Depreciation book the values belong to</td><td>Code (10)</td></tr>
+<tr><td><code>FA Posting Category</code></td><td>Fixed asset posting category (0 blank, 1 Disposal, 2 Bal. Disposal)</td><td>Enum</td></tr>
+<tr><td><code>FA Posting Type</code></td><td>Fixed asset posting type (0 Acquisition Cost, 1 Depreciation, 2 Write-Down, 3 Appreciation, 4 Custom 1, 5 Custom 2, 6 Proceeds on Disposal, 7 Salvage Value, 8 Gain/Loss, 9 Book Value on Disposal, 11 Bonus Depreciation, 14 Derogatory)</td><td>Enum</td></tr>
+<tr><td><code>Amount</code></td><td>Amount, usually in the document currency</td><td>Decimal</td></tr>
+<tr><td><code>Debit Amount</code></td><td>Amount if the entry is a debit</td><td>Decimal</td></tr>
+<tr><td><code>Credit Amount</code></td><td>Amount if the entry is a credit</td><td>Decimal</td></tr>
+<tr><td><code>Reclassification Entry</code></td><td>Reclassification entry</td><td>Boolean</td></tr>
+<tr><td><code>Part of Book Value</code></td><td>Included in the book value</td><td>Boolean</td></tr>
+<tr><td><code>Part of Depreciable Basis</code></td><td>Included in the depreciable basis</td><td>Boolean</td></tr>
+<tr><td><code>Disposal Calculation Method</code></td><td>How the disposal is calculated (0 blank, 1 Net, 2 Gross)</td><td>Option</td></tr>
+<tr><td><code>Disposal Entry No.</code></td><td>Order of the disposal entry</td><td>Integer</td></tr>
+<tr><td><code>No. of Depreciation Days</code></td><td>Number of depreciation days</td><td>Integer</td></tr>
+<tr><td><code>Quantity</code></td><td>Number of units</td><td>Decimal</td></tr>
+<tr><td><code>FA No./Budgeted FA No.</code></td><td>Number of the fixed asset or budgeted asset</td><td>Code (20)</td></tr>
+<tr><td><code>FA Subclass Code</code></td><td>Fixed asset subclass code</td><td>Code (10)</td></tr>
+<tr><td><code>FA Location Code</code></td><td>Fixed asset location code</td><td>Code (10)</td></tr>
+<tr><td><code>FA Posting Group</code></td><td>Fixed asset posting group</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td>Value code of global dimension 1</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td>Value code of global dimension 2</td><td>Code (20)</td></tr>
+<tr><td><code>Location Code</code></td><td>Location (warehouse) code</td><td>Code (10)</td></tr>
+<tr><td><code>User ID</code></td><td>User the record belongs to or who created it</td><td>Code (50)</td></tr>
+<tr><td><code>Depreciation Method</code></td><td>Depreciation method (0 Straight-Line, 1 Declining-Balance 1, 2 Declining-Balance 2, 3 DB1/SL, 4 DB2/SL, 5 User-Defined, 6 Manual)</td><td>Enum</td></tr>
+<tr><td><code>Depreciation Starting Date</code></td><td>Date depreciation starts</td><td>Date</td></tr>
+<tr><td><code>Straight-Line %</code></td><td>Straight-line depreciation rate (%)</td><td>Decimal</td></tr>
+<tr><td><code>No. of Depreciation Years</code></td><td>Depreciation life in years</td><td>Decimal</td></tr>
+<tr><td><code>Fixed Depr. Amount</code></td><td>Fixed depreciation amount</td><td>Decimal</td></tr>
+<tr><td><code>Declining-Balance %</code></td><td>Declining-balance rate (%)</td><td>Decimal</td></tr>
+<tr><td><code>Depreciation Table Code</code></td><td>Depreciation table code</td><td>Code (10)</td></tr>
+<tr><td><code>Journal Batch Name</code></td><td>Name of the journal batch</td><td>Code (10)</td></tr>
+<tr><td><code>Source Code</code></td><td>Code of the process that created the entry</td><td>Code (10)</td></tr>
+<tr><td><code>Reason Code</code></td><td>Code that explains why the entry was made</td><td>Code (10)</td></tr>
+<tr><td><code>Transaction No.</code></td><td>Number shared by all entries posted together</td><td>Integer</td></tr>
+<tr><td><code>Bal. Account Type</code></td><td>Balancing account type (0 G/L Account, 1 Customer, 2 Vendor, 3 Bank Account, 4 Fixed Asset, 5 IC Partner, 6 Employee, 10 Allocation Account)</td><td>Enum</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td>Balancing account number</td><td>Code (20)</td></tr>
+<tr><td><code>VAT Amount</code></td><td>Amount of VAT</td><td>Decimal</td></tr>
+<tr><td><code>Gen. Posting Type</code></td><td>General posting type (0 blank, 1 Purchase, 2 Sale, 3 Settlement)</td><td>Enum</td></tr>
+<tr><td><code>Gen. Bus. Posting Group</code></td><td>General business posting group</td><td>Code (20)</td></tr>
+<tr><td><code>Gen. Prod. Posting Group</code></td><td>General product posting group</td><td>Code (20)</td></tr>
+<tr><td><code>FA Class Code</code></td><td>Fixed asset class code</td><td>Code (10)</td></tr>
+<tr><td><code>FA Exchange Rate</code></td><td>Fixed asset exchange rate</td><td>Decimal</td></tr>
+<tr><td><code>Amount (LCY)</code></td><td>Amount, in local currency</td><td>Decimal</td></tr>
+<tr><td><code>Result on Disposal</code></td><td>Gain or loss on disposal (0 blank, 1 Gain, 2 Loss)</td><td>Option</td></tr>
+<tr><td><code>Correction</code></td><td>Corrective entry (debit/credit posted with a negative amount)</td><td>Boolean</td></tr>
+<tr><td><code>Index Entry</code></td><td>Entry that adjusts values for inflation</td><td>Boolean</td></tr>
+<tr><td><code>Canceled from FA No.</code></td><td>Number of the fixed asset it was canceled from</td><td>Code (20)</td></tr>
+<tr><td><code>Depreciation Ending Date</code></td><td>Date depreciation ends</td><td>Date</td></tr>
+<tr><td><code>Use FA Ledger Check</code></td><td>Use the fixed asset ledger check</td><td>Boolean</td></tr>
+<tr><td><code>Automatic Entry</code></td><td>Automatic posting</td><td>Boolean</td></tr>
+<tr><td><code>Depr. Starting Date (Custom 1)</code></td><td>Depreciation start (custom 1)</td><td>Date</td></tr>
+<tr><td><code>Depr. Ending Date (Custom 1)</code></td><td>Depreciation end (custom 1)</td><td>Date</td></tr>
+<tr><td><code>Accum. Depr. % (Custom 1)</code></td><td>Accumulated depreciation percentage (custom 1)</td><td>Decimal</td></tr>
+<tr><td><code>Depr. % this year (Custom 1)</code></td><td>This year&#x27;s depreciation percentage (custom 1)</td><td>Decimal</td></tr>
+<tr><td><code>Property Class (Custom 1)</code></td><td>Asset class (0 blank, 1 Personal Property, 2 Real Property)</td><td>Option</td></tr>
+<tr><td><code>No. Series</code></td><td>Number series the number was taken from</td><td>Code (20)</td></tr>
+<tr><td><code>Tax Area Code</code></td><td>Sales tax area (US and Canada)</td><td>Code (20)</td></tr>
+<tr><td><code>Tax Liable</code></td><td>Whether it is liable for sales tax</td><td>Boolean</td></tr>
+<tr><td><code>Tax Group Code</code></td><td>Sales tax group of the product (US and Canada)</td><td>Code (20)</td></tr>
+<tr><td><code>Use Tax</code></td><td>Buyer pays the sales tax (US)</td><td>Boolean</td></tr>
+<tr><td><code>VAT Bus. Posting Group</code></td><td>VAT business posting group</td><td>Code (20)</td></tr>
+<tr><td><code>VAT Prod. Posting Group</code></td><td>VAT product posting group</td><td>Code (20)</td></tr>
+<tr><td><code>Reversed</code></td><td>The entry has been reversed</td><td>Boolean</td></tr>
+<tr><td><code>Reversed by Entry No.</code></td><td>Number of the entry that reverses this one</td><td>Integer</td></tr>
+<tr><td><code>Reversed Entry No.</code></td><td>Number of the entry that was reversed</td><td>Integer</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td>Dimension set number</td><td>Integer</td></tr>
+<tr><td><code>Shortcut Dimension 3 Code</code></td><td>Value code of shortcut dimension 3; FlowField, not in SQL, calculated from Dimension Set Entry</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 4 Code</code></td><td>Value code of shortcut dimension 4; FlowField, not in SQL, calculated from Dimension Set Entry</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 5 Code</code></td><td>Value code of shortcut dimension 5; FlowField, not in SQL, calculated from Dimension Set Entry</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 6 Code</code></td><td>Value code of shortcut dimension 6; FlowField, not in SQL, calculated from Dimension Set Entry</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 7 Code</code></td><td>Value code of shortcut dimension 7; FlowField, not in SQL, calculated from Dimension Set Entry</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 8 Code</code></td><td>Value code of shortcut dimension 8; FlowField, not in SQL, calculated from Dimension Set Entry</td><td>Code (20)</td></tr>
+<tr><td><code>Derogatory Excluded</code></td><td>Excluded from derogatory depreciation</td><td>Boolean</td></tr>
+<tr><td><code>Derogatory Source Entry No.</code></td><td>Source entry of the derogatory depreciation</td><td>Integer</td></tr>
+<tr><td><code>Legacy Derogatory Ambiguous</code></td><td>Ambiguous old derogatory entry</td><td>Boolean</td></tr>
+<tr><td><code>Non-Ded. VAT FA Cost</code></td><td>Non-deductible VAT added to the fixed asset cost</td><td>Boolean</td></tr>
+<tr><td><code>Sust. Account No.</code></td><td>Sustainability account number; added by Sustainability</td><td>Code (20)</td></tr>
+<tr><td><code>Sust. Account Name</code></td><td>Sustainability account name; added by Sustainability</td><td>Text (100)</td></tr>
+<tr><td><code>Sust. Account Category</code></td><td>Sustainability account category; added by Sustainability</td><td>Code (20)</td></tr>
+<tr><td><code>Sust. Account Subcategory</code></td><td>Sustainability account subcategory; added by Sustainability</td><td>Code (20)</td></tr>
+<tr><td><code>Total CO2e</code></td><td>Total CO2 equivalent; added by Sustainability</td><td>Decimal</td></tr>
+<tr><td><code>Excise Tax Posted</code></td><td>Excise tax has been posted; added by Excise Taxes</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>G/L Entry No.</code></td><td><a href="G_L_Entry.html"><code>G/L Entry</code></a></td><td>Matches Entry No.</td></tr>
+<tr><td><code>FA No.</code></td><td><a href="Fixed_Asset.html"><code>Fixed Asset</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Depreciation Book Code</code></td><td><a href="Depreciation_Book.html"><code>Depreciation Book</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>FA No./Budgeted FA No.</code></td><td><a href="Fixed_Asset.html"><code>Fixed Asset</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>FA Subclass Code</code></td><td><a href="FA_Subclass.html"><code>FA Subclass</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>FA Location Code</code></td><td><a href="FA_Location.html"><code>FA Location</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>FA Posting Group</code></td><td><a href="FA_Posting_Group.html"><code>FA Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 1</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 2</td></tr>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>User ID</code></td><td><a href="User.html"><code>User</code></a></td><td>Matches User Name</td></tr>
+<tr><td><code>Depreciation Table Code</code></td><td><a href="Depreciation_Table_Header.html"><code>Depreciation Table Header</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Source Code</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Reason Code</code></td><td><a href="Reason_Code.html"><code>Reason Code</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.; when Bal. Account Type = G/L Account</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches No.; when Bal. Account Type = Customer</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>Matches No.; when Bal. Account Type = Vendor</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="Bank_Account.html"><code>Bank Account</code></a></td><td>Matches No.; when Bal. Account Type = Bank Account</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="Fixed_Asset.html"><code>Fixed Asset</code></a></td><td>Matches No.; when Bal. Account Type = Fixed Asset</td></tr>
+<tr><td><code>Gen. Bus. Posting Group</code></td><td><a href="Gen_Business_Posting_Group.html"><code>Gen. Business Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Gen. Prod. Posting Group</code></td><td><a href="Gen_Product_Posting_Group.html"><code>Gen. Product Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>FA Class Code</code></td><td><a href="FA_Class.html"><code>FA Class</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Canceled from FA No.</code></td><td><a href="Fixed_Asset.html"><code>Fixed Asset</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Tax Area Code</code></td><td><a href="Tax_Area.html"><code>Tax Area</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Tax Group Code</code></td><td><a href="Tax_Group.html"><code>Tax Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>VAT Bus. Posting Group</code></td><td><a href="VAT_Business_Posting_Group.html"><code>VAT Business Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>VAT Prod. Posting Group</code></td><td><a href="VAT_Product_Posting_Group.html"><code>VAT Product Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Reversed by Entry No.</code></td><td><a href="FA_Ledger_Entry.html"><code>FA Ledger Entry</code></a></td><td>Matches Entry No.</td></tr>
+<tr><td><code>Reversed Entry No.</code></td><td><a href="FA_Ledger_Entry.html"><code>FA Ledger Entry</code></a></td><td>Matches Entry No.</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Matches Dimension Set ID</td></tr>
+<tr><td><code>Derogatory Source Entry No.</code></td><td><a href="FA_Ledger_Entry.html"><code>FA Ledger Entry</code></a></td><td>Matches Entry No.</td></tr>
+<tr><td><code>Sust. Account No.</code></td><td><a href="Sustainability_Account.html"><code>Sustainability Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Sust. Account Category</code></td><td><a href="Sustain_Account_Category.html"><code>Sustain. Account Category</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Sust. Account Subcategory</code></td><td><a href="Sustain_Account_Subcategory.html"><code>Sustain. Account Subcategory</code></a></td><td>Matches Code; Category Code = Sust. Account Category</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="G_L_Entry.html"><code>G/L Entry</code></a>, <a href="Gen_Journal_Line.html"><code>Gen. Journal Line</code></a>, <a href="Posted_Gen_Journal_Line.html"><code>Posted Gen. Journal Line</code></a>, <a href="Reversal_Entry.html"><code>Reversal Entry</code></a>, <a href="Invt_Document_Line.html"><code>Invt. Document Line</code></a>, <a href="Invt_Shipment_Line.html"><code>Invt. Shipment Line</code></a>, <a href="FA_Journal_Line.html"><code>FA Journal Line</code></a>, <a href="FA_Register.html"><code>FA Register</code></a>, <a href="Sust_Excise_Jnl_Line.html"><code>Sust. Excise Jnl. Line</code></a>, <a href="Sust_Excise_Taxes_Trans_Log.html"><code>Sust. Excise Taxes Trans. Log</code></a>, <a href="Intrastat_Report_Line.html"><code>Intrastat Report Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/13-duran-varlik.md#fa-ledger-entry">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/FA_Ledger_Entry.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

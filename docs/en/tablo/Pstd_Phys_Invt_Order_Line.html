@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pstd. Phys. Invt. Order Line table: Posted physical inventory order lines | Business Central</title>
+<meta name="description" content="Business Central table Pstd. Phys. Invt. Order Line: Posted physical inventory order lines. Descriptions and types of its 38 fields: Document No., Line No., On Recording Lines, Item No., Variant Code, Location Code.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Pstd_Phys_Invt_Order_Line.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Pstd_Phys_Invt_Order_Line.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Pstd_Phys_Invt_Order_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Pstd. Phys. Invt. Order Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Pstd_Phys_Invt_Order_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m7">Inventory</a></nav>
+<h1><code>Pstd. Phys. Invt. Order Line</code> table</h1>
+<p>Posted physical inventory order lines. Part of the Inventory module in the Business Central database.</p>
+<p class="not">Table number 5880. SQL name: <code>[COMPANY NAME$Pstd_ Phys_ Invt_ Order Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Pstd_ Phys_ Invt_ Order Line]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Document No., Line No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Document No.</code></td><td>Number of the document the record belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Line No.</code></td><td>Line number that keeps the lines in order</td><td>Integer</td></tr>
+<tr><td><code>On Recording Lines</code></td><td>Included in a recording</td><td>Boolean</td></tr>
+<tr><td><code>Item No.</code></td><td>Number of the item card</td><td>Code (20)</td></tr>
+<tr><td><code>Variant Code</code></td><td>Code of the item variant (color, size and so on)</td><td>Code (10)</td></tr>
+<tr><td><code>Location Code</code></td><td>Location (warehouse) code</td><td>Code (10)</td></tr>
+<tr><td><code>Bin Code</code></td><td>Bin (storage place) in the warehouse</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Description 2</code></td><td>Second description line</td><td>Text (50)</td></tr>
+<tr><td><code>Unit of Measure</code></td><td>Unit the quantity is in</td><td>Text (50)</td></tr>
+<tr><td><code>Base Unit of Measure Code</code></td><td>Base unit of measure code</td><td>Code (10)</td></tr>
+<tr><td><code>Qty. Expected (Base)</code></td><td>Expected quantity (in base unit)</td><td>Decimal</td></tr>
+<tr><td><code>Qty. Exp. Calculated</code></td><td>Expected quantity has been calculated</td><td>Boolean</td></tr>
+<tr><td><code>Use Item Tracking</code></td><td>Use item tracking</td><td>Boolean</td></tr>
+<tr><td><code>Qty. Exp. Tracking (Base)</code></td><td>Expected quantity with tracking (in base unit); FlowField, not in SQL, calculated from Pstd.Exp.Invt.Order.Tracking</td><td>Decimal</td></tr>
+<tr><td><code>Last Item Ledger Entry No.</code></td><td>Last item ledger entry included</td><td>Integer</td></tr>
+<tr><td><code>Unit Amount</code></td><td>Amount for one unit</td><td>Decimal</td></tr>
+<tr><td><code>Unit Cost</code></td><td>Cost of one unit</td><td>Decimal</td></tr>
+<tr><td><code>No. Finished Rec.-Lines</code></td><td>Number of finished recording lines</td><td>Integer</td></tr>
+<tr><td><code>Qty. Recorded (Base)</code></td><td>Quantity counted (in base unit)</td><td>Decimal</td></tr>
+<tr><td><code>Quantity (Base)</code></td><td>Quantity (in base unit)</td><td>Decimal</td></tr>
+<tr><td><code>Entry Type</code></td><td>Entry type (0 blank, 1 Positive Adjmt., 2 Negative Adjmt.)</td><td>Option</td></tr>
+<tr><td><code>Pos. Qty. (Base)</code></td><td>Quantity of positive differences (in base unit)</td><td>Decimal</td></tr>
+<tr><td><code>Neg. Qty. (Base)</code></td><td>Quantity of negative differences (in base unit)</td><td>Decimal</td></tr>
+<tr><td><code>Without Difference</code></td><td>No difference</td><td>Boolean</td></tr>
+<tr><td><code>Recorded Without Order</code></td><td>Recorded without being on the order</td><td>Boolean</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td>Value code of shortcut dimension 1</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td>Value code of shortcut dimension 2</td><td>Code (20)</td></tr>
+<tr><td><code>Shelf No.</code></td><td>Where the item is kept on the shelf</td><td>Code (10)</td></tr>
+<tr><td><code>Gen. Bus. Posting Group</code></td><td>General business posting group</td><td>Code (20)</td></tr>
+<tr><td><code>Gen. Prod. Posting Group</code></td><td>General product posting group</td><td>Code (20)</td></tr>
+<tr><td><code>Inventory Posting Group</code></td><td>Group that decides the inventory account</td><td>Code (20)</td></tr>
+<tr><td><code>Intern Item Track. Pos. Qut.</code></td><td>Positive difference of tracked quantity (internal use)</td><td>Integer</td></tr>
+<tr><td><code>Intern Item Track. Neg. Qut.</code></td><td>Negative difference of tracked quantity (internal use)</td><td>Integer</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td>Dimension set number</td><td>Integer</td></tr>
+<tr><td><code>Item Category Code</code></td><td>Category the item belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Phys Invt Counting Period Code</code></td><td>Counting period code</td><td>Code (10)</td></tr>
+<tr><td><code>Phys Invt Counting Period Type</code></td><td>Type of the counting period (0 blank, 1 Item, 2 SKU)</td><td>Option</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Document No.</code></td><td><a href="Pstd_Phys_Invt_Order_Hdr.html"><code>Pstd. Phys. Invt. Order Hdr</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Item No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Variant Code</code></td><td><a href="Item_Variant.html"><code>Item Variant</code></a></td><td>Matches Code; Item No. = Item No.</td></tr>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Bin Code</code></td><td><a href="Bin.html"><code>Bin</code></a></td><td>Matches Code; Location Code = Location Code</td></tr>
+<tr><td><code>Base Unit of Measure Code</code></td><td><a href="Unit_of_Measure.html"><code>Unit of Measure</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Last Item Ledger Entry No.</code></td><td><a href="Item_Ledger_Entry.html"><code>Item Ledger Entry</code></a></td><td>Matches Entry No.</td></tr>
+<tr><td><code>Gen. Bus. Posting Group</code></td><td><a href="Gen_Business_Posting_Group.html"><code>Gen. Business Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Gen. Prod. Posting Group</code></td><td><a href="Gen_Product_Posting_Group.html"><code>Gen. Product Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Inventory Posting Group</code></td><td><a href="Inventory_Posting_Group.html"><code>Inventory Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Matches Dimension Set ID</td></tr>
+<tr><td><code>Item Category Code</code></td><td><a href="Item_Category.html"><code>Item Category</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Phys Invt Counting Period Code</code></td><td><a href="Phys_Invt_Counting_Period.html"><code>Phys. Invt. Counting Period</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Pstd_Exp_Invt_Order_Tracking.html"><code>Pstd.Exp.Invt.Order.Tracking</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/08-stok.md#pstd-phys-invt-order-line">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Pstd_Phys_Invt_Order_Line.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Intrastat Report Line table: Intrastat report lines | Business Central</title>
+<meta name="description" content="Business Central table Intrastat Report Line: Intrastat report lines. Descriptions and types of its 50 fields: Intrastat No., Line No., Type, Date, Tariff No., Tariff Description.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Intrastat_Report_Line.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Intrastat_Report_Line.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Intrastat_Report_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Intrastat Report Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Intrastat_Report_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m28">Other Official Extensions</a></nav>
+<h1><code>Intrastat Report Line</code> table</h1>
+<p>Intrastat report lines. Part of the Other Official Extensions module in the Business Central database.</p>
+<p class="not">Table number 4812. SQL name: <code>[COMPANY NAME$Intrastat Report Line$70912191-3c4c-49fc-a1de-bc6ea1ac9da6]</code> (Intrastat Core app).</p>
+<p>Primary key: <code>Intrastat No., Line No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Intrastat No.</code></td><td>Intrastat report number</td><td>Code (20)</td></tr>
+<tr><td><code>Line No.</code></td><td>Line number that keeps the lines in order</td><td>Integer</td></tr>
+<tr><td><code>Type</code></td><td>Kind of record (0 Receipt, 1 Shipment)</td><td>Enum</td></tr>
+<tr><td><code>Date</code></td><td>Date of the record</td><td>Date</td></tr>
+<tr><td><code>Tariff No.</code></td><td>Customs tariff number</td><td>Code (20)</td></tr>
+<tr><td><code>Tariff Description</code></td><td>Tariff description</td><td>Text (250)</td></tr>
+<tr><td><code>Country/Region Code</code></td><td>Country or region in the address</td><td>Code (10)</td></tr>
+<tr><td><code>Transaction Type</code></td><td>Transaction type (Intrastat)</td><td>Code (10)</td></tr>
+<tr><td><code>Transport Method</code></td><td>Transport method (Intrastat)</td><td>Code (10)</td></tr>
+<tr><td><code>Source Type</code></td><td>Type of record it comes from (0 blank, 1 Item Entry, 2 Job Entry, 3 FA Entry)</td><td>Enum</td></tr>
+<tr><td><code>Source Entry No.</code></td><td>Number of the source entry</td><td>Integer</td></tr>
+<tr><td><code>Net Weight</code></td><td>Weight without packaging</td><td>Decimal</td></tr>
+<tr><td><code>Amount</code></td><td>Amount, usually in the document currency</td><td>Decimal</td></tr>
+<tr><td><code>Quantity</code></td><td>Number of units</td><td>Decimal</td></tr>
+<tr><td><code>Cost Regulation %</code></td><td>Cost regulation (%)</td><td>Decimal</td></tr>
+<tr><td><code>Indirect Cost</code></td><td>Indirect cost</td><td>Decimal</td></tr>
+<tr><td><code>Statistical Value</code></td><td>Statistical value</td><td>Decimal</td></tr>
+<tr><td><code>Document No.</code></td><td>Number of the document the record belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Item No.</code></td><td>Number of the item card</td><td>Code (20)</td></tr>
+<tr><td><code>Item Name</code></td><td>Product name</td><td>Text (100)</td></tr>
+<tr><td><code>Total Weight</code></td><td>Total weight</td><td>Decimal</td></tr>
+<tr><td><code>Supplementary Units</code></td><td>Supplementary units are required</td><td>Boolean</td></tr>
+<tr><td><code>Internal Ref. No.</code></td><td>Internal reference number</td><td>Text (10)</td></tr>
+<tr><td><code>Country/Region of Origin Code</code></td><td>Country/region code of origin</td><td>Code (10)</td></tr>
+<tr><td><code>Entry/Exit Point</code></td><td>Port or airport the goods pass through</td><td>Code (10)</td></tr>
+<tr><td><code>Area</code></td><td>Area (Intrastat)</td><td>Code (10)</td></tr>
+<tr><td><code>Transaction Specification</code></td><td>Transaction specification (Intrastat)</td><td>Code (10)</td></tr>
+<tr><td><code>Shpt. Method Code</code></td><td>Delivery terms (Incoterms) code</td><td>Code (10)</td></tr>
+<tr><td><code>Partner VAT ID</code></td><td>VAT registration number of the partner</td><td>Text (50)</td></tr>
+<tr><td><code>Location Code</code></td><td>Location (warehouse) code</td><td>Code (10)</td></tr>
+<tr><td><code>Counterparty</code></td><td>Counterparty</td><td>Boolean</td></tr>
+<tr><td><code>Correction</code></td><td>Corrective entry (debit/credit posted with a negative amount)</td><td>Boolean</td></tr>
+<tr><td><code>Suppl. Conversion Factor</code></td><td>Conversion factor to the supplementary unit</td><td>Decimal</td></tr>
+<tr><td><code>Suppl. Unit of Measure</code></td><td>Supplementary unit of measure</td><td>Text (10)</td></tr>
+<tr><td><code>Supplementary Quantity</code></td><td>Quantity in the supplementary unit</td><td>Decimal</td></tr>
+<tr><td><code>Statistical System</code></td><td>Statistical system (0 blank, 1 1-Final Destination, 2 2-Temporary Destination, 3 3-Temporary Destination+Transformation, 4 4-Return, 5 5-Return+Transformation)</td><td>Enum</td></tr>
+<tr><td><code>Currency Code</code></td><td>Currency code (blank: local currency)</td><td>Code (10)</td></tr>
+<tr><td><code>Source Currency Amount</code></td><td>Amount in the source currency</td><td>Decimal</td></tr>
+<tr><td><code>Corrective entry</code></td><td>Corrective entry</td><td>Boolean</td></tr>
+<tr><td><code>Group Code</code></td><td>Group code</td><td>Code (10)</td></tr>
+<tr><td><code>Statistics Period</code></td><td>Statistics period (YYMM)</td><td>Code (10)</td></tr>
+<tr><td><code>Reference Period</code></td><td>Period being corrected</td><td>Code (10)</td></tr>
+<tr><td><code>Payment Method</code></td><td>Payment method</td><td>Code (10)</td></tr>
+<tr><td><code>Corrected Intrastat Report No.</code></td><td>Intrastat report being corrected</td><td>Code (20)</td></tr>
+<tr><td><code>Country/Region of Payment Code</code></td><td>Country/region code where the payment was made</td><td>Code (10)</td></tr>
+<tr><td><code>Progressive No.</code></td><td>Progressive number</td><td>Code (5)</td></tr>
+<tr><td><code>Obligation Level</code></td><td>Commitment level</td><td>Code (20)</td></tr>
+<tr><td><code>Corrected Document No.</code></td><td>Number of the corrected document</td><td>Code (20)</td></tr>
+<tr><td><code>Record ID Filter</code></td><td>Filter on the RecordID</td><td>Text (250)</td></tr>
+<tr><td><code>Intrastat Country/Region Code</code></td><td>Intrastat country/region code</td><td>Code (10)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Intrastat No.</code></td><td><a href="Intrastat_Report_Header.html"><code>Intrastat Report Header</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Tariff No.</code></td><td><a href="Tariff_Number.html"><code>Tariff Number</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Transaction Type</code></td><td><a href="Transaction_Type.html"><code>Transaction Type</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Transport Method</code></td><td><a href="Transport_Method.html"><code>Transport Method</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Source Entry No.</code></td><td><a href="Item_Ledger_Entry.html"><code>Item Ledger Entry</code></a></td><td>Matches Entry No.; when Source Type = Item Entry</td></tr>
+<tr><td><code>Source Entry No.</code></td><td><a href="Job_Ledger_Entry.html"><code>Job Ledger Entry</code></a></td><td>Matches Entry No.; when Source Type = Job Entry</td></tr>
+<tr><td><code>Source Entry No.</code></td><td><a href="FA_Ledger_Entry.html"><code>FA Ledger Entry</code></a></td><td>Matches Entry No.; when Source Type = FA Entry</td></tr>
+<tr><td><code>Item No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>Matches No.; when Source Type = Item Entry</td></tr>
+<tr><td><code>Item No.</code></td><td><a href="Fixed_Asset.html"><code>Fixed Asset</code></a></td><td>Matches No.; when Source Type = FA Entry</td></tr>
+<tr><td><code>Country/Region of Origin Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Entry/Exit Point</code></td><td><a href="Entry_Exit_Point.html"><code>Entry/Exit Point</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Area</code></td><td><a href="Area.html"><code>Area</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Transaction Specification</code></td><td><a href="Transaction_Specification.html"><code>Transaction Specification</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Shpt. Method Code</code></td><td><a href="Shipment_Method.html"><code>Shipment Method</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Suppl. Unit of Measure</code></td><td><a href="Item_Unit_of_Measure.html"><code>Item Unit of Measure</code></a></td><td>Matches Code; Item No. = Item No.</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Payment Method</code></td><td><a href="Payment_Method.html"><code>Payment Method</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Country/Region of Payment Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/29-diger-eklentiler.md#intrastat-report-line">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Intrastat_Report_Line.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

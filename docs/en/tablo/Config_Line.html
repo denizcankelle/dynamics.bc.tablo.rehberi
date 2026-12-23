@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Config. Line table: Configuration worksheet lines | Business Central</title>
+<meta name="description" content="Business Central table Config. Line: Configuration worksheet lines. Descriptions and types of its 27 fields: Line No., Line Type, Table ID, Name, Company Filter, Company Filter (Source Table).">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Config_Line.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Config_Line.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Config_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Config. Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Config_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m22">Data Transfer and Integration</a></nav>
+<h1><code>Config. Line</code> table</h1>
+<p>Configuration worksheet lines. Part of the Data Transfer and Integration module in the Business Central database.</p>
+<p class="not">Table number 8622. SQL name: <code>[COMPANY NAME$Config_ Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Config_ Line]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Line No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Line No.</code></td><td>Line number that keeps the lines in order</td><td>Integer</td></tr>
+<tr><td><code>Line Type</code></td><td>Line type (0 Area, 1 Group, 2 Table)</td><td>Option</td></tr>
+<tr><td><code>Table ID</code></td><td>Number of the table referred to</td><td>Integer</td></tr>
+<tr><td><code>Name</code></td><td>Name shown for the record</td><td>Text (250)</td></tr>
+<tr><td><code>Company Filter</code></td><td>Filter on companies; FlowFilter, not in SQL</td><td>Text (30)</td></tr>
+<tr><td><code>Company Filter (Source Table)</code></td><td>Company filter for the source table; FlowFilter, not in SQL</td><td>Text (30)</td></tr>
+<tr><td><code>No. of Records</code></td><td>Number of records; FlowField, not in SQL, calculated from Table Information</td><td>Integer</td></tr>
+<tr><td><code>No. of Records (Source Table)</code></td><td>Number of records in the source table; FlowField, not in SQL, calculated from Table Information</td><td>Integer</td></tr>
+<tr><td><code>Licensed Table</code></td><td>Table is covered by the license; FlowField, not in SQL, calculated from License Permission</td><td>Boolean</td></tr>
+<tr><td><code>Promoted Table</code></td><td>Promoted table</td><td>Boolean</td></tr>
+<tr><td><code>Dimensions as Columns</code></td><td>Dimensions as columns</td><td>Boolean</td></tr>
+<tr><td><code>Copying Available</code></td><td>Can be copied</td><td>Boolean</td></tr>
+<tr><td><code>Page ID</code></td><td>Page number</td><td>Integer</td></tr>
+<tr><td><code>Page Caption</code></td><td>Page name; FlowField, not in SQL, calculated from AllObjWithCaption</td><td>Text (250)</td></tr>
+<tr><td><code>Starting Date</code></td><td>First day it is valid or takes place</td><td>Date</td></tr>
+<tr><td><code>Ending Date</code></td><td>Last day it is valid or takes place</td><td>Date</td></tr>
+<tr><td><code>Responsible ID</code></td><td>User responsible</td><td>Code (50)</td></tr>
+<tr><td><code>Status</code></td><td>Stage the record is in (0 blank, 1 In Progress, 2 Completed, 3 Ignored, 4 Blocked)</td><td>Option</td></tr>
+<tr><td><code>Vertical Sorting</code></td><td>Sorting value</td><td>Integer</td></tr>
+<tr><td><code>Data Origin</code></td><td>Where the data came from</td><td>Text (50)</td></tr>
+<tr><td><code>Reference</code></td><td>Reference</td><td>Text (250)</td></tr>
+<tr><td><code>Licensed Page</code></td><td>Page is covered by the license; FlowField, not in SQL, calculated from License Permission</td><td>Boolean</td></tr>
+<tr><td><code>No. of Question Groups</code></td><td>Number of question groups; FlowField, not in SQL, calculated from Config. Question Area</td><td>Integer</td></tr>
+<tr><td><code>Parent Line No.</code></td><td>Number of the parent line</td><td>Integer</td></tr>
+<tr><td><code>Package Code</code></td><td>Configuration package it belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Package Caption</code></td><td>Caption of the package field; FlowField, not in SQL, calculated from Config. Package</td><td>Text (50)</td></tr>
+<tr><td><code>Package Exists</code></td><td>Has a package; FlowField, not in SQL, calculated from Config. Package</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Responsible ID</code></td><td><a href="User.html"><code>User</code></a></td><td>Matches User Name</td></tr>
+<tr><td><code>Package Code</code></td><td><a href="Config_Package.html"><code>Config. Package</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/23-veri-entegrasyon.md#config-line">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Config_Line.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

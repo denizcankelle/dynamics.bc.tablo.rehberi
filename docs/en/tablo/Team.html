@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Team table: Sales teams | Business Central</title>
+<meta name="description" content="Business Central table Team: Sales teams. Descriptions and types of its 12 fields: Code, Name, Next Task Date, Date Filter, Contact Filter, Contact Company Filter.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Team.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Team.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Team.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Team", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Team.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m15">CRM and Relationship Management</a></nav>
+<h1><code>Team</code> table</h1>
+<p>Sales teams. Part of the CRM and Relationship Management module in the Business Central database.</p>
+<p class="not">Table number 5083. SQL name: <code>[COMPANY NAME$Team$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Team]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Code</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Code</code></td><td>Short code that identifies the record</td><td>Code (10)</td></tr>
+<tr><td><code>Name</code></td><td>Name shown for the record</td><td>Text (50)</td></tr>
+<tr><td><code>Next Task Date</code></td><td>Date of the next to-do; FlowField, not in SQL, calculated from To-do</td><td>Date</td></tr>
+<tr><td><code>Date Filter</code></td><td>Date filter; FlowFilter, not in SQL</td><td>Date</td></tr>
+<tr><td><code>Contact Filter</code></td><td>Filter on contacts; FlowFilter, not in SQL</td><td>Code (20)</td></tr>
+<tr><td><code>Contact Company Filter</code></td><td>Filter on the contact&#x27;s company; FlowFilter, not in SQL</td><td>Code (20)</td></tr>
+<tr><td><code>Task Status Filter</code></td><td>Filter on task status (0 Not Started, 1 In Progress, 2 Completed, 3 Waiting, 4 Postponed); FlowFilter, not in SQL</td><td>Enum</td></tr>
+<tr><td><code>Task Closed Filter</code></td><td>Filter on closed to-dos; FlowFilter, not in SQL</td><td>Boolean</td></tr>
+<tr><td><code>Priority Filter</code></td><td>Filter on priority (0 Low, 1 Normal, 2 High); FlowFilter, not in SQL</td><td>Option</td></tr>
+<tr><td><code>Salesperson Filter</code></td><td>Filter on salespeople; FlowFilter, not in SQL</td><td>Code (20)</td></tr>
+<tr><td><code>Campaign Filter</code></td><td>Filter on campaigns; FlowFilter, not in SQL</td><td>Code (20)</td></tr>
+<tr><td><code>Task Entry Exists</code></td><td>Has to-dos; FlowField, not in SQL, calculated from To-do</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="To_do.html"><code>To-do</code></a>, <a href="Team_Salesperson.html"><code>Team Salesperson</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/16-crm.md#team">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Team.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

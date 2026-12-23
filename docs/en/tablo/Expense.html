@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Expense table: Individual expenses of employees | Business Central</title>
+<meta name="description" content="Business Central table Expense: Individual expenses of employees. Descriptions and types of its 70 fields: No., Expense User No., Expense Report No., Expense Category, Expense Ext. Doc. No., Expense Subcategory.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Expense.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Expense.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Expense.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Expense", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Expense.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m27">Employee Expenses</a></nav>
+<h1><code>Expense</code> table</h1>
+<p>Individual expenses of employees. Part of the Employee Expenses module in the Business Central database.</p>
+<p class="not">Table number 6900. SQL name: <code>[COMPANY NAME$Expense$66efe10c-8033-403b-a86d-77c0887178ba]</code> (Expense Agent app).</p>
+<p>Primary key: <code>No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Number that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Expense User No.</code></td><td>Number of the user who incurred the expense</td><td>Code (20)</td></tr>
+<tr><td><code>Expense Report No.</code></td><td>Expense report it is included in</td><td>Code (20)</td></tr>
+<tr><td><code>Expense Category</code></td><td>Category of the expense, such as travel</td><td>Code (20)</td></tr>
+<tr><td><code>Expense Ext. Doc. No.</code></td><td>Receipt or invoice number</td><td>Code (30)</td></tr>
+<tr><td><code>Expense Subcategory</code></td><td>Expense subcategory</td><td>Code (20)</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td>Code of the unit the quantity is in</td><td>Code (10)</td></tr>
+<tr><td><code>Status</code></td><td>Stage the record is in (0 Open, 1 Released, 2 Pending Approval, 3 Submitted)</td><td>Enum</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Justification</code></td><td>Justification</td><td>Text (100)</td></tr>
+<tr><td><code>Expense Date</code></td><td>Date of the expense</td><td>Date</td></tr>
+<tr><td><code>Expense Time</code></td><td>Time of the expense</td><td>Time</td></tr>
+<tr><td><code>Currency Code</code></td><td>Currency code (blank: local currency)</td><td>Code (10)</td></tr>
+<tr><td><code>Amount</code></td><td>Amount, usually in the document currency</td><td>Decimal</td></tr>
+<tr><td><code>Amount (LCY)</code></td><td>Amount, in local currency</td><td>Decimal</td></tr>
+<tr><td><code>Merchant Name</code></td><td>Merchant name</td><td>Text (100)</td></tr>
+<tr><td><code>Receipt Attached</code></td><td>Receipt is attached</td><td>Boolean</td></tr>
+<tr><td><code>Receipt Entry</code></td><td>Entry number of the receipt</td><td>Integer</td></tr>
+<tr><td><code>Extraction Confidence</code></td><td>Confidence of the data read from the receipt</td><td>Integer</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td>Value code of shortcut dimension 1</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td>Value code of shortcut dimension 2</td><td>Code (20)</td></tr>
+<tr><td><code>Payment Method Code</code></td><td>How it is paid: cash, bank transfer, check</td><td>Code (10)</td></tr>
+<tr><td><code>Refundable</code></td><td>Can be paid back</td><td>Boolean</td></tr>
+<tr><td><code>Billable</code></td><td>Can be billed to the customer</td><td>Boolean</td></tr>
+<tr><td><code>Billable to Customer</code></td><td>Customer to bill</td><td>Code (20)</td></tr>
+<tr><td><code>Expense Location</code></td><td>Place that decides the per diem rates</td><td>Code (30)</td></tr>
+<tr><td><code>Starting Date and Time</code></td><td>Start date and time</td><td>DateTime</td></tr>
+<tr><td><code>Ending Date and Time</code></td><td>End date and time</td><td>DateTime</td></tr>
+<tr><td><code>Non-Refundable Amount</code></td><td>Non-refundable amount</td><td>Decimal</td></tr>
+<tr><td><code>Mileage</code></td><td>Distance traveled</td><td>Decimal</td></tr>
+<tr><td><code>Starting Point</code></td><td>Starting point</td><td>Text (2048)</td></tr>
+<tr><td><code>Ending Point</code></td><td>End point</td><td>Text (2048)</td></tr>
+<tr><td><code>Round Trip</code></td><td>Round trip</td><td>Boolean</td></tr>
+<tr><td><code>Reimbursable Amount</code></td><td>Amount to reimburse</td><td>Decimal</td></tr>
+<tr><td><code>Reimbursable Amount (LCY)</code></td><td>Amount to reimburse, in local currency</td><td>Decimal</td></tr>
+<tr><td><code>No. Series</code></td><td>Number series the number was taken from</td><td>Code (20)</td></tr>
+<tr><td><code>Credit Card Feed No.</code></td><td>Number of the credit card entry</td><td>Integer</td></tr>
+<tr><td><code>Corporate Card Id</code></td><td>Corporate card ID</td><td>Code (50)</td></tr>
+<tr><td><code>Card Expense Awaiting Report</code></td><td>Card expense is waiting for a report; FlowField, not in SQL, calculated from Expense</td><td>Boolean</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td>Dimension set number</td><td>Integer</td></tr>
+<tr><td><code>VAT Bus. Posting Group</code></td><td>VAT business posting group</td><td>Code (20)</td></tr>
+<tr><td><code>VAT Prod. Posting Group</code></td><td>VAT product posting group</td><td>Code (20)</td></tr>
+<tr><td><code>Currency Factor</code></td><td>Currency factor (foreign amount / local amount)</td><td>Decimal</td></tr>
+<tr><td><code>Applied Rule Id</code></td><td>Rule applied</td><td>Guid</td></tr>
+<tr><td><code>Created By</code></td><td>User who created it; to be removed</td><td>Code (50)</td></tr>
+<tr><td><code>Reimbursement Type</code></td><td>Reimbursement type (0 blank, 1 Company Paid, 2 Employee Paid, 3 Company Credit Card)</td><td>Enum</td></tr>
+<tr><td><code>Rule Violations</code></td><td>Number of rule violations; FlowField, not in SQL, calculated from Expense Rule Violation</td><td>Boolean</td></tr>
+<tr><td><code>Expense Detail Required</code></td><td>Detail is mandatory (0 None, 1 Itemize, 2 Participants, 3 Per Diem, 4 Mileage)</td><td>Enum</td></tr>
+<tr><td><code>Job No.</code></td><td>Project number</td><td>Code (20)</td></tr>
+<tr><td><code>Job Task No.</code></td><td>Project task number</td><td>Code (20)</td></tr>
+<tr><td><code>Refundable Amount</code></td><td>Refundable amount</td><td>Decimal</td></tr>
+<tr><td><code>Refundable Amount (LCY)</code></td><td>Refundable amount, in local currency</td><td>Decimal</td></tr>
+<tr><td><code>Posted Expense Report No.</code></td><td>Posted expense report number</td><td>Code (20)</td></tr>
+<tr><td><code>Non-Refundable Amount (LCY)</code></td><td>Non-refundable amount, in local currency</td><td>Decimal</td></tr>
+<tr><td><code>Created Date-Time</code></td><td>Date and time created</td><td>DateTime</td></tr>
+<tr><td><code>Created By Exp. User Id</code></td><td>Expense user who created it</td><td>Guid</td></tr>
+<tr><td><code>Modified By Exp. User Id</code></td><td>Expense user who made the change</td><td>Guid</td></tr>
+<tr><td><code>Merchant Registration No.</code></td><td>Registration number of the merchant</td><td>Text (50)</td></tr>
+<tr><td><code>Merchant VAT Registration No.</code></td><td>VAT registration number of the merchant</td><td>Text (20)</td></tr>
+<tr><td><code>Expense Vendor No.</code></td><td>Expense vendor number</td><td>Code (20)</td></tr>
+<tr><td><code>Vehicle Type</code></td><td>Vehicle type</td><td>Code (20)</td></tr>
+<tr><td><code>Source</code></td><td>Where the data comes from (0 Manual, 1 Corporate Card)</td><td>Enum</td></tr>
+<tr><td><code>No Receipt Type</code></td><td>Type of the expense without a receipt (0 blank, 1 Lost Receipt, 2 Receipt not needed)</td><td>Enum</td></tr>
+<tr><td><code>No Receipt Reason</code></td><td>Reason there is no receipt</td><td>Text (250)</td></tr>
+<tr><td><code>No Receipt Declaration ID</code></td><td>Number of the no-receipt declaration</td><td>Guid</td></tr>
+<tr><td><code>Compliance Status</code></td><td>Compliance status (0 Not Evaluated, 1 Compliant, 2 Non-Compliant)</td><td>Enum</td></tr>
+<tr><td><code>No Receipt Generated At</code></td><td>Time the statement that there is no receipt was created</td><td>DateTime</td></tr>
+<tr><td><code>No Receipt Generated By</code></td><td>User who created the statement that there is no receipt</td><td>Code (50)</td></tr>
+<tr><td><code>Start Time Zone</code></td><td>Time zone of the start time</td><td>Text (180)</td></tr>
+<tr><td><code>End Time Zone</code></td><td>Time zone of the end time</td><td>Text (180)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Expense User No.</code></td><td><a href="Expense_User.html"><code>Expense User</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Expense Report No.</code></td><td><a href="Expense_Report_Header.html"><code>Expense Report Header</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Expense Category</code></td><td><a href="Expense_Category.html"><code>Expense Category</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Expense Subcategory</code></td><td><a href="Expense_Subcategory.html"><code>Expense Subcategory</code></a></td><td>Matches Code; Expense Category Code = Expense Category</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td><a href="Unit_of_Measure.html"><code>Unit of Measure</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 1</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 2</td></tr>
+<tr><td><code>Payment Method Code</code></td><td><a href="Expense_Payment_Method.html"><code>Expense Payment Method</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Billable to Customer</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Expense Location</code></td><td><a href="Expense_Location.html"><code>Expense Location</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Corporate Card Id</code></td><td><a href="EA_Corp_Card.html"><code>EA Corp Card</code></a></td><td>Matches Card Id</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Matches Dimension Set ID</td></tr>
+<tr><td><code>VAT Bus. Posting Group</code></td><td><a href="VAT_Business_Posting_Group.html"><code>VAT Business Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>VAT Prod. Posting Group</code></td><td><a href="VAT_Product_Posting_Group.html"><code>VAT Product Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Created By</code></td><td><a href="User.html"><code>User</code></a></td><td>Matches User Name</td></tr>
+<tr><td><code>Job No.</code></td><td><a href="Job.html"><code>Job</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Job Task No.</code></td><td><a href="Job_Task.html"><code>Job Task</code></a></td><td>Matches Job Task No.; Job No. = Job No.</td></tr>
+<tr><td><code>Posted Expense Report No.</code></td><td><a href="Posted_Expense_Report_Header.html"><code>Posted Expense Report Header</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Expense Vendor No.</code></td><td><a href="Expense_Vendor.html"><code>Expense Vendor</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Vehicle Type</code></td><td><a href="Expense_Vehicle_Type.html"><code>Expense Vehicle Type</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Expense_Itemization.html"><code>Expense Itemization</code></a>, <a href="Expense_VAT_Specification.html"><code>Expense VAT Specification</code></a>, <a href="Expense_Participant.html"><code>Expense Participant</code></a>, <a href="Expense_Per_Diem.html"><code>Expense Per Diem</code></a>, <a href="Expense_Rule_Violation.html"><code>Expense Rule Violation</code></a>, <a href="Expense_Report_Line.html"><code>Expense Report Line</code></a>, <a href="Expense_Report_Line_Item.html"><code>Expense Report Line Item</code></a>, <a href="Expense_Report_Line_Particip_.html"><code>Expense Report Line Particip.</code></a>, <a href="Expense_Report_Line_Per_Diem.html"><code>Expense Report Line Per Diem</code></a>, <a href="Posted_Expense_Report_Line.html"><code>Posted Expense Report Line</code></a>, <a href="Posted_Exp_Rep_Line_Item.html"><code>Posted Exp. Rep. Line Item</code></a>, <a href="Posted_Exp_Rep_Line_Particip.html"><code>Posted Exp. Rep. Line Particip</code></a>, <a href="Posted_Exp_Rep_Line_Per_Diem.html"><code>Posted Exp. Rep. Line Per Diem</code></a>, <a href="EA_Corp_Card_Trans.html"><code>EA Corp Card Trans</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/28-masraf.md#expense">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Expense.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

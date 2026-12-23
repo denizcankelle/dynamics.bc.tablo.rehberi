@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>COHUB User Task table: User tasks collected in Company Hub | Business Central</title>
+<meta name="description" content="Business Central table COHUB User Task: User tasks collected in Company Hub. Descriptions and types of its 15 fields: ID, Enviroment No., Company Name, Assigned To, Created By, Created Date.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/COHUB_User_Task.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/COHUB_User_Task.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/COHUB_User_Task.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "COHUB User Task", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/COHUB_User_Task.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m28">Other Official Extensions</a></nav>
+<h1><code>COHUB User Task</code> table</h1>
+<p>User tasks collected in Company Hub. Part of the Other Official Extensions module in the Business Central database.</p>
+<p class="not">Table number 1154. SQL name: <code>[COHUB User Task$c512d720-63b9-4b26-b062-a0c09b4ed322]</code> (Company Hub app).</p>
+<p class="not">It is independent of companies: all companies use the same table, and the SQL name has no company name.</p>
+<p>Primary key: <code>Enviroment No., Company Name, ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ID</code></td><td>Identification number</td><td>Integer</td></tr>
+<tr><td><code>Enviroment No.</code></td><td>Environment number</td><td>Code (20)</td></tr>
+<tr><td><code>Company Name</code></td><td>Name of the company the record belongs to</td><td>Text (50)</td></tr>
+<tr><td><code>Assigned To</code></td><td>Assigned user</td><td>Guid</td></tr>
+<tr><td><code>Created By</code></td><td>User who created it</td><td>Code (50)</td></tr>
+<tr><td><code>Created Date</code></td><td>Date created</td><td>Date</td></tr>
+<tr><td><code>Due Date</code></td><td>Date the payment or delivery is due</td><td>Date</td></tr>
+<tr><td><code>Percent Complete</code></td><td>Completion percentage</td><td>Integer</td></tr>
+<tr><td><code>Start Date</code></td><td>First day it is valid or takes place</td><td>Date</td></tr>
+<tr><td><code>Priority</code></td><td>Order of importance (0 blank, 1 Low, 2 Normal, 3 High)</td><td>Option</td></tr>
+<tr><td><code>Title</code></td><td>Title of the task</td><td>Text (250)</td></tr>
+<tr><td><code>Last Refreshed</code></td><td>Time last refreshed</td><td>DateTime</td></tr>
+<tr><td><code>Company Display Name</code></td><td>Display name of the company</td><td>Text (50)</td></tr>
+<tr><td><code>Link</code></td><td>Link address of the environment</td><td>Text (250)</td></tr>
+<tr><td><code>User Task Group Assigned To</code></td><td>Task group it is assigned to</td><td>Code (20)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Enviroment No.</code></td><td><a href="COHUB_Enviroment.html"><code>COHUB Enviroment</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Assigned To</code></td><td><a href="User.html"><code>User</code></a></td><td>Matches User Security ID</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/29-diger-eklentiler.md#cohub-user-task">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/COHUB_User_Task.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

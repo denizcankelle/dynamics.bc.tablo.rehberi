@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Job Queue Entry table: Scheduled jobs in the job queue | Business Central</title>
+<meta name="description" content="Business Central table Job Queue Entry: Scheduled jobs in the job queue. Descriptions and types of its 48 fields: ID, User ID, XML, Last Ready State, Expiration Date/Time, Earliest Start Date/Time.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Job_Queue_Entry.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Job_Queue_Entry.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Job_Queue_Entry.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Job Queue Entry", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Job_Queue_Entry.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m20">System and Approvals</a></nav>
+<h1><code>Job Queue Entry</code> table</h1>
+<p>Scheduled jobs in the job queue. Part of the System and Approvals module in the Business Central database.</p>
+<p class="not">Table number 472. SQL name: <code>[COMPANY NAME$Job Queue Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Job Queue Entry]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ID</code></td><td>Identification number</td><td>Guid</td></tr>
+<tr><td><code>User ID</code></td><td>User the record belongs to or who created it</td><td>Text (65)</td></tr>
+<tr><td><code>XML</code></td><td>Job parameters (XML)</td><td>Blob</td></tr>
+<tr><td><code>Last Ready State</code></td><td>Time it was last ready</td><td>DateTime</td></tr>
+<tr><td><code>Expiration Date/Time</code></td><td>Latest end date and time</td><td>DateTime</td></tr>
+<tr><td><code>Earliest Start Date/Time</code></td><td>Earliest start date and time</td><td>DateTime</td></tr>
+<tr><td><code>Object Type to Run</code></td><td>Type of the object to run (0 blank, 1 blank, 2 blank, 3 Report, 4 blank, 5 Codeunit)</td><td>Option</td></tr>
+<tr><td><code>Object ID to Run</code></td><td>Number of the object to run</td><td>Integer</td></tr>
+<tr><td><code>Object Caption to Run</code></td><td>Name of the object to run; FlowField, not in SQL, calculated from AllObjWithCaption</td><td>Text (250)</td></tr>
+<tr><td><code>Report Output Type</code></td><td>Report output type (0 PDF, 1 Word, 2 Excel, 3 Print, 4 None (Processing only))</td><td>Enum</td></tr>
+<tr><td><code>Maximum No. of Attempts to Run</code></td><td>Maximum number of attempts</td><td>Integer</td></tr>
+<tr><td><code>No. of Attempts to Run</code></td><td>Number of attempts</td><td>Integer</td></tr>
+<tr><td><code>Status</code></td><td>Stage the record is in (0 Ready, 1 In Process, 2 Error, 3 On Hold, 4 Finished, 5 On Hold with Inactivity Timeout, 6 Waiting)</td><td>Option</td></tr>
+<tr><td><code>Record ID to Process</code></td><td>RecordID of the record to process</td><td>RecordId</td></tr>
+<tr><td><code>Parameter String</code></td><td>Parameter text</td><td>Text (250)</td></tr>
+<tr><td><code>Recurring Job</code></td><td>Recurring job</td><td>Boolean</td></tr>
+<tr><td><code>No. of Minutes between Runs</code></td><td>Minutes between runs</td><td>Integer</td></tr>
+<tr><td><code>Run on Mondays</code></td><td>Works on Mondays</td><td>Boolean</td></tr>
+<tr><td><code>Run on Tuesdays</code></td><td>Works on Tuesdays</td><td>Boolean</td></tr>
+<tr><td><code>Run on Wednesdays</code></td><td>Works on Wednesdays</td><td>Boolean</td></tr>
+<tr><td><code>Run on Thursdays</code></td><td>Works on Thursdays</td><td>Boolean</td></tr>
+<tr><td><code>Run on Fridays</code></td><td>Works on Fridays</td><td>Boolean</td></tr>
+<tr><td><code>Run on Saturdays</code></td><td>Works on Saturdays</td><td>Boolean</td></tr>
+<tr><td><code>Run on Sundays</code></td><td>Works on Sundays</td><td>Boolean</td></tr>
+<tr><td><code>Starting Time</code></td><td>Time of day it starts</td><td>Time</td></tr>
+<tr><td><code>Ending Time</code></td><td>Time of day it ends</td><td>Time</td></tr>
+<tr><td><code>Reference Starting Time</code></td><td>Starting time of the reference</td><td>DateTime</td></tr>
+<tr><td><code>Next Run Date Formula</code></td><td>Formula for the next run date</td><td>DateFormula</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (250)</td></tr>
+<tr><td><code>Run in User Session</code></td><td>Run in the user&#x27;s session</td><td>Boolean</td></tr>
+<tr><td><code>User Session ID</code></td><td>Number of the user session</td><td>Integer</td></tr>
+<tr><td><code>Job Queue Category Code</code></td><td>Jobs in the same category do not run at the same time</td><td>Code (10)</td></tr>
+<tr><td><code>Error Message</code></td><td>Text of the error that occurred</td><td>Text (2048)</td></tr>
+<tr><td><code>User Service Instance ID</code></td><td>Server instance number</td><td>Integer</td></tr>
+<tr><td><code>User Session Started</code></td><td>Time the session started</td><td>DateTime</td></tr>
+<tr><td><code>Notify On Success</code></td><td>Notify on success</td><td>Boolean</td></tr>
+<tr><td><code>User Language ID</code></td><td>Language number of the user</td><td>Integer</td></tr>
+<tr><td><code>Printer Name</code></td><td>Printer name</td><td>Text (250)</td></tr>
+<tr><td><code>Report Request Page Options</code></td><td>Options of the report request page</td><td>Boolean</td></tr>
+<tr><td><code>Rerun Delay (sec.)</code></td><td>Delay before rerunning (seconds)</td><td>Integer</td></tr>
+<tr><td><code>System Task ID</code></td><td>System task number</td><td>Guid</td></tr>
+<tr><td><code>Scheduled</code></td><td>Scheduled; FlowField, not in SQL, calculated from Scheduled Task</td><td>Boolean</td></tr>
+<tr><td><code>Manual Recurrence</code></td><td>Manual recurrence</td><td>Boolean</td></tr>
+<tr><td><code>Inactivity Timeout Period</code></td><td>Inactivity period</td><td>Integer</td></tr>
+<tr><td><code>Error Message Register Id</code></td><td>Number of the error message register</td><td>Guid</td></tr>
+<tr><td><code>Job Timeout</code></td><td>Job timeout</td><td>Duration</td></tr>
+<tr><td><code>Entry No.</code></td><td>Running number that identifies the entry</td><td>BigInteger</td></tr>
+<tr><td><code>Priority Within Category</code></td><td>Priority within the category</td><td>Enum</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>User ID</code></td><td><a href="User.html"><code>User</code></a></td><td>Matches User Name</td></tr>
+<tr><td><code>Job Queue Category Code</code></td><td><a href="Job_Queue_Category.html"><code>Job Queue Category</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Error Message Register Id</code></td><td><a href="Error_Message_Register.html"><code>Error Message Register</code></a></td><td>Matches ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Notification_Schedule.html"><code>Notification Schedule</code></a>, <a href="E_Document.html"><code>E-Document</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/21-sistem.md#job-queue-entry">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Job_Queue_Entry.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

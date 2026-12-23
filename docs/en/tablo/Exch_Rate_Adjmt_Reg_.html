@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Exch. Rate Adjmt. Reg. table: Summary of exchange rate adjustment runs | Business Central</title>
+<meta name="description" content="Business Central table Exch. Rate Adjmt. Reg.: Summary of exchange rate adjustment runs. Descriptions and types of its 17 fields: No., Creation Date, Account Type, Posting Group, Currency Code, Currency Factor.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Exch_Rate_Adjmt_Reg_.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Exch_Rate_Adjmt_Reg_.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Exch_Rate_Adjmt_Reg_.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Exch. Rate Adjmt. Reg.", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Exch_Rate_Adjmt_Reg_.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m0">Finance and General Ledger</a></nav>
+<h1><code>Exch. Rate Adjmt. Reg.</code> table</h1>
+<p>Summary of exchange rate adjustment runs. Part of the Finance and General Ledger module in the Business Central database.</p>
+<p class="not">Table number 86. SQL name: <code>[COMPANY NAME$Exch_ Rate Adjmt_ Reg_$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Exch_ Rate Adjmt_ Reg_]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Number that identifies the record</td><td>Integer</td></tr>
+<tr><td><code>Creation Date</code></td><td>Date created</td><td>Date</td></tr>
+<tr><td><code>Account Type</code></td><td>Account type (0 G/L Account, 1 Customer, 2 Vendor, 3 Bank Account, 4 Employee)</td><td>Enum</td></tr>
+<tr><td><code>Posting Group</code></td><td>Group that decides which G/L accounts are used</td><td>Code (20)</td></tr>
+<tr><td><code>Currency Code</code></td><td>Currency code (blank: local currency)</td><td>Code (10)</td></tr>
+<tr><td><code>Currency Factor</code></td><td>Currency factor (foreign amount / local amount)</td><td>Decimal</td></tr>
+<tr><td><code>Adjusted Base</code></td><td>Adjusted base amount</td><td>Decimal</td></tr>
+<tr><td><code>Adjusted Base (LCY)</code></td><td>Adjusted base amount, in local currency</td><td>Decimal</td></tr>
+<tr><td><code>Adjusted Amt. (LCY)</code></td><td>Adjustment amount, in local currency</td><td>Decimal</td></tr>
+<tr><td><code>Adjusted Base (Add.-Curr.)</code></td><td>Adjusted base amount, in additional reporting currency</td><td>Decimal</td></tr>
+<tr><td><code>Adjusted Amt. (Add.-Curr.)</code></td><td>Adjustment amount, in additional reporting currency</td><td>Decimal</td></tr>
+<tr><td><code>Journal Template Name</code></td><td>Name of the journal template</td><td>Code (10)</td></tr>
+<tr><td><code>Journal Batch Name</code></td><td>Name of the journal batch</td><td>Code (10)</td></tr>
+<tr><td><code>Adjusted Customers</code></td><td>Number of customers adjusted; FlowField, not in SQL, calculated from Detailed Cust. Ledg. Entry</td><td>Integer</td></tr>
+<tr><td><code>Adjusted Vendors</code></td><td>Number of vendors adjusted; FlowField, not in SQL, calculated from Detailed Vendor Ledg. Entry</td><td>Integer</td></tr>
+<tr><td><code>Adjustment Amount</code></td><td>Exchange rate difference amount; FlowField, not in SQL, calculated from Exch. Rate Adjmt. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Adjusted Employees</code></td><td>Number of employees adjusted; FlowField, not in SQL, calculated from Detailed Employee Ledger Entry</td><td>Integer</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Posting Group</code></td><td><a href="Customer_Posting_Group.html"><code>Customer Posting Group</code></a></td><td>Matches Code; when Account Type = Customer</td></tr>
+<tr><td><code>Posting Group</code></td><td><a href="Vendor_Posting_Group.html"><code>Vendor Posting Group</code></a></td><td>Matches Code; when Account Type = Vendor</td></tr>
+<tr><td><code>Posting Group</code></td><td><a href="Bank_Account_Posting_Group.html"><code>Bank Account Posting Group</code></a></td><td>Matches Code; when Account Type = Bank Account</td></tr>
+<tr><td><code>Posting Group</code></td><td><a href="Employee_Posting_Group.html"><code>Employee Posting Group</code></a></td><td>Matches Code; when Account Type = Employee</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Detailed_Cust_Ledg_Entry.html"><code>Detailed Cust. Ledg. Entry</code></a>, <a href="Detailed_Vendor_Ledg_Entry.html"><code>Detailed Vendor Ledg. Entry</code></a>, <a href="Detailed_Employee_Ledger_Entry.html"><code>Detailed Employee Ledger Entry</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/01-finans.md#exch-rate-adjmt-reg">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Exch_Rate_Adjmt_Reg_.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

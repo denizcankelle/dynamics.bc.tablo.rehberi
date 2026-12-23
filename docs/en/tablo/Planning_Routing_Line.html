@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Planning Routing Line table: Operations of a planning line | Business Central</title>
+<meta name="description" content="Business Central table Planning Routing Line: Operations of a planning line. Descriptions and types of its 53 fields: Worksheet Template Name, Worksheet Batch Name, Worksheet Line No., Operation No., Next Operation No., Previous Operation No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Planning_Routing_Line.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Planning_Routing_Line.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Planning_Routing_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Planning Routing Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Planning_Routing_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m10">Planning and Reservations</a></nav>
+<h1><code>Planning Routing Line</code> table</h1>
+<p>Operations of a planning line. Part of the Planning and Reservations module in the Business Central database.</p>
+<p class="not">Table number 99000830. SQL name: <code>[COMPANY NAME$Planning Routing Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Planning Routing Line]</code> in NAV (if that version has it).</p>
+<p class="not">Fields added by official extensions are at the end of the list; they exist only if the extension is installed. In SQL, the app ID is appended to the column name: Subcontracting <code>$1f32a50d-0057-4b95-b5df-cc04d7e89470</code>.</p>
+<p>Primary key: <code>Worksheet Template Name, Worksheet Batch Name, Worksheet Line No., Operation No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Worksheet Template Name</code></td><td>Name of the worksheet template</td><td>Code (10)</td></tr>
+<tr><td><code>Worksheet Batch Name</code></td><td>Name of the worksheet batch</td><td>Code (10)</td></tr>
+<tr><td><code>Worksheet Line No.</code></td><td>Worksheet line number</td><td>Integer</td></tr>
+<tr><td><code>Operation No.</code></td><td>Step in the routing</td><td>Code (10)</td></tr>
+<tr><td><code>Next Operation No.</code></td><td>Number of the next operation</td><td>Code (30)</td></tr>
+<tr><td><code>Previous Operation No.</code></td><td>Number of the previous operation</td><td>Code (30)</td></tr>
+<tr><td><code>Type</code></td><td>Kind of record (0 Work Center, 1 Machine Center)</td><td>Enum</td></tr>
+<tr><td><code>No.</code></td><td>Number that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Work Center No.</code></td><td>Work center where the operation is done</td><td>Code (20)</td></tr>
+<tr><td><code>Work Center Group Code</code></td><td>Group the work center belongs to</td><td>Code (10)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Setup Time</code></td><td>Time needed to prepare the operation</td><td>Decimal</td></tr>
+<tr><td><code>Run Time</code></td><td>Time needed per unit or lot</td><td>Decimal</td></tr>
+<tr><td><code>Wait Time</code></td><td>Wait time</td><td>Decimal</td></tr>
+<tr><td><code>Move Time</code></td><td>Move time</td><td>Decimal</td></tr>
+<tr><td><code>Fixed Scrap Quantity</code></td><td>Fixed scrap quantity</td><td>Decimal</td></tr>
+<tr><td><code>Lot Size</code></td><td>Quantity the production times or costs are based on</td><td>Decimal</td></tr>
+<tr><td><code>Scrap Factor %</code></td><td>Scrap percentage</td><td>Decimal</td></tr>
+<tr><td><code>Setup Time Unit of Meas. Code</code></td><td>Unit of the setup time</td><td>Code (10)</td></tr>
+<tr><td><code>Run Time Unit of Meas. Code</code></td><td>Unit of the run time</td><td>Code (10)</td></tr>
+<tr><td><code>Wait Time Unit of Meas. Code</code></td><td>Unit of the wait time</td><td>Code (10)</td></tr>
+<tr><td><code>Move Time Unit of Meas. Code</code></td><td>Unit of the move time</td><td>Code (10)</td></tr>
+<tr><td><code>Description 2</code></td><td>Second description line</td><td>Text (50)</td></tr>
+<tr><td><code>Minimum Process Time</code></td><td>Minimum processing time</td><td>Decimal</td></tr>
+<tr><td><code>Maximum Process Time</code></td><td>Maximum processing time</td><td>Decimal</td></tr>
+<tr><td><code>Concurrent Capacities</code></td><td>Number of concurrent capacities</td><td>Decimal</td></tr>
+<tr><td><code>Send-Ahead Quantity</code></td><td>Send-ahead quantity</td><td>Decimal</td></tr>
+<tr><td><code>Routing Link Code</code></td><td>Links a component to a routing operation</td><td>Code (10)</td></tr>
+<tr><td><code>Standard Task Code</code></td><td>Standard task the operation is based on</td><td>Code (10)</td></tr>
+<tr><td><code>Unit Cost per</code></td><td>Cost per unit</td><td>Decimal</td></tr>
+<tr><td><code>Recalculate</code></td><td>To be recalculated</td><td>Boolean</td></tr>
+<tr><td><code>Sequence No.(Forward)</code></td><td>Forward sequence number</td><td>Integer</td></tr>
+<tr><td><code>Sequence No.(Backward)</code></td><td>Backward sequence number</td><td>Integer</td></tr>
+<tr><td><code>Fixed Scrap Qty. (Accum.)</code></td><td>Accumulated fixed scrap quantity</td><td>Decimal</td></tr>
+<tr><td><code>Scrap Factor % (Accumulated)</code></td><td>Accumulated scrap percentage</td><td>Decimal</td></tr>
+<tr><td><code>Sequence No. (Actual)</code></td><td>Sequence number (actual)</td><td>Integer</td></tr>
+<tr><td><code>Direct Unit Cost</code></td><td>Direct unit cost (purchase price)</td><td>Decimal</td></tr>
+<tr><td><code>Indirect Cost %</code></td><td>Percentage added to the purchase cost for overhead</td><td>Decimal</td></tr>
+<tr><td><code>Overhead Rate</code></td><td>Fixed overhead amount added per unit</td><td>Decimal</td></tr>
+<tr><td><code>Output Quantity</code></td><td>Output quantity</td><td>Decimal</td></tr>
+<tr><td><code>Starting Time</code></td><td>Time of day it starts</td><td>Time</td></tr>
+<tr><td><code>Starting Date</code></td><td>First day it is valid or takes place</td><td>Date</td></tr>
+<tr><td><code>Ending Time</code></td><td>Time of day it ends</td><td>Time</td></tr>
+<tr><td><code>Ending Date</code></td><td>Last day it is valid or takes place</td><td>Date</td></tr>
+<tr><td><code>Unit Cost Calculation</code></td><td>Account for unit cost (0 Time, 1 Units)</td><td>Enum</td></tr>
+<tr><td><code>Input Quantity</code></td><td>Input quantity</td><td>Decimal</td></tr>
+<tr><td><code>Critical Path</code></td><td>Critical path</td><td>Boolean</td></tr>
+<tr><td><code>Starting Date-Time</code></td><td>Start date and time</td><td>DateTime</td></tr>
+<tr><td><code>Ending Date-Time</code></td><td>End date and time</td><td>DateTime</td></tr>
+<tr><td><code>Expected Operation Cost Amt.</code></td><td>Expected operation cost</td><td>Decimal</td></tr>
+<tr><td><code>Expected Capacity Ovhd. Cost</code></td><td>Expected capacity overhead cost</td><td>Decimal</td></tr>
+<tr><td><code>Expected Capacity Need</code></td><td>Expected capacity need</td><td>Decimal</td></tr>
+<tr><td><code>Transfer WIP Item</code></td><td>Transfer of work in process; added by Subcontracting</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Worksheet Template Name</code></td><td><a href="Req_Wksh_Template.html"><code>Req. Wksh. Template</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>Worksheet Batch Name</code></td><td><a href="Requisition_Wksh_Name.html"><code>Requisition Wksh. Name</code></a></td><td>Matches Name; Worksheet Template Name = Worksheet Template Name; when Worksheet Template Name ≠ &#x27;&#x27;</td></tr>
+<tr><td><code>Worksheet Line No.</code></td><td><a href="Requisition_Line.html"><code>Requisition Line</code></a></td><td>Matches Line No.; Worksheet Template Name = Worksheet Template Name; Journal Batch Name = Worksheet Batch Name</td></tr>
+<tr><td><code>No.</code></td><td><a href="Work_Center.html"><code>Work Center</code></a></td><td>Matches No.; when Type = Work Center</td></tr>
+<tr><td><code>No.</code></td><td><a href="Machine_Center.html"><code>Machine Center</code></a></td><td>Matches No.; when Type = Machine Center</td></tr>
+<tr><td><code>Work Center No.</code></td><td><a href="Work_Center.html"><code>Work Center</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Work Center Group Code</code></td><td><a href="Work_Center_Group.html"><code>Work Center Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Setup Time Unit of Meas. Code</code></td><td><a href="Capacity_Unit_of_Measure.html"><code>Capacity Unit of Measure</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Run Time Unit of Meas. Code</code></td><td><a href="Capacity_Unit_of_Measure.html"><code>Capacity Unit of Measure</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Wait Time Unit of Meas. Code</code></td><td><a href="Capacity_Unit_of_Measure.html"><code>Capacity Unit of Measure</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Move Time Unit of Meas. Code</code></td><td><a href="Capacity_Unit_of_Measure.html"><code>Capacity Unit of Measure</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Routing Link Code</code></td><td><a href="Routing_Link.html"><code>Routing Link</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Standard Task Code</code></td><td><a href="Standard_Task.html"><code>Standard Task</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/11-planlama.md#planning-routing-line">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Planning_Routing_Line.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Inventory Report Entry table: Lines of the inventory to G/L reconciliation report | Business Central</title>
+<meta name="description" content="Business Central table Inventory Report Entry: Lines of the inventory to G/L reconciliation report. Descriptions and types of its 41 fields: Entry No., No., Location Filter, Posting Date Filter, Inventory, Inventory (Interim).">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Inventory_Report_Entry.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Inventory_Report_Entry.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Inventory_Report_Entry.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Inventory Report Entry", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Inventory_Report_Entry.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m7">Inventory</a></nav>
+<h1><code>Inventory Report Entry</code> table</h1>
+<p>Lines of the inventory to G/L reconciliation report. Part of the Inventory module in the Business Central database.</p>
+<p class="not">Table number 5846. SQL name: <code>[COMPANY NAME$Inventory Report Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Inventory Report Entry]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Type, Entry No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Entry No.</code></td><td>Running number that identifies the entry</td><td>Integer</td></tr>
+<tr><td><code>No.</code></td><td>Number that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Location Filter</code></td><td>Filter on locations; FlowFilter, not in SQL</td><td>Code (10)</td></tr>
+<tr><td><code>Posting Date Filter</code></td><td>Filter on posting date; FlowFilter, not in SQL</td><td>Date</td></tr>
+<tr><td><code>Inventory</code></td><td>Quantity on hand</td><td>Decimal</td></tr>
+<tr><td><code>Inventory (Interim)</code></td><td>Amount on the interim inventory account</td><td>Decimal</td></tr>
+<tr><td><code>WIP Inventory</code></td><td>Work in process inventory</td><td>Decimal</td></tr>
+<tr><td><code>Direct Cost Applied Actual</code></td><td>Direct cost applied (actual)</td><td>Decimal</td></tr>
+<tr><td><code>Overhead Applied Actual</code></td><td>Overhead applied (actual)</td><td>Decimal</td></tr>
+<tr><td><code>Purchase Variance</code></td><td>Purchase price variance</td><td>Decimal</td></tr>
+<tr><td><code>Inventory Adjmt.</code></td><td>Inventory adjustment</td><td>Decimal</td></tr>
+<tr><td><code>Invt. Accrual (Interim)</code></td><td>Amount on the interim account for inventory accruals</td><td>Decimal</td></tr>
+<tr><td><code>COGS</code></td><td>Cost of goods sold</td><td>Decimal</td></tr>
+<tr><td><code>COGS (Interim)</code></td><td>Amount on the interim account for cost of goods sold</td><td>Decimal</td></tr>
+<tr><td><code>Material Variance</code></td><td>Material variance</td><td>Decimal</td></tr>
+<tr><td><code>Capacity Variance</code></td><td>Capacity variance</td><td>Decimal</td></tr>
+<tr><td><code>Subcontracted Variance</code></td><td>Subcontracted variance</td><td>Decimal</td></tr>
+<tr><td><code>Capacity Overhead Variance</code></td><td>Capacity overhead variance</td><td>Decimal</td></tr>
+<tr><td><code>Mfg. Overhead Variance</code></td><td>Manufacturing overhead variance</td><td>Decimal</td></tr>
+<tr><td><code>Total</code></td><td>Total</td><td>Decimal</td></tr>
+<tr><td><code>G/L Total</code></td><td>Total in G/L</td><td>Decimal</td></tr>
+<tr><td><code>Difference</code></td><td>Difference</td><td>Decimal</td></tr>
+<tr><td><code>Type</code></td><td>Kind of record (0 blank, 1 G/L Account, 2 Item)</td><td>Option</td></tr>
+<tr><td><code>Direct Cost Applied WIP</code></td><td>Direct cost applied to WIP</td><td>Decimal</td></tr>
+<tr><td><code>Overhead Applied WIP</code></td><td>Overhead applied to WIP</td><td>Decimal</td></tr>
+<tr><td><code>Inventory To WIP</code></td><td>Amount moved from inventory to WIP</td><td>Decimal</td></tr>
+<tr><td><code>WIP To Interim</code></td><td>Amount moved from WIP to the interim account</td><td>Decimal</td></tr>
+<tr><td><code>Direct Cost Applied</code></td><td>Direct cost applied</td><td>Decimal</td></tr>
+<tr><td><code>Overhead Applied</code></td><td>Overhead applied</td><td>Decimal</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Warning</code></td><td>Warning</td><td>Text (50)</td></tr>
+<tr><td><code>Cost is Posted to G/L Warning</code></td><td>Warning: cost has not been posted to G/L</td><td>Boolean</td></tr>
+<tr><td><code>Expected Cost Posting Warning</code></td><td>Warning: the setting for posting expected cost has changed</td><td>Boolean</td></tr>
+<tr><td><code>Compression Warning</code></td><td>Warning: entries have been compressed</td><td>Boolean</td></tr>
+<tr><td><code>Posting Group Warning</code></td><td>Warning: the posting group has changed</td><td>Boolean</td></tr>
+<tr><td><code>Direct Postings Warning</code></td><td>Warning: there is direct posting to the account</td><td>Boolean</td></tr>
+<tr><td><code>Posting Date Warning</code></td><td>Warning: posting dates are different</td><td>Boolean</td></tr>
+<tr><td><code>Closing Period Overlap Warning</code></td><td>Warning: conflict with a closed period</td><td>Boolean</td></tr>
+<tr><td><code>Similar Accounts Warning</code></td><td>Warning: the same account is used for several purposes</td><td>Boolean</td></tr>
+<tr><td><code>Deleted G/L Accounts Warning</code></td><td>Warning: a G/L account has been deleted</td><td>Boolean</td></tr>
+<tr><td><code>Mat. Non-Inventory Variance</code></td><td>Non-inventory material variance</td><td>Decimal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/08-stok.md#inventory-report-entry">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Inventory_Report_Entry.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

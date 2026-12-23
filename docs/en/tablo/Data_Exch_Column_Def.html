@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Data Exch. Column Def table: Definition of file columns | Business Central</title>
+<meta name="description" content="Business Central table Data Exch. Column Def: Definition of file columns. Descriptions and types of its 19 fields: Data Exch. Def Code, Column No., Name, Show, Data Type, Data Format.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Data_Exch_Column_Def.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Data_Exch_Column_Def.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Data_Exch_Column_Def.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Data Exch. Column Def", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Data_Exch_Column_Def.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m22">Data Transfer and Integration</a></nav>
+<h1><code>Data Exch. Column Def</code> table</h1>
+<p>Definition of file columns. Part of the Data Transfer and Integration module in the Business Central database.</p>
+<p class="not">Table number 1223. SQL name: <code>[COMPANY NAME$Data Exch_ Column Def$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Data Exch_ Column Def]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Data Exch. Def Code, Data Exch. Line Def Code, Column No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Data Exch. Def Code</code></td><td>Data exchange definition code</td><td>Code (20)</td></tr>
+<tr><td><code>Column No.</code></td><td>Position of the column</td><td>Integer</td></tr>
+<tr><td><code>Name</code></td><td>Name shown for the record</td><td>Text (250)</td></tr>
+<tr><td><code>Show</code></td><td>Show</td><td>Boolean</td></tr>
+<tr><td><code>Data Type</code></td><td>Kind of data (0 Text, 1 Date, 2 Decimal, 3 DateTime, 4 Boolean)</td><td>Option</td></tr>
+<tr><td><code>Data Format</code></td><td>Data format</td><td>Text (100)</td></tr>
+<tr><td><code>Data Formatting Culture</code></td><td>Culture code of the data</td><td>Text (10)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Data Exch. Line Def Code</code></td><td>Data exchange line definition code</td><td>Code (20)</td></tr>
+<tr><td><code>Length</code></td><td>Number of characters or the measured length</td><td>Integer</td></tr>
+<tr><td><code>Constant</code></td><td>Constant value</td><td>Text (30)</td></tr>
+<tr><td><code>Path</code></td><td>Path in the file</td><td>Text (250)</td></tr>
+<tr><td><code>Negative-Sign Identifier</code></td><td>Negative sign</td><td>Text (30)</td></tr>
+<tr><td><code>Text Padding Required</code></td><td>Text padding is required</td><td>Boolean</td></tr>
+<tr><td><code>Pad Character</code></td><td>Padding character</td><td>Text (1)</td></tr>
+<tr><td><code>Justification</code></td><td>Alignment (0 Right, 1 Left)</td><td>Option</td></tr>
+<tr><td><code>Use Node Name as Value</code></td><td>Use the node name as the value</td><td>Boolean</td></tr>
+<tr><td><code>Blank Zero</code></td><td>Leave blank when zero</td><td>Boolean</td></tr>
+<tr><td><code>Export If Not Blank</code></td><td>Transfer if not blank</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Data Exch. Def Code</code></td><td><a href="Data_Exch_Def.html"><code>Data Exch. Def</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Data Exch. Line Def Code</code></td><td><a href="Data_Exch_Line_Def.html"><code>Data Exch. Line Def</code></a></td><td>Matches Code; Data Exch. Def Code = Data Exch. Def Code</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Data_Exch_Field_Mapping.html"><code>Data Exch. Field Mapping</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/23-veri-entegrasyon.md#data-exch-column-def">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Data_Exch_Column_Def.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

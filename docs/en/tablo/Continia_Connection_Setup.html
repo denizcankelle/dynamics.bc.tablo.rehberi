@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Continia Connection Setup table: Settings of the Continia e-document connection | Business Central</title>
+<meta name="description" content="Business Central table Continia Connection Setup: Settings of the Continia e-document connection. Descriptions and types of its 9 fields: PK, Client Id, Client Secret, Local Client Identifier, Access Token, Token Timestamp.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Continia_Connection_Setup.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Continia_Connection_Setup.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Continia_Connection_Setup.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Continia Connection Setup", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Continia_Connection_Setup.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m21">Electronic Documents</a></nav>
+<h1><code>Continia Connection Setup</code> table</h1>
+<p>Settings of the Continia e-document connection. Part of the Electronic Documents module in the Business Central database.</p>
+<p class="not">Table number 6390. SQL name: <code>[Continia Connection Setup$31ef535a-1182-4354-98e8-e0e66a587055]</code> (E-Document Connector - Continia app).</p>
+<p class="not">It is independent of companies: all companies use the same table, and the SQL name has no company name.</p>
+<p>Primary key: <code>PK</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>PK</code></td><td>Primary key</td><td>Code (10)</td></tr>
+<tr><td><code>Client Id</code></td><td>Application (client) ID</td><td>Guid</td></tr>
+<tr><td><code>Client Secret</code></td><td>Storage key of the client secret</td><td>Guid</td></tr>
+<tr><td><code>Local Client Identifier</code></td><td>Storage ID of the client ID</td><td>Code (50)</td></tr>
+<tr><td><code>Access Token</code></td><td>Storage key of the access token</td><td>Guid</td></tr>
+<tr><td><code>Token Timestamp</code></td><td>Time the token was obtained</td><td>DateTime</td></tr>
+<tr><td><code>Expires In (ms)</code></td><td>Lifetime of the token (milliseconds)</td><td>Integer</td></tr>
+<tr><td><code>Subscription Status</code></td><td>Status of the subscription (0 Not Subscribed, 1 Subscription, 2 Unsubscribed)</td><td>Enum</td></tr>
+<tr><td><code>No. Of Participations</code></td><td>Number of participations; FlowField, not in SQL, calculated from Continia Participation</td><td>Integer</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/22-e-belge.md#continia-connection-setup">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Continia_Connection_Setup.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

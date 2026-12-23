@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VAT Registration Log table: Log of VAT registration number checks | Business Central</title>
+<meta name="description" content="Business Central table VAT Registration Log: Log of VAT registration number checks. Descriptions and types of its 16 fields: Entry No., VAT Registration No., Account Type, Account No., Country/Region Code, User ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/VAT_Registration_Log.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/VAT_Registration_Log.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/VAT_Registration_Log.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "VAT Registration Log", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/VAT_Registration_Log.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m16">VAT and Tax</a></nav>
+<h1><code>VAT Registration Log</code> table</h1>
+<p>Log of VAT registration number checks. Part of the VAT and Tax module in the Business Central database.</p>
+<p class="not">Table number 249. SQL name: <code>[COMPANY NAME$VAT Registration Log$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$VAT Registration Log]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Entry No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Entry No.</code></td><td>Running number that identifies the entry</td><td>Integer</td></tr>
+<tr><td><code>VAT Registration No.</code></td><td>VAT registration number (tax number)</td><td>Text (20)</td></tr>
+<tr><td><code>Account Type</code></td><td>Account type (0 Customer, 1 Vendor, 2 Contact, 3 Company Information)</td><td>Enum</td></tr>
+<tr><td><code>Account No.</code></td><td>Number of the account; the account type decides the table</td><td>Code (20)</td></tr>
+<tr><td><code>Country/Region Code</code></td><td>Country or region in the address</td><td>Code (10)</td></tr>
+<tr><td><code>User ID</code></td><td>User the record belongs to or who created it</td><td>Code (50)</td></tr>
+<tr><td><code>Status</code></td><td>Stage the record is in (0 Not Verified, 1 Valid, 2 Invalid)</td><td>Option</td></tr>
+<tr><td><code>Verified Name</code></td><td>Verified name</td><td>Text (150)</td></tr>
+<tr><td><code>Verified Address</code></td><td>Verified address</td><td>Text (150)</td></tr>
+<tr><td><code>Verified Date</code></td><td>Date validated</td><td>DateTime</td></tr>
+<tr><td><code>Request Identifier</code></td><td>Query identifier</td><td>Text (200)</td></tr>
+<tr><td><code>Verified Street</code></td><td>Verified street</td><td>Text (50)</td></tr>
+<tr><td><code>Verified Postcode</code></td><td>Verified postal code</td><td>Text (20)</td></tr>
+<tr><td><code>Verified City</code></td><td>Verified city</td><td>Text (30)</td></tr>
+<tr><td><code>Details Status</code></td><td>Status of the details (0 Not Verified, 1 Valid, 2 Not Valid, 3 Partially Valid, 4 Ignored)</td><td>Enum</td></tr>
+<tr><td><code>Template</code></td><td>Template it is based on</td><td>Code (20)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Account No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches No.; when Account Type = Customer</td></tr>
+<tr><td><code>Account No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>Matches No.; when Account Type = Vendor</td></tr>
+<tr><td><code>Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>User ID</code></td><td><a href="User.html"><code>User</code></a></td><td>Matches User Name</td></tr>
+<tr><td><code>Template</code></td><td><a href="VAT_Reg_No_Srv_Template.html"><code>VAT Reg. No. Srv. Template</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="VAT_Registration_Log_Details.html"><code>VAT Registration Log Details</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/17-kdv-vergi.md#vat-registration-log">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/VAT_Registration_Log.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

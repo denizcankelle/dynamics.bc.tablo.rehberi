@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Payment Practice Data table: Invoice-level data of the payment practices report | Business Central</title>
+<meta name="description" content="Business Central table Payment Practice Data: Invoice-level data of the payment practices report. Descriptions and types of its 19 fields: Header No., Invoice Entry No., Source Type, Pmt. Entry No., Invoice Posting Date, Invoice Received Date.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Payment_Practice_Data.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Payment_Practice_Data.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Payment_Practice_Data.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Payment Practice Data", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Payment_Practice_Data.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m28">Other Official Extensions</a></nav>
+<h1><code>Payment Practice Data</code> table</h1>
+<p>Invoice-level data of the payment practices report. Part of the Other Official Extensions module in the Business Central database.</p>
+<p class="not">Table number 686. SQL name: <code>[COMPANY NAME$Payment Practice Data$64977288-facd-4b48-aaaa-bb0e288edfb3]</code> (Payment Practices app).</p>
+<p>Primary key: <code>Header No., Invoice Entry No., Source Type</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Header No.</code></td><td>Header number</td><td>Integer</td></tr>
+<tr><td><code>Invoice Entry No.</code></td><td>Number of the invoice entry</td><td>Integer</td></tr>
+<tr><td><code>Source Type</code></td><td>Type of record it comes from (1 Vendor, 2 Customer, 3 Vendor+Customer)</td><td>Enum</td></tr>
+<tr><td><code>Pmt. Entry No.</code></td><td>Payment entry number</td><td>Integer</td></tr>
+<tr><td><code>Invoice Posting Date</code></td><td>Posting date of the invoice</td><td>Date</td></tr>
+<tr><td><code>Invoice Received Date</code></td><td>Date the invoice was received</td><td>Date</td></tr>
+<tr><td><code>Due Date</code></td><td>Date the payment or delivery is due</td><td>Date</td></tr>
+<tr><td><code>Pmt. Posting Date</code></td><td>Posting date of the payment</td><td>Date</td></tr>
+<tr><td><code>Invoice Is Open</code></td><td>Invoice is open</td><td>Boolean</td></tr>
+<tr><td><code>Invoice Doc. No.</code></td><td>Invoice document number</td><td>Code (20)</td></tr>
+<tr><td><code>CV No.</code></td><td>Number of the customer or vendor</td><td>Code (20)</td></tr>
+<tr><td><code>Inv. External Document No.</code></td><td>External document number of the invoice</td><td>Code (35)</td></tr>
+<tr><td><code>Company Size Code</code></td><td>Company size code</td><td>Code (20)</td></tr>
+<tr><td><code>Agreed Payment Days</code></td><td>Agreed payment days</td><td>Integer</td></tr>
+<tr><td><code>Actual Payment Days</code></td><td>Actual payment days</td><td>Integer</td></tr>
+<tr><td><code>Invoice Amount</code></td><td>Invoice amount</td><td>Decimal</td></tr>
+<tr><td><code>Dispute Status</code></td><td>Whether the invoice is disputed</td><td>Code (10)</td></tr>
+<tr><td><code>Overdue Due to Dispute</code></td><td>Overdue because of a dispute</td><td>Boolean</td></tr>
+<tr><td><code>SCF Payment Date</code></td><td>Supply chain finance payment date</td><td>Date</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/29-diger-eklentiler.md#payment-practice-data">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Payment_Practice_Data.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

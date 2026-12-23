@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Price List Line table: Price list lines: sales and purchase prices, discounts | Business Central</title>
+<meta name="description" content="Business Central table Price List Line: Price list lines: sales and purchase prices, discounts. Descriptions and types of its 37 fields: Price List Code, Line No., Source Type, Source No., Parent Source No., Source ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Price_List_Line.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Price_List_Line.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Price_List_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Price List Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Price_List_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m6">Pricing and Discounts</a></nav>
+<h1><code>Price List Line</code> table</h1>
+<p>Price list lines: sales and purchase prices, discounts. Part of the Pricing and Discounts module in the Business Central database.</p>
+<p class="not">Table number 7001. SQL name: <code>[COMPANY NAME$Price List Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Price List Line]</code> in NAV (if that version has it).</p>
+<p class="not">This is the new pricing structure. It replaces the old <code>Sales Price</code>, <code>Sales Line Discount</code>, <code>Purchase Price</code> and <code>Purchase Line Discount</code> tables.</p>
+<p>Primary key: <code>Price List Code, Line No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Price List Code</code></td><td>Price list code</td><td>Code (20)</td></tr>
+<tr><td><code>Line No.</code></td><td>Line number that keeps the lines in order</td><td>Integer</td></tr>
+<tr><td><code>Source Type</code></td><td>Type of record it comes from (0 (All), 10 All Customers, 11 Customer, 12 Customer Price Group, 13 Customer Disc. Group, 20 All Vendors, 21 Vendor, 30 All Projects, 31 Project, 32 Project Task, 50 Campaign, 51 Contact)</td><td>Enum</td></tr>
+<tr><td><code>Source No.</code></td><td>Number of the source or resource</td><td>Code (20)</td></tr>
+<tr><td><code>Parent Source No.</code></td><td>Number of the parent source</td><td>Code (20)</td></tr>
+<tr><td><code>Source ID</code></td><td>SystemId of the source record</td><td>Guid</td></tr>
+<tr><td><code>Asset Type</code></td><td>Product type (0 (All), 10 Item, 20 Item Discount Group, 30 Resource, 40 Resource Group, 50 Service Cost, 60 G/L Account)</td><td>Enum</td></tr>
+<tr><td><code>Asset No.</code></td><td>Product number</td><td>Code (20)</td></tr>
+<tr><td><code>Variant Code</code></td><td>Code of the item variant (color, size and so on)</td><td>Code (10)</td></tr>
+<tr><td><code>Currency Code</code></td><td>Currency code (blank: local currency)</td><td>Code (10)</td></tr>
+<tr><td><code>Work Type Code</code></td><td>Type of work, such as overtime</td><td>Code (10)</td></tr>
+<tr><td><code>Starting Date</code></td><td>First day it is valid or takes place</td><td>Date</td></tr>
+<tr><td><code>Ending Date</code></td><td>Last day it is valid or takes place</td><td>Date</td></tr>
+<tr><td><code>Minimum Quantity</code></td><td>Smallest quantity it applies to</td><td>Decimal</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td>Code of the unit the quantity is in</td><td>Code (10)</td></tr>
+<tr><td><code>Amount Type</code></td><td>Amount type (0 Price &amp; Discount, 17 Price, 20 Discount)</td><td>Enum</td></tr>
+<tr><td><code>Unit Price</code></td><td>Unit sales price</td><td>Decimal</td></tr>
+<tr><td><code>Cost Factor</code></td><td>Factor the cost is multiplied by</td><td>Decimal</td></tr>
+<tr><td><code>Unit Cost</code></td><td>Cost of one unit</td><td>Decimal</td></tr>
+<tr><td><code>Line Discount %</code></td><td>Discount percentage on the line</td><td>Decimal</td></tr>
+<tr><td><code>Allow Line Disc.</code></td><td>Allow line discount</td><td>Boolean</td></tr>
+<tr><td><code>Allow Invoice Disc.</code></td><td>Allow invoice discount</td><td>Boolean</td></tr>
+<tr><td><code>Price Includes VAT</code></td><td>The price already contains VAT</td><td>Boolean</td></tr>
+<tr><td><code>VAT Bus. Posting Gr. (Price)</code></td><td>VAT business posting group used for the price</td><td>Code (20)</td></tr>
+<tr><td><code>VAT Prod. Posting Group</code></td><td>VAT product posting group</td><td>Code (20)</td></tr>
+<tr><td><code>Asset ID</code></td><td>SystemId of the product</td><td>Guid</td></tr>
+<tr><td><code>Line Amount</code></td><td>Line total after the line discount</td><td>Decimal</td></tr>
+<tr><td><code>Price Type</code></td><td>Price type (0 Any, 1 Sale, 2 Purchase)</td><td>Enum</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Status</code></td><td>Stage the record is in (0 Draft, 1 Active, 2 Inactive)</td><td>Enum</td></tr>
+<tr><td><code>Direct Unit Cost</code></td><td>Direct unit cost (purchase price)</td><td>Decimal</td></tr>
+<tr><td><code>Source Group</code></td><td>Source group (0 (All), 11 Customer, 21 Vendor, 31 Project)</td><td>Enum</td></tr>
+<tr><td><code>Product No.</code></td><td>Product number (selection field)</td><td>Code (20)</td></tr>
+<tr><td><code>Assign-to No.</code></td><td>Number of the assigned party</td><td>Code (20)</td></tr>
+<tr><td><code>Assign-to Parent No.</code></td><td>Number of the assigned party&#x27;s parent</td><td>Code (20)</td></tr>
+<tr><td><code>Variant Code Lookup</code></td><td>Variant code (selection field)</td><td>Code (10)</td></tr>
+<tr><td><code>Unit of Measure Code Lookup</code></td><td>Unit of measure code (selection field)</td><td>Code (10)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Price List Code</code></td><td><a href="Price_List_Header.html"><code>Price List Header</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Work Type Code</code></td><td><a href="Work_Type.html"><code>Work Type</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>VAT Bus. Posting Gr. (Price)</code></td><td><a href="VAT_Business_Posting_Group.html"><code>VAT Business Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>VAT Prod. Posting Group</code></td><td><a href="VAT_Product_Posting_Group.html"><code>VAT Product Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Product No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>Matches No.; No. = Product No.; when Asset Type = Item</td></tr>
+<tr><td><code>Product No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.; when Asset Type = G/L Account</td></tr>
+<tr><td><code>Product No.</code></td><td><a href="Resource.html"><code>Resource</code></a></td><td>Matches No.; when Asset Type = Resource</td></tr>
+<tr><td><code>Product No.</code></td><td><a href="Resource_Group.html"><code>Resource Group</code></a></td><td>Matches No.; when Asset Type = Resource Group</td></tr>
+<tr><td><code>Product No.</code></td><td><a href="Item_Discount_Group.html"><code>Item Discount Group</code></a></td><td>Matches Code; when Asset Type = Item Discount Group</td></tr>
+<tr><td><code>Product No.</code></td><td><a href="Service_Cost.html"><code>Service Cost</code></a></td><td>Matches Code; when Asset Type = Service Cost</td></tr>
+<tr><td><code>Assign-to No.</code></td><td><a href="Campaign.html"><code>Campaign</code></a></td><td>Matches No.; when Source Type = Campaign</td></tr>
+<tr><td><code>Assign-to No.</code></td><td><a href="Contact.html"><code>Contact</code></a></td><td>Matches No.; when Source Type = Contact</td></tr>
+<tr><td><code>Assign-to No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches No.; when Source Type = Customer</td></tr>
+<tr><td><code>Assign-to No.</code></td><td><a href="Customer_Discount_Group.html"><code>Customer Discount Group</code></a></td><td>Matches Code; when Source Type = Customer Disc. Group</td></tr>
+<tr><td><code>Assign-to No.</code></td><td><a href="Customer_Price_Group.html"><code>Customer Price Group</code></a></td><td>Matches Code; when Source Type = Customer Price Group</td></tr>
+<tr><td><code>Assign-to No.</code></td><td><a href="Job.html"><code>Job</code></a></td><td>Matches No.; when Source Type = Job</td></tr>
+<tr><td><code>Assign-to No.</code></td><td><a href="Job_Task.html"><code>Job Task</code></a></td><td>Matches Job Task No.; Job No. = Parent Source No.; when Source Type = Job Task</td></tr>
+<tr><td><code>Assign-to No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>Matches No.; when Source Type = Vendor</td></tr>
+<tr><td><code>Assign-to Parent No.</code></td><td><a href="Job.html"><code>Job</code></a></td><td>Matches No.; when Source Type = Job Task</td></tr>
+<tr><td><code>Variant Code Lookup</code></td><td><a href="Item_Variant.html"><code>Item Variant</code></a></td><td>Matches Code; Item No. = Asset No.; when Asset Type = Item</td></tr>
+<tr><td><code>Unit of Measure Code Lookup</code></td><td><a href="Item_Unit_of_Measure.html"><code>Item Unit of Measure</code></a></td><td>Matches Code; Item No. = Asset No.; when Asset Type = Item</td></tr>
+<tr><td><code>Unit of Measure Code Lookup</code></td><td><a href="Resource_Unit_of_Measure.html"><code>Resource Unit of Measure</code></a></td><td>Matches Code; Resource No. = Asset No.; when Asset Type = Resource</td></tr>
+<tr><td><code>Unit of Measure Code Lookup</code></td><td><a href="Unit_of_Measure.html"><code>Unit of Measure</code></a></td><td>Matches Code; when Asset Type = Resource Group</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/07-fiyat.md#price-list-line">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Price_List_Line.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Repair Status table: Repair statuses | Business Central</title>
+<meta name="description" content="Business Central table Repair Status: Repair statuses. Descriptions and types of its 18 fields: Code, Description, Service Order Status, Priority, Initial, Partly Serviced.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Repair_Status.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Repair_Status.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Repair_Status.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Repair Status", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Repair_Status.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m14">Service</a></nav>
+<h1><code>Repair Status</code> table</h1>
+<p>Repair statuses. Part of the Service module in the Business Central database.</p>
+<p class="not">Table number 5927. SQL name: <code>[COMPANY NAME$Repair Status$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Repair Status]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Code</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Code</code></td><td>Short code that identifies the record</td><td>Code (10)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Service Order Status</code></td><td>Service order status (0 Pending, 1 In Process, 2 Finished, 3 On Hold)</td><td>Enum</td></tr>
+<tr><td><code>Priority</code></td><td>Order of importance (0 High, 1 Medium High, 2 Medium Low, 3 Low)</td><td>Option</td></tr>
+<tr><td><code>Initial</code></td><td>Initial status</td><td>Boolean</td></tr>
+<tr><td><code>Partly Serviced</code></td><td>Partially serviced</td><td>Boolean</td></tr>
+<tr><td><code>In Process</code></td><td>In process</td><td>Boolean</td></tr>
+<tr><td><code>Finished</code></td><td>Finished</td><td>Boolean</td></tr>
+<tr><td><code>Referred</code></td><td>Forwarded</td><td>Boolean</td></tr>
+<tr><td><code>Spare Part Ordered</code></td><td>Spare part has been ordered</td><td>Boolean</td></tr>
+<tr><td><code>Spare Part Received</code></td><td>Spare part has arrived</td><td>Boolean</td></tr>
+<tr><td><code>Waiting for Customer</code></td><td>Waiting for the customer</td><td>Boolean</td></tr>
+<tr><td><code>Quote Finished</code></td><td>Quote is ready</td><td>Boolean</td></tr>
+<tr><td><code>Posting Allowed</code></td><td>Allow posting</td><td>Boolean</td></tr>
+<tr><td><code>Pending Status Allowed</code></td><td>Allow the Pending status</td><td>Boolean</td></tr>
+<tr><td><code>In Process Status Allowed</code></td><td>Allow the In Process status</td><td>Boolean</td></tr>
+<tr><td><code>Finished Status Allowed</code></td><td>Allow the Finished status</td><td>Boolean</td></tr>
+<tr><td><code>On Hold Status Allowed</code></td><td>Allow the On Hold status</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Service_Item_Line.html"><code>Service Item Line</code></a>, <a href="Service_Item_Line_Archive.html"><code>Service Item Line Archive</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/15-servis.md#repair-status">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Repair_Status.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

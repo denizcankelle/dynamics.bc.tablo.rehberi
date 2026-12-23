@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PowerBI Reports Setup table: Setup for the ready-made Power BI reports (single row) | Business Central</title>
+<meta name="description" content="Business Central table PowerBI Reports Setup: Setup for the ready-made Power BI reports (single row). Descriptions and types of its 58 fields: Entry No., First Month of Fiscal Calendar, First Day Of Week, ISO Country Holidays, Weekly Type, Quarter Week Type.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/PowerBI_Reports_Setup.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/PowerBI_Reports_Setup.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/PowerBI_Reports_Setup.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PowerBI Reports Setup", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/PowerBI_Reports_Setup.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m28">Other Official Extensions</a></nav>
+<h1><code>PowerBI Reports Setup</code> table</h1>
+<p>Setup for the ready-made Power BI reports (single row). Part of the Other Official Extensions module in the Business Central database.</p>
+<p class="not">Table number 36951. SQL name: <code>[COMPANY NAME$PowerBI Reports Setup$e4e86220-cac0-4ec3-b853-7c2fa610399d]</code> (Power BI Report embeddings for Dynamics 365 Business Central app).</p>
+<p>Primary key: <code>Entry No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Entry No.</code></td><td>Running number that identifies the entry</td><td>Code (10)</td></tr>
+<tr><td><code>First Month of Fiscal Calendar</code></td><td>First month of the fiscal calendar</td><td>Integer</td></tr>
+<tr><td><code>First Day Of Week</code></td><td>First day of the week (0 Sunday, 1 Monday, 2 Tuesday, 3 Wednesday, 4 Thursday, 5 Friday, 6 Saturday)</td><td>Option</td></tr>
+<tr><td><code>ISO Country Holidays</code></td><td>Country whose holidays are used (0 AT, 1 AU, 2 BE, 3 CA, 4 DE, 5 ES, 6 FR, 7 GB, 8 IT, 9 NL, 10 NO, 11 PT, 12 SE, 13 US)</td><td>Option</td></tr>
+<tr><td><code>Weekly Type</code></td><td>Type of the weekly fiscal calendar (0 Last, 1 Nearest)</td><td>Option</td></tr>
+<tr><td><code>Quarter Week Type</code></td><td>How weeks are distributed over quarters</td><td>Option</td></tr>
+<tr><td><code>Calendar Range</code></td><td>Calendar range (0 Standard, 1 Fiscal Calendar, 2 Weekly)</td><td>Option</td></tr>
+<tr><td><code>Calendar Gregorian Prefix</code></td><td>Prefix of the calendar year</td><td>Text (10)</td></tr>
+<tr><td><code>Fiscal Gregorian Prefix</code></td><td>Prefix of the fiscal year</td><td>Text (10)</td></tr>
+<tr><td><code>Fiscal Weekly Prefix</code></td><td>Prefix of the weekly fiscal year</td><td>Text (10)</td></tr>
+<tr><td><code>Use Custom Fiscal Periods</code></td><td>Use custom fiscal periods</td><td>Boolean</td></tr>
+<tr><td><code>Ignore Weekly Fiscal Periods</code></td><td>Ignore weekly fiscal periods</td><td>Boolean</td></tr>
+<tr><td><code>Date Table Starting Date</code></td><td>Start of the date table</td><td>Date</td></tr>
+<tr><td><code>Date Table Ending Date</code></td><td>End of the date table</td><td>Date</td></tr>
+<tr><td><code>Last Dim. Set Entry Date-Time</code></td><td>Time the dimension sets were last updated</td><td>DateTime</td></tr>
+<tr><td><code>Time Zone</code></td><td>Time zone</td><td>Text (180)</td></tr>
+<tr><td><code>Finance Start Date</code></td><td>Start of the finance data</td><td>Date</td></tr>
+<tr><td><code>Finance End Date</code></td><td>End of the finance data</td><td>Date</td></tr>
+<tr><td><code>Cust. Ledger Entry Start Date</code></td><td>Start of the customer ledger entries</td><td>Date</td></tr>
+<tr><td><code>Cust. Ledger Entry End Date</code></td><td>End of the customer ledger entries</td><td>Date</td></tr>
+<tr><td><code>Vend. Ledger Entry Start Date</code></td><td>Start of the vendor ledger entries</td><td>Date</td></tr>
+<tr><td><code>Vend. Ledger Entry End Date</code></td><td>End of the vendor ledger entries</td><td>Date</td></tr>
+<tr><td><code>Finance Report Id</code></td><td>ID of the finance report</td><td>Guid</td></tr>
+<tr><td><code>Finance Report Name</code></td><td>Name of the finance report</td><td>Text (200)</td></tr>
+<tr><td><code>Inventory Report Id</code></td><td>ID of the inventory report</td><td>Guid</td></tr>
+<tr><td><code>Inventory Report Name</code></td><td>Name of the inventory report</td><td>Text (200)</td></tr>
+<tr><td><code>Inventory Val. Report Id</code></td><td>ID of the inventory valuation report</td><td>Guid</td></tr>
+<tr><td><code>Inventory Val. Report Name</code></td><td>Name of the inventory valuation report</td><td>Text (200)</td></tr>
+<tr><td><code>Manufacturing Load Date Type</code></td><td>Date selection for the manufacturing data (0 blank, 1 Start/End Date, 2 Relative Date)</td><td>Option</td></tr>
+<tr><td><code>Manufacturing Start Date</code></td><td>Start of the manufacturing data</td><td>Date</td></tr>
+<tr><td><code>Manufacturing End Date</code></td><td>End of the manufacturing data</td><td>Date</td></tr>
+<tr><td><code>Manufacturing Date Formula</code></td><td>Date formula for the manufacturing data</td><td>DateFormula</td></tr>
+<tr><td><code>Manufacturing Report Id</code></td><td>ID of the manufacturing report</td><td>Guid</td></tr>
+<tr><td><code>Manufacturing Report Name</code></td><td>Name of the manufacturing report</td><td>Text (200)</td></tr>
+<tr><td><code>Job Ledger Entry Start Date</code></td><td>Start of the project ledger entries</td><td>Date</td></tr>
+<tr><td><code>Job Ledger Entry End Date</code></td><td>End of the project ledger entries</td><td>Date</td></tr>
+<tr><td><code>Projects Report Id</code></td><td>ID of the projects report</td><td>Guid</td></tr>
+<tr><td><code>Projects Report Name</code></td><td>Name of the projects report</td><td>Text (200)</td></tr>
+<tr><td><code>Item Purch. Load Date Type</code></td><td>Date selection for the purchase data (0 blank, 1 Start/End Date, 2 Relative Date)</td><td>Option</td></tr>
+<tr><td><code>Item Purch. Start Date</code></td><td>Start of the purchase data</td><td>Date</td></tr>
+<tr><td><code>Item Purch. End Date</code></td><td>End of the purchase data</td><td>Date</td></tr>
+<tr><td><code>Item Purch. Date Formula</code></td><td>Date formula for the purchase data</td><td>DateFormula</td></tr>
+<tr><td><code>Purchases Report Id</code></td><td>ID of the purchasing report</td><td>Guid</td></tr>
+<tr><td><code>Purchases Report Name</code></td><td>Name of the purchasing report</td><td>Text (200)</td></tr>
+<tr><td><code>Item Sales Load Date Type</code></td><td>Date selection for the sales data (0 blank, 1 Start/End Date, 2 Relative Date)</td><td>Option</td></tr>
+<tr><td><code>Item Sales Start Date</code></td><td>Start of the sales data</td><td>Date</td></tr>
+<tr><td><code>Item Sales End Date</code></td><td>End of the sales data</td><td>Date</td></tr>
+<tr><td><code>Item Sales Date Formula</code></td><td>Date formula for the sales data</td><td>DateFormula</td></tr>
+<tr><td><code>Sales Report Id</code></td><td>ID of the sales report</td><td>Guid</td></tr>
+<tr><td><code>Sales Report Name</code></td><td>Name of the sales report</td><td>Text (200)</td></tr>
+<tr><td><code>Subs. Billing Report Name</code></td><td>Name of the subscription report</td><td>Text (200)</td></tr>
+<tr><td><code>Subscription Billing Report Id</code></td><td>ID of the subscription report</td><td>Guid</td></tr>
+<tr><td><code>Sustainability Load Date Type</code></td><td>Date selection for the sustainability data (0 blank, 1 Start/End Date, 2 Relative Date)</td><td>Option</td></tr>
+<tr><td><code>Sustainability Start Date</code></td><td>Start of the sustainability data</td><td>Date</td></tr>
+<tr><td><code>Sustainability End Date</code></td><td>End of the sustainability data</td><td>Date</td></tr>
+<tr><td><code>Sustainability Date Formula</code></td><td>Date formula for the sustainability data</td><td>DateFormula</td></tr>
+<tr><td><code>Sustainability Report Id</code></td><td>ID of the sustainability report</td><td>Guid</td></tr>
+<tr><td><code>Sustainability Report Name</code></td><td>Name of the sustainability report</td><td>Text (200)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/29-diger-eklentiler.md#powerbi-reports-setup">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/PowerBI_Reports_Setup.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

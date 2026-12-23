@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Service Declaration Setup table: EU service declaration setup (single row) | Business Central</title>
+<meta name="description" content="Business Central table Service Declaration Setup: EU service declaration setup (single row). Descriptions and types of its 13 fields: Primary Key, Declaration No. Series, Report Item Charges, Sell-To/Bill-To Customer No., Buy-From/Pay-To Vendor No., Data Exch. Def. Code.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Service_Declaration_Setup.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Service_Declaration_Setup.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Service_Declaration_Setup.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Service Declaration Setup", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Service_Declaration_Setup.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m28">Other Official Extensions</a></nav>
+<h1><code>Service Declaration Setup</code> table</h1>
+<p>EU service declaration setup (single row). Part of the Other Official Extensions module in the Business Central database.</p>
+<p class="not">Table number 5010. SQL name: <code>[COMPANY NAME$Service Declaration Setup$e2ae191d-8829-44c3-a373-3749a2742d4d]</code> (Service Declaration app).</p>
+<p>Primary key: <code>Primary Key</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Primary Key</code></td><td>Primary key (the table has a single row, the value is blank)</td><td>Integer</td></tr>
+<tr><td><code>Declaration No. Series</code></td><td>Number series for service declarations</td><td>Code (20)</td></tr>
+<tr><td><code>Report Item Charges</code></td><td>Report item charges</td><td>Boolean</td></tr>
+<tr><td><code>Sell-To/Bill-To Customer No.</code></td><td>Field the customer is taken from (0 Bill-to/Pay-to No., 1 Sell-to/Buy-from No.)</td><td>Enum</td></tr>
+<tr><td><code>Buy-From/Pay-To Vendor No.</code></td><td>Field the vendor is taken from (0 Bill-to/Pay-to No., 1 Sell-to/Buy-from No.)</td><td>Enum</td></tr>
+<tr><td><code>Data Exch. Def. Code</code></td><td>Data exchange definition code</td><td>Code (20)</td></tr>
+<tr><td><code>Enable VAT Registration No.</code></td><td>Use the VAT registration number</td><td>Boolean</td></tr>
+<tr><td><code>Enable Serv. Trans. Types</code></td><td>Use service transaction types</td><td>Boolean</td></tr>
+<tr><td><code>Show Serv. Decl. Overview</code></td><td>Show the service declaration overview</td><td>Boolean</td></tr>
+<tr><td><code>Cust. VAT Reg. No. Type</code></td><td>Format of the customer VAT registration number (0 VAT Reg. No., 1 Country Code + VAT Reg. No., 2 VAT Reg. No. Without Country Code)</td><td>Enum</td></tr>
+<tr><td><code>Vend. VAT Reg. No. Type</code></td><td>Format of the vendor VAT registration number (0 VAT Reg. No., 1 Country Code + VAT Reg. No., 2 VAT Reg. No. Without Country Code)</td><td>Enum</td></tr>
+<tr><td><code>Def. Private Person VAT No.</code></td><td>Default VAT registration number for private persons</td><td>Text (50)</td></tr>
+<tr><td><code>Def. Customer/Vendor VAT No.</code></td><td>Default customer/vendor VAT registration number</td><td>Text (50)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Declaration No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Data Exch. Def. Code</code></td><td><a href="Data_Exch_Def.html"><code>Data Exch. Def</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/29-diger-eklentiler.md#service-declaration-setup">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Service_Declaration_Setup.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

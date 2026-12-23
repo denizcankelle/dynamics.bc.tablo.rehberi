@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>COHUB Company Endpoint table: Companies in Company Hub | Business Central</title>
+<meta name="description" content="Business Central table COHUB Company Endpoint: Companies in Company Hub. Descriptions and types of its 6 fields: Enviroment No., Company Name, ODATA Company URL, Company Display Name, Assigned To, Evaulation Company.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/COHUB_Company_Endpoint.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/COHUB_Company_Endpoint.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/COHUB_Company_Endpoint.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "COHUB Company Endpoint", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/COHUB_Company_Endpoint.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m28">Other Official Extensions</a></nav>
+<h1><code>COHUB Company Endpoint</code> table</h1>
+<p>Companies in Company Hub. Part of the Other Official Extensions module in the Business Central database.</p>
+<p class="not">Table number 1153. SQL name: <code>[COHUB Company Endpoint$c512d720-63b9-4b26-b062-a0c09b4ed322]</code> (Company Hub app).</p>
+<p class="not">It is independent of companies: all companies use the same table, and the SQL name has no company name.</p>
+<p>Primary key: <code>Enviroment No., Company Name, Assigned To</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Enviroment No.</code></td><td>Environment number</td><td>Code (20)</td></tr>
+<tr><td><code>Company Name</code></td><td>Name of the company the record belongs to</td><td>Text (50)</td></tr>
+<tr><td><code>ODATA Company URL</code></td><td>OData address of the company</td><td>Text (250)</td></tr>
+<tr><td><code>Company Display Name</code></td><td>Display name of the company</td><td>Text (50)</td></tr>
+<tr><td><code>Assigned To</code></td><td>Assigned user</td><td>Guid</td></tr>
+<tr><td><code>Evaulation Company</code></td><td>Evaluation (demo) company</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Enviroment No.</code></td><td><a href="COHUB_Enviroment.html"><code>COHUB Enviroment</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Assigned To</code></td><td><a href="User.html"><code>User</code></a></td><td>Matches User Security ID</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/29-diger-eklentiler.md#cohub-company-endpoint">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/COHUB_Company_Endpoint.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

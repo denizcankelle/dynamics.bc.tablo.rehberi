@@ -579,7 +579,7 @@ Henüz kaydedilmemiş genel günlük satırları (fiş, tahsilat, ödeme, virman
 | `Deferral Code` | Code | 10 | Erteleme şablonu kodu | 1700 |
 | `Deferral Line No.` | Integer |  | Erteleme satır numarası | 1701 |
 | `Selected Alloc. Account No.` | Code | 20 | Seçilen dağıtım hesabı | 2676 |
-| `Alloc. Acc. Modified by User` | Boolean |  | Dağıtım kullanıcı tarafından değiştirildi; FlowField, SQL'de yok, kaynağı Microsoft | 2677 |
+| `Alloc. Acc. Modified by User` | Boolean |  | Dağıtım kullanıcı tarafından değiştirildi; FlowField, SQL'de yok | 2677 |
 | `Allocation Account No.` | Code | 20 | Dağıtım hesabı numarası | 2678 |
 | `Alloc. Journal Line SystemId` | Guid |  | Dağıtılan günlük satırının SystemId değeri | 2679 |
 | `Campaign No.` | Code | 20 | Kampanya numarası | 5050 |

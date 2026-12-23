@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Segment Header table: Segment headers | Business Central</title>
+<meta name="description" content="Business Central table Segment Header: Segment headers. Descriptions and types of its 27 fields: No., Description, Campaign No., Salesperson Code, Correspondence Type (Default), Interaction Template Code.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Segment_Header.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Segment_Header.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Segment_Header.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Segment Header", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Segment_Header.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m15">CRM and Relationship Management</a></nav>
+<h1><code>Segment Header</code> table</h1>
+<p>Segment headers. Part of the CRM and Relationship Management module in the Business Central database.</p>
+<p class="not">Table number 5076. SQL name: <code>[COMPANY NAME$Segment Header$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Segment Header]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Number that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Campaign No.</code></td><td>Marketing campaign it is linked to</td><td>Code (20)</td></tr>
+<tr><td><code>Salesperson Code</code></td><td>Salesperson responsible</td><td>Code (20)</td></tr>
+<tr><td><code>Correspondence Type (Default)</code></td><td>Default correspondence type (0 blank, 1 Hard Copy, 2 Email)</td><td>Enum</td></tr>
+<tr><td><code>Interaction Template Code</code></td><td>Template used to log the interaction</td><td>Code (10)</td></tr>
+<tr><td><code>Unit Cost (LCY)</code></td><td>Unit cost, in local currency</td><td>Decimal</td></tr>
+<tr><td><code>Unit Duration (Min.)</code></td><td>Time per unit (minutes)</td><td>Decimal</td></tr>
+<tr><td><code>Attachment No.</code></td><td>Attachment linked to the record; FlowField, not in SQL, calculated from Segment Interaction Language</td><td>Integer</td></tr>
+<tr><td><code>Date</code></td><td>Date of the record</td><td>Date</td></tr>
+<tr><td><code>Campaign Target</code></td><td>Campaign target</td><td>Boolean</td></tr>
+<tr><td><code>Information Flow</code></td><td>Direction of the information flow (0 blank, 1 Outbound, 2 Inbound)</td><td>Option</td></tr>
+<tr><td><code>Initiated By</code></td><td>Initiating party (0 blank, 1 Us, 2 Them)</td><td>Option</td></tr>
+<tr><td><code>No. Series</code></td><td>Number series the number was taken from</td><td>Code (20)</td></tr>
+<tr><td><code>Campaign Response</code></td><td>Response to the campaign</td><td>Boolean</td></tr>
+<tr><td><code>No. of Lines</code></td><td>Number of lines; FlowField, not in SQL, calculated from Segment Line</td><td>Integer</td></tr>
+<tr><td><code>Cost (LCY)</code></td><td>Cost, in local currency; FlowField, not in SQL, calculated from Segment Line</td><td>Decimal</td></tr>
+<tr><td><code>Duration (Min.)</code></td><td>Duration (minutes); FlowField, not in SQL, calculated from Segment Line</td><td>Decimal</td></tr>
+<tr><td><code>Language Code (Default)</code></td><td>Default language code</td><td>Code (10)</td></tr>
+<tr><td><code>Interaction Group Code</code></td><td>Interaction group code</td><td>Code (10)</td></tr>
+<tr><td><code>No. of Criteria Actions</code></td><td>Number of criteria actions; FlowField, not in SQL, calculated from Segment Criteria Line</td><td>Integer</td></tr>
+<tr><td><code>Send Word Docs. as Attmt.</code></td><td>Send the Word document as an attachment</td><td>Boolean</td></tr>
+<tr><td><code>Ignore Contact Corres. Type</code></td><td>Ignore the contact&#x27;s correspondence type</td><td>Boolean</td></tr>
+<tr><td><code>Subject (Default)</code></td><td>Default subject</td><td>Text (100)</td></tr>
+<tr><td><code>Campaign Description</code></td><td>Campaign description; FlowField, not in SQL, calculated from Campaign</td><td>Text (100)</td></tr>
+<tr><td><code>Word Template Code</code></td><td>Word template that is used</td><td>Code (30)</td></tr>
+<tr><td><code>Modified Word Template</code></td><td>Modified Word template; FlowField, not in SQL, calculated from Segment Interaction Language</td><td>Integer</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Campaign No.</code></td><td><a href="Campaign.html"><code>Campaign</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Salesperson Code</code></td><td><a href="Salesperson_Purchaser.html"><code>Salesperson/Purchaser</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Interaction Template Code</code></td><td><a href="Interaction_Template.html"><code>Interaction Template</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Language Code (Default)</code></td><td><a href="Language.html"><code>Language</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Interaction Group Code</code></td><td><a href="Interaction_Group.html"><code>Interaction Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Word Template Code</code></td><td><a href="Word_Template.html"><code>Word Template</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Campaign_Entry.html"><code>Campaign Entry</code></a>, <a href="Opportunity.html"><code>Opportunity</code></a>, <a href="Segment_Line.html"><code>Segment Line</code></a>, <a href="To_do.html"><code>To-do</code></a>, <a href="Segment_Criteria_Line.html"><code>Segment Criteria Line</code></a>, <a href="Segment_Interaction_Language.html"><code>Segment Interaction Language</code></a>, <a href="Segment_History.html"><code>Segment History</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/16-crm.md#segment-header">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Segment_Header.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Resource table: Resource card (person or machine) | Business Central</title>
+<meta name="description" content="Business Central table Resource: Resource card (person or machine). Descriptions and types of its 68 fields: No., Type, Name, Search Name, Name 2, Address.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Resource.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Resource.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Resource.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Resource", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Resource.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m11">Projects and Resources</a></nav>
+<h1><code>Resource</code> table</h1>
+<p>Resource card (person or machine). Part of the Projects and Resources module in the Business Central database.</p>
+<p class="not">Table number 156. SQL name: <code>[COMPANY NAME$Resource$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Resource]</code> in NAV (if that version has it).</p>
+<p class="not">Fields added by official extensions are at the end of the list; they exist only if the extension is installed. In SQL, the app ID is appended to the column name: Sustainability <code>$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af</code>; Service Declaration <code>$e2ae191d-8829-44c3-a373-3749a2742d4d</code>.</p>
+<p>Primary key: <code>No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Number of the source or resource</td><td>Code (20)</td></tr>
+<tr><td><code>Type</code></td><td>Kind of record (0 Person, 1 Machine)</td><td>Enum</td></tr>
+<tr><td><code>Name</code></td><td>Name shown for the record</td><td>Text (100)</td></tr>
+<tr><td><code>Search Name</code></td><td>Alternative name used when searching</td><td>Code (100)</td></tr>
+<tr><td><code>Name 2</code></td><td>Second name line</td><td>Text (50)</td></tr>
+<tr><td><code>Address</code></td><td>Street address</td><td>Text (100)</td></tr>
+<tr><td><code>Address 2</code></td><td>Second address line</td><td>Text (50)</td></tr>
+<tr><td><code>City</code></td><td>City in the address</td><td>Text (30)</td></tr>
+<tr><td><code>Social Security No.</code></td><td>Social security number</td><td>Text (30)</td></tr>
+<tr><td><code>Job Title</code></td><td>Position of the person in the company</td><td>Text (30)</td></tr>
+<tr><td><code>Education</code></td><td>Education</td><td>Text (30)</td></tr>
+<tr><td><code>Contract Class</code></td><td>Contract class</td><td>Text (30)</td></tr>
+<tr><td><code>Employment Date</code></td><td>Date employed</td><td>Date</td></tr>
+<tr><td><code>Resource Group No.</code></td><td>Group the resource belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td>Value code of global dimension 1</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td>Value code of global dimension 2</td><td>Code (20)</td></tr>
+<tr><td><code>Base Unit of Measure</code></td><td>Unit the inventory is kept in</td><td>Code (10)</td></tr>
+<tr><td><code>Direct Unit Cost</code></td><td>Direct unit cost (purchase price)</td><td>Decimal</td></tr>
+<tr><td><code>Indirect Cost %</code></td><td>Percentage added to the purchase cost for overhead</td><td>Decimal</td></tr>
+<tr><td><code>Unit Cost</code></td><td>Cost of one unit</td><td>Decimal</td></tr>
+<tr><td><code>Profit %</code></td><td>Profit percentage</td><td>Decimal</td></tr>
+<tr><td><code>Price/Profit Calculation</code></td><td>Relation used to calculate price and profit (0 Profit=Price-Cost, 1 Price=Cost+Profit, 2 No Relationship)</td><td>Option</td></tr>
+<tr><td><code>Unit Price</code></td><td>Unit sales price</td><td>Decimal</td></tr>
+<tr><td><code>Vendor No.</code></td><td>Number of the vendor card</td><td>Code (20)</td></tr>
+<tr><td><code>Last Date Modified</code></td><td>Date last changed</td><td>Date</td></tr>
+<tr><td><code>Comment</code></td><td>Has comments; FlowField, not in SQL, calculated from Comment Line</td><td>Boolean</td></tr>
+<tr><td><code>Blocked</code></td><td>Not allowed to be used in new transactions</td><td>Boolean</td></tr>
+<tr><td><code>Date Filter</code></td><td>Date filter; FlowFilter, not in SQL</td><td>Date</td></tr>
+<tr><td><code>Unit of Measure Filter</code></td><td>Filter on unit of measure; FlowFilter, not in SQL</td><td>Code (10)</td></tr>
+<tr><td><code>Capacity</code></td><td>How much work it can do at the same time; FlowField, not in SQL, calculated from Res. Capacity Entry</td><td>Decimal</td></tr>
+<tr><td><code>Qty. on Order (Job)</code></td><td>Quantity on orders for projects; FlowField, not in SQL, calculated from Job Planning Line</td><td>Decimal</td></tr>
+<tr><td><code>Qty. Quoted (Job)</code></td><td>Quantity quoted for projects; FlowField, not in SQL, calculated from Job Planning Line</td><td>Decimal</td></tr>
+<tr><td><code>Usage (Qty.)</code></td><td>Quantity used; FlowField, not in SQL, calculated from Res. Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Usage (Cost)</code></td><td>Usage cost; FlowField, not in SQL, calculated from Res. Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Usage (Price)</code></td><td>Usage price; FlowField, not in SQL, calculated from Res. Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Sales (Qty.)</code></td><td>Sales quantity; FlowField, not in SQL, calculated from Res. Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Sales (Cost)</code></td><td>Cost of the sale; FlowField, not in SQL, calculated from Res. Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Sales (Price)</code></td><td>Sales price; FlowField, not in SQL, calculated from Res. Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Chargeable Filter</code></td><td>Filter on chargeable; FlowFilter, not in SQL</td><td>Boolean</td></tr>
+<tr><td><code>Gen. Prod. Posting Group</code></td><td>General product posting group</td><td>Code (20)</td></tr>
+<tr><td><code>Post Code</code></td><td>Postal code</td><td>Code (20)</td></tr>
+<tr><td><code>County</code></td><td>County or state</td><td>Text (30)</td></tr>
+<tr><td><code>Automatic Ext. Texts</code></td><td>Whether extended texts are added automatically</td><td>Boolean</td></tr>
+<tr><td><code>No. Series</code></td><td>Number series the number was taken from</td><td>Code (20)</td></tr>
+<tr><td><code>Tax Group Code</code></td><td>Sales tax group of the product (US and Canada)</td><td>Code (20)</td></tr>
+<tr><td><code>VAT Prod. Posting Group</code></td><td>VAT product posting group</td><td>Code (20)</td></tr>
+<tr><td><code>Country/Region Code</code></td><td>Country or region in the address</td><td>Code (10)</td></tr>
+<tr><td><code>IC Partner Purch. G/L Acc. No.</code></td><td>Purchase account of the intercompany partner</td><td>Code (20)</td></tr>
+<tr><td><code>Unit Group Exists</code></td><td>Has a unit group; FlowField, not in SQL, calculated from Unit Group</td><td>Boolean</td></tr>
+<tr><td><code>Image</code></td><td>Image (media)</td><td>Media</td></tr>
+<tr><td><code>Privacy Blocked</code></td><td>Blocked for privacy reasons</td><td>Boolean</td></tr>
+<tr><td><code>Coupled to Dataverse</code></td><td>Coupled to Dataverse; FlowField, not in SQL, calculated from CRM Integration Record</td><td>Boolean</td></tr>
+<tr><td><code>Qty. on Assembly Order</code></td><td>Quantity on assembly orders; FlowField, not in SQL, calculated from Assembly Line</td><td>Decimal</td></tr>
+<tr><td><code>Use Time Sheet</code></td><td>Use time sheets</td><td>Boolean</td></tr>
+<tr><td><code>Time Sheet Owner User ID</code></td><td>Time sheet owner</td><td>Code (50)</td></tr>
+<tr><td><code>Time Sheet Approver User ID</code></td><td>Time sheet approver</td><td>Code (50)</td></tr>
+<tr><td><code>Default Deferral Template Code</code></td><td>Default deferral template code</td><td>Code (10)</td></tr>
+<tr><td><code>Qty. on Service Order</code></td><td>Quantity on service orders; FlowField, not in SQL, calculated from Service Order Allocation</td><td>Decimal</td></tr>
+<tr><td><code>Service Zone Filter</code></td><td>Filter on service zones</td><td>Code (10)</td></tr>
+<tr><td><code>In Customer Zone</code></td><td>Located in the customer&#x27;s service zone; FlowField, not in SQL, calculated from Resource Service Zone</td><td>Boolean</td></tr>
+<tr><td><code>Default Sust. Account</code></td><td>Default sustainability account; added by Sustainability</td><td>Code (20)</td></tr>
+<tr><td><code>Default CO2 Emission</code></td><td>Default CO2 emission; added by Sustainability</td><td>Decimal</td></tr>
+<tr><td><code>Default CH4 Emission</code></td><td>Default CH4 emission; added by Sustainability</td><td>Decimal</td></tr>
+<tr><td><code>Default N2O Emission</code></td><td>Default N2O emission; added by Sustainability</td><td>Decimal</td></tr>
+<tr><td><code>CO2e per Unit</code></td><td>CO2 equivalent per unit; added by Sustainability</td><td>Decimal</td></tr>
+<tr><td><code>CO2e Last Date Modified</code></td><td>Date the CO2 equivalent was last changed; added by Sustainability</td><td>Date</td></tr>
+<tr><td><code>Service Transaction Type Code</code></td><td>Service transaction type code; added by Service Declaration</td><td>Code (20)</td></tr>
+<tr><td><code>Exclude From Service Decl.</code></td><td>Leave out of the service declaration; added by Service Declaration</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>City</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>Matches City; when Country/Region Code = &#x27;&#x27;</td></tr>
+<tr><td><code>Resource Group No.</code></td><td><a href="Resource_Group.html"><code>Resource Group</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 1</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 2</td></tr>
+<tr><td><code>Base Unit of Measure</code></td><td><a href="Unit_of_Measure.html"><code>Unit of Measure</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Vendor No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Gen. Prod. Posting Group</code></td><td><a href="Gen_Product_Posting_Group.html"><code>Gen. Product Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Post Code</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>Matches the key; when Country/Region Code = &#x27;&#x27;</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Tax Group Code</code></td><td><a href="Tax_Group.html"><code>Tax Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>VAT Prod. Posting Group</code></td><td><a href="VAT_Product_Posting_Group.html"><code>VAT Product Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>IC Partner Purch. G/L Acc. No.</code></td><td><a href="IC_G_L_Account.html"><code>IC G/L Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Time Sheet Owner User ID</code></td><td><a href="User_Setup.html"><code>User Setup</code></a></td><td>Matches User ID</td></tr>
+<tr><td><code>Time Sheet Approver User ID</code></td><td><a href="User_Setup.html"><code>User Setup</code></a></td><td>Matches User ID</td></tr>
+<tr><td><code>Default Deferral Template Code</code></td><td><a href="Deferral_Template.html"><code>Deferral Template</code></a></td><td>Matches Deferral Code</td></tr>
+<tr><td><code>Service Zone Filter</code></td><td><a href="Service_Zone.html"><code>Service Zone</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Default Sust. Account</code></td><td><a href="Sustainability_Account.html"><code>Sustainability Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Service Transaction Type Code</code></td><td><a href="Service_Transaction_Type.html"><code>Service Transaction Type</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Sales_Line.html"><code>Sales Line</code></a>, <a href="Sales_Shipment_Line.html"><code>Sales Shipment Line</code></a>, <a href="Sales_Invoice_Line.html"><code>Sales Invoice Line</code></a>, <a href="Sales_Cr_Memo_Line.html"><code>Sales Cr.Memo Line</code></a>, <a href="Return_Receipt_Line.html"><code>Return Receipt Line</code></a>, <a href="Sales_Line_Archive.html"><code>Sales Line Archive</code></a>, <a href="Standard_Sales_Line.html"><code>Standard Sales Line</code></a>, <a href="Sales_Receivables_Setup.html"><code>Sales &amp; Receivables Setup</code></a>, <a href="Purchase_Line.html"><code>Purchase Line</code></a>, <a href="Purch_Rcpt_Line.html"><code>Purch. Rcpt. Line</code></a>, <a href="Purch_Inv_Line.html"><code>Purch. Inv. Line</code></a>, <a href="Purch_Cr_Memo_Line.html"><code>Purch. Cr. Memo Line</code></a>, <a href="Return_Shipment_Line.html"><code>Return Shipment Line</code></a>, <a href="Standard_Purchase_Line.html"><code>Standard Purchase Line</code></a>, <a href="Price_List_Line.html"><code>Price List Line</code></a>, <a href="Price_Worksheet_Line.html"><code>Price Worksheet Line</code></a>, <a href="Dtld_Price_Calculation_Setup.html"><code>Dtld. Price Calculation Setup</code></a>, <a href="Value_Entry.html"><code>Value Entry</code></a>, <a href="Item_Journal_Line.html"><code>Item Journal Line</code></a>, <a href="Unit_Group.html"><code>Unit Group</code></a>, <a href="Standard_Cost_Worksheet.html"><code>Standard Cost Worksheet</code></a>, <a href="Capacity_Ledger_Entry.html"><code>Capacity Ledger Entry</code></a>, <a href="BOM_Component.html"><code>BOM Component</code></a>, <a href="Assembly_Line.html"><code>Assembly Line</code></a>, <a href="Posted_Assembly_Line.html"><code>Posted Assembly Line</code></a>, <a href="Job.html"><code>Job</code></a>, <a href="Job_Planning_Line.html"><code>Job Planning Line</code></a>, <a href="Job_Ledger_Entry.html"><code>Job Ledger Entry</code></a>, <a href="Job_Journal_Line.html"><code>Job Journal Line</code></a>, <a href="Job_Archive.html"><code>Job Archive</code></a>, <a href="Job_Planning_Line_Archive.html"><code>Job Planning Line Archive</code></a>, <a href="Res_Ledger_Entry.html"><code>Res. Ledger Entry</code></a>, <a href="Res_Journal_Line.html"><code>Res. Journal Line</code></a>, <a href="Res_Capacity_Entry.html"><code>Res. Capacity Entry</code></a>, <a href="Resource_Unit_of_Measure.html"><code>Resource Unit of Measure</code></a>, <a href="Time_Sheet_Header.html"><code>Time Sheet Header</code></a>, <a href="Time_Sheet_Detail.html"><code>Time Sheet Detail</code></a>, <a href="Time_Sheet_Header_Archive.html"><code>Time Sheet Header Archive</code></a>, <a href="Job_Assigned_Resource.html"><code>Job Assigned Resource</code></a>, <a href="Job_Assigned_Resource_Archive.html"><code>Job Assigned Resource Archive</code></a>, <a href="Job_Planning_Line_Calendar.html"><code>Job Planning Line - Calendar</code></a>, <a href="Job_Resource_Price.html"><code>Job Resource Price</code></a>, <a href="Resource_Cost.html"><code>Resource Cost</code></a>, <a href="Resource_Price.html"><code>Resource Price</code></a>, <a href="Resource_Price_Change.html"><code>Resource Price Change</code></a>, <a href="Time_Sheet_Detail_Archive.html"><code>Time Sheet Detail Archive</code></a>, <a href="Employee.html"><code>Employee</code></a>, <a href="Service_Line.html"><code>Service Line</code></a>, <a href="Service_Shipment_Line.html"><code>Service Shipment Line</code></a>, <a href="Service_Invoice_Line.html"><code>Service Invoice Line</code></a>, <a href="Service_Cr_Memo_Line.html"><code>Service Cr.Memo Line</code></a>, <a href="Service_Item.html"><code>Service Item</code></a>, <a href="Service_Ledger_Entry.html"><code>Service Ledger Entry</code></a>, <a href="Warranty_Ledger_Entry.html"><code>Warranty Ledger Entry</code></a>, <a href="Service_Order_Allocation.html"><code>Service Order Allocation</code></a>, <a href="Resource_Skill.html"><code>Resource Skill</code></a>, <a href="Service_Line_Archive.html"><code>Service Line Archive</code></a>, <a href="Service_Order_Allocat_Archive.html"><code>Service Order Allocat. Archive</code></a>, <a href="Serv_Price_Adjustment_Detail.html"><code>Serv. Price Adjustment Detail</code></a>, <a href="Service_Line_Price_Adjmt_.html"><code>Service Line Price Adjmt.</code></a>, <a href="Standard_Service_Line.html"><code>Standard Service Line</code></a>, <a href="Resource_Location.html"><code>Resource Location</code></a>, <a href="Resource_Service_Zone.html"><code>Resource Service Zone</code></a>, <a href="Extended_Text_Header.html"><code>Extended Text Header</code></a>, <a href="Extended_Text_Line.html"><code>Extended Text Line</code></a>, <a href="Comment_Line.html"><code>Comment Line</code></a>, <a href="E_Document_Purchase_Line.html"><code>E-Document Purchase Line</code></a>, <a href="E_Document_Line_Mapping.html"><code>E-Document Line Mapping</code></a>, <a href="E_Document_Sales_Line.html"><code>E-Document Sales Line</code></a>, <a href="Sust_Excise_Jnl_Line.html"><code>Sust. Excise Jnl. Line</code></a>, <a href="Sust_Excise_Taxes_Trans_Log.html"><code>Sust. Excise Taxes Trans. Log</code></a>, <a href="Sustainability_Value_Entry.html"><code>Sustainability Value Entry</code></a>, <a href="Expense_Report_Line.html"><code>Expense Report Line</code></a>, <a href="Posted_Expense_Report_Line.html"><code>Posted Expense Report Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/12-proje-kaynak.md#resource">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Resource.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Job Archive table: Archived versions of projects | Business Central</title>
+<meta name="description" content="Business Central table Job Archive: Archived versions of projects. Descriptions and types of its 97 fields: No., Search Description, Description, Description 2, Bill-to Customer No., Creation Date.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Job_Archive.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Job_Archive.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Job_Archive.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Job Archive", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Job_Archive.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m11">Projects and Resources</a></nav>
+<h1><code>Job Archive</code> table</h1>
+<p>Archived versions of projects. Part of the Projects and Resources module in the Business Central database.</p>
+<p class="not">Table number 5135. SQL name: <code>[COMPANY NAME$Job Archive$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Job Archive]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>No., Version No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Number that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Search Description</code></td><td>Alternative description used when searching</td><td>Code (100)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Description 2</code></td><td>Second description line</td><td>Text (50)</td></tr>
+<tr><td><code>Bill-to Customer No.</code></td><td>Number of the customer that is billed</td><td>Code (20)</td></tr>
+<tr><td><code>Creation Date</code></td><td>Date created</td><td>Date</td></tr>
+<tr><td><code>Starting Date</code></td><td>First day it is valid or takes place</td><td>Date</td></tr>
+<tr><td><code>Ending Date</code></td><td>Last day it is valid or takes place</td><td>Date</td></tr>
+<tr><td><code>Status</code></td><td>Stage the record is in (0 Planning, 1 Quote, 2 Open, 3 Completed)</td><td>Enum</td></tr>
+<tr><td><code>Person Responsible</code></td><td>Employee in charge</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td>Value code of global dimension 1</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td>Value code of global dimension 2</td><td>Code (20)</td></tr>
+<tr><td><code>Job Posting Group</code></td><td>Project posting group</td><td>Code (20)</td></tr>
+<tr><td><code>Blocked</code></td><td>Not allowed to be used in new transactions (0 blank, 1 Posting, 2 All)</td><td>Enum</td></tr>
+<tr><td><code>Last Date Modified</code></td><td>Date last changed</td><td>Date</td></tr>
+<tr><td><code>Comment</code></td><td>Has comments; FlowField, not in SQL, calculated from Comment Line Archive</td><td>Boolean</td></tr>
+<tr><td><code>Customer Disc. Group</code></td><td>Customer discount group</td><td>Code (20)</td></tr>
+<tr><td><code>Customer Price Group</code></td><td>Price group that decides which sales prices apply</td><td>Code (10)</td></tr>
+<tr><td><code>Location Code</code></td><td>Location (warehouse) code</td><td>Code (10)</td></tr>
+<tr><td><code>Bin Code</code></td><td>Bin (storage place) in the warehouse</td><td>Code (20)</td></tr>
+<tr><td><code>Language Code</code></td><td>Language used for texts and documents</td><td>Code (10)</td></tr>
+<tr><td><code>Scheduled Res. Qty.</code></td><td>Scheduled quantity of the resource; FlowField, not in SQL, calculated from Job Planning Line Archive</td><td>Decimal</td></tr>
+<tr><td><code>Resource Filter</code></td><td>Filter on resources; FlowFilter, not in SQL</td><td>Code (20)</td></tr>
+<tr><td><code>Posting Date Filter</code></td><td>Filter on posting date; FlowFilter, not in SQL</td><td>Date</td></tr>
+<tr><td><code>Resource Gr. Filter</code></td><td>Filter on resource groups; FlowFilter, not in SQL</td><td>Code (20)</td></tr>
+<tr><td><code>Scheduled Res. Gr. Qty.</code></td><td>Scheduled quantity of the resource group; FlowField, not in SQL, calculated from Job Planning Line Archive</td><td>Decimal</td></tr>
+<tr><td><code>Bill-to Name</code></td><td>Bill-to customer: name</td><td>Text (100)</td></tr>
+<tr><td><code>Bill-to Address</code></td><td>Bill-to customer: street address</td><td>Text (100)</td></tr>
+<tr><td><code>Bill-to Address 2</code></td><td>Bill-to customer: second address line</td><td>Text (50)</td></tr>
+<tr><td><code>Bill-to City</code></td><td>Bill-to customer: city</td><td>Text (30)</td></tr>
+<tr><td><code>Bill-to County</code></td><td>Bill-to customer: county or state</td><td>Text (30)</td></tr>
+<tr><td><code>Bill-to Post Code</code></td><td>Bill-to customer: postal code</td><td>Code (20)</td></tr>
+<tr><td><code>No. Series</code></td><td>Number series the number was taken from</td><td>Code (20)</td></tr>
+<tr><td><code>Bill-to Country/Region Code</code></td><td>Bill-to customer: country/region code</td><td>Code (10)</td></tr>
+<tr><td><code>Bill-to Name 2</code></td><td>Bill-to customer: second name line</td><td>Text (50)</td></tr>
+<tr><td><code>Task Billing Method</code></td><td>How the task is billed (0 One customer, 1 Multiple customers)</td><td>Enum</td></tr>
+<tr><td><code>Reserve</code></td><td>Reservation setting (0 Never, 1 Optional, 2 Always)</td><td>Enum</td></tr>
+<tr><td><code>Image</code></td><td>Image (media)</td><td>Media</td></tr>
+<tr><td><code>Ship-to Phone No.</code></td><td>Ship-to address: phone</td><td>Text (30)</td></tr>
+<tr><td><code>WIP Method</code></td><td>How work in process is calculated</td><td>Code (20)</td></tr>
+<tr><td><code>Currency Code</code></td><td>Currency code (blank: local currency)</td><td>Code (10)</td></tr>
+<tr><td><code>Bill-to Contact No.</code></td><td>Number of the contact that is billed</td><td>Code (20)</td></tr>
+<tr><td><code>Bill-to Contact</code></td><td>Bill-to customer: contact</td><td>Text (100)</td></tr>
+<tr><td><code>Planning Date Filter</code></td><td>Filter on planning date; FlowFilter, not in SQL</td><td>Date</td></tr>
+<tr><td><code>WIP Posting Date</code></td><td>Date work in process was posted</td><td>Date</td></tr>
+<tr><td><code>Invoice Currency Code</code></td><td>Invoice currency code</td><td>Code (10)</td></tr>
+<tr><td><code>Exch. Calculation (Cost)</code></td><td>How exchange rates are applied to costs (0 Fixed FCY, 1 Fixed LCY)</td><td>Option</td></tr>
+<tr><td><code>Exch. Calculation (Price)</code></td><td>How exchange rates are applied to prices (0 Fixed FCY, 1 Fixed LCY)</td><td>Option</td></tr>
+<tr><td><code>Allow Schedule/Contract Lines</code></td><td>Allow combined budget and billable lines</td><td>Boolean</td></tr>
+<tr><td><code>Complete</code></td><td>Completed</td><td>Boolean</td></tr>
+<tr><td><code>Next Invoice Date</code></td><td>Next invoice date; FlowField, not in SQL, calculated from Job Planning Line Archive</td><td>Date</td></tr>
+<tr><td><code>Apply Usage Link</code></td><td>Apply the usage link</td><td>Boolean</td></tr>
+<tr><td><code>WIP Posting Method</code></td><td>WIP posting method (0 Per Project, 1 Per Project Ledger Entry)</td><td>Option</td></tr>
+<tr><td><code>Calc. Recog. Sales Amount</code></td><td>Calculated amount of recognized sales; FlowField, not in SQL, calculated from Job Task Archive</td><td>Decimal</td></tr>
+<tr><td><code>Calc. Recog. Costs Amount</code></td><td>Calculated amount of recognized costs; FlowField, not in SQL, calculated from Job Task Archive</td><td>Decimal</td></tr>
+<tr><td><code>Calc. Recog. Sales G/L Amount</code></td><td>Calculated amount of sales recognized in G/L; FlowField, not in SQL, calculated from Job Task Archive</td><td>Decimal</td></tr>
+<tr><td><code>Calc. Recog. Costs G/L Amount</code></td><td>Calculated amount of costs recognized in G/L; FlowField, not in SQL, calculated from Job Task Archive</td><td>Decimal</td></tr>
+<tr><td><code>Over Budget</code></td><td>Budget is exceeded</td><td>Boolean</td></tr>
+<tr><td><code>Project Manager</code></td><td>Project manager</td><td>Code (50)</td></tr>
+<tr><td><code>Sell-to Customer No.</code></td><td>Number of the customer that placed the order</td><td>Code (20)</td></tr>
+<tr><td><code>Sell-to Customer Name</code></td><td>Sell-to customer: customer name</td><td>Text (100)</td></tr>
+<tr><td><code>Sell-to Customer Name 2</code></td><td>Sell-to customer: second line of the customer name</td><td>Text (50)</td></tr>
+<tr><td><code>Sell-to Address</code></td><td>Sell-to customer: street address</td><td>Text (100)</td></tr>
+<tr><td><code>Sell-to Address 2</code></td><td>Sell-to customer: second address line</td><td>Text (50)</td></tr>
+<tr><td><code>Sell-to City</code></td><td>Sell-to customer: city</td><td>Text (30)</td></tr>
+<tr><td><code>Sell-to Contact</code></td><td>Sell-to customer: contact</td><td>Text (100)</td></tr>
+<tr><td><code>Sell-to Post Code</code></td><td>Sell-to customer: postal code</td><td>Code (20)</td></tr>
+<tr><td><code>Sell-to County</code></td><td>Sell-to customer: county or state</td><td>Text (30)</td></tr>
+<tr><td><code>Sell-to Country/Region Code</code></td><td>Sell-to customer: country/region code</td><td>Code (10)</td></tr>
+<tr><td><code>Sell-to Phone No.</code></td><td>Sell-to customer: phone</td><td>Text (30)</td></tr>
+<tr><td><code>Sell-to E-Mail</code></td><td>Sell-to customer: email address</td><td>Text (80)</td></tr>
+<tr><td><code>Sell-to Contact No.</code></td><td>Number of the contact that placed the order</td><td>Code (20)</td></tr>
+<tr><td><code>Ship-to Code</code></td><td>Ship-to address code</td><td>Code (10)</td></tr>
+<tr><td><code>Ship-to Name</code></td><td>Ship-to address: name</td><td>Text (100)</td></tr>
+<tr><td><code>Ship-to Name 2</code></td><td>Ship-to address: second name line</td><td>Text (50)</td></tr>
+<tr><td><code>Ship-to Address</code></td><td>Ship-to address: street address</td><td>Text (100)</td></tr>
+<tr><td><code>Ship-to Address 2</code></td><td>Ship-to address: second address line</td><td>Text (50)</td></tr>
+<tr><td><code>Ship-to City</code></td><td>Ship-to address: city</td><td>Text (30)</td></tr>
+<tr><td><code>Ship-to Contact</code></td><td>Ship-to address: contact</td><td>Text (100)</td></tr>
+<tr><td><code>Ship-to Post Code</code></td><td>Ship-to address: postal code</td><td>Code (20)</td></tr>
+<tr><td><code>Ship-to County</code></td><td>Ship-to address: county or state</td><td>Text (30)</td></tr>
+<tr><td><code>Ship-to Country/Region Code</code></td><td>Ship-to address: country/region code</td><td>Code (10)</td></tr>
+<tr><td><code>No. of Archived Versions</code></td><td>Number of archived versions; FlowField, not in SQL, calculated from Job Archive</td><td>Integer</td></tr>
+<tr><td><code>Source Doc. Exists</code></td><td>Source document still exists; FlowField, not in SQL, calculated from Job</td><td>Boolean</td></tr>
+<tr><td><code>Last Archived Date</code></td><td>Date last archived; FlowField, not in SQL, calculated from Job Archive</td><td>DateTime</td></tr>
+<tr><td><code>External Document No.</code></td><td>Document number used by the other party</td><td>Code (35)</td></tr>
+<tr><td><code>Payment Method Code</code></td><td>How it is paid: cash, bank transfer, check</td><td>Code (10)</td></tr>
+<tr><td><code>Payment Terms Code</code></td><td>Terms that set the due date and payment discount</td><td>Code (10)</td></tr>
+<tr><td><code>Your Reference</code></td><td>The other party&#x27;s reference</td><td>Text (35)</td></tr>
+<tr><td><code>Interaction Exist</code></td><td>Has logged interactions</td><td>Boolean</td></tr>
+<tr><td><code>Time Archived</code></td><td>Time archived</td><td>Time</td></tr>
+<tr><td><code>Date Archived</code></td><td>Date archived</td><td>Date</td></tr>
+<tr><td><code>Archived By</code></td><td>User who archived it</td><td>Code (50)</td></tr>
+<tr><td><code>Version No.</code></td><td>Number of the archived version</td><td>Integer</td></tr>
+<tr><td><code>Price Calculation Method</code></td><td>Price calculation method (0 blank, 1 Lowest Price)</td><td>Enum</td></tr>
+<tr><td><code>Cost Calculation Method</code></td><td>Cost calculation method (0 blank, 1 Lowest Price)</td><td>Enum</td></tr>
+<tr><td><code>Completely Picked</code></td><td>Everything on the line has been picked; FlowField, not in SQL, calculated from Job Planning Line Archive</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Bill-to Customer No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Person Responsible</code></td><td><a href="Resource.html"><code>Resource</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 1</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 2</td></tr>
+<tr><td><code>Job Posting Group</code></td><td><a href="Job_Posting_Group.html"><code>Job Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Customer Disc. Group</code></td><td><a href="Customer_Discount_Group.html"><code>Customer Discount Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Customer Price Group</code></td><td><a href="Customer_Price_Group.html"><code>Customer Price Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Bin Code</code></td><td><a href="Bin.html"><code>Bin</code></a></td><td>Matches Code; Location Code = Location Code</td></tr>
+<tr><td><code>Language Code</code></td><td><a href="Language.html"><code>Language</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Bill-to Name</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>Bill-to City</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>Matches City; when Bill-to Country/Region Code = &#x27;&#x27;</td></tr>
+<tr><td><code>Bill-to Post Code</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>Matches the key; when Bill-to Country/Region Code = &#x27;&#x27;</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Bill-to Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>WIP Method</code></td><td><a href="Job_WIP_Method.html"><code>Job WIP Method</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Invoice Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Project Manager</code></td><td><a href="User_Setup.html"><code>User Setup</code></a></td><td>Matches User ID</td></tr>
+<tr><td><code>Sell-to Customer No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Sell-to Customer Name</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>Sell-to City</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>Matches City; when Sell-to Country/Region Code = &#x27;&#x27;</td></tr>
+<tr><td><code>Sell-to Post Code</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>Matches the key; when Sell-to Country/Region Code = &#x27;&#x27;</td></tr>
+<tr><td><code>Sell-to Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Sell-to Contact No.</code></td><td><a href="Contact.html"><code>Contact</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Ship-to Code</code></td><td><a href="Ship_to_Address.html"><code>Ship-to Address</code></a></td><td>Matches Code; Customer No. = Sell-to Customer No.</td></tr>
+<tr><td><code>Ship-to City</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>Matches City; when Ship-to Country/Region Code = &#x27;&#x27;</td></tr>
+<tr><td><code>Ship-to Post Code</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>Matches the key; when Ship-to Country/Region Code = &#x27;&#x27;</td></tr>
+<tr><td><code>Ship-to Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Payment Method Code</code></td><td><a href="Payment_Method.html"><code>Payment Method</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Payment Terms Code</code></td><td><a href="Payment_Terms.html"><code>Payment Terms</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Archived By</code></td><td><a href="User.html"><code>User</code></a></td><td>Matches User Name</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Job_Task_Archive.html"><code>Job Task Archive</code></a>, <a href="Job_Planning_Line_Archive.html"><code>Job Planning Line Archive</code></a>, <a href="Job_Assigned_Resource_Archive.html"><code>Job Assigned Resource Archive</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/12-proje-kaynak.md#job-archive">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Job_Archive.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

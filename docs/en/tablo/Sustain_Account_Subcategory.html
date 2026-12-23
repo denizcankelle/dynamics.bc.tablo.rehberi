@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sustain. Account Subcategory table: Account subcategories and emission factors | Business Central</title>
+<meta name="description" content="Business Central table Sustain. Account Subcategory: Account subcategories and emission factors. Descriptions and types of its 15 fields: Code, Description, Category Code, Emission Factor CO2, Emission Factor CH4, Emission Factor N2O.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Sustain_Account_Subcategory.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Sustain_Account_Subcategory.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Sustain_Account_Subcategory.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Sustain. Account Subcategory", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Sustain_Account_Subcategory.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m26">Sustainability</a></nav>
+<h1><code>Sustain. Account Subcategory</code> table</h1>
+<p>Account subcategories and emission factors. Part of the Sustainability module in the Business Central database.</p>
+<p class="not">Table number 6212. SQL name: <code>[COMPANY NAME$Sustain_ Account Subcategory$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af]</code> (Sustainability app).</p>
+<p>Primary key: <code>Category Code, Code</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Code</code></td><td>Short code that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Category Code</code></td><td>Category code</td><td>Code (20)</td></tr>
+<tr><td><code>Emission Factor CO2</code></td><td>CO2 emission factor</td><td>Decimal</td></tr>
+<tr><td><code>Emission Factor CH4</code></td><td>CH4 emission factor</td><td>Decimal</td></tr>
+<tr><td><code>Emission Factor N2O</code></td><td>N2O emission factor</td><td>Decimal</td></tr>
+<tr><td><code>Import Data</code></td><td>Import the factor from outside</td><td>Boolean</td></tr>
+<tr><td><code>Import From</code></td><td>Source the factor is imported from</td><td>Text (250)</td></tr>
+<tr><td><code>Renewable Energy</code></td><td>Renewable energy</td><td>Boolean</td></tr>
+<tr><td><code>Water Intensity Factor</code></td><td>Water intensity factor</td><td>Decimal</td></tr>
+<tr><td><code>Discharged Into Water Factor</code></td><td>Factor for discharge into water</td><td>Decimal</td></tr>
+<tr><td><code>Waste Intensity Factor</code></td><td>Waste intensity factor</td><td>Decimal</td></tr>
+<tr><td><code>Energy Source Code</code></td><td>Energy source code</td><td>Code (20)</td></tr>
+<tr><td><code>Energy Value Required</code></td><td>Energy value is mandatory</td><td>Boolean</td></tr>
+<tr><td><code>Energy Onsite</code></td><td>Energy is generated on-site</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Category Code</code></td><td><a href="Sustain_Account_Category.html"><code>Sustain. Account Category</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Energy Source Code</code></td><td><a href="Sustainability_Energy_Source.html"><code>Sustainability Energy Source</code></a></td><td>Matches No.</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Gen_Journal_Line.html"><code>Gen. Journal Line</code></a>, <a href="Posted_Gen_Journal_Line.html"><code>Posted Gen. Journal Line</code></a>, <a href="Sales_Line.html"><code>Sales Line</code></a>, <a href="Sales_Shipment_Line.html"><code>Sales Shipment Line</code></a>, <a href="Sales_Invoice_Line.html"><code>Sales Invoice Line</code></a>, <a href="Sales_Cr_Memo_Line.html"><code>Sales Cr.Memo Line</code></a>, <a href="Return_Receipt_Line.html"><code>Return Receipt Line</code></a>, <a href="Purchase_Line.html"><code>Purchase Line</code></a>, <a href="Purch_Rcpt_Line.html"><code>Purch. Rcpt. Line</code></a>, <a href="Purch_Inv_Line.html"><code>Purch. Inv. Line</code></a>, <a href="Purch_Cr_Memo_Line.html"><code>Purch. Cr. Memo Line</code></a>, <a href="Return_Shipment_Line.html"><code>Return Shipment Line</code></a>, <a href="Item_Ledger_Entry.html"><code>Item Ledger Entry</code></a>, <a href="Item_Journal_Line.html"><code>Item Journal Line</code></a>, <a href="Transfer_Line.html"><code>Transfer Line</code></a>, <a href="Transfer_Shipment_Line.html"><code>Transfer Shipment Line</code></a>, <a href="Prod_Order_Line.html"><code>Prod. Order Line</code></a>, <a href="Prod_Order_Component.html"><code>Prod. Order Component</code></a>, <a href="Prod_Order_Routing_Line.html"><code>Prod. Order Routing Line</code></a>, <a href="Capacity_Ledger_Entry.html"><code>Capacity Ledger Entry</code></a>, <a href="Assembly_Header.html"><code>Assembly Header</code></a>, <a href="Assembly_Line.html"><code>Assembly Line</code></a>, <a href="Posted_Assembly_Header.html"><code>Posted Assembly Header</code></a>, <a href="Posted_Assembly_Line.html"><code>Posted Assembly Line</code></a>, <a href="Job_Journal_Line.html"><code>Job Journal Line</code></a>, <a href="Res_Journal_Line.html"><code>Res. Journal Line</code></a>, <a href="FA_Ledger_Entry.html"><code>FA Ledger Entry</code></a>, <a href="FA_Journal_Line.html"><code>FA Journal Line</code></a>, <a href="Service_Line.html"><code>Service Line</code></a>, <a href="Service_Shipment_Line.html"><code>Service Shipment Line</code></a>, <a href="Service_Invoice_Line.html"><code>Service Invoice Line</code></a>, <a href="Service_Cr_Memo_Line.html"><code>Service Cr.Memo Line</code></a>, <a href="Sustainability_Account.html"><code>Sustainability Account</code></a>, <a href="Sust_Excise_Jnl_Line.html"><code>Sust. Excise Jnl. Line</code></a>, <a href="Sust_Excise_Taxes_Trans_Log.html"><code>Sust. Excise Taxes Trans. Log</code></a>, <a href="Sustainability_Jnl_Line.html"><code>Sustainability Jnl. Line</code></a>, <a href="Sustainability_Ledger_Entry.html"><code>Sustainability Ledger Entry</code></a>, <a href="Sustainability_Value_Entry.html"><code>Sustainability Value Entry</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/27-surdurulebilirlik.md#sustain-account-subcategory">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Sustain_Account_Subcategory.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

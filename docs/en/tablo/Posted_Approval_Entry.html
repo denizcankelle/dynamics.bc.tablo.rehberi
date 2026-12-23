@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Posted Approval Entry table: Approval history of posted documents | Business Central</title>
+<meta name="description" content="Business Central table Posted Approval Entry: Approval history of posted documents. Descriptions and types of its 28 fields: Table ID, Document No., Sequence No., Approval Code, Sender ID, Salespers./Purch. Code.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Posted_Approval_Entry.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Posted_Approval_Entry.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Posted_Approval_Entry.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Posted Approval Entry", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Posted_Approval_Entry.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m20">System and Approvals</a></nav>
+<h1><code>Posted Approval Entry</code> table</h1>
+<p>Approval history of posted documents. Part of the System and Approvals module in the Business Central database.</p>
+<p class="not">Table number 456. SQL name: <code>[COMPANY NAME$Posted Approval Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Posted Approval Entry]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Entry No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Table ID</code></td><td>Number of the table referred to</td><td>Integer</td></tr>
+<tr><td><code>Document No.</code></td><td>Number of the document the record belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Sequence No.</code></td><td>Position in the order</td><td>Integer</td></tr>
+<tr><td><code>Approval Code</code></td><td>Approval code</td><td>Code (20)</td></tr>
+<tr><td><code>Sender ID</code></td><td>User who sent it for approval</td><td>Code (50)</td></tr>
+<tr><td><code>Salespers./Purch. Code</code></td><td>Salesperson or purchaser code</td><td>Code (20)</td></tr>
+<tr><td><code>Approver ID</code></td><td>User who has to approve it</td><td>Code (50)</td></tr>
+<tr><td><code>Status</code></td><td>Stage the record is in (0 Created, 1 Open, 2 Canceled, 3 Rejected, 4 Approved, 5 blank)</td><td>Enum</td></tr>
+<tr><td><code>Date-Time Sent for Approval</code></td><td>Time it was sent for approval</td><td>DateTime</td></tr>
+<tr><td><code>Last Date-Time Modified</code></td><td>Date and time of the last change</td><td>DateTime</td></tr>
+<tr><td><code>Last Modified By ID</code></td><td>User who last changed it</td><td>Code (50)</td></tr>
+<tr><td><code>Comment</code></td><td>Has comments; FlowField, not in SQL, calculated from Posted Approval Comment Line</td><td>Boolean</td></tr>
+<tr><td><code>Due Date</code></td><td>Date the payment or delivery is due</td><td>Date</td></tr>
+<tr><td><code>Amount</code></td><td>Amount, usually in the document currency</td><td>Decimal</td></tr>
+<tr><td><code>Amount (LCY)</code></td><td>Amount, in local currency</td><td>Decimal</td></tr>
+<tr><td><code>Currency Code</code></td><td>Currency code (blank: local currency)</td><td>Code (10)</td></tr>
+<tr><td><code>Approval Type</code></td><td>Approval type (0 Workflow User Group, 1 Sales Pers./Purchaser, 2 Approver)</td><td>Enum</td></tr>
+<tr><td><code>Limit Type</code></td><td>Limit type (0 Approval Limits, 1 Credit Limits, 2 Request Limits, 3 No Limits)</td><td>Enum</td></tr>
+<tr><td><code>Available Credit Limit (LCY)</code></td><td>Available credit limit, in local currency</td><td>Decimal</td></tr>
+<tr><td><code>Posted Record ID</code></td><td>RecordID of the posted document</td><td>RecordId</td></tr>
+<tr><td><code>Delegation Date Formula</code></td><td>Formula for the delegation period</td><td>DateFormula</td></tr>
+<tr><td><code>Number of Approved Requests</code></td><td>Number of approved requests</td><td>Integer</td></tr>
+<tr><td><code>Number of Rejected Requests</code></td><td>Number of rejected requests</td><td>Integer</td></tr>
+<tr><td><code>Iteration No.</code></td><td>Occurrence number</td><td>Integer</td></tr>
+<tr><td><code>Entry No.</code></td><td>Running number that identifies the entry</td><td>Integer</td></tr>
+<tr><td><code>Approver Full Name</code></td><td>Full name of the approver; FlowField, not in SQL, calculated from User</td><td>Text (80)</td></tr>
+<tr><td><code>Sender Full Name</code></td><td>Full name of the sender; FlowField, not in SQL, calculated from User</td><td>Text (80)</td></tr>
+<tr><td><code>Salespers./Purch. Name</code></td><td>Name of the salesperson/purchaser; FlowField, not in SQL, calculated from Salesperson/Purchaser</td><td>Text (80)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Sender ID</code></td><td><a href="User.html"><code>User</code></a></td><td>Matches User Name</td></tr>
+<tr><td><code>Approver ID</code></td><td><a href="User.html"><code>User</code></a></td><td>Matches User Name</td></tr>
+<tr><td><code>Last Modified By ID</code></td><td><a href="User.html"><code>User</code></a></td><td>Matches User Name</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/21-sistem.md#posted-approval-entry">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Posted_Approval_Entry.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

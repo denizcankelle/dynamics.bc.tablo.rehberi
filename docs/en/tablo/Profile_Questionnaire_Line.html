@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Profile Questionnaire Line table: Questions and answers of profile questionnaires | Business Central</title>
+<meta name="description" content="Business Central table Profile Questionnaire Line: Questions and answers of profile questionnaires. Descriptions and types of its 26 fields: Profile Questionnaire Code, Line No., Type, Description, Multiple Answers, Auto Contact Classification.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Profile_Questionnaire_Line.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Profile_Questionnaire_Line.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Profile_Questionnaire_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Profile Questionnaire Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Profile_Questionnaire_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m15">CRM and Relationship Management</a></nav>
+<h1><code>Profile Questionnaire Line</code> table</h1>
+<p>Questions and answers of profile questionnaires. Part of the CRM and Relationship Management module in the Business Central database.</p>
+<p class="not">Table number 5088. SQL name: <code>[COMPANY NAME$Profile Questionnaire Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Profile Questionnaire Line]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Profile Questionnaire Code, Line No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Profile Questionnaire Code</code></td><td>Profile questionnaire code</td><td>Code (20)</td></tr>
+<tr><td><code>Line No.</code></td><td>Line number that keeps the lines in order</td><td>Integer</td></tr>
+<tr><td><code>Type</code></td><td>Kind of record (0 Question, 1 Answer)</td><td>Enum</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (250)</td></tr>
+<tr><td><code>Multiple Answers</code></td><td>Multiple answers</td><td>Boolean</td></tr>
+<tr><td><code>Auto Contact Classification</code></td><td>Automatic classification</td><td>Boolean</td></tr>
+<tr><td><code>Customer Class. Field</code></td><td>Field used to classify customers (0 blank, 1 Sales (LCY), 2 Profit (LCY), 3 Sales Frequency (Invoices/Year), 4 Avg. Invoice Amount (LCY), 5 Discount (%), 6 Avg. Overdue (Day))</td><td>Enum</td></tr>
+<tr><td><code>Vendor Class. Field</code></td><td>Field used to classify vendors (0 blank, 1 Purchase (LCY), 2 Purchase Frequency (Invoices/Year), 3 Avg. Ticket Size (LCY), 4 Discount (%), 5 Avg. Overdue (Day))</td><td>Enum</td></tr>
+<tr><td><code>Contact Class. Field</code></td><td>Field used to classify contacts (0 blank, 1 Interaction Quantity, 2 Interaction Frequency (No./Year), 3 Avg. Interaction Cost (LCY), 4 Avg. Interaction Duration (Min.), 5 Opportunity Won (%), 6 Rating)</td><td>Enum</td></tr>
+<tr><td><code>Starting Date Formula</code></td><td>Starting date formula</td><td>DateFormula</td></tr>
+<tr><td><code>Ending Date Formula</code></td><td>Ending date formula</td><td>DateFormula</td></tr>
+<tr><td><code>Classification Method</code></td><td>Classification method (0 blank, 1 Defined Value, 2 Percentage of Value, 3 Percentage of Contacts)</td><td>Option</td></tr>
+<tr><td><code>Sorting Method</code></td><td>Sorting method (0 blank, 1 Descending, 2 Ascending)</td><td>Option</td></tr>
+<tr><td><code>From Value</code></td><td>From value</td><td>Decimal</td></tr>
+<tr><td><code>To Value</code></td><td>To value</td><td>Decimal</td></tr>
+<tr><td><code>No. of Contacts</code></td><td>Number of contacts; FlowField, not in SQL, calculated from Contact Profile Answer</td><td>Integer</td></tr>
+<tr><td><code>Priority</code></td><td>Order of importance (0 Very Low (Hidden), 1 Low, 2 Normal, 3 High, 4 Very High)</td><td>Enum</td></tr>
+<tr><td><code>No. of Decimals</code></td><td>Number of decimal places</td><td>Integer</td></tr>
+<tr><td><code>Min. % Questions Answered</code></td><td>Minimum share of questions to answer (%)</td><td>Decimal</td></tr>
+<tr><td><code>Wizard Step</code></td><td>Step the wizard is on</td><td>Option</td></tr>
+<tr><td><code>Interval Option</code></td><td>Range option (0 Minimum, 1 Maximum, 2 Interval)</td><td>Option</td></tr>
+<tr><td><code>Answer Option</code></td><td>Answer option (0 HighLow, 1 ABC, 2 Custom)</td><td>Option</td></tr>
+<tr><td><code>Answer Description</code></td><td>Answer description</td><td>Text (250)</td></tr>
+<tr><td><code>Wizard From Value</code></td><td>Wizard: lower value</td><td>Decimal</td></tr>
+<tr><td><code>Wizard To Value</code></td><td>Wizard: upper value</td><td>Decimal</td></tr>
+<tr><td><code>Wizard From Line No.</code></td><td>Wizard: starting line number</td><td>Integer</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Profile Questionnaire Code</code></td><td><a href="Profile_Questionnaire_Header.html"><code>Profile Questionnaire Header</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Contact_Profile_Answer.html"><code>Contact Profile Answer</code></a>, <a href="Rating.html"><code>Rating</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/16-crm.md#profile-questionnaire-line">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Profile_Questionnaire_Line.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

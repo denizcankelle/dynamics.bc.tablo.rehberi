@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Record Link table: Links and notes attached to records | Business Central</title>
+<meta name="description" content="Business Central table Record Link: Links and notes attached to records. Descriptions and types of its 14 fields: Link ID, Record ID, URL1, URL2, URL3, URL4.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Record_Link.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Record_Link.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Record_Link.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Record Link", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Record_Link.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m29">Platform (System) Tables</a></nav>
+<h1><code>Record Link</code> table</h1>
+<p>Links and notes attached to records. Part of the Platform (System) Tables module in the Business Central database.</p>
+<p class="not">Table number 2000000068. SQL name: <code>[Record Link]</code>. This is a platform table: its name has no company name or app ID.</p>
+<p class="not">It is a single table shared by all companies</p>
+<p class="not">Filter by company with the <code>Company</code> field.</p>
+<p class="not">New document attachments are not here but in <code>Document Attachment</code>.</p>
+<p>Primary key: <code>Link ID *</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Link ID</code></td><td>Link number</td><td>Integer</td></tr>
+<tr><td><code>Record ID</code></td><td>RecordID of the record the link is attached to</td><td>RecordId</td></tr>
+<tr><td><code>URL1</code></td><td>Link address</td><td>Text (2048)</td></tr>
+<tr><td><code>URL2</code></td><td>Continuation of the link address</td><td>Text (250)</td></tr>
+<tr><td><code>URL3</code></td><td>Continuation of the link address</td><td>Text (250)</td></tr>
+<tr><td><code>URL4</code></td><td>Continuation of the link address</td><td>Text (250)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (250)</td></tr>
+<tr><td><code>Type</code></td><td>Kind of record (0 Link, 1 Note) *</td><td>Option</td></tr>
+<tr><td><code>Note</code></td><td>Text of the note</td><td>Blob</td></tr>
+<tr><td><code>Created</code></td><td>Date and time created</td><td>DateTime</td></tr>
+<tr><td><code>User ID</code></td><td>User who attached it</td><td>Text (132)</td></tr>
+<tr><td><code>Company</code></td><td>Company</td><td>Text (30)</td></tr>
+<tr><td><code>Notify</code></td><td>Notify the recipient</td><td>Boolean</td></tr>
+<tr><td><code>To User ID</code></td><td>User the note is sent to</td><td>Text (132)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/30-platform.md#record-link">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Record_Link.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

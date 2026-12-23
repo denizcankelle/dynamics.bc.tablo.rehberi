@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shpfy Order Header table: Shopify order headers | Business Central</title>
+<meta name="description" content="Business Central table Shpfy Order Header: Shopify order headers. Descriptions and types of its 134 fields: Shopify Order Id, Email, Sell-to Address, Sell-to Address 2, Sell-to City, Sell-to Post Code.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Shpfy_Order_Header.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Shpfy_Order_Header.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Shpfy_Order_Header.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Shpfy Order Header", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Shpfy_Order_Header.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m23">Shopify Connector</a></nav>
+<h1><code>Shpfy Order Header</code> table</h1>
+<p>Shopify order headers. Part of the Shopify Connector module in the Business Central database.</p>
+<p class="not">Table number 30118. SQL name: <code>[COMPANY NAME$Shpfy Order Header$ec255f57-31d0-4ca2-b751-f2fa7c745abb]</code> (Shopify Connector app).</p>
+<p>Primary key: <code>Shopify Order Id</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Shopify Order Id</code></td><td>Order ID in Shopify</td><td>BigInteger</td></tr>
+<tr><td><code>Email</code></td><td>Email address</td><td>Text (80)</td></tr>
+<tr><td><code>Sell-to Address</code></td><td>Sell-to customer: street address</td><td>Text (100)</td></tr>
+<tr><td><code>Sell-to Address 2</code></td><td>Sell-to customer: second address line</td><td>Text (100)</td></tr>
+<tr><td><code>Sell-to City</code></td><td>Sell-to customer: city</td><td>Text (50)</td></tr>
+<tr><td><code>Sell-to Post Code</code></td><td>Sell-to customer: postal code</td><td>Text (50)</td></tr>
+<tr><td><code>Sell-to Country/Region Code</code></td><td>Sell-to customer: country/region code</td><td>Code (20)</td></tr>
+<tr><td><code>Sell-to Country/Region Name</code></td><td>Sell-to customer: country/region name</td><td>Text (50)</td></tr>
+<tr><td><code>Phone No.</code></td><td>Phone</td><td>Text (50)</td></tr>
+<tr><td><code>Gateway</code></td><td>Payment gateway</td><td>Text (50)</td></tr>
+<tr><td><code>Sell-to First Name</code></td><td>Sell-to customer: name</td><td>Text (50)</td></tr>
+<tr><td><code>Sell-to Last Name</code></td><td>Sell-to customer: last name</td><td>Text (50)</td></tr>
+<tr><td><code>Fully Paid</code></td><td>Fully paid</td><td>Boolean</td></tr>
+<tr><td><code>Processing Method</code></td><td>Processing method (0 Checkout, 1 Direct, 2 Manual, 3 Offsite, 4 Express, 5 Free, 99 Unknown)</td><td>Enum</td></tr>
+<tr><td><code>Checkout Id</code></td><td>Checkout ID</td><td>BigInteger</td></tr>
+<tr><td><code>Total Tip Received</code></td><td>Total tips received</td><td>Decimal</td></tr>
+<tr><td><code>Ship-to First Name</code></td><td>Ship-to address: name</td><td>Text (50)</td></tr>
+<tr><td><code>Ship-to Last Name</code></td><td>Ship-to address: last name</td><td>Text (50)</td></tr>
+<tr><td><code>Ship-to Name</code></td><td>Ship-to address: name</td><td>Text (50)</td></tr>
+<tr><td><code>Ship-to Address</code></td><td>Ship-to address: street address</td><td>Text (100)</td></tr>
+<tr><td><code>Ship-to Address 2</code></td><td>Ship-to address: second address line</td><td>Text (100)</td></tr>
+<tr><td><code>Ship-to City</code></td><td>Ship-to address: city</td><td>Text (50)</td></tr>
+<tr><td><code>Ship-to Post Code</code></td><td>Ship-to address: postal code</td><td>Text (50)</td></tr>
+<tr><td><code>Ship-to Country/Region Code</code></td><td>Ship-to address: country/region code</td><td>Code (20)</td></tr>
+<tr><td><code>Ship-to Country/Region Name</code></td><td>Ship-to address: country/region name</td><td>Text (50)</td></tr>
+<tr><td><code>Ship-to Latitude</code></td><td>Ship-to address: latitude</td><td>Decimal</td></tr>
+<tr><td><code>Ship-to Longitude</code></td><td>Ship-to address: longitude</td><td>Decimal</td></tr>
+<tr><td><code>Bill-to Name</code></td><td>Bill-to customer: name</td><td>Text (50)</td></tr>
+<tr><td><code>Bill-to Address</code></td><td>Bill-to customer: street address</td><td>Text (100)</td></tr>
+<tr><td><code>Bill-to Address 2</code></td><td>Bill-to customer: second address line</td><td>Text (100)</td></tr>
+<tr><td><code>Bill-to City</code></td><td>Bill-to customer: city</td><td>Text (50)</td></tr>
+<tr><td><code>Bill-to Post Code</code></td><td>Bill-to customer: postal code</td><td>Text (50)</td></tr>
+<tr><td><code>Bill-to Country/Region Code</code></td><td>Bill-to customer: country/region code</td><td>Code (20)</td></tr>
+<tr><td><code>Bill-to Country/Region Name</code></td><td>Bill-to customer: country/region name</td><td>Text (50)</td></tr>
+<tr><td><code>Test</code></td><td>Sandbox environment</td><td>Boolean</td></tr>
+<tr><td><code>Total Amount</code></td><td>Total amount</td><td>Decimal</td></tr>
+<tr><td><code>Subtotal Amount</code></td><td>Subtotal</td><td>Decimal</td></tr>
+<tr><td><code>Total Weight</code></td><td>Total weight</td><td>Decimal</td></tr>
+<tr><td><code>VAT Amount</code></td><td>Amount of VAT</td><td>Decimal</td></tr>
+<tr><td><code>VAT Included</code></td><td>Prices include VAT</td><td>Boolean</td></tr>
+<tr><td><code>Currency Code</code></td><td>Currency code (blank: local currency)</td><td>Code (10)</td></tr>
+<tr><td><code>Financial Status</code></td><td>Payment status (0 blank, 1 Pending, 2 Authorized, 3 Partially Paid, 4 Paid, 5 Partially Refunded, 6 Refunded, 7 Voided, 8 Expired, 99 Unknown)</td><td>Enum</td></tr>
+<tr><td><code>Confirmed</code></td><td>Confirmed</td><td>Boolean</td></tr>
+<tr><td><code>Discount Amount</code></td><td>Discount as an amount</td><td>Decimal</td></tr>
+<tr><td><code>Total Items Amount</code></td><td>Total amount of the items</td><td>Decimal</td></tr>
+<tr><td><code>Fulfillment Status</code></td><td>Fulfillment status (0 blank, 2 Fulfilled, 3 In Progress, 4 Open, 5 Pending Fulfillment, 6 Restocked, 7 Unfulfilled, 8 Partially Fulfilled, 9 On Hold, 10 Scheduled, 11 Request Declined)</td><td>Enum</td></tr>
+<tr><td><code>Cancelled At</code></td><td>Time canceled</td><td>DateTime</td></tr>
+<tr><td><code>Cancel Reason</code></td><td>Reason for cancellation (0 blank, 1 Customer, 2 Fraud, 3 Inventory, 4 Other, 5 Staff, 6 Declined, 99 Unknown)</td><td>Enum</td></tr>
+<tr><td><code>Closed At</code></td><td>Time closed</td><td>DateTime</td></tr>
+<tr><td><code>Bill-to First Name</code></td><td>Bill-to customer: name</td><td>Text (50)</td></tr>
+<tr><td><code>Bill-to Lastname</code></td><td>Bill-to customer: last name</td><td>Text (50)</td></tr>
+<tr><td><code>Processed At</code></td><td>Date and time processed</td><td>DateTime</td></tr>
+<tr><td><code>Shopify Order No.</code></td><td>Shopify order number</td><td>Text (50)</td></tr>
+<tr><td><code>Order Status URL</code></td><td>Link to the order status</td><td>Text (250)</td></tr>
+<tr><td><code>Created At</code></td><td>Date and time created</td><td>DateTime</td></tr>
+<tr><td><code>Source Name</code></td><td>Channel the order came from</td><td>Code (20)</td></tr>
+<tr><td><code>Updated At</code></td><td>Time last updated in Shopify</td><td>DateTime</td></tr>
+<tr><td><code>Shipping Charges Amount</code></td><td>Shipping charges amount</td><td>Decimal</td></tr>
+<tr><td><code>Document Date</code></td><td>Date on the document itself</td><td>Date</td></tr>
+<tr><td><code>Sell-to County</code></td><td>Sell-to customer: county or state</td><td>Text (30)</td></tr>
+<tr><td><code>Bill-to County</code></td><td>Bill-to customer: county or state</td><td>Text (30)</td></tr>
+<tr><td><code>Ship-to County</code></td><td>Ship-to address: county or state</td><td>Text (30)</td></tr>
+<tr><td><code>Customer Id</code></td><td>Shopify customer ID</td><td>BigInteger</td></tr>
+<tr><td><code>Closed</code></td><td>No longer open for processing</td><td>Boolean</td></tr>
+<tr><td><code>Channel Name</code></td><td>Sales channel name</td><td>Text (100)</td></tr>
+<tr><td><code>App Name</code></td><td>Name of the app that created the order</td><td>Text (100)</td></tr>
+<tr><td><code>Presentment Currency Code</code></td><td>Currency shown to the customer</td><td>Code (10)</td></tr>
+<tr><td><code>Unpaid</code></td><td>Unpaid</td><td>Boolean</td></tr>
+<tr><td><code>Discount Code</code></td><td>Discount code</td><td>Code (20)</td></tr>
+<tr><td><code>Discount Codes</code></td><td>Discount codes</td><td>Text (250)</td></tr>
+<tr><td><code>Refundable</code></td><td>Can be paid back</td><td>Boolean</td></tr>
+<tr><td><code>Presentment Total Amount</code></td><td>Total amount, in the currency shown to the customer</td><td>Decimal</td></tr>
+<tr><td><code>Presentment Subtotal Amount</code></td><td>Subtotal, in the currency shown to the customer</td><td>Decimal</td></tr>
+<tr><td><code>Presentment VAT Amount</code></td><td>VAT amount, in the currency shown to the customer</td><td>Decimal</td></tr>
+<tr><td><code>Presentment Discount Amount</code></td><td>Discount amount, in the currency shown to the customer</td><td>Decimal</td></tr>
+<tr><td><code>Presentment Total Tip Received</code></td><td>Total tips received, in the currency shown to the customer</td><td>Decimal</td></tr>
+<tr><td><code>Pres. Shipping Charges Amount</code></td><td>Shipping charges amount, in the currency shown to the customer</td><td>Decimal</td></tr>
+<tr><td><code>Edited</code></td><td>Order was edited afterwards</td><td>Boolean</td></tr>
+<tr><td><code>Return Status</code></td><td>Return status (0 blank, 1 Inspection Complete, 2 In Progress, 3 No Return, 4 Returned, 5 Return Failed, 6 Return Requested)</td><td>Enum</td></tr>
+<tr><td><code>Company Id</code></td><td>Shopify company ID</td><td>BigInteger</td></tr>
+<tr><td><code>Company Main Contact Id</code></td><td>ID of the company&#x27;s main contact</td><td>BigInteger</td></tr>
+<tr><td><code>Company Main Contact Email</code></td><td>Email of the company&#x27;s main contact</td><td>Text (100)</td></tr>
+<tr><td><code>Company Main Contact Phone No.</code></td><td>Phone of the company&#x27;s main contact</td><td>Text (50)</td></tr>
+<tr><td><code>Company Main Contact Cust. Id</code></td><td>Customer ID of the company&#x27;s main contact</td><td>BigInteger</td></tr>
+<tr><td><code>B2B</code></td><td>Business order (B2B)</td><td>Boolean</td></tr>
+<tr><td><code>Current Total Amount</code></td><td>Current total amount</td><td>Decimal</td></tr>
+<tr><td><code>Current Total Items Quantity</code></td><td>Current total quantity of items</td><td>Integer</td></tr>
+<tr><td><code>Line Items Redundancy Code</code></td><td>Check code of the lines</td><td>Integer</td></tr>
+<tr><td><code>PO Number</code></td><td>Customer&#x27;s purchase order (PO) number</td><td>Text (512)</td></tr>
+<tr><td><code>Company Location Id</code></td><td>Shopify company location ID</td><td>BigInteger</td></tr>
+<tr><td><code>High Risk</code></td><td>High risk; FlowField, not in SQL, calculated from Shpfy Order Risk</td><td>Boolean</td></tr>
+<tr><td><code>Due Date</code></td><td>Date the payment or delivery is due</td><td>Date</td></tr>
+<tr><td><code>Pres. Payment Rounding Amount</code></td><td>Rounding amount of the payment, in the currency shown to the customer</td><td>Decimal</td></tr>
+<tr><td><code>Payment Rounding Amount</code></td><td>Rounding amount of the payment</td><td>Decimal</td></tr>
+<tr><td><code>Pres. Refund Rounding Amount</code></td><td>Rounding amount of the refund, in the currency shown to the customer</td><td>Decimal</td></tr>
+<tr><td><code>Refund Rounding Amount</code></td><td>Rounding amount of the refund</td><td>Decimal</td></tr>
+<tr><td><code>Channel Liable Taxes</code></td><td>Sales channel is liable for the tax; FlowField, not in SQL, calculated from Shpfy Order Tax Line</td><td>Boolean</td></tr>
+<tr><td><code>Use Shopify Order No.</code></td><td>Use the Shopify order number as the document number</td><td>Boolean</td></tr>
+<tr><td><code>Shop Code</code></td><td>Shopify shop it belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Customer Templ. Code</code></td><td>Customer template code</td><td>Code (20)</td></tr>
+<tr><td><code>Total Quantity of Items</code></td><td>Total quantity of items; FlowField, not in SQL, calculated from Shpfy Order Line</td><td>Decimal</td></tr>
+<tr><td><code>Number of Lines</code></td><td>Number of lines; FlowField, not in SQL, calculated from Shpfy Order Line</td><td>Integer</td></tr>
+<tr><td><code>Sell-to Customer No.</code></td><td>Number of the customer that placed the order</td><td>Code (20)</td></tr>
+<tr><td><code>Sales Order No.</code></td><td>Sales order it is linked to</td><td>Code (20)</td></tr>
+<tr><td><code>Has Error</code></td><td>Has an error</td><td>Boolean</td></tr>
+<tr><td><code>Error Message</code></td><td>Text of the error that occurred</td><td>Text (2048)</td></tr>
+<tr><td><code>Processed</code></td><td>Processed</td><td>Boolean</td></tr>
+<tr><td><code>Sell-to Customer Name</code></td><td>Sell-to customer: customer name</td><td>Text (50)</td></tr>
+<tr><td><code>Sales Invoice No.</code></td><td>Sales invoice number</td><td>Code (20)</td></tr>
+<tr><td><code>Work Description</code></td><td>Description of the work printed on the document</td><td>Blob</td></tr>
+<tr><td><code>Sell-to Customer Name 2</code></td><td>Sell-to customer: second line of the customer name</td><td>Text (50)</td></tr>
+<tr><td><code>Ship-to Name 2</code></td><td>Ship-to address: second name line</td><td>Text (50)</td></tr>
+<tr><td><code>Bill-to Name 2</code></td><td>Bill-to customer: second name line</td><td>Text (50)</td></tr>
+<tr><td><code>Bill-to Customer No.</code></td><td>Number of the customer that is billed</td><td>Code (20)</td></tr>
+<tr><td><code>Shipping Method Code</code></td><td>Shipping method code</td><td>Code (10)</td></tr>
+<tr><td><code>Payment Method Code</code></td><td>How it is paid: cash, bank transfer, check</td><td>Code (10)</td></tr>
+<tr><td><code>Sell-to Contact Name</code></td><td>Sell-to customer: contact name</td><td>Text (100)</td></tr>
+<tr><td><code>Bill-to Contact Name</code></td><td>Bill-to customer: contact name</td><td>Text (100)</td></tr>
+<tr><td><code>Ship-to Contact Name</code></td><td>Ship-to address: contact name</td><td>Text (100)</td></tr>
+<tr><td><code>Sell-to Contact No.</code></td><td>Number of the contact that placed the order</td><td>Code (20)</td></tr>
+<tr><td><code>Bill-to Contact No.</code></td><td>Number of the contact that is billed</td><td>Code (20)</td></tr>
+<tr><td><code>Ship-to Contact No.</code></td><td>Ship-to address: contact number</td><td>Code (20)</td></tr>
+<tr><td><code>Has Order State Error</code></td><td>Order state does not match</td><td>Boolean</td></tr>
+<tr><td><code>Shipping Agent Code</code></td><td>Carrier that ships the goods</td><td>Code (10)</td></tr>
+<tr><td><code>Shipping Agent Service Code</code></td><td>Service level of the carrier, such as overnight</td><td>Code (10)</td></tr>
+<tr><td><code>Retail Location Id</code></td><td>ID of the retail store</td><td>BigInteger</td></tr>
+<tr><td><code>Retail Location Name</code></td><td>Name of the retail store</td><td>Text (250)</td></tr>
+<tr><td><code>Payment Terms Type</code></td><td>Type of the payment terms</td><td>Code (20)</td></tr>
+<tr><td><code>Payment Terms Name</code></td><td>Name of the payment terms</td><td>Text (50)</td></tr>
+<tr><td><code>Salesperson Code</code></td><td>Salesperson responsible</td><td>Code (20)</td></tr>
+<tr><td><code>Processed Currency Handling</code></td><td>Currency option used in processing (0 Shop Currency, 1 Presentment Currency)</td><td>Enum</td></tr>
+<tr><td><code>Tax Area Code</code></td><td>Sales tax area (US and Canada)</td><td>Code (20)</td></tr>
+<tr><td><code>Tax Liable</code></td><td>Whether it is liable for sales tax</td><td>Boolean</td></tr>
+<tr><td><code>Tax Exempt</code></td><td>Exempt from tax</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Shop Code</code></td><td><a href="Shpfy_Shop.html"><code>Shpfy Shop</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Customer Templ. Code</code></td><td><a href="Customer_Templ_.html"><code>Customer Templ.</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Sell-to Customer No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Sales Order No.</code></td><td><a href="Sales_Header.html"><code>Sales Header</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Sales Invoice No.</code></td><td><a href="Sales_Header.html"><code>Sales Header</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Bill-to Customer No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Shipping Method Code</code></td><td><a href="Shipment_Method.html"><code>Shipment Method</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Payment Method Code</code></td><td><a href="Payment_Method.html"><code>Payment Method</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Shipping Agent Code</code></td><td><a href="Shipping_Agent.html"><code>Shipping Agent</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Shipping Agent Service Code</code></td><td><a href="Shipping_Agent_Services.html"><code>Shipping Agent Services</code></a></td><td>Matches Code; Shipping Agent Code = Shipping Agent Code</td></tr>
+<tr><td><code>Tax Area Code</code></td><td><a href="Tax_Area.html"><code>Tax Area</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Shpfy_Fulfillment_Line.html"><code>Shpfy Fulfillment Line</code></a>, <a href="Shpfy_Return_Header.html"><code>Shpfy Return Header</code></a>, <a href="Shpfy_Dispute.html"><code>Shpfy Dispute</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/24-shopify.md#shpfy-order-header">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Shpfy_Order_Header.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sales Invoice Line table: Posted sales invoice lines | Business Central</title>
+<meta name="description" content="Business Central table Sales Invoice Line: Posted sales invoice lines. Descriptions and types of its 121 fields: Sell-to Customer No., Document No., Line No., Type, No., Location Code.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Sales_Invoice_Line.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Sales_Invoice_Line.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Sales_Invoice_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Sales Invoice Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Sales_Invoice_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m4">Sales</a></nav>
+<h1><code>Sales Invoice Line</code> table</h1>
+<p>Posted sales invoice lines. Part of the Sales module in the Business Central database.</p>
+<p class="not">Table number 113. SQL name: <code>[COMPANY NAME$Sales Invoice Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Sales Invoice Line]</code> in NAV (if that version has it).</p>
+<p class="not">Fields added by official extensions are at the end of the list; they exist only if the extension is installed. In SQL, the app ID is appended to the column name: Shopify Connector <code>$ec255f57-31d0-4ca2-b751-f2fa7c745abb</code>; Subscription Billing <code>$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c</code>; Sustainability <code>$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af</code>; Expense Agent <code>$66efe10c-8033-403b-a86d-77c0887178ba</code>; Service Declaration <code>$e2ae191d-8829-44c3-a373-3749a2742d4d</code>; Automatic Account Codes <code>$639580c8-7356-11ed-a1eb-0242ac120002</code>.</p>
+<p>Primary key: <code>Document No., Line No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Sell-to Customer No.</code></td><td>Number of the customer that placed the order</td><td>Code (20)</td></tr>
+<tr><td><code>Document No.</code></td><td>Number of the document the record belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Line No.</code></td><td>Line number that keeps the lines in order</td><td>Integer</td></tr>
+<tr><td><code>Type</code></td><td>Kind of record (0 blank, 1 G/L Account, 2 Item, 3 Resource, 4 Fixed Asset, 5 Charge (Item), 10 Allocation Account, 8000 Subscription)</td><td>Enum</td></tr>
+<tr><td><code>No.</code></td><td>Number of the item, account or resource (depending on Type)</td><td>Code (20)</td></tr>
+<tr><td><code>Location Code</code></td><td>Location (warehouse) code</td><td>Code (10)</td></tr>
+<tr><td><code>Posting Group</code></td><td>Group that decides which G/L accounts are used</td><td>Code (20)</td></tr>
+<tr><td><code>Shipment Date</code></td><td>Date the goods leave the warehouse</td><td>Date</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Description 2</code></td><td>Second description line</td><td>Text (50)</td></tr>
+<tr><td><code>Unit of Measure</code></td><td>Unit the quantity is in</td><td>Text (50)</td></tr>
+<tr><td><code>Quantity</code></td><td>Number of units</td><td>Decimal</td></tr>
+<tr><td><code>Unit Price</code></td><td>Unit sales price</td><td>Decimal</td></tr>
+<tr><td><code>Unit Cost (LCY)</code></td><td>Unit cost, in local currency</td><td>Decimal</td></tr>
+<tr><td><code>VAT %</code></td><td>VAT rate (%)</td><td>Decimal</td></tr>
+<tr><td><code>Line Discount %</code></td><td>Discount percentage on the line</td><td>Decimal</td></tr>
+<tr><td><code>Line Discount Amount</code></td><td>Discount on the line as an amount</td><td>Decimal</td></tr>
+<tr><td><code>Amount</code></td><td>Amount, usually in the document currency</td><td>Decimal</td></tr>
+<tr><td><code>Amount Including VAT</code></td><td>Total with VAT added</td><td>Decimal</td></tr>
+<tr><td><code>Allow Invoice Disc.</code></td><td>Allow invoice discount</td><td>Boolean</td></tr>
+<tr><td><code>Gross Weight</code></td><td>Weight including packaging</td><td>Decimal</td></tr>
+<tr><td><code>Net Weight</code></td><td>Weight without packaging</td><td>Decimal</td></tr>
+<tr><td><code>Units per Parcel</code></td><td>Number of units packed in one parcel</td><td>Decimal</td></tr>
+<tr><td><code>Unit Volume</code></td><td>Volume of one unit</td><td>Decimal</td></tr>
+<tr><td><code>Appl.-to Item Entry</code></td><td>Number of the item entry to apply to</td><td>Integer</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td>Value code of shortcut dimension 1</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td>Value code of shortcut dimension 2</td><td>Code (20)</td></tr>
+<tr><td><code>Customer Price Group</code></td><td>Price group that decides which sales prices apply</td><td>Code (10)</td></tr>
+<tr><td><code>Job No.</code></td><td>Project number</td><td>Code (20)</td></tr>
+<tr><td><code>Work Type Code</code></td><td>Type of work, such as overtime</td><td>Code (10)</td></tr>
+<tr><td><code>Shipment No.</code></td><td>Posted shipment it refers to</td><td>Code (20)</td></tr>
+<tr><td><code>Shipment Line No.</code></td><td>Line on the posted shipment</td><td>Integer</td></tr>
+<tr><td><code>Order No.</code></td><td>Number of the order it belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Order Line No.</code></td><td>Line in the order it belongs to</td><td>Integer</td></tr>
+<tr><td><code>Bill-to Customer No.</code></td><td>Number of the customer that is billed</td><td>Code (20)</td></tr>
+<tr><td><code>Inv. Discount Amount</code></td><td>Invoice discount amount</td><td>Decimal</td></tr>
+<tr><td><code>Drop Shipment</code></td><td>Drop shipment (vendor to customer)</td><td>Boolean</td></tr>
+<tr><td><code>Gen. Bus. Posting Group</code></td><td>General business posting group</td><td>Code (20)</td></tr>
+<tr><td><code>Gen. Prod. Posting Group</code></td><td>General product posting group</td><td>Code (20)</td></tr>
+<tr><td><code>VAT Calculation Type</code></td><td>VAT calculation type (0 Normal VAT, 1 Reverse Charge VAT, 2 Full VAT, 3 Sales Tax, 4 No Taxable VAT)</td><td>Enum</td></tr>
+<tr><td><code>Transaction Type</code></td><td>Transaction type (Intrastat)</td><td>Code (10)</td></tr>
+<tr><td><code>Transport Method</code></td><td>Transport method (Intrastat)</td><td>Code (10)</td></tr>
+<tr><td><code>Attached to Line No.</code></td><td>Number of the line it is attached to</td><td>Integer</td></tr>
+<tr><td><code>Exit Point</code></td><td>Port or airport the goods leave the country from</td><td>Code (10)</td></tr>
+<tr><td><code>Area</code></td><td>Area (Intrastat)</td><td>Code (10)</td></tr>
+<tr><td><code>Transaction Specification</code></td><td>Transaction specification (Intrastat)</td><td>Code (10)</td></tr>
+<tr><td><code>Tax Category</code></td><td>Tax category</td><td>Code (10)</td></tr>
+<tr><td><code>Tax Area Code</code></td><td>Sales tax area (US and Canada)</td><td>Code (20)</td></tr>
+<tr><td><code>Tax Liable</code></td><td>Whether it is liable for sales tax</td><td>Boolean</td></tr>
+<tr><td><code>Tax Group Code</code></td><td>Sales tax group of the product (US and Canada)</td><td>Code (20)</td></tr>
+<tr><td><code>VAT Clause Code</code></td><td>Legal VAT text printed on documents</td><td>Code (20)</td></tr>
+<tr><td><code>VAT Bus. Posting Group</code></td><td>VAT business posting group</td><td>Code (20)</td></tr>
+<tr><td><code>VAT Prod. Posting Group</code></td><td>VAT product posting group</td><td>Code (20)</td></tr>
+<tr><td><code>Blanket Order No.</code></td><td>Blanket order it was created from</td><td>Code (20)</td></tr>
+<tr><td><code>Blanket Order Line No.</code></td><td>Line number of the blanket order</td><td>Integer</td></tr>
+<tr><td><code>VAT Base Amount</code></td><td>Amount VAT is calculated on</td><td>Decimal</td></tr>
+<tr><td><code>Unit Cost</code></td><td>Cost of one unit</td><td>Decimal</td></tr>
+<tr><td><code>System-Created Entry</code></td><td>Created by the system</td><td>Boolean</td></tr>
+<tr><td><code>Line Amount</code></td><td>Line total after the line discount</td><td>Decimal</td></tr>
+<tr><td><code>VAT Difference</code></td><td>Manual correction of the calculated VAT</td><td>Decimal</td></tr>
+<tr><td><code>VAT Identifier</code></td><td>Groups lines that have the same VAT rate</td><td>Code (20)</td></tr>
+<tr><td><code>IC Partner Ref. Type</code></td><td>Reference type of the intercompany partner (0 blank, 1 G/L Account, 2 Item, 5 Charge (Item), 6 Cross Reference, 7 Common Item No., 8 Vendor Item No.)</td><td>Enum</td></tr>
+<tr><td><code>IC Partner Reference</code></td><td>Reference of the intercompany partner</td><td>Code (20)</td></tr>
+<tr><td><code>Prepayment Line</code></td><td>The line was created for a prepayment</td><td>Boolean</td></tr>
+<tr><td><code>IC Partner Code</code></td><td>Intercompany partner code</td><td>Code (20)</td></tr>
+<tr><td><code>Posting Date</code></td><td>Date the entry is posted on</td><td>Date</td></tr>
+<tr><td><code>IC Item Reference No.</code></td><td>Intercompany item reference number</td><td>Code (50)</td></tr>
+<tr><td><code>Pmt. Discount Amount</code></td><td>Payment discount amount</td><td>Decimal</td></tr>
+<tr><td><code>Line Discount Calculation</code></td><td>How the line discount is calculated (0 None, 1 %, 2 Amount)</td><td>Option</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td>Dimension set number</td><td>Integer</td></tr>
+<tr><td><code>Job Task No.</code></td><td>Project task number</td><td>Code (20)</td></tr>
+<tr><td><code>Job Contract Entry No.</code></td><td>Project contract entry number</td><td>Integer</td></tr>
+<tr><td><code>Deferral Code</code></td><td>Deferral template code</td><td>Code (10)</td></tr>
+<tr><td><code>Allocation Account No.</code></td><td>Number of the allocation account</td><td>Code (20)</td></tr>
+<tr><td><code>Alloc. Sales Line SystemId</code></td><td>SystemId of the allocated sales line</td><td>Guid</td></tr>
+<tr><td><code>Variant Code</code></td><td>Code of the item variant (color, size and so on)</td><td>Code (10)</td></tr>
+<tr><td><code>Bin Code</code></td><td>Bin (storage place) in the warehouse</td><td>Code (20)</td></tr>
+<tr><td><code>Qty. per Unit of Measure</code></td><td>Base quantity per unit of measure</td><td>Decimal</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td>Code of the unit the quantity is in</td><td>Code (10)</td></tr>
+<tr><td><code>Quantity (Base)</code></td><td>Quantity (in base unit)</td><td>Decimal</td></tr>
+<tr><td><code>FA Posting Date</code></td><td>Fixed asset posting date</td><td>Date</td></tr>
+<tr><td><code>Depreciation Book Code</code></td><td>Depreciation book the values belong to</td><td>Code (10)</td></tr>
+<tr><td><code>Depr. until FA Posting Date</code></td><td>Depreciate until the posting date</td><td>Boolean</td></tr>
+<tr><td><code>Duplicate in Depreciation Book</code></td><td>Depreciation book to copy to</td><td>Code (10)</td></tr>
+<tr><td><code>Use Duplication List</code></td><td>Use the copy list</td><td>Boolean</td></tr>
+<tr><td><code>Responsibility Center</code></td><td>Branch or unit responsible for the record</td><td>Code (10)</td></tr>
+<tr><td><code>Item Category Code</code></td><td>Category the item belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Nonstock</code></td><td>Catalog item</td><td>Boolean</td></tr>
+<tr><td><code>Purchasing Code</code></td><td>Marks drop shipments and special orders</td><td>Code (10)</td></tr>
+<tr><td><code>Item Reference No.</code></td><td>Barcode or the customer&#x27;s or vendor&#x27;s own item number</td><td>Code (50)</td></tr>
+<tr><td><code>Item Reference Unit of Measure</code></td><td>Unit of measure of the item reference</td><td>Code (10)</td></tr>
+<tr><td><code>Item Reference Type</code></td><td>Item reference type (0 blank, 1 Customer, 2 Vendor, 3 Bar Code)</td><td>Enum</td></tr>
+<tr><td><code>Item Reference Type No.</code></td><td>Number for the item reference type</td><td>Code (30)</td></tr>
+<tr><td><code>Appl.-from Item Entry</code></td><td>Number of the source item entry (for the cost on returns)</td><td>Integer</td></tr>
+<tr><td><code>Return Reason Code</code></td><td>Code that explains why goods were returned</td><td>Code (10)</td></tr>
+<tr><td><code>Price Calculation Method</code></td><td>Price calculation method (0 blank, 1 Lowest Price)</td><td>Enum</td></tr>
+<tr><td><code>Allow Line Disc.</code></td><td>Allow line discount</td><td>Boolean</td></tr>
+<tr><td><code>Customer Disc. Group</code></td><td>Customer discount group</td><td>Code (20)</td></tr>
+<tr><td><code>Price description</code></td><td>Price description</td><td>Text (80)</td></tr>
+<tr><td><code>Sell-to Customer Name</code></td><td>Sell-to customer: customer name; FlowField, not in SQL, calculated from Customer</td><td>Text (100)</td></tr>
+<tr><td><code>Shpfy Order Line Id</code></td><td>Shopify order line ID; added by Shopify Connector</td><td>BigInteger</td></tr>
+<tr><td><code>Shpfy Order No.</code></td><td>Shopify order number; added by Shopify Connector</td><td>Code (50)</td></tr>
+<tr><td><code>Subscription Contract No.</code></td><td>Subscription contract it belongs to; added by Subscription Billing</td><td>Code (20)</td></tr>
+<tr><td><code>Subscription Contract Line No.</code></td><td>Line number in the subscription contract; added by Subscription Billing</td><td>Integer</td></tr>
+<tr><td><code>Recurring Billing from</code></td><td>Start of the billed period; added by Subscription Billing</td><td>Date</td></tr>
+<tr><td><code>Recurring Billing to</code></td><td>End of the billed period; added by Subscription Billing</td><td>Date</td></tr>
+<tr><td><code>Discount</code></td><td>Discount line; added by Subscription Billing</td><td>Boolean</td></tr>
+<tr><td><code>Sust. Account No.</code></td><td>Sustainability account number; added by Sustainability</td><td>Code (20)</td></tr>
+<tr><td><code>Sust. Account Name</code></td><td>Sustainability account name; added by Sustainability</td><td>Text (100)</td></tr>
+<tr><td><code>Sust. Account Category</code></td><td>Sustainability account category; added by Sustainability</td><td>Code (20)</td></tr>
+<tr><td><code>Sust. Account Subcategory</code></td><td>Sustainability account subcategory; added by Sustainability</td><td>Code (20)</td></tr>
+<tr><td><code>CO2e per Unit</code></td><td>CO2 equivalent per unit; added by Sustainability</td><td>Decimal</td></tr>
+<tr><td><code>Total CO2e</code></td><td>Total CO2 equivalent; added by Sustainability</td><td>Decimal</td></tr>
+<tr><td><code>EPR Fee per Unit</code></td><td>Extended producer responsibility fee per unit; added by Sustainability</td><td>Decimal</td></tr>
+<tr><td><code>Total EPR Fee</code></td><td>Total extended producer responsibility fee; added by Sustainability</td><td>Decimal</td></tr>
+<tr><td><code>EPR Reported</code></td><td>Included in the extended producer responsibility report; added by Sustainability</td><td>Boolean</td></tr>
+<tr><td><code>Posted Exp. Report No.</code></td><td>Posted expense report number; added by Expense Agent</td><td>Code (20)</td></tr>
+<tr><td><code>Posted Exp. Report Line No.</code></td><td>Line number of the posted expense report; added by Expense Agent</td><td>Integer</td></tr>
+<tr><td><code>Service Transaction Type Code</code></td><td>Service transaction type code; added by Service Declaration</td><td>Code (20)</td></tr>
+<tr><td><code>Applicable For Serv. Decl.</code></td><td>Applicable for the service declaration; added by Service Declaration</td><td>Boolean</td></tr>
+<tr><td><code>Automatic Account Group</code></td><td>Automatic account group; added by Automatic Account Codes</td><td>Code (10)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Sell-to Customer No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Document No.</code></td><td><a href="Sales_Invoice_Header.html"><code>Sales Invoice Header</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.; when Type = G/L Account</td></tr>
+<tr><td><code>No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>Matches No.; when Type = Item</td></tr>
+<tr><td><code>No.</code></td><td><a href="Resource.html"><code>Resource</code></a></td><td>Matches No.; when Type = Resource</td></tr>
+<tr><td><code>No.</code></td><td><a href="Fixed_Asset.html"><code>Fixed Asset</code></a></td><td>Matches No.; when Type = Fixed Asset</td></tr>
+<tr><td><code>No.</code></td><td><a href="Item_Charge.html"><code>Item Charge</code></a></td><td>Matches No.; when Type = Charge (Item)</td></tr>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Posting Group</code></td><td><a href="Inventory_Posting_Group.html"><code>Inventory Posting Group</code></a></td><td>Matches Code; when Type = Item</td></tr>
+<tr><td><code>Posting Group</code></td><td><a href="FA_Posting_Group.html"><code>FA Posting Group</code></a></td><td>Matches Code; when Type = Fixed Asset</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 1</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 2</td></tr>
+<tr><td><code>Customer Price Group</code></td><td><a href="Customer_Price_Group.html"><code>Customer Price Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Job No.</code></td><td><a href="Job.html"><code>Job</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Work Type Code</code></td><td><a href="Work_Type.html"><code>Work Type</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Bill-to Customer No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Gen. Bus. Posting Group</code></td><td><a href="Gen_Business_Posting_Group.html"><code>Gen. Business Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Gen. Prod. Posting Group</code></td><td><a href="Gen_Product_Posting_Group.html"><code>Gen. Product Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Transaction Type</code></td><td><a href="Transaction_Type.html"><code>Transaction Type</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Transport Method</code></td><td><a href="Transport_Method.html"><code>Transport Method</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Attached to Line No.</code></td><td><a href="Sales_Invoice_Line.html"><code>Sales Invoice Line</code></a></td><td>Matches Line No.; Document No. = Document No.</td></tr>
+<tr><td><code>Exit Point</code></td><td><a href="Entry_Exit_Point.html"><code>Entry/Exit Point</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Area</code></td><td><a href="Area.html"><code>Area</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Transaction Specification</code></td><td><a href="Transaction_Specification.html"><code>Transaction Specification</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Tax Area Code</code></td><td><a href="Tax_Area.html"><code>Tax Area</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Tax Group Code</code></td><td><a href="Tax_Group.html"><code>Tax Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>VAT Clause Code</code></td><td><a href="VAT_Clause.html"><code>VAT Clause</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>VAT Bus. Posting Group</code></td><td><a href="VAT_Business_Posting_Group.html"><code>VAT Business Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>VAT Prod. Posting Group</code></td><td><a href="VAT_Product_Posting_Group.html"><code>VAT Product Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Blanket Order No.</code></td><td><a href="Sales_Header.html"><code>Sales Header</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Blanket Order Line No.</code></td><td><a href="Sales_Line.html"><code>Sales Line</code></a></td><td>Matches Line No.; Document No. = Blanket Order No.</td></tr>
+<tr><td><code>IC Partner Code</code></td><td><a href="IC_Partner.html"><code>IC Partner</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Matches Dimension Set ID</td></tr>
+<tr><td><code>Job Task No.</code></td><td><a href="Job_Task.html"><code>Job Task</code></a></td><td>Matches Job Task No.; Job No. = Job No.</td></tr>
+<tr><td><code>Deferral Code</code></td><td><a href="Deferral_Template.html"><code>Deferral Template</code></a></td><td>Matches Deferral Code</td></tr>
+<tr><td><code>Variant Code</code></td><td><a href="Item_Variant.html"><code>Item Variant</code></a></td><td>Matches Code; Item No. = No.; when Type = Item</td></tr>
+<tr><td><code>Bin Code</code></td><td><a href="Bin.html"><code>Bin</code></a></td><td>Matches Code; Location Code = Location Code; Item Filter = No.; Variant Filter = Variant Code</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td><a href="Item_Unit_of_Measure.html"><code>Item Unit of Measure</code></a></td><td>Matches Code; Item No. = No.; when Type = Item</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td><a href="Unit_of_Measure.html"><code>Unit of Measure</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Depreciation Book Code</code></td><td><a href="Depreciation_Book.html"><code>Depreciation Book</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Duplicate in Depreciation Book</code></td><td><a href="Depreciation_Book.html"><code>Depreciation Book</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Responsibility Center</code></td><td><a href="Responsibility_Center.html"><code>Responsibility Center</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Item Category Code</code></td><td><a href="Item_Category.html"><code>Item Category</code></a></td><td>Matches Code; when Type = Item</td></tr>
+<tr><td><code>Purchasing Code</code></td><td><a href="Purchasing.html"><code>Purchasing</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Item Reference Unit of Measure</code></td><td><a href="Item_Unit_of_Measure.html"><code>Item Unit of Measure</code></a></td><td>Matches Code; Item No. = No.; when Type = Item</td></tr>
+<tr><td><code>Return Reason Code</code></td><td><a href="Return_Reason.html"><code>Return Reason</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Customer Disc. Group</code></td><td><a href="Customer_Discount_Group.html"><code>Customer Discount Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Subscription Contract No.</code></td><td><a href="Customer_Subscription_Contract.html"><code>Customer Subscription Contract</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Subscription Contract Line No.</code></td><td><a href="Cust_Sub_Contract_Line.html"><code>Cust. Sub. Contract Line</code></a></td><td>Matches Line No.; Subscription Contract No. = Subscription Contract No.</td></tr>
+<tr><td><code>Sust. Account No.</code></td><td><a href="Sustainability_Account.html"><code>Sustainability Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Sust. Account Category</code></td><td><a href="Sustain_Account_Category.html"><code>Sustain. Account Category</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Sust. Account Subcategory</code></td><td><a href="Sustain_Account_Subcategory.html"><code>Sustain. Account Subcategory</code></a></td><td>Matches Code; Category Code = Sust. Account Category</td></tr>
+<tr><td><code>Posted Exp. Report No.</code></td><td><a href="Expense_Report_Header.html"><code>Expense Report Header</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Service Transaction Type Code</code></td><td><a href="Service_Transaction_Type.html"><code>Service Transaction Type</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Automatic Account Group</code></td><td><a href="Automatic_Account_Header.html"><code>Automatic Account Header</code></a></td><td>Matches No.</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Usage_Data_Billing.html"><code>Usage Data Billing</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/05-satis.md#sales-invoice-line">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Sales_Invoice_Line.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

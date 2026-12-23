@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Opportunity Entry table: Stage history of opportunities | Business Central</title>
+<meta name="description" content="Business Central table Opportunity Entry: Stage history of opportunities. Descriptions and types of its 25 fields: Entry No., Opportunity No., Sales Cycle Code, Sales Cycle Stage, Contact No., Contact Company No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Opportunity_Entry.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Opportunity_Entry.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Opportunity_Entry.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Opportunity Entry", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Opportunity_Entry.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m15">CRM and Relationship Management</a></nav>
+<h1><code>Opportunity Entry</code> table</h1>
+<p>Stage history of opportunities. Part of the CRM and Relationship Management module in the Business Central database.</p>
+<p class="not">Table number 5093. SQL name: <code>[COMPANY NAME$Opportunity Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Opportunity Entry]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Entry No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Entry No.</code></td><td>Running number that identifies the entry</td><td>Integer</td></tr>
+<tr><td><code>Opportunity No.</code></td><td>Sales opportunity it is linked to</td><td>Code (20)</td></tr>
+<tr><td><code>Sales Cycle Code</code></td><td>Sales cycle code</td><td>Code (10)</td></tr>
+<tr><td><code>Sales Cycle Stage</code></td><td>Sales cycle stage</td><td>Integer</td></tr>
+<tr><td><code>Contact No.</code></td><td>Number of the contact card</td><td>Code (20)</td></tr>
+<tr><td><code>Contact Company No.</code></td><td>Number of the contact&#x27;s company</td><td>Code (20)</td></tr>
+<tr><td><code>Salesperson Code</code></td><td>Salesperson responsible</td><td>Code (20)</td></tr>
+<tr><td><code>Campaign No.</code></td><td>Marketing campaign it is linked to</td><td>Code (20)</td></tr>
+<tr><td><code>Date of Change</code></td><td>Date of the change</td><td>Date</td></tr>
+<tr><td><code>Active</code></td><td>In use at the moment</td><td>Boolean</td></tr>
+<tr><td><code>Date Closed</code></td><td>Closing date</td><td>Date</td></tr>
+<tr><td><code>Days Open</code></td><td>Number of days open</td><td>Decimal</td></tr>
+<tr><td><code>Action Taken</code></td><td>Action taken (0 blank, 1 Next, 2 Previous, 3 Updated, 4 Jumped, 5 Won, 6 Lost)</td><td>Enum</td></tr>
+<tr><td><code>Estimated Value (LCY)</code></td><td>Estimated value, in local currency</td><td>Decimal</td></tr>
+<tr><td><code>Calcd. Current Value (LCY)</code></td><td>Calculated current value, in local currency</td><td>Decimal</td></tr>
+<tr><td><code>Completed %</code></td><td>Completion (%)</td><td>Decimal</td></tr>
+<tr><td><code>Chances of Success %</code></td><td>Chance of success (%)</td><td>Decimal</td></tr>
+<tr><td><code>Probability %</code></td><td>Probability (%)</td><td>Decimal</td></tr>
+<tr><td><code>Close Opportunity Code</code></td><td>Close opportunity code</td><td>Code (10)</td></tr>
+<tr><td><code>Previous Sales Cycle Stage</code></td><td>Previous sales cycle stage</td><td>Integer</td></tr>
+<tr><td><code>Estimated Close Date</code></td><td>Estimated closing date</td><td>Date</td></tr>
+<tr><td><code>Wizard Step</code></td><td>Step the wizard is on</td><td>Option</td></tr>
+<tr><td><code>Cancel Old To Do</code></td><td>Cancel the old to-do</td><td>Boolean</td></tr>
+<tr><td><code>Action Type</code></td><td>Type of transaction or action (0 blank, 1 First, 2 Next, 3 Previous, 4 Skip, 5 Update, 6 Jump)</td><td>Option</td></tr>
+<tr><td><code>Sales Cycle Stage Description</code></td><td>Description of the sales cycle stage</td><td>Text (100)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Opportunity No.</code></td><td><a href="Opportunity.html"><code>Opportunity</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Sales Cycle Code</code></td><td><a href="Sales_Cycle.html"><code>Sales Cycle</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Sales Cycle Stage</code></td><td><a href="Sales_Cycle_Stage.html"><code>Sales Cycle Stage</code></a></td><td>Matches Stage; Sales Cycle Code = Sales Cycle Code</td></tr>
+<tr><td><code>Contact No.</code></td><td><a href="Contact.html"><code>Contact</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Contact Company No.</code></td><td><a href="Contact.html"><code>Contact</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Salesperson Code</code></td><td><a href="Salesperson_Purchaser.html"><code>Salesperson/Purchaser</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Campaign No.</code></td><td><a href="Campaign.html"><code>Campaign</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Close Opportunity Code</code></td><td><a href="Close_Opportunity_Code.html"><code>Close Opportunity Code</code></a></td><td>Matches Code; when Action Taken = Won</td></tr>
+<tr><td><code>Previous Sales Cycle Stage</code></td><td><a href="Sales_Cycle_Stage.html"><code>Sales Cycle Stage</code></a></td><td>Matches Stage; Sales Cycle Code = Sales Cycle Code</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="To_do.html"><code>To-do</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/16-crm.md#opportunity-entry">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Opportunity_Entry.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

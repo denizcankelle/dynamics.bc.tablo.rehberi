@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Active Session table: Sessions that are currently open | Business Central</title>
+<meta name="description" content="Business Central table Active Session: Sessions that are currently open. Descriptions and types of its 11 fields: User SID, Server Instance ID, Session ID, Server Instance Name, Server Computer Name, User ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Active_Session.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Active_Session.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Active_Session.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Active Session", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Active_Session.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m29">Platform (System) Tables</a></nav>
+<h1><code>Active Session</code> table</h1>
+<p>Sessions that are currently open. Part of the Platform (System) Tables module in the Business Central database.</p>
+<p class="not">Table number 2000000110. SQL name: <code>[Active Session]</code>. This is a platform table: its name has no company name or app ID.</p>
+<p>Primary key: <code>Server Instance ID, Session ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>User SID</code></td><td>Security ID (GUID) of the user</td><td>Guid</td></tr>
+<tr><td><code>Server Instance ID</code></td><td>Server instance number</td><td>Integer</td></tr>
+<tr><td><code>Session ID</code></td><td>Session number</td><td>Integer</td></tr>
+<tr><td><code>Server Instance Name</code></td><td>Name of the server instance</td><td>Text (250)</td></tr>
+<tr><td><code>Server Computer Name</code></td><td>Name of the server computer</td><td>Text (250)</td></tr>
+<tr><td><code>User ID</code></td><td>User the record belongs to or who created it</td><td>Text (132)</td></tr>
+<tr><td><code>Client Type</code></td><td>Client type</td><td>Option</td></tr>
+<tr><td><code>Client Computer Name</code></td><td>Name of the client computer</td><td>Text (250)</td></tr>
+<tr><td><code>Login Datetime</code></td><td>Time of sign-in</td><td>DateTime</td></tr>
+<tr><td><code>Database Name</code></td><td>Database name</td><td>Text (250)</td></tr>
+<tr><td><code>Session Unique ID</code></td><td>Unique ID of the session</td><td>Guid</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/30-platform.md#active-session">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Active_Session.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

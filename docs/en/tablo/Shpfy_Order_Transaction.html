@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shpfy Order Transaction table: Payment transactions of an order | Business Central</title>
+<meta name="description" content="Business Central table Shpfy Order Transaction: Payment transactions of an order. Descriptions and types of its 35 fields: Shopify Transaction Id, Shopify Order Id, Amount, Type, Gateway, Status.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Shpfy_Order_Transaction.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Shpfy_Order_Transaction.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Shpfy_Order_Transaction.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Shpfy Order Transaction", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Shpfy_Order_Transaction.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m23">Shopify Connector</a></nav>
+<h1><code>Shpfy Order Transaction</code> table</h1>
+<p>Payment transactions of an order. Part of the Shopify Connector module in the Business Central database.</p>
+<p class="not">Table number 30133. SQL name: <code>[COMPANY NAME$Shpfy Order Transaction$ec255f57-31d0-4ca2-b751-f2fa7c745abb]</code> (Shopify Connector app).</p>
+<p>Primary key: <code>Shopify Transaction Id</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Shopify Transaction Id</code></td><td>Shopify payment transaction ID</td><td>BigInteger</td></tr>
+<tr><td><code>Shopify Order Id</code></td><td>Order ID in Shopify</td><td>BigInteger</td></tr>
+<tr><td><code>Amount</code></td><td>Amount, usually in the document currency</td><td>Decimal</td></tr>
+<tr><td><code>Type</code></td><td>Kind of record (0 blank, 1 Authorization, 2 Capture, 3 Sale, 4 Void, 5 Refund)</td><td>Enum</td></tr>
+<tr><td><code>Gateway</code></td><td>Payment gateway</td><td>Text (30)</td></tr>
+<tr><td><code>Status</code></td><td>Stage the record is in (0 blank, 1 Pending, 2 Failure, 3 Success, 4 Error, 5 Awaiting Response, 6 Unknown)</td><td>Enum</td></tr>
+<tr><td><code>Message</code></td><td>Text of the message</td><td>Text (250)</td></tr>
+<tr><td><code>Created At</code></td><td>Date and time created</td><td>DateTime</td></tr>
+<tr><td><code>Test</code></td><td>Sandbox environment</td><td>Boolean</td></tr>
+<tr><td><code>Authorization</code></td><td>Authorization code</td><td>Code (50)</td></tr>
+<tr><td><code>Currency</code></td><td>Currency of the amounts</td><td>Code (20)</td></tr>
+<tr><td><code>Presentment Currency</code></td><td>Currency shown to the customer</td><td>Code (20)</td></tr>
+<tr><td><code>Presentment Amount</code></td><td>Amount, in the currency shown to the customer</td><td>Decimal</td></tr>
+<tr><td><code>Gift Card Id</code></td><td>Gift card ID</td><td>BigInteger</td></tr>
+<tr><td><code>Credit Card Bin</code></td><td>First digits of the credit card</td><td>Code (10)</td></tr>
+<tr><td><code>AVS Result Code</code></td><td>Result code of the address verification</td><td>Code (1)</td></tr>
+<tr><td><code>CVV Result Code</code></td><td>Result of the security code (CVV) check</td><td>Code (1)</td></tr>
+<tr><td><code>Credit Card Number</code></td><td>Masked credit card number</td><td>Text (30)</td></tr>
+<tr><td><code>Credit Card Company</code></td><td>Credit card company</td><td>Text (50)</td></tr>
+<tr><td><code>Parent Id</code></td><td>Shopify ID of the parent record</td><td>BigInteger</td></tr>
+<tr><td><code>Error Code</code></td><td>Error code</td><td>Text (30)</td></tr>
+<tr><td><code>Payment Id</code></td><td>Payment ID</td><td>Text (250)</td></tr>
+<tr><td><code>Rounding Amount</code></td><td>Rounding amount</td><td>Decimal</td></tr>
+<tr><td><code>Rounding Currency</code></td><td>Rounding currency</td><td>Code (20)</td></tr>
+<tr><td><code>Refund Id</code></td><td>Refund ID</td><td>BigInteger</td></tr>
+<tr><td><code>Presentment Rounding Amount</code></td><td>Rounding amount, in the currency shown to the customer</td><td>Decimal</td></tr>
+<tr><td><code>Presentment Rounding Currency</code></td><td>Rounding currency shown to the customer</td><td>Code (20)</td></tr>
+<tr><td><code>Sales Document No.</code></td><td>Sales document number; FlowField, not in SQL, calculated from Sales Header</td><td>Code (20)</td></tr>
+<tr><td><code>Posted Invoice No.</code></td><td>Posted invoice number; FlowField, not in SQL, calculated from Sales Invoice Header</td><td>Code (20)</td></tr>
+<tr><td><code>Shop Code</code></td><td>Shopify shop it belongs to; FlowField, not in SQL, calculated from Shpfy Order Header; to be removed</td><td>Code (20)</td></tr>
+<tr><td><code>Payment Method</code></td><td>Payment method; FlowField, not in SQL, calculated from Shpfy Payment Method Mapping</td><td>Code (10)</td></tr>
+<tr><td><code>Used</code></td><td>Used; FlowField, not in SQL, calculated from Cust. Ledger Entry</td><td>Boolean</td></tr>
+<tr><td><code>Manual Payment Gateway</code></td><td>Manual payment gateway</td><td>Boolean</td></tr>
+<tr><td><code>Shop</code></td><td>Shop</td><td>Code (20)</td></tr>
+<tr><td><code>Shpfy Order No.</code></td><td>Shopify order number; FlowField, not in SQL, calculated from Shpfy Order Header</td><td>Text (50)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Parent Id</code></td><td><a href="Shpfy_Order_Transaction.html"><code>Shpfy Order Transaction</code></a></td><td>Matches Shopify Transaction Id</td></tr>
+<tr><td><code>Shop</code></td><td><a href="Shpfy_Shop.html"><code>Shpfy Shop</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/24-shopify.md#shpfy-order-transaction">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Shpfy_Order_Transaction.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

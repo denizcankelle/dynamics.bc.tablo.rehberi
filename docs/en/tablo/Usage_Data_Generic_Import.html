@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Usage Data Generic Import table: Usage lines read from a file | Business Central</title>
+<meta name="description" content="Business Central table Usage Data Generic Import: Usage lines read from a file. Descriptions and types of its 35 fields: Entry No., Usage Data Import Entry No., Processing Status, Reason Preview, Reason, Subscription Header No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Usage_Data_Generic_Import.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Usage_Data_Generic_Import.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Usage_Data_Generic_Import.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Usage Data Generic Import", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Usage_Data_Generic_Import.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m24">Subscription and Contract Billing</a></nav>
+<h1><code>Usage Data Generic Import</code> table</h1>
+<p>Usage lines read from a file. Part of the Subscription and Contract Billing module in the Business Central database.</p>
+<p class="not">Table number 8018. SQL name: <code>[COMPANY NAME$Usage Data Generic Import$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c]</code> (Subscription Billing app).</p>
+<p>Primary key: <code>Entry No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Entry No.</code></td><td>Running number that identifies the entry</td><td>Integer</td></tr>
+<tr><td><code>Usage Data Import Entry No.</code></td><td>Number of the usage data import</td><td>Integer</td></tr>
+<tr><td><code>Processing Status</code></td><td>Processing stage (0 None, 1 Ok, 2 Error, 3 Closed)</td><td>Enum</td></tr>
+<tr><td><code>Reason Preview</code></td><td>Preview of the error cause</td><td>Text (80)</td></tr>
+<tr><td><code>Reason</code></td><td>Explanation of why it happened</td><td>Blob</td></tr>
+<tr><td><code>Subscription Header No.</code></td><td>Subscription number</td><td>Code (20)</td></tr>
+<tr><td><code>Customer ID</code></td><td>Customer ID</td><td>Text (80)</td></tr>
+<tr><td><code>Customer Name</code></td><td>Customer name</td><td>Text (250)</td></tr>
+<tr><td><code>Invoice ID</code></td><td>Invoice ID</td><td>Text (36)</td></tr>
+<tr><td><code>Supp. Subscription ID</code></td><td>ID of the subscription at the supplier</td><td>Text (80)</td></tr>
+<tr><td><code>Supp. Subscription Name</code></td><td>Name of the subscription at the supplier</td><td>Text (250)</td></tr>
+<tr><td><code>Supp. Subscription Description</code></td><td>Description of the subscription at the supplier</td><td>Text (250)</td></tr>
+<tr><td><code>Supp. Subscription Start Date</code></td><td>Start of the subscription at the supplier</td><td>Date</td></tr>
+<tr><td><code>Supp. Subscription End Date</code></td><td>End of the subscription at the supplier</td><td>Date</td></tr>
+<tr><td><code>Billing Period Start Date</code></td><td>Start of the invoice period</td><td>Date</td></tr>
+<tr><td><code>Billing Period End Date</code></td><td>End of the invoice period</td><td>Date</td></tr>
+<tr><td><code>Product ID</code></td><td>Product ID</td><td>Text (80)</td></tr>
+<tr><td><code>Product Name</code></td><td>Product name</td><td>Text (100)</td></tr>
+<tr><td><code>Cost</code></td><td>Cost</td><td>Decimal</td></tr>
+<tr><td><code>Price</code></td><td>Price of one unit</td><td>Decimal</td></tr>
+<tr><td><code>Quantity</code></td><td>Number of units</td><td>Decimal</td></tr>
+<tr><td><code>Discount</code></td><td>Discount</td><td>Decimal</td></tr>
+<tr><td><code>Tax</code></td><td>Tax</td><td>Decimal</td></tr>
+<tr><td><code>Amount</code></td><td>Amount, usually in the document currency</td><td>Decimal</td></tr>
+<tr><td><code>Currency</code></td><td>Currency of the amounts</td><td>Text (10)</td></tr>
+<tr><td><code>Unit</code></td><td>Unit</td><td>Text (30)</td></tr>
+<tr><td><code>Cost Amount</code></td><td>Total cost of the quantity</td><td>Decimal</td></tr>
+<tr><td><code>Service Object Availability</code></td><td>Link status with the subscription (0 None, 1 Connected, 2 Available, 3 Not Available)</td><td>Enum</td></tr>
+<tr><td><code>Text1</code></td><td>Free text 1</td><td>Text (80)</td></tr>
+<tr><td><code>Text2</code></td><td>Free text 2</td><td>Text (80)</td></tr>
+<tr><td><code>Text3</code></td><td>Free text 3</td><td>Text (80)</td></tr>
+<tr><td><code>Decimal1</code></td><td>Free number 1</td><td>Decimal</td></tr>
+<tr><td><code>Decimal2</code></td><td>Free number 2</td><td>Decimal</td></tr>
+<tr><td><code>Decimal3</code></td><td>Free number 3</td><td>Decimal</td></tr>
+<tr><td><code>Data Exch. Entry No.</code></td><td>Data exchange entry number</td><td>Integer</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Usage Data Import Entry No.</code></td><td><a href="Usage_Data_Import.html"><code>Usage Data Import</code></a></td><td>Matches Entry No.</td></tr>
+<tr><td><code>Subscription Header No.</code></td><td><a href="Subscription_Header.html"><code>Subscription Header</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Customer ID</code></td><td><a href="Usage_Data_Supplier_Reference.html"><code>Usage Data Supplier Reference</code></a></td><td>Matches Supplier Reference</td></tr>
+<tr><td><code>Data Exch. Entry No.</code></td><td><a href="Data_Exch_.html"><code>Data Exch.</code></a></td><td>Matches Entry No.</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/25-abonelik.md#usage-data-generic-import">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Usage_Data_Generic_Import.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

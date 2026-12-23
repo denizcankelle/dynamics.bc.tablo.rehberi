@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Workflow Webhook Entry table: Approvals sent to external workflows such as Power Automate | Business Central</title>
+<meta name="description" content="Business Central table Workflow Webhook Entry: Approvals sent to external workflows such as Power Automate. Descriptions and types of its 10 fields: Entry No., Workflow Step Instance ID, Initiated By User ID, Response, Response Argument, Date-Time Initiated.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Workflow_Webhook_Entry.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Workflow_Webhook_Entry.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Workflow_Webhook_Entry.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Workflow Webhook Entry", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Workflow_Webhook_Entry.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m20">System and Approvals</a></nav>
+<h1><code>Workflow Webhook Entry</code> table</h1>
+<p>Approvals sent to external workflows such as Power Automate. Part of the System and Approvals module in the Business Central database.</p>
+<p class="not">Table number 467. SQL name: <code>[COMPANY NAME$Workflow Webhook Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Workflow Webhook Entry]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Entry No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Entry No.</code></td><td>Running number that identifies the entry</td><td>Integer</td></tr>
+<tr><td><code>Workflow Step Instance ID</code></td><td>Workflow step instance (GUID)</td><td>Guid</td></tr>
+<tr><td><code>Initiated By User ID</code></td><td>User who started it</td><td>Code (50)</td></tr>
+<tr><td><code>Response</code></td><td>Response received (0 NotExpected, 1 Pending, 2 Cancel, 3 Continue, 4 Reject)</td><td>Option</td></tr>
+<tr><td><code>Response Argument</code></td><td>Argument of the response (GUID)</td><td>Guid</td></tr>
+<tr><td><code>Date-Time Initiated</code></td><td>Time it was initiated</td><td>DateTime</td></tr>
+<tr><td><code>Last Date-Time Modified</code></td><td>Date and time of the last change</td><td>DateTime</td></tr>
+<tr><td><code>Last Modified By User ID</code></td><td>User who last changed it</td><td>Code (50)</td></tr>
+<tr><td><code>Data ID</code></td><td>ID of the related record</td><td>Guid</td></tr>
+<tr><td><code>Record ID</code></td><td>RecordID of the record</td><td>RecordId</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/21-sistem.md#workflow-webhook-entry">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Workflow_Webhook_Entry.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

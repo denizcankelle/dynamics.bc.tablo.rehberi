@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Capacity Constrained Resource table: Work and machine centers with constrained capacity | Business Central</title>
+<meta name="description" content="Business Central table Capacity Constrained Resource: Work and machine centers with constrained capacity. Descriptions and types of its 13 fields: Capacity No., Capacity Type, Name, Critical Load %, Dampener (% of Total Capacity), Work Center No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Capacity_Constrained_Resource.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Capacity_Constrained_Resource.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Capacity_Constrained_Resource.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Capacity Constrained Resource", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Capacity_Constrained_Resource.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m9">Production and Assembly</a></nav>
+<h1><code>Capacity Constrained Resource</code> table</h1>
+<p>Work and machine centers with constrained capacity. Part of the Production and Assembly module in the Business Central database.</p>
+<p class="not">Table number 99000866. SQL name: <code>[COMPANY NAME$Capacity Constrained Resource$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Capacity Constrained Resource]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Capacity Type, Capacity No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Capacity No.</code></td><td>Capacity number</td><td>Code (20)</td></tr>
+<tr><td><code>Capacity Type</code></td><td>Capacity type (0 Work Center, 1 Machine Center)</td><td>Enum</td></tr>
+<tr><td><code>Name</code></td><td>Name shown for the record</td><td>Text (100)</td></tr>
+<tr><td><code>Critical Load %</code></td><td>Critical load (%)</td><td>Decimal</td></tr>
+<tr><td><code>Dampener (% of Total Capacity)</code></td><td>Tolerance (percentage of total capacity)</td><td>Decimal</td></tr>
+<tr><td><code>Work Center No.</code></td><td>Work center where the operation is done</td><td>Code (20)</td></tr>
+<tr><td><code>Date Filter</code></td><td>Date filter; FlowFilter, not in SQL</td><td>Date</td></tr>
+<tr><td><code>Work Shift Filter</code></td><td>Filter on work shifts; FlowFilter, not in SQL</td><td>Code (10)</td></tr>
+<tr><td><code>Capacity (Effective)</code></td><td>Effective capacity; FlowField, not in SQL, calculated from Calendar Entry</td><td>Decimal</td></tr>
+<tr><td><code>Prod. Order Need Qty.</code></td><td>Capacity need of the production order; FlowField, not in SQL, calculated from Prod. Order Capacity Need</td><td>Decimal</td></tr>
+<tr><td><code>Work Center Load Qty.</code></td><td>Work center load; FlowField, not in SQL, calculated from Prod. Order Capacity Need</td><td>Decimal</td></tr>
+<tr><td><code>Prod. Order Need Qty. for Plan</code></td><td>Capacity need of production orders for the schedule; FlowField, not in SQL, calculated from Prod. Order Capacity Need</td><td>Decimal</td></tr>
+<tr><td><code>Work Center Load Qty. for Plan</code></td><td>Work center load for the schedule; FlowField, not in SQL, calculated from Prod. Order Capacity Need</td><td>Decimal</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Capacity No.</code></td><td><a href="Work_Center.html"><code>Work Center</code></a></td><td>Matches No.; when Capacity Type = Work Center</td></tr>
+<tr><td><code>Capacity No.</code></td><td><a href="Machine_Center.html"><code>Machine Center</code></a></td><td>Matches No.; when Capacity Type = Machine Center</td></tr>
+<tr><td><code>Work Center No.</code></td><td><a href="Work_Center.html"><code>Work Center</code></a></td><td>Matches No.</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/10-uretim.md#capacity-constrained-resource">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Capacity_Constrained_Resource.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Master Data Full Synch. R. Ln. table: Status of the first full synchronization of master data | Business Central</title>
+<meta name="description" content="Business Central table Master Data Full Synch. R. Ln.: Status of the first full synchronization of master data. Descriptions and types of its 11 fields: Name, Dependency Filter, Session ID, To Int. Table Job ID, To Int. Table Job Status, From Int. Table Job ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Master_Data_Full_Synch_R_Ln_.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Master_Data_Full_Synch_R_Ln_.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Master_Data_Full_Synch_R_Ln_.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Master Data Full Synch. R. Ln.", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Master_Data_Full_Synch_R_Ln_.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m28">Other Official Extensions</a></nav>
+<h1><code>Master Data Full Synch. R. Ln.</code> table</h1>
+<p>Status of the first full synchronization of master data. Part of the Other Official Extensions module in the Business Central database.</p>
+<p class="not">Table number 7233. SQL name: <code>[COMPANY NAME$Master Data Full Synch_ R_ Ln_$a01864f8-9c3f-42f6-8328-8d7be1ce3e20]</code> (Master Data Management app).</p>
+<p>Primary key: <code>Name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Name</code></td><td>Name shown for the record</td><td>Code (20)</td></tr>
+<tr><td><code>Dependency Filter</code></td><td>Filter on dependent mappings</td><td>Text (250)</td></tr>
+<tr><td><code>Session ID</code></td><td>Session number</td><td>Integer</td></tr>
+<tr><td><code>To Int. Table Job ID</code></td><td>Job that synchronizes to the integration table</td><td>Guid</td></tr>
+<tr><td><code>To Int. Table Job Status</code></td><td>Status of synchronization to the integration table (0 blank, 1 Success, 2 In Process, 3 Error)</td><td>Option</td></tr>
+<tr><td><code>From Int. Table Job ID</code></td><td>Job that synchronizes from the integration table</td><td>Guid</td></tr>
+<tr><td><code>From Int. Table Job Status</code></td><td>Status of synchronization from the integration table (0 blank, 1 Success, 2 In Process, 3 Error)</td><td>Option</td></tr>
+<tr><td><code>Direction</code></td><td>Direction (0 Bidirectional, 1 To Integration Table, 2 From Integration Table)</td><td>Option</td></tr>
+<tr><td><code>Job Queue Entry ID</code></td><td>Job queue entry</td><td>Guid</td></tr>
+<tr><td><code>Job Queue Entry Status</code></td><td>Status of the job queue entry (0 blank, 1 Ready, 2 In Process, 3 Error, 4 On Hold, 5 Finished, 6 On Hold with Inactivity Timeout, 7 Waiting)</td><td>Option</td></tr>
+<tr><td><code>Initial Synch Recommendation</code></td><td>Recommended method for the first synchronization (0 Full Synchronization, 1 Couple Records, 2 No Records Found)</td><td>Option</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/29-diger-eklentiler.md#master-data-full-synch-r-ln">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Master_Data_Full_Synch_R_Ln_.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

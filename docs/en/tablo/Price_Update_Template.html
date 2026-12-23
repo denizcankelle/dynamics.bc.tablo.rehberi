@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Price Update Template table: Price update templates | Business Central</title>
+<meta name="description" content="Business Central table Price Update Template: Price update templates. Descriptions and types of its 12 fields: Code, Description, Partner, Subscription Contract Filter, Subscription Line Filter, Subscription Filter.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Price_Update_Template.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Price_Update_Template.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Price_Update_Template.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Price Update Template", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Price_Update_Template.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m24">Subscription and Contract Billing</a></nav>
+<h1><code>Price Update Template</code> table</h1>
+<p>Price update templates. Part of the Subscription and Contract Billing module in the Business Central database.</p>
+<p class="not">Table number 8003. SQL name: <code>[COMPANY NAME$Price Update Template$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c]</code> (Subscription Billing app).</p>
+<p>Primary key: <code>Code</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Code</code></td><td>Short code that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (80)</td></tr>
+<tr><td><code>Partner</code></td><td>Partner (0 Customer, 1 Vendor)</td><td>Enum</td></tr>
+<tr><td><code>Subscription Contract Filter</code></td><td>Filter on subscription contracts</td><td>Blob</td></tr>
+<tr><td><code>Subscription Line Filter</code></td><td>Filter on subscription lines</td><td>Blob</td></tr>
+<tr><td><code>Subscription Filter</code></td><td>Filter on subscriptions</td><td>Blob</td></tr>
+<tr><td><code>Price Update Method</code></td><td>How prices are updated (0 Calculation Base by %, 1 Price by %, 2 Recent Item Prices)</td><td>Enum</td></tr>
+<tr><td><code>Update Value %</code></td><td>Update percentage</td><td>Decimal</td></tr>
+<tr><td><code>Perform Update on Formula</code></td><td>Formula for the application date</td><td>DateFormula</td></tr>
+<tr><td><code>InclContrLinesUpToDateFormula</code></td><td>Formula for the end date of the lines to cover</td><td>DateFormula</td></tr>
+<tr><td><code>Price Binding Period</code></td><td>How long the price stays fixed</td><td>DateFormula</td></tr>
+<tr><td><code>Group by</code></td><td>Grouped by (0 None, 1 Contract, 2 Contract Partner)</td><td>Enum</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Sub_Contr_Price_Update_Line.html"><code>Sub. Contr. Price Update Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/25-abonelik.md#price-update-template">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Price_Update_Template.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Document Attachment table: Files attached to cards and documents | Business Central</title>
+<meta name="description" content="Business Central table Document Attachment: Files attached to cards and documents. Descriptions and types of its 21 fields: ID, Table ID, No., Attached Date, File Name, File Type.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Document_Attachment.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Document_Attachment.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Document_Attachment.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Document Attachment", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Document_Attachment.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m20">System and Approvals</a></nav>
+<h1><code>Document Attachment</code> table</h1>
+<p>Files attached to cards and documents. Part of the System and Approvals module in the Business Central database.</p>
+<p class="not">Table number 1173. SQL name: <code>[COMPANY NAME$Document Attachment$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Document Attachment]</code> in NAV (if that version has it).</p>
+<p class="not">Fields added by official extensions are at the end of the list; they exist only if the extension is installed. In SQL, the app ID is appended to the column name: E-Document Core <code>$e1d97edc-c239-46b4-8d84-6368bdf67c8b</code>; Expense Agent <code>$66efe10c-8033-403b-a86d-77c0887178ba</code>.</p>
+<p>Primary key: <code>Table ID, No., Document Type, Line No., ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ID</code></td><td>Identification number</td><td>Integer</td></tr>
+<tr><td><code>Table ID</code></td><td>Number of the table referred to</td><td>Integer</td></tr>
+<tr><td><code>No.</code></td><td>Number that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Attached Date</code></td><td>Time it was attached</td><td>DateTime</td></tr>
+<tr><td><code>File Name</code></td><td>Name of the file with its extension</td><td>Text (250)</td></tr>
+<tr><td><code>File Type</code></td><td>File type (0 blank, 1 Image, 2 PDF, 3 Word, 4 Excel, 5 PowerPoint, 6 Email, 7 XML, 8 Other)</td><td>Enum</td></tr>
+<tr><td><code>File Extension</code></td><td>File name extension</td><td>Text (30)</td></tr>
+<tr><td><code>Document Reference ID</code></td><td>Document content (media)</td><td>Media</td></tr>
+<tr><td><code>Attached By</code></td><td>User who attached it</td><td>Guid</td></tr>
+<tr><td><code>User</code></td><td>User the record belongs to or who created it; FlowField, not in SQL, calculated from User</td><td>Code (50)</td></tr>
+<tr><td><code>Document Flow Purchase</code></td><td>Copy to purchase documents</td><td>Boolean</td></tr>
+<tr><td><code>Document Flow Sales</code></td><td>Copy to sales documents</td><td>Boolean</td></tr>
+<tr><td><code>Document Type</code></td><td>Type of document the record belongs to (0 Quote, 1 Order, 2 Invoice, 3 Credit Memo, 4 Blanket Order, 5 Return Order, 6 VAT Return Submission, 7 VAT Return Response, 20 Service Contract Quote, 21 Service Contract, 61 Simulated Production Order, 62 Planned Production Order, 63 Firm Planned Production Order, 64 Released Production Order, 65 Finished Production Order, 6900 Expense)</td><td>Enum</td></tr>
+<tr><td><code>Line No.</code></td><td>Line number that keeps the lines in order</td><td>Integer</td></tr>
+<tr><td><code>VAT Report Config. Code</code></td><td>VAT report configuration code (0 EC Sales List, 1 VAT Return, 2 Intrastat Report, 5010 Service Declaration)</td><td>Enum</td></tr>
+<tr><td><code>Document Flow Service</code></td><td>Copy to service documents</td><td>Boolean</td></tr>
+<tr><td><code>Document Flow Production</code></td><td>Copy to production documents</td><td>Boolean</td></tr>
+<tr><td><code>E-Document Attachment</code></td><td>E-document attachment; added by E-Document Core</td><td>Boolean</td></tr>
+<tr><td><code>E-Document Entry No.</code></td><td>Entry of the e-document it belongs to; added by E-Document Core</td><td>Integer</td></tr>
+<tr><td><code>No Receipt Declaration</code></td><td>Declaration for an expense without a receipt; added by Expense Agent</td><td>Boolean</td></tr>
+<tr><td><code>System Generated</code></td><td>Created by the system; added by Expense Agent</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Attached By</code></td><td><a href="User.html"><code>User</code></a></td><td>Matches User Security ID</td></tr>
+<tr><td><code>VAT Report Config. Code</code></td><td><a href="VAT_Reports_Configuration.html"><code>VAT Reports Configuration</code></a></td><td>Matches VAT Report Type</td></tr>
+<tr><td><code>E-Document Entry No.</code></td><td><a href="E_Document.html"><code>E-Document</code></a></td><td>Matches Entry No</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/21-sistem.md#document-attachment">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Document_Attachment.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

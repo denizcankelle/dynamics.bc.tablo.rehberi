@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sales Price Worksheet table: Worksheet for bulk sales price changes in the old pricing structure | Business Central</title>
+<meta name="description" content="Business Central table Sales Price Worksheet: Worksheet for bulk sales price changes in the old pricing structure. Descriptions and types of its 17 fields: Item No., Sales Code, Currency Code, Starting Date, Current Unit Price, New Unit Price.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Sales_Price_Worksheet.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Sales_Price_Worksheet.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Sales_Price_Worksheet.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Sales Price Worksheet", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Sales_Price_Worksheet.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m6">Pricing and Discounts</a></nav>
+<h1><code>Sales Price Worksheet</code> table</h1>
+<p>Worksheet for bulk sales price changes in the old pricing structure. Part of the Pricing and Discounts module in the Business Central database.</p>
+<p class="not">Table number 7023. SQL name: <code>[COMPANY NAME$Sales Price Worksheet$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Sales Price Worksheet]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Starting Date, Ending Date, Sales Type, Sales Code, Currency Code, Item No., Variant Code, Unit of Measure Code, Minimum Quantity</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Item No.</code></td><td>Number of the item card</td><td>Code (20)</td></tr>
+<tr><td><code>Sales Code</code></td><td>Sales code</td><td>Code (20)</td></tr>
+<tr><td><code>Currency Code</code></td><td>Currency code (blank: local currency)</td><td>Code (10)</td></tr>
+<tr><td><code>Starting Date</code></td><td>First day it is valid or takes place</td><td>Date</td></tr>
+<tr><td><code>Current Unit Price</code></td><td>Current unit price</td><td>Decimal</td></tr>
+<tr><td><code>New Unit Price</code></td><td>New unit price</td><td>Decimal</td></tr>
+<tr><td><code>Price Includes VAT</code></td><td>The price already contains VAT</td><td>Boolean</td></tr>
+<tr><td><code>Allow Invoice Disc.</code></td><td>Allow invoice discount</td><td>Boolean</td></tr>
+<tr><td><code>VAT Bus. Posting Gr. (Price)</code></td><td>VAT business posting group used for the price</td><td>Code (20)</td></tr>
+<tr><td><code>Sales Type</code></td><td>Sales type (0 Customer, 1 Customer Price Group, 2 All Customers, 3 Campaign)</td><td>Enum</td></tr>
+<tr><td><code>Minimum Quantity</code></td><td>Smallest quantity it applies to</td><td>Decimal</td></tr>
+<tr><td><code>Ending Date</code></td><td>Last day it is valid or takes place</td><td>Date</td></tr>
+<tr><td><code>Item Description</code></td><td>Item description; FlowField, not in SQL, calculated from Item</td><td>Text (100)</td></tr>
+<tr><td><code>Sales Description</code></td><td>Description of the sales code</td><td>Text (100)</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td>Code of the unit the quantity is in</td><td>Code (10)</td></tr>
+<tr><td><code>Variant Code</code></td><td>Code of the item variant (color, size and so on)</td><td>Code (10)</td></tr>
+<tr><td><code>Allow Line Disc.</code></td><td>Allow line discount</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Item No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Sales Code</code></td><td><a href="Customer_Price_Group.html"><code>Customer Price Group</code></a></td><td>Matches Code; when Sales Type = Customer Price Group</td></tr>
+<tr><td><code>Sales Code</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches No.; when Sales Type = Customer</td></tr>
+<tr><td><code>Sales Code</code></td><td><a href="Campaign.html"><code>Campaign</code></a></td><td>Matches No.; when Sales Type = Campaign</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>VAT Bus. Posting Gr. (Price)</code></td><td><a href="VAT_Business_Posting_Group.html"><code>VAT Business Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td><a href="Item_Unit_of_Measure.html"><code>Item Unit of Measure</code></a></td><td>Matches Code; Item No. = Item No.</td></tr>
+<tr><td><code>Variant Code</code></td><td><a href="Item_Variant.html"><code>Item Variant</code></a></td><td>Matches Code; Item No. = Item No.</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/07-fiyat.md#sales-price-worksheet">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Sales_Price_Worksheet.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

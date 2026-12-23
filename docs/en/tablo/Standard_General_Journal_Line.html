@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Standard General Journal Line table: Lines of reusable standard journals | Business Central</title>
+<meta name="description" content="Business Central table Standard General Journal Line: Lines of reusable standard journals. Descriptions and types of its 75 fields: Journal Template Name, Line No., Account Type, Account No., Document Type, Description.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Standard_General_Journal_Line.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Standard_General_Journal_Line.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Standard_General_Journal_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Standard General Journal Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Standard_General_Journal_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m0">Finance and General Ledger</a></nav>
+<h1><code>Standard General Journal Line</code> table</h1>
+<p>Lines of reusable standard journals. Part of the Finance and General Ledger module in the Business Central database.</p>
+<p class="not">Table number 751. SQL name: <code>[COMPANY NAME$Standard General Journal Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Standard General Journal Line]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Journal Template Name, Standard Journal Code, Line No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Journal Template Name</code></td><td>Name of the journal template</td><td>Code (10)</td></tr>
+<tr><td><code>Line No.</code></td><td>Line number that keeps the lines in order</td><td>Integer</td></tr>
+<tr><td><code>Account Type</code></td><td>Account type (0 G/L Account, 1 Customer, 2 Vendor, 3 Bank Account, 4 Fixed Asset, 5 IC Partner, 6 Employee, 10 Allocation Account)</td><td>Enum</td></tr>
+<tr><td><code>Account No.</code></td><td>Number of the account; the account type decides the table</td><td>Code (20)</td></tr>
+<tr><td><code>Document Type</code></td><td>Type of document the record belongs to (0 blank, 1 Payment, 2 Invoice, 3 Credit Memo, 4 Finance Charge Memo, 5 Reminder, 6 Refund)</td><td>Enum</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>VAT %</code></td><td>VAT rate (%)</td><td>Decimal</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td>Balancing account number</td><td>Code (20)</td></tr>
+<tr><td><code>Currency Code</code></td><td>Currency code (blank: local currency)</td><td>Code (10)</td></tr>
+<tr><td><code>Amount</code></td><td>Amount, usually in the document currency</td><td>Decimal</td></tr>
+<tr><td><code>Debit Amount</code></td><td>Amount if the entry is a debit</td><td>Decimal</td></tr>
+<tr><td><code>Credit Amount</code></td><td>Amount if the entry is a credit</td><td>Decimal</td></tr>
+<tr><td><code>Amount (LCY)</code></td><td>Amount, in local currency</td><td>Decimal</td></tr>
+<tr><td><code>Balance (LCY)</code></td><td>Balance, in local currency</td><td>Decimal</td></tr>
+<tr><td><code>Currency Factor</code></td><td>Currency factor (foreign amount / local amount)</td><td>Decimal</td></tr>
+<tr><td><code>Sales/Purch. (LCY)</code></td><td>Sales or purchase amount excluding VAT, in local currency</td><td>Decimal</td></tr>
+<tr><td><code>Profit (LCY)</code></td><td>Profit, in local currency</td><td>Decimal</td></tr>
+<tr><td><code>Inv. Discount (LCY)</code></td><td>Invoice discount, in local currency</td><td>Decimal</td></tr>
+<tr><td><code>Bill-to/Pay-to No.</code></td><td>Number of the customer billed or the vendor paid</td><td>Code (20)</td></tr>
+<tr><td><code>Posting Group</code></td><td>Group that decides which G/L accounts are used</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td>Value code of shortcut dimension 1</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td>Value code of shortcut dimension 2</td><td>Code (20)</td></tr>
+<tr><td><code>Salespers./Purch. Code</code></td><td>Salesperson or purchaser code</td><td>Code (20)</td></tr>
+<tr><td><code>Source Code</code></td><td>Code of the process that created the entry</td><td>Code (10)</td></tr>
+<tr><td><code>On Hold</code></td><td>On hold mark</td><td>Code (3)</td></tr>
+<tr><td><code>Applies-to Doc. Type</code></td><td>Type of the document to apply to (0 blank, 1 Payment, 2 Invoice, 3 Credit Memo, 4 Finance Charge Memo, 5 Reminder, 6 Refund)</td><td>Enum</td></tr>
+<tr><td><code>Payment Discount %</code></td><td>Discount percentage for early payment</td><td>Decimal</td></tr>
+<tr><td><code>Job No.</code></td><td>Project number</td><td>Code (20)</td></tr>
+<tr><td><code>Quantity</code></td><td>Number of units</td><td>Decimal</td></tr>
+<tr><td><code>VAT Amount</code></td><td>Amount of VAT</td><td>Decimal</td></tr>
+<tr><td><code>Payment Terms Code</code></td><td>Terms that set the due date and payment discount</td><td>Code (10)</td></tr>
+<tr><td><code>Business Unit Code</code></td><td>Business unit (company) in the consolidation</td><td>Code (20)</td></tr>
+<tr><td><code>Standard Journal Code</code></td><td>Standard journal code</td><td>Code (10)</td></tr>
+<tr><td><code>Reason Code</code></td><td>Code that explains why the entry was made</td><td>Code (10)</td></tr>
+<tr><td><code>Gen. Posting Type</code></td><td>General posting type (0 blank, 1 Purchase, 2 Sale, 3 Settlement)</td><td>Enum</td></tr>
+<tr><td><code>Gen. Bus. Posting Group</code></td><td>General business posting group</td><td>Code (20)</td></tr>
+<tr><td><code>Gen. Prod. Posting Group</code></td><td>General product posting group</td><td>Code (20)</td></tr>
+<tr><td><code>VAT Calculation Type</code></td><td>VAT calculation type (0 Normal VAT, 1 Reverse Charge VAT, 2 Full VAT, 3 Sales Tax, 4 No Taxable VAT)</td><td>Enum</td></tr>
+<tr><td><code>Bal. Account Type</code></td><td>Balancing account type (0 G/L Account, 1 Customer, 2 Vendor, 3 Bank Account, 4 Fixed Asset, 5 IC Partner, 6 Employee, 10 Allocation Account)</td><td>Enum</td></tr>
+<tr><td><code>Bal. Gen. Posting Type</code></td><td>Balancing account: general posting type (0 blank, 1 Purchase, 2 Sale, 3 Settlement)</td><td>Enum</td></tr>
+<tr><td><code>Bal. Gen. Bus. Posting Group</code></td><td>Balancing account: general business posting group</td><td>Code (20)</td></tr>
+<tr><td><code>Bal. Gen. Prod. Posting Group</code></td><td>Balancing account: general product posting group</td><td>Code (20)</td></tr>
+<tr><td><code>Bal. VAT Calculation Type</code></td><td>Balancing account: VAT calculation type (0 Normal VAT, 1 Reverse Charge VAT, 2 Full VAT, 3 Sales Tax, 4 No Taxable VAT)</td><td>Enum</td></tr>
+<tr><td><code>Bal. VAT %</code></td><td>Balancing account: VAT rate (%)</td><td>Decimal</td></tr>
+<tr><td><code>Bal. VAT Amount</code></td><td>Balancing account: VAT amount</td><td>Decimal</td></tr>
+<tr><td><code>Bank Payment Type</code></td><td>Bank payment type (0 blank, 1 Computer Check, 2 Manual Check, 3 Electronic Payment, 4 Electronic Payment-IAT)</td><td>Enum</td></tr>
+<tr><td><code>VAT Base Amount</code></td><td>Amount VAT is calculated on</td><td>Decimal</td></tr>
+<tr><td><code>Bal. VAT Base Amount</code></td><td>Balancing account: VAT base amount</td><td>Decimal</td></tr>
+<tr><td><code>Correction</code></td><td>Corrective entry (debit/credit posted with a negative amount)</td><td>Boolean</td></tr>
+<tr><td><code>External Document No.</code></td><td>Document number used by the other party</td><td>Code (35)</td></tr>
+<tr><td><code>Source Type</code></td><td>Type of record it comes from (0 blank, 1 Customer, 2 Vendor, 3 Bank Account, 4 Fixed Asset)</td><td>Option</td></tr>
+<tr><td><code>Source No.</code></td><td>Number of the source or resource</td><td>Code (20)</td></tr>
+<tr><td><code>Posting No. Series</code></td><td>Number series for posting</td><td>Code (20)</td></tr>
+<tr><td><code>Tax Area Code</code></td><td>Sales tax area (US and Canada)</td><td>Code (20)</td></tr>
+<tr><td><code>Tax Liable</code></td><td>Whether it is liable for sales tax</td><td>Boolean</td></tr>
+<tr><td><code>Tax Group Code</code></td><td>Sales tax group of the product (US and Canada)</td><td>Code (20)</td></tr>
+<tr><td><code>Use Tax</code></td><td>Buyer pays the sales tax (US)</td><td>Boolean</td></tr>
+<tr><td><code>Bal. Tax Area Code</code></td><td>Balancing account: tax area code</td><td>Code (20)</td></tr>
+<tr><td><code>Bal. Tax Liable</code></td><td>Balancing account: whether it is liable for sales tax</td><td>Boolean</td></tr>
+<tr><td><code>Bal. Tax Group Code</code></td><td>Balancing account: tax group code</td><td>Code (20)</td></tr>
+<tr><td><code>Bal. Use Tax</code></td><td>Balancing account: use tax</td><td>Boolean</td></tr>
+<tr><td><code>VAT Bus. Posting Group</code></td><td>VAT business posting group</td><td>Code (20)</td></tr>
+<tr><td><code>VAT Prod. Posting Group</code></td><td>VAT product posting group</td><td>Code (20)</td></tr>
+<tr><td><code>Bal. VAT Bus. Posting Group</code></td><td>Balancing account: VAT business posting group</td><td>Code (20)</td></tr>
+<tr><td><code>Bal. VAT Prod. Posting Group</code></td><td>Balancing account: VAT product posting group</td><td>Code (20)</td></tr>
+<tr><td><code>Ship-to/Order Address Code</code></td><td>Code of the ship-to or order address</td><td>Code (10)</td></tr>
+<tr><td><code>VAT Difference</code></td><td>Manual correction of the calculated VAT</td><td>Decimal</td></tr>
+<tr><td><code>Bal. VAT Difference</code></td><td>Balancing account: VAT difference</td><td>Decimal</td></tr>
+<tr><td><code>IC Partner Code</code></td><td>Intercompany partner code</td><td>Code (20)</td></tr>
+<tr><td><code>Sell-to/Buy-from No.</code></td><td>Number of the customer or vendor</td><td>Code (20)</td></tr>
+<tr><td><code>IC Account Type</code></td><td>Intercompany account type (0 G/L Account, 1 Bank Account)</td><td>Enum</td></tr>
+<tr><td><code>IC Account No.</code></td><td>Intercompany account number</td><td>Code (20)</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td>Dimension set number</td><td>Integer</td></tr>
+<tr><td><code>Campaign No.</code></td><td>Marketing campaign it is linked to</td><td>Code (20)</td></tr>
+<tr><td><code>Index Entry</code></td><td>Entry that adjusts values for inflation</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Journal Template Name</code></td><td><a href="Gen_Journal_Template.html"><code>Gen. Journal Template</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>Account No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.; when Account Type = G/L Account</td></tr>
+<tr><td><code>Account No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches No.; when Account Type = Customer</td></tr>
+<tr><td><code>Account No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>Matches No.; when Account Type = Vendor</td></tr>
+<tr><td><code>Account No.</code></td><td><a href="Bank_Account.html"><code>Bank Account</code></a></td><td>Matches No.; when Account Type = Bank Account</td></tr>
+<tr><td><code>Account No.</code></td><td><a href="Fixed_Asset.html"><code>Fixed Asset</code></a></td><td>Matches No.; when Account Type = Fixed Asset</td></tr>
+<tr><td><code>Account No.</code></td><td><a href="IC_Partner.html"><code>IC Partner</code></a></td><td>Matches Code; when Account Type = IC Partner</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.; when Bal. Account Type = G/L Account</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches No.; when Bal. Account Type = Customer</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>Matches No.; when Bal. Account Type = Vendor</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="Bank_Account.html"><code>Bank Account</code></a></td><td>Matches No.; when Bal. Account Type = Bank Account</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="Fixed_Asset.html"><code>Fixed Asset</code></a></td><td>Matches No.; when Bal. Account Type = Fixed Asset</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="IC_Partner.html"><code>IC Partner</code></a></td><td>Matches Code; when Bal. Account Type = IC Partner</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Bill-to/Pay-to No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches No.; when Account Type = Customer</td></tr>
+<tr><td><code>Bill-to/Pay-to No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>Matches No.; when Account Type = Vendor</td></tr>
+<tr><td><code>Posting Group</code></td><td><a href="Customer_Posting_Group.html"><code>Customer Posting Group</code></a></td><td>Matches Code; when Account Type = Customer</td></tr>
+<tr><td><code>Posting Group</code></td><td><a href="Vendor_Posting_Group.html"><code>Vendor Posting Group</code></a></td><td>Matches Code; when Account Type = Vendor</td></tr>
+<tr><td><code>Posting Group</code></td><td><a href="FA_Posting_Group.html"><code>FA Posting Group</code></a></td><td>Matches Code; when Account Type = Fixed Asset</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 1</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 2</td></tr>
+<tr><td><code>Salespers./Purch. Code</code></td><td><a href="Salesperson_Purchaser.html"><code>Salesperson/Purchaser</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Source Code</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Job No.</code></td><td><a href="Job.html"><code>Job</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Payment Terms Code</code></td><td><a href="Payment_Terms.html"><code>Payment Terms</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Business Unit Code</code></td><td><a href="Business_Unit.html"><code>Business Unit</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Standard Journal Code</code></td><td><a href="Standard_General_Journal.html"><code>Standard General Journal</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Reason Code</code></td><td><a href="Reason_Code.html"><code>Reason Code</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Gen. Bus. Posting Group</code></td><td><a href="Gen_Business_Posting_Group.html"><code>Gen. Business Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Gen. Prod. Posting Group</code></td><td><a href="Gen_Product_Posting_Group.html"><code>Gen. Product Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Bal. Gen. Bus. Posting Group</code></td><td><a href="Gen_Business_Posting_Group.html"><code>Gen. Business Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Bal. Gen. Prod. Posting Group</code></td><td><a href="Gen_Product_Posting_Group.html"><code>Gen. Product Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches No.; when Source Type = Customer</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>Matches No.; when Source Type = Vendor</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="Bank_Account.html"><code>Bank Account</code></a></td><td>Matches No.; when Source Type = Bank Account</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="Fixed_Asset.html"><code>Fixed Asset</code></a></td><td>Matches No.; when Source Type = Fixed Asset</td></tr>
+<tr><td><code>Posting No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Tax Area Code</code></td><td><a href="Tax_Area.html"><code>Tax Area</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Tax Group Code</code></td><td><a href="Tax_Group.html"><code>Tax Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Bal. Tax Area Code</code></td><td><a href="Tax_Area.html"><code>Tax Area</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Bal. Tax Group Code</code></td><td><a href="Tax_Group.html"><code>Tax Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>VAT Bus. Posting Group</code></td><td><a href="VAT_Business_Posting_Group.html"><code>VAT Business Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>VAT Prod. Posting Group</code></td><td><a href="VAT_Product_Posting_Group.html"><code>VAT Product Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Bal. VAT Bus. Posting Group</code></td><td><a href="VAT_Business_Posting_Group.html"><code>VAT Business Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Bal. VAT Prod. Posting Group</code></td><td><a href="VAT_Product_Posting_Group.html"><code>VAT Product Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Ship-to/Order Address Code</code></td><td><a href="Ship_to_Address.html"><code>Ship-to Address</code></a></td><td>Matches Code; Customer No. = Bill-to/Pay-to No.; when Account Type = Customer</td></tr>
+<tr><td><code>Ship-to/Order Address Code</code></td><td><a href="Order_Address.html"><code>Order Address</code></a></td><td>Matches Code; Vendor No. = Bill-to/Pay-to No.; when Account Type = Vendor</td></tr>
+<tr><td><code>IC Partner Code</code></td><td><a href="IC_Partner.html"><code>IC Partner</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Sell-to/Buy-from No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches No.; when Account Type = Customer</td></tr>
+<tr><td><code>Sell-to/Buy-from No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>Matches No.; when Account Type = Vendor</td></tr>
+<tr><td><code>IC Account No.</code></td><td><a href="IC_G_L_Account.html"><code>IC G/L Account</code></a></td><td>Matches No.; when IC Account Type = G/L Account</td></tr>
+<tr><td><code>IC Account No.</code></td><td><a href="IC_Bank_Account.html"><code>IC Bank Account</code></a></td><td>Matches the key; IC Partner Code = IC Partner Code; when Account Type = Customer; when IC Account Type = Bank Account</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Matches Dimension Set ID</td></tr>
+<tr><td><code>Campaign No.</code></td><td><a href="Campaign.html"><code>Campaign</code></a></td><td>Matches No.</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/01-finans.md#standard-general-journal-line">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Standard_General_Journal_Line.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

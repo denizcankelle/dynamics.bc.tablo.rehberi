@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Service Mgt. Setup table: Service management setup (single row) | Business Central</title>
+<meta name="description" content="Business Central table Service Mgt. Setup: Service management setup (single row). Descriptions and types of its 71 fields: Primary Key, Fault Reporting Level, Link Service to Service Item, Salesperson Mandatory, Warranty Disc. % (Parts), Warranty Disc. % (Labor).">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Service_Mgt_Setup.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Service_Mgt_Setup.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Service_Mgt_Setup.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Service Mgt. Setup", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Service_Mgt_Setup.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m14">Service</a></nav>
+<h1><code>Service Mgt. Setup</code> table</h1>
+<p>Service management setup (single row). Part of the Service module in the Business Central database.</p>
+<p class="not">Table number 5911. SQL name: <code>[COMPANY NAME$Service Mgt_ Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Service Mgt_ Setup]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Primary Key</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Primary Key</code></td><td>Primary key (the table has a single row, the value is blank)</td><td>Code (10)</td></tr>
+<tr><td><code>Fault Reporting Level</code></td><td>Fault reporting level (0 None, 1 Fault, 2 Fault+Symptom, 3 Fault+Symptom+Area (IRIS))</td><td>Option</td></tr>
+<tr><td><code>Link Service to Service Item</code></td><td>Link the service to the service item</td><td>Boolean</td></tr>
+<tr><td><code>Salesperson Mandatory</code></td><td>Salesperson is mandatory</td><td>Boolean</td></tr>
+<tr><td><code>Warranty Disc. % (Parts)</code></td><td>Warranty discount on parts (%)</td><td>Decimal</td></tr>
+<tr><td><code>Warranty Disc. % (Labor)</code></td><td>Warranty discount on labor (%)</td><td>Decimal</td></tr>
+<tr><td><code>Contract Rsp. Time Mandatory</code></td><td>Response time is mandatory in contracts</td><td>Boolean</td></tr>
+<tr><td><code>Service Order Starting Fee</code></td><td>Starting fee for service orders</td><td>Code (10)</td></tr>
+<tr><td><code>Register Contract Changes</code></td><td>Log contract changes</td><td>Boolean</td></tr>
+<tr><td><code>Contract Inv. Line Text Code</code></td><td>Text code for contract invoice lines</td><td>Code (20)</td></tr>
+<tr><td><code>Contract Line Inv. Text Code</code></td><td>Invoice text code of the contract line</td><td>Code (20)</td></tr>
+<tr><td><code>Contract Inv. Period Text Code</code></td><td>Text code for the contract invoice period</td><td>Code (20)</td></tr>
+<tr><td><code>Contract Credit Line Text Code</code></td><td>Text code for contract credit memo lines</td><td>Code (20)</td></tr>
+<tr><td><code>Send First Warning To</code></td><td>Address the first warning is sent to</td><td>Text (80)</td></tr>
+<tr><td><code>Send Second Warning To</code></td><td>Address the second warning is sent to</td><td>Text (80)</td></tr>
+<tr><td><code>Send Third Warning To</code></td><td>Address the third warning is sent to</td><td>Text (80)</td></tr>
+<tr><td><code>First Warning Within (Hours)</code></td><td>Time to the first warning (hours)</td><td>Decimal</td></tr>
+<tr><td><code>Second Warning Within (Hours)</code></td><td>Time to the second warning (hours)</td><td>Decimal</td></tr>
+<tr><td><code>Third Warning Within (Hours)</code></td><td>Time to the third warning (hours)</td><td>Decimal</td></tr>
+<tr><td><code>Next Service Calc. Method</code></td><td>Method for calculating the next service (0 Planned, 1 Actual)</td><td>Option</td></tr>
+<tr><td><code>Service Order Type Mandatory</code></td><td>Service order type is mandatory</td><td>Boolean</td></tr>
+<tr><td><code>Service Zones Option</code></td><td>Check on service zones (0 Code Shown, 1 Warning Displayed, 2 Not Used)</td><td>Option</td></tr>
+<tr><td><code>Service Order Start Mandatory</code></td><td>Service start must be entered</td><td>Boolean</td></tr>
+<tr><td><code>Service Order Finish Mandatory</code></td><td>Service finish must be entered</td><td>Boolean</td></tr>
+<tr><td><code>Resource Skills Option</code></td><td>Check on resource skills (0 Code Shown, 1 Warning Displayed, 2 Not Used)</td><td>Option</td></tr>
+<tr><td><code>One Service Item Line/Order</code></td><td>One service item per order</td><td>Boolean</td></tr>
+<tr><td><code>Unit of Measure Mandatory</code></td><td>Unit of measure is mandatory</td><td>Boolean</td></tr>
+<tr><td><code>Fault Reason Code Mandatory</code></td><td>Fault reason is mandatory</td><td>Boolean</td></tr>
+<tr><td><code>Contract Serv. Ord.  Max. Days</code></td><td>Maximum number of days for creating contract orders</td><td>Integer</td></tr>
+<tr><td><code>Last Contract Service Date</code></td><td>Date contract orders were last created</td><td>Date</td></tr>
+<tr><td><code>Work Type Code Mandatory</code></td><td>Work type code is mandatory</td><td>Boolean</td></tr>
+<tr><td><code>Logo Position on Documents</code></td><td>Position of the logo on documents (0 No Logo, 1 Left, 2 Center, 3 Right)</td><td>Option</td></tr>
+<tr><td><code>Use Contract Cancel Reason</code></td><td>Ask for a reason when a contract is canceled</td><td>Boolean</td></tr>
+<tr><td><code>Default Response Time (Hours)</code></td><td>Response time used unless another is entered</td><td>Decimal</td></tr>
+<tr><td><code>Ext. Doc. No. Mandatory</code></td><td>External document number is mandatory</td><td>Boolean</td></tr>
+<tr><td><code>Default Warranty Duration</code></td><td>Default warranty duration</td><td>DateFormula</td></tr>
+<tr><td><code>Service Invoice Nos.</code></td><td>Number series for service invoices</td><td>Code (20)</td></tr>
+<tr><td><code>Contract Invoice Nos.</code></td><td>Number series for contract invoices</td><td>Code (20)</td></tr>
+<tr><td><code>Service Item Nos.</code></td><td>Number series for service items</td><td>Code (20)</td></tr>
+<tr><td><code>Service Order Nos.</code></td><td>Number series for service orders</td><td>Code (20)</td></tr>
+<tr><td><code>Service Contract Nos.</code></td><td>Number series for service contracts</td><td>Code (20)</td></tr>
+<tr><td><code>Contract Template Nos.</code></td><td>Number series for contract templates</td><td>Code (20)</td></tr>
+<tr><td><code>Troubleshooting Nos.</code></td><td>Number series for troubleshooting</td><td>Code (20)</td></tr>
+<tr><td><code>Prepaid Posting Document Nos.</code></td><td>Document number series for prepaid postings</td><td>Code (20)</td></tr>
+<tr><td><code>Loaner Nos.</code></td><td>Number series for loaners</td><td>Code (20)</td></tr>
+<tr><td><code>Serv. Job Responsibility Code</code></td><td>Responsibility code of the person in charge of service</td><td>Code (10)</td></tr>
+<tr><td><code>Contract Value Calc. Method</code></td><td>How the contract value is calculated (0 None, 1 Based on Unit Price, 2 Based on Unit Cost)</td><td>Option</td></tr>
+<tr><td><code>Contract Value %</code></td><td>Contract value percentage</td><td>Decimal</td></tr>
+<tr><td><code>Service Quote Nos.</code></td><td>Number series for service quotes</td><td>Code (20)</td></tr>
+<tr><td><code>Posted Service Invoice Nos.</code></td><td>Number series for posted service invoices</td><td>Code (20)</td></tr>
+<tr><td><code>Posted Serv. Credit Memo Nos.</code></td><td>Number series for posted service credit memos</td><td>Code (20)</td></tr>
+<tr><td><code>Posted Service Shipment Nos.</code></td><td>Number series for posted service shipments</td><td>Code (20)</td></tr>
+<tr><td><code>Shipment on Invoice</code></td><td>Create a shipment when an invoice is posted</td><td>Boolean</td></tr>
+<tr><td><code>Skip Manual Reservation</code></td><td>Skip manual reservations</td><td>Boolean</td></tr>
+<tr><td><code>Copy Comments Order to Invoice</code></td><td>Copy comments from the order to the invoice</td><td>Boolean</td></tr>
+<tr><td><code>Copy Comments Order to Shpt.</code></td><td>Copy comments from the order to the shipment</td><td>Boolean</td></tr>
+<tr><td><code>Service Credit Memo Nos.</code></td><td>Number series for service credit memos</td><td>Code (20)</td></tr>
+<tr><td><code>Enable Concurrent Posting</code></td><td>Allow concurrent posting</td><td>Boolean</td></tr>
+<tr><td><code>Allow Multiple Posting Groups</code></td><td>Lets one card use more than one posting group</td><td>Boolean</td></tr>
+<tr><td><code>Check Multiple Posting Groups</code></td><td>Check multiple posting groups</td><td>Enum</td></tr>
+<tr><td><code>Archive Quotes</code></td><td>Archive quotes (0 Never, 1 Question, 2 Always)</td><td>Enum</td></tr>
+<tr><td><code>Archive Orders</code></td><td>Archive orders</td><td>Boolean</td></tr>
+<tr><td><code>Del. Filed Cont. w. main Cont.</code></td><td>Delete the archive when the contract is deleted</td><td>Boolean</td></tr>
+<tr><td><code>Serv. Inv. Template Name</code></td><td>Journal template for service invoices</td><td>Code (10)</td></tr>
+<tr><td><code>Serv. Contr. Inv. Templ. Name</code></td><td>Journal template for contract invoices</td><td>Code (10)</td></tr>
+<tr><td><code>Serv. Contr. Cr.M. Templ. Name</code></td><td>Journal template for contract credit memos</td><td>Code (10)</td></tr>
+<tr><td><code>Serv. Cr. Memo Templ. Name</code></td><td>Journal template for service credit memos</td><td>Code (10)</td></tr>
+<tr><td><code>Copy Line Descr. to G/L Entry</code></td><td>Copy the line description to the G/L entry</td><td>Boolean</td></tr>
+<tr><td><code>Copy Time Sheet to Order</code></td><td>Copy the time sheet to the order</td><td>Boolean</td></tr>
+<tr><td><code>Base Calendar Code</code></td><td>Calendar that defines working days</td><td>Code (10)</td></tr>
+<tr><td><code>Contract Credit Memo Nos.</code></td><td>Number series for contract credit memos</td><td>Code (20)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Service Order Starting Fee</code></td><td><a href="Service_Cost.html"><code>Service Cost</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Contract Inv. Line Text Code</code></td><td><a href="Standard_Text.html"><code>Standard Text</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Contract Line Inv. Text Code</code></td><td><a href="Standard_Text.html"><code>Standard Text</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Contract Inv. Period Text Code</code></td><td><a href="Standard_Text.html"><code>Standard Text</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Contract Credit Line Text Code</code></td><td><a href="Standard_Text.html"><code>Standard Text</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Service Invoice Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Contract Invoice Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Service Item Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Service Order Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Service Contract Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Contract Template Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Troubleshooting Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Prepaid Posting Document Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Loaner Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Serv. Job Responsibility Code</code></td><td><a href="Job_Responsibility.html"><code>Job Responsibility</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Service Quote Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Posted Service Invoice Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Posted Serv. Credit Memo Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Posted Service Shipment Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Service Credit Memo Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Serv. Inv. Template Name</code></td><td><a href="Gen_Journal_Template.html"><code>Gen. Journal Template</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>Serv. Contr. Inv. Templ. Name</code></td><td><a href="Gen_Journal_Template.html"><code>Gen. Journal Template</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>Serv. Contr. Cr.M. Templ. Name</code></td><td><a href="Gen_Journal_Template.html"><code>Gen. Journal Template</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>Serv. Cr. Memo Templ. Name</code></td><td><a href="Gen_Journal_Template.html"><code>Gen. Journal Template</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>Base Calendar Code</code></td><td><a href="Base_Calendar.html"><code>Base Calendar</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Contract Credit Memo Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/15-servis.md#service-mgt-setup">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Service_Mgt_Setup.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sales &amp; Receivables Setup table: Sales and receivables setup (single row) | Business Central</title>
+<meta name="description" content="Business Central table Sales &amp; Receivables Setup: Sales and receivables setup (single row). Descriptions and types of its 94 fields: Primary Key, Discount Posting, Credit Warnings, Stockout Warning, Shipment on Invoice, Invoice Rounding.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Sales_Receivables_Setup.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Sales_Receivables_Setup.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Sales_Receivables_Setup.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Sales & Receivables Setup", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Sales_Receivables_Setup.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m4">Sales</a></nav>
+<h1><code>Sales &amp; Receivables Setup</code> table</h1>
+<p>Sales and receivables setup (single row). Part of the Sales module in the Business Central database.</p>
+<p class="not">Table number 311. SQL name: <code>[COMPANY NAME$Sales &amp; Receivables Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Sales &amp; Receivables Setup]</code> in NAV (if that version has it).</p>
+<p class="not">Fields added by official extensions are at the end of the list; they exist only if the extension is installed. In SQL, the app ID is appended to the column name: Bank Deposits <code>$7a129d06-5fd6-4fb6-b82b-0bf539c779d0</code>.</p>
+<p>Primary key: <code>Primary Key</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Primary Key</code></td><td>Primary key (the table has a single row, the value is blank)</td><td>Code (10)</td></tr>
+<tr><td><code>Discount Posting</code></td><td>Rule for posting discounts (0 No Discounts, 1 Invoice Discounts, 2 Line Discounts, 3 All Discounts)</td><td>Option</td></tr>
+<tr><td><code>Credit Warnings</code></td><td>Credit limit warnings (0 Both Warnings, 1 Credit Limit, 2 Overdue Balance, 3 No Warning)</td><td>Option</td></tr>
+<tr><td><code>Stockout Warning</code></td><td>Stockout warning</td><td>Boolean</td></tr>
+<tr><td><code>Shipment on Invoice</code></td><td>Create a shipment when an invoice is posted</td><td>Boolean</td></tr>
+<tr><td><code>Invoice Rounding</code></td><td>Round invoice amounts</td><td>Boolean</td></tr>
+<tr><td><code>Ext. Doc. No. Mandatory</code></td><td>External document number is mandatory</td><td>Boolean</td></tr>
+<tr><td><code>Customer Nos.</code></td><td>Number series for customers</td><td>Code (20)</td></tr>
+<tr><td><code>Quote Nos.</code></td><td>Number series for quotes</td><td>Code (20)</td></tr>
+<tr><td><code>Order Nos.</code></td><td>Number series for orders</td><td>Code (20)</td></tr>
+<tr><td><code>Invoice Nos.</code></td><td>Number series for invoices</td><td>Code (20)</td></tr>
+<tr><td><code>Posted Invoice Nos.</code></td><td>Number series for posted invoices</td><td>Code (20)</td></tr>
+<tr><td><code>Credit Memo Nos.</code></td><td>Number series for credit memos</td><td>Code (20)</td></tr>
+<tr><td><code>Posted Credit Memo Nos.</code></td><td>Number series for posted credit memos</td><td>Code (20)</td></tr>
+<tr><td><code>Posted Shipment Nos.</code></td><td>Number series for posted shipments</td><td>Code (20)</td></tr>
+<tr><td><code>Reminder Nos.</code></td><td>Number series for reminders</td><td>Code (20)</td></tr>
+<tr><td><code>Issued Reminder Nos.</code></td><td>Number series for issued reminders</td><td>Code (20)</td></tr>
+<tr><td><code>Fin. Chrg. Memo Nos.</code></td><td>Number series for finance charge memos</td><td>Code (20)</td></tr>
+<tr><td><code>Issued Fin. Chrg. M. Nos.</code></td><td>Number series for issued finance charge memos</td><td>Code (20)</td></tr>
+<tr><td><code>Posted Prepmt. Inv. Nos.</code></td><td>Number series for posted prepayment invoices</td><td>Code (20)</td></tr>
+<tr><td><code>Posted Prepmt. Cr. Memo Nos.</code></td><td>Number series for posted prepayment credit memos</td><td>Code (20)</td></tr>
+<tr><td><code>Blanket Order Nos.</code></td><td>Number series for blanket orders</td><td>Code (20)</td></tr>
+<tr><td><code>Calc. Inv. Discount</code></td><td>Calculate the invoice discount automatically</td><td>Boolean</td></tr>
+<tr><td><code>Appln. between Currencies</code></td><td>Rule for application between currencies (0 None, 1 EMU, 2 All)</td><td>Option</td></tr>
+<tr><td><code>Copy Comments Blanket to Order</code></td><td>Copy comments from the blanket order to the order</td><td>Boolean</td></tr>
+<tr><td><code>Copy Comments Order to Invoice</code></td><td>Copy comments from the order to the invoice</td><td>Boolean</td></tr>
+<tr><td><code>Copy Comments Order to Shpt.</code></td><td>Copy comments from the order to the shipment</td><td>Boolean</td></tr>
+<tr><td><code>Allow VAT Difference</code></td><td>Allow VAT differences</td><td>Boolean</td></tr>
+<tr><td><code>Calc. Inv. Disc. per VAT ID</code></td><td>Calculate the invoice discount per VAT identifier</td><td>Boolean</td></tr>
+<tr><td><code>Logo Position on Documents</code></td><td>Position of the logo on documents (0 No Logo, 1 Left, 2 Center, 3 Right)</td><td>Option</td></tr>
+<tr><td><code>Check Prepmt. when Posting</code></td><td>Check prepayments when posting</td><td>Boolean</td></tr>
+<tr><td><code>Prepmt. Auto Update Frequency</code></td><td>How often the prepayment status is updated (0 Never, 1 Daily, 2 Weekly)</td><td>Option</td></tr>
+<tr><td><code>Default Posting Date</code></td><td>Default posting date (0 Work Date, 1 No Date)</td><td>Enum</td></tr>
+<tr><td><code>Default Quantity to Ship</code></td><td>Default quantity to ship (0 Remainder, 1 Blank)</td><td>Option</td></tr>
+<tr><td><code>Post with Job Queue</code></td><td>Post with the job queue</td><td>Boolean</td></tr>
+<tr><td><code>Job Queue Category Code</code></td><td>Jobs in the same category do not run at the same time</td><td>Code (10)</td></tr>
+<tr><td><code>Job Queue Priority for Post</code></td><td>Priority of the posting job</td><td>Integer</td></tr>
+<tr><td><code>Post &amp; Print with Job Queue</code></td><td>Post and print with the job queue</td><td>Boolean</td></tr>
+<tr><td><code>Job Q. Prio. for Post &amp; Print</code></td><td>Priority of the post-and-print job</td><td>Integer</td></tr>
+<tr><td><code>Notify On Success</code></td><td>Notify on success</td><td>Boolean</td></tr>
+<tr><td><code>VAT Bus. Posting Gr. (Price)</code></td><td>VAT business posting group used for the price</td><td>Code (20)</td></tr>
+<tr><td><code>Direct Debit Mandate Nos.</code></td><td>Number series for direct debit mandates</td><td>Code (20)</td></tr>
+<tr><td><code>Allow Document Deletion Before</code></td><td>Documents before this date can be deleted</td><td>Date</td></tr>
+<tr><td><code>Report Output Type</code></td><td>Report output type (0 PDF, 3 Print)</td><td>Enum</td></tr>
+<tr><td><code>Document Default Line Type</code></td><td>Default line type on documents (0 blank, 1 G/L Account, 2 Item, 3 Resource, 4 Fixed Asset, 5 Charge (Item), 10 Allocation Account, 8000 Subscription)</td><td>Enum</td></tr>
+<tr><td><code>Default Item Quantity</code></td><td>Quantity defaults to 1</td><td>Boolean</td></tr>
+<tr><td><code>Create Item from Description</code></td><td>Create an item card when a description is entered</td><td>Boolean</td></tr>
+<tr><td><code>Archive Quotes</code></td><td>Archive quotes (0 Never, 1 Question, 2 Always)</td><td>Option</td></tr>
+<tr><td><code>Archive Orders</code></td><td>Archive orders</td><td>Boolean</td></tr>
+<tr><td><code>Archive Blanket Orders</code></td><td>Archive blanket orders</td><td>Boolean</td></tr>
+<tr><td><code>Archive Return Orders</code></td><td>Archive return orders</td><td>Boolean</td></tr>
+<tr><td><code>Default G/L Account Quantity</code></td><td>Quantity defaults to 1 on G/L account lines</td><td>Boolean</td></tr>
+<tr><td><code>Create Item from Item No.</code></td><td>Create an item card when an item number is entered; to be removed</td><td>Boolean</td></tr>
+<tr><td><code>Copy Customer Name to Entries</code></td><td>Copy the customer name to entries</td><td>Boolean</td></tr>
+<tr><td><code>Ignore Updated Addresses</code></td><td>Do not ask about address changes from the card</td><td>Boolean</td></tr>
+<tr><td><code>Skip Manual Reservation</code></td><td>Skip manual reservations</td><td>Boolean</td></tr>
+<tr><td><code>Disable Search by Name</code></td><td>Turn off search by name</td><td>Boolean</td></tr>
+<tr><td><code>Allow Multiple Posting Groups</code></td><td>Lets one card use more than one posting group</td><td>Boolean</td></tr>
+<tr><td><code>Check Multiple Posting Groups</code></td><td>Check multiple posting groups</td><td>Enum</td></tr>
+<tr><td><code>Quote Validity Calculation</code></td><td>Quote validity period</td><td>DateFormula</td></tr>
+<tr><td><code>S. Invoice Template Name</code></td><td>Journal template for sales invoices</td><td>Code (10)</td></tr>
+<tr><td><code>S. Cr. Memo Template Name</code></td><td>Journal template for sales credit memos</td><td>Code (10)</td></tr>
+<tr><td><code>S. Prep. Inv. Template Name</code></td><td>Journal template for sales prepayment invoices</td><td>Code (10)</td></tr>
+<tr><td><code>S. Prep. Cr.Memo Template Name</code></td><td>Journal template for sales prepayment credit memos</td><td>Code (10)</td></tr>
+<tr><td><code>IC Sales Invoice Template Name</code></td><td>Journal template for intercompany sales invoices</td><td>Code (10)</td></tr>
+<tr><td><code>IC Sales Cr. Memo Templ. Name</code></td><td>Journal template for intercompany sales credit memos</td><td>Code (10)</td></tr>
+<tr><td><code>Fin. Charge Jnl. Template Name</code></td><td>Journal template for finance charges</td><td>Code (10)</td></tr>
+<tr><td><code>Reminder Journal Template Name</code></td><td>Journal template for reminders</td><td>Code (10)</td></tr>
+<tr><td><code>Reminder Journal Batch Name</code></td><td>Journal batch for reminders</td><td>Code (10)</td></tr>
+<tr><td><code>Copy Line Descr. to G/L Entry</code></td><td>Copy the line description to the G/L entry</td><td>Boolean</td></tr>
+<tr><td><code>Fin. Charge Jnl. Batch Name</code></td><td>Journal batch for finance charges</td><td>Code (10)</td></tr>
+<tr><td><code>Canceled Issued Reminder Nos.</code></td><td>Number series for canceled reminders</td><td>Code (20)</td></tr>
+<tr><td><code>Canc. Iss. Fin. Ch. Mem. Nos.</code></td><td>Number series for canceled finance charge memos</td><td>Code (20)</td></tr>
+<tr><td><code>Write-in Product Type</code></td><td>Line type for an item that was typed in freely (0 Item, 1 Resource)</td><td>Option</td></tr>
+<tr><td><code>Write-in Product No.</code></td><td>Number of an item that was typed in freely</td><td>Code (20)</td></tr>
+<tr><td><code>Auto Post Non-Invt. via Whse.</code></td><td>Post non-inventory lines with the warehouse document (0 None, 1 Attached/Assigned, 2 All)</td><td>Enum</td></tr>
+<tr><td><code>Posted Return Receipt Nos.</code></td><td>Number series for posted return receipts</td><td>Code (20)</td></tr>
+<tr><td><code>Copy Cmts Ret.Ord. to Ret.Rcpt</code></td><td>Copy comments from the return order to the return receipt</td><td>Boolean</td></tr>
+<tr><td><code>Copy Cmts Ret.Ord. to Cr. Memo</code></td><td>Copy comments from the return order to the credit memo</td><td>Boolean</td></tr>
+<tr><td><code>Return Order Nos.</code></td><td>Number series for return orders</td><td>Code (20)</td></tr>
+<tr><td><code>Return Receipt on Credit Memo</code></td><td>Create a return receipt when a credit memo is posted</td><td>Boolean</td></tr>
+<tr><td><code>Exact Cost Reversing Mandatory</code></td><td>Exact cost reversal is mandatory</td><td>Boolean</td></tr>
+<tr><td><code>Price Calculation Method</code></td><td>Price calculation method (0 blank, 1 Lowest Price)</td><td>Enum</td></tr>
+<tr><td><code>Price List Nos.</code></td><td>Number series for price lists</td><td>Code (20)</td></tr>
+<tr><td><code>Allow Editing Active Price</code></td><td>Allow active prices to be edited</td><td>Boolean</td></tr>
+<tr><td><code>Default Price List Code</code></td><td>Default price list code</td><td>Code (20)</td></tr>
+<tr><td><code>Use Customized Lookup</code></td><td>Use customized lookup pages</td><td>Boolean</td></tr>
+<tr><td><code>Customer Group Dimension Code</code></td><td>Dimension code of the customer group</td><td>Code (20)</td></tr>
+<tr><td><code>Salesperson Dimension Code</code></td><td>Dimension code of the salesperson</td><td>Code (20)</td></tr>
+<tr><td><code>Freight G/L Acc. No.</code></td><td>G/L account number for freight</td><td>Code (20)</td></tr>
+<tr><td><code>Link Doc. Date To Posting Date</code></td><td>Link the document date to the posting date</td><td>Boolean</td></tr>
+<tr><td><code>Posting Date Check on Posting</code></td><td>Ask to confirm the posting date when posting</td><td>Boolean</td></tr>
+<tr><td><code>Bank Deposit Nos.</code></td><td>Number series for bank deposits; added by Bank Deposits</td><td>Code (20)</td></tr>
+<tr><td><code>Post Bank Deposits as Lump Sum</code></td><td>Post the bank deposit as a lump sum; added by Bank Deposits</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Customer Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Quote Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Order Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Invoice Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Posted Invoice Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Credit Memo Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Posted Credit Memo Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Posted Shipment Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Reminder Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Issued Reminder Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Fin. Chrg. Memo Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Issued Fin. Chrg. M. Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Posted Prepmt. Inv. Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Posted Prepmt. Cr. Memo Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Blanket Order Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Job Queue Category Code</code></td><td><a href="Job_Queue_Category.html"><code>Job Queue Category</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>VAT Bus. Posting Gr. (Price)</code></td><td><a href="VAT_Business_Posting_Group.html"><code>VAT Business Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Direct Debit Mandate Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>S. Invoice Template Name</code></td><td><a href="Gen_Journal_Template.html"><code>Gen. Journal Template</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>S. Cr. Memo Template Name</code></td><td><a href="Gen_Journal_Template.html"><code>Gen. Journal Template</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>S. Prep. Inv. Template Name</code></td><td><a href="Gen_Journal_Template.html"><code>Gen. Journal Template</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>S. Prep. Cr.Memo Template Name</code></td><td><a href="Gen_Journal_Template.html"><code>Gen. Journal Template</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>IC Sales Invoice Template Name</code></td><td><a href="Gen_Journal_Template.html"><code>Gen. Journal Template</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>IC Sales Cr. Memo Templ. Name</code></td><td><a href="Gen_Journal_Template.html"><code>Gen. Journal Template</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>Fin. Charge Jnl. Template Name</code></td><td><a href="Gen_Journal_Template.html"><code>Gen. Journal Template</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>Reminder Journal Template Name</code></td><td><a href="Gen_Journal_Template.html"><code>Gen. Journal Template</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>Reminder Journal Batch Name</code></td><td><a href="Gen_Journal_Batch.html"><code>Gen. Journal Batch</code></a></td><td>Matches Name; Journal Template Name = Reminder Journal Template Name; when Reminder Journal Template Name ≠ &#x27;&#x27;</td></tr>
+<tr><td><code>Fin. Charge Jnl. Batch Name</code></td><td><a href="Gen_Journal_Batch.html"><code>Gen. Journal Batch</code></a></td><td>Matches Name; Journal Template Name = Fin. Charge Jnl. Template Name; when Fin. Charge Jnl. Template Name ≠ &#x27;&#x27;</td></tr>
+<tr><td><code>Canceled Issued Reminder Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Canc. Iss. Fin. Ch. Mem. Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Write-in Product No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>Matches No.; when Write-in Product Type = Item</td></tr>
+<tr><td><code>Write-in Product No.</code></td><td><a href="Resource.html"><code>Resource</code></a></td><td>Matches No.; when Write-in Product Type = Resource</td></tr>
+<tr><td><code>Posted Return Receipt Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Return Order Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Price List Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Default Price List Code</code></td><td><a href="Price_List_Header.html"><code>Price List Header</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Customer Group Dimension Code</code></td><td><a href="Dimension.html"><code>Dimension</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Salesperson Dimension Code</code></td><td><a href="Dimension.html"><code>Dimension</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Freight G/L Acc. No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Bank Deposit Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/05-satis.md#sales--receivables-setup">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Sales_Receivables_Setup.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

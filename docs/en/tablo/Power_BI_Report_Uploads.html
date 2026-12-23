@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Power BI Report Uploads table: Upload status of the ready-made Power BI reports | Business Central</title>
+<meta name="description" content="Business Central table Power BI Report Uploads: Upload status of the ready-made Power BI reports. Descriptions and types of its 9 fields: PBIX BLOB ID, Uploaded Report ID, User ID, Import ID, Deployed Version, Retry After.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Power_BI_Report_Uploads.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Power_BI_Report_Uploads.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Power_BI_Report_Uploads.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Power BI Report Uploads", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Power_BI_Report_Uploads.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m22">Data Transfer and Integration</a></nav>
+<h1><code>Power BI Report Uploads</code> table</h1>
+<p>Upload status of the ready-made Power BI reports. Part of the Data Transfer and Integration module in the Business Central database.</p>
+<p class="not">Table number 6307. SQL name: <code>[COMPANY NAME$Power BI Report Uploads$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Power BI Report Uploads]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>PBIX BLOB ID, User ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>PBIX BLOB ID</code></td><td>ID of the PBIX file</td><td>Guid</td></tr>
+<tr><td><code>Uploaded Report ID</code></td><td>ID of the uploaded report</td><td>Guid</td></tr>
+<tr><td><code>User ID</code></td><td>User the record belongs to or who created it</td><td>Guid</td></tr>
+<tr><td><code>Import ID</code></td><td>ID of the upload</td><td>Guid</td></tr>
+<tr><td><code>Deployed Version</code></td><td>Version uploaded</td><td>Integer</td></tr>
+<tr><td><code>Retry After</code></td><td>Time to retry</td><td>DateTime</td></tr>
+<tr><td><code>IsGP</code></td><td>Whether it is a GP report</td><td>Boolean</td></tr>
+<tr><td><code>Report Embed Url</code></td><td>Embed address of the report</td><td>Text (2048)</td></tr>
+<tr><td><code>Report Upload Status</code></td><td>Report upload status (0 Not Started, 5 Import Started, 10 Import Finished, 15 Parameters Updated, 20 Data Refreshed, 50 Completed, 100 Failed, 200 Skipped, 300 Pending Deletion)</td><td>Enum</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>User ID</code></td><td><a href="User.html"><code>User</code></a></td><td>Matches User Security ID</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/23-veri-entegrasyon.md#power-bi-report-uploads">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Power_BI_Report_Uploads.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

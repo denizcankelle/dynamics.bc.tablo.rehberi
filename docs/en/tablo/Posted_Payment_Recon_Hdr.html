@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Posted Payment Recon. Hdr table: Posted payment reconciliation headers | Business Central</title>
+<meta name="description" content="Business Central table Posted Payment Recon. Hdr: Posted payment reconciliation headers. Descriptions and types of its 9 fields: Bank Account No., Statement No., Statement Ending Balance, Statement Date, Bank Statement, Is Reconciled.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Posted_Payment_Recon_Hdr.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Posted_Payment_Recon_Hdr.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Posted_Payment_Recon_Hdr.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Posted Payment Recon. Hdr", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Posted_Payment_Recon_Hdr.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m3">Banking and Payments</a></nav>
+<h1><code>Posted Payment Recon. Hdr</code> table</h1>
+<p>Posted payment reconciliation headers. Part of the Banking and Payments module in the Business Central database.</p>
+<p class="not">Table number 1295. SQL name: <code>[COMPANY NAME$Posted Payment Recon_ Hdr$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Posted Payment Recon_ Hdr]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Bank Account No., Statement No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Bank Account No.</code></td><td>Number of the bank account</td><td>Code (20)</td></tr>
+<tr><td><code>Statement No.</code></td><td>Bank statement it belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Statement Ending Balance</code></td><td>Ending balance of the statement</td><td>Decimal</td></tr>
+<tr><td><code>Statement Date</code></td><td>Date of the bank statement</td><td>Date</td></tr>
+<tr><td><code>Bank Statement</code></td><td>Bank statement file</td><td>Blob</td></tr>
+<tr><td><code>Is Reconciled</code></td><td>Reconciliation is complete; FlowField, not in SQL, calculated from Posted Payment Recon. Line</td><td>Boolean</td></tr>
+<tr><td><code>Is Reversed</code></td><td>The entry has been reversed</td><td>Boolean</td></tr>
+<tr><td><code>G/L Register No.</code></td><td>Number of the G/L register</td><td>Integer</td></tr>
+<tr><td><code>Entries found with G/L Reg.</code></td><td>Entry found in the general ledger</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Bank Account No.</code></td><td><a href="Bank_Account.html"><code>Bank Account</code></a></td><td>Matches No.</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Posted_Payment_Recon_Line.html"><code>Posted Payment Recon. Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/04-banka-odeme.md#posted-payment-recon-hdr">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Posted_Payment_Recon_Hdr.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

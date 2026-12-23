@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact table: Contact card for persons and companies (CRM) | Business Central</title>
+<meta name="description" content="Business Central table Contact: Contact card for persons and companies (CRM). Descriptions and types of its 86 fields: No., Name, Search Name, Name 2, Address, Address 2.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Contact.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Contact.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Contact.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Contact", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Contact.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m15">CRM and Relationship Management</a></nav>
+<h1><code>Contact</code> table</h1>
+<p>Contact card for persons and companies (CRM). Part of the CRM and Relationship Management module in the Business Central database.</p>
+<p class="not">Table number 5050. SQL name: <code>[COMPANY NAME$Contact$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Contact]</code> in NAV (if that version has it).</p>
+<p class="not">Fields added by official extensions are at the end of the list; they exist only if the extension is installed. In SQL, the app ID is appended to the column name: Subscription Billing <code>$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c</code>.</p>
+<p>Primary key: <code>No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Number of the contact card</td><td>Code (20)</td></tr>
+<tr><td><code>Name</code></td><td>Name shown for the record</td><td>Text (100)</td></tr>
+<tr><td><code>Search Name</code></td><td>Alternative name used when searching</td><td>Code (100)</td></tr>
+<tr><td><code>Name 2</code></td><td>Second name line</td><td>Text (50)</td></tr>
+<tr><td><code>Address</code></td><td>Street address</td><td>Text (100)</td></tr>
+<tr><td><code>Address 2</code></td><td>Second address line</td><td>Text (50)</td></tr>
+<tr><td><code>City</code></td><td>City in the address</td><td>Text (30)</td></tr>
+<tr><td><code>Phone No.</code></td><td>Phone</td><td>Text (30)</td></tr>
+<tr><td><code>Telex No.</code></td><td>Telex number (old field)</td><td>Text (20)</td></tr>
+<tr><td><code>Territory Code</code></td><td>Sales territory it belongs to</td><td>Code (10)</td></tr>
+<tr><td><code>Currency Code</code></td><td>Currency code (blank: local currency)</td><td>Code (10)</td></tr>
+<tr><td><code>Language Code</code></td><td>Language used for texts and documents</td><td>Code (10)</td></tr>
+<tr><td><code>Registration Number</code></td><td>Official registration number of the company</td><td>Text (50)</td></tr>
+<tr><td><code>Salesperson Code</code></td><td>Salesperson responsible</td><td>Code (20)</td></tr>
+<tr><td><code>Country/Region Code</code></td><td>Country or region in the address</td><td>Code (10)</td></tr>
+<tr><td><code>Comment</code></td><td>Has comments; FlowField, not in SQL, calculated from Rlshp. Mgt. Comment Line</td><td>Boolean</td></tr>
+<tr><td><code>Format Region</code></td><td>Region for number and date formats</td><td>Text (80)</td></tr>
+<tr><td><code>Last Date Modified</code></td><td>Date last changed</td><td>Date</td></tr>
+<tr><td><code>Fax No.</code></td><td>Fax</td><td>Text (30)</td></tr>
+<tr><td><code>Telex Answer Back</code></td><td>Telex answer back code</td><td>Text (20)</td></tr>
+<tr><td><code>VAT Registration No.</code></td><td>VAT registration number (tax number)</td><td>Text (20)</td></tr>
+<tr><td><code>Post Code</code></td><td>Postal code</td><td>Code (20)</td></tr>
+<tr><td><code>County</code></td><td>County or state</td><td>Text (30)</td></tr>
+<tr><td><code>E-Mail</code></td><td>Email address</td><td>Text (80)</td></tr>
+<tr><td><code>Home Page</code></td><td>Website</td><td>Text (255)</td></tr>
+<tr><td><code>No. Series</code></td><td>Number series the number was taken from</td><td>Code (20)</td></tr>
+<tr><td><code>Image</code></td><td>Image (media)</td><td>Media</td></tr>
+<tr><td><code>Privacy Blocked</code></td><td>Blocked for privacy reasons</td><td>Boolean</td></tr>
+<tr><td><code>Minor</code></td><td>Is a minor</td><td>Boolean</td></tr>
+<tr><td><code>Parental Consent Received</code></td><td>Parental consent received</td><td>Boolean</td></tr>
+<tr><td><code>Coupled to Dataverse</code></td><td>Coupled to Dataverse; FlowField, not in SQL, calculated from CRM Integration Record</td><td>Boolean</td></tr>
+<tr><td><code>Type</code></td><td>Kind of record (0 Company, 1 Person)</td><td>Enum</td></tr>
+<tr><td><code>Company No.</code></td><td>Contact number of the company the person belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Company Name</code></td><td>Name of the company the record belongs to</td><td>Text (100)</td></tr>
+<tr><td><code>Lookup Contact No.</code></td><td>Contact number used in the search</td><td>Code (20)</td></tr>
+<tr><td><code>First Name</code></td><td>Name shown for the record</td><td>Text (30)</td></tr>
+<tr><td><code>Middle Name</code></td><td>Middle name</td><td>Text (30)</td></tr>
+<tr><td><code>Surname</code></td><td>Family name</td><td>Text (30)</td></tr>
+<tr><td><code>Job Title</code></td><td>Position of the person in the company</td><td>Text (30)</td></tr>
+<tr><td><code>Initials</code></td><td>Initials</td><td>Text (30)</td></tr>
+<tr><td><code>Extension No.</code></td><td>Phone extension</td><td>Text (30)</td></tr>
+<tr><td><code>Mobile Phone No.</code></td><td>Mobile phone</td><td>Text (30)</td></tr>
+<tr><td><code>Pager</code></td><td>Pager</td><td>Text (30)</td></tr>
+<tr><td><code>Organizational Level Code</code></td><td>Organizational level code</td><td>Code (10)</td></tr>
+<tr><td><code>Exclude from Segment</code></td><td>Exclude from segments</td><td>Boolean</td></tr>
+<tr><td><code>Date Filter</code></td><td>Date filter; FlowFilter, not in SQL</td><td>Date</td></tr>
+<tr><td><code>Next Task Date</code></td><td>Date of the next to-do; FlowField, not in SQL, calculated from To-do</td><td>Date</td></tr>
+<tr><td><code>Last Date Attempted</code></td><td>Date of the last attempt to reach the contact; FlowField, not in SQL, calculated from Interaction Log Entry</td><td>Date</td></tr>
+<tr><td><code>Date of Last Interaction</code></td><td>Date of the last interaction; FlowField, not in SQL, calculated from Interaction Log Entry</td><td>Date</td></tr>
+<tr><td><code>No. of Job Responsibilities</code></td><td>Number of job responsibilities; FlowField, not in SQL, calculated from Contact Job Responsibility</td><td>Integer</td></tr>
+<tr><td><code>No. of Industry Groups</code></td><td>Number of industry groups; FlowField, not in SQL, calculated from Contact Industry Group</td><td>Integer</td></tr>
+<tr><td><code>No. of Business Relations</code></td><td>Number of business relations; FlowField, not in SQL, calculated from Contact Business Relation</td><td>Integer</td></tr>
+<tr><td><code>No. of Mailing Groups</code></td><td>Number of mailing groups; FlowField, not in SQL, calculated from Contact Mailing Group</td><td>Integer</td></tr>
+<tr><td><code>External ID</code></td><td>External number</td><td>Code (20)</td></tr>
+<tr><td><code>No. of Interactions</code></td><td>Number of interactions; FlowField, not in SQL, calculated from Interaction Log Entry</td><td>Integer</td></tr>
+<tr><td><code>Cost (LCY)</code></td><td>Cost, in local currency; FlowField, not in SQL, calculated from Interaction Log Entry</td><td>Decimal</td></tr>
+<tr><td><code>Duration (Min.)</code></td><td>Duration (minutes); FlowField, not in SQL, calculated from Interaction Log Entry</td><td>Decimal</td></tr>
+<tr><td><code>No. of Opportunities</code></td><td>Number of opportunities; FlowField, not in SQL, calculated from Opportunity Entry</td><td>Integer</td></tr>
+<tr><td><code>Estimated Value (LCY)</code></td><td>Estimated value, in local currency; FlowField, not in SQL, calculated from Opportunity Entry</td><td>Decimal</td></tr>
+<tr><td><code>Calcd. Current Value (LCY)</code></td><td>Calculated current value, in local currency; FlowField, not in SQL, calculated from Opportunity Entry</td><td>Decimal</td></tr>
+<tr><td><code>Opportunity Entry Exists</code></td><td>Has opportunities; FlowField, not in SQL, calculated from Opportunity Entry</td><td>Boolean</td></tr>
+<tr><td><code>Task Entry Exists</code></td><td>Has to-dos; FlowField, not in SQL, calculated from To-do</td><td>Boolean</td></tr>
+<tr><td><code>Salesperson Filter</code></td><td>Filter on salespeople; FlowFilter, not in SQL</td><td>Code (20)</td></tr>
+<tr><td><code>Campaign Filter</code></td><td>Filter on campaigns; FlowFilter, not in SQL</td><td>Code (20)</td></tr>
+<tr><td><code>Contact Business Relation</code></td><td>Business relation (0 blank, 1 Customer, 2 Vendor, 3 Bank Account, 4 Employee, 100 None, 101 Other, 102 Multiple)</td><td>Enum</td></tr>
+<tr><td><code>Action Taken Filter</code></td><td>Filter on action taken (0 blank, 1 Next, 2 Previous, 3 Updated, 4 Jumped, 5 Won, 6 Lost); FlowFilter, not in SQL</td><td>Enum</td></tr>
+<tr><td><code>Sales Cycle Filter</code></td><td>Filter on sales cycles; FlowFilter, not in SQL</td><td>Code (10)</td></tr>
+<tr><td><code>Sales Cycle Stage Filter</code></td><td>Filter on sales cycle stages; FlowFilter, not in SQL</td><td>Integer</td></tr>
+<tr><td><code>Probability % Filter</code></td><td>Filter on probability (%); FlowFilter, not in SQL</td><td>Decimal</td></tr>
+<tr><td><code>Completed % Filter</code></td><td>Filter on completion (%); FlowFilter, not in SQL</td><td>Decimal</td></tr>
+<tr><td><code>Estimated Value Filter</code></td><td>Filter on estimated value; FlowFilter, not in SQL</td><td>Decimal</td></tr>
+<tr><td><code>Calcd. Current Value Filter</code></td><td>Filter on the calculated current value; FlowFilter, not in SQL</td><td>Decimal</td></tr>
+<tr><td><code>Chances of Success % Filter</code></td><td>Filter on the chance of success (%); FlowFilter, not in SQL</td><td>Decimal</td></tr>
+<tr><td><code>Task Status Filter</code></td><td>Filter on task status (0 Not Started, 1 In Progress, 2 Completed, 3 Waiting, 4 Postponed); FlowFilter, not in SQL</td><td>Enum</td></tr>
+<tr><td><code>Task Closed Filter</code></td><td>Filter on closed to-dos; FlowFilter, not in SQL</td><td>Boolean</td></tr>
+<tr><td><code>Priority Filter</code></td><td>Filter on priority (0 Low, 1 Normal, 2 High); FlowFilter, not in SQL</td><td>Option</td></tr>
+<tr><td><code>Team Filter</code></td><td>Filter on teams; FlowFilter, not in SQL</td><td>Code (10)</td></tr>
+<tr><td><code>Close Opportunity Filter</code></td><td>Filter on close opportunity codes; FlowFilter, not in SQL</td><td>Code (10)</td></tr>
+<tr><td><code>Correspondence Type</code></td><td>Correspondence type (0 blank, 1 Hard Copy, 2 Email)</td><td>Enum</td></tr>
+<tr><td><code>Salutation Code</code></td><td>Salutation code</td><td>Code (10)</td></tr>
+<tr><td><code>Search E-Mail</code></td><td>Email used in the search</td><td>Code (80)</td></tr>
+<tr><td><code>Last Time Modified</code></td><td>Time last changed</td><td>Time</td></tr>
+<tr><td><code>E-Mail 2</code></td><td>Second email address</td><td>Text (80)</td></tr>
+<tr><td><code>Job Responsibility Filter</code></td><td>Filter on job responsibilities; FlowFilter, not in SQL</td><td>Code (10)</td></tr>
+<tr><td><code>Xrm Id</code></td><td>GUID of the Dataverse (CRM) record</td><td>Guid</td></tr>
+<tr><td><code>Cust. Subscription Contracts</code></td><td>Number of customer subscription contracts; FlowField, not in SQL, calculated from Customer Subscription Contract; added by Subscription Billing</td><td>Integer</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>City</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>Matches City; when Country/Region Code = &#x27;&#x27;</td></tr>
+<tr><td><code>Territory Code</code></td><td><a href="Territory.html"><code>Territory</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Language Code</code></td><td><a href="Language.html"><code>Language</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Salesperson Code</code></td><td><a href="Salesperson_Purchaser.html"><code>Salesperson/Purchaser</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Post Code</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>Matches the key; when Country/Region Code = &#x27;&#x27;</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Company No.</code></td><td><a href="Contact.html"><code>Contact</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Company Name</code></td><td><a href="Contact.html"><code>Contact</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>Lookup Contact No.</code></td><td><a href="Contact.html"><code>Contact</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Organizational Level Code</code></td><td><a href="Organizational_Level.html"><code>Organizational Level</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Salutation Code</code></td><td><a href="Salutation.html"><code>Salutation</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Customer.html"><code>Customer</code></a>, <a href="Vendor.html"><code>Vendor</code></a>, <a href="Sales_Header.html"><code>Sales Header</code></a>, <a href="Sales_Shipment_Header.html"><code>Sales Shipment Header</code></a>, <a href="Sales_Invoice_Header.html"><code>Sales Invoice Header</code></a>, <a href="Sales_Cr_Memo_Header.html"><code>Sales Cr.Memo Header</code></a>, <a href="Return_Receipt_Header.html"><code>Return Receipt Header</code></a>, <a href="Sales_Header_Archive.html"><code>Sales Header Archive</code></a>, <a href="Purchase_Header.html"><code>Purchase Header</code></a>, <a href="Purch_Rcpt_Header.html"><code>Purch. Rcpt. Header</code></a>, <a href="Purch_Inv_Header.html"><code>Purch. Inv. Header</code></a>, <a href="Purch_Cr_Memo_Hdr_.html"><code>Purch. Cr. Memo Hdr.</code></a>, <a href="Return_Shipment_Header.html"><code>Return Shipment Header</code></a>, <a href="Purchase_Header_Archive.html"><code>Purchase Header Archive</code></a>, <a href="Price_List_Header.html"><code>Price List Header</code></a>, <a href="Price_List_Line.html"><code>Price List Line</code></a>, <a href="Price_Worksheet_Line.html"><code>Price Worksheet Line</code></a>, <a href="Job.html"><code>Job</code></a>, <a href="Job_Task.html"><code>Job Task</code></a>, <a href="Job_Archive.html"><code>Job Archive</code></a>, <a href="Job_Task_Archive.html"><code>Job Task Archive</code></a>, <a href="Service_Header.html"><code>Service Header</code></a>, <a href="Service_Shipment_Header.html"><code>Service Shipment Header</code></a>, <a href="Service_Invoice_Header.html"><code>Service Invoice Header</code></a>, <a href="Service_Cr_Memo_Header.html"><code>Service Cr.Memo Header</code></a>, <a href="Service_Contract_Header.html"><code>Service Contract Header</code></a>, <a href="Service_Header_Archive.html"><code>Service Header Archive</code></a>, <a href="Filed_Service_Contract_Header.html"><code>Filed Service Contract Header</code></a>, <a href="Contact_Business_Relation.html"><code>Contact Business Relation</code></a>, <a href="Contact_Alt_Address.html"><code>Contact Alt. Address</code></a>, <a href="Contact_Industry_Group.html"><code>Contact Industry Group</code></a>, <a href="Contact_Job_Responsibility.html"><code>Contact Job Responsibility</code></a>, <a href="Contact_Mailing_Group.html"><code>Contact Mailing Group</code></a>, <a href="Contact_Web_Source.html"><code>Contact Web Source</code></a>, <a href="Contact_Profile_Answer.html"><code>Contact Profile Answer</code></a>, <a href="Interaction_Log_Entry.html"><code>Interaction Log Entry</code></a>, <a href="Campaign_Target_Group.html"><code>Campaign Target Group</code></a>, <a href="Opportunity.html"><code>Opportunity</code></a>, <a href="Opportunity_Entry.html"><code>Opportunity Entry</code></a>, <a href="Segment_Line.html"><code>Segment Line</code></a>, <a href="To_do.html"><code>To-do</code></a>, <a href="Attendee.html"><code>Attendee</code></a>, <a href="Rlshp_Mgt_Comment_Line.html"><code>Rlshp. Mgt. Comment Line</code></a>, <a href="Contact_Alt_Addr_Date_Range.html"><code>Contact Alt. Addr. Date Range</code></a>, <a href="Contact_Duplicate.html"><code>Contact Duplicate</code></a>, <a href="Cont_Duplicate_Search_String.html"><code>Cont. Duplicate Search String</code></a>, <a href="Segment_History.html"><code>Segment History</code></a>, <a href="Customer_Subscription_Contract.html"><code>Customer Subscription Contract</code></a>, <a href="Imported_Cust_Sub_Contract.html"><code>Imported Cust. Sub. Contract</code></a>, <a href="Imported_Subscription_Header.html"><code>Imported Subscription Header</code></a>, <a href="Subscription_Header.html"><code>Subscription Header</code></a>, <a href="Vendor_Subscription_Contract.html"><code>Vendor Subscription Contract</code></a>, <a href="Qlty_Management_Setup.html"><code>Qlty. Management Setup</code></a>, <a href="Intrastat_Report_Setup.html"><code>Intrastat Report Setup</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/16-crm.md#contact">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Contact.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

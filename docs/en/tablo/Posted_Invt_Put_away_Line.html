@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Posted Invt. Put-away Line table: Posted inventory put-away lines | Business Central</title>
+<meta name="description" content="Business Central table Posted Invt. Put-away Line: Posted inventory put-away lines. Descriptions and types of its 38 fields: No., Line No., Source Type, Source Subtype, Source No., Source Line No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Posted_Invt_Put_away_Line.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Posted_Invt_Put_away_Line.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Posted_Invt_Put_away_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Posted Invt. Put-away Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Posted_Invt_Put_away_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m8">Warehouse Management</a></nav>
+<h1><code>Posted Invt. Put-away Line</code> table</h1>
+<p>Posted inventory put-away lines. Part of the Warehouse Management module in the Business Central database.</p>
+<p class="not">Table number 7341. SQL name: <code>[COMPANY NAME$Posted Invt_ Put-away Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Posted Invt_ Put-away Line]</code> in NAV (if that version has it).</p>
+<p class="not">Fields added by official extensions are at the end of the list; they exist only if the extension is installed. In SQL, the app ID is appended to the column name: Subcontracting <code>$1f32a50d-0057-4b95-b5df-cc04d7e89470</code>.</p>
+<p>Primary key: <code>No., Line No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Number that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Line No.</code></td><td>Line number that keeps the lines in order</td><td>Integer</td></tr>
+<tr><td><code>Source Type</code></td><td>Type of record it comes from</td><td>Integer</td></tr>
+<tr><td><code>Source Subtype</code></td><td>Source subtype (document type)</td><td>Option</td></tr>
+<tr><td><code>Source No.</code></td><td>Number of the source or resource</td><td>Code (20)</td></tr>
+<tr><td><code>Source Line No.</code></td><td>Line number in the source</td><td>Integer</td></tr>
+<tr><td><code>Source Subline No.</code></td><td>Subline number in the source</td><td>Integer</td></tr>
+<tr><td><code>Source Document</code></td><td>Source document (0 blank, 1 Sales Order, 4 Sales Return Order, 5 Purchase Order, 8 Purchase Return Order, 9 Inbound Transfer, 10 Outbound Transfer, 11 Prod. Consumption, 12 Prod. Output, 18 Service Order, 20 Assembly Consumption, 21 Assembly Order, 22 Project Usage)</td><td>Enum</td></tr>
+<tr><td><code>Location Code</code></td><td>Location (warehouse) code</td><td>Code (10)</td></tr>
+<tr><td><code>Shelf No.</code></td><td>Where the item is kept on the shelf</td><td>Code (10)</td></tr>
+<tr><td><code>Sorting Sequence No.</code></td><td>Sorting number</td><td>Integer</td></tr>
+<tr><td><code>Item No.</code></td><td>Number of the item card</td><td>Code (20)</td></tr>
+<tr><td><code>Variant Code</code></td><td>Code of the item variant (color, size and so on)</td><td>Code (10)</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td>Code of the unit the quantity is in</td><td>Code (10)</td></tr>
+<tr><td><code>Qty. per Unit of Measure</code></td><td>Base quantity per unit of measure</td><td>Decimal</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Description 2</code></td><td>Second description line</td><td>Text (50)</td></tr>
+<tr><td><code>Quantity</code></td><td>Number of units</td><td>Decimal</td></tr>
+<tr><td><code>Qty. (Base)</code></td><td>Quantity (in base unit)</td><td>Decimal</td></tr>
+<tr><td><code>Shipping Advice</code></td><td>Shipping advice (0 Partial, 1 Complete)</td><td>Enum</td></tr>
+<tr><td><code>Due Date</code></td><td>Date the payment or delivery is due</td><td>Date</td></tr>
+<tr><td><code>Destination Type</code></td><td>Destination type (0 blank, 1 Customer, 2 Vendor, 3 Location, 4 Item, 5 Family, 6 Sales Order)</td><td>Enum</td></tr>
+<tr><td><code>Destination No.</code></td><td>Customer, vendor or location the goods go to</td><td>Code (20)</td></tr>
+<tr><td><code>Whse. Activity No.</code></td><td>Number of the warehouse activity</td><td>Code (20)</td></tr>
+<tr><td><code>Shipping Agent Code</code></td><td>Carrier that ships the goods</td><td>Code (10)</td></tr>
+<tr><td><code>Shipping Agent Service Code</code></td><td>Service level of the carrier, such as overnight</td><td>Code (10)</td></tr>
+<tr><td><code>Shipment Method Code</code></td><td>Delivery terms (Incoterms) code</td><td>Code (10)</td></tr>
+<tr><td><code>Serial No.</code></td><td>Serial number of the individual unit</td><td>Code (50)</td></tr>
+<tr><td><code>Lot No.</code></td><td>Lot (batch) the goods belong to</td><td>Code (50)</td></tr>
+<tr><td><code>Warranty Date</code></td><td>Warranty expiration date</td><td>Date</td></tr>
+<tr><td><code>Expiration Date</code></td><td>End date or expiration date</td><td>Date</td></tr>
+<tr><td><code>Package No.</code></td><td>Package used in item tracking</td><td>Code (50)</td></tr>
+<tr><td><code>Bin Code</code></td><td>Bin (storage place) in the warehouse</td><td>Code (20)</td></tr>
+<tr><td><code>Zone Code</code></td><td>Area of the warehouse</td><td>Code (10)</td></tr>
+<tr><td><code>Action Type</code></td><td>Type of transaction or action (0 blank, 1 Take, 2 Place)</td><td>Enum</td></tr>
+<tr><td><code>Special Equipment Code</code></td><td>Equipment needed for handling, such as a forklift</td><td>Code (10)</td></tr>
+<tr><td><code>Subc. Purchase Line Type</code></td><td>Subcontracting type of the purchase line; added by Subcontracting</td><td>Enum</td></tr>
+<tr><td><code>Transfer WIP Item</code></td><td>Transfer of work in process; added by Subcontracting</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Item No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Variant Code</code></td><td><a href="Item_Variant.html"><code>Item Variant</code></a></td><td>Matches Code; Item No. = Item No.</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td><a href="Item_Unit_of_Measure.html"><code>Item Unit of Measure</code></a></td><td>Matches Code; Item No. = Item No.</td></tr>
+<tr><td><code>Destination No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>Matches No.; when Destination Type = Vendor</td></tr>
+<tr><td><code>Destination No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches No.; when Destination Type = Customer</td></tr>
+<tr><td><code>Destination No.</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Matches Code; when Destination Type = Location</td></tr>
+<tr><td><code>Destination No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>Matches No.; when Destination Type = Item</td></tr>
+<tr><td><code>Destination No.</code></td><td><a href="Sales_Header.html"><code>Sales Header</code></a></td><td>Matches No.; when Destination Type = Sales Order</td></tr>
+<tr><td><code>Destination No.</code></td><td><a href="Family.html"><code>Family</code></a></td><td>Matches No.; when Destination Type = Family</td></tr>
+<tr><td><code>Shipping Agent Code</code></td><td><a href="Shipping_Agent.html"><code>Shipping Agent</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Shipping Agent Service Code</code></td><td><a href="Shipping_Agent_Services.html"><code>Shipping Agent Services</code></a></td><td>Matches Code; Shipping Agent Code = Shipping Agent Code</td></tr>
+<tr><td><code>Shipment Method Code</code></td><td><a href="Shipment_Method.html"><code>Shipment Method</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Bin Code</code></td><td><a href="Bin.html"><code>Bin</code></a></td><td>Matches Code; Location Code = Location Code; Zone Code = Zone Code; when Action Type ≠ Take</td></tr>
+<tr><td><code>Bin Code</code></td><td><a href="Bin_Content.html"><code>Bin Content</code></a></td><td>Matches Bin Code; Location Code = Location Code; Zone Code = Zone Code; when Action Type = Take</td></tr>
+<tr><td><code>Zone Code</code></td><td><a href="Zone.html"><code>Zone</code></a></td><td>Matches Code; Location Code = Location Code</td></tr>
+<tr><td><code>Special Equipment Code</code></td><td><a href="Special_Equipment.html"><code>Special Equipment</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/09-depo.md#posted-invt-put-away-line">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Posted_Invt_Put_away_Line.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

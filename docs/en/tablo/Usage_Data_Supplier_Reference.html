@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Usage Data Supplier Reference table: Supplier references for customers, subscriptions and products | Business Central</title>
+<meta name="description" content="Business Central table Usage Data Supplier Reference: Supplier references for customers, subscriptions and products. Descriptions and types of its 5 fields: Entry No., Supplier No., Supplier Description, Type, Supplier Reference.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Usage_Data_Supplier_Reference.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Usage_Data_Supplier_Reference.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Usage_Data_Supplier_Reference.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Usage Data Supplier Reference", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Usage_Data_Supplier_Reference.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m24">Subscription and Contract Billing</a></nav>
+<h1><code>Usage Data Supplier Reference</code> table</h1>
+<p>Supplier references for customers, subscriptions and products. Part of the Subscription and Contract Billing module in the Business Central database.</p>
+<p class="not">Table number 8015. SQL name: <code>[COMPANY NAME$Usage Data Supplier Reference$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c]</code> (Subscription Billing app).</p>
+<p>Primary key: <code>Entry No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Entry No.</code></td><td>Running number that identifies the entry</td><td>Integer</td></tr>
+<tr><td><code>Supplier No.</code></td><td>Supplier of the usage data</td><td>Code (20)</td></tr>
+<tr><td><code>Supplier Description</code></td><td>Supplier description; FlowField, not in SQL, calculated from Usage Data Supplier</td><td>Text (80)</td></tr>
+<tr><td><code>Type</code></td><td>Kind of record (0 Product, 1 Subscription, 2 Customer)</td><td>Enum</td></tr>
+<tr><td><code>Supplier Reference</code></td><td>Supplier reference</td><td>Text (80)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Supplier No.</code></td><td><a href="Usage_Data_Supplier.html"><code>Usage Data Supplier</code></a></td><td>Matches No.</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Item_Reference.html"><code>Item Reference</code></a>, <a href="Item_Vendor.html"><code>Item Vendor</code></a>, <a href="Imported_Subscription_Line.html"><code>Imported Subscription Line</code></a>, <a href="Subscription_Line.html"><code>Subscription Line</code></a>, <a href="Usage_Data_Generic_Import.html"><code>Usage Data Generic Import</code></a>, <a href="Usage_Data_Supp_Customer.html"><code>Usage Data Supp. Customer</code></a>, <a href="Usage_Data_Supp_Subscription.html"><code>Usage Data Supp. Subscription</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/25-abonelik.md#usage-data-supplier-reference">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Usage_Data_Supplier_Reference.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

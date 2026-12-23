@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ForNAV Peppol Setup table: Settings of the ForNAV Peppol connection | Business Central</title>
+<meta name="description" content="Business Central table ForNAV Peppol Setup: Settings of the ForNAV Peppol connection. Descriptions and types of its 24 fields: PK, Name, Phone No., TermsAccepted, Authorized, Client Id.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/ForNAV_Peppol_Setup.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/ForNAV_Peppol_Setup.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/ForNAV_Peppol_Setup.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ForNAV Peppol Setup", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/ForNAV_Peppol_Setup.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m21">Electronic Documents</a></nav>
+<h1><code>ForNAV Peppol Setup</code> table</h1>
+<p>Settings of the ForNAV Peppol connection. Part of the Electronic Documents module in the Business Central database.</p>
+<p class="not">Table number 6414. SQL name: <code>[COMPANY NAME$ForNAV Peppol Setup$0addc017-80c4-40ad-bac6-5852f4fc4c55]</code> (E-Document Connector - FORNAV app).</p>
+<p>Primary key: <code>PK</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>PK</code></td><td>Primary key</td><td>Guid</td></tr>
+<tr><td><code>Name</code></td><td>Name shown for the record</td><td>Text (100)</td></tr>
+<tr><td><code>Phone No.</code></td><td>Phone</td><td>Text (30)</td></tr>
+<tr><td><code>TermsAccepted</code></td><td>Terms were accepted</td><td>Boolean</td></tr>
+<tr><td><code>Authorized</code></td><td>Authorized</td><td>Boolean</td></tr>
+<tr><td><code>Client Id</code></td><td>Application (client) ID</td><td>Text (100)</td></tr>
+<tr><td><code>Oauth Setup Request Sent</code></td><td>OAuth setup request was sent</td><td>Date</td></tr>
+<tr><td><code>E-Mail</code></td><td>Email address</td><td>Text (80)</td></tr>
+<tr><td><code>Home Page</code></td><td>Website</td><td>Text (255)</td></tr>
+<tr><td><code>Country/Region Code</code></td><td>Country or region in the address</td><td>Code (10)</td></tr>
+<tr><td><code>Add contact information</code></td><td>Include communication information</td><td>Boolean</td></tr>
+<tr><td><code>Contact Person</code></td><td>Name of the contact person</td><td>Text (50)</td></tr>
+<tr><td><code>E-Document Service</code></td><td>E-document service</td><td>Code (20)</td></tr>
+<tr><td><code>Document Sending Profile</code></td><td>How documents are sent: printer, email, e-document</td><td>Code (20)</td></tr>
+<tr><td><code>Status</code></td><td>Stage the record is in (0 Not Published, 1 Published, 2 Published in another company or installation, 3 Offline, 4 Unlicensed, 5 Published by another access point, 6 Waiting for approval by ForNAV, 7 Published by ForNAV using another AAD tenant)</td><td>Option</td></tr>
+<tr><td><code>Demo Company</code></td><td>Demo company</td><td>Boolean</td></tr>
+<tr><td><code>Test</code></td><td>Sandbox environment</td><td>Boolean</td></tr>
+<tr><td><code>Identification Code</code></td><td>Identification code type</td><td>Code (10)</td></tr>
+<tr><td><code>Identification Value</code></td><td>Identifier value</td><td>Text (50)</td></tr>
+<tr><td><code>Address</code></td><td>Street address</td><td>Text (500)</td></tr>
+<tr><td><code>Language</code></td><td>Language</td><td>Text (2)</td></tr>
+<tr><td><code>PublishMsg</code></td><td>Message for publishing</td><td>Blob</td></tr>
+<tr><td><code>SetupNotification</code></td><td>Setup notification</td><td>Blob</td></tr>
+<tr><td><code>SetupNotificationUrl</code></td><td>Link of the setup notification</td><td>Text (50)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>E-Document Service</code></td><td><a href="E_Document_Service.html"><code>E-Document Service</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Document Sending Profile</code></td><td><a href="Document_Sending_Profile.html"><code>Document Sending Profile</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/22-e-belge.md#fornav-peppol-setup">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/ForNAV_Peppol_Setup.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

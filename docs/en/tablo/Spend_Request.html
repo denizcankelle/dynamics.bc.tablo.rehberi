@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Spend Request table: Spend requests (spending approved before posting) | Business Central</title>
+<meta name="description" content="Business Central table Spend Request: Spend requests (spending approved before posting). Descriptions and types of its 44 fields: No., Document Type, Requested By, Status, G/L Account No., Purpose.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Spend_Request.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Spend_Request.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Spend_Request.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Spend Request", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Spend_Request.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m0">Finance and General Ledger</a></nav>
+<h1><code>Spend Request</code> table</h1>
+<p>Spend requests (spending approved before posting). Part of the Finance and General Ledger module in the Business Central database.</p>
+<p class="not">Table number 6840. SQL name: <code>[COMPANY NAME$Spend Request$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Spend Request]</code> in NAV (if that version has it).</p>
+<p class="not">Fields added by official extensions are at the end of the list; they exist only if the extension is installed. In SQL, the app ID is appended to the column name: Expense Agent <code>$66efe10c-8033-403b-a86d-77c0887178ba</code>.</p>
+<p>Primary key: <code>No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Number that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Document Type</code></td><td>Type of document the record belongs to (0 blank, 6900 Travel Request)</td><td>Enum</td></tr>
+<tr><td><code>Requested By</code></td><td>Requested by</td><td>Code (20)</td></tr>
+<tr><td><code>Status</code></td><td>Stage the record is in (0 Open, 1 Submitted, 2 Approved, 3 Rejected, 4 Closed)</td><td>Enum</td></tr>
+<tr><td><code>G/L Account No.</code></td><td>Account in the chart of accounts</td><td>Code (20)</td></tr>
+<tr><td><code>Purpose</code></td><td>Purpose of the spending</td><td>Text (1000)</td></tr>
+<tr><td><code>Currency Code</code></td><td>Currency code (blank: local currency)</td><td>Code (10)</td></tr>
+<tr><td><code>Total Expected Amount</code></td><td>Expected total amount</td><td>Decimal</td></tr>
+<tr><td><code>Currency Exchange Rate</code></td><td>Currency exchange rate</td><td>Decimal</td></tr>
+<tr><td><code>Total Expected Amount (LCY)</code></td><td>Expected total amount, in local currency</td><td>Decimal</td></tr>
+<tr><td><code>Expected Start Date</code></td><td>Expected starting date</td><td>Date</td></tr>
+<tr><td><code>Expected End Date</code></td><td>Expected ending date</td><td>Date</td></tr>
+<tr><td><code>Approved/Rejected by User ID</code></td><td>User who approved or rejected it</td><td>Guid</td></tr>
+<tr><td><code>Approved/Rejected by User Name</code></td><td>Name of the user who approved or rejected</td><td>Code (50)</td></tr>
+<tr><td><code>Approved/Rejected At</code></td><td>Time it was approved or rejected</td><td>DateTime</td></tr>
+<tr><td><code>Closed At</code></td><td>Time closed</td><td>DateTime</td></tr>
+<tr><td><code>Closed By Document No.</code></td><td>Number of the closing document</td><td>Code (20)</td></tr>
+<tr><td><code>Total Spent Amount (LCY)</code></td><td>Total amount spent, in local currency; FlowField, not in SQL, calculated from Spend Request To G/L Link</td><td>Decimal</td></tr>
+<tr><td><code>Total Line Amount (LCY)</code></td><td>Total amount of the lines, in local currency; FlowField, not in SQL, calculated from Spend Request Detail</td><td>Decimal</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td>Value code of shortcut dimension 1</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td>Value code of shortcut dimension 2</td><td>Code (20)</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td>Dimension set number</td><td>Integer</td></tr>
+<tr><td><code>Requested For</code></td><td>Who it is requested for; added by Expense Agent</td><td>Code (20)</td></tr>
+<tr><td><code>Business Justification</code></td><td>Business justification; added by Expense Agent</td><td>Text (2048)</td></tr>
+<tr><td><code>Travel Policy Acknowledgment</code></td><td>Acknowledgment of the travel policy; added by Expense Agent</td><td>Boolean</td></tr>
+<tr><td><code>International Travel</code></td><td>International travel; added by Expense Agent</td><td>Boolean</td></tr>
+<tr><td><code>Origin Country/Region Code</code></td><td>Country/region code of origin; added by Expense Agent</td><td>Code (10)</td></tr>
+<tr><td><code>Dest. Country/Region Code</code></td><td>Destination country/region code; added by Expense Agent</td><td>Code (10)</td></tr>
+<tr><td><code>Expense Location</code></td><td>Place that decides the per diem rates; added by Expense Agent</td><td>Code (20)</td></tr>
+<tr><td><code>Requested For Name</code></td><td>Name of the person it is requested for; FlowField, not in SQL, calculated from Expense User; added by Expense Agent</td><td>Text (100)</td></tr>
+<tr><td><code>Actual Start Date and Time</code></td><td>Actual start date and time; added by Expense Agent</td><td>DateTime</td></tr>
+<tr><td><code>Actual End Date and Time</code></td><td>Actual end date and time; added by Expense Agent</td><td>DateTime</td></tr>
+<tr><td><code>Submitted By Expense User No.</code></td><td>Number of the expense user who submitted it; added by Expense Agent</td><td>Code (20)</td></tr>
+<tr><td><code>Submitted At</code></td><td>Time it was sent; added by Expense Agent</td><td>DateTime</td></tr>
+<tr><td><code>Approval Expense User No.</code></td><td>Number of the approving expense user; added by Expense Agent</td><td>Code (20)</td></tr>
+<tr><td><code>Rejection Reason</code></td><td>Reason for the rejection; added by Expense Agent</td><td>Text (2048)</td></tr>
+<tr><td><code>Approval Expense User Name</code></td><td>Name of the approving expense user; FlowField, not in SQL, calculated from Expense User; added by Expense Agent</td><td>Text (100)</td></tr>
+<tr><td><code>Submitter Comment</code></td><td>Comment from the submitter; added by Expense Agent</td><td>Text (2048)</td></tr>
+<tr><td><code>Approver Expense User No.</code></td><td>Number of the expense user who has to approve it; added by Expense Agent</td><td>Code (20)</td></tr>
+<tr><td><code>Alternate Approver No.</code></td><td>Number of the alternate approver; added by Expense Agent</td><td>Code (20)</td></tr>
+<tr><td><code>Alternate Approver Name</code></td><td>Name of the alternate approver; FlowField, not in SQL, calculated from Expense User; added by Expense Agent</td><td>Text (100)</td></tr>
+<tr><td><code>Primary Approver No.</code></td><td>Number of the primary approver; added by Expense Agent</td><td>Code (20)</td></tr>
+<tr><td><code>Start Time Zone</code></td><td>Time zone of the start time; added by Expense Agent</td><td>Text (180)</td></tr>
+<tr><td><code>End Time Zone</code></td><td>Time zone of the end time; added by Expense Agent</td><td>Text (180)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Requested By</code></td><td><a href="Employee.html"><code>Employee</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>G/L Account No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Approved/Rejected by User ID</code></td><td><a href="User.html"><code>User</code></a></td><td>Matches User Security ID</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 1</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 2</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Matches Dimension Set ID</td></tr>
+<tr><td><code>Requested For</code></td><td><a href="Expense_User.html"><code>Expense User</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Origin Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Dest. Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Expense Location</code></td><td><a href="Expense_Location.html"><code>Expense Location</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Submitted By Expense User No.</code></td><td><a href="Expense_User.html"><code>Expense User</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Approval Expense User No.</code></td><td><a href="Expense_User.html"><code>Expense User</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Approver Expense User No.</code></td><td><a href="Expense_User.html"><code>Expense User</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Alternate Approver No.</code></td><td><a href="Expense_User.html"><code>Expense User</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Primary Approver No.</code></td><td><a href="Expense_User.html"><code>Expense User</code></a></td><td>Matches No.</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Gen_Journal_Line.html"><code>Gen. Journal Line</code></a>, <a href="Posted_Gen_Journal_Line.html"><code>Posted Gen. Journal Line</code></a>, <a href="Spend_Request_Detail.html"><code>Spend Request Detail</code></a>, <a href="Spend_Request_To_G_L_Link.html"><code>Spend Request To G/L Link</code></a>, <a href="Purchase_Header.html"><code>Purchase Header</code></a>, <a href="Purchase_Line.html"><code>Purchase Line</code></a>, <a href="Purch_Inv_Header.html"><code>Purch. Inv. Header</code></a>, <a href="Purch_Inv_Line.html"><code>Purch. Inv. Line</code></a>, <a href="Purch_Cr_Memo_Hdr_.html"><code>Purch. Cr. Memo Hdr.</code></a>, <a href="Purchase_Header_Archive.html"><code>Purchase Header Archive</code></a>, <a href="Purchase_Line_Archive.html"><code>Purchase Line Archive</code></a>, <a href="Expense_Report_Header.html"><code>Expense Report Header</code></a>, <a href="Expense_Report_Line.html"><code>Expense Report Line</code></a>, <a href="Posted_Expense_Report_Header.html"><code>Posted Expense Report Header</code></a>, <a href="Posted_Expense_Report_Line.html"><code>Posted Expense Report Line</code></a>, <a href="Traveler.html"><code>Traveler</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/01-finans.md#spend-request">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Spend_Request.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

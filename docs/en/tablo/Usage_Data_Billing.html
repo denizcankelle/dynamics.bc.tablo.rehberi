@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Usage Data Billing table: Usage data to be billed | Business Central</title>
+<meta name="description" content="Business Central table Usage Data Billing: Usage data to be billed. Descriptions and types of its 36 fields: Entry No., Usage Data Import Entry No., Supplier No., Partner, Subscription Contract No., Subscription Contract Line No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Usage_Data_Billing.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Usage_Data_Billing.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Usage_Data_Billing.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Usage Data Billing", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Usage_Data_Billing.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m24">Subscription and Contract Billing</a></nav>
+<h1><code>Usage Data Billing</code> table</h1>
+<p>Usage data to be billed. Part of the Subscription and Contract Billing module in the Business Central database.</p>
+<p class="not">Table number 8006. SQL name: <code>[COMPANY NAME$Usage Data Billing$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c]</code> (Subscription Billing app).</p>
+<p>Primary key: <code>Entry No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Entry No.</code></td><td>Running number that identifies the entry</td><td>Integer</td></tr>
+<tr><td><code>Usage Data Import Entry No.</code></td><td>Number of the usage data import</td><td>Integer</td></tr>
+<tr><td><code>Supplier No.</code></td><td>Supplier of the usage data</td><td>Code (20)</td></tr>
+<tr><td><code>Partner</code></td><td>Partner (0 Customer, 1 Vendor)</td><td>Enum</td></tr>
+<tr><td><code>Subscription Contract No.</code></td><td>Subscription contract it belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Subscription Contract Line No.</code></td><td>Line number in the subscription contract</td><td>Integer</td></tr>
+<tr><td><code>Subscription Header No.</code></td><td>Subscription number</td><td>Code (20)</td></tr>
+<tr><td><code>Subscription Description</code></td><td>Description of the subscription; FlowField, not in SQL, calculated from Subscription Header</td><td>Text (100)</td></tr>
+<tr><td><code>Subscription Line Entry No.</code></td><td>Entry number of the subscription line</td><td>Integer</td></tr>
+<tr><td><code>Subscription Line Description</code></td><td>Description of the subscription line</td><td>Text (100)</td></tr>
+<tr><td><code>Processing Status</code></td><td>Processing stage (0 None, 1 Ok, 2 Error, 3 Closed)</td><td>Enum</td></tr>
+<tr><td><code>Processing Date</code></td><td>Processing date</td><td>Date</td></tr>
+<tr><td><code>Processing Time</code></td><td>Time processed</td><td>Time</td></tr>
+<tr><td><code>Reason (Preview)</code></td><td>Preview of the error cause</td><td>Text (80)</td></tr>
+<tr><td><code>Reason</code></td><td>Explanation of why it happened</td><td>Blob</td></tr>
+<tr><td><code>Charge Start Date</code></td><td>Starting date of the charged period</td><td>Date</td></tr>
+<tr><td><code>Charge Start Time</code></td><td>Starting time of the charged period; to be removed</td><td>Time</td></tr>
+<tr><td><code>Charge End Date</code></td><td>Ending date of the charged period</td><td>Date</td></tr>
+<tr><td><code>Charge End Time</code></td><td>Ending time of the charged period; to be removed</td><td>Time</td></tr>
+<tr><td><code>Charged Period (Days)</code></td><td>Days charged</td><td>Decimal</td></tr>
+<tr><td><code>Charged Period (Hours)</code></td><td>Hours charged; to be removed</td><td>Decimal</td></tr>
+<tr><td><code>Quantity</code></td><td>Number of units</td><td>Decimal</td></tr>
+<tr><td><code>Unit Cost</code></td><td>Cost of one unit</td><td>Decimal</td></tr>
+<tr><td><code>Cost Amount</code></td><td>Total cost of the quantity</td><td>Decimal</td></tr>
+<tr><td><code>Unit Price</code></td><td>Unit sales price</td><td>Decimal</td></tr>
+<tr><td><code>Amount</code></td><td>Amount, usually in the document currency</td><td>Decimal</td></tr>
+<tr><td><code>Currency Code</code></td><td>Currency code (blank: local currency)</td><td>Code (10)</td></tr>
+<tr><td><code>Usage Base Pricing</code></td><td>Pricing method for usage-based billing (0 None, 1 Usage Quantity, 2 Fixed Quantity, 3 Unit Cost Surcharge)</td><td>Enum</td></tr>
+<tr><td><code>Pricing Unit Cost Surcharge %</code></td><td>Surcharge on the unit cost (%)</td><td>Decimal</td></tr>
+<tr><td><code>Billing Line Entry No.</code></td><td>Entry number of the billing line</td><td>Integer</td></tr>
+<tr><td><code>Document Type</code></td><td>Type of document the record belongs to (0 None, 1 Invoice, 2 Credit Memo, 3 Posted Invoice, 4 Posted Credit Memo)</td><td>Enum</td></tr>
+<tr><td><code>Document No.</code></td><td>Number of the document the record belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Document Line No.</code></td><td>Line in the document it belongs to</td><td>Integer</td></tr>
+<tr><td><code>Rebilling</code></td><td>Rebilling</td><td>Boolean</td></tr>
+<tr><td><code>Product ID</code></td><td>Product ID</td><td>Text (80)</td></tr>
+<tr><td><code>Product Name</code></td><td>Product name</td><td>Text (100)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Subscription Contract No.</code></td><td><a href="Customer_Subscription_Contract.html"><code>Customer Subscription Contract</code></a></td><td>Matches No.; when Partner = Customer</td></tr>
+<tr><td><code>Subscription Contract No.</code></td><td><a href="Vendor_Subscription_Contract.html"><code>Vendor Subscription Contract</code></a></td><td>Matches No.; when Partner = Vendor</td></tr>
+<tr><td><code>Subscription Contract Line No.</code></td><td><a href="Cust_Sub_Contract_Line.html"><code>Cust. Sub. Contract Line</code></a></td><td>Matches Line No.; Subscription Contract No. = Subscription Contract No.; when Partner = Customer</td></tr>
+<tr><td><code>Subscription Contract Line No.</code></td><td><a href="Vend_Sub_Contract_Line.html"><code>Vend. Sub. Contract Line</code></a></td><td>Matches Line No.; Subscription Contract No. = Subscription Contract No.; when Partner = Vendor</td></tr>
+<tr><td><code>Subscription Header No.</code></td><td><a href="Subscription_Header.html"><code>Subscription Header</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Billing Line Entry No.</code></td><td><a href="Billing_Line.html"><code>Billing Line</code></a></td><td>Matches Entry No.; when Partner = Customer; when Document Type = None</td></tr>
+<tr><td><code>Billing Line Entry No.</code></td><td><a href="Billing_Line_Archive.html"><code>Billing Line Archive</code></a></td><td>Matches Entry No.; Document No. = Document No.; when Partner = Customer; when Document Type = Posted Invoice</td></tr>
+<tr><td><code>Document No.</code></td><td><a href="Sales_Header.html"><code>Sales Header</code></a></td><td>Matches No.; when Partner = Customer; when Document Type = Invoice</td></tr>
+<tr><td><code>Document No.</code></td><td><a href="Sales_Invoice_Header.html"><code>Sales Invoice Header</code></a></td><td>Matches No.; when Partner = Customer; when Document Type = Posted Invoice</td></tr>
+<tr><td><code>Document No.</code></td><td><a href="Sales_Cr_Memo_Header.html"><code>Sales Cr.Memo Header</code></a></td><td>Matches No.; when Partner = Customer; when Document Type = Posted Credit Memo</td></tr>
+<tr><td><code>Document No.</code></td><td><a href="Purchase_Header.html"><code>Purchase Header</code></a></td><td>Matches No.; when Partner = Vendor; when Document Type = Invoice</td></tr>
+<tr><td><code>Document No.</code></td><td><a href="Purch_Inv_Header.html"><code>Purch. Inv. Header</code></a></td><td>Matches No.; when Partner = Vendor; when Document Type = Posted Invoice</td></tr>
+<tr><td><code>Document No.</code></td><td><a href="Purch_Cr_Memo_Hdr_.html"><code>Purch. Cr. Memo Hdr.</code></a></td><td>Matches No.; when Partner = Vendor; when Document Type = Posted Credit Memo</td></tr>
+<tr><td><code>Document Line No.</code></td><td><a href="Sales_Line.html"><code>Sales Line</code></a></td><td>Matches Line No.; Document No. = Document No.; when Partner = Customer; when Document Type = Invoice</td></tr>
+<tr><td><code>Document Line No.</code></td><td><a href="Sales_Invoice_Line.html"><code>Sales Invoice Line</code></a></td><td>Matches Line No.; Document No. = Document No.; when Partner = Customer; when Document Type = Posted Invoice</td></tr>
+<tr><td><code>Document Line No.</code></td><td><a href="Sales_Cr_Memo_Line.html"><code>Sales Cr.Memo Line</code></a></td><td>Matches Line No.; Document No. = Document No.; when Partner = Customer; when Document Type = Posted Credit Memo</td></tr>
+<tr><td><code>Document Line No.</code></td><td><a href="Purchase_Line.html"><code>Purchase Line</code></a></td><td>Matches Line No.; Document No. = Document No.; when Partner = Vendor; when Document Type = Invoice</td></tr>
+<tr><td><code>Document Line No.</code></td><td><a href="Purch_Inv_Line.html"><code>Purch. Inv. Line</code></a></td><td>Matches Line No.; Document No. = Document No.; when Partner = Vendor; when Document Type = Posted Invoice</td></tr>
+<tr><td><code>Document Line No.</code></td><td><a href="Purch_Cr_Memo_Line.html"><code>Purch. Cr. Memo Line</code></a></td><td>Matches Line No.; Document No. = Document No.; when Partner = Vendor; when Document Type = Posted Credit Memo</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/25-abonelik.md#usage-data-billing">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Usage_Data_Billing.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

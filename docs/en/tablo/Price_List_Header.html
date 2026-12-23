@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Price List Header table: Price list headers | Business Central</title>
+<meta name="description" content="Business Central table Price List Header: Price list headers. Descriptions and types of its 22 fields: Code, Description, Source Group, Source Type, Source No., Parent Source No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Price_List_Header.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Price_List_Header.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Price_List_Header.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Price List Header", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Price_List_Header.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m6">Pricing and Discounts</a></nav>
+<h1><code>Price List Header</code> table</h1>
+<p>Price list headers. Part of the Pricing and Discounts module in the Business Central database.</p>
+<p class="not">Table number 7000. SQL name: <code>[COMPANY NAME$Price List Header$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Price List Header]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Code</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Code</code></td><td>Short code that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (250)</td></tr>
+<tr><td><code>Source Group</code></td><td>Source group (0 (All), 11 Customer, 21 Vendor, 31 Project)</td><td>Enum</td></tr>
+<tr><td><code>Source Type</code></td><td>Type of record it comes from (0 (All), 10 All Customers, 11 Customer, 12 Customer Price Group, 13 Customer Disc. Group, 20 All Vendors, 21 Vendor, 30 All Projects, 31 Project, 32 Project Task, 50 Campaign, 51 Contact)</td><td>Enum</td></tr>
+<tr><td><code>Source No.</code></td><td>Number of the source or resource</td><td>Code (20)</td></tr>
+<tr><td><code>Parent Source No.</code></td><td>Number of the parent source</td><td>Code (20)</td></tr>
+<tr><td><code>Source ID</code></td><td>SystemId of the source record</td><td>Guid</td></tr>
+<tr><td><code>Price Type</code></td><td>Price type (0 Any, 1 Sale, 2 Purchase)</td><td>Enum</td></tr>
+<tr><td><code>Amount Type</code></td><td>Amount type (0 Price &amp; Discount, 17 Price, 20 Discount)</td><td>Enum</td></tr>
+<tr><td><code>Currency Code</code></td><td>Currency code (blank: local currency)</td><td>Code (10)</td></tr>
+<tr><td><code>Starting Date</code></td><td>First day it is valid or takes place</td><td>Date</td></tr>
+<tr><td><code>Ending Date</code></td><td>Last day it is valid or takes place</td><td>Date</td></tr>
+<tr><td><code>Price Includes VAT</code></td><td>The price already contains VAT</td><td>Boolean</td></tr>
+<tr><td><code>VAT Bus. Posting Gr. (Price)</code></td><td>VAT business posting group used for the price</td><td>Code (20)</td></tr>
+<tr><td><code>Allow Line Disc.</code></td><td>Allow line discount</td><td>Boolean</td></tr>
+<tr><td><code>Allow Invoice Disc.</code></td><td>Allow invoice discount</td><td>Boolean</td></tr>
+<tr><td><code>No. Series</code></td><td>Number series the number was taken from</td><td>Code (20)</td></tr>
+<tr><td><code>Status</code></td><td>Stage the record is in (0 Draft, 1 Active, 2 Inactive)</td><td>Enum</td></tr>
+<tr><td><code>Filter Source No.</code></td><td>Source number of the filter</td><td>Code (20)</td></tr>
+<tr><td><code>Allow Updating Defaults</code></td><td>Allow the defaults to be changed on lines</td><td>Boolean</td></tr>
+<tr><td><code>Assign-to No.</code></td><td>Number of the assigned party</td><td>Code (20)</td></tr>
+<tr><td><code>Assign-to Parent No.</code></td><td>Number of the assigned party&#x27;s parent</td><td>Code (20)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>VAT Bus. Posting Gr. (Price)</code></td><td><a href="VAT_Business_Posting_Group.html"><code>VAT Business Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Assign-to No.</code></td><td><a href="Campaign.html"><code>Campaign</code></a></td><td>Matches No.; when Source Type = Campaign</td></tr>
+<tr><td><code>Assign-to No.</code></td><td><a href="Contact.html"><code>Contact</code></a></td><td>Matches No.; when Source Type = Contact</td></tr>
+<tr><td><code>Assign-to No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches No.; when Source Type = Customer</td></tr>
+<tr><td><code>Assign-to No.</code></td><td><a href="Customer_Discount_Group.html"><code>Customer Discount Group</code></a></td><td>Matches Code; when Source Type = Customer Disc. Group</td></tr>
+<tr><td><code>Assign-to No.</code></td><td><a href="Customer_Price_Group.html"><code>Customer Price Group</code></a></td><td>Matches Code; when Source Type = Customer Price Group</td></tr>
+<tr><td><code>Assign-to No.</code></td><td><a href="Job.html"><code>Job</code></a></td><td>Matches No.; when Source Type = Job</td></tr>
+<tr><td><code>Assign-to No.</code></td><td><a href="Job_Task.html"><code>Job Task</code></a></td><td>Matches Job Task No.; Job No. = Parent Source No.; when Source Type = Job Task</td></tr>
+<tr><td><code>Assign-to No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>Matches No.; when Source Type = Vendor</td></tr>
+<tr><td><code>Assign-to Parent No.</code></td><td><a href="Job.html"><code>Job</code></a></td><td>Matches No.; when Source Type = Job Task</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Sales_Receivables_Setup.html"><code>Sales &amp; Receivables Setup</code></a>, <a href="Purchases_Payables_Setup.html"><code>Purchases &amp; Payables Setup</code></a>, <a href="Price_List_Line.html"><code>Price List Line</code></a>, <a href="Price_Worksheet_Line.html"><code>Price Worksheet Line</code></a>, <a href="Jobs_Setup.html"><code>Jobs Setup</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/07-fiyat.md#price-list-header">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Price_List_Header.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>
