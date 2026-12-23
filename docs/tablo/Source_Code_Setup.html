@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Source Code Setup tablosu: İşlemlere göre kaynak kodu ayarları (tek satır) | Business Central</title>
+<meta name="description" content="Business Central Source Code Setup tablosu: İşlemlere göre kaynak kodu ayarları (tek satır). 53 alanın Türkçe açıklaması ve tipi: Primary Key, Sales, Purchases, Inventory Post Cost, Exchange Rate Adjmt., Post Recognition.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Source_Code_Setup.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Source Code Setup", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Source_Code_Setup.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m19">Genel Tanımlar ve Kurulum</a></nav>
+<h1><code>Source Code Setup</code> tablosu</h1>
+<p>İşlemlere göre kaynak kodu ayarları (tek satır). Business Central veritabanında, Genel Tanımlar ve Kurulum modülünde yer alır.</p>
+<p class="not">Tablo numarası 242. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Source Code Setup$f3552374-a1f2-4356-848e-196002525837]</code> (Business Foundation uygulaması), NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Source Code Setup]</code>.</p>
+<p class="not">Base Application uygulamasının eklediği alanlar: <code>Primary Key</code> dışındaki alanların çoğu. SQL&#x27;de sütun adının sonuna <code>$437dbf0e-84ff-417a-965d-ed2bb9650972</code> eklenir.</p>
+<p class="not">Tablodaki 83 alandan öne çıkan 53 alan listelenir.</p>
+<p>Birincil anahtar: <code>Primary Key</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Primary Key</code></td><td>Birincil anahtar (tabloda tek satır vardır, değeri boştur)</td><td>Code (10)</td></tr>
+<tr><td><code>Sales</code></td><td>Satış belgeleri</td><td>Code (10)</td></tr>
+<tr><td><code>Purchases</code></td><td>Satınalma belgeleri</td><td>Code (10)</td></tr>
+<tr><td><code>Inventory Post Cost</code></td><td>Stok maliyeti muhasebeleştirme</td><td>Code (10)</td></tr>
+<tr><td><code>Exchange Rate Adjmt.</code></td><td>Kur değerleme</td><td>Code (10)</td></tr>
+<tr><td><code>Post Recognition</code></td><td>Tanıma kaydı</td><td>Code (10)</td></tr>
+<tr><td><code>Post Value</code></td><td>Değer kaydı</td><td>Code (10)</td></tr>
+<tr><td><code>Close Income Statement</code></td><td>Gelir tablosu kapatma</td><td>Code (10)</td></tr>
+<tr><td><code>Consolidation</code></td><td>Konsolidasyon</td><td>Code (10)</td></tr>
+<tr><td><code>General Journal</code></td><td>Genel günlük</td><td>Code (10)</td></tr>
+<tr><td><code>Sales Journal</code></td><td>Satış günlüğü</td><td>Code (10)</td></tr>
+<tr><td><code>Purchase Journal</code></td><td>Alış günlüğü</td><td>Code (10)</td></tr>
+<tr><td><code>Cash Receipt Journal</code></td><td>Tahsilat günlüğü</td><td>Code (10)</td></tr>
+<tr><td><code>Payment Journal</code></td><td>Ödeme günlüğü</td><td>Code (10)</td></tr>
+<tr><td><code>Item Journal</code></td><td>Stok günlüğü</td><td>Code (10)</td></tr>
+<tr><td><code>Resource Journal</code></td><td>Kaynak günlüğü</td><td>Code (10)</td></tr>
+<tr><td><code>Job Journal</code></td><td>Proje günlüğü</td><td>Code (10)</td></tr>
+<tr><td><code>Sales Entry Application</code></td><td>Müşteri hareketi kapama</td><td>Code (10)</td></tr>
+<tr><td><code>Purchase Entry Application</code></td><td>Satıcı hareketi kapama</td><td>Code (10)</td></tr>
+<tr><td><code>VAT Settlement</code></td><td>KDV mahsubu</td><td>Code (10)</td></tr>
+<tr><td><code>Item Reclass. Journal</code></td><td>Stok yeniden sınıflama günlüğü</td><td>Code (10)</td></tr>
+<tr><td><code>Phys. Inventory Journal</code></td><td>Sayım günlüğü</td><td>Code (10)</td></tr>
+<tr><td><code>Financially Voided Check</code></td><td>Mali iptali yapılan çek</td><td>Code (10)</td></tr>
+<tr><td><code>Finance Charge Memo</code></td><td>Gecikme faizi belgesi</td><td>Code (10)</td></tr>
+<tr><td><code>Reminder</code></td><td>İhtar</td><td>Code (10)</td></tr>
+<tr><td><code>Deleted Document</code></td><td>Silinen belge</td><td>Code (10)</td></tr>
+<tr><td><code>IC General Journal</code></td><td>Şirketler arası genel günlük</td><td>Code (10)</td></tr>
+<tr><td><code>Unapplied Sales Entry Appln.</code></td><td>Müşteri kapamasını geri alma</td><td>Code (10)</td></tr>
+<tr><td><code>Unapplied Purch. Entry Appln.</code></td><td>Satıcı kapamasını geri alma</td><td>Code (10)</td></tr>
+<tr><td><code>Reversal</code></td><td>Ters kayıt</td><td>Code (10)</td></tr>
+<tr><td><code>Payment Reconciliation Journal</code></td><td>Ödeme mutabakatı günlüğü</td><td>Code (10)</td></tr>
+<tr><td><code>Assembly</code></td><td>Montaj</td><td>Code (10)</td></tr>
+<tr><td><code>Consumption Journal</code></td><td>Sarf günlüğü</td><td>Code (10)</td></tr>
+<tr><td><code>Output Journal</code></td><td>Çıktı günlüğü</td><td>Code (10)</td></tr>
+<tr><td><code>Flushing</code></td><td>Otomatik sarf</td><td>Code (10)</td></tr>
+<tr><td><code>Capacity Journal</code></td><td>Kapasite günlüğü</td><td>Code (10)</td></tr>
+<tr><td><code>Production Journal</code></td><td>Üretim günlüğü</td><td>Code (10)</td></tr>
+<tr><td><code>Production Order</code></td><td>Üretim emri</td><td>Code (10)</td></tr>
+<tr><td><code>Fixed Asset Journal</code></td><td>Duran varlık günlüğü</td><td>Code (10)</td></tr>
+<tr><td><code>Fixed Asset G/L Journal</code></td><td>Duran varlık muhasebe günlüğü</td><td>Code (10)</td></tr>
+<tr><td><code>Insurance Journal</code></td><td>Sigorta günlüğü</td><td>Code (10)</td></tr>
+<tr><td><code>Transfer</code></td><td>Transfer</td><td>Code (10)</td></tr>
+<tr><td><code>Revaluation Journal</code></td><td>Yeniden değerleme günlüğü</td><td>Code (10)</td></tr>
+<tr><td><code>Adjust Cost</code></td><td>Maliyet düzeltme</td><td>Code (10)</td></tr>
+<tr><td><code>Invt. Receipt</code></td><td>Stok girişi</td><td>Code (10)</td></tr>
+<tr><td><code>Invt. Shipment</code></td><td>Stok çıkışı</td><td>Code (10)</td></tr>
+<tr><td><code>Phys. Invt. Orders</code></td><td>Sayım emirleri</td><td>Code (10)</td></tr>
+<tr><td><code>Whse. Item Journal</code></td><td>Depo stok günlüğü</td><td>Code (10)</td></tr>
+<tr><td><code>Whse. Phys. Invt. Journal</code></td><td>Depo sayım günlüğü</td><td>Code (10)</td></tr>
+<tr><td><code>Whse. Put-away</code></td><td>Depo yerleştirme</td><td>Code (10)</td></tr>
+<tr><td><code>Whse. Pick</code></td><td>Depo toplama</td><td>Code (10)</td></tr>
+<tr><td><code>Whse. Movement</code></td><td>Depo taşıma</td><td>Code (10)</td></tr>
+<tr><td><code>Service Management</code></td><td>Servis yönetimi</td><td>Code (10)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Sales</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Purchases</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Inventory Post Cost</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Exchange Rate Adjmt.</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Post Recognition</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Post Value</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Close Income Statement</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Consolidation</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>General Journal</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Sales Journal</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Purchase Journal</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Cash Receipt Journal</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Payment Journal</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Item Journal</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Resource Journal</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Job Journal</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Sales Entry Application</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Purchase Entry Application</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>VAT Settlement</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Item Reclass. Journal</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Phys. Inventory Journal</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Financially Voided Check</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Finance Charge Memo</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Reminder</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Deleted Document</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>IC General Journal</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Unapplied Sales Entry Appln.</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Unapplied Purch. Entry Appln.</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Reversal</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Payment Reconciliation Journal</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Assembly</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Consumption Journal</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Output Journal</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Flushing</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Capacity Journal</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Production Journal</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Production Order</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Fixed Asset Journal</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Fixed Asset G/L Journal</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Insurance Journal</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Transfer</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Revaluation Journal</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Adjust Cost</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Invt. Receipt</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Invt. Shipment</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Phys. Invt. Orders</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Whse. Item Journal</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Whse. Phys. Invt. Journal</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Whse. Put-away</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Whse. Pick</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Whse. Movement</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Service Management</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/20-genel.md#source-code-setup">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

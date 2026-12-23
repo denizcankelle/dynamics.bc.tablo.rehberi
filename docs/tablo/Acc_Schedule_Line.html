@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Acc. Schedule Line tablosu: Mali rapor satır tanımının satırları | Business Central</title>
+<meta name="description" content="Business Central Acc. Schedule Line tablosu: Mali rapor satır tanımının satırları. 39 alanın Türkçe açıklaması ve tipi: Schedule Name, Line No., Row No., Description, Totaling, Totaling Type.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Acc_Schedule_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Acc. Schedule Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Acc_Schedule_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m0">Finans ve Genel Muhasebe</a></nav>
+<h1><code>Acc. Schedule Line</code> tablosu</h1>
+<p>Mali rapor satır tanımının satırları. Business Central veritabanında, Finans ve Genel Muhasebe modülünde yer alır.</p>
+<p class="not">Tablo numarası 85. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Acc_ Schedule Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Acc_ Schedule Line]</code>.</p>
+<p>Birincil anahtar: <code>Schedule Name, Line No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Schedule Name</code></td><td>Satır tanımı adı</td><td>Code (10)</td></tr>
+<tr><td><code>Line No.</code></td><td>Satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Row No.</code></td><td>Satırın raporda görünen numarası</td><td>Code (10)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Totaling</code></td><td>Toplanacak hesap aralığı</td><td>Text (250)</td></tr>
+<tr><td><code>Totaling Type</code></td><td>Toplama türü (0 Kayıt hesapları, 1 Toplam hesapları, 2 Formül, 5 Yüzde matrahını belirle, 6 Maliyet türü, 7 Maliyet türü toplamı, 8 Nakit akışı kayıt hesapları, 9 Nakit akışı toplam hesapları, 10 Hesap kategorisi)</td><td>Enum</td></tr>
+<tr><td><code>New Page</code></td><td>Raporda yeni sayfadan başla</td><td>Boolean</td></tr>
+<tr><td><code>Indentation</code></td><td>Girinti düzeyi</td><td>Integer</td></tr>
+<tr><td><code>Date Filter</code></td><td>Tarih süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Date</td></tr>
+<tr><td><code>Dimension 1 Filter</code></td><td>1. boyut süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (20)</td></tr>
+<tr><td><code>Dimension 2 Filter</code></td><td>2. boyut süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (20)</td></tr>
+<tr><td><code>G/L Budget Filter</code></td><td>Muhasebe bütçesi süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (10)</td></tr>
+<tr><td><code>Business Unit Filter</code></td><td>İş birimi süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (20)</td></tr>
+<tr><td><code>Show</code></td><td>Gösterim koşulu (0 Evet, 1 Hayır, 2 Sıfırdan farklı sütun varsa, 3 Bakiye artıysa, 4 Bakiye eksiyse)</td><td>Enum</td></tr>
+<tr><td><code>Dimension 3 Filter</code></td><td>3. boyut süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (20)</td></tr>
+<tr><td><code>Dimension 4 Filter</code></td><td>4. boyut süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (20)</td></tr>
+<tr><td><code>Dimension 1 Totaling</code></td><td>1. boyut toplamı</td><td>Text (250)</td></tr>
+<tr><td><code>Dimension 2 Totaling</code></td><td>2. boyut toplamı</td><td>Text (250)</td></tr>
+<tr><td><code>Dimension 3 Totaling</code></td><td>3. boyut toplamı</td><td>Text (250)</td></tr>
+<tr><td><code>Dimension 4 Totaling</code></td><td>4. boyut toplamı</td><td>Text (250)</td></tr>
+<tr><td><code>Bold</code></td><td>Kalın</td><td>Boolean</td></tr>
+<tr><td><code>Italic</code></td><td>İtalik</td><td>Boolean</td></tr>
+<tr><td><code>Underline</code></td><td>Altı çizili</td><td>Boolean</td></tr>
+<tr><td><code>Show Opposite Sign</code></td><td>Ters işaretle göster</td><td>Boolean</td></tr>
+<tr><td><code>Row Type</code></td><td>Satır türü (0 Net değişim, 1 Tarih itibarıyla bakiye, 2 Açılış bakiyesi)</td><td>Option</td></tr>
+<tr><td><code>Amount Type</code></td><td>Tutar türü (0 Net tutar, 1 Borç tutarı, 2 Alacak tutarı)</td><td>Enum</td></tr>
+<tr><td><code>Double Underline</code></td><td>Çift altı çizili</td><td>Boolean</td></tr>
+<tr><td><code>Hide Currency Symbol</code></td><td>Para birimi simgesini gizle</td><td>Boolean</td></tr>
+<tr><td><code>Dimension 5 Filter</code></td><td>5. boyut süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Text (250)</td></tr>
+<tr><td><code>Dimension 6 Filter</code></td><td>6. boyut süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Text (250)</td></tr>
+<tr><td><code>Dimension 7 Filter</code></td><td>7. boyut süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Text (250)</td></tr>
+<tr><td><code>Dimension 8 Filter</code></td><td>8. boyut süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Text (250)</td></tr>
+<tr><td><code>Internal Description</code></td><td>İç açıklama</td><td>Text (500)</td></tr>
+<tr><td><code>Cash Flow Forecast Filter</code></td><td>Nakit akışı tahmini süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (20)</td></tr>
+<tr><td><code>Cost Center Filter</code></td><td>Maliyet merkezi süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (20)</td></tr>
+<tr><td><code>Cost Object Filter</code></td><td>Maliyet nesnesi süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (20)</td></tr>
+<tr><td><code>Cost Center Totaling</code></td><td>Maliyet merkezi toplamı</td><td>Text (80)</td></tr>
+<tr><td><code>Cost Object Totaling</code></td><td>Maliyet nesnesi toplamı</td><td>Text (80)</td></tr>
+<tr><td><code>Cost Budget Filter</code></td><td>Maliyet bütçesi süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (10)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Schedule Name</code></td><td><a href="Acc_Schedule_Name.html"><code>Acc. Schedule Name</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>Totaling</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir; Totaling Type = Posting Accounts iken</td></tr>
+<tr><td><code>Totaling</code></td><td><a href="G_L_Account_Category.html"><code>G/L Account Category</code></a></td><td>Entry No. ile eşleşir; Totaling Type = Account Category iken</td></tr>
+<tr><td><code>Totaling</code></td><td><a href="Cash_Flow_Account.html"><code>Cash Flow Account</code></a></td><td>No. ile eşleşir; Totaling Type = Cash Flow Entry Accounts iken</td></tr>
+<tr><td><code>Totaling</code></td><td><a href="Cost_Type.html"><code>Cost Type</code></a></td><td>No. ile eşleşir; Totaling Type = Cost Type iken</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/01-finans.md#acc-schedule-line">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

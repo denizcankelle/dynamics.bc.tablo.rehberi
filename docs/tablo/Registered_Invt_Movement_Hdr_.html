@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Registered Invt. Movement Hdr. tablosu: Kaydedilmiş stok taşıma başlıkları | Business Central</title>
+<meta name="description" content="Business Central Registered Invt. Movement Hdr. tablosu: Kaydedilmiş stok taşıma başlıkları. 20 alanın Türkçe açıklaması ve tipi: No., Location Code, Assigned User ID, Assignment Date, Assignment Time, Registering Date.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Registered_Invt_Movement_Hdr_.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Registered Invt. Movement Hdr.", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Registered_Invt_Movement_Hdr_.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m8">Depo Yönetimi</a></nav>
+<h1><code>Registered Invt. Movement Hdr.</code> tablosu</h1>
+<p>Kaydedilmiş stok taşıma başlıkları. Business Central veritabanında, Depo Yönetimi modülünde yer alır.</p>
+<p class="not">Tablo numarası 7344. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Registered Invt_ Movement Hdr_$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Registered Invt_ Movement Hdr_]</code>.</p>
+<p>Birincil anahtar: <code>No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Numara</td><td>Code (20)</td></tr>
+<tr><td><code>Location Code</code></td><td>Lokasyon (depo) kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Assigned User ID</code></td><td>Atanan kullanıcı</td><td>Code (50)</td></tr>
+<tr><td><code>Assignment Date</code></td><td>Atama tarihi</td><td>Date</td></tr>
+<tr><td><code>Assignment Time</code></td><td>Atama saati</td><td>Time</td></tr>
+<tr><td><code>Registering Date</code></td><td>Depo kayıt tarihi</td><td>Date</td></tr>
+<tr><td><code>No. Series</code></td><td>Numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Comment</code></td><td>Yorum var mı; FlowField, SQL&#x27;de yok, kaynağı Warehouse Comment Line</td><td>Boolean</td></tr>
+<tr><td><code>Invt. Movement No.</code></td><td>Stok taşıma numarası</td><td>Code (20)</td></tr>
+<tr><td><code>No. Printed</code></td><td>Yazdırılma sayısı</td><td>Integer</td></tr>
+<tr><td><code>Posting Date</code></td><td>Kayıt (muhasebeleştirme) tarihi</td><td>Date</td></tr>
+<tr><td><code>Source No.</code></td><td>Kaynak numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Source Document</code></td><td>Kaynak belge (0 boş, 1 Satış siparişi, 4 Satış iade siparişi, 5 Satınalma siparişi, 8 Satınalma iade siparişi, 9 Giriş transferi, 10 Çıkış transferi, 11 Üretim sarfı, 12 Üretim çıktısı, 18 Servis siparişi, 20 Montaj sarfı, 21 Montaj emri, 22 Proje kullanımı)</td><td>Enum</td></tr>
+<tr><td><code>Source Type</code></td><td>Kaynak türü</td><td>Integer</td></tr>
+<tr><td><code>Source Subtype</code></td><td>Kaynak alt türü (belge türü)</td><td>Option</td></tr>
+<tr><td><code>Destination Type</code></td><td>Varış türü (0 boş, 1 Müşteri, 2 Satıcı, 3 Lokasyon, 4 Stok, 5 Üretim ailesi, 6 Satış siparişi)</td><td>Enum</td></tr>
+<tr><td><code>Destination No.</code></td><td>Varış numarası</td><td>Code (20)</td></tr>
+<tr><td><code>External Document No.</code></td><td>Dış belge numarası</td><td>Code (35)</td></tr>
+<tr><td><code>Shipment Date</code></td><td>Sevk tarihi</td><td>Date</td></tr>
+<tr><td><code>External Document No.2</code></td><td>İkinci dış belge numarası</td><td>Code (35)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Assigned User ID</code></td><td><a href="Warehouse_Employee.html"><code>Warehouse Employee</code></a></td><td>anahtarla eşleşir; Location Code = Location Code</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="Purch_Rcpt_Header.html"><code>Purch. Rcpt. Header</code></a></td><td>No. ile eşleşir; No. = Source No.; Source Type = 120 iken</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="Sales_Shipment_Header.html"><code>Sales Shipment Header</code></a></td><td>No. ile eşleşir; No. = Source No.; Source Type = 110 iken</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="Return_Shipment_Header.html"><code>Return Shipment Header</code></a></td><td>No. ile eşleşir; No. = Source No.; Source Type = 6650 iken</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="Return_Receipt_Header.html"><code>Return Receipt Header</code></a></td><td>No. ile eşleşir; No. = Source No.; Source Type = 6660 iken</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="Transfer_Shipment_Header.html"><code>Transfer Shipment Header</code></a></td><td>No. ile eşleşir; No. = Source No.; Source Type = 5744 iken</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="Transfer_Receipt_Header.html"><code>Transfer Receipt Header</code></a></td><td>No. ile eşleşir; No. = Source No.; Source Type = 5746 iken</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="Assembly_Header.html"><code>Assembly Header</code></a></td><td>No. ile eşleşir; No. = Source No.; Source Type = 900 iken</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="Production_Order.html"><code>Production Order</code></a></td><td>No. ile eşleşir; No. = Source No.; Source Type = 5405 iken</td></tr>
+<tr><td><code>Destination No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>No. ile eşleşir; Destination Type = Vendor iken</td></tr>
+<tr><td><code>Destination No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>No. ile eşleşir; Destination Type = Customer iken</td></tr>
+<tr><td><code>Destination No.</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Code ile eşleşir; Destination Type = Location iken</td></tr>
+<tr><td><code>Destination No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>No. ile eşleşir; Destination Type = Item iken</td></tr>
+<tr><td><code>Destination No.</code></td><td><a href="Sales_Header.html"><code>Sales Header</code></a></td><td>No. ile eşleşir; Destination Type = Sales Order iken</td></tr>
+<tr><td><code>Destination No.</code></td><td><a href="Family.html"><code>Family</code></a></td><td>No. ile eşleşir; Destination Type = Family iken</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/09-depo.md#registered-invt-movement-hdr">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

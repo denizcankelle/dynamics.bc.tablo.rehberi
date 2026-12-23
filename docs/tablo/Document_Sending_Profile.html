@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Document Sending Profile tablosu: Belge gönderme profilleri (yazıcı, e-posta, elektronik belge) | Business Central</title>
+<meta name="description" content="Business Central Document Sending Profile tablosu: Belge gönderme profilleri (yazıcı, e-posta, elektronik belge). 16 alanın Türkçe açıklaması ve tipi: Code, Description, Printer, E-Mail, E-Mail Attachment, E-Mail Format.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Document_Sending_Profile.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Document Sending Profile", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Document_Sending_Profile.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m19">Genel Tanımlar ve Kurulum</a></nav>
+<h1><code>Document Sending Profile</code> tablosu</h1>
+<p>Belge gönderme profilleri (yazıcı, e-posta, elektronik belge). Business Central veritabanında, Genel Tanımlar ve Kurulum modülünde yer alır.</p>
+<p class="not">Tablo numarası 60. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Document Sending Profile$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Document Sending Profile]</code>.</p>
+<p class="not">Base Application uygulamasının eklediği alanlar: <code>Electronic Service Flow</code>. SQL&#x27;de sütun adının sonuna <code>$437dbf0e-84ff-417a-965d-ed2bb9650972</code> eklenir.</p>
+<p>Birincil anahtar: <code>Code</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Code</code></td><td>Kod</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Printer</code></td><td>Yazıcı kullanımı (0 Hayır, 1 Evet (ayarları sor), 2 Evet (varsayılan ayarlarla))</td><td>Option</td></tr>
+<tr><td><code>E-Mail</code></td><td>E-posta ile gönderme (0 Hayır, 1 Evet (ayarları sor), 2 Evet (varsayılan ayarlarla))</td><td>Option</td></tr>
+<tr><td><code>E-Mail Attachment</code></td><td>E-posta eki (0 PDF, 1 Elektronik belge, 2 PDF ve elektronik belge)</td><td>Enum</td></tr>
+<tr><td><code>E-Mail Format</code></td><td>E-posta biçimi</td><td>Code (20)</td></tr>
+<tr><td><code>Disk</code></td><td>Dosyaya kaydetme (0 Hayır, 1 PDF, 2 Elektronik belge, 3 PDF ve elektronik belge)</td><td>Enum</td></tr>
+<tr><td><code>Disk Format</code></td><td>Dosya biçimi</td><td>Code (20)</td></tr>
+<tr><td><code>Electronic Document</code></td><td>Elektronik belge</td><td>Enum</td></tr>
+<tr><td><code>Electronic Format</code></td><td>Elektronik belge biçimi</td><td>Code (20)</td></tr>
+<tr><td><code>Default</code></td><td>Varsayılan</td><td>Boolean</td></tr>
+<tr><td><code>Send To</code></td><td>Gönderim yolu (0 Disk, 1 E-posta, 2 Yazdır, 3 Elektronik belge)</td><td>Enum</td></tr>
+<tr><td><code>Usage</code></td><td>Kullanım yeri (0 Satış faturası, 1 Satış alacak dekontu, 3 Servis faturası, 4 Servis alacak dekontu, 5 Proje teklifi)</td><td>Enum</td></tr>
+<tr><td><code>One Related Party Selected</code></td><td>Tek taraf seçildi</td><td>Boolean</td></tr>
+<tr><td><code>Combine Email Documents</code></td><td>E-posta belgelerini birleştir</td><td>Boolean</td></tr>
+<tr><td><code>Electronic Service Flow</code></td><td>E-belge gönderen iş akışı kodu</td><td>Code (20)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>E-Mail Format</code></td><td><a href="Electronic_Document_Format.html"><code>Electronic Document Format</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Disk Format</code></td><td><a href="Electronic_Document_Format.html"><code>Electronic Document Format</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Electronic Format</code></td><td><a href="Electronic_Document_Format.html"><code>Electronic Document Format</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Electronic Service Flow</code></td><td><a href="Workflow.html"><code>Workflow</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Customer.html"><code>Customer</code></a>, <a href="Customer_Templ_.html"><code>Customer Templ.</code></a>, <a href="Vendor.html"><code>Vendor</code></a>, <a href="Vendor_Templ_.html"><code>Vendor Templ.</code></a>, <a href="Location.html"><code>Location</code></a>, <a href="E_Document.html"><code>E-Document</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/20-genel.md#document-sending-profile">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

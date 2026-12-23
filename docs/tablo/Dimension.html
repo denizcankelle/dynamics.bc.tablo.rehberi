@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dimension tablosu: Boyut tanımları (departman, proje, bölge vb.) | Business Central</title>
+<meta name="description" content="Business Central Dimension tablosu: Boyut tanımları (departman, proje, bölge vb.). 9 alanın Türkçe açıklaması ve tipi: Code, Name, Code Caption, Filter Caption, Description, Blocked.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Dimension.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Dimension", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Dimension.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m0">Finans ve Genel Muhasebe</a></nav>
+<h1><code>Dimension</code> tablosu</h1>
+<p>Boyut tanımları (departman, proje, bölge vb.). Business Central veritabanında, Finans ve Genel Muhasebe modülünde yer alır.</p>
+<p class="not">Tablo numarası 348. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Dimension$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Dimension]</code>.</p>
+<p>Birincil anahtar: <code>Code</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Code</code></td><td>Kod</td><td>Code (20)</td></tr>
+<tr><td><code>Name</code></td><td>Ad</td><td>Text (30)</td></tr>
+<tr><td><code>Code Caption</code></td><td>Kod alanının başlığı</td><td>Text (80)</td></tr>
+<tr><td><code>Filter Caption</code></td><td>Süzgeç alanının başlığı</td><td>Text (80)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Blocked</code></td><td>Bloke</td><td>Boolean</td></tr>
+<tr><td><code>Consolidation Code</code></td><td>Konsolidasyon kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Map-to IC Dimension Code</code></td><td>Eşlenen şirketler arası boyut kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Last Modified Date Time</code></td><td>Son değişiklik tarihi ve saati</td><td>DateTime</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Map-to IC Dimension Code</code></td><td><a href="IC_Dimension.html"><code>IC Dimension</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="General_Ledger_Setup.html"><code>General Ledger Setup</code></a>, <a href="G_L_Budget_Name.html"><code>G/L Budget Name</code></a>, <a href="Dimension_Value.html"><code>Dimension Value</code></a>, <a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a>, <a href="Default_Dimension.html"><code>Default Dimension</code></a>, <a href="Dimension_Combination.html"><code>Dimension Combination</code></a>, <a href="Dimension_Value_Combination.html"><code>Dimension Value Combination</code></a>, <a href="Dimension_Translation.html"><code>Dimension Translation</code></a>, <a href="Analysis_View.html"><code>Analysis View</code></a>, <a href="Analysis_View_Filter.html"><code>Analysis View Filter</code></a>, <a href="Sales_Receivables_Setup.html"><code>Sales &amp; Receivables Setup</code></a>, <a href="Item_Budget_Name.html"><code>Item Budget Name</code></a>, <a href="Item_Analysis_View.html"><code>Item Analysis View</code></a>, <a href="Job_Task_Dimension.html"><code>Job Task Dimension</code></a>, <a href="Cost_Accounting_Setup.html"><code>Cost Accounting Setup</code></a>, <a href="IC_Dimension.html"><code>IC Dimension</code></a>, <a href="IC_Dimension_Value.html"><code>IC Dimension Value</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/01-finans.md#dimension">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

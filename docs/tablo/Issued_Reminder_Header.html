@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Issued Reminder Header tablosu: Kesinleşen ihtar başlıkları | Business Central</title>
+<meta name="description" content="Business Central Issued Reminder Header tablosu: Kesinleşen ihtar başlıkları. 60 alanın Türkçe açıklaması ve tipi: No., Customer No., Name, Name 2, Address, Address 2.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Issued_Reminder_Header.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Issued Reminder Header", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Issued_Reminder_Header.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m1">Müşteri ve Alacaklar</a></nav>
+<h1><code>Issued Reminder Header</code> tablosu</h1>
+<p>Kesinleşen ihtar başlıkları. Business Central veritabanında, Müşteri ve Alacaklar modülünde yer alır.</p>
+<p class="not">Tablo numarası 297. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Issued Reminder Header$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Issued Reminder Header]</code>.</p>
+<p>Birincil anahtar: <code>No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Numara</td><td>Code (20)</td></tr>
+<tr><td><code>Customer No.</code></td><td>Müşteri numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Name</code></td><td>Ad</td><td>Text (100)</td></tr>
+<tr><td><code>Name 2</code></td><td>Adın devamı</td><td>Text (50)</td></tr>
+<tr><td><code>Address</code></td><td>Adres</td><td>Text (100)</td></tr>
+<tr><td><code>Address 2</code></td><td>Adresin devamı</td><td>Text (50)</td></tr>
+<tr><td><code>Post Code</code></td><td>Posta kodu</td><td>Code (20)</td></tr>
+<tr><td><code>City</code></td><td>İl/ilçe</td><td>Text (30)</td></tr>
+<tr><td><code>County</code></td><td>Bölge/eyalet</td><td>Text (30)</td></tr>
+<tr><td><code>Country/Region Code</code></td><td>Ülke/bölge kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Language Code</code></td><td>Dil kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Currency Code</code></td><td>Para birimi kodu (boş: yerel para birimi)</td><td>Code (10)</td></tr>
+<tr><td><code>Contact</code></td><td>İlgili kişi</td><td>Text (100)</td></tr>
+<tr><td><code>Your Reference</code></td><td>Karşı tarafın referansı</td><td>Text (35)</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td>1. kısayol boyutu değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td>2. kısayol boyutu değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Customer Posting Group</code></td><td>Müşteri muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Gen. Bus. Posting Group</code></td><td>Genel iş muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>VAT Registration No.</code></td><td>Vergi kimlik numarası (KDV sicil no)</td><td>Text (20)</td></tr>
+<tr><td><code>Reason Code</code></td><td>Neden kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Posting Date</code></td><td>Kayıt (muhasebeleştirme) tarihi</td><td>Date</td></tr>
+<tr><td><code>Document Date</code></td><td>Belge tarihi</td><td>Date</td></tr>
+<tr><td><code>Due Date</code></td><td>Vade tarihi</td><td>Date</td></tr>
+<tr><td><code>Reminder Terms Code</code></td><td>İhtar koşulu kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Fin. Charge Terms Code</code></td><td>Gecikme faizi koşulu kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Interest Posted</code></td><td>Faiz muhasebeleşti</td><td>Boolean</td></tr>
+<tr><td><code>Additional Fee Posted</code></td><td>Ek ücret muhasebeleşti</td><td>Boolean</td></tr>
+<tr><td><code>Reminder Level</code></td><td>İhtar düzeyi</td><td>Integer</td></tr>
+<tr><td><code>Posting Description</code></td><td>Kayıt açıklaması</td><td>Text (100)</td></tr>
+<tr><td><code>Comment</code></td><td>Yorum var mı; FlowField, SQL&#x27;de yok, kaynağı Reminder Comment Line</td><td>Boolean</td></tr>
+<tr><td><code>Remaining Amount</code></td><td>Kalan tutar; FlowField, SQL&#x27;de yok, kaynağı Issued Reminder Line</td><td>Decimal</td></tr>
+<tr><td><code>Interest Amount</code></td><td>Faiz tutarı; FlowField, SQL&#x27;de yok, kaynağı Issued Reminder Line</td><td>Decimal</td></tr>
+<tr><td><code>Additional Fee</code></td><td>Ek ücret; FlowField, SQL&#x27;de yok, kaynağı Issued Reminder Line</td><td>Decimal</td></tr>
+<tr><td><code>VAT Amount</code></td><td>KDV tutarı; FlowField, SQL&#x27;de yok, kaynağı Issued Reminder Line</td><td>Decimal</td></tr>
+<tr><td><code>No. Printed</code></td><td>Yazdırılma sayısı</td><td>Integer</td></tr>
+<tr><td><code>User ID</code></td><td>Kullanıcı</td><td>Code (50)</td></tr>
+<tr><td><code>No. Series</code></td><td>Numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Pre-Assigned No. Series</code></td><td>Taslak belgenin numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Pre-Assigned No.</code></td><td>Taslak belge numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Source Code</code></td><td>Kaynak kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Tax Area Code</code></td><td>Satış vergisi bölgesi kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Tax Liable</code></td><td>Satış vergisine tabi mi</td><td>Boolean</td></tr>
+<tr><td><code>VAT Bus. Posting Group</code></td><td>KDV iş muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Add. Fee per Line</code></td><td>Satır başına ek ücret; FlowField, SQL&#x27;de yok, kaynağı Issued Reminder Line</td><td>Decimal</td></tr>
+<tr><td><code>VAT Reporting Date</code></td><td>KDV raporlama tarihi</td><td>Date</td></tr>
+<tr><td><code>Canceled</code></td><td>İptal edildi</td><td>Boolean</td></tr>
+<tr><td><code>Canceled By</code></td><td>İptal eden kullanıcı</td><td>Code (50)</td></tr>
+<tr><td><code>Canceled Date</code></td><td>İptal tarihi</td><td>Date</td></tr>
+<tr><td><code>Canceled By Document No.</code></td><td>İptal eden belge numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Format Region</code></td><td>Sayı ve tarih biçimi bölgesi</td><td>Text (80)</td></tr>
+<tr><td><code>Email Text</code></td><td>E-posta metni</td><td>Blob</td></tr>
+<tr><td><code>Sent For Current Level</code></td><td>Bu düzey için gönderildi</td><td>Boolean</td></tr>
+<tr><td><code>Last Email Sent Date Time</code></td><td>Son e-posta gönderim zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Total Email Sent Count</code></td><td>Gönderilen toplam e-posta sayısı</td><td>Integer</td></tr>
+<tr><td><code>Last Level Email Sent Count</code></td><td>Son düzeyde gönderilen e-posta sayısı</td><td>Integer</td></tr>
+<tr><td><code>Email Sent Level</code></td><td>E-posta gönderilen düzey</td><td>Integer</td></tr>
+<tr><td><code>Failed Email Outbox Entry No.</code></td><td>Gönderilemeyen e-postanın kayıt numarası</td><td>BigInteger</td></tr>
+<tr><td><code>Company Bank Account Code</code></td><td>Şirketin banka hesabı kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td>Boyut kümesi numarası</td><td>Integer</td></tr>
+<tr><td><code>Reminder Automation Code</code></td><td>İhtar otomasyonu kodu</td><td>Code (50)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Customer No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Post Code</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>anahtarla eşleşir</td></tr>
+<tr><td><code>City</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>City ile eşleşir</td></tr>
+<tr><td><code>Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Language Code</code></td><td><a href="Language.html"><code>Language</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 1</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 2</td></tr>
+<tr><td><code>Customer Posting Group</code></td><td><a href="Customer_Posting_Group.html"><code>Customer Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Gen. Bus. Posting Group</code></td><td><a href="Gen_Business_Posting_Group.html"><code>Gen. Business Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Reason Code</code></td><td><a href="Reason_Code.html"><code>Reason Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Reminder Terms Code</code></td><td><a href="Reminder_Terms.html"><code>Reminder Terms</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Fin. Charge Terms Code</code></td><td><a href="Finance_Charge_Terms.html"><code>Finance Charge Terms</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Reminder Level</code></td><td><a href="Reminder_Level.html"><code>Reminder Level</code></a></td><td>No. ile eşleşir; Reminder Terms Code = Reminder Terms Code</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Pre-Assigned No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Source Code</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Tax Area Code</code></td><td><a href="Tax_Area.html"><code>Tax Area</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>VAT Bus. Posting Group</code></td><td><a href="VAT_Business_Posting_Group.html"><code>VAT Business Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Company Bank Account Code</code></td><td><a href="Bank_Account.html"><code>Bank Account</code></a></td><td>No. ile eşleşir; Currency Code = Currency Code</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Dimension Set ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Issued_Reminder_Line.html"><code>Issued Reminder Line</code></a>, <a href="Reminder_Fin_Charge_Entry.html"><code>Reminder/Fin. Charge Entry</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/02-musteri.md#issued-reminder-header">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

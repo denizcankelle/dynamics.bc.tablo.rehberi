@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Human Resource Comment Line tablosu: İnsan kaynakları yorumları | Business Central</title>
+<meta name="description" content="Business Central Human Resource Comment Line tablosu: İnsan kaynakları yorumları. 8 alanın Türkçe açıklaması ve tipi: Table Name, No., Table Line No., Alternative Address Code, Line No., Date.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Human_Resource_Comment_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Human Resource Comment Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Human_Resource_Comment_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m13">İnsan Kaynakları</a></nav>
+<h1><code>Human Resource Comment Line</code> tablosu</h1>
+<p>İnsan kaynakları yorumları. Business Central veritabanında, İnsan Kaynakları modülünde yer alır.</p>
+<p class="not">Tablo numarası 5208. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Human Resource Comment Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Human Resource Comment Line]</code>.</p>
+<p>Birincil anahtar: <code>Table Name, No., Table Line No., Alternative Address Code, Line No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Table Name</code></td><td>Yorumun ait olduğu tablo (0 Çalışan, 1 Alternatif adres, 2 Çalışan yeterliliği, 3 Çalışan yakını, 4 Çalışan devamsızlığı, 5 Zimmet bilgisi, 6 Gizli bilgi)</td><td>Enum</td></tr>
+<tr><td><code>No.</code></td><td>Numara</td><td>Code (20)</td></tr>
+<tr><td><code>Table Line No.</code></td><td>Tablodaki satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Alternative Address Code</code></td><td>Alternatif adres kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Line No.</code></td><td>Satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Date</code></td><td>Tarih</td><td>Date</td></tr>
+<tr><td><code>Code</code></td><td>Kod</td><td>Code (10)</td></tr>
+<tr><td><code>Comment</code></td><td>Yorum</td><td>Text (80)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td><a href="Employee.html"><code>Employee</code></a></td><td>No. ile eşleşir; Table Name = Employee iken</td></tr>
+<tr><td><code>No.</code></td><td><a href="Alternative_Address.html"><code>Alternative Address</code></a></td><td>Employee No. ile eşleşir; Table Name = Alternative Address iken</td></tr>
+<tr><td><code>No.</code></td><td><a href="Employee_Qualification.html"><code>Employee Qualification</code></a></td><td>Employee No. ile eşleşir; Table Name = Employee Qualification iken</td></tr>
+<tr><td><code>No.</code></td><td><a href="Misc_Article_Information.html"><code>Misc. Article Information</code></a></td><td>Employee No. ile eşleşir; Table Name = Misc. Article Information iken</td></tr>
+<tr><td><code>No.</code></td><td><a href="Confidential_Information.html"><code>Confidential Information</code></a></td><td>Employee No. ile eşleşir; Table Name = Confidential Information iken</td></tr>
+<tr><td><code>No.</code></td><td><a href="Employee_Absence.html"><code>Employee Absence</code></a></td><td>Employee No. ile eşleşir; Table Name = Employee Absence iken</td></tr>
+<tr><td><code>No.</code></td><td><a href="Employee_Relative.html"><code>Employee Relative</code></a></td><td>Employee No. ile eşleşir; Table Name = Employee Relative iken</td></tr>
+<tr><td><code>Alternative Address Code</code></td><td><a href="Alternative_Address.html"><code>Alternative Address</code></a></td><td>Code ile eşleşir; Employee No. = No.; Table Name = Alternative Address iken</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/14-insan-kaynaklari.md#human-resource-comment-line">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

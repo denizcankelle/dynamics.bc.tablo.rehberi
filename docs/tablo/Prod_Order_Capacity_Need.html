@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prod. Order Capacity Need tablosu: Üretim emirlerinin kapasite ihtiyacı | Business Central</title>
+<meta name="description" content="Business Central Prod. Order Capacity Need tablosu: Üretim emirlerinin kapasite ihtiyacı. 28 alanın Türkçe açıklaması ve tipi: Status, Prod. Order No., Routing No., Line No., Operation No., Type.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Prod_Order_Capacity_Need.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Prod. Order Capacity Need", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Prod_Order_Capacity_Need.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m9">Üretim ve Montaj</a></nav>
+<h1><code>Prod. Order Capacity Need</code> tablosu</h1>
+<p>Üretim emirlerinin kapasite ihtiyacı. Business Central veritabanında, Üretim ve Montaj modülünde yer alır.</p>
+<p class="not">Tablo numarası 5410. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Prod_ Order Capacity Need$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Prod_ Order Capacity Need]</code>.</p>
+<p>Birincil anahtar: <code>Status, Prod. Order No., Requested Only, Routing No., Routing Reference No., Operation No., Line No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Status</code></td><td>Durum (0 Benzetim, 1 Planlandı, 2 Kesin planlandı, 3 Serbest bırakıldı, 4 Bitti)</td><td>Enum</td></tr>
+<tr><td><code>Prod. Order No.</code></td><td>Üretim emri numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Routing No.</code></td><td>Rota numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Line No.</code></td><td>Satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Operation No.</code></td><td>Operasyon numarası</td><td>Code (10)</td></tr>
+<tr><td><code>Type</code></td><td>Tür (0 İş merkezi, 1 Makine)</td><td>Enum</td></tr>
+<tr><td><code>No.</code></td><td>Numara</td><td>Code (20)</td></tr>
+<tr><td><code>Work Center No.</code></td><td>İş merkezi numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Work Center Group Code</code></td><td>İş merkezi grubu kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Routing Reference No.</code></td><td>Rota referans numarası</td><td>Integer</td></tr>
+<tr><td><code>Date</code></td><td>Tarih</td><td>Date</td></tr>
+<tr><td><code>Starting Time</code></td><td>Başlangıç saati</td><td>Time</td></tr>
+<tr><td><code>Ending Time</code></td><td>Bitiş saati</td><td>Time</td></tr>
+<tr><td><code>Allocated Time</code></td><td>Ayrılan süre</td><td>Decimal</td></tr>
+<tr><td><code>Send-Ahead Type</code></td><td>Önden gönderme türü (0 boş, 1 Girdi, 2 Çıktı, 3 İkisi)</td><td>Option</td></tr>
+<tr><td><code>Time Type</code></td><td>Süre türü (0 Hazırlık süresi, 1 İşlem süresi, 2 Bekleme süresi, 3 Taşıma süresi, 4 Kuyruk süresi)</td><td>Enum</td></tr>
+<tr><td><code>Needed Time</code></td><td>Gereken süre</td><td>Decimal</td></tr>
+<tr><td><code>Needed Time (ms)</code></td><td>Gereken süre (milisaniye)</td><td>Decimal</td></tr>
+<tr><td><code>Lot Size</code></td><td>Parti büyüklüğü</td><td>Decimal</td></tr>
+<tr><td><code>Concurrent Capacities</code></td><td>Eşzamanlı kapasite sayısı</td><td>Decimal</td></tr>
+<tr><td><code>Efficiency</code></td><td>Verim (%)</td><td>Decimal</td></tr>
+<tr><td><code>Starting Date-Time</code></td><td>Başlangıç zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Ending Date-Time</code></td><td>Bitiş zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Worksheet Template Name</code></td><td>Çalışma sayfası şablonu adı</td><td>Code (10)</td></tr>
+<tr><td><code>Worksheet Batch Name</code></td><td>Çalışma sayfası grubu adı</td><td>Code (10)</td></tr>
+<tr><td><code>Worksheet Line No.</code></td><td>Çalışma sayfası satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Active</code></td><td>Etkin</td><td>Boolean</td></tr>
+<tr><td><code>Requested Only</code></td><td>Yalnızca talep</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Prod. Order No.</code></td><td><a href="Production_Order.html"><code>Production Order</code></a></td><td>No. ile eşleşir; Status = Status</td></tr>
+<tr><td><code>Routing No.</code></td><td><a href="Routing_Header.html"><code>Routing Header</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>No.</code></td><td><a href="Work_Center.html"><code>Work Center</code></a></td><td>No. ile eşleşir; Type = Work Center iken</td></tr>
+<tr><td><code>No.</code></td><td><a href="Machine_Center.html"><code>Machine Center</code></a></td><td>No. ile eşleşir; Type = Machine Center iken</td></tr>
+<tr><td><code>Work Center No.</code></td><td><a href="Work_Center.html"><code>Work Center</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Work Center Group Code</code></td><td><a href="Work_Center_Group.html"><code>Work Center Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Worksheet Template Name</code></td><td><a href="Req_Wksh_Template.html"><code>Req. Wksh. Template</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>Worksheet Batch Name</code></td><td><a href="Requisition_Wksh_Name.html"><code>Requisition Wksh. Name</code></a></td><td>Name ile eşleşir; Worksheet Template Name = Worksheet Template Name</td></tr>
+<tr><td><code>Worksheet Line No.</code></td><td><a href="Requisition_Line.html"><code>Requisition Line</code></a></td><td>Line No. ile eşleşir; Worksheet Template Name = Worksheet Template Name; Journal Batch Name = Worksheet Batch Name</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/10-uretim.md#prod-order-capacity-need">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

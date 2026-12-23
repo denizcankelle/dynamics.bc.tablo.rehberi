@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Job Archive tablosu: Arşivlenen proje sürümleri | Business Central</title>
+<meta name="description" content="Business Central Job Archive tablosu: Arşivlenen proje sürümleri. 97 alanın Türkçe açıklaması ve tipi: No., Search Description, Description, Description 2, Bill-to Customer No., Creation Date.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Job_Archive.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Job Archive", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Job_Archive.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m11">Proje ve Kaynak</a></nav>
+<h1><code>Job Archive</code> tablosu</h1>
+<p>Arşivlenen proje sürümleri. Business Central veritabanında, Proje ve Kaynak modülünde yer alır.</p>
+<p class="not">Tablo numarası 5135. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Job Archive$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Job Archive]</code>.</p>
+<p>Birincil anahtar: <code>No., Version No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Numara</td><td>Code (20)</td></tr>
+<tr><td><code>Search Description</code></td><td>Arama açıklaması</td><td>Code (100)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Description 2</code></td><td>Açıklamanın devamı</td><td>Text (50)</td></tr>
+<tr><td><code>Bill-to Customer No.</code></td><td>Fatura kesilen müşteri numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Creation Date</code></td><td>Oluşturma tarihi</td><td>Date</td></tr>
+<tr><td><code>Starting Date</code></td><td>Başlangıç tarihi</td><td>Date</td></tr>
+<tr><td><code>Ending Date</code></td><td>Bitiş tarihi</td><td>Date</td></tr>
+<tr><td><code>Status</code></td><td>Durum (0 Planlama, 1 Teklif, 2 Açık, 3 Tamamlandı)</td><td>Enum</td></tr>
+<tr><td><code>Person Responsible</code></td><td>Sorumlu kişi</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td>1. genel boyut değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td>2. genel boyut değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Job Posting Group</code></td><td>Proje muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Blocked</code></td><td>Bloke (0 boş, 1 Kayıt, 2 Hepsi)</td><td>Enum</td></tr>
+<tr><td><code>Last Date Modified</code></td><td>Son değişiklik tarihi</td><td>Date</td></tr>
+<tr><td><code>Comment</code></td><td>Yorum var mı; FlowField, SQL&#x27;de yok, kaynağı Comment Line Archive</td><td>Boolean</td></tr>
+<tr><td><code>Customer Disc. Group</code></td><td>Müşteri iskonto grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Customer Price Group</code></td><td>Müşteri fiyat grubu</td><td>Code (10)</td></tr>
+<tr><td><code>Location Code</code></td><td>Lokasyon (depo) kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Bin Code</code></td><td>Raf (bin) kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Language Code</code></td><td>Dil kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Scheduled Res. Qty.</code></td><td>Planlanan kaynak miktarı; FlowField, SQL&#x27;de yok, kaynağı Job Planning Line Archive</td><td>Decimal</td></tr>
+<tr><td><code>Resource Filter</code></td><td>Kaynak süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (20)</td></tr>
+<tr><td><code>Posting Date Filter</code></td><td>Kayıt (muhasebeleştirme) tarihi süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Date</td></tr>
+<tr><td><code>Resource Gr. Filter</code></td><td>Kaynak grubu süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (20)</td></tr>
+<tr><td><code>Scheduled Res. Gr. Qty.</code></td><td>Planlanan kaynak grubu miktarı; FlowField, SQL&#x27;de yok, kaynağı Job Planning Line Archive</td><td>Decimal</td></tr>
+<tr><td><code>Bill-to Name</code></td><td>Fatura müşterisi: ad</td><td>Text (100)</td></tr>
+<tr><td><code>Bill-to Address</code></td><td>Fatura müşterisi: adres</td><td>Text (100)</td></tr>
+<tr><td><code>Bill-to Address 2</code></td><td>Fatura müşterisi: adresin devamı</td><td>Text (50)</td></tr>
+<tr><td><code>Bill-to City</code></td><td>Fatura müşterisi: il/ilçe</td><td>Text (30)</td></tr>
+<tr><td><code>Bill-to County</code></td><td>Fatura müşterisi: bölge/eyalet</td><td>Text (30)</td></tr>
+<tr><td><code>Bill-to Post Code</code></td><td>Fatura müşterisi: posta kodu</td><td>Code (20)</td></tr>
+<tr><td><code>No. Series</code></td><td>Numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Bill-to Country/Region Code</code></td><td>Fatura müşterisi: ülke/bölge kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Bill-to Name 2</code></td><td>Fatura müşterisi: adın devamı</td><td>Text (50)</td></tr>
+<tr><td><code>Task Billing Method</code></td><td>Görev faturalama yöntemi (0 Tek müşteri, 1 Birden çok müşteri)</td><td>Enum</td></tr>
+<tr><td><code>Reserve</code></td><td>Rezervasyon ayarı (0 Hiçbir zaman, 1 İsteğe bağlı, 2 Her zaman)</td><td>Enum</td></tr>
+<tr><td><code>Image</code></td><td>Resim (medya)</td><td>Media</td></tr>
+<tr><td><code>Ship-to Phone No.</code></td><td>Sevk adresi: telefon</td><td>Text (30)</td></tr>
+<tr><td><code>WIP Method</code></td><td>Devam eden iş yöntemi</td><td>Code (20)</td></tr>
+<tr><td><code>Currency Code</code></td><td>Para birimi kodu (boş: yerel para birimi)</td><td>Code (10)</td></tr>
+<tr><td><code>Bill-to Contact No.</code></td><td>Fatura kesilen ilgili kişi numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Bill-to Contact</code></td><td>Fatura müşterisi: ilgili kişi</td><td>Text (100)</td></tr>
+<tr><td><code>Planning Date Filter</code></td><td>Planlama tarihi süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Date</td></tr>
+<tr><td><code>WIP Posting Date</code></td><td>Devam eden iş kayıt tarihi</td><td>Date</td></tr>
+<tr><td><code>Invoice Currency Code</code></td><td>Fatura para birimi kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Exch. Calculation (Cost)</code></td><td>Maliyette kur hesaplama (0 Yabancı para tutarı sabit, 1 Yerel para tutarı sabit)</td><td>Option</td></tr>
+<tr><td><code>Exch. Calculation (Price)</code></td><td>Fiyatta kur hesaplama (0 Yabancı para tutarı sabit, 1 Yerel para tutarı sabit)</td><td>Option</td></tr>
+<tr><td><code>Allow Schedule/Contract Lines</code></td><td>Bütçe ve fatura satırına izin ver</td><td>Boolean</td></tr>
+<tr><td><code>Complete</code></td><td>Tamamlandı</td><td>Boolean</td></tr>
+<tr><td><code>Next Invoice Date</code></td><td>Sonraki fatura tarihi; FlowField, SQL&#x27;de yok, kaynağı Job Planning Line Archive</td><td>Date</td></tr>
+<tr><td><code>Apply Usage Link</code></td><td>Kullanım bağını uygula</td><td>Boolean</td></tr>
+<tr><td><code>WIP Posting Method</code></td><td>Devam eden iş kayıt yöntemi (0 Proje bazında, 1 Proje hareketi bazında)</td><td>Option</td></tr>
+<tr><td><code>Calc. Recog. Sales Amount</code></td><td>Hesaplanan tanınan satış tutarı; FlowField, SQL&#x27;de yok, kaynağı Job Task Archive</td><td>Decimal</td></tr>
+<tr><td><code>Calc. Recog. Costs Amount</code></td><td>Hesaplanan tanınan maliyet tutarı; FlowField, SQL&#x27;de yok, kaynağı Job Task Archive</td><td>Decimal</td></tr>
+<tr><td><code>Calc. Recog. Sales G/L Amount</code></td><td>Hesaplanan ve muhasebeye tanınan satış tutarı; FlowField, SQL&#x27;de yok, kaynağı Job Task Archive</td><td>Decimal</td></tr>
+<tr><td><code>Calc. Recog. Costs G/L Amount</code></td><td>Hesaplanan ve muhasebeye tanınan maliyet tutarı; FlowField, SQL&#x27;de yok, kaynağı Job Task Archive</td><td>Decimal</td></tr>
+<tr><td><code>Over Budget</code></td><td>Bütçe aşıldı</td><td>Boolean</td></tr>
+<tr><td><code>Project Manager</code></td><td>Proje yöneticisi</td><td>Code (50)</td></tr>
+<tr><td><code>Sell-to Customer No.</code></td><td>Siparişi veren müşteri numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Sell-to Customer Name</code></td><td>Sipariş müşterisi: müşteri adı</td><td>Text (100)</td></tr>
+<tr><td><code>Sell-to Customer Name 2</code></td><td>Sipariş müşterisi: müşteri adının devamı</td><td>Text (50)</td></tr>
+<tr><td><code>Sell-to Address</code></td><td>Sipariş müşterisi: adres</td><td>Text (100)</td></tr>
+<tr><td><code>Sell-to Address 2</code></td><td>Sipariş müşterisi: adresin devamı</td><td>Text (50)</td></tr>
+<tr><td><code>Sell-to City</code></td><td>Sipariş müşterisi: il/ilçe</td><td>Text (30)</td></tr>
+<tr><td><code>Sell-to Contact</code></td><td>Sipariş müşterisi: ilgili kişi</td><td>Text (100)</td></tr>
+<tr><td><code>Sell-to Post Code</code></td><td>Sipariş müşterisi: posta kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Sell-to County</code></td><td>Sipariş müşterisi: bölge/eyalet</td><td>Text (30)</td></tr>
+<tr><td><code>Sell-to Country/Region Code</code></td><td>Sipariş müşterisi: ülke/bölge kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Sell-to Phone No.</code></td><td>Sipariş müşterisi: telefon</td><td>Text (30)</td></tr>
+<tr><td><code>Sell-to E-Mail</code></td><td>Sipariş müşterisi: e-posta</td><td>Text (80)</td></tr>
+<tr><td><code>Sell-to Contact No.</code></td><td>Siparişi veren ilgili kişi numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Ship-to Code</code></td><td>Sevk adresi kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Ship-to Name</code></td><td>Sevk adresi: ad</td><td>Text (100)</td></tr>
+<tr><td><code>Ship-to Name 2</code></td><td>Sevk adresi: adın devamı</td><td>Text (50)</td></tr>
+<tr><td><code>Ship-to Address</code></td><td>Sevk adresi: adres</td><td>Text (100)</td></tr>
+<tr><td><code>Ship-to Address 2</code></td><td>Sevk adresi: adresin devamı</td><td>Text (50)</td></tr>
+<tr><td><code>Ship-to City</code></td><td>Sevk adresi: il/ilçe</td><td>Text (30)</td></tr>
+<tr><td><code>Ship-to Contact</code></td><td>Sevk adresi: ilgili kişi</td><td>Text (100)</td></tr>
+<tr><td><code>Ship-to Post Code</code></td><td>Sevk adresi: posta kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Ship-to County</code></td><td>Sevk adresi: bölge/eyalet</td><td>Text (30)</td></tr>
+<tr><td><code>Ship-to Country/Region Code</code></td><td>Sevk adresi: ülke/bölge kodu</td><td>Code (10)</td></tr>
+<tr><td><code>No. of Archived Versions</code></td><td>Arşivlenen sürüm sayısı; FlowField, SQL&#x27;de yok, kaynağı Job Archive</td><td>Integer</td></tr>
+<tr><td><code>Source Doc. Exists</code></td><td>Kaynak belge duruyor; FlowField, SQL&#x27;de yok, kaynağı Job</td><td>Boolean</td></tr>
+<tr><td><code>Last Archived Date</code></td><td>Son arşivleme tarihi; FlowField, SQL&#x27;de yok, kaynağı Job Archive</td><td>DateTime</td></tr>
+<tr><td><code>External Document No.</code></td><td>Dış belge numarası</td><td>Code (35)</td></tr>
+<tr><td><code>Payment Method Code</code></td><td>Ödeme yöntemi kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Payment Terms Code</code></td><td>Ödeme koşulu kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Your Reference</code></td><td>Karşı tarafın referansı</td><td>Text (35)</td></tr>
+<tr><td><code>Interaction Exist</code></td><td>Etkileşim kaydı var</td><td>Boolean</td></tr>
+<tr><td><code>Time Archived</code></td><td>Arşivleme saati</td><td>Time</td></tr>
+<tr><td><code>Date Archived</code></td><td>Arşivleme tarihi</td><td>Date</td></tr>
+<tr><td><code>Archived By</code></td><td>Arşivleyen kullanıcı</td><td>Code (50)</td></tr>
+<tr><td><code>Version No.</code></td><td>Sürüm numarası</td><td>Integer</td></tr>
+<tr><td><code>Price Calculation Method</code></td><td>Fiyat hesaplama yöntemi (0 boş, 1 En düşük fiyat)</td><td>Enum</td></tr>
+<tr><td><code>Cost Calculation Method</code></td><td>Maliyet hesaplama yöntemi (0 boş, 1 En düşük fiyat)</td><td>Enum</td></tr>
+<tr><td><code>Completely Picked</code></td><td>Tamamı toplandı; FlowField, SQL&#x27;de yok, kaynağı Job Planning Line Archive</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Bill-to Customer No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Person Responsible</code></td><td><a href="Resource.html"><code>Resource</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 1</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 2</td></tr>
+<tr><td><code>Job Posting Group</code></td><td><a href="Job_Posting_Group.html"><code>Job Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Customer Disc. Group</code></td><td><a href="Customer_Discount_Group.html"><code>Customer Discount Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Customer Price Group</code></td><td><a href="Customer_Price_Group.html"><code>Customer Price Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Bin Code</code></td><td><a href="Bin.html"><code>Bin</code></a></td><td>Code ile eşleşir; Location Code = Location Code</td></tr>
+<tr><td><code>Language Code</code></td><td><a href="Language.html"><code>Language</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Bill-to Name</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>Bill-to City</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>City ile eşleşir; Bill-to Country/Region Code = &#x27;&#x27; iken</td></tr>
+<tr><td><code>Bill-to Post Code</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>anahtarla eşleşir; Bill-to Country/Region Code = &#x27;&#x27; iken</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Bill-to Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>WIP Method</code></td><td><a href="Job_WIP_Method.html"><code>Job WIP Method</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Invoice Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Project Manager</code></td><td><a href="User_Setup.html"><code>User Setup</code></a></td><td>User ID ile eşleşir</td></tr>
+<tr><td><code>Sell-to Customer No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Sell-to Customer Name</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>Sell-to City</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>City ile eşleşir; Sell-to Country/Region Code = &#x27;&#x27; iken</td></tr>
+<tr><td><code>Sell-to Post Code</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>anahtarla eşleşir; Sell-to Country/Region Code = &#x27;&#x27; iken</td></tr>
+<tr><td><code>Sell-to Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Sell-to Contact No.</code></td><td><a href="Contact.html"><code>Contact</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Ship-to Code</code></td><td><a href="Ship_to_Address.html"><code>Ship-to Address</code></a></td><td>Code ile eşleşir; Customer No. = Sell-to Customer No.</td></tr>
+<tr><td><code>Ship-to City</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>City ile eşleşir; Ship-to Country/Region Code = &#x27;&#x27; iken</td></tr>
+<tr><td><code>Ship-to Post Code</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>anahtarla eşleşir; Ship-to Country/Region Code = &#x27;&#x27; iken</td></tr>
+<tr><td><code>Ship-to Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Payment Method Code</code></td><td><a href="Payment_Method.html"><code>Payment Method</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Payment Terms Code</code></td><td><a href="Payment_Terms.html"><code>Payment Terms</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Job_Task_Archive.html"><code>Job Task Archive</code></a>, <a href="Job_Planning_Line_Archive.html"><code>Job Planning Line Archive</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/12-proje-kaynak.md#job-archive">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Action Message Entry tablosu: Sipariş izlemedeki eylem mesajları | Business Central</title>
+<meta name="description" content="Business Central Action Message Entry tablosu: Sipariş izlemedeki eylem mesajları. 17 alanın Türkçe açıklaması ve tipi: Entry No., Type, Reservation Entry, Quantity, New Date, Calculation.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Action_Message_Entry.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Action Message Entry", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Action_Message_Entry.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m10">Planlama ve Rezervasyon</a></nav>
+<h1><code>Action Message Entry</code> tablosu</h1>
+<p>Sipariş izlemedeki eylem mesajları. Business Central veritabanında, Planlama ve Rezervasyon modülünde yer alır.</p>
+<p class="not">Tablo numarası 99000849. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Action Message Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Action Message Entry]</code>.</p>
+<p>Birincil anahtar: <code>Entry No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Entry No.</code></td><td>Kayıt numarası</td><td>Integer</td></tr>
+<tr><td><code>Type</code></td><td>Tür (0 boş, 1 Yeni, 2 Miktarı değiştir, 3 Yeniden zamanla, 4 Yeniden zamanla ve miktarı değiştir, 5 İptal)</td><td>Enum</td></tr>
+<tr><td><code>Reservation Entry</code></td><td>Rezervasyon kaydı</td><td>Integer</td></tr>
+<tr><td><code>Quantity</code></td><td>Miktar</td><td>Decimal</td></tr>
+<tr><td><code>New Date</code></td><td>Yeni tarih</td><td>Date</td></tr>
+<tr><td><code>Calculation</code></td><td>Hesaplama</td><td>Option</td></tr>
+<tr><td><code>Suppressed Action Msg.</code></td><td>Gösterilmeyen eylem mesajı</td><td>Boolean</td></tr>
+<tr><td><code>Source Type</code></td><td>Kaynak türü</td><td>Integer</td></tr>
+<tr><td><code>Source Subtype</code></td><td>Kaynak alt türü (belge türü)</td><td>Option</td></tr>
+<tr><td><code>Source ID</code></td><td>Kaynak belge numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Source Batch Name</code></td><td>Kaynak grup adı</td><td>Code (10)</td></tr>
+<tr><td><code>Source Prod. Order Line</code></td><td>Kaynak üretim emri satırı</td><td>Integer</td></tr>
+<tr><td><code>Source Ref. No.</code></td><td>Kaynak satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Location Code</code></td><td>Lokasyon (depo) kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Bin Code</code></td><td>Raf (bin) kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Variant Code</code></td><td>Varyant kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Item No.</code></td><td>Stok numarası</td><td>Code (20)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Reservation Entry</code></td><td><a href="Reservation_Entry.html"><code>Reservation Entry</code></a></td><td>Entry No. ile eşleşir</td></tr>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Bin Code</code></td><td><a href="Bin.html"><code>Bin</code></a></td><td>Code ile eşleşir; Location Code = Location Code</td></tr>
+<tr><td><code>Variant Code</code></td><td><a href="Item_Variant.html"><code>Item Variant</code></a></td><td>Code ile eşleşir; Item No. = Item No.</td></tr>
+<tr><td><code>Item No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>No. ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/11-planlama.md#action-message-entry">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

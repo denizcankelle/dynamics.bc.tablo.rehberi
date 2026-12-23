@@ -1,0 +1,39 @@
+name: Açıklama düzeltme
+description: Yanlış veya eksik bir tablo ya da alan açıklamasını bildirin.
+title: "Düzeltme: "
+body:
+  - type: markdown
+    attributes:
+      value: Gerçek şirket verisi, ekran görüntüsündeki kişisel bilgi, şifre veya bağlantı bilgisi paylaşmayın. Microsoft dokümanından metin kopyalamayın; kendi cümlenizle yazın.
+  - type: input
+    id: tablo
+    attributes:
+      label: Tablo
+      placeholder: Sales Line
+    validations:
+      required: true
+  - type: input
+    id: alan
+    attributes:
+      label: Alan
+      description: Düzeltme tablonun kendisiyle ilgiliyse boş bırakın.
+      placeholder: Outstanding Quantity
+  - type: textarea
+    id: aciklama
+    attributes:
+      label: Doğru açıklama
+      description: Alan kod tutuyorsa kodları ve anlamlarını da yazın.
+    validations:
+      required: true
+  - type: input
+    id: surum
+    attributes:
+      label: Business Central veya NAV sürümü
+      placeholder: Business Central 29.1
+    validations:
+      required: true
+  - type: textarea
+    id: kaynak
+    attributes:
+      label: Nereden biliyorsunuz?
+      description: Örneğin sayfa incelemesinde (Ctrl+Alt+F1) baktım, programda denedim, kendi raporum.

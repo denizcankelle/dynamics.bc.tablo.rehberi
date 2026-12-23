@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Transfer Shipment Line tablosu: Kaydedilmiş transfer sevkiyatı satırları | Business Central</title>
+<meta name="description" content="Business Central Transfer Shipment Line tablosu: Kaydedilmiş transfer sevkiyatı satırları. 34 alanın Türkçe açıklaması ve tipi: Document No., Line No., Item No., Quantity, Unit of Measure, Description.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Transfer_Shipment_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Transfer Shipment Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Transfer_Shipment_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m7">Stok</a></nav>
+<h1><code>Transfer Shipment Line</code> tablosu</h1>
+<p>Kaydedilmiş transfer sevkiyatı satırları. Business Central veritabanında, Stok modülünde yer alır.</p>
+<p class="not">Tablo numarası 5745. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Transfer Shipment Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Transfer Shipment Line]</code>.</p>
+<p>Birincil anahtar: <code>Document No., Line No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Document No.</code></td><td>Belge numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Line No.</code></td><td>Satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Item No.</code></td><td>Stok numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Quantity</code></td><td>Miktar</td><td>Decimal</td></tr>
+<tr><td><code>Unit of Measure</code></td><td>Ölçü birimi</td><td>Text (50)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td>1. kısayol boyutu değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td>2. kısayol boyutu değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Gen. Prod. Posting Group</code></td><td>Genel ürün muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Inventory Posting Group</code></td><td>Stok muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Quantity (Base)</code></td><td>Miktar (temel birimde)</td><td>Decimal</td></tr>
+<tr><td><code>Qty. per Unit of Measure</code></td><td>Ölçü birimindeki temel miktar</td><td>Decimal</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td>Ölçü birimi kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Gross Weight</code></td><td>Brüt ağırlık</td><td>Decimal</td></tr>
+<tr><td><code>Net Weight</code></td><td>Net ağırlık</td><td>Decimal</td></tr>
+<tr><td><code>Unit Volume</code></td><td>Birim hacim</td><td>Decimal</td></tr>
+<tr><td><code>Variant Code</code></td><td>Varyant kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Units per Parcel</code></td><td>Koli başına birim</td><td>Decimal</td></tr>
+<tr><td><code>Description 2</code></td><td>Açıklamanın devamı</td><td>Text (50)</td></tr>
+<tr><td><code>Transfer Order No.</code></td><td>Transfer siparişi numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Shipment Date</code></td><td>Sevk tarihi</td><td>Date</td></tr>
+<tr><td><code>Shipping Agent Code</code></td><td>Nakliyeci kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Shipping Agent Service Code</code></td><td>Nakliyeci hizmet kodu</td><td>Code (10)</td></tr>
+<tr><td><code>In-Transit Code</code></td><td>Yoldaki stok lokasyonu kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Transfer-from Code</code></td><td>Çıkış lokasyonu kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Transfer-to Code</code></td><td>Varış lokasyonu kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Item Shpt. Entry No.</code></td><td>Sevkiyatın stok hareketi numarası</td><td>Integer</td></tr>
+<tr><td><code>Shipping Time</code></td><td>Nakliye süresi</td><td>DateFormula</td></tr>
+<tr><td><code>Trans. Order Line No.</code></td><td>Transfer siparişi satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Derived Trans. Order Line No.</code></td><td>Türetilen transfer siparişi satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td>Boyut kümesi numarası</td><td>Integer</td></tr>
+<tr><td><code>Item Category Code</code></td><td>Stok kategorisi kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Correction Line</code></td><td>Düzeltme satırı</td><td>Boolean</td></tr>
+<tr><td><code>Transfer-from Bin Code</code></td><td>Çıkış lokasyonu: raf (bin) kodu</td><td>Code (20)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Item No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 1</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 2</td></tr>
+<tr><td><code>Gen. Prod. Posting Group</code></td><td><a href="Gen_Product_Posting_Group.html"><code>Gen. Product Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Inventory Posting Group</code></td><td><a href="Inventory_Posting_Group.html"><code>Inventory Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td><a href="Item_Unit_of_Measure.html"><code>Item Unit of Measure</code></a></td><td>Code ile eşleşir; Item No. = Item No.</td></tr>
+<tr><td><code>Variant Code</code></td><td><a href="Item_Variant.html"><code>Item Variant</code></a></td><td>Code ile eşleşir; Item No. = Item No.</td></tr>
+<tr><td><code>Transfer Order No.</code></td><td><a href="Transfer_Header.html"><code>Transfer Header</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Shipping Agent Code</code></td><td><a href="Shipping_Agent.html"><code>Shipping Agent</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Shipping Agent Service Code</code></td><td><a href="Shipping_Agent_Services.html"><code>Shipping Agent Services</code></a></td><td>Code ile eşleşir; Shipping Agent Code = Shipping Agent Code</td></tr>
+<tr><td><code>In-Transit Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Transfer-from Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Transfer-to Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Dimension Set ID ile eşleşir</td></tr>
+<tr><td><code>Item Category Code</code></td><td><a href="Item_Category.html"><code>Item Category</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Transfer-from Bin Code</code></td><td><a href="Bin.html"><code>Bin</code></a></td><td>Code ile eşleşir; Location Code = Transfer-from Code; Item Filter = Item No.; Variant Filter = Variant Code</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/08-stok.md#transfer-shipment-line">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Financial Report tablosu: Mali rapor tanımları (satır ve sütun tanımlarını birleştirir) | Business Central</title>
+<meta name="description" content="Business Central Financial Report tablosu: Mali rapor tanımları (satır ve sütun tanımlarını birleştirir). 11 alanın Türkçe açıklaması ve tipi: Name, Excel Template Code, Description, Financial Report Row Group, Financial Report Column Group, Internal Description.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Financial_Report.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Financial Report", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Financial_Report.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m0">Finans ve Genel Muhasebe</a></nav>
+<h1><code>Financial Report</code> tablosu</h1>
+<p>Mali rapor tanımları (satır ve sütun tanımlarını birleştirir). Business Central veritabanında, Finans ve Genel Muhasebe modülünde yer alır.</p>
+<p class="not">Tablo numarası 88. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Financial Report$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Financial Report]</code>.</p>
+<p class="not">Tablodaki 36 alandan öne çıkan 11 alan listelenir.</p>
+<p>Birincil anahtar: <code>Name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Name</code></td><td>Ad</td><td>Code (10)</td></tr>
+<tr><td><code>Excel Template Code</code></td><td>Excel şablonu kodu</td><td>Code (50)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (80)</td></tr>
+<tr><td><code>Financial Report Row Group</code></td><td>Mali raporun satır grubu</td><td>Code (10)</td></tr>
+<tr><td><code>Financial Report Column Group</code></td><td>Mali raporun sütun grubu</td><td>Code (10)</td></tr>
+<tr><td><code>Internal Description</code></td><td>İç açıklama</td><td>Text (500)</td></tr>
+<tr><td><code>Introductory Paragraph</code></td><td>Giriş metni</td><td>Blob</td></tr>
+<tr><td><code>Closing Paragraph</code></td><td>Kapanış metni</td><td>Blob</td></tr>
+<tr><td><code>Status</code></td><td>Durum</td><td>Code (10)</td></tr>
+<tr><td><code>Status Blocked</code></td><td>Durum nedeniyle bloke; FlowField, SQL&#x27;de yok, kaynağı Financial Report Status</td><td>Boolean</td></tr>
+<tr><td><code>User Security ID Filter</code></td><td>Kullanıcının güvenlik numarası (GUID) süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Guid</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Financial Report Row Group</code></td><td><a href="Acc_Schedule_Name.html"><code>Acc. Schedule Name</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>Financial Report Column Group</code></td><td><a href="Column_Layout_Name.html"><code>Column Layout Name</code></a></td><td>Name ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="General_Ledger_Setup.html"><code>General Ledger Setup</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/01-finans.md#financial-report">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

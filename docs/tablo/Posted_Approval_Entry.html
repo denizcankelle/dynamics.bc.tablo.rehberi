@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Posted Approval Entry tablosu: Kaydedilmiş belgelerin onay geçmişi | Business Central</title>
+<meta name="description" content="Business Central Posted Approval Entry tablosu: Kaydedilmiş belgelerin onay geçmişi. 28 alanın Türkçe açıklaması ve tipi: Table ID, Document No., Sequence No., Approval Code, Sender ID, Salespers./Purch. Code.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Posted_Approval_Entry.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Posted Approval Entry", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Posted_Approval_Entry.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m20">Sistem, Onay ve Entegrasyon</a></nav>
+<h1><code>Posted Approval Entry</code> tablosu</h1>
+<p>Kaydedilmiş belgelerin onay geçmişi. Business Central veritabanında, Sistem, Onay ve Entegrasyon modülünde yer alır.</p>
+<p class="not">Tablo numarası 456. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Posted Approval Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Posted Approval Entry]</code>.</p>
+<p>Birincil anahtar: <code>Entry No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Table ID</code></td><td>Tablo numarası</td><td>Integer</td></tr>
+<tr><td><code>Document No.</code></td><td>Belge numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Sequence No.</code></td><td>Sıra numarası</td><td>Integer</td></tr>
+<tr><td><code>Approval Code</code></td><td>Onay kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Sender ID</code></td><td>Onaya gönderen kullanıcı</td><td>Code (50)</td></tr>
+<tr><td><code>Salespers./Purch. Code</code></td><td>Satış veya satınalma temsilcisi kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Approver ID</code></td><td>Onaylayacak kullanıcı</td><td>Code (50)</td></tr>
+<tr><td><code>Status</code></td><td>Durum (0 Oluşturuldu, 1 Açık, 2 İptal edildi, 3 Reddedildi, 4 Onaylandı, 5 boş)</td><td>Enum</td></tr>
+<tr><td><code>Date-Time Sent for Approval</code></td><td>Onaya gönderme zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Last Date-Time Modified</code></td><td>Son değişiklik zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Last Modified By ID</code></td><td>Son değiştiren kullanıcı</td><td>Code (50)</td></tr>
+<tr><td><code>Comment</code></td><td>Yorum var mı; FlowField, SQL&#x27;de yok, kaynağı Posted Approval Comment Line</td><td>Boolean</td></tr>
+<tr><td><code>Due Date</code></td><td>Vade tarihi</td><td>Date</td></tr>
+<tr><td><code>Amount</code></td><td>Tutar</td><td>Decimal</td></tr>
+<tr><td><code>Amount (LCY)</code></td><td>Tutar, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Currency Code</code></td><td>Para birimi kodu (boş: yerel para birimi)</td><td>Code (10)</td></tr>
+<tr><td><code>Approval Type</code></td><td>Onay türü (0 İş akışı kullanıcı grubu, 1 Satış/satınalma temsilcisi, 2 Onaylayan)</td><td>Enum</td></tr>
+<tr><td><code>Limit Type</code></td><td>Limit türü (0 Onay limitleri, 1 Kredi limitleri, 2 Talep limitleri, 3 Limitsiz)</td><td>Enum</td></tr>
+<tr><td><code>Available Credit Limit (LCY)</code></td><td>Kullanılabilir kredi limiti, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Posted Record ID</code></td><td>Kaydedilen belgenin RecordID değeri</td><td>RecordId</td></tr>
+<tr><td><code>Delegation Date Formula</code></td><td>Devretme süresi formülü</td><td>DateFormula</td></tr>
+<tr><td><code>Number of Approved Requests</code></td><td>Onaylanan istek sayısı</td><td>Integer</td></tr>
+<tr><td><code>Number of Rejected Requests</code></td><td>Reddedilen istek sayısı</td><td>Integer</td></tr>
+<tr><td><code>Iteration No.</code></td><td>Yineleme numarası</td><td>Integer</td></tr>
+<tr><td><code>Entry No.</code></td><td>Kayıt numarası</td><td>Integer</td></tr>
+<tr><td><code>Approver Full Name</code></td><td>Onaylayanın tam adı; FlowField, SQL&#x27;de yok, kaynağı User</td><td>Text (80)</td></tr>
+<tr><td><code>Sender Full Name</code></td><td>Gönderenin tam adı; FlowField, SQL&#x27;de yok, kaynağı User</td><td>Text (80)</td></tr>
+<tr><td><code>Salespers./Purch. Name</code></td><td>Satış/satınalma temsilcisi adı; FlowField, SQL&#x27;de yok, kaynağı Salesperson/Purchaser</td><td>Text (80)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/21-sistem.md#posted-approval-entry">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marketing Setup tablosu: Pazarlama kurulumu (tek satır) | Business Central</title>
+<meta name="description" content="Business Central Marketing Setup tablosu: Pazarlama kurulumu (tek satır). 27 alanın Türkçe açıklaması ve tipi: Primary Key, Contact Nos., Campaign Nos., Segment Nos., To-do Nos., Opportunity Nos..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Marketing_Setup.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Marketing Setup", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Marketing_Setup.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m15">CRM ve İlişki Yönetimi</a></nav>
+<h1><code>Marketing Setup</code> tablosu</h1>
+<p>Pazarlama kurulumu (tek satır). Business Central veritabanında, CRM ve İlişki Yönetimi modülünde yer alır.</p>
+<p class="not">Tablo numarası 5079. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Marketing Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Marketing Setup]</code>.</p>
+<p class="not">Tablodaki 38 alandan öne çıkan 27 alan listelenir.</p>
+<p>Birincil anahtar: <code>Primary Key</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Primary Key</code></td><td>Birincil anahtar (tabloda tek satır vardır, değeri boştur)</td><td>Code (10)</td></tr>
+<tr><td><code>Contact Nos.</code></td><td>İlgili kişi numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Campaign Nos.</code></td><td>Kampanya numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Segment Nos.</code></td><td>Segment numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>To-do Nos.</code></td><td>Görev numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Opportunity Nos.</code></td><td>Fırsat numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Bus. Rel. Code for Customers</code></td><td>Müşteriler için iş ilişkisi kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Bus. Rel. Code for Vendors</code></td><td>Satıcılar için iş ilişkisi kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Bus. Rel. Code for Bank Accs.</code></td><td>Banka hesapları için iş ilişkisi kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Bus. Rel. Code for Employees</code></td><td>Çalışanlar için iş ilişkisi kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Inherit Salesperson Code</code></td><td>Satış temsilcisi şirketten alınsın</td><td>Boolean</td></tr>
+<tr><td><code>Inherit Territory Code</code></td><td>Satış bölgesi şirketten alınsın</td><td>Boolean</td></tr>
+<tr><td><code>Inherit Country/Region Code</code></td><td>Ülke/bölge şirketten alınsın</td><td>Boolean</td></tr>
+<tr><td><code>Inherit Language Code</code></td><td>Dil şirketten alınsın</td><td>Boolean</td></tr>
+<tr><td><code>Inherit Address Details</code></td><td>Adres şirketten alınsın</td><td>Boolean</td></tr>
+<tr><td><code>Inherit Communication Details</code></td><td>İletişim bilgileri şirketten alınsın</td><td>Boolean</td></tr>
+<tr><td><code>Default Salesperson Code</code></td><td>Varsayılan satış temsilcisi</td><td>Code (20)</td></tr>
+<tr><td><code>Default Territory Code</code></td><td>Varsayılan satış bölgesi</td><td>Code (10)</td></tr>
+<tr><td><code>Default Country/Region Code</code></td><td>Varsayılan ülke/bölge</td><td>Code (10)</td></tr>
+<tr><td><code>Default Language Code</code></td><td>Varsayılan dil</td><td>Code (10)</td></tr>
+<tr><td><code>Default Sales Cycle Code</code></td><td>Varsayılan satış döngüsü</td><td>Code (10)</td></tr>
+<tr><td><code>Attachment Storage Type</code></td><td>Ek saklama türü (0 Veritabanında, 1 Dosyada)</td><td>Enum</td></tr>
+<tr><td><code>Attachment Storage Location</code></td><td>Ek saklama yeri</td><td>Text (250)</td></tr>
+<tr><td><code>Autosearch for Duplicates</code></td><td>Yinelenen kişileri kendiliğinden ara</td><td>Boolean</td></tr>
+<tr><td><code>Search Hit %</code></td><td>Yinelenme eşiği (%)</td><td>Integer</td></tr>
+<tr><td><code>Default Correspondence Type</code></td><td>Varsayılan yazışma türü (0 boş, 1 Kâğıt, 2 E-posta)</td><td>Enum</td></tr>
+<tr><td><code>Default To-do Date Calculation</code></td><td>Varsayılan görev tarihi formülü</td><td>DateFormula</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Contact Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Campaign Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Segment Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>To-do Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Opportunity Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Bus. Rel. Code for Customers</code></td><td><a href="Business_Relation.html"><code>Business Relation</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Bus. Rel. Code for Vendors</code></td><td><a href="Business_Relation.html"><code>Business Relation</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Bus. Rel. Code for Bank Accs.</code></td><td><a href="Business_Relation.html"><code>Business Relation</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Bus. Rel. Code for Employees</code></td><td><a href="Business_Relation.html"><code>Business Relation</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Default Salesperson Code</code></td><td><a href="Salesperson_Purchaser.html"><code>Salesperson/Purchaser</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Default Territory Code</code></td><td><a href="Territory.html"><code>Territory</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Default Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Default Language Code</code></td><td><a href="Language.html"><code>Language</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Default Sales Cycle Code</code></td><td><a href="Sales_Cycle.html"><code>Sales Cycle</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/16-crm.md#marketing-setup">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

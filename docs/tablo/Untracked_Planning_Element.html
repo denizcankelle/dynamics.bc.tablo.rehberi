@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Untracked Planning Element tablosu: Planlama satırının izlenmeyen kaynakları | Business Central</title>
+<meta name="description" content="Business Central Untracked Planning Element tablosu: Planlama satırının izlenmeyen kaynakları. 15 alanın Türkçe açıklaması ve tipi: Worksheet Template Name, Worksheet Batch Name, Worksheet Line No., Track Line No., Item No., Variant Code.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Untracked_Planning_Element.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Untracked Planning Element", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Untracked_Planning_Element.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m10">Planlama ve Rezervasyon</a></nav>
+<h1><code>Untracked Planning Element</code> tablosu</h1>
+<p>Planlama satırının izlenmeyen kaynakları. Business Central veritabanında, Planlama ve Rezervasyon modülünde yer alır.</p>
+<p class="not">Tablo numarası 99000855. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Untracked Planning Element$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Untracked Planning Element]</code>.</p>
+<p>Birincil anahtar: <code>Worksheet Template Name, Worksheet Batch Name, Worksheet Line No., Track Line No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Worksheet Template Name</code></td><td>Çalışma sayfası şablonu adı</td><td>Code (10)</td></tr>
+<tr><td><code>Worksheet Batch Name</code></td><td>Çalışma sayfası grubu adı</td><td>Code (10)</td></tr>
+<tr><td><code>Worksheet Line No.</code></td><td>Çalışma sayfası satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Track Line No.</code></td><td>İzleme satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Item No.</code></td><td>Stok numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Variant Code</code></td><td>Varyant kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Location Code</code></td><td>Lokasyon (depo) kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Source Type</code></td><td>Kaynak türü</td><td>Integer</td></tr>
+<tr><td><code>Source ID</code></td><td>Kaynak belge numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Parameter Value</code></td><td>Parametre değeri</td><td>Decimal</td></tr>
+<tr><td><code>Untracked Quantity</code></td><td>İzlenmeyen miktar</td><td>Decimal</td></tr>
+<tr><td><code>Track Quantity From</code></td><td>İzlenen miktar başlangıcı</td><td>Decimal</td></tr>
+<tr><td><code>Track Quantity To</code></td><td>İzlenen miktar bitişi</td><td>Decimal</td></tr>
+<tr><td><code>Source</code></td><td>Kaynak</td><td>Text (200)</td></tr>
+<tr><td><code>Warning Level</code></td><td>Uyarı düzeyi (0 boş, 1 Acil, 2 İstisna, 3 Dikkat)</td><td>Option</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Worksheet Template Name</code></td><td><a href="Req_Wksh_Template.html"><code>Req. Wksh. Template</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>Worksheet Batch Name</code></td><td><a href="Requisition_Wksh_Name.html"><code>Requisition Wksh. Name</code></a></td><td>Name ile eşleşir; Worksheet Template Name = Worksheet Template Name</td></tr>
+<tr><td><code>Worksheet Line No.</code></td><td><a href="Requisition_Line.html"><code>Requisition Line</code></a></td><td>Line No. ile eşleşir; Worksheet Template Name = Worksheet Template Name; Journal Batch Name = Worksheet Batch Name</td></tr>
+<tr><td><code>Item No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Variant Code</code></td><td><a href="Item_Variant.html"><code>Item Variant</code></a></td><td>Code ile eşleşir; Item No. = Item No.; Code = Variant Code</td></tr>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/11-planlama.md#untracked-planning-element">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

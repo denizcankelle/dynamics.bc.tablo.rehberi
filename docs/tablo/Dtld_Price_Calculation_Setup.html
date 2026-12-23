@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dtld. Price Calculation Setup tablosu: Fiyat hesaplama yönteminin müşteri veya ürün bazında ayrıntısı | Business Central</title>
+<meta name="description" content="Business Central Dtld. Price Calculation Setup tablosu: Fiyat hesaplama yönteminin müşteri veya ürün bazında ayrıntısı. 14 alanın Türkçe açıklaması ve tipi: Line No., Setup Code, Method, Type, Asset Type, Asset No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Dtld_Price_Calculation_Setup.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Dtld. Price Calculation Setup", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Dtld_Price_Calculation_Setup.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m6">Fiyat ve İskonto</a></nav>
+<h1><code>Dtld. Price Calculation Setup</code> tablosu</h1>
+<p>Fiyat hesaplama yönteminin müşteri veya ürün bazında ayrıntısı. Business Central veritabanında, Fiyat ve İskonto modülünde yer alır.</p>
+<p class="not">Tablo numarası 7008. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Dtld_ Price Calculation Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Dtld_ Price Calculation Setup]</code>.</p>
+<p>Birincil anahtar: <code>Line No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Line No.</code></td><td>Satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Setup Code</code></td><td>Kurulum kodu</td><td>Code (100)</td></tr>
+<tr><td><code>Method</code></td><td>Yöntem (0 boş, 1 En düşük fiyat)</td><td>Enum</td></tr>
+<tr><td><code>Type</code></td><td>Tür (0 Herhangi biri, 1 Satış, 2 Alış)</td><td>Enum</td></tr>
+<tr><td><code>Asset Type</code></td><td>Ürün türü (0 Hepsi, 10 Stok, 20 Stok iskonto grubu, 30 Kaynak, 40 Kaynak grubu, 50 Servis maliyeti, 60 Ana hesap)</td><td>Enum</td></tr>
+<tr><td><code>Asset No.</code></td><td>Ürün numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Source Group</code></td><td>Kaynak grubu (0 Hepsi, 11 Müşteri, 21 Satıcı, 31 Proje)</td><td>Enum</td></tr>
+<tr><td><code>Source Type</code></td><td>Kaynak türü (0 Hepsi, 10 Bütün müşteriler, 11 Müşteri, 12 Müşteri fiyat grubu, 13 Müşteri iskonto grubu, 20 Bütün satıcılar, 21 Satıcı, 30 Bütün projeler, 31 Proje, 32 Proje görevi, 50 Kampanya, 51 İlgili kişi)</td><td>Enum</td></tr>
+<tr><td><code>Source No.</code></td><td>Kaynak numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Implementation</code></td><td>Kullanılan uygulama</td><td>Enum</td></tr>
+<tr><td><code>Group Id</code></td><td>Grup tanımlayıcısı</td><td>Code (100)</td></tr>
+<tr><td><code>Enabled</code></td><td>Etkin</td><td>Boolean</td></tr>
+<tr><td><code>Product No.</code></td><td>Ürün numarası (seçim alanı)</td><td>Code (20)</td></tr>
+<tr><td><code>Assign-to No.</code></td><td>Atanan taraf numarası</td><td>Code (20)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Setup Code</code></td><td><a href="Price_Calculation_Setup.html"><code>Price Calculation Setup</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Product No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>No. ile eşleşir; No. = Product No.; Asset Type = Item iken</td></tr>
+<tr><td><code>Product No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir; Asset Type = G/L Account iken</td></tr>
+<tr><td><code>Product No.</code></td><td><a href="Resource.html"><code>Resource</code></a></td><td>No. ile eşleşir; Asset Type = Resource iken</td></tr>
+<tr><td><code>Product No.</code></td><td><a href="Resource_Group.html"><code>Resource Group</code></a></td><td>No. ile eşleşir; Asset Type = Resource Group iken</td></tr>
+<tr><td><code>Product No.</code></td><td><a href="Item_Discount_Group.html"><code>Item Discount Group</code></a></td><td>Code ile eşleşir; Asset Type = Item Discount Group iken</td></tr>
+<tr><td><code>Product No.</code></td><td><a href="Service_Cost.html"><code>Service Cost</code></a></td><td>Code ile eşleşir; Asset Type = Service Cost iken</td></tr>
+<tr><td><code>Assign-to No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>No. ile eşleşir; Source Type = Customer iken</td></tr>
+<tr><td><code>Assign-to No.</code></td><td><a href="Job.html"><code>Job</code></a></td><td>No. ile eşleşir; Source Type = Job iken</td></tr>
+<tr><td><code>Assign-to No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>No. ile eşleşir; Source Type = Vendor iken</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/07-fiyat.md#dtld-price-calculation-setup">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

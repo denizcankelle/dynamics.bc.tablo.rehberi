@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VAT Statement Line tablosu: KDV beyanı satır tanımları | Business Central</title>
+<meta name="description" content="Business Central VAT Statement Line tablosu: KDV beyanı satır tanımları. 20 alanın Türkçe açıklaması ve tipi: Statement Template Name, Statement Name, Line No., Row No., Description, Type.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/VAT_Statement_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "VAT Statement Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/VAT_Statement_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m16">KDV ve Vergi</a></nav>
+<h1><code>VAT Statement Line</code> tablosu</h1>
+<p>KDV beyanı satır tanımları. Business Central veritabanında, KDV ve Vergi modülünde yer alır.</p>
+<p class="not">Tablo numarası 256. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$VAT Statement Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$VAT Statement Line]</code>.</p>
+<p>Birincil anahtar: <code>Statement Template Name, Statement Name, Line No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Statement Template Name</code></td><td>KDV beyanı şablonu adı</td><td>Code (10)</td></tr>
+<tr><td><code>Statement Name</code></td><td>KDV beyanı adı</td><td>Code (10)</td></tr>
+<tr><td><code>Line No.</code></td><td>Satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Row No.</code></td><td>Satırın raporda görünen numarası</td><td>Code (10)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Type</code></td><td>Tür (0 Hesap toplamı, 1 KDV hareketi toplamı, 2 Satır toplamı, 3 Açıklama)</td><td>Enum</td></tr>
+<tr><td><code>Account Totaling</code></td><td>Hesap toplamı</td><td>Text (30)</td></tr>
+<tr><td><code>Gen. Posting Type</code></td><td>Genel kayıt türü (0 boş, 1 Alış, 2 Satış, 3 Mutabakat)</td><td>Enum</td></tr>
+<tr><td><code>VAT Bus. Posting Group</code></td><td>KDV iş muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>VAT Prod. Posting Group</code></td><td>KDV ürün muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Row Totaling</code></td><td>Satır toplamı</td><td>Text (50)</td></tr>
+<tr><td><code>Amount Type</code></td><td>Tutar türü (0 boş, 1 Tutar, 2 Matrah, 3 Gerçekleşmemiş tutar, 4 Gerçekleşmemiş matrah, 6 İndirilemeyen tutar, 7 İndirilemeyen matrah, 8 Tam tutar, 9 Tam matrah)</td><td>Enum</td></tr>
+<tr><td><code>Calculate with</code></td><td>Hesaplama işareti (0 Aynı işaret, 1 Ters işaret)</td><td>Option</td></tr>
+<tr><td><code>Print</code></td><td>Yazdır</td><td>Boolean</td></tr>
+<tr><td><code>Print with</code></td><td>Yazdırma işareti (0 Aynı işaret, 1 Ters işaret)</td><td>Option</td></tr>
+<tr><td><code>Date Filter</code></td><td>Tarih süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Date</td></tr>
+<tr><td><code>New Page</code></td><td>Raporda yeni sayfadan başla</td><td>Boolean</td></tr>
+<tr><td><code>Tax Jurisdiction Code</code></td><td>Vergi idaresi kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Use Tax</code></td><td>Kullanım vergisi</td><td>Boolean</td></tr>
+<tr><td><code>Box No.</code></td><td>Beyan kutusu numarası</td><td>Text (30)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Statement Template Name</code></td><td><a href="VAT_Statement_Template.html"><code>VAT Statement Template</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>Statement Name</code></td><td><a href="VAT_Statement_Name.html"><code>VAT Statement Name</code></a></td><td>Name ile eşleşir; Statement Template Name = Statement Template Name</td></tr>
+<tr><td><code>Account Totaling</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>VAT Bus. Posting Group</code></td><td><a href="VAT_Business_Posting_Group.html"><code>VAT Business Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>VAT Prod. Posting Group</code></td><td><a href="VAT_Product_Posting_Group.html"><code>VAT Product Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Tax Jurisdiction Code</code></td><td><a href="Tax_Jurisdiction.html"><code>Tax Jurisdiction</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/17-kdv-vergi.md#vat-statement-line">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

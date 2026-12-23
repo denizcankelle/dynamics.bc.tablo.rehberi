@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Warehouse Journal Batch tablosu: Depo günlüğü grupları | Business Central</title>
+<meta name="description" content="Business Central Warehouse Journal Batch tablosu: Depo günlüğü grupları. 10 alanın Türkçe açıklaması ve tipi: Journal Template Name, Name, Description, Reason Code, No. Series, Registering No. Series.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Warehouse_Journal_Batch.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Warehouse Journal Batch", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Warehouse_Journal_Batch.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m8">Depo Yönetimi</a></nav>
+<h1><code>Warehouse Journal Batch</code> tablosu</h1>
+<p>Depo günlüğü grupları. Business Central veritabanında, Depo Yönetimi modülünde yer alır.</p>
+<p class="not">Tablo numarası 7310. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Warehouse Journal Batch$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Warehouse Journal Batch]</code>.</p>
+<p>Birincil anahtar: <code>Journal Template Name, Name, Location Code</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Journal Template Name</code></td><td>Günlük şablonu adı</td><td>Code (10)</td></tr>
+<tr><td><code>Name</code></td><td>Ad</td><td>Code (10)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Reason Code</code></td><td>Neden kodu</td><td>Code (10)</td></tr>
+<tr><td><code>No. Series</code></td><td>Numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Registering No. Series</code></td><td>Kayıt numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Location Code</code></td><td>Lokasyon (depo) kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Template Type</code></td><td>Şablon türü (0 Stok, 1 Sayım, 2 Yeniden sınıflama); FlowField, SQL&#x27;de yok, kaynağı Warehouse Journal Template</td><td>Enum</td></tr>
+<tr><td><code>Assigned User ID</code></td><td>Atanan kullanıcı</td><td>Code (50)</td></tr>
+<tr><td><code>No. of Lines</code></td><td>Satır sayısı; FlowField, SQL&#x27;de yok, kaynağı Warehouse Journal Line</td><td>Integer</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Journal Template Name</code></td><td><a href="Warehouse_Journal_Template.html"><code>Warehouse Journal Template</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>Reason Code</code></td><td><a href="Reason_Code.html"><code>Reason Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Registering No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Assigned User ID</code></td><td><a href="Warehouse_Employee.html"><code>Warehouse Employee</code></a></td><td>anahtarla eşleşir; Location Code = Location Code</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Warehouse_Journal_Line.html"><code>Warehouse Journal Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/09-depo.md#warehouse-journal-batch">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

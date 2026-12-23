@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Employee Ledger Entry tablosu: Çalışan hareketleri (masraf ve avans carisi) | Business Central</title>
+<meta name="description" content="Business Central Employee Ledger Entry tablosu: Çalışan hareketleri (masraf ve avans carisi). 62 alanın Türkçe açıklaması ve tipi: Entry No., Employee No., Posting Date, Document Type, Document No., Description.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Employee_Ledger_Entry.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Employee Ledger Entry", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Employee_Ledger_Entry.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m13">İnsan Kaynakları</a></nav>
+<h1><code>Employee Ledger Entry</code> tablosu</h1>
+<p>Çalışan hareketleri (masraf ve avans carisi). Business Central veritabanında, İnsan Kaynakları modülünde yer alır.</p>
+<p class="not">Tablo numarası 5222. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Employee Ledger Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Employee Ledger Entry]</code>.</p>
+<p>Birincil anahtar: <code>Entry No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Entry No.</code></td><td>Kayıt numarası</td><td>Integer</td></tr>
+<tr><td><code>Employee No.</code></td><td>Çalışan numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Posting Date</code></td><td>Kayıt (muhasebeleştirme) tarihi</td><td>Date</td></tr>
+<tr><td><code>Document Type</code></td><td>Belge türü (0 boş, 1 Ödeme, 2 Fatura, 3 Alacak dekontu, 4 Gecikme faizi belgesi, 5 İhtar, 6 Geri ödeme)</td><td>Enum</td></tr>
+<tr><td><code>Document No.</code></td><td>Belge numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Currency Code</code></td><td>Para birimi kodu (boş: yerel para birimi)</td><td>Code (10)</td></tr>
+<tr><td><code>Amount</code></td><td>Tutar; FlowField, SQL&#x27;de yok, kaynağı Detailed Employee Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Remaining Amount</code></td><td>Kalan tutar; FlowField, SQL&#x27;de yok, kaynağı Detailed Employee Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Original Amt. (LCY)</code></td><td>İlk tutar, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Detailed Employee Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Remaining Amt. (LCY)</code></td><td>Kalan tutar, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Detailed Employee Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Amount (LCY)</code></td><td>Tutar, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Detailed Employee Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Employee Posting Group</code></td><td>Çalışan muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td>1. genel boyut değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td>2. genel boyut değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Salespers./Purch. Code</code></td><td>Satış veya satınalma temsilcisi kodu</td><td>Code (20)</td></tr>
+<tr><td><code>User ID</code></td><td>Kullanıcı</td><td>Code (50)</td></tr>
+<tr><td><code>Source Code</code></td><td>Kaynak kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Applies-to Doc. Type</code></td><td>Kapatılacak belge türü (0 boş, 1 Ödeme, 2 Fatura, 3 Alacak dekontu, 4 Gecikme faizi belgesi, 5 İhtar, 6 Geri ödeme)</td><td>Enum</td></tr>
+<tr><td><code>Applies-to Doc. No.</code></td><td>Kapatılacak belge numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Open</code></td><td>Açık mı</td><td>Boolean</td></tr>
+<tr><td><code>Positive</code></td><td>Artı tutarlı mı</td><td>Boolean</td></tr>
+<tr><td><code>Closed by Entry No.</code></td><td>Kapatan kaydın numarası</td><td>Integer</td></tr>
+<tr><td><code>Closed at Date</code></td><td>Kapanma tarihi</td><td>Date</td></tr>
+<tr><td><code>Closed by Amount</code></td><td>Kapatılan tutar</td><td>Decimal</td></tr>
+<tr><td><code>Applies-to ID</code></td><td>Kapama işareti (aynı değeri taşıyan kayıtlar birlikte kapatılır)</td><td>Code (50)</td></tr>
+<tr><td><code>Journal Templ. Name</code></td><td>Günlük şablonu adı</td><td>Code (10)</td></tr>
+<tr><td><code>Journal Batch Name</code></td><td>Günlük grubu adı</td><td>Code (10)</td></tr>
+<tr><td><code>Reason Code</code></td><td>Neden kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Bal. Account Type</code></td><td>Karşı hesap türü (0 Ana hesap, 1 Müşteri, 2 Satıcı, 3 Banka hesabı, 4 Duran varlık, 5 Şirketler arası ortak, 6 Çalışan, 10 Dağıtım hesabı)</td><td>Enum</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td>Karşı hesap numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Transaction No.</code></td><td>İşlem (fiş) numarası</td><td>Integer</td></tr>
+<tr><td><code>Closed by Amount (LCY)</code></td><td>Kapatılan tutar, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Debit Amount</code></td><td>Borç tutarı; FlowField, SQL&#x27;de yok, kaynağı Detailed Employee Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Credit Amount</code></td><td>Alacak tutarı; FlowField, SQL&#x27;de yok, kaynağı Detailed Employee Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Debit Amount (LCY)</code></td><td>Borç tutarı, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Detailed Employee Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Credit Amount (LCY)</code></td><td>Alacak tutarı, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Detailed Employee Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>No. Series</code></td><td>Numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Closed by Currency Code</code></td><td>Kapatan kaydın para birimi</td><td>Code (10)</td></tr>
+<tr><td><code>Closed by Currency Amount</code></td><td>Kapatan kaydın para biriminde tutar</td><td>Decimal</td></tr>
+<tr><td><code>Adjusted Currency Factor</code></td><td>Değerlenmiş kur çarpanı</td><td>Decimal</td></tr>
+<tr><td><code>Original Currency Factor</code></td><td>İlk kur çarpanı</td><td>Decimal</td></tr>
+<tr><td><code>Original Amount</code></td><td>İlk tutar; FlowField, SQL&#x27;de yok, kaynağı Detailed Employee Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Date Filter</code></td><td>Tarih süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Date</td></tr>
+<tr><td><code>Amount to Apply</code></td><td>Kapatılacak tutar</td><td>Decimal</td></tr>
+<tr><td><code>Applying Entry</code></td><td>Kapatmayı yapan kayıt</td><td>Boolean</td></tr>
+<tr><td><code>Reversed</code></td><td>Ters kaydı yapıldı</td><td>Boolean</td></tr>
+<tr><td><code>Reversed by Entry No.</code></td><td>Bu kaydı ters çeviren kayıt numarası</td><td>Integer</td></tr>
+<tr><td><code>Reversed Entry No.</code></td><td>Ters çevrilen kayıt numarası</td><td>Integer</td></tr>
+<tr><td><code>G/L Register No.</code></td><td>Genel muhasebe kayıt defteri numarası</td><td>Integer</td></tr>
+<tr><td><code>Creditor No.</code></td><td>Alacaklı numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Payment Reference</code></td><td>Ödeme referansı</td><td>Code (50)</td></tr>
+<tr><td><code>Payment Method Code</code></td><td>Ödeme yöntemi kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Message to Recipient</code></td><td>Alıcıya mesaj</td><td>Text (140)</td></tr>
+<tr><td><code>Exported to Payment File</code></td><td>Ödeme dosyasına aktarıldı</td><td>Boolean</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td>Boyut kümesi numarası</td><td>Integer</td></tr>
+<tr><td><code>Shortcut Dimension 3 Code</code></td><td>3. kısayol boyutu değeri kodu; FlowField, SQL&#x27;de yok, kaynağı Dimension Set Entry</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 4 Code</code></td><td>4. kısayol boyutu değeri kodu; FlowField, SQL&#x27;de yok, kaynağı Dimension Set Entry</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 5 Code</code></td><td>5. kısayol boyutu değeri kodu; FlowField, SQL&#x27;de yok, kaynağı Dimension Set Entry</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 6 Code</code></td><td>6. kısayol boyutu değeri kodu; FlowField, SQL&#x27;de yok, kaynağı Dimension Set Entry</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 7 Code</code></td><td>7. kısayol boyutu değeri kodu; FlowField, SQL&#x27;de yok, kaynağı Dimension Set Entry</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 8 Code</code></td><td>8. kısayol boyutu değeri kodu; FlowField, SQL&#x27;de yok, kaynağı Dimension Set Entry</td><td>Code (20)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Employee No.</code></td><td><a href="Employee.html"><code>Employee</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Employee Posting Group</code></td><td><a href="Employee_Posting_Group.html"><code>Employee Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 1</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 2</td></tr>
+<tr><td><code>Salespers./Purch. Code</code></td><td><a href="Salesperson_Purchaser.html"><code>Salesperson/Purchaser</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Source Code</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Closed by Entry No.</code></td><td><a href="Employee_Ledger_Entry.html"><code>Employee Ledger Entry</code></a></td><td>Entry No. ile eşleşir</td></tr>
+<tr><td><code>Reason Code</code></td><td><a href="Reason_Code.html"><code>Reason Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir; Bal. Account Type = G/L Account iken</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>No. ile eşleşir; Bal. Account Type = Customer iken</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>No. ile eşleşir; Bal. Account Type = Vendor iken</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="Bank_Account.html"><code>Bank Account</code></a></td><td>No. ile eşleşir; Bal. Account Type = Bank Account iken</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="Fixed_Asset.html"><code>Fixed Asset</code></a></td><td>No. ile eşleşir; Bal. Account Type = Fixed Asset iken</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Closed by Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Reversed by Entry No.</code></td><td><a href="Employee_Ledger_Entry.html"><code>Employee Ledger Entry</code></a></td><td>Entry No. ile eşleşir</td></tr>
+<tr><td><code>Reversed Entry No.</code></td><td><a href="Employee_Ledger_Entry.html"><code>Employee Ledger Entry</code></a></td><td>Entry No. ile eşleşir</td></tr>
+<tr><td><code>G/L Register No.</code></td><td><a href="G_L_Register.html"><code>G/L Register</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Payment Method Code</code></td><td><a href="Payment_Method.html"><code>Payment Method</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Dimension Set ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Reversal_Entry.html"><code>Reversal Entry</code></a>, <a href="Detailed_Employee_Ledger_Entry.html"><code>Detailed Employee Ledger Entry</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/14-insan-kaynaklari.md#employee-ledger-entry">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

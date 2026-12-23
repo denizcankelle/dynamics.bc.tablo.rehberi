@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gen. Journal Template tablosu: Genel günlük şablonları | Business Central</title>
+<meta name="description" content="Business Central Gen. Journal Template tablosu: Genel günlük şablonları. 31 alanın Türkçe açıklaması ve tipi: Name, Description, Test Report ID, Page ID, Posting Report ID, Force Posting Report.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Gen_Journal_Template.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Gen. Journal Template", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Gen_Journal_Template.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m0">Finans ve Genel Muhasebe</a></nav>
+<h1><code>Gen. Journal Template</code> tablosu</h1>
+<p>Genel günlük şablonları. Business Central veritabanında, Finans ve Genel Muhasebe modülünde yer alır.</p>
+<p class="not">Tablo numarası 80. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Gen_ Journal Template$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Gen_ Journal Template]</code>.</p>
+<p>Birincil anahtar: <code>Name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Name</code></td><td>Ad</td><td>Code (10)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (80)</td></tr>
+<tr><td><code>Test Report ID</code></td><td>Deneme raporu numarası</td><td>Integer</td></tr>
+<tr><td><code>Page ID</code></td><td>Sayfa numarası</td><td>Integer</td></tr>
+<tr><td><code>Posting Report ID</code></td><td>Kayıt raporu numarası</td><td>Integer</td></tr>
+<tr><td><code>Force Posting Report</code></td><td>Kayıt raporunu zorunlu yazdır</td><td>Boolean</td></tr>
+<tr><td><code>Type</code></td><td>Tür (0 Genel, 1 Satış, 2 Alış, 3 Tahsilat, 4 Ödeme, 5 Varlıklar, 6 Şirketler arası, 7 Projeler)</td><td>Enum</td></tr>
+<tr><td><code>Source Code</code></td><td>Kaynak kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Reason Code</code></td><td>Neden kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Recurring</code></td><td>Yinelenen</td><td>Boolean</td></tr>
+<tr><td><code>Test Report Caption</code></td><td>Deneme raporu adı; FlowField, SQL&#x27;de yok, kaynağı AllObjWithCaption</td><td>Text (250)</td></tr>
+<tr><td><code>Page Caption</code></td><td>Sayfa adı; FlowField, SQL&#x27;de yok, kaynağı AllObjWithCaption</td><td>Text (250)</td></tr>
+<tr><td><code>Posting Report Caption</code></td><td>Kayıt raporu adı; FlowField, SQL&#x27;de yok, kaynağı AllObjWithCaption</td><td>Text (250)</td></tr>
+<tr><td><code>Force Doc. Balance</code></td><td>Belge bazında denklik zorunlu</td><td>Boolean</td></tr>
+<tr><td><code>Bal. Account Type</code></td><td>Karşı hesap türü (0 Ana hesap, 1 Müşteri, 2 Satıcı, 3 Banka hesabı, 4 Duran varlık, 5 Şirketler arası ortak, 6 Çalışan, 10 Dağıtım hesabı)</td><td>Enum</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td>Karşı hesap numarası</td><td>Code (20)</td></tr>
+<tr><td><code>No. Series</code></td><td>Numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Posting No. Series</code></td><td>Kayıt numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Copy VAT Setup to Jnl. Lines</code></td><td>KDV ayarı günlük satırlarına kopyalansın</td><td>Boolean</td></tr>
+<tr><td><code>Allow VAT Difference</code></td><td>KDV farkına izin ver</td><td>Boolean</td></tr>
+<tr><td><code>Cust. Receipt Report ID</code></td><td>Müşteri makbuzu raporu</td><td>Integer</td></tr>
+<tr><td><code>Cust. Receipt Report Caption</code></td><td>Müşteri makbuzu raporu adı; FlowField, SQL&#x27;de yok, kaynağı AllObjWithCaption</td><td>Text (250)</td></tr>
+<tr><td><code>Vendor Receipt Report ID</code></td><td>Satıcı makbuzu raporu</td><td>Integer</td></tr>
+<tr><td><code>Vendor Receipt Report Caption</code></td><td>Satıcı makbuzu raporu adı; FlowField, SQL&#x27;de yok, kaynağı AllObjWithCaption</td><td>Text (250)</td></tr>
+<tr><td><code>Increment Batch Name</code></td><td>Grup adını artır</td><td>Boolean</td></tr>
+<tr><td><code>Copy to Posted Jnl. Lines</code></td><td>Satırları kaydedilmiş günlüğe kopyala</td><td>Boolean</td></tr>
+<tr><td><code>Allow Posting Date From</code></td><td>Kayda izin verilen ilk tarih</td><td>Date</td></tr>
+<tr><td><code>Allow Posting Date To</code></td><td>Kayda izin verilen son tarih</td><td>Date</td></tr>
+<tr><td><code>Unlink Inc. Doc On Posting</code></td><td>Kayıtta gelen belge bağını kaldır</td><td>Boolean</td></tr>
+<tr><td><code>Allow Posting From DateFormula</code></td><td>İzin verilen ilk tarih formülü</td><td>DateFormula</td></tr>
+<tr><td><code>Allow Posting To DateFormula</code></td><td>İzin verilen son tarih formülü</td><td>DateFormula</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Source Code</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Reason Code</code></td><td><a href="Reason_Code.html"><code>Reason Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir; Bal. Account Type = G/L Account iken</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>No. ile eşleşir; Bal. Account Type = Customer iken</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>No. ile eşleşir; Bal. Account Type = Vendor iken</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="Bank_Account.html"><code>Bank Account</code></a></td><td>No. ile eşleşir; Bal. Account Type = Bank Account iken</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="Fixed_Asset.html"><code>Fixed Asset</code></a></td><td>No. ile eşleşir; Bal. Account Type = Fixed Asset iken</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="IC_Partner.html"><code>IC Partner</code></a></td><td>Code ile eşleşir; Bal. Account Type = IC Partner iken</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Posting No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Gen_Journal_Line.html"><code>Gen. Journal Line</code></a>, <a href="Gen_Journal_Batch.html"><code>Gen. Journal Batch</code></a>, <a href="Gen_Jnl_Allocation.html"><code>Gen. Jnl. Allocation</code></a>, <a href="Posted_Gen_Journal_Batch.html"><code>Posted Gen. Journal Batch</code></a>, <a href="Standard_General_Journal.html"><code>Standard General Journal</code></a>, <a href="Standard_General_Journal_Line.html"><code>Standard General Journal Line</code></a>, <a href="Payment_Registration_Setup.html"><code>Payment Registration Setup</code></a>, <a href="Sales_Header.html"><code>Sales Header</code></a>, <a href="Purchase_Header.html"><code>Purchase Header</code></a>, <a href="Service_Header.html"><code>Service Header</code></a>, <a href="IC_Setup.html"><code>IC Setup</code></a>, <a href="E_Document_Service.html"><code>E-Document Service</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/01-finans.md#gen-journal-template">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

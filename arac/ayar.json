@@ -1,0 +1,12 @@
+{
+  "tur": "sap",
+  "program": "Business Central",
+  "ad": "Business Central Tablo Rehberi",
+  "site": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/",
+  "depo": "https://github.com/denizcankelle/dynamics.bc.tablo.rehberi",
+  "renk": [
+    "#0b5c8a",
+    "#7cc4ea"
+  ],
+  "uyari": "Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır."
+}

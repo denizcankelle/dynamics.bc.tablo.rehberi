@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Depreciation Book tablosu: Amortisman defterleri (vergi, yönetim vb.) | Business Central</title>
+<meta name="description" content="Business Central Depreciation Book tablosu: Amortisman defterleri (vergi, yönetim vb.). 39 alanın Türkçe açıklaması ve tipi: Code, Description, G/L Integration - Acq. Cost, G/L Integration - Depreciation, G/L Integration - Write-Down, G/L Integration - Appreciation.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Depreciation_Book.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Depreciation Book", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Depreciation_Book.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m12">Duran Varlık</a></nav>
+<h1><code>Depreciation Book</code> tablosu</h1>
+<p>Amortisman defterleri (vergi, yönetim vb.). Business Central veritabanında, Duran Varlık modülünde yer alır.</p>
+<p class="not">Tablo numarası 5611. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Depreciation Book$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Depreciation Book]</code>.</p>
+<p class="not">Tablodaki 50 alandan öne çıkan 39 alan listelenir.</p>
+<p>Birincil anahtar: <code>Code</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Code</code></td><td>Kod</td><td>Code (10)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>G/L Integration - Acq. Cost</code></td><td>Muhasebeyle bütünleşme: edinme maliyeti</td><td>Boolean</td></tr>
+<tr><td><code>G/L Integration - Depreciation</code></td><td>Muhasebeyle bütünleşme: amortisman</td><td>Boolean</td></tr>
+<tr><td><code>G/L Integration - Write-Down</code></td><td>Muhasebeyle bütünleşme: değer düşüklüğü</td><td>Boolean</td></tr>
+<tr><td><code>G/L Integration - Appreciation</code></td><td>Muhasebeyle bütünleşme: değer artışı</td><td>Boolean</td></tr>
+<tr><td><code>G/L Integration - Custom 1</code></td><td>Muhasebeyle bütünleşme: özel 1</td><td>Boolean</td></tr>
+<tr><td><code>G/L Integration - Custom 2</code></td><td>Muhasebeyle bütünleşme: özel 2</td><td>Boolean</td></tr>
+<tr><td><code>G/L Integration - Disposal</code></td><td>Muhasebeyle bütünleşme: elden çıkarma</td><td>Boolean</td></tr>
+<tr><td><code>G/L Integration - Maintenance</code></td><td>Muhasebeyle bütünleşme: bakım</td><td>Boolean</td></tr>
+<tr><td><code>Disposal Calculation Method</code></td><td>Elden çıkarma hesaplama yöntemi (0 Net, 1 Brüt)</td><td>Option</td></tr>
+<tr><td><code>Use Custom 1 Depreciation</code></td><td>Özel 1 amortismanı kullan</td><td>Boolean</td></tr>
+<tr><td><code>Allow Depr. below Zero</code></td><td>Sıfırın altında amortismana izin ver</td><td>Boolean</td></tr>
+<tr><td><code>Use FA Exch. Rate in Duplic.</code></td><td>Kopyalamada duran varlık kurunu kullan</td><td>Boolean</td></tr>
+<tr><td><code>Part of Duplication List</code></td><td>Kopyalama listesinde</td><td>Boolean</td></tr>
+<tr><td><code>G/L Integration - Bonus Depr.</code></td><td>Muhasebeyle bütünleşme: ek amortisman</td><td>Boolean</td></tr>
+<tr><td><code>Last Date Modified</code></td><td>Son değişiklik tarihi</td><td>Date</td></tr>
+<tr><td><code>Allow Indexation</code></td><td>Endekslemeye izin ver</td><td>Boolean</td></tr>
+<tr><td><code>Use Same FA+G/L Posting Dates</code></td><td>Duran varlık ve muhasebe kayıt tarihleri aynı olsun</td><td>Boolean</td></tr>
+<tr><td><code>Default Exchange Rate</code></td><td>Varsayılan kur</td><td>Decimal</td></tr>
+<tr><td><code>Use FA Ledger Check</code></td><td>Duran varlık hareket denetimini kullan</td><td>Boolean</td></tr>
+<tr><td><code>Use Rounding in Periodic Depr.</code></td><td>Dönemsel amortismanda yuvarla</td><td>Boolean</td></tr>
+<tr><td><code>New Fiscal Year Starting Date</code></td><td>Yeni mali yıl başlangıcı</td><td>Date</td></tr>
+<tr><td><code>No. of Days in Fiscal Year</code></td><td>Mali yıldaki gün sayısı</td><td>Integer</td></tr>
+<tr><td><code>Allow Changes in Depr. Fields</code></td><td>Amortisman alanlarının değişmesine izin ver</td><td>Boolean</td></tr>
+<tr><td><code>Default Final Rounding Amount</code></td><td>Varsayılan son yuvarlama tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Default Ending Book Value</code></td><td>Varsayılan dönem sonu değeri</td><td>Decimal</td></tr>
+<tr><td><code>Periodic Depr. Date Calc.</code></td><td>Dönemsel amortisman tarihi hesabı</td><td>Option</td></tr>
+<tr><td><code>Mark Errors as Corrections</code></td><td>Hataları düzeltme olarak işaretle</td><td>Boolean</td></tr>
+<tr><td><code>Use Default Dimension</code></td><td>Varsayılan boyutu kullan</td><td>Boolean</td></tr>
+<tr><td><code>Subtract Disc. in Purch. Inv.</code></td><td>Alış faturasında iskontoyu düş</td><td>Boolean</td></tr>
+<tr><td><code>Allow Correction of Disposal</code></td><td>Elden çıkarmanın düzeltilmesine izin ver</td><td>Boolean</td></tr>
+<tr><td><code>Allow more than 360/365 Days</code></td><td>360/365 günden fazlasına izin ver</td><td>Boolean</td></tr>
+<tr><td><code>VAT on Net Disposal Entries</code></td><td>Net elden çıkarma kayıtlarında KDV</td><td>Boolean</td></tr>
+<tr><td><code>Allow Acq. Cost below Zero</code></td><td>Edinme maliyetinin sıfırın altına inmesine izin ver</td><td>Boolean</td></tr>
+<tr><td><code>Allow Identical Document No.</code></td><td>Aynı belge numarasına izin ver</td><td>Boolean</td></tr>
+<tr><td><code>Fiscal Year 365 Days</code></td><td>Mali yıl 365 gün</td><td>Boolean</td></tr>
+<tr><td><code>Use Bonus Depreciation</code></td><td>Ek (bonus) amortisman kullan</td><td>Boolean</td></tr>
+<tr><td><code>Use Accounting Period</code></td><td>Muhasebe dönemini kullan</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Gen_Journal_Line.html"><code>Gen. Journal Line</code></a>, <a href="Posted_Gen_Journal_Line.html"><code>Posted Gen. Journal Line</code></a>, <a href="Sales_Line.html"><code>Sales Line</code></a>, <a href="Sales_Shipment_Line.html"><code>Sales Shipment Line</code></a>, <a href="Sales_Invoice_Line.html"><code>Sales Invoice Line</code></a>, <a href="Sales_Cr_Memo_Line.html"><code>Sales Cr.Memo Line</code></a>, <a href="Return_Receipt_Line.html"><code>Return Receipt Line</code></a>, <a href="Sales_Line_Archive.html"><code>Sales Line Archive</code></a>, <a href="Purchase_Line.html"><code>Purchase Line</code></a>, <a href="Purch_Rcpt_Line.html"><code>Purch. Rcpt. Line</code></a>, <a href="Purch_Inv_Line.html"><code>Purch. Inv. Line</code></a>, <a href="Purch_Cr_Memo_Line.html"><code>Purch. Cr. Memo Line</code></a>, <a href="Return_Shipment_Line.html"><code>Return Shipment Line</code></a>, <a href="Purchase_Line_Archive.html"><code>Purchase Line Archive</code></a>, <a href="FA_Ledger_Entry.html"><code>FA Ledger Entry</code></a>, <a href="FA_Depreciation_Book.html"><code>FA Depreciation Book</code></a>, <a href="FA_Journal_Line.html"><code>FA Journal Line</code></a>, <a href="FA_Setup.html"><code>FA Setup</code></a>, <a href="FA_Posting_Type_Setup.html"><code>FA Posting Type Setup</code></a>, <a href="FA_Reclass_Journal_Line.html"><code>FA Reclass. Journal Line</code></a>, <a href="Maintenance_Ledger_Entry.html"><code>Maintenance Ledger Entry</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/13-duran-varlik.md#depreciation-book">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Customer tablosu: Müşteri kartı | Business Central</title>
+<meta name="description" content="Business Central Customer tablosu: Müşteri kartı. 172 alanın Türkçe açıklaması ve tipi: No., Name, Search Name, Name 2, Address, Address 2.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Customer.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Customer", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Customer.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m1">Müşteri ve Alacaklar</a></nav>
+<h1><code>Customer</code> tablosu</h1>
+<p>Müşteri kartı. Business Central veritabanında, Müşteri ve Alacaklar modülünde yer alır.</p>
+<p class="not">Tablo numarası 18. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Customer$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Customer]</code>.</p>
+<p class="not">Bakiye (<code>Balance (LCY)</code>) FlowField&#x27;dır, SQL&#x27;de sütunu yoktur. <code>Detailed Cust. Ledg. Entry</code> tablosundaki <code>Amount (LCY)</code> toplanarak bulunur.</p>
+<p class="not">Base Application uygulamasının eklediği alanlar: <code>Use Reg. No. in E-Document</code>. SQL&#x27;de sütun adının sonuna <code>$437dbf0e-84ff-417a-965d-ed2bb9650972</code> eklenir.</p>
+<p>Birincil anahtar: <code>No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Müşteri numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Name</code></td><td>Ad</td><td>Text (100)</td></tr>
+<tr><td><code>Search Name</code></td><td>Arama adı</td><td>Code (100)</td></tr>
+<tr><td><code>Name 2</code></td><td>Adın devamı</td><td>Text (50)</td></tr>
+<tr><td><code>Address</code></td><td>Adres</td><td>Text (100)</td></tr>
+<tr><td><code>Address 2</code></td><td>Adresin devamı</td><td>Text (50)</td></tr>
+<tr><td><code>City</code></td><td>İl/ilçe</td><td>Text (30)</td></tr>
+<tr><td><code>Contact</code></td><td>İlgili kişi</td><td>Text (100)</td></tr>
+<tr><td><code>Phone No.</code></td><td>Telefon</td><td>Text (30)</td></tr>
+<tr><td><code>Telex No.</code></td><td>Teleks</td><td>Text (20)</td></tr>
+<tr><td><code>Document Sending Profile</code></td><td>Belge gönderme profili</td><td>Code (20)</td></tr>
+<tr><td><code>Ship-to Code</code></td><td>Sevk adresi kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Our Account No.</code></td><td>Karşı taraftaki hesap numaramız</td><td>Text (20)</td></tr>
+<tr><td><code>Territory Code</code></td><td>Satış bölgesi kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td>1. genel boyut değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td>2. genel boyut değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Chain Name</code></td><td>Zincir adı</td><td>Code (10)</td></tr>
+<tr><td><code>Budgeted Amount</code></td><td>Bütçelenen tutar</td><td>Decimal</td></tr>
+<tr><td><code>Credit Limit (LCY)</code></td><td>Kredi limiti, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Customer Posting Group</code></td><td>Müşteri muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Currency Code</code></td><td>Para birimi kodu (boş: yerel para birimi)</td><td>Code (10)</td></tr>
+<tr><td><code>Customer Price Group</code></td><td>Müşteri fiyat grubu</td><td>Code (10)</td></tr>
+<tr><td><code>Language Code</code></td><td>Dil kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Registration Number</code></td><td>Sicil numarası</td><td>Text (50)</td></tr>
+<tr><td><code>Statistics Group</code></td><td>İstatistik grubu</td><td>Integer</td></tr>
+<tr><td><code>Payment Terms Code</code></td><td>Ödeme koşulu kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Fin. Charge Terms Code</code></td><td>Gecikme faizi koşulu kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Salesperson Code</code></td><td>Satış temsilcisi kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Shipment Method Code</code></td><td>Teslim şekli kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Shipping Agent Code</code></td><td>Nakliyeci kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Place of Export</code></td><td>İhracat yeri</td><td>Code (20)</td></tr>
+<tr><td><code>Invoice Disc. Code</code></td><td>Fatura iskontosu kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Customer Disc. Group</code></td><td>Müşteri iskonto grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Country/Region Code</code></td><td>Ülke/bölge kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Collection Method</code></td><td>Tahsilat yöntemi</td><td>Code (20)</td></tr>
+<tr><td><code>Amount</code></td><td>Tutar</td><td>Decimal</td></tr>
+<tr><td><code>Comment</code></td><td>Yorum var mı; FlowField, SQL&#x27;de yok, kaynağı Comment Line</td><td>Boolean</td></tr>
+<tr><td><code>Blocked</code></td><td>Bloke (0 boş, 1 Sevkiyat, 2 Fatura, 3 Hepsi)</td><td>Enum</td></tr>
+<tr><td><code>Invoice Copies</code></td><td>Fatura kopya sayısı; kaldırılacak</td><td>Integer</td></tr>
+<tr><td><code>Last Statement No.</code></td><td>Son ekstre numarası</td><td>Integer</td></tr>
+<tr><td><code>Print Statements</code></td><td>Ekstre yazdırılsın mı</td><td>Boolean</td></tr>
+<tr><td><code>Bill-to Customer No.</code></td><td>Fatura kesilen müşteri numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Priority</code></td><td>Öncelik</td><td>Integer</td></tr>
+<tr><td><code>Payment Method Code</code></td><td>Ödeme yöntemi kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Format Region</code></td><td>Sayı ve tarih biçimi bölgesi</td><td>Text (80)</td></tr>
+<tr><td><code>First Transaction Date</code></td><td>İlk işlem tarihi; FlowField, SQL&#x27;de yok, kaynağı Cust. Ledger Entry</td><td>Date</td></tr>
+<tr><td><code>Last Modified Date Time</code></td><td>Son değişiklik tarihi ve saati</td><td>DateTime</td></tr>
+<tr><td><code>Last Date Modified</code></td><td>Son değişiklik tarihi</td><td>Date</td></tr>
+<tr><td><code>Date Filter</code></td><td>Tarih süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Date</td></tr>
+<tr><td><code>Global Dimension 1 Filter</code></td><td>1. genel boyut süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 2 Filter</code></td><td>2. genel boyut süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (20)</td></tr>
+<tr><td><code>Balance</code></td><td>Bakiye; FlowField, SQL&#x27;de yok, kaynağı Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Balance (LCY)</code></td><td>Bakiye, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Net Change</code></td><td>Dönem net değişimi; FlowField, SQL&#x27;de yok, kaynağı Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Net Change (LCY)</code></td><td>Dönem net değişimi, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Sales (LCY)</code></td><td>Satış tutarı, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Cust. Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Profit (LCY)</code></td><td>Kâr, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Cust. Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Inv. Discounts (LCY)</code></td><td>Fatura iskontoları, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Cust. Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Pmt. Discounts (LCY)</code></td><td>Peşin iskontoları, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Balance Due</code></td><td>Vadesi gelen bakiye; FlowField, SQL&#x27;de yok, kaynağı Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Balance Due (LCY)</code></td><td>Vadesi gelen bakiye, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Payments</code></td><td>Ödemeler; FlowField, SQL&#x27;de yok, kaynağı Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Invoice Amounts</code></td><td>Fatura tutarları; FlowField, SQL&#x27;de yok, kaynağı Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Cr. Memo Amounts</code></td><td>Alacak dekontu tutarları; FlowField, SQL&#x27;de yok, kaynağı Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Finance Charge Memo Amounts</code></td><td>Gecikme faizi belgeleri tutarı; FlowField, SQL&#x27;de yok, kaynağı Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Payments (LCY)</code></td><td>Ödemeler, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Inv. Amounts (LCY)</code></td><td>Fatura tutarları, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Cr. Memo Amounts (LCY)</code></td><td>Alacak dekontu tutarları, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Fin. Charge Memo Amounts (LCY)</code></td><td>Gecikme faizi belgeleri tutarı, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Outstanding Orders</code></td><td>Açık sipariş tutarı; FlowField, SQL&#x27;de yok, kaynağı Sales Line</td><td>Decimal</td></tr>
+<tr><td><code>Shipped Not Invoiced</code></td><td>Sevk edilip faturalanmayan tutar; FlowField, SQL&#x27;de yok, kaynağı Sales Line</td><td>Decimal</td></tr>
+<tr><td><code>Application Method</code></td><td>Kapama yöntemi (0 Elle, 1 En eskiyi kapat)</td><td>Enum</td></tr>
+<tr><td><code>Prices Including VAT</code></td><td>Fiyatlar KDV dahil</td><td>Boolean</td></tr>
+<tr><td><code>Location Code</code></td><td>Lokasyon (depo) kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Fax No.</code></td><td>Faks</td><td>Text (30)</td></tr>
+<tr><td><code>Telex Answer Back</code></td><td>Teleks yanıt kodu</td><td>Text (20)</td></tr>
+<tr><td><code>VAT Registration No.</code></td><td>Vergi kimlik numarası (KDV sicil no)</td><td>Text (20)</td></tr>
+<tr><td><code>Combine Shipments</code></td><td>Sevkiyatlar tek faturada birleştirilsin</td><td>Boolean</td></tr>
+<tr><td><code>Gen. Bus. Posting Group</code></td><td>Genel iş muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>GLN</code></td><td>Küresel konum numarası (GLN)</td><td>Code (13)</td></tr>
+<tr><td><code>Post Code</code></td><td>Posta kodu</td><td>Code (20)</td></tr>
+<tr><td><code>County</code></td><td>Bölge/eyalet</td><td>Text (30)</td></tr>
+<tr><td><code>EORI Number</code></td><td>EORI (gümrük) numarası</td><td>Text (40)</td></tr>
+<tr><td><code>Use GLN in Electronic Document</code></td><td>Elektronik belgede GLN kullan</td><td>Boolean</td></tr>
+<tr><td><code>Debit Amount</code></td><td>Borç tutarı; FlowField, SQL&#x27;de yok, kaynağı Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Credit Amount</code></td><td>Alacak tutarı; FlowField, SQL&#x27;de yok, kaynağı Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Debit Amount (LCY)</code></td><td>Borç tutarı, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Credit Amount (LCY)</code></td><td>Alacak tutarı, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>E-Mail</code></td><td>E-posta</td><td>Text (80)</td></tr>
+<tr><td><code>Home Page</code></td><td>Web sitesi</td><td>Text (255)</td></tr>
+<tr><td><code>Reminder Terms Code</code></td><td>İhtar koşulu kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Reminder Amounts</code></td><td>İhtar tutarları; FlowField, SQL&#x27;de yok, kaynağı Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Reminder Amounts (LCY)</code></td><td>İhtar tutarları, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>No. Series</code></td><td>Numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Tax Area Code</code></td><td>Satış vergisi bölgesi kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Tax Liable</code></td><td>Satış vergisine tabi mi</td><td>Boolean</td></tr>
+<tr><td><code>VAT Bus. Posting Group</code></td><td>KDV iş muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Currency Filter</code></td><td>Para birimi süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (10)</td></tr>
+<tr><td><code>Outstanding Orders (LCY)</code></td><td>Açık sipariş tutarı, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Sales Line</td><td>Decimal</td></tr>
+<tr><td><code>Shipped Not Invoiced (LCY)</code></td><td>Sevk edilip faturalanmayan tutar, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Sales Line</td><td>Decimal</td></tr>
+<tr><td><code>Reserve</code></td><td>Rezervasyon ayarı (0 Hiçbir zaman, 1 İsteğe bağlı, 2 Her zaman)</td><td>Enum</td></tr>
+<tr><td><code>Block Payment Tolerance</code></td><td>Ödeme toleransı uygulanmasın</td><td>Boolean</td></tr>
+<tr><td><code>Pmt. Disc. Tolerance (LCY)</code></td><td>Peşin iskontosu toleransı, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Pmt. Tolerance (LCY)</code></td><td>Ödeme toleransı, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>IC Partner Code</code></td><td>Şirketler arası ortak kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Refunds</code></td><td>Geri ödemeler; FlowField, SQL&#x27;de yok, kaynağı Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Refunds (LCY)</code></td><td>Geri ödemeler, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Other Amounts</code></td><td>Diğer tutarlar; FlowField, SQL&#x27;de yok, kaynağı Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Other Amounts (LCY)</code></td><td>Diğer tutarlar, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Prepayment %</code></td><td>Ön ödeme (avans) oranı (%)</td><td>Decimal</td></tr>
+<tr><td><code>Outstanding Invoices (LCY)</code></td><td>Kaydedilmemiş fatura tutarı, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Sales Line</td><td>Decimal</td></tr>
+<tr><td><code>Outstanding Invoices</code></td><td>Kaydedilmemiş fatura tutarı; FlowField, SQL&#x27;de yok, kaynağı Sales Line</td><td>Decimal</td></tr>
+<tr><td><code>Bill-to No. Of Archived Doc.</code></td><td>Fatura müşterisi: arşivlenen belge sayısı; FlowField, SQL&#x27;de yok, kaynağı Sales Header Archive</td><td>Integer</td></tr>
+<tr><td><code>Sell-to No. Of Archived Doc.</code></td><td>Sipariş müşterisi: arşivlenen belge sayısı; FlowField, SQL&#x27;de yok, kaynağı Sales Header Archive</td><td>Integer</td></tr>
+<tr><td><code>Partner Type</code></td><td>Taraf türü (0 boş, 1 Şirket, 2 Kişi)</td><td>Enum</td></tr>
+<tr><td><code>Intrastat Partner Type</code></td><td>Intrastat taraf türü (0 boş, 1 Şirket, 2 Kişi)</td><td>Enum</td></tr>
+<tr><td><code>Exclude from Pmt. Practices</code></td><td>Ödeme uygulamaları raporu dışı</td><td>Boolean</td></tr>
+<tr><td><code>Image</code></td><td>Resim (medya)</td><td>Media</td></tr>
+<tr><td><code>Privacy Blocked</code></td><td>Gizlilik nedeniyle bloke</td><td>Boolean</td></tr>
+<tr><td><code>Disable Search by Name</code></td><td>Ada göre aramayı kapat</td><td>Boolean</td></tr>
+<tr><td><code>Allow Multiple Posting Groups</code></td><td>Birden çok muhasebe grubuna izin ver</td><td>Boolean</td></tr>
+<tr><td><code>Preferred Bank Account Code</code></td><td>Tercih edilen banka hesabı kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Coupled to Dataverse</code></td><td>Dataverse ile eşlendi; FlowField, SQL&#x27;de yok, kaynağı CRM Integration Record</td><td>Boolean</td></tr>
+<tr><td><code>Cash Flow Payment Terms Code</code></td><td>Nakit akışı için ödeme koşulu kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Primary Contact No.</code></td><td>Ana ilgili kişi numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Contact Type</code></td><td>İlgili kişi türü (0 Şirket, 1 Kişi)</td><td>Enum</td></tr>
+<tr><td><code>Mobile Phone No.</code></td><td>Cep telefonu</td><td>Text (30)</td></tr>
+<tr><td><code>Responsibility Center</code></td><td>Sorumluluk merkezi</td><td>Code (10)</td></tr>
+<tr><td><code>Shipping Advice</code></td><td>Sevk şekli (0 Kısmi, 1 Tam)</td><td>Enum</td></tr>
+<tr><td><code>Shipping Time</code></td><td>Nakliye süresi</td><td>DateFormula</td></tr>
+<tr><td><code>Shipping Agent Service Code</code></td><td>Nakliyeci hizmet kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Price Calculation Method</code></td><td>Fiyat hesaplama yöntemi (0 boş, 1 En düşük fiyat)</td><td>Enum</td></tr>
+<tr><td><code>Allow Line Disc.</code></td><td>Satır iskontosuna izin ver</td><td>Boolean</td></tr>
+<tr><td><code>No. of Quotes</code></td><td>Teklif sayısı; FlowField, SQL&#x27;de yok, kaynağı Sales Header</td><td>Integer</td></tr>
+<tr><td><code>No. of Blanket Orders</code></td><td>Çerçeve sipariş sayısı; FlowField, SQL&#x27;de yok, kaynağı Sales Header</td><td>Integer</td></tr>
+<tr><td><code>No. of Orders</code></td><td>Sipariş sayısı; FlowField, SQL&#x27;de yok, kaynağı Sales Header</td><td>Integer</td></tr>
+<tr><td><code>No. of Invoices</code></td><td>Fatura sayısı; FlowField, SQL&#x27;de yok, kaynağı Sales Header</td><td>Integer</td></tr>
+<tr><td><code>No. of Return Orders</code></td><td>İade siparişi sayısı; FlowField, SQL&#x27;de yok, kaynağı Sales Header</td><td>Integer</td></tr>
+<tr><td><code>No. of Credit Memos</code></td><td>Alacak dekontu sayısı; FlowField, SQL&#x27;de yok, kaynağı Sales Header</td><td>Integer</td></tr>
+<tr><td><code>No. of Pstd. Shipments</code></td><td>Kaydedilmiş sevkiyat sayısı; FlowField, SQL&#x27;de yok, kaynağı Sales Shipment Header</td><td>Integer</td></tr>
+<tr><td><code>No. of Pstd. Invoices</code></td><td>Kaydedilmiş fatura sayısı; FlowField, SQL&#x27;de yok, kaynağı Sales Invoice Header</td><td>Integer</td></tr>
+<tr><td><code>No. of Pstd. Return Receipts</code></td><td>Kaydedilmiş iade girişi sayısı; FlowField, SQL&#x27;de yok, kaynağı Return Receipt Header</td><td>Integer</td></tr>
+<tr><td><code>No. of Pstd. Credit Memos</code></td><td>Kaydedilmiş alacak dekontu sayısı; FlowField, SQL&#x27;de yok, kaynağı Sales Cr.Memo Header</td><td>Integer</td></tr>
+<tr><td><code>No. of Ship-to Addresses</code></td><td>Sevk adresi sayısı; FlowField, SQL&#x27;de yok, kaynağı Ship-to Address</td><td>Integer</td></tr>
+<tr><td><code>Bill-To No. of Quotes</code></td><td>Fatura müşterisi olduğu teklif sayısı; FlowField, SQL&#x27;de yok, kaynağı Sales Header</td><td>Integer</td></tr>
+<tr><td><code>Bill-To No. of Blanket Orders</code></td><td>Fatura müşterisi olduğu çerçeve sipariş sayısı; FlowField, SQL&#x27;de yok, kaynağı Sales Header</td><td>Integer</td></tr>
+<tr><td><code>Bill-To No. of Orders</code></td><td>Fatura müşterisi olduğu sipariş sayısı; FlowField, SQL&#x27;de yok, kaynağı Sales Header</td><td>Integer</td></tr>
+<tr><td><code>Bill-To No. of Invoices</code></td><td>Fatura müşterisi olduğu fatura sayısı; FlowField, SQL&#x27;de yok, kaynağı Sales Header</td><td>Integer</td></tr>
+<tr><td><code>Bill-To No. of Return Orders</code></td><td>Fatura müşterisi olduğu iade siparişi sayısı; FlowField, SQL&#x27;de yok, kaynağı Sales Header</td><td>Integer</td></tr>
+<tr><td><code>Bill-To No. of Credit Memos</code></td><td>Fatura müşterisi olduğu alacak dekontu sayısı; FlowField, SQL&#x27;de yok, kaynağı Sales Header</td><td>Integer</td></tr>
+<tr><td><code>Bill-To No. of Pstd. Shipments</code></td><td>Fatura müşterisi olduğu kaydedilmiş sevkiyat sayısı; FlowField, SQL&#x27;de yok, kaynağı Sales Shipment Header</td><td>Integer</td></tr>
+<tr><td><code>Bill-To No. of Pstd. Invoices</code></td><td>Fatura müşterisi olduğu kaydedilmiş fatura sayısı; FlowField, SQL&#x27;de yok, kaynağı Sales Invoice Header</td><td>Integer</td></tr>
+<tr><td><code>Bill-To No. of Pstd. Return R.</code></td><td>Fatura müşterisi olduğu kaydedilmiş iade girişi sayısı; FlowField, SQL&#x27;de yok, kaynağı Return Receipt Header</td><td>Integer</td></tr>
+<tr><td><code>Bill-To No. of Pstd. Cr. Memos</code></td><td>Fatura müşterisi olduğu kaydedilmiş alacak dekontu sayısı; FlowField, SQL&#x27;de yok, kaynağı Sales Cr.Memo Header</td><td>Integer</td></tr>
+<tr><td><code>Base Calendar Code</code></td><td>Temel takvim kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Copy Sell-to Addr. to Qte From</code></td><td>Tekliflerde müşteri adresi nereden kopyalansın (0 Şirket, 1 Kişi)</td><td>Enum</td></tr>
+<tr><td><code>Validate EU Vat Reg. No.</code></td><td>AB vergi numarasını doğrula</td><td>Boolean</td></tr>
+<tr><td><code>Currency Id</code></td><td>Para birimi kaydının SystemId değeri</td><td>Guid</td></tr>
+<tr><td><code>Payment Terms Id</code></td><td>Ödeme koşulu kaydının SystemId değeri</td><td>Guid</td></tr>
+<tr><td><code>Shipment Method Id</code></td><td>Teslim şekli kaydının SystemId değeri</td><td>Guid</td></tr>
+<tr><td><code>Payment Method Id</code></td><td>Ödeme yöntemi kaydının SystemId değeri</td><td>Guid</td></tr>
+<tr><td><code>Tax Area ID</code></td><td>Vergi bölgesi kaydının SystemId değeri</td><td>Guid</td></tr>
+<tr><td><code>Contact ID</code></td><td>İlgili kişi kaydının SystemId değeri</td><td>Guid</td></tr>
+<tr><td><code>Contact Graph Id</code></td><td>İlgili kişinin Microsoft Graph kimliği</td><td>Text (250)</td></tr>
+<tr><td><code>Service Zone Code</code></td><td>Servis bölgesi kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Contract Gain/Loss Amount</code></td><td>Sözleşme kâr/zarar tutarı; FlowField, SQL&#x27;de yok, kaynağı Contract Gain/Loss Entry</td><td>Decimal</td></tr>
+<tr><td><code>Ship-to Filter</code></td><td>Sevk adresi: süzgeç; FlowFilter, SQL&#x27;de yok</td><td>Code (10)</td></tr>
+<tr><td><code>Outstanding Serv. Orders (LCY)</code></td><td>Açık servis siparişleri, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Service Line</td><td>Decimal</td></tr>
+<tr><td><code>Serv Shipped Not Invoiced(LCY)</code></td><td>Sevk edilip faturalanmayan servis, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Service Line</td><td>Decimal</td></tr>
+<tr><td><code>Outstanding Serv.Invoices(LCY)</code></td><td>Kaydedilmemiş servis faturaları, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Service Line</td><td>Decimal</td></tr>
+<tr><td><code>Combine Service Shipments</code></td><td>Servis sevkiyatları tek faturada birleştirilsin</td><td>Boolean</td></tr>
+<tr><td><code>Use Reg. No. in E-Document</code></td><td>E-belgede sicil numarasını kullan</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>City</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>City ile eşleşir; Country/Region Code = &#x27;&#x27; iken</td></tr>
+<tr><td><code>Document Sending Profile</code></td><td><a href="Document_Sending_Profile.html"><code>Document Sending Profile</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Ship-to Code</code></td><td><a href="Ship_to_Address.html"><code>Ship-to Address</code></a></td><td>Code ile eşleşir; Customer No. = No.</td></tr>
+<tr><td><code>Territory Code</code></td><td><a href="Territory.html"><code>Territory</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 1</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 2</td></tr>
+<tr><td><code>Customer Posting Group</code></td><td><a href="Customer_Posting_Group.html"><code>Customer Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Customer Price Group</code></td><td><a href="Customer_Price_Group.html"><code>Customer Price Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Language Code</code></td><td><a href="Language.html"><code>Language</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Payment Terms Code</code></td><td><a href="Payment_Terms.html"><code>Payment Terms</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Fin. Charge Terms Code</code></td><td><a href="Finance_Charge_Terms.html"><code>Finance Charge Terms</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Salesperson Code</code></td><td><a href="Salesperson_Purchaser.html"><code>Salesperson/Purchaser</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Shipment Method Code</code></td><td><a href="Shipment_Method.html"><code>Shipment Method</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Shipping Agent Code</code></td><td><a href="Shipping_Agent.html"><code>Shipping Agent</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Invoice Disc. Code</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Customer Disc. Group</code></td><td><a href="Customer_Discount_Group.html"><code>Customer Discount Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Bill-to Customer No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Payment Method Code</code></td><td><a href="Payment_Method.html"><code>Payment Method</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Gen. Bus. Posting Group</code></td><td><a href="Gen_Business_Posting_Group.html"><code>Gen. Business Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Post Code</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>anahtarla eşleşir; Country/Region Code = &#x27;&#x27; iken</td></tr>
+<tr><td><code>Reminder Terms Code</code></td><td><a href="Reminder_Terms.html"><code>Reminder Terms</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Tax Area Code</code></td><td><a href="Tax_Area.html"><code>Tax Area</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>VAT Bus. Posting Group</code></td><td><a href="VAT_Business_Posting_Group.html"><code>VAT Business Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>IC Partner Code</code></td><td><a href="IC_Partner.html"><code>IC Partner</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Preferred Bank Account Code</code></td><td><a href="Customer_Bank_Account.html"><code>Customer Bank Account</code></a></td><td>Code ile eşleşir; Customer No. = No.</td></tr>
+<tr><td><code>Cash Flow Payment Terms Code</code></td><td><a href="Payment_Terms.html"><code>Payment Terms</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Primary Contact No.</code></td><td><a href="Contact.html"><code>Contact</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Responsibility Center</code></td><td><a href="Responsibility_Center.html"><code>Responsibility Center</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Shipping Agent Service Code</code></td><td><a href="Shipping_Agent_Services.html"><code>Shipping Agent Services</code></a></td><td>Code ile eşleşir; Shipping Agent Code = Shipping Agent Code</td></tr>
+<tr><td><code>Base Calendar Code</code></td><td><a href="Base_Calendar.html"><code>Base Calendar</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Currency Id</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>SystemId ile eşleşir</td></tr>
+<tr><td><code>Payment Terms Id</code></td><td><a href="Payment_Terms.html"><code>Payment Terms</code></a></td><td>SystemId ile eşleşir</td></tr>
+<tr><td><code>Shipment Method Id</code></td><td><a href="Shipment_Method.html"><code>Shipment Method</code></a></td><td>SystemId ile eşleşir</td></tr>
+<tr><td><code>Payment Method Id</code></td><td><a href="Payment_Method.html"><code>Payment Method</code></a></td><td>SystemId ile eşleşir</td></tr>
+<tr><td><code>Service Zone Code</code></td><td><a href="Service_Zone.html"><code>Service Zone</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="G_L_Entry.html"><code>G/L Entry</code></a>, <a href="Gen_Journal_Line.html"><code>Gen. Journal Line</code></a>, <a href="Gen_Journal_Batch.html"><code>Gen. Journal Batch</code></a>, <a href="Gen_Journal_Template.html"><code>Gen. Journal Template</code></a>, <a href="Posted_Gen_Journal_Batch.html"><code>Posted Gen. Journal Batch</code></a>, <a href="Posted_Gen_Journal_Line.html"><code>Posted Gen. Journal Line</code></a>, <a href="Standard_General_Journal_Line.html"><code>Standard General Journal Line</code></a>, <a href="Reversal_Entry.html"><code>Reversal Entry</code></a>, <a href="Default_Dimension.html"><code>Default Dimension</code></a>, <a href="Exch_Rate_Adjmt_Ledg_Entry.html"><code>Exch. Rate Adjmt. Ledg. Entry</code></a>, <a href="Cust_Ledger_Entry.html"><code>Cust. Ledger Entry</code></a>, <a href="Detailed_Cust_Ledg_Entry.html"><code>Detailed Cust. Ledg. Entry</code></a>, <a href="Customer_Bank_Account.html"><code>Customer Bank Account</code></a>, <a href="Ship_to_Address.html"><code>Ship-to Address</code></a>, <a href="Customer_Templ_.html"><code>Customer Templ.</code></a>, <a href="Reminder_Header.html"><code>Reminder Header</code></a>, <a href="Issued_Reminder_Header.html"><code>Issued Reminder Header</code></a>, <a href="Reminder_Fin_Charge_Entry.html"><code>Reminder/Fin. Charge Entry</code></a>, <a href="Finance_Charge_Memo_Header.html"><code>Finance Charge Memo Header</code></a>, <a href="Issued_Fin_Charge_Memo_Header.html"><code>Issued Fin. Charge Memo Header</code></a>, <a href="Vendor_Ledger_Entry.html"><code>Vendor Ledger Entry</code></a>, <a href="Bank_Account_Ledger_Entry.html"><code>Bank Account Ledger Entry</code></a>, <a href="Check_Ledger_Entry.html"><code>Check Ledger Entry</code></a>, <a href="Bank_Acc_Reconciliation_Line.html"><code>Bank Acc. Reconciliation Line</code></a>, <a href="Applied_Payment_Entry.html"><code>Applied Payment Entry</code></a>, <a href="Posted_Payment_Recon_Line.html"><code>Posted Payment Recon. Line</code></a>, <a href="Text_to_Account_Mapping.html"><code>Text-to-Account Mapping</code></a>, <a href="Credit_Transfer_Entry.html"><code>Credit Transfer Entry</code></a>, <a href="Direct_Debit_Collection_Entry.html"><code>Direct Debit Collection Entry</code></a>, <a href="SEPA_Direct_Debit_Mandate.html"><code>SEPA Direct Debit Mandate</code></a>, <a href="Sales_Header.html"><code>Sales Header</code></a>, <a href="Sales_Line.html"><code>Sales Line</code></a>, <a href="Sales_Shipment_Header.html"><code>Sales Shipment Header</code></a>, <a href="Sales_Shipment_Line.html"><code>Sales Shipment Line</code></a>, <a href="Sales_Invoice_Header.html"><code>Sales Invoice Header</code></a>, <a href="Sales_Invoice_Line.html"><code>Sales Invoice Line</code></a>, <a href="Sales_Cr_Memo_Header.html"><code>Sales Cr.Memo Header</code></a>, <a href="Sales_Cr_Memo_Line.html"><code>Sales Cr.Memo Line</code></a>, <a href="Return_Receipt_Header.html"><code>Return Receipt Header</code></a>, <a href="Return_Receipt_Line.html"><code>Return Receipt Line</code></a>, <a href="Sales_Header_Archive.html"><code>Sales Header Archive</code></a>, <a href="Sales_Line_Archive.html"><code>Sales Line Archive</code></a>, <a href="Standard_Customer_Sales_Code.html"><code>Standard Customer Sales Code</code></a>, <a href="Sales_Prepayment_.html"><code>Sales Prepayment %</code></a>, <a href="Purchase_Header.html"><code>Purchase Header</code></a>, <a href="Purch_Rcpt_Header.html"><code>Purch. Rcpt. Header</code></a>, <a href="Purch_Inv_Header.html"><code>Purch. Inv. Header</code></a>, <a href="Purch_Cr_Memo_Hdr_.html"><code>Purch. Cr. Memo Hdr.</code></a>, <a href="Return_Shipment_Header.html"><code>Return Shipment Header</code></a>, <a href="Purchase_Header_Archive.html"><code>Purchase Header Archive</code></a>, <a href="Price_List_Header.html"><code>Price List Header</code></a>, <a href="Price_List_Line.html"><code>Price List Line</code></a>, <a href="Price_Worksheet_Line.html"><code>Price Worksheet Line</code></a>, <a href="Dtld_Price_Calculation_Setup.html"><code>Dtld. Price Calculation Setup</code></a>, <a href="Sales_Price.html"><code>Sales Price</code></a>, <a href="Sales_Line_Discount.html"><code>Sales Line Discount</code></a>, <a href="Item_Ledger_Entry.html"><code>Item Ledger Entry</code></a>, <a href="Value_Entry.html"><code>Value Entry</code></a>, <a href="Item_Journal_Line.html"><code>Item Journal Line</code></a>, <a href="Item_Reference.html"><code>Item Reference</code></a>, <a href="Item_Budget_Entry.html"><code>Item Budget Entry</code></a>, <a href="Item_Analysis_View_Entry.html"><code>Item Analysis View Entry</code></a>, <a href="Warehouse_Shipment_Line.html"><code>Warehouse Shipment Line</code></a>, <a href="Posted_Whse_Shipment_Line.html"><code>Posted Whse. Shipment Line</code></a>, <a href="Warehouse_Activity_Header.html"><code>Warehouse Activity Header</code></a>, <a href="Warehouse_Activity_Line.html"><code>Warehouse Activity Line</code></a>, <a href="Registered_Whse_Activity_Line.html"><code>Registered Whse. Activity Line</code></a>, <a href="Warehouse_Request.html"><code>Warehouse Request</code></a>, <a href="Whse_Worksheet_Line.html"><code>Whse. Worksheet Line</code></a>, <a href="Posted_Invt_Pick_Header.html"><code>Posted Invt. Pick Header</code></a>, <a href="Posted_Invt_Pick_Line.html"><code>Posted Invt. Pick Line</code></a>, <a href="Posted_Invt_Put_away_Header.html"><code>Posted Invt. Put-away Header</code></a>, <a href="Posted_Invt_Put_away_Line.html"><code>Posted Invt. Put-away Line</code></a>, <a href="Registered_Invt_Movement_Hdr_.html"><code>Registered Invt. Movement Hdr.</code></a>, <a href="Registered_Invt_Movement_Line.html"><code>Registered Invt. Movement Line</code></a>, <a href="Requisition_Line.html"><code>Requisition Line</code></a>, <a href="Job.html"><code>Job</code></a>, <a href="Job_Task.html"><code>Job Task</code></a>, <a href="Job_Archive.html"><code>Job Archive</code></a>, <a href="Job_Task_Archive.html"><code>Job Task Archive</code></a>, <a href="Res_Ledger_Entry.html"><code>Res. Ledger Entry</code></a>, <a href="Res_Journal_Line.html"><code>Res. Journal Line</code></a>, <a href="FA_Ledger_Entry.html"><code>FA Ledger Entry</code></a>, <a href="Maintenance_Ledger_Entry.html"><code>Maintenance Ledger Entry</code></a>, <a href="Employee_Ledger_Entry.html"><code>Employee Ledger Entry</code></a>, <a href="Service_Header.html"><code>Service Header</code></a>, <a href="Service_Item_Line.html"><code>Service Item Line</code></a>, <a href="Service_Line.html"><code>Service Line</code></a>, <a href="Service_Shipment_Header.html"><code>Service Shipment Header</code></a>, <a href="Service_Shipment_Item_Line.html"><code>Service Shipment Item Line</code></a>, <a href="Service_Shipment_Line.html"><code>Service Shipment Line</code></a>, <a href="Service_Invoice_Header.html"><code>Service Invoice Header</code></a>, <a href="Service_Invoice_Line.html"><code>Service Invoice Line</code></a>, <a href="Service_Cr_Memo_Header.html"><code>Service Cr.Memo Header</code></a>, <a href="Service_Cr_Memo_Line.html"><code>Service Cr.Memo Line</code></a>, <a href="Service_Item.html"><code>Service Item</code></a>, <a href="Service_Ledger_Entry.html"><code>Service Ledger Entry</code></a>, <a href="Warranty_Ledger_Entry.html"><code>Warranty Ledger Entry</code></a>, <a href="Service_Contract_Header.html"><code>Service Contract Header</code></a>, <a href="Service_Contract_Line.html"><code>Service Contract Line</code></a>, <a href="Contract_Gain_Loss_Entry.html"><code>Contract Gain/Loss Entry</code></a>, <a href="Loaner_Entry.html"><code>Loaner Entry</code></a>, <a href="Contact_Business_Relation.html"><code>Contact Business Relation</code></a>, <a href="Campaign_Target_Group.html"><code>Campaign Target Group</code></a>, <a href="VAT_Entry.html"><code>VAT Entry</code></a>, <a href="VAT_Report_Line.html"><code>VAT Report Line</code></a>, <a href="VAT_Registration_Log.html"><code>VAT Registration Log</code></a>, <a href="Alt_Cust_VAT_Reg_.html"><code>Alt. Cust. VAT Reg.</code></a>, <a href="IC_Partner.html"><code>IC Partner</code></a>, <a href="IC_Inbox_Jnl_Line.html"><code>IC Inbox Jnl. Line</code></a>, <a href="IC_Outbox_Jnl_Line.html"><code>IC Outbox Jnl. Line</code></a>, <a href="IC_Inbox_Sales_Header.html"><code>IC Inbox Sales Header</code></a>, <a href="IC_Outbox_Sales_Header.html"><code>IC Outbox Sales Header</code></a>, <a href="Comment_Line.html"><code>Comment Line</code></a>, <a href="Custom_Report_Selection.html"><code>Custom Report Selection</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/02-musteri.md#customer">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

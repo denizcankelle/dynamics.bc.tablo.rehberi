@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Job Queue Entry tablosu: İş kuyruğundaki zamanlanmış işler | Business Central</title>
+<meta name="description" content="Business Central Job Queue Entry tablosu: İş kuyruğundaki zamanlanmış işler. 48 alanın Türkçe açıklaması ve tipi: ID, User ID, XML, Last Ready State, Expiration Date/Time, Earliest Start Date/Time.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Job_Queue_Entry.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Job Queue Entry", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Job_Queue_Entry.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m20">Sistem, Onay ve Entegrasyon</a></nav>
+<h1><code>Job Queue Entry</code> tablosu</h1>
+<p>İş kuyruğundaki zamanlanmış işler. Business Central veritabanında, Sistem, Onay ve Entegrasyon modülünde yer alır.</p>
+<p class="not">Tablo numarası 472. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Job Queue Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Job Queue Entry]</code>.</p>
+<p>Birincil anahtar: <code>ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>ID</code></td><td>Kimlik numarası</td><td>Guid</td></tr>
+<tr><td><code>User ID</code></td><td>Kullanıcı</td><td>Text (65)</td></tr>
+<tr><td><code>XML</code></td><td>İş parametreleri (XML)</td><td>Blob</td></tr>
+<tr><td><code>Last Ready State</code></td><td>Son hazır olma zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Expiration Date/Time</code></td><td>Bitiş zamanı sınırı</td><td>DateTime</td></tr>
+<tr><td><code>Earliest Start Date/Time</code></td><td>En erken başlama zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Object Type to Run</code></td><td>Çalışacak nesne türü (0 boş, 1 boş, 2 boş, 3 Rapor, 4 boş, 5 Codeunit)</td><td>Option</td></tr>
+<tr><td><code>Object ID to Run</code></td><td>Çalışacak nesne numarası</td><td>Integer</td></tr>
+<tr><td><code>Object Caption to Run</code></td><td>Çalışacak nesne adı; FlowField, SQL&#x27;de yok, kaynağı AllObjWithCaption</td><td>Text (250)</td></tr>
+<tr><td><code>Report Output Type</code></td><td>Rapor çıktı türü (0 PDF, 1 Word, 2 Excel, 3 Yazdır, 4 None (Processing only))</td><td>Enum</td></tr>
+<tr><td><code>Maximum No. of Attempts to Run</code></td><td>En çok deneme sayısı</td><td>Integer</td></tr>
+<tr><td><code>No. of Attempts to Run</code></td><td>Deneme sayısı</td><td>Integer</td></tr>
+<tr><td><code>Status</code></td><td>Durum (0 Hazır, 1 İşlemde, 2 Hata, 3 Beklemede, 4 Bitti, 5 On Hold with Inactivity Timeout, 6 Bekliyor)</td><td>Option</td></tr>
+<tr><td><code>Record ID to Process</code></td><td>İşlenecek kaydın RecordID değeri</td><td>RecordId</td></tr>
+<tr><td><code>Parameter String</code></td><td>Parametre metni</td><td>Text (250)</td></tr>
+<tr><td><code>Recurring Job</code></td><td>Yinelenen iş</td><td>Boolean</td></tr>
+<tr><td><code>No. of Minutes between Runs</code></td><td>Çalışmalar arası dakika</td><td>Integer</td></tr>
+<tr><td><code>Run on Mondays</code></td><td>Pazartesi çalışır</td><td>Boolean</td></tr>
+<tr><td><code>Run on Tuesdays</code></td><td>Salı çalışır</td><td>Boolean</td></tr>
+<tr><td><code>Run on Wednesdays</code></td><td>Çarşamba çalışır</td><td>Boolean</td></tr>
+<tr><td><code>Run on Thursdays</code></td><td>Perşembe çalışır</td><td>Boolean</td></tr>
+<tr><td><code>Run on Fridays</code></td><td>Cuma çalışır</td><td>Boolean</td></tr>
+<tr><td><code>Run on Saturdays</code></td><td>Cumartesi çalışır</td><td>Boolean</td></tr>
+<tr><td><code>Run on Sundays</code></td><td>Pazar çalışır</td><td>Boolean</td></tr>
+<tr><td><code>Starting Time</code></td><td>Başlangıç saati</td><td>Time</td></tr>
+<tr><td><code>Ending Time</code></td><td>Bitiş saati</td><td>Time</td></tr>
+<tr><td><code>Reference Starting Time</code></td><td>Referans başlangıç saati</td><td>DateTime</td></tr>
+<tr><td><code>Next Run Date Formula</code></td><td>Sonraki çalışma tarihi formülü</td><td>DateFormula</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (250)</td></tr>
+<tr><td><code>Run in User Session</code></td><td>Kullanıcı oturumunda çalıştır</td><td>Boolean</td></tr>
+<tr><td><code>User Session ID</code></td><td>Kullanıcı oturumu numarası</td><td>Integer</td></tr>
+<tr><td><code>Job Queue Category Code</code></td><td>İş kuyruğu kategorisi kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Error Message</code></td><td>Hata iletisi</td><td>Text (2048)</td></tr>
+<tr><td><code>User Service Instance ID</code></td><td>Sunucu örneği numarası</td><td>Integer</td></tr>
+<tr><td><code>User Session Started</code></td><td>Oturumun başlama zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Notify On Success</code></td><td>Başarıda bildir</td><td>Boolean</td></tr>
+<tr><td><code>User Language ID</code></td><td>Kullanıcı dil numarası</td><td>Integer</td></tr>
+<tr><td><code>Printer Name</code></td><td>Yazıcı adı</td><td>Text (250)</td></tr>
+<tr><td><code>Report Request Page Options</code></td><td>Rapor istek sayfası seçenekleri</td><td>Boolean</td></tr>
+<tr><td><code>Rerun Delay (sec.)</code></td><td>Yeniden çalıştırma gecikmesi (saniye)</td><td>Integer</td></tr>
+<tr><td><code>System Task ID</code></td><td>Sistem görevi numarası</td><td>Guid</td></tr>
+<tr><td><code>Scheduled</code></td><td>Zamanlandı; FlowField, SQL&#x27;de yok, kaynağı Scheduled Task</td><td>Boolean</td></tr>
+<tr><td><code>Manual Recurrence</code></td><td>Elle yineleme</td><td>Boolean</td></tr>
+<tr><td><code>Inactivity Timeout Period</code></td><td>Hareketsizlik süresi</td><td>Integer</td></tr>
+<tr><td><code>Error Message Register Id</code></td><td>Hata iletisi defteri numarası</td><td>Guid</td></tr>
+<tr><td><code>Job Timeout</code></td><td>İş zaman aşımı</td><td>Duration</td></tr>
+<tr><td><code>Entry No.</code></td><td>Kayıt numarası</td><td>BigInteger</td></tr>
+<tr><td><code>Priority Within Category</code></td><td>Kategori içindeki öncelik</td><td>Enum</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Job Queue Category Code</code></td><td><a href="Job_Queue_Category.html"><code>Job Queue Category</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Error Message Register Id</code></td><td><a href="Error_Message_Register.html"><code>Error Message Register</code></a></td><td>ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="E_Document.html"><code>E-Document</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/21-sistem.md#job-queue-entry">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Routing Line tablosu: Rota operasyonları | Business Central</title>
+<meta name="description" content="Business Central Routing Line tablosu: Rota operasyonları. 35 alanın Türkçe açıklaması ve tipi: Routing No., Version Code, Operation No., Next Operation No., Previous Operation No., Type.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Routing_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Routing Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Routing_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m9">Üretim ve Montaj</a></nav>
+<h1><code>Routing Line</code> tablosu</h1>
+<p>Rota operasyonları. Business Central veritabanında, Üretim ve Montaj modülünde yer alır.</p>
+<p class="not">Tablo numarası 99000764. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Routing Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Routing Line]</code>.</p>
+<p>Birincil anahtar: <code>Routing No., Version Code, Operation No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Routing No.</code></td><td>Rota numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Version Code</code></td><td>Sürüm kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Operation No.</code></td><td>Operasyon numarası</td><td>Code (10)</td></tr>
+<tr><td><code>Next Operation No.</code></td><td>Sonraki operasyon numarası</td><td>Code (30)</td></tr>
+<tr><td><code>Previous Operation No.</code></td><td>Önceki operasyon numarası</td><td>Code (30)</td></tr>
+<tr><td><code>Type</code></td><td>Tür (0 İş merkezi, 1 Makine, 2 boş)</td><td>Enum</td></tr>
+<tr><td><code>No.</code></td><td>Numara</td><td>Code (20)</td></tr>
+<tr><td><code>Work Center No.</code></td><td>İş merkezi numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Work Center Group Code</code></td><td>İş merkezi grubu kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Setup Time</code></td><td>Hazırlık süresi</td><td>Decimal</td></tr>
+<tr><td><code>Run Time</code></td><td>İşlem süresi</td><td>Decimal</td></tr>
+<tr><td><code>Wait Time</code></td><td>Bekleme süresi</td><td>Decimal</td></tr>
+<tr><td><code>Move Time</code></td><td>Taşıma süresi</td><td>Decimal</td></tr>
+<tr><td><code>Fixed Scrap Quantity</code></td><td>Sabit fire miktarı</td><td>Decimal</td></tr>
+<tr><td><code>Lot Size</code></td><td>Parti büyüklüğü</td><td>Decimal</td></tr>
+<tr><td><code>Scrap Factor %</code></td><td>Fire oranı (%)</td><td>Decimal</td></tr>
+<tr><td><code>Setup Time Unit of Meas. Code</code></td><td>Hazırlık süresi birimi</td><td>Code (10)</td></tr>
+<tr><td><code>Run Time Unit of Meas. Code</code></td><td>İşlem süresi birimi</td><td>Code (10)</td></tr>
+<tr><td><code>Wait Time Unit of Meas. Code</code></td><td>Bekleme süresi birimi</td><td>Code (10)</td></tr>
+<tr><td><code>Move Time Unit of Meas. Code</code></td><td>Taşıma süresi birimi</td><td>Code (10)</td></tr>
+<tr><td><code>Description 2</code></td><td>Açıklamanın devamı</td><td>Text (50)</td></tr>
+<tr><td><code>Minimum Process Time</code></td><td>En az işlem süresi</td><td>Decimal</td></tr>
+<tr><td><code>Maximum Process Time</code></td><td>En çok işlem süresi</td><td>Decimal</td></tr>
+<tr><td><code>Concurrent Capacities</code></td><td>Eşzamanlı kapasite sayısı</td><td>Decimal</td></tr>
+<tr><td><code>Send-Ahead Quantity</code></td><td>Önden gönderme miktarı</td><td>Decimal</td></tr>
+<tr><td><code>Routing Link Code</code></td><td>Rota bağlantı kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Standard Task Code</code></td><td>Standart görev kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Unit Cost per</code></td><td>Birim başına maliyet</td><td>Decimal</td></tr>
+<tr><td><code>Recalculate</code></td><td>Yeniden hesaplanacak</td><td>Boolean</td></tr>
+<tr><td><code>Comment</code></td><td>Yorum var mı; FlowField, SQL&#x27;de yok, kaynağı Routing Comment Line</td><td>Boolean</td></tr>
+<tr><td><code>Sequence No. (Forward)</code></td><td>İleri sıra numarası</td><td>Integer</td></tr>
+<tr><td><code>Sequence No. (Backward)</code></td><td>Geri sıra numarası</td><td>Integer</td></tr>
+<tr><td><code>Fixed Scrap Qty. (Accum.)</code></td><td>Birikimli sabit fire miktarı</td><td>Decimal</td></tr>
+<tr><td><code>Scrap Factor % (Accumulated)</code></td><td>Birikimli fire oranı (%)</td><td>Decimal</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Routing No.</code></td><td><a href="Routing_Header.html"><code>Routing Header</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Version Code</code></td><td><a href="Routing_Version.html"><code>Routing Version</code></a></td><td>Version Code ile eşleşir; Routing No. = Routing No.</td></tr>
+<tr><td><code>No.</code></td><td><a href="Work_Center.html"><code>Work Center</code></a></td><td>No. ile eşleşir; Type = Work Center iken</td></tr>
+<tr><td><code>No.</code></td><td><a href="Machine_Center.html"><code>Machine Center</code></a></td><td>No. ile eşleşir; Type = Machine Center iken</td></tr>
+<tr><td><code>Work Center No.</code></td><td><a href="Work_Center.html"><code>Work Center</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Work Center Group Code</code></td><td><a href="Work_Center_Group.html"><code>Work Center Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Setup Time Unit of Meas. Code</code></td><td><a href="Capacity_Unit_of_Measure.html"><code>Capacity Unit of Measure</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Run Time Unit of Meas. Code</code></td><td><a href="Capacity_Unit_of_Measure.html"><code>Capacity Unit of Measure</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Wait Time Unit of Meas. Code</code></td><td><a href="Capacity_Unit_of_Measure.html"><code>Capacity Unit of Measure</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Move Time Unit of Meas. Code</code></td><td><a href="Capacity_Unit_of_Measure.html"><code>Capacity Unit of Measure</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Routing Link Code</code></td><td><a href="Routing_Link.html"><code>Routing Link</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Standard Task Code</code></td><td><a href="Standard_Task.html"><code>Standard Task</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Routing_Quality_Measure.html"><code>Routing Quality Measure</code></a>, <a href="Routing_Tool.html"><code>Routing Tool</code></a>, <a href="Routing_Personnel.html"><code>Routing Personnel</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/10-uretim.md#routing-line">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

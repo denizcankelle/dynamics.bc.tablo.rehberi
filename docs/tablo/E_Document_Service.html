@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>E-Document Service tablosu: E-belge hizmetleri (bağlanılan sağlayıcı ve biçim) | Business Central</title>
+<meta name="description" content="Business Central E-Document Service tablosu: E-belge hizmetleri (bağlanılan sağlayıcı ve biçim). 27 alanın Türkçe açıklaması ve tipi: Code, Description, Document Format, Service Integration, Use Batch Processing, Update Order.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/E_Document_Service.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "E-Document Service", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/E_Document_Service.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m21">Elektronik Belge</a></nav>
+<h1><code>E-Document Service</code> tablosu</h1>
+<p>E-belge hizmetleri (bağlanılan sağlayıcı ve biçim). Business Central veritabanında, Elektronik Belge modülünde yer alır.</p>
+<p class="not">Tablo numarası 6103. SQL adı: <code>[ŞİRKET ADI$E-Document Service$e1d97edc-c239-46b4-8d84-6368bdf67c8b]</code> (E-Document Core uygulaması).</p>
+<p class="not">Tablodaki 35 alandan öne çıkan 27 alan listelenir.</p>
+<p>Birincil anahtar: <code>Code</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Code</code></td><td>Kod</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (250)</td></tr>
+<tr><td><code>Document Format</code></td><td>Belge biçimi</td><td>Enum</td></tr>
+<tr><td><code>Service Integration</code></td><td>Hizmet bağlantısı; kaldırılacak</td><td>Enum</td></tr>
+<tr><td><code>Use Batch Processing</code></td><td>Toplu işle</td><td>Boolean</td></tr>
+<tr><td><code>Update Order</code></td><td>Siparişi güncelle</td><td>Boolean</td></tr>
+<tr><td><code>Create Journal Lines</code></td><td>Günlük satırı oluştur</td><td>Boolean</td></tr>
+<tr><td><code>Validate Receiving Company</code></td><td>Alıcı şirketi doğrula</td><td>Boolean</td></tr>
+<tr><td><code>Resolve Unit Of Measure</code></td><td>Ölçü birimini bul</td><td>Boolean</td></tr>
+<tr><td><code>Lookup Item Reference</code></td><td>Ürün referansına bak</td><td>Boolean</td></tr>
+<tr><td><code>Lookup Item GTIN</code></td><td>GTIN&#x27;e (barkoda) bak</td><td>Boolean</td></tr>
+<tr><td><code>Lookup Account Mapping</code></td><td>Hesap eşlemesine bak</td><td>Boolean</td></tr>
+<tr><td><code>Validate Line Discount</code></td><td>Satır iskontosunu doğrula</td><td>Boolean</td></tr>
+<tr><td><code>Apply Invoice Discount</code></td><td>Fatura iskontosunu uygula</td><td>Boolean</td></tr>
+<tr><td><code>Verify Totals</code></td><td>Toplamları doğrula</td><td>Boolean</td></tr>
+<tr><td><code>General Journal Template Name</code></td><td>Genel günlük şablonu adı</td><td>Code (10)</td></tr>
+<tr><td><code>General Journal Batch Name</code></td><td>Genel günlük grubu adı</td><td>Code (10)</td></tr>
+<tr><td><code>Auto Import</code></td><td>Kendiliğinden içe al</td><td>Boolean</td></tr>
+<tr><td><code>Import Start Time</code></td><td>İçe alma başlangıç saati</td><td>Time</td></tr>
+<tr><td><code>Import Minutes between runs</code></td><td>İçe almalar arası dakika</td><td>Integer</td></tr>
+<tr><td><code>Batch Mode</code></td><td>Toplu gönderim biçimi</td><td>Enum</td></tr>
+<tr><td><code>Batch Threshold</code></td><td>Toplu gönderim eşiği</td><td>Integer</td></tr>
+<tr><td><code>Batch Start Time</code></td><td>Toplu gönderim başlangıç saati</td><td>Time</td></tr>
+<tr><td><code>Batch Minutes between runs</code></td><td>Toplu gönderimler arası dakika</td><td>Integer</td></tr>
+<tr><td><code>Service Integration V2</code></td><td>Hizmet bağlantısı</td><td>Enum</td></tr>
+<tr><td><code>Import Process</code></td><td>İçe alma süreci</td><td>Enum</td></tr>
+<tr><td><code>Embed PDF in export</code></td><td>PDF&#x27;i dosyaya göm</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>General Journal Template Name</code></td><td><a href="Gen_Journal_Template.html"><code>Gen. Journal Template</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>General Journal Batch Name</code></td><td><a href="Gen_Journal_Batch.html"><code>Gen. Journal Batch</code></a></td><td>Name ile eşleşir; Journal Template Name = General Journal Template Name</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="E_Document.html"><code>E-Document</code></a>, <a href="E_Document_Service_Status.html"><code>E-Document Service Status</code></a>, <a href="E_Document_Log.html"><code>E-Document Log</code></a>, <a href="E_Document_Integration_Log.html"><code>E-Document Integration Log</code></a>, <a href="E_Doc_Service_Supported_Type.html"><code>E-Doc. Service Supported Type</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/22-e-belge.md#e-document-service">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Purchases &amp; Payables Setup tablosu: Satınalma ve borç kurulumu (tek satır) | Business Central</title>
+<meta name="description" content="Business Central Purchases &amp; Payables Setup tablosu: Satınalma ve borç kurulumu (tek satır). 58 alanın Türkçe açıklaması ve tipi: Primary Key, Discount Posting, Receipt on Invoice, Invoice Rounding, Ext. Doc. No. Mandatory, Vendor Nos..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Purchases_Payables_Setup.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Purchases & Payables Setup", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Purchases_Payables_Setup.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m5">Satınalma</a></nav>
+<h1><code>Purchases &amp; Payables Setup</code> tablosu</h1>
+<p>Satınalma ve borç kurulumu (tek satır). Business Central veritabanında, Satınalma modülünde yer alır.</p>
+<p class="not">Tablo numarası 312. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Purchases &amp; Payables Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Purchases &amp; Payables Setup]</code>.</p>
+<p class="not">Tablodaki 77 alandan öne çıkan 58 alan listelenir.</p>
+<p>Birincil anahtar: <code>Primary Key</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Primary Key</code></td><td>Birincil anahtar (tabloda tek satır vardır, değeri boştur)</td><td>Code (10)</td></tr>
+<tr><td><code>Discount Posting</code></td><td>İskonto kaydı kuralı (0 İskonto yok, 1 Fatura iskontoları, 2 Satır iskontoları, 3 Bütün iskontolar)</td><td>Option</td></tr>
+<tr><td><code>Receipt on Invoice</code></td><td>Faturayla mal girişi yap</td><td>Boolean</td></tr>
+<tr><td><code>Invoice Rounding</code></td><td>Fatura yuvarlama</td><td>Boolean</td></tr>
+<tr><td><code>Ext. Doc. No. Mandatory</code></td><td>Dış belge numarası zorunlu</td><td>Boolean</td></tr>
+<tr><td><code>Vendor Nos.</code></td><td>Satıcı numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Quote Nos.</code></td><td>Teklif numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Order Nos.</code></td><td>Sipariş numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Invoice Nos.</code></td><td>Fatura numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Posted Invoice Nos.</code></td><td>Kaydedilmiş fatura numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Credit Memo Nos.</code></td><td>Alacak dekontu numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Posted Credit Memo Nos.</code></td><td>Kaydedilmiş alacak dekontu numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Posted Receipt Nos.</code></td><td>Kaydedilmiş mal girişi numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Posted Self-Billing Inv. Nos.</code></td><td>Kendi kendine faturalama kayıt numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Blanket Order Nos.</code></td><td>Çerçeve sipariş numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Calc. Inv. Discount</code></td><td>Fatura iskontosunu kendiliğinden hesapla</td><td>Boolean</td></tr>
+<tr><td><code>Appln. between Currencies</code></td><td>Para birimleri arası kapama kuralı (0 Yok, 1 Avro bölgesi, 2 Hepsi)</td><td>Option</td></tr>
+<tr><td><code>Copy Comments Blanket to Order</code></td><td>Yorumları çerçeve siparişten siparişe kopyala</td><td>Boolean</td></tr>
+<tr><td><code>Copy Comments Order to Invoice</code></td><td>Yorumları siparişten faturaya kopyala</td><td>Boolean</td></tr>
+<tr><td><code>Copy Comments Order to Receipt</code></td><td>Yorumları siparişten mal girişine kopyala</td><td>Boolean</td></tr>
+<tr><td><code>Allow VAT Difference</code></td><td>KDV farkına izin ver</td><td>Boolean</td></tr>
+<tr><td><code>Calc. Inv. Disc. per VAT ID</code></td><td>Fatura iskontosunu KDV tanımlayıcısına göre hesapla</td><td>Boolean</td></tr>
+<tr><td><code>Posted Prepmt. Inv. Nos.</code></td><td>Kaydedilmiş ön ödeme faturası numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Posted Prepmt. Cr. Memo Nos.</code></td><td>Kaydedilmiş ön ödeme dekontu numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Check Prepmt. when Posting</code></td><td>Kayıtta ön ödemeyi denetle</td><td>Boolean</td></tr>
+<tr><td><code>Prepmt. Auto Update Frequency</code></td><td>Ön ödeme durumu güncelleme sıklığı (0 Hiçbir zaman, 1 Günlük, 2 Haftalık)</td><td>Option</td></tr>
+<tr><td><code>Default Posting Date</code></td><td>Varsayılan kayıt tarihi (0 Çalışma tarihi, 1 Tarih yok)</td><td>Enum</td></tr>
+<tr><td><code>Default Qty. to Receive</code></td><td>Varsayılan teslim alma miktarı (0 Kalan, 1 Boş)</td><td>Option</td></tr>
+<tr><td><code>Post with Job Queue</code></td><td>İş kuyruğuyla kaydet</td><td>Boolean</td></tr>
+<tr><td><code>Job Queue Category Code</code></td><td>İş kuyruğu kategorisi kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Job Queue Priority for Post</code></td><td>Kaydetme işinin önceliği</td><td>Integer</td></tr>
+<tr><td><code>Post &amp; Print with Job Queue</code></td><td>İş kuyruğuyla kaydet ve yazdır</td><td>Boolean</td></tr>
+<tr><td><code>Job Q. Prio. for Post &amp; Print</code></td><td>Kaydet ve yazdır işinin önceliği</td><td>Integer</td></tr>
+<tr><td><code>Notify On Success</code></td><td>Başarıda bildir</td><td>Boolean</td></tr>
+<tr><td><code>Allow Document Deletion Before</code></td><td>Bu tarihten önceki belgelerin silinmesine izin</td><td>Date</td></tr>
+<tr><td><code>Report Output Type</code></td><td>Rapor çıktı türü (0 PDF, 3 Yazdır)</td><td>Enum</td></tr>
+<tr><td><code>Document Default Line Type</code></td><td>Belgede varsayılan satır türü (0 boş, 1 Ana hesap, 2 Stok, 3 Kaynak, 4 Duran varlık, 5 Ek maliyet, 10 Dağıtım hesabı)</td><td>Enum</td></tr>
+<tr><td><code>Archive Quotes</code></td><td>Teklifleri arşivle (0 Hiçbir zaman, 1 Soru, 2 Her zaman)</td><td>Option</td></tr>
+<tr><td><code>Archive Orders</code></td><td>Siparişleri arşivle</td><td>Boolean</td></tr>
+<tr><td><code>Archive Blanket Orders</code></td><td>Çerçeve siparişleri arşivle</td><td>Boolean</td></tr>
+<tr><td><code>Archive Return Orders</code></td><td>İade siparişlerini arşivle</td><td>Boolean</td></tr>
+<tr><td><code>Copy Vendor Name to Entries</code></td><td>Satıcı adını hareketlere kopyala</td><td>Boolean</td></tr>
+<tr><td><code>Copy Inv. No. To Pmt. Ref.</code></td><td>Fatura numarasını ödeme referansına kopyala</td><td>Boolean</td></tr>
+<tr><td><code>Disable Search by Name</code></td><td>Ada göre aramayı kapat</td><td>Boolean</td></tr>
+<tr><td><code>Allow Multiple Posting Groups</code></td><td>Birden çok muhasebe grubuna izin ver</td><td>Boolean</td></tr>
+<tr><td><code>Check Multiple Posting Groups</code></td><td>Birden çok muhasebe grubunu denetle</td><td>Enum</td></tr>
+<tr><td><code>Debit Acc. for Non-Item Lines</code></td><td>Stok dışı satırların borç hesabı</td><td>Code (20)</td></tr>
+<tr><td><code>Credit Acc. for Non-Item Lines</code></td><td>Stok dışı satırların alacak hesabı</td><td>Code (20)</td></tr>
+<tr><td><code>Posted Return Shpt. Nos.</code></td><td>Kaydedilmiş iade sevkiyatı numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Return Order Nos.</code></td><td>İade siparişi numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Return Shipment on Credit Memo</code></td><td>Alacak dekontu kaydında iade sevkiyatı oluştur</td><td>Boolean</td></tr>
+<tr><td><code>Exact Cost Reversing Mandatory</code></td><td>Aynı maliyetle ters kayıt zorunlu</td><td>Boolean</td></tr>
+<tr><td><code>Price Calculation Method</code></td><td>Fiyat hesaplama yöntemi (0 boş, 1 En düşük fiyat)</td><td>Enum</td></tr>
+<tr><td><code>Price List Nos.</code></td><td>Fiyat listesi numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Allow Editing Active Price</code></td><td>Etkin fiyatların düzenlenmesine izin ver</td><td>Boolean</td></tr>
+<tr><td><code>Default Price List Code</code></td><td>Varsayılan fiyat listesi kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Link Doc. Date To Posting Date</code></td><td>Belge tarihini kayıt tarihine bağla</td><td>Boolean</td></tr>
+<tr><td><code>Check Doc. Total Amounts</code></td><td>Belge toplamlarını denetle</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Vendor Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Quote Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Order Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Invoice Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Posted Invoice Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Credit Memo Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Posted Credit Memo Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Posted Receipt Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Posted Self-Billing Inv. Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Blanket Order Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Posted Prepmt. Inv. Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Posted Prepmt. Cr. Memo Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Job Queue Category Code</code></td><td><a href="Job_Queue_Category.html"><code>Job Queue Category</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Debit Acc. for Non-Item Lines</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Credit Acc. for Non-Item Lines</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Posted Return Shpt. Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Return Order Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Price List Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Default Price List Code</code></td><td><a href="Price_List_Header.html"><code>Price List Header</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/06-satinalma.md#purchases--payables-setup">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

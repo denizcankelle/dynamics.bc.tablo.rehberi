@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Business Unit tablosu: Konsolide edilen iş birimleri (şirketler) | Business Central</title>
+<meta name="description" content="Business Central Business Unit tablosu: Konsolide edilen iş birimleri (şirketler). 27 alanın Türkçe açıklaması ve tipi: Code, Consolidate, Consolidation %, Starting Date, Ending Date, Income Currency Factor.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Business_Unit.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Business Unit", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Business_Unit.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m18">Şirketler Arası İşlemler ve Konsolidasyon</a></nav>
+<h1><code>Business Unit</code> tablosu</h1>
+<p>Konsolide edilen iş birimleri (şirketler). Business Central veritabanında, Şirketler Arası İşlemler ve Konsolidasyon modülünde yer alır.</p>
+<p class="not">Tablo numarası 220. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Business Unit$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Business Unit]</code>.</p>
+<p class="not">Tablodaki 30 alandan öne çıkan 27 alan listelenir.</p>
+<p>Birincil anahtar: <code>Code</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Code</code></td><td>Kod</td><td>Code (20)</td></tr>
+<tr><td><code>Consolidate</code></td><td>Konsolide edilsin</td><td>Boolean</td></tr>
+<tr><td><code>Consolidation %</code></td><td>Konsolidasyon oranı (%)</td><td>Decimal</td></tr>
+<tr><td><code>Starting Date</code></td><td>Başlangıç tarihi</td><td>Date</td></tr>
+<tr><td><code>Ending Date</code></td><td>Bitiş tarihi</td><td>Date</td></tr>
+<tr><td><code>Income Currency Factor</code></td><td>Gelir tablosu kur çarpanı</td><td>Decimal</td></tr>
+<tr><td><code>Balance Currency Factor</code></td><td>Bilanço kur çarpanı</td><td>Decimal</td></tr>
+<tr><td><code>Exch. Rate Losses Acc.</code></td><td>Kur zararı hesabı</td><td>Code (20)</td></tr>
+<tr><td><code>Exch. Rate Gains Acc.</code></td><td>Kur kârı hesabı</td><td>Code (20)</td></tr>
+<tr><td><code>Residual Account</code></td><td>Artık fark hesabı</td><td>Code (20)</td></tr>
+<tr><td><code>Last Balance Currency Factor</code></td><td>Son bilanço kur çarpanı</td><td>Decimal</td></tr>
+<tr><td><code>Name</code></td><td>Ad</td><td>Text (100)</td></tr>
+<tr><td><code>Company Name</code></td><td>Şirket adı</td><td>Text (30)</td></tr>
+<tr><td><code>Currency Code</code></td><td>Para birimi kodu (boş: yerel para birimi)</td><td>Code (10)</td></tr>
+<tr><td><code>Comp. Exch. Rate Gains Acc.</code></td><td>Bileşik kur kârı hesabı</td><td>Code (20)</td></tr>
+<tr><td><code>Comp. Exch. Rate Losses Acc.</code></td><td>Bileşik kur zararı hesabı</td><td>Code (20)</td></tr>
+<tr><td><code>Equity Exch. Rate Gains Acc.</code></td><td>Özkaynak kur kârı hesabı</td><td>Code (20)</td></tr>
+<tr><td><code>Equity Exch. Rate Losses Acc.</code></td><td>Özkaynak kur zararı hesabı</td><td>Code (20)</td></tr>
+<tr><td><code>Minority Exch. Rate Gains Acc.</code></td><td>Azınlık payı kur kârı hesabı</td><td>Code (20)</td></tr>
+<tr><td><code>Minority Exch. Rate Losses Acc</code></td><td>Azınlık payı kur zararı hesabı</td><td>Code (20)</td></tr>
+<tr><td><code>Currency Exchange Rate Table</code></td><td>Kullanılacak kur tablosu (0 Yerel, 1 İş birimi)</td><td>Option</td></tr>
+<tr><td><code>Data Source</code></td><td>Veri kaynağı</td><td>Option</td></tr>
+<tr><td><code>File Format</code></td><td>Dosya biçimi</td><td>Enum</td></tr>
+<tr><td><code>Last Run</code></td><td>Son çalıştırma tarihi</td><td>Date</td></tr>
+<tr><td><code>Default Data Import Method</code></td><td>Varsayılan veri alma yöntemi (0 Veritabanı, 1 API)</td><td>Option</td></tr>
+<tr><td><code>External Company Id</code></td><td>Dış şirketin GUID değeri</td><td>Guid</td></tr>
+<tr><td><code>External Company Name</code></td><td>Dış şirketin adı</td><td>Text (1024)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Exch. Rate Losses Acc.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Exch. Rate Gains Acc.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Residual Account</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Comp. Exch. Rate Gains Acc.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Comp. Exch. Rate Losses Acc.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Equity Exch. Rate Gains Acc.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Equity Exch. Rate Losses Acc.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Minority Exch. Rate Gains Acc.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Minority Exch. Rate Losses Acc</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="G_L_Entry.html"><code>G/L Entry</code></a>, <a href="Gen_Journal_Line.html"><code>Gen. Journal Line</code></a>, <a href="Posted_Gen_Journal_Line.html"><code>Posted Gen. Journal Line</code></a>, <a href="Standard_General_Journal_Line.html"><code>Standard General Journal Line</code></a>, <a href="G_L_Budget_Entry.html"><code>G/L Budget Entry</code></a>, <a href="Analysis_View.html"><code>Analysis View</code></a>, <a href="Analysis_View_Entry.html"><code>Analysis View Entry</code></a>, <a href="Analysis_View_Budget_Entry.html"><code>Analysis View Budget Entry</code></a>, <a href="Column_Layout.html"><code>Column Layout</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/19-sirketler-arasi.md#business-unit">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

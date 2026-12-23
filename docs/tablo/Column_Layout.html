@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Column Layout tablosu: Mali rapor sütun tanımının sütunları | Business Central</title>
+<meta name="description" content="Business Central Column Layout tablosu: Mali rapor sütun tanımının sütunları. 27 alanın Türkçe açıklaması ve tipi: Column Layout Name, Line No., Column No., Column Header, Column Type, Ledger Entry Type.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Column_Layout.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Column Layout", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Column_Layout.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m0">Finans ve Genel Muhasebe</a></nav>
+<h1><code>Column Layout</code> tablosu</h1>
+<p>Mali rapor sütun tanımının sütunları. Business Central veritabanında, Finans ve Genel Muhasebe modülünde yer alır.</p>
+<p class="not">Tablo numarası 334. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Column Layout$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Column Layout]</code>.</p>
+<p class="not">Tablodaki 28 alandan öne çıkan 27 alan listelenir.</p>
+<p>Birincil anahtar: <code>Column Layout Name, Line No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Column Layout Name</code></td><td>Sütun tanımı adı</td><td>Code (10)</td></tr>
+<tr><td><code>Line No.</code></td><td>Satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Column No.</code></td><td>Sütun numarası</td><td>Code (10)</td></tr>
+<tr><td><code>Column Header</code></td><td>Sütun başlığı</td><td>Text (30)</td></tr>
+<tr><td><code>Column Type</code></td><td>Sütun türü (0 Formül, 1 Net değişim, 2 Tarih itibarıyla bakiye, 3 Açılış bakiyesi, 4 Yıl başından bugüne, 5 Mali yılın kalanı, 6 Bütün mali yıl, 7 Ay başından bugüne)</td><td>Enum</td></tr>
+<tr><td><code>Ledger Entry Type</code></td><td>Hareket kaynağı (0 Hareketler, 1 Bütçe kayıtları)</td><td>Enum</td></tr>
+<tr><td><code>Amount Type</code></td><td>Tutar türü (0 Net tutar, 1 Borç tutarı, 2 Alacak tutarı)</td><td>Enum</td></tr>
+<tr><td><code>Formula</code></td><td>Formül</td><td>Code (80)</td></tr>
+<tr><td><code>Comparison Date Formula</code></td><td>Karşılaştırma tarihi formülü</td><td>DateFormula</td></tr>
+<tr><td><code>Show Opposite Sign</code></td><td>Ters işaretle göster</td><td>Boolean</td></tr>
+<tr><td><code>Show</code></td><td>Gösterim koşulu (0 Her zaman, 1 Hiçbir zaman, 2 Artıysa, 3 Eksiyse)</td><td>Enum</td></tr>
+<tr><td><code>Rounding Factor</code></td><td>Yuvarlama katsayısı</td><td>Enum</td></tr>
+<tr><td><code>Show Indented Lines</code></td><td>Girintili satırları göster</td><td>Option</td></tr>
+<tr><td><code>Comparison Period Formula</code></td><td>Karşılaştırma dönemi formülü</td><td>Code (20)</td></tr>
+<tr><td><code>Business Unit Totaling</code></td><td>İş birimi toplamı</td><td>Text (80)</td></tr>
+<tr><td><code>Dimension 1 Totaling</code></td><td>1. boyut toplamı</td><td>Text (80)</td></tr>
+<tr><td><code>Dimension 2 Totaling</code></td><td>2. boyut toplamı</td><td>Text (80)</td></tr>
+<tr><td><code>Dimension 3 Totaling</code></td><td>3. boyut toplamı</td><td>Text (80)</td></tr>
+<tr><td><code>Dimension 4 Totaling</code></td><td>4. boyut toplamı</td><td>Text (80)</td></tr>
+<tr><td><code>Cost Center Totaling</code></td><td>Maliyet merkezi toplamı</td><td>Text (80)</td></tr>
+<tr><td><code>Cost Object Totaling</code></td><td>Maliyet nesnesi toplamı</td><td>Text (80)</td></tr>
+<tr><td><code>Budget Name</code></td><td>Bütçe adı</td><td>Code (10)</td></tr>
+<tr><td><code>Hide Currency Symbol</code></td><td>Para birimi simgesini gizle</td><td>Boolean</td></tr>
+<tr><td><code>Include Date In Header</code></td><td>Sütun başlığına tarihi ekle</td><td>Enum</td></tr>
+<tr><td><code>G/L Account Totaling</code></td><td>Ana hesap toplamı</td><td>Text (250)</td></tr>
+<tr><td><code>Show in ACY</code></td><td>Ek raporlama para biriminde göster</td><td>Boolean</td></tr>
+<tr><td><code>Internal Description</code></td><td>İç açıklama</td><td>Text (500)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Column Layout Name</code></td><td><a href="Column_Layout_Name.html"><code>Column Layout Name</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>Business Unit Totaling</code></td><td><a href="Business_Unit.html"><code>Business Unit</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Budget Name</code></td><td><a href="G_L_Budget_Name.html"><code>G/L Budget Name</code></a></td><td>Name ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/01-finans.md#column-layout">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

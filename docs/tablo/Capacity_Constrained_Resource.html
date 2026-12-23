@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Capacity Constrained Resource tablosu: Kapasitesi kısıtlı iş merkezi ve makineler | Business Central</title>
+<meta name="description" content="Business Central Capacity Constrained Resource tablosu: Kapasitesi kısıtlı iş merkezi ve makineler. 13 alanın Türkçe açıklaması ve tipi: Capacity No., Capacity Type, Name, Critical Load %, Dampener (% of Total Capacity), Work Center No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Capacity_Constrained_Resource.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Capacity Constrained Resource", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Capacity_Constrained_Resource.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m9">Üretim ve Montaj</a></nav>
+<h1><code>Capacity Constrained Resource</code> tablosu</h1>
+<p>Kapasitesi kısıtlı iş merkezi ve makineler. Business Central veritabanında, Üretim ve Montaj modülünde yer alır.</p>
+<p class="not">Tablo numarası 99000866. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Capacity Constrained Resource$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Capacity Constrained Resource]</code>.</p>
+<p>Birincil anahtar: <code>Capacity Type, Capacity No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Capacity No.</code></td><td>Kapasite numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Capacity Type</code></td><td>Kapasite türü (0 İş merkezi, 1 Makine)</td><td>Enum</td></tr>
+<tr><td><code>Name</code></td><td>Ad</td><td>Text (100)</td></tr>
+<tr><td><code>Critical Load %</code></td><td>Kritik yük (%)</td><td>Decimal</td></tr>
+<tr><td><code>Dampener (% of Total Capacity)</code></td><td>Tolerans (toplam kapasitenin yüzdesi)</td><td>Decimal</td></tr>
+<tr><td><code>Work Center No.</code></td><td>İş merkezi numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Date Filter</code></td><td>Tarih süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Date</td></tr>
+<tr><td><code>Work Shift Filter</code></td><td>Vardiya süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (10)</td></tr>
+<tr><td><code>Capacity (Effective)</code></td><td>Etkin kapasite; FlowField, SQL&#x27;de yok, kaynağı Calendar Entry</td><td>Decimal</td></tr>
+<tr><td><code>Prod. Order Need Qty.</code></td><td>Üretim emri kapasite ihtiyacı; FlowField, SQL&#x27;de yok, kaynağı Prod. Order Capacity Need</td><td>Decimal</td></tr>
+<tr><td><code>Work Center Load Qty.</code></td><td>İş merkezi yükü; FlowField, SQL&#x27;de yok, kaynağı Prod. Order Capacity Need</td><td>Decimal</td></tr>
+<tr><td><code>Prod. Order Need Qty. for Plan</code></td><td>Plan için üretim emri kapasite ihtiyacı; FlowField, SQL&#x27;de yok, kaynağı Prod. Order Capacity Need</td><td>Decimal</td></tr>
+<tr><td><code>Work Center Load Qty. for Plan</code></td><td>Plan için iş merkezi yükü; FlowField, SQL&#x27;de yok, kaynağı Prod. Order Capacity Need</td><td>Decimal</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Capacity No.</code></td><td><a href="Work_Center.html"><code>Work Center</code></a></td><td>No. ile eşleşir; Capacity Type = Work Center iken</td></tr>
+<tr><td><code>Capacity No.</code></td><td><a href="Machine_Center.html"><code>Machine Center</code></a></td><td>No. ile eşleşir; Capacity Type = Machine Center iken</td></tr>
+<tr><td><code>Work Center No.</code></td><td><a href="Work_Center.html"><code>Work Center</code></a></td><td>No. ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/10-uretim.md#capacity-constrained-resource">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

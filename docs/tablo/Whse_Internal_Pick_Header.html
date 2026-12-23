@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Whse. Internal Pick Header tablosu: Depo içi toplama başlıkları | Business Central</title>
+<meta name="description" content="Business Central Whse. Internal Pick Header tablosu: Depo içi toplama başlıkları. 13 alanın Türkçe açıklaması ve tipi: No., Location Code, Assigned User ID, Assignment Date, Assignment Time, Sorting Method.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Whse_Internal_Pick_Header.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Whse. Internal Pick Header", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Whse_Internal_Pick_Header.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m8">Depo Yönetimi</a></nav>
+<h1><code>Whse. Internal Pick Header</code> tablosu</h1>
+<p>Depo içi toplama başlıkları. Business Central veritabanında, Depo Yönetimi modülünde yer alır.</p>
+<p class="not">Tablo numarası 7333. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Whse_ Internal Pick Header$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Whse_ Internal Pick Header]</code>.</p>
+<p>Birincil anahtar: <code>No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Numara</td><td>Code (20)</td></tr>
+<tr><td><code>Location Code</code></td><td>Lokasyon (depo) kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Assigned User ID</code></td><td>Atanan kullanıcı</td><td>Code (50)</td></tr>
+<tr><td><code>Assignment Date</code></td><td>Atama tarihi</td><td>Date</td></tr>
+<tr><td><code>Assignment Time</code></td><td>Atama saati</td><td>Time</td></tr>
+<tr><td><code>Sorting Method</code></td><td>Sıralama yöntemi (0 Yok, 1 Stok, 2 Raf, 3 Vade tarihi)</td><td>Enum</td></tr>
+<tr><td><code>No. Series</code></td><td>Numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Comment</code></td><td>Yorum var mı; FlowField, SQL&#x27;de yok, kaynağı Warehouse Comment Line</td><td>Boolean</td></tr>
+<tr><td><code>To Bin Code</code></td><td>Varış rafı kodu</td><td>Code (20)</td></tr>
+<tr><td><code>To Zone Code</code></td><td>Varış bölgesi kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Document Status</code></td><td>Belge durumu (0 boş, 1 Kısmen toplandı, 2 Tamamen toplandı)</td><td>Option</td></tr>
+<tr><td><code>Due Date</code></td><td>Vade tarihi</td><td>Date</td></tr>
+<tr><td><code>Status</code></td><td>Durum (0 Açık, 1 Serbest bırakıldı)</td><td>Option</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Assigned User ID</code></td><td><a href="Warehouse_Employee.html"><code>Warehouse Employee</code></a></td><td>anahtarla eşleşir; Location Code = Location Code</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>To Bin Code</code></td><td><a href="Bin.html"><code>Bin</code></a></td><td>Code ile eşleşir; Location Code = Location Code; To Zone Code = &#x27;&#x27; iken</td></tr>
+<tr><td><code>To Zone Code</code></td><td><a href="Zone.html"><code>Zone</code></a></td><td>Code ile eşleşir; Location Code = Location Code</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Warehouse_Activity_Line.html"><code>Warehouse Activity Line</code></a>, <a href="Registered_Whse_Activity_Line.html"><code>Registered Whse. Activity Line</code></a>, <a href="Whse_Pick_Request.html"><code>Whse. Pick Request</code></a>, <a href="Whse_Worksheet_Line.html"><code>Whse. Worksheet Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/09-depo.md#whse-internal-pick-header">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

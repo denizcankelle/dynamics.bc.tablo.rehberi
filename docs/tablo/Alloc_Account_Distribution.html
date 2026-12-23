@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alloc. Account Distribution tablosu: Dağıtım hesabının pay satırları | Business Central</title>
+<meta name="description" content="Business Central Alloc. Account Distribution tablosu: Dağıtım hesabının pay satırları. 23 alanın Türkçe açıklaması ve tipi: Allocation Account No., Line No., Account Type, Share, Percent, Share Updated at.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Alloc_Account_Distribution.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Alloc. Account Distribution", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Alloc_Account_Distribution.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m0">Finans ve Genel Muhasebe</a></nav>
+<h1><code>Alloc. Account Distribution</code> tablosu</h1>
+<p>Dağıtım hesabının pay satırları. Business Central veritabanında, Finans ve Genel Muhasebe modülünde yer alır.</p>
+<p class="not">Tablo numarası 2671. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Alloc_ Account Distribution$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Alloc_ Account Distribution]</code>.</p>
+<p>Birincil anahtar: <code>Allocation Account No., Line No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Allocation Account No.</code></td><td>Dağıtım hesabı numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Line No.</code></td><td>Satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Account Type</code></td><td>Hesap türü (0 boş, 1 Değişken)</td><td>Option</td></tr>
+<tr><td><code>Share</code></td><td>Pay</td><td>Decimal</td></tr>
+<tr><td><code>Percent</code></td><td>Yüzde</td><td>Decimal</td></tr>
+<tr><td><code>Share Updated at</code></td><td>Payın güncellenme zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Destination Account Type</code></td><td>Hedef hesap türü (0 Ana hesap, 1 Banka hesabı, 2 Üst kayıttan)</td><td>Enum</td></tr>
+<tr><td><code>Destination Account Number</code></td><td>Hedef hesap numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Breakdown Account Type</code></td><td>Dağıtım ölçütü hesap türü (0 Ana hesap, 1 Banka hesabı)</td><td>Enum</td></tr>
+<tr><td><code>Breakdown Account Number</code></td><td>Dağıtım ölçütü hesap numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Calculation Period</code></td><td>Hesaplama dönemi (0 Tarih itibarıyla bakiye, 1 Mali yıl, 2 Hafta, 3 Geçen hafta, 4 Ay, 5 Geçen ay, 6 Çeyrek, 7 Geçen çeyrek, 8 Yıl, 9 Geçen yıl, 10 Geçen yılın aynı ayı, 11 Dönem, 12 Geçen dönem, 13 Geçen yılın aynı dönemi, 14 Geçen mali yıl)</td><td>Enum</td></tr>
+<tr><td><code>Dimension 1 Filter</code></td><td>1. boyut süzgeci</td><td>Text (1024)</td></tr>
+<tr><td><code>Dimension 2 Filter</code></td><td>2. boyut süzgeci</td><td>Text (1024)</td></tr>
+<tr><td><code>Dimension 3 Filter</code></td><td>3. boyut süzgeci</td><td>Text (1024)</td></tr>
+<tr><td><code>Dimension 4 Filter</code></td><td>4. boyut süzgeci</td><td>Text (1024)</td></tr>
+<tr><td><code>Dimension 5 Filter</code></td><td>5. boyut süzgeci</td><td>Text (1024)</td></tr>
+<tr><td><code>Dimension 6 Filter</code></td><td>6. boyut süzgeci</td><td>Text (1024)</td></tr>
+<tr><td><code>Dimension 7 Filter</code></td><td>7. boyut süzgeci</td><td>Text (1024)</td></tr>
+<tr><td><code>Dimension 8 Filter</code></td><td>8. boyut süzgeci</td><td>Text (1024)</td></tr>
+<tr><td><code>Business Unit Code Filter</code></td><td>İş birimi kodu süzgeci</td><td>Text (1024)</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td>1. genel boyut değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td>2. genel boyut değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td>Boyut kümesi numarası</td><td>Integer</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Destination Account Number</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir; Destination Account Type = G/L Account iken</td></tr>
+<tr><td><code>Destination Account Number</code></td><td><a href="Bank_Account.html"><code>Bank Account</code></a></td><td>No. ile eşleşir; Destination Account Type = Bank Account iken</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 1</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 2</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Dimension Set ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/01-finans.md#alloc-account-distribution">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

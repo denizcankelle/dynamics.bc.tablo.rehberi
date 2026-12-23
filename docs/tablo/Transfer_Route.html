@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Transfer Route tablosu: Lokasyonlar arası transfer rotaları | Business Central</title>
+<meta name="description" content="Business Central Transfer Route tablosu: Lokasyonlar arası transfer rotaları. 7 alanın Türkçe açıklaması ve tipi: Transfer-from Code, Transfer-to Code, In-Transit Code, Shipping Agent Code, Shipping Agent Service Code, Direct Transfer.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Transfer_Route.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Transfer Route", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Transfer_Route.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m7">Stok</a></nav>
+<h1><code>Transfer Route</code> tablosu</h1>
+<p>Lokasyonlar arası transfer rotaları. Business Central veritabanında, Stok modülünde yer alır.</p>
+<p class="not">Tablo numarası 5742. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Transfer Route$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Transfer Route]</code>.</p>
+<p>Birincil anahtar: <code>Transfer-from Code, Transfer-to Code</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Transfer-from Code</code></td><td>Çıkış lokasyonu kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Transfer-to Code</code></td><td>Varış lokasyonu kodu</td><td>Code (10)</td></tr>
+<tr><td><code>In-Transit Code</code></td><td>Yoldaki stok lokasyonu kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Shipping Agent Code</code></td><td>Nakliyeci kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Shipping Agent Service Code</code></td><td>Nakliyeci hizmet kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Direct Transfer</code></td><td>Doğrudan transfer</td><td>Boolean</td></tr>
+<tr><td><code>Direct Transfer Posting</code></td><td>Doğrudan transfer kaydı (0 boş, 10 Sevkiyat ve giriş, 20 Doğrudan transfer)</td><td>Enum</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Transfer-from Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Transfer-to Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>In-Transit Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Shipping Agent Code</code></td><td><a href="Shipping_Agent.html"><code>Shipping Agent</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Shipping Agent Service Code</code></td><td><a href="Shipping_Agent_Services.html"><code>Shipping Agent Services</code></a></td><td>Code ile eşleşir; Shipping Agent Code = Shipping Agent Code</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/08-stok.md#transfer-route">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

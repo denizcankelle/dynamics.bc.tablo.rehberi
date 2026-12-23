@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cancelled Document tablosu: İptal edilen belge ile iptal eden belgenin bağı | Business Central</title>
+<meta name="description" content="Business Central Cancelled Document tablosu: İptal edilen belge ile iptal eden belgenin bağı. 3 alanın Türkçe açıklaması ve tipi: Source ID, Cancelled Doc. No., Cancelled By Doc. No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Cancelled_Document.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Cancelled Document", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Cancelled_Document.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m4">Satış</a></nav>
+<h1><code>Cancelled Document</code> tablosu</h1>
+<p>İptal edilen belge ile iptal eden belgenin bağı. Business Central veritabanında, Satış modülünde yer alır.</p>
+<p class="not">Tablo numarası 1900. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Cancelled Document$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Cancelled Document]</code>.</p>
+<p>Birincil anahtar: <code>Source ID, Cancelled Doc. No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Source ID</code></td><td>Kaynak tablo numarası</td><td>Integer</td></tr>
+<tr><td><code>Cancelled Doc. No.</code></td><td>İptal edilen belge numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Cancelled By Doc. No.</code></td><td>İptal eden belge numarası</td><td>Code (20)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Cancelled Doc. No.</code></td><td><a href="Sales_Invoice_Header.html"><code>Sales Invoice Header</code></a></td><td>No. ile eşleşir; Source ID = 112 iken</td></tr>
+<tr><td><code>Cancelled Doc. No.</code></td><td><a href="Purch_Inv_Header.html"><code>Purch. Inv. Header</code></a></td><td>No. ile eşleşir; Source ID = 122 iken</td></tr>
+<tr><td><code>Cancelled Doc. No.</code></td><td><a href="Sales_Cr_Memo_Header.html"><code>Sales Cr.Memo Header</code></a></td><td>No. ile eşleşir; Source ID = 114 iken</td></tr>
+<tr><td><code>Cancelled Doc. No.</code></td><td><a href="Purch_Cr_Memo_Hdr_.html"><code>Purch. Cr. Memo Hdr.</code></a></td><td>No. ile eşleşir; Source ID = 124 iken</td></tr>
+<tr><td><code>Cancelled By Doc. No.</code></td><td><a href="Sales_Invoice_Header.html"><code>Sales Invoice Header</code></a></td><td>No. ile eşleşir; Source ID = 114 iken</td></tr>
+<tr><td><code>Cancelled By Doc. No.</code></td><td><a href="Purch_Inv_Header.html"><code>Purch. Inv. Header</code></a></td><td>No. ile eşleşir; Source ID = 124 iken</td></tr>
+<tr><td><code>Cancelled By Doc. No.</code></td><td><a href="Sales_Cr_Memo_Header.html"><code>Sales Cr.Memo Header</code></a></td><td>No. ile eşleşir; Source ID = 112 iken</td></tr>
+<tr><td><code>Cancelled By Doc. No.</code></td><td><a href="Purch_Cr_Memo_Hdr_.html"><code>Purch. Cr. Memo Hdr.</code></a></td><td>No. ile eşleşir; Source ID = 122 iken</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/05-satis.md#cancelled-document">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

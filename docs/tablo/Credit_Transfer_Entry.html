@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Credit Transfer Entry tablosu: Havale dosyalarındaki ödemeler | Business Central</title>
+<meta name="description" content="Business Central Credit Transfer Entry tablosu: Havale dosyalarındaki ödemeler. 15 alanın Türkçe açıklaması ve tipi: Credit Transfer Register No., Entry No., Account Type, Account No., Applies-to Entry No., Transfer Date.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Credit_Transfer_Entry.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Credit Transfer Entry", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Credit_Transfer_Entry.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m3">Banka ve Ödeme</a></nav>
+<h1><code>Credit Transfer Entry</code> tablosu</h1>
+<p>Havale dosyalarındaki ödemeler. Business Central veritabanında, Banka ve Ödeme modülünde yer alır.</p>
+<p class="not">Tablo numarası 1206. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Credit Transfer Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Credit Transfer Entry]</code>.</p>
+<p>Birincil anahtar: <code>Credit Transfer Register No., Entry No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Credit Transfer Register No.</code></td><td>Havale defteri numarası</td><td>Integer</td></tr>
+<tr><td><code>Entry No.</code></td><td>Kayıt numarası</td><td>Integer</td></tr>
+<tr><td><code>Account Type</code></td><td>Hesap türü (0 Müşteri, 1 Satıcı, 2 Çalışan)</td><td>Enum</td></tr>
+<tr><td><code>Account No.</code></td><td>Hesap numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Applies-to Entry No.</code></td><td>Kapatılacak hareket numarası</td><td>Integer</td></tr>
+<tr><td><code>Transfer Date</code></td><td>Havale tarihi</td><td>Date</td></tr>
+<tr><td><code>Currency Code</code></td><td>Para birimi kodu (boş: yerel para birimi)</td><td>Code (10)</td></tr>
+<tr><td><code>Transfer Amount</code></td><td>Havale tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Transaction ID</code></td><td>Banka işlem numarası</td><td>Text (35)</td></tr>
+<tr><td><code>Canceled</code></td><td>İptal edildi; FlowField, SQL&#x27;de yok, kaynağı Credit Transfer Register</td><td>Boolean</td></tr>
+<tr><td><code>Recipient Bank Acc. No.</code></td><td>Alıcının banka hesabı kodu</td><td>Code (50)</td></tr>
+<tr><td><code>Message to Recipient</code></td><td>Alıcıya mesaj</td><td>Text (140)</td></tr>
+<tr><td><code>Recipient IBAN</code></td><td>Alıcının IBAN&#x27;ı</td><td>Code (50)</td></tr>
+<tr><td><code>Recipient Bank Account No.</code></td><td>Alıcının banka hesap numarası</td><td>Code (30)</td></tr>
+<tr><td><code>Recipient Name</code></td><td>Alıcının adı</td><td>Text (100)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Credit Transfer Register No.</code></td><td><a href="Credit_Transfer_Register.html"><code>Credit Transfer Register</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Account No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>No. ile eşleşir; Account Type = Customer iken</td></tr>
+<tr><td><code>Account No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>No. ile eşleşir; Account Type = Vendor iken</td></tr>
+<tr><td><code>Applies-to Entry No.</code></td><td><a href="Cust_Ledger_Entry.html"><code>Cust. Ledger Entry</code></a></td><td>Entry No. ile eşleşir; Account Type = Customer iken</td></tr>
+<tr><td><code>Applies-to Entry No.</code></td><td><a href="Vendor_Ledger_Entry.html"><code>Vendor Ledger Entry</code></a></td><td>Entry No. ile eşleşir; Account Type = Vendor iken</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/04-banka-odeme.md#credit-transfer-entry">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

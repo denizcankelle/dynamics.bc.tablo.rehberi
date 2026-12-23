@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Opportunity tablosu: Satış fırsatları | Business Central</title>
+<meta name="description" content="Business Central Opportunity tablosu: Satış fırsatları. 38 alanın Türkçe açıklaması ve tipi: No., Description, Salesperson Code, Campaign No., Contact No., Contact Company No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Opportunity.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Opportunity", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Opportunity.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m15">CRM ve İlişki Yönetimi</a></nav>
+<h1><code>Opportunity</code> tablosu</h1>
+<p>Satış fırsatları. Business Central veritabanında, CRM ve İlişki Yönetimi modülünde yer alır.</p>
+<p class="not">Tablo numarası 5092. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Opportunity$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Opportunity]</code>.</p>
+<p>Birincil anahtar: <code>No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Fırsat numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Salesperson Code</code></td><td>Satış temsilcisi kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Campaign No.</code></td><td>Kampanya numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Contact No.</code></td><td>İlgili kişi numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Contact Company No.</code></td><td>İlgili kişinin şirket numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Sales Cycle Code</code></td><td>Satış döngüsü kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Sales Document No.</code></td><td>Satış belgesi numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Creation Date</code></td><td>Oluşturma tarihi</td><td>Date</td></tr>
+<tr><td><code>Status</code></td><td>Durum (0 Başlamadı, 1 Sürüyor, 2 Kazanıldı, 3 Kaybedildi)</td><td>Enum</td></tr>
+<tr><td><code>Priority</code></td><td>Öncelik (0 Düşük, 1 Normal, 2 Yüksek)</td><td>Enum</td></tr>
+<tr><td><code>Closed</code></td><td>Kapandı</td><td>Boolean</td></tr>
+<tr><td><code>Date Closed</code></td><td>Kapanış tarihi</td><td>Date</td></tr>
+<tr><td><code>No. Series</code></td><td>Numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Comment</code></td><td>Yorum var mı; FlowField, SQL&#x27;de yok, kaynağı Rlshp. Mgt. Comment Line</td><td>Boolean</td></tr>
+<tr><td><code>Current Sales Cycle Stage</code></td><td>Geçerli satış döngüsü aşaması; FlowField, SQL&#x27;de yok, kaynağı Opportunity Entry</td><td>Integer</td></tr>
+<tr><td><code>Estimated Value (LCY)</code></td><td>Tahmini değer, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Opportunity Entry</td><td>Decimal</td></tr>
+<tr><td><code>Probability %</code></td><td>Olasılık (%); FlowField, SQL&#x27;de yok, kaynağı Opportunity Entry</td><td>Decimal</td></tr>
+<tr><td><code>Calcd. Current Value (LCY)</code></td><td>Hesaplanan güncel değer, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Opportunity Entry</td><td>Decimal</td></tr>
+<tr><td><code>Chances of Success %</code></td><td>Başarı olasılığı (%); FlowField, SQL&#x27;de yok, kaynağı Opportunity Entry</td><td>Decimal</td></tr>
+<tr><td><code>Completed %</code></td><td>Tamamlanma (%); FlowField, SQL&#x27;de yok, kaynağı Opportunity Entry</td><td>Decimal</td></tr>
+<tr><td><code>Contact Name</code></td><td>İlgili kişi adı; FlowField, SQL&#x27;de yok, kaynağı Contact</td><td>Text (100)</td></tr>
+<tr><td><code>Contact Company Name</code></td><td>İlgili kişinin şirketi; FlowField, SQL&#x27;de yok, kaynağı Contact</td><td>Text (100)</td></tr>
+<tr><td><code>Salesperson Name</code></td><td>Satış temsilcisi adı; FlowField, SQL&#x27;de yok, kaynağı Salesperson/Purchaser</td><td>Text (50)</td></tr>
+<tr><td><code>Campaign Description</code></td><td>Kampanya açıklaması; FlowField, SQL&#x27;de yok, kaynağı Campaign</td><td>Text (100)</td></tr>
+<tr><td><code>Segment No.</code></td><td>Segment numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Estimated Closing Date</code></td><td>Tahmini kapanış tarihi; FlowField, SQL&#x27;de yok, kaynağı Opportunity Entry</td><td>Date</td></tr>
+<tr><td><code>Sales Document Type</code></td><td>Satış belgesi türü (0 boş, 1 Teklif, 2 Sipariş, 3 Kaydedilmiş fatura)</td><td>Enum</td></tr>
+<tr><td><code>No. of Interactions</code></td><td>Etkileşim sayısı; FlowField, SQL&#x27;de yok, kaynağı Interaction Log Entry</td><td>Integer</td></tr>
+<tr><td><code>Coupled to Dataverse</code></td><td>Dataverse ile eşlendi; FlowField, SQL&#x27;de yok, kaynağı CRM Integration Record</td><td>Boolean</td></tr>
+<tr><td><code>Wizard Step</code></td><td>Sihirbaz adımı</td><td>Option</td></tr>
+<tr><td><code>Activate First Stage</code></td><td>İlk aşamayı etkinleştir</td><td>Boolean</td></tr>
+<tr><td><code>Segment Description</code></td><td>Segment açıklaması</td><td>Text (100)</td></tr>
+<tr><td><code>Wizard Estimated Value (LCY)</code></td><td>Sihirbaz: tahmini değer, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Wizard Chances of Success %</code></td><td>Sihirbaz: başarı olasılığı (%)</td><td>Decimal</td></tr>
+<tr><td><code>Wizard Estimated Closing Date</code></td><td>Sihirbaz: tahmini kapanış tarihi</td><td>Date</td></tr>
+<tr><td><code>Wizard Contact Name</code></td><td>Sihirbaz: ilgili kişi adı</td><td>Text (100)</td></tr>
+<tr><td><code>Wizard Campaign Description</code></td><td>Sihirbaz: kampanya açıklaması</td><td>Text (100)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Salesperson Code</code></td><td><a href="Salesperson_Purchaser.html"><code>Salesperson/Purchaser</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Campaign No.</code></td><td><a href="Campaign.html"><code>Campaign</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Contact No.</code></td><td><a href="Contact.html"><code>Contact</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Contact Company No.</code></td><td><a href="Contact.html"><code>Contact</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Sales Cycle Code</code></td><td><a href="Sales_Cycle.html"><code>Sales Cycle</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Sales Document No.</code></td><td><a href="Sales_Header.html"><code>Sales Header</code></a></td><td>No. ile eşleşir; Sell-to Contact No. = Contact No.; Sales Document Type = Quote iken</td></tr>
+<tr><td><code>Sales Document No.</code></td><td><a href="Sales_Invoice_Header.html"><code>Sales Invoice Header</code></a></td><td>No. ile eşleşir; Sell-to Contact No. = Contact No.; Sales Document Type = Posted Invoice iken</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Segment No.</code></td><td><a href="Segment_Header.html"><code>Segment Header</code></a></td><td>No. ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Sales_Header.html"><code>Sales Header</code></a>, <a href="Sales_Shipment_Header.html"><code>Sales Shipment Header</code></a>, <a href="Sales_Invoice_Header.html"><code>Sales Invoice Header</code></a>, <a href="Sales_Cr_Memo_Header.html"><code>Sales Cr.Memo Header</code></a>, <a href="Return_Receipt_Header.html"><code>Return Receipt Header</code></a>, <a href="Sales_Header_Archive.html"><code>Sales Header Archive</code></a>, <a href="Interaction_Log_Entry.html"><code>Interaction Log Entry</code></a>, <a href="Opportunity_Entry.html"><code>Opportunity Entry</code></a>, <a href="Segment_Line.html"><code>Segment Line</code></a>, <a href="To_do.html"><code>To-do</code></a>, <a href="Rlshp_Mgt_Comment_Line.html"><code>Rlshp. Mgt. Comment Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/16-crm.md#opportunity">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

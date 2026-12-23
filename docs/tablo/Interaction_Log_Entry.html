@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Interaction Log Entry tablosu: Etkileşim kayıtları (arama, e-posta, toplantı) | Business Central</title>
+<meta name="description" content="Business Central Interaction Log Entry tablosu: Etkileşim kayıtları (arama, e-posta, toplantı). 45 alanın Türkçe açıklaması ve tipi: Entry No., Contact No., Contact Company No., Date, Description, Information Flow.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Interaction_Log_Entry.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Interaction Log Entry", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Interaction_Log_Entry.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m15">CRM ve İlişki Yönetimi</a></nav>
+<h1><code>Interaction Log Entry</code> tablosu</h1>
+<p>Etkileşim kayıtları (arama, e-posta, toplantı). Business Central veritabanında, CRM ve İlişki Yönetimi modülünde yer alır.</p>
+<p class="not">Tablo numarası 5065. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Interaction Log Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Interaction Log Entry]</code>.</p>
+<p>Birincil anahtar: <code>Entry No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Entry No.</code></td><td>Kayıt numarası</td><td>Integer</td></tr>
+<tr><td><code>Contact No.</code></td><td>İlgili kişi numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Contact Company No.</code></td><td>İlgili kişinin şirket numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Date</code></td><td>Tarih</td><td>Date</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Information Flow</code></td><td>Bilgi akışı (0 boş, 1 Çıkış, 2 Giriş)</td><td>Option</td></tr>
+<tr><td><code>Initiated By</code></td><td>Başlatan taraf (0 boş, 1 Biz, 2 Karşı taraf)</td><td>Option</td></tr>
+<tr><td><code>Attachment No.</code></td><td>Ek numarası</td><td>Integer</td></tr>
+<tr><td><code>Cost (LCY)</code></td><td>Maliyet, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Duration (Min.)</code></td><td>Süre (dakika)</td><td>Decimal</td></tr>
+<tr><td><code>User ID</code></td><td>Kullanıcı</td><td>Code (50)</td></tr>
+<tr><td><code>Interaction Group Code</code></td><td>Etkileşim grubu kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Interaction Template Code</code></td><td>Etkileşim şablonu kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Campaign No.</code></td><td>Kampanya numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Campaign Entry No.</code></td><td>Kampanya hareketi numarası</td><td>Integer</td></tr>
+<tr><td><code>Campaign Response</code></td><td>Kampanyaya yanıt</td><td>Boolean</td></tr>
+<tr><td><code>Campaign Target</code></td><td>Kampanya hedefi</td><td>Boolean</td></tr>
+<tr><td><code>Segment No.</code></td><td>Segment numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Evaluation</code></td><td>Değerlendirme (0 boş, 1 Çok olumlu, 2 Olumlu, 3 Nötr, 4 Olumsuz, 5 Çok olumsuz)</td><td>Enum</td></tr>
+<tr><td><code>Time of Interaction</code></td><td>Etkileşim saati</td><td>Time</td></tr>
+<tr><td><code>Attempt Failed</code></td><td>Ulaşılamadı</td><td>Boolean</td></tr>
+<tr><td><code>To-do No.</code></td><td>Görev numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Salesperson Code</code></td><td>Satış temsilcisi kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Delivery Status</code></td><td>Teslim durumu (0 boş, 1 Sürüyor, 2 Hata)</td><td>Enum</td></tr>
+<tr><td><code>Canceled</code></td><td>İptal edildi</td><td>Boolean</td></tr>
+<tr><td><code>Correspondence Type</code></td><td>Yazışma türü (0 boş, 1 Kâğıt, 2 E-posta)</td><td>Enum</td></tr>
+<tr><td><code>Contact Alt. Address Code</code></td><td>İlgili kişinin alternatif adres kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Logged Segment Entry No.</code></td><td>Kaydedilmiş segment numarası</td><td>Integer</td></tr>
+<tr><td><code>Document Type</code></td><td>Belge türü</td><td>Enum</td></tr>
+<tr><td><code>Document No.</code></td><td>Belge numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Version No.</code></td><td>Sürüm numarası</td><td>Integer</td></tr>
+<tr><td><code>Doc. No. Occurrence</code></td><td>Belge numarasının kaçıncı kullanımı</td><td>Integer</td></tr>
+<tr><td><code>Contact Via</code></td><td>İletişim yolu</td><td>Text (80)</td></tr>
+<tr><td><code>Send Word Docs. as Attmt.</code></td><td>Word belgesini ek olarak gönder</td><td>Boolean</td></tr>
+<tr><td><code>Interaction Language Code</code></td><td>Etkileşim dili kodu</td><td>Code (10)</td></tr>
+<tr><td><code>E-Mail Logged</code></td><td>E-posta kaydedildi</td><td>Boolean</td></tr>
+<tr><td><code>Subject</code></td><td>Konu</td><td>Text (100)</td></tr>
+<tr><td><code>Contact Name</code></td><td>İlgili kişi adı; FlowField, SQL&#x27;de yok, kaynağı Contact</td><td>Text (100)</td></tr>
+<tr><td><code>Contact Company Name</code></td><td>İlgili kişinin şirketi; FlowField, SQL&#x27;de yok, kaynağı Contact</td><td>Text (100)</td></tr>
+<tr><td><code>Comment</code></td><td>Yorum var mı; FlowField, SQL&#x27;de yok, kaynağı Inter. Log Entry Comment Line</td><td>Boolean</td></tr>
+<tr><td><code>Opportunity No.</code></td><td>Fırsat numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Postponed</code></td><td>Ertelendi</td><td>Boolean</td></tr>
+<tr><td><code>Word Template Code</code></td><td>Word şablonu kodu</td><td>Code (30)</td></tr>
+<tr><td><code>Merged</code></td><td>Birleştirildi</td><td>Boolean</td></tr>
+<tr><td><code>Modified Word Template</code></td><td>Değiştirilen Word şablonu</td><td>Integer</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Contact No.</code></td><td><a href="Contact.html"><code>Contact</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Contact Company No.</code></td><td><a href="Contact.html"><code>Contact</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Attachment No.</code></td><td><a href="Attachment.html"><code>Attachment</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Interaction Group Code</code></td><td><a href="Interaction_Group.html"><code>Interaction Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Interaction Template Code</code></td><td><a href="Interaction_Template.html"><code>Interaction Template</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Campaign No.</code></td><td><a href="Campaign.html"><code>Campaign</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Campaign Entry No.</code></td><td><a href="Campaign_Entry.html"><code>Campaign Entry</code></a></td><td>Entry No. ile eşleşir; Campaign No. = Campaign No.</td></tr>
+<tr><td><code>To-do No.</code></td><td><a href="To_do.html"><code>To-do</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Salesperson Code</code></td><td><a href="Salesperson_Purchaser.html"><code>Salesperson/Purchaser</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Contact Alt. Address Code</code></td><td><a href="Contact_Alt_Address.html"><code>Contact Alt. Address</code></a></td><td>Code ile eşleşir; Contact No. = Contact No.</td></tr>
+<tr><td><code>Interaction Language Code</code></td><td><a href="Language.html"><code>Language</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Opportunity No.</code></td><td><a href="Opportunity.html"><code>Opportunity</code></a></td><td>No. ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/16-crm.md#interaction-log-entry">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

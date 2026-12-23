@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sales Cycle Stage tablosu: Satış döngüsünün aşamaları | Business Central</title>
+<meta name="description" content="Business Central Sales Cycle Stage tablosu: Satış döngüsünün aşamaları. 15 alanın Türkçe açıklaması ve tipi: Sales Cycle Code, Stage, Description, Completed %, Activity Code, Quote Required.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Sales_Cycle_Stage.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Sales Cycle Stage", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Sales_Cycle_Stage.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m15">CRM ve İlişki Yönetimi</a></nav>
+<h1><code>Sales Cycle Stage</code> tablosu</h1>
+<p>Satış döngüsünün aşamaları. Business Central veritabanında, CRM ve İlişki Yönetimi modülünde yer alır.</p>
+<p class="not">Tablo numarası 5091. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Sales Cycle Stage$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Sales Cycle Stage]</code>.</p>
+<p>Birincil anahtar: <code>Sales Cycle Code, Stage</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Sales Cycle Code</code></td><td>Satış döngüsü kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Stage</code></td><td>Aşama numarası</td><td>Integer</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Completed %</code></td><td>Tamamlanma (%)</td><td>Decimal</td></tr>
+<tr><td><code>Activity Code</code></td><td>Aktivite kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Quote Required</code></td><td>Teklif zorunlu</td><td>Boolean</td></tr>
+<tr><td><code>Allow Skip</code></td><td>Atlamaya izin ver</td><td>Boolean</td></tr>
+<tr><td><code>Comment</code></td><td>Yorum var mı; FlowField, SQL&#x27;de yok, kaynağı Rlshp. Mgt. Comment Line</td><td>Boolean</td></tr>
+<tr><td><code>No. of Opportunities</code></td><td>Fırsat sayısı; FlowField, SQL&#x27;de yok, kaynağı Opportunity Entry</td><td>Integer</td></tr>
+<tr><td><code>Estimated Value (LCY)</code></td><td>Tahmini değer, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Opportunity Entry</td><td>Decimal</td></tr>
+<tr><td><code>Calcd. Current Value (LCY)</code></td><td>Hesaplanan güncel değer, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Opportunity Entry</td><td>Decimal</td></tr>
+<tr><td><code>Average No. of Days</code></td><td>Ortalama gün sayısı; FlowField, SQL&#x27;de yok, kaynağı Opportunity Entry</td><td>Decimal</td></tr>
+<tr><td><code>Date Filter</code></td><td>Tarih süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Date</td></tr>
+<tr><td><code>Date Formula</code></td><td>Tarih formülü</td><td>DateFormula</td></tr>
+<tr><td><code>Chances of Success %</code></td><td>Başarı olasılığı (%)</td><td>Decimal</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Sales Cycle Code</code></td><td><a href="Sales_Cycle.html"><code>Sales Cycle</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Activity Code</code></td><td><a href="Activity.html"><code>Activity</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Opportunity_Entry.html"><code>Opportunity Entry</code></a>, <a href="Rlshp_Mgt_Comment_Line.html"><code>Rlshp. Mgt. Comment Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/16-crm.md#sales-cycle-stage">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

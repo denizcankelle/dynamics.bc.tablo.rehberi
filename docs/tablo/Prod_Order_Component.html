@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prod. Order Component tablosu: Üretim emri bileşenleri (hammadde ihtiyacı) | Business Central</title>
+<meta name="description" content="Business Central Prod. Order Component tablosu: Üretim emri bileşenleri (hammadde ihtiyacı). 60 alanın Türkçe açıklaması ve tipi: Status, Prod. Order No., Prod. Order Line No., Line No., Item No., Description.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Prod_Order_Component.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Prod. Order Component", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Prod_Order_Component.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m9">Üretim ve Montaj</a></nav>
+<h1><code>Prod. Order Component</code> tablosu</h1>
+<p>Üretim emri bileşenleri (hammadde ihtiyacı). Business Central veritabanında, Üretim ve Montaj modülünde yer alır.</p>
+<p class="not">Tablo numarası 5407. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Prod_ Order Component$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Prod_ Order Component]</code>.</p>
+<p>Birincil anahtar: <code>Status, Prod. Order No., Prod. Order Line No., Line No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Status</code></td><td>Durum (0 Benzetim, 1 Planlandı, 2 Kesin planlandı, 3 Serbest bırakıldı, 4 Bitti)</td><td>Enum</td></tr>
+<tr><td><code>Prod. Order No.</code></td><td>Üretim emri numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Prod. Order Line No.</code></td><td>Üretim emri satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Line No.</code></td><td>Satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Item No.</code></td><td>Stok numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td>Ölçü birimi kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Quantity</code></td><td>Miktar</td><td>Decimal</td></tr>
+<tr><td><code>Position</code></td><td>Montajdaki konumu</td><td>Code (10)</td></tr>
+<tr><td><code>Position 2</code></td><td>İkinci konum</td><td>Code (10)</td></tr>
+<tr><td><code>Position 3</code></td><td>Üçüncü konum</td><td>Code (10)</td></tr>
+<tr><td><code>Lead-Time Offset</code></td><td>Tedarik süresi kaydırması</td><td>DateFormula</td></tr>
+<tr><td><code>Routing Link Code</code></td><td>Rota bağlantı kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Scrap %</code></td><td>Fire (%)</td><td>Decimal</td></tr>
+<tr><td><code>Variant Code</code></td><td>Varyant kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Qty. Rounding Precision</code></td><td>Miktar yuvarlama hassasiyeti</td><td>Decimal</td></tr>
+<tr><td><code>Qty. Rounding Precision (Base)</code></td><td>Miktar yuvarlama hassasiyeti (temel birimde)</td><td>Decimal</td></tr>
+<tr><td><code>Expected Quantity</code></td><td>Beklenen miktar</td><td>Decimal</td></tr>
+<tr><td><code>Remaining Quantity</code></td><td>Kalan miktar</td><td>Decimal</td></tr>
+<tr><td><code>Act. Consumption (Qty)</code></td><td>Gerçekleşen sarf miktarı; FlowField, SQL&#x27;de yok, kaynağı Item Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Flushing Method</code></td><td>Otomatik sarf yöntemi (0 Elle, 1 İleri, 2 Geri, 3 Toplama ve ileri, 4 Toplama ve geri, 6 Toplama ve elle)</td><td>Enum</td></tr>
+<tr><td><code>Description 2</code></td><td>Açıklamanın devamı</td><td>Text (50)</td></tr>
+<tr><td><code>Location Code</code></td><td>Lokasyon (depo) kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td>1. kısayol boyutu değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td>2. kısayol boyutu değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Bin Code</code></td><td>Raf (bin) kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Supplied-by Line No.</code></td><td>Tedarik eden satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Planning Level Code</code></td><td>Planlama düzeyi</td><td>Integer</td></tr>
+<tr><td><code>Item Low-Level Code</code></td><td>Stokun ürün ağacı düzeyi</td><td>Integer</td></tr>
+<tr><td><code>Length</code></td><td>Uzunluk</td><td>Decimal</td></tr>
+<tr><td><code>Width</code></td><td>Genişlik</td><td>Decimal</td></tr>
+<tr><td><code>Weight</code></td><td>Ağırlık</td><td>Decimal</td></tr>
+<tr><td><code>Depth</code></td><td>Derinlik</td><td>Decimal</td></tr>
+<tr><td><code>Calculation Formula</code></td><td>Miktar hesaplama formülü (0 boş, 1 Uzunluk, 2 Uzunluk x genişlik, 3 Uzunluk x genişlik x derinlik, 4 Ağırlık, 5 Sabit miktar)</td><td>Enum</td></tr>
+<tr><td><code>Quantity per</code></td><td>Birim başına miktar</td><td>Decimal</td></tr>
+<tr><td><code>Unit Cost</code></td><td>Birim maliyet</td><td>Decimal</td></tr>
+<tr><td><code>Cost Amount</code></td><td>Maliyet tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Due Date</code></td><td>Vade tarihi</td><td>Date</td></tr>
+<tr><td><code>Due Time</code></td><td>Vade saati</td><td>Time</td></tr>
+<tr><td><code>Qty. per Unit of Measure</code></td><td>Ölçü birimindeki temel miktar</td><td>Decimal</td></tr>
+<tr><td><code>Remaining Qty. (Base)</code></td><td>Kalan miktar (temel birimde)</td><td>Decimal</td></tr>
+<tr><td><code>Quantity (Base)</code></td><td>Miktar (temel birimde)</td><td>Decimal</td></tr>
+<tr><td><code>Reserved Qty. (Base)</code></td><td>Rezerve miktar (temel birimde); FlowField, SQL&#x27;de yok, kaynağı Reservation Entry</td><td>Decimal</td></tr>
+<tr><td><code>Reserved Quantity</code></td><td>Rezerve miktar; FlowField, SQL&#x27;de yok, kaynağı Reservation Entry</td><td>Decimal</td></tr>
+<tr><td><code>Expected Qty. (Base)</code></td><td>Beklenen miktar (temel birimde)</td><td>Decimal</td></tr>
+<tr><td><code>Due Date-Time</code></td><td>Vade zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td>Boyut kümesi numarası</td><td>Integer</td></tr>
+<tr><td><code>Substitution Available</code></td><td>İkamesi var; FlowField, SQL&#x27;de yok, kaynağı Item Substitution</td><td>Boolean</td></tr>
+<tr><td><code>Original Item No.</code></td><td>İlk stok numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Original Variant Code</code></td><td>İlk varyant kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Pick Qty.</code></td><td>Toplama miktarı; FlowField, SQL&#x27;de yok, kaynağı Warehouse Activity Line</td><td>Decimal</td></tr>
+<tr><td><code>Qty. Picked</code></td><td>Toplanan miktar</td><td>Decimal</td></tr>
+<tr><td><code>Qty. Picked (Base)</code></td><td>Toplanan miktar (temel birimde)</td><td>Decimal</td></tr>
+<tr><td><code>Completely Picked</code></td><td>Tamamı toplandı</td><td>Boolean</td></tr>
+<tr><td><code>Pick Qty. (Base)</code></td><td>Toplama miktarı (temel birimde); FlowField, SQL&#x27;de yok, kaynağı Warehouse Activity Line</td><td>Decimal</td></tr>
+<tr><td><code>Direct Unit Cost</code></td><td>Doğrudan birim maliyet (alış fiyatı)</td><td>Decimal</td></tr>
+<tr><td><code>Indirect Cost %</code></td><td>Dolaylı maliyet (%)</td><td>Decimal</td></tr>
+<tr><td><code>Overhead Rate</code></td><td>Genel gider oranı</td><td>Decimal</td></tr>
+<tr><td><code>Direct Cost Amount</code></td><td>Doğrudan maliyet tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Overhead Amount</code></td><td>Genel gider tutarı</td><td>Decimal</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Prod. Order No.</code></td><td><a href="Production_Order.html"><code>Production Order</code></a></td><td>No. ile eşleşir; Status = Status</td></tr>
+<tr><td><code>Prod. Order Line No.</code></td><td><a href="Prod_Order_Line.html"><code>Prod. Order Line</code></a></td><td>Line No. ile eşleşir; Status = Status; Prod. Order No. = Prod. Order No.</td></tr>
+<tr><td><code>Item No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td><a href="Item_Unit_of_Measure.html"><code>Item Unit of Measure</code></a></td><td>Code ile eşleşir; Item No. = Item No.</td></tr>
+<tr><td><code>Routing Link Code</code></td><td><a href="Routing_Link.html"><code>Routing Link</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Variant Code</code></td><td><a href="Item_Variant.html"><code>Item Variant</code></a></td><td>Code ile eşleşir; Item No. = Item No.</td></tr>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 1</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 2</td></tr>
+<tr><td><code>Bin Code</code></td><td><a href="Bin.html"><code>Bin</code></a></td><td>Code ile eşleşir; Location Code = Location Code</td></tr>
+<tr><td><code>Supplied-by Line No.</code></td><td><a href="Prod_Order_Line.html"><code>Prod. Order Line</code></a></td><td>Line No. ile eşleşir; Status = Status; Prod. Order No. = Prod. Order No.; Line No. = Supplied-by Line No.</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Dimension Set ID ile eşleşir</td></tr>
+<tr><td><code>Original Item No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Original Variant Code</code></td><td><a href="Item_Variant.html"><code>Item Variant</code></a></td><td>Code ile eşleşir; Item No. = Original Item No.</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Item_Journal_Line.html"><code>Item Journal Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/10-uretim.md#prod-order-component">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

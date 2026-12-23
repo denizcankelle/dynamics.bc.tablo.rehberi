@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>General Ledger Setup tablosu: Genel muhasebe kurulumu (tek satır) | Business Central</title>
+<meta name="description" content="Business Central General Ledger Setup tablosu: Genel muhasebe kurulumu (tek satır). 83 alanın Türkçe açıklaması ve tipi: Primary Key, Allow Posting From, Allow Posting To, Register Time, Allow Deferral Posting From, Allow Deferral Posting To.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/General_Ledger_Setup.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "General Ledger Setup", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/General_Ledger_Setup.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m0">Finans ve Genel Muhasebe</a></nav>
+<h1><code>General Ledger Setup</code> tablosu</h1>
+<p>Genel muhasebe kurulumu (tek satır). Business Central veritabanında, Finans ve Genel Muhasebe modülünde yer alır.</p>
+<p class="not">Tablo numarası 98. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$General Ledger Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$General Ledger Setup]</code>.</p>
+<p class="not">Tablodaki 114 alandan öne çıkan 83 alan listelenir.</p>
+<p>Birincil anahtar: <code>Primary Key</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Primary Key</code></td><td>Birincil anahtar (tabloda tek satır vardır, değeri boştur)</td><td>Code (10)</td></tr>
+<tr><td><code>Allow Posting From</code></td><td>Kayda izin verilen ilk tarih</td><td>Date</td></tr>
+<tr><td><code>Allow Posting To</code></td><td>Kayda izin verilen son tarih</td><td>Date</td></tr>
+<tr><td><code>Register Time</code></td><td>Kullanıcı süresini kaydet</td><td>Boolean</td></tr>
+<tr><td><code>Allow Deferral Posting From</code></td><td>Erteleme kaydına izin verilen ilk tarih</td><td>Date</td></tr>
+<tr><td><code>Allow Deferral Posting To</code></td><td>Erteleme kaydına izin verilen son tarih</td><td>Date</td></tr>
+<tr><td><code>VAT Reporting Date</code></td><td>KDV raporlama tarihinin varsayılanı (0 Kayıt tarihi, 1 Belge tarihi)</td><td>Enum</td></tr>
+<tr><td><code>VAT Reporting Date Usage</code></td><td>KDV raporlama tarihi kullanımı (0 Açık, 1 Açık (değiştirilemez), 2 Kapalı)</td><td>Enum</td></tr>
+<tr><td><code>Pmt. Disc. Excl. VAT</code></td><td>Peşin iskontosu KDV hariç hesaplanır</td><td>Boolean</td></tr>
+<tr><td><code>Date Filter</code></td><td>Tarih süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Date</td></tr>
+<tr><td><code>Global Dimension 1 Filter</code></td><td>1. genel boyut süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 2 Filter</code></td><td>2. genel boyut süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (20)</td></tr>
+<tr><td><code>Cust. Balances Due</code></td><td>Vadesi gelen müşteri bakiyesi; FlowField, SQL&#x27;de yok, kaynağı Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Vendor Balances Due</code></td><td>Vadesi gelen satıcı bakiyesi; FlowField, SQL&#x27;de yok, kaynağı Detailed Vendor Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Unrealized VAT</code></td><td>Gerçekleşmemiş KDV kullanılıyor</td><td>Boolean</td></tr>
+<tr><td><code>Adjust for Payment Disc.</code></td><td>Peşin iskontosunda KDV düzeltilir</td><td>Boolean</td></tr>
+<tr><td><code>Post with Job Queue</code></td><td>İş kuyruğuyla kaydet</td><td>Boolean</td></tr>
+<tr><td><code>Job Queue Category Code</code></td><td>İş kuyruğu kategorisi kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Job Queue Priority for Post</code></td><td>Kaydetme işinin önceliği</td><td>Integer</td></tr>
+<tr><td><code>Post &amp; Print with Job Queue</code></td><td>İş kuyruğuyla kaydet ve yazdır</td><td>Boolean</td></tr>
+<tr><td><code>Job Q. Prio. for Post &amp; Print</code></td><td>Kaydet ve yazdır işinin önceliği</td><td>Integer</td></tr>
+<tr><td><code>Notify On Success</code></td><td>Başarıda bildir</td><td>Boolean</td></tr>
+<tr><td><code>Mark Cr. Memos as Corrections</code></td><td>Alacak dekontlarını düzeltme olarak işaretle</td><td>Boolean</td></tr>
+<tr><td><code>Local Address Format</code></td><td>Yerel adres biçimi (0 Posta kodu ve il, 1 İl ve posta kodu, 2 İl, bölge ve posta kodu, 3 Boş satır, posta kodu ve il)</td><td>Option</td></tr>
+<tr><td><code>Inv. Rounding Precision (LCY)</code></td><td>Fatura yuvarlama hassasiyeti, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Inv. Rounding Type (LCY)</code></td><td>Fatura yuvarlama türü, yerel para biriminde (0 En yakın, 1 Yukarı, 2 Aşağı)</td><td>Option</td></tr>
+<tr><td><code>Local Cont. Addr. Format</code></td><td>Yerel ilgili kişi adres biçimi (0 İlk, 1 Şirket adından sonra, 2 Son)</td><td>Option</td></tr>
+<tr><td><code>Report Output Type</code></td><td>Rapor çıktı türü (0 PDF, 3 Yazdır)</td><td>Enum</td></tr>
+<tr><td><code>Bank Account Nos.</code></td><td>Banka hesabı numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Spend Request No. Series</code></td><td>Harcama talebi numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Summarize G/L Entries</code></td><td>Muhasebe kayıtlarını özetle</td><td>Boolean</td></tr>
+<tr><td><code>Amount Decimal Places</code></td><td>Tutarların ondalık basamakları</td><td>Text (5)</td></tr>
+<tr><td><code>Unit-Amount Decimal Places</code></td><td>Birim tutarların ondalık basamakları</td><td>Text (5)</td></tr>
+<tr><td><code>Additional Reporting Currency</code></td><td>Ek raporlama para birimi</td><td>Code (10)</td></tr>
+<tr><td><code>VAT Tolerance %</code></td><td>KDV toleransı (%)</td><td>Decimal</td></tr>
+<tr><td><code>EMU Currency</code></td><td>AB para birliği üyesi</td><td>Boolean</td></tr>
+<tr><td><code>LCY Code</code></td><td>Yerel para biriminin kodu</td><td>Code (10)</td></tr>
+<tr><td><code>VAT Exchange Rate Adjustment</code></td><td>KDV kur farkı düzeltmesi (0 Düzeltme yok, 1 Tutarı düzelt, 2 Ek para birimi tutarını düzelt)</td><td>Enum</td></tr>
+<tr><td><code>Amount Rounding Precision</code></td><td>Tutar yuvarlama hassasiyeti</td><td>Decimal</td></tr>
+<tr><td><code>Unit-Amount Rounding Precision</code></td><td>Birim tutar yuvarlama hassasiyeti</td><td>Decimal</td></tr>
+<tr><td><code>Appln. Rounding Precision</code></td><td>Kapama yuvarlama hassasiyeti</td><td>Decimal</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td>1. genel boyut değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td>2. genel boyut değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td>1. kısayol boyutu değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td>2. kısayol boyutu değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 3 Code</code></td><td>3. kısayol boyutu değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 4 Code</code></td><td>4. kısayol boyutu değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 5 Code</code></td><td>5. kısayol boyutu değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 6 Code</code></td><td>6. kısayol boyutu değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 7 Code</code></td><td>7. kısayol boyutu değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 8 Code</code></td><td>8. kısayol boyutu değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Max. VAT Difference Allowed</code></td><td>İzin verilen en çok KDV farkı</td><td>Decimal</td></tr>
+<tr><td><code>VAT Rounding Type</code></td><td>KDV yuvarlama türü (0 En yakın, 1 Yukarı, 2 Aşağı)</td><td>Option</td></tr>
+<tr><td><code>Pmt. Disc. Tolerance Posting</code></td><td>Peşin iskontosu tolerans kaydı (0 Ödeme toleransı hesapları, 1 Peşin iskontosu hesapları)</td><td>Option</td></tr>
+<tr><td><code>Payment Discount Grace Period</code></td><td>Peşin iskontosu ek süresi</td><td>DateFormula</td></tr>
+<tr><td><code>Payment Tolerance %</code></td><td>Ödeme toleransı (%)</td><td>Decimal</td></tr>
+<tr><td><code>Max. Payment Tolerance Amount</code></td><td>En çok ödeme toleransı tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Allow G/L Acc. Deletion Before</code></td><td>Bu tarihten önce hareketi olan hesabın silinmesine izin</td><td>Date</td></tr>
+<tr><td><code>Check G/L Account Usage</code></td><td>Silmeden önce hesabın kullanımını denetle</td><td>Boolean</td></tr>
+<tr><td><code>Payment Tolerance Posting</code></td><td>Ödeme toleransı kaydı (0 Ödeme toleransı hesapları, 1 Peşin iskontosu hesapları)</td><td>Option</td></tr>
+<tr><td><code>Pmt. Disc. Tolerance Warning</code></td><td>Peşin iskontosu tolerans uyarısı</td><td>Boolean</td></tr>
+<tr><td><code>Payment Tolerance Warning</code></td><td>Ödeme toleransı uyarısı</td><td>Boolean</td></tr>
+<tr><td><code>Last IC Transaction No.</code></td><td>Son şirketler arası işlem numarası</td><td>Integer</td></tr>
+<tr><td><code>Bill-to/Sell-to VAT Calc.</code></td><td>KDV fatura müşterisine göre mi, sipariş müşterisine göre mi (0 Fatura müşterisi/ödeme satıcısı, 1 Sipariş müşterisi/satıcısı)</td><td>Enum</td></tr>
+<tr><td><code>Block Deletion of G/L Accounts</code></td><td>Ana hesap silmeyi engelle</td><td>Boolean</td></tr>
+<tr><td><code>Fin. Rep. for Balance Sheet</code></td><td>Bilanço için mali rapor</td><td>Code (10)</td></tr>
+<tr><td><code>Fin. Rep. for Income Stmt.</code></td><td>Gelir tablosu için mali rapor</td><td>Code (10)</td></tr>
+<tr><td><code>Fin. Rep. for Cash Flow Stmt</code></td><td>Nakit akışı için mali rapor</td><td>Code (10)</td></tr>
+<tr><td><code>Fin. Rep. for Retained Earn.</code></td><td>Geçmiş yıl kârları için mali rapor</td><td>Code (10)</td></tr>
+<tr><td><code>Print VAT specification in LCY</code></td><td>KDV dökümünü yerel para biriminde yazdır</td><td>Boolean</td></tr>
+<tr><td><code>Prepayment Unrealized VAT</code></td><td>Ön ödemede gerçekleşmemiş KDV</td><td>Boolean</td></tr>
+<tr><td><code>Local Currency Symbol</code></td><td>Yerel para birimi simgesi</td><td>Text (10)</td></tr>
+<tr><td><code>Local Currency Description</code></td><td>Yerel para birimi açıklaması</td><td>Text (60)</td></tr>
+<tr><td><code>Show Amounts</code></td><td>Gösterilecek tutarlar (0 Yalnızca tutar, 1 Yalnızca borç/alacak, 2 Bütün tutarlar)</td><td>Option</td></tr>
+<tr><td><code>Journal Templ. Name Mandatory</code></td><td>Günlük şablonu adı zorunlu</td><td>Boolean</td></tr>
+<tr><td><code>Hide Payment Method Code</code></td><td>Ödeme yöntemi kodunu gizle</td><td>Boolean</td></tr>
+<tr><td><code>Enable Data Check</code></td><td>Veri denetimi açık</td><td>Boolean</td></tr>
+<tr><td><code>Control VAT Period</code></td><td>KDV dönemi denetimi (0 Kapalıda engelle, gönderilende uyar, 1 Kapalı dönemde engelle, 2 Kapalı dönemde uyar, 3 Kapalı)</td><td>Enum</td></tr>
+<tr><td><code>Acc. Receivables Category</code></td><td>Ticari alacaklar kategorisi</td><td>Integer</td></tr>
+<tr><td><code>Acc. Payables Category</code></td><td>Ticari borçlar kategorisi</td><td>Integer</td></tr>
+<tr><td><code>Allow Posting From DateFormula</code></td><td>İzin verilen ilk tarih formülü</td><td>DateFormula</td></tr>
+<tr><td><code>Allow Posting To DateFormula</code></td><td>İzin verilen son tarih formülü</td><td>DateFormula</td></tr>
+<tr><td><code>Currency Symbol Position</code></td><td>Para birimi simgesinin yeri (0 Tutardan önce, 1 Tutardan sonra)</td><td>Enum</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Job Queue Category Code</code></td><td><a href="Job_Queue_Category.html"><code>Job Queue Category</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Bank Account Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Spend Request No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Additional Reporting Currency</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td><a href="Dimension.html"><code>Dimension</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td><a href="Dimension.html"><code>Dimension</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td><a href="Dimension.html"><code>Dimension</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td><a href="Dimension.html"><code>Dimension</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Shortcut Dimension 3 Code</code></td><td><a href="Dimension.html"><code>Dimension</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Shortcut Dimension 4 Code</code></td><td><a href="Dimension.html"><code>Dimension</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Shortcut Dimension 5 Code</code></td><td><a href="Dimension.html"><code>Dimension</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Shortcut Dimension 6 Code</code></td><td><a href="Dimension.html"><code>Dimension</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Shortcut Dimension 7 Code</code></td><td><a href="Dimension.html"><code>Dimension</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Shortcut Dimension 8 Code</code></td><td><a href="Dimension.html"><code>Dimension</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Fin. Rep. for Balance Sheet</code></td><td><a href="Financial_Report.html"><code>Financial Report</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>Fin. Rep. for Income Stmt.</code></td><td><a href="Financial_Report.html"><code>Financial Report</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>Fin. Rep. for Cash Flow Stmt</code></td><td><a href="Financial_Report.html"><code>Financial Report</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>Fin. Rep. for Retained Earn.</code></td><td><a href="Financial_Report.html"><code>Financial Report</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>Acc. Receivables Category</code></td><td><a href="G_L_Account_Category.html"><code>G/L Account Category</code></a></td><td>Entry No. ile eşleşir</td></tr>
+<tr><td><code>Acc. Payables Category</code></td><td><a href="G_L_Account_Category.html"><code>G/L Account Category</code></a></td><td>Entry No. ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/01-finans.md#general-ledger-setup">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

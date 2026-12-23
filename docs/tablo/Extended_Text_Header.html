@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Extended Text Header tablosu: Ek metin başlıkları (stok, hesap, kaynak için) | Business Central</title>
+<meta name="description" content="Business Central Extended Text Header tablosu: Ek metin başlıkları (stok, hesap, kaynak için). 31 alanın Türkçe açıklaması ve tipi: Table Name, No., Language Code, Text No., Starting Date, Ending Date.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Extended_Text_Header.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Extended Text Header", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Extended_Text_Header.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m19">Genel Tanımlar ve Kurulum</a></nav>
+<h1><code>Extended Text Header</code> tablosu</h1>
+<p>Ek metin başlıkları (stok, hesap, kaynak için). Business Central veritabanında, Genel Tanımlar ve Kurulum modülünde yer alır.</p>
+<p class="not">Tablo numarası 279. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Extended Text Header$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Extended Text Header]</code>.</p>
+<p>Birincil anahtar: <code>Table Name, No., Language Code, Text No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Table Name</code></td><td>Tablo adı (0 Standart metin, 1 Ana hesap, 2 Stok, 3 Kaynak, 4 KDV açıklama maddesi)</td><td>Enum</td></tr>
+<tr><td><code>No.</code></td><td>Numara</td><td>Code (20)</td></tr>
+<tr><td><code>Language Code</code></td><td>Dil kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Text No.</code></td><td>Metin numarası</td><td>Integer</td></tr>
+<tr><td><code>Starting Date</code></td><td>Başlangıç tarihi</td><td>Date</td></tr>
+<tr><td><code>Ending Date</code></td><td>Bitiş tarihi</td><td>Date</td></tr>
+<tr><td><code>All Language Codes</code></td><td>Bütün diller için</td><td>Boolean</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Sales Quote</code></td><td>Satış teklifinde</td><td>Boolean</td></tr>
+<tr><td><code>Sales Invoice</code></td><td>Satış faturasında</td><td>Boolean</td></tr>
+<tr><td><code>Sales Order</code></td><td>Satış siparişinde</td><td>Boolean</td></tr>
+<tr><td><code>Sales Credit Memo</code></td><td>Satış alacak dekontunda</td><td>Boolean</td></tr>
+<tr><td><code>Purchase Quote</code></td><td>Satınalma teklifinde</td><td>Boolean</td></tr>
+<tr><td><code>Purchase Invoice</code></td><td>Satınalma faturasında</td><td>Boolean</td></tr>
+<tr><td><code>Purchase Order</code></td><td>Satınalma siparişinde</td><td>Boolean</td></tr>
+<tr><td><code>Purchase Credit Memo</code></td><td>Satınalma alacak dekontunda</td><td>Boolean</td></tr>
+<tr><td><code>Reminder</code></td><td>İhtarda</td><td>Boolean</td></tr>
+<tr><td><code>Finance Charge Memo</code></td><td>Gecikme faizi belgesinde</td><td>Boolean</td></tr>
+<tr><td><code>Sales Blanket Order</code></td><td>Çerçeve satış siparişinde</td><td>Boolean</td></tr>
+<tr><td><code>Purchase Blanket Order</code></td><td>Çerçeve satınalma siparişinde</td><td>Boolean</td></tr>
+<tr><td><code>Prepmt. Sales Invoice</code></td><td>Ön ödeme satış faturasında</td><td>Boolean</td></tr>
+<tr><td><code>Prepmt. Sales Credit Memo</code></td><td>Ön ödeme satış alacak dekontunda</td><td>Boolean</td></tr>
+<tr><td><code>Prepmt. Purchase Invoice</code></td><td>Ön ödeme satınalma faturasında</td><td>Boolean</td></tr>
+<tr><td><code>Prepmt. Purchase Credit Memo</code></td><td>Ön ödeme satınalma alacak dekontunda</td><td>Boolean</td></tr>
+<tr><td><code>Job</code></td><td>Projede</td><td>Boolean</td></tr>
+<tr><td><code>Sales Return Order</code></td><td>Satış iade siparişinde</td><td>Boolean</td></tr>
+<tr><td><code>Purchase Return Order</code></td><td>Satınalma iade siparişinde</td><td>Boolean</td></tr>
+<tr><td><code>Service Order</code></td><td>Servis siparişi</td><td>Boolean</td></tr>
+<tr><td><code>Service Quote</code></td><td>Servis teklifinde</td><td>Boolean</td></tr>
+<tr><td><code>Service Invoice</code></td><td>Servis faturasında</td><td>Boolean</td></tr>
+<tr><td><code>Service Credit Memo</code></td><td>Servis alacak dekontunda</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td><a href="Standard_Text.html"><code>Standard Text</code></a></td><td>Code ile eşleşir; Table Name = Standard Text iken</td></tr>
+<tr><td><code>No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir; Table Name = G/L Account iken</td></tr>
+<tr><td><code>No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>No. ile eşleşir; Table Name = Item iken</td></tr>
+<tr><td><code>No.</code></td><td><a href="Resource.html"><code>Resource</code></a></td><td>No. ile eşleşir; Table Name = Resource iken</td></tr>
+<tr><td><code>No.</code></td><td><a href="VAT_Clause.html"><code>VAT Clause</code></a></td><td>Code ile eşleşir; Table Name = VAT Clause iken</td></tr>
+<tr><td><code>Language Code</code></td><td><a href="Language.html"><code>Language</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/20-genel.md#extended-text-header">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Price List Header tablosu: Fiyat listesi başlıkları | Business Central</title>
+<meta name="description" content="Business Central Price List Header tablosu: Fiyat listesi başlıkları. 22 alanın Türkçe açıklaması ve tipi: Code, Description, Source Group, Source Type, Source No., Parent Source No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Price_List_Header.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Price List Header", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Price_List_Header.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m6">Fiyat ve İskonto</a></nav>
+<h1><code>Price List Header</code> tablosu</h1>
+<p>Fiyat listesi başlıkları. Business Central veritabanında, Fiyat ve İskonto modülünde yer alır.</p>
+<p class="not">Tablo numarası 7000. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Price List Header$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Price List Header]</code>.</p>
+<p>Birincil anahtar: <code>Code</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Code</code></td><td>Kod</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (250)</td></tr>
+<tr><td><code>Source Group</code></td><td>Kaynak grubu (0 Hepsi, 11 Müşteri, 21 Satıcı, 31 Proje)</td><td>Enum</td></tr>
+<tr><td><code>Source Type</code></td><td>Kaynak türü (0 Hepsi, 10 Bütün müşteriler, 11 Müşteri, 12 Müşteri fiyat grubu, 13 Müşteri iskonto grubu, 20 Bütün satıcılar, 21 Satıcı, 30 Bütün projeler, 31 Proje, 32 Proje görevi, 50 Kampanya, 51 İlgili kişi)</td><td>Enum</td></tr>
+<tr><td><code>Source No.</code></td><td>Kaynak numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Parent Source No.</code></td><td>Üst kaynak numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Source ID</code></td><td>Kaynak kaydın SystemId değeri</td><td>Guid</td></tr>
+<tr><td><code>Price Type</code></td><td>Fiyat türü (0 Herhangi biri, 1 Satış, 2 Alış)</td><td>Enum</td></tr>
+<tr><td><code>Amount Type</code></td><td>Tutar türü (0 Fiyat ve iskonto, 17 Fiyat, 20 İskonto)</td><td>Enum</td></tr>
+<tr><td><code>Currency Code</code></td><td>Para birimi kodu (boş: yerel para birimi)</td><td>Code (10)</td></tr>
+<tr><td><code>Starting Date</code></td><td>Başlangıç tarihi</td><td>Date</td></tr>
+<tr><td><code>Ending Date</code></td><td>Bitiş tarihi</td><td>Date</td></tr>
+<tr><td><code>Price Includes VAT</code></td><td>Fiyat KDV dahil</td><td>Boolean</td></tr>
+<tr><td><code>VAT Bus. Posting Gr. (Price)</code></td><td>Fiyatta kullanılacak KDV iş muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Allow Line Disc.</code></td><td>Satır iskontosuna izin ver</td><td>Boolean</td></tr>
+<tr><td><code>Allow Invoice Disc.</code></td><td>Fatura iskontosuna izin ver</td><td>Boolean</td></tr>
+<tr><td><code>No. Series</code></td><td>Numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Status</code></td><td>Durum (0 Taslak, 1 Etkin, 2 Etkin değil)</td><td>Enum</td></tr>
+<tr><td><code>Filter Source No.</code></td><td>Kaynak süzgeci numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Allow Updating Defaults</code></td><td>Varsayılanların satırda değişmesine izin ver</td><td>Boolean</td></tr>
+<tr><td><code>Assign-to No.</code></td><td>Atanan taraf numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Assign-to Parent No.</code></td><td>Atanan üst taraf numarası</td><td>Code (20)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>VAT Bus. Posting Gr. (Price)</code></td><td><a href="VAT_Business_Posting_Group.html"><code>VAT Business Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Assign-to No.</code></td><td><a href="Campaign.html"><code>Campaign</code></a></td><td>No. ile eşleşir; Source Type = Campaign iken</td></tr>
+<tr><td><code>Assign-to No.</code></td><td><a href="Contact.html"><code>Contact</code></a></td><td>No. ile eşleşir; Source Type = Contact iken</td></tr>
+<tr><td><code>Assign-to No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>No. ile eşleşir; Source Type = Customer iken</td></tr>
+<tr><td><code>Assign-to No.</code></td><td><a href="Customer_Discount_Group.html"><code>Customer Discount Group</code></a></td><td>Code ile eşleşir; Source Type = Customer Disc. Group iken</td></tr>
+<tr><td><code>Assign-to No.</code></td><td><a href="Customer_Price_Group.html"><code>Customer Price Group</code></a></td><td>Code ile eşleşir; Source Type = Customer Price Group iken</td></tr>
+<tr><td><code>Assign-to No.</code></td><td><a href="Job.html"><code>Job</code></a></td><td>No. ile eşleşir; Source Type = Job iken</td></tr>
+<tr><td><code>Assign-to No.</code></td><td><a href="Job_Task.html"><code>Job Task</code></a></td><td>Job Task No. ile eşleşir; Job No. = Parent Source No.; Source Type = Job Task iken</td></tr>
+<tr><td><code>Assign-to No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>No. ile eşleşir; Source Type = Vendor iken</td></tr>
+<tr><td><code>Assign-to Parent No.</code></td><td><a href="Job.html"><code>Job</code></a></td><td>No. ile eşleşir; Source Type = Job Task iken</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Sales_Receivables_Setup.html"><code>Sales &amp; Receivables Setup</code></a>, <a href="Purchases_Payables_Setup.html"><code>Purchases &amp; Payables Setup</code></a>, <a href="Price_List_Line.html"><code>Price List Line</code></a>, <a href="Price_Worksheet_Line.html"><code>Price Worksheet Line</code></a>, <a href="Jobs_Setup.html"><code>Jobs Setup</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/07-fiyat.md#price-list-header">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

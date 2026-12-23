@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bank Account tablosu: Banka hesabı kartı (kasa da çoğunlukla burada açılır) | Business Central</title>
+<meta name="description" content="Business Central Bank Account tablosu: Banka hesabı kartı (kasa da çoğunlukla burada açılır). 80 alanın Türkçe açıklaması ve tipi: No., Name, Search Name, Name 2, Address, Address 2.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Bank_Account.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Bank Account", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Bank_Account.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m3">Banka ve Ödeme</a></nav>
+<h1><code>Bank Account</code> tablosu</h1>
+<p>Banka hesabı kartı (kasa da çoğunlukla burada açılır). Business Central veritabanında, Banka ve Ödeme modülünde yer alır.</p>
+<p class="not">Tablo numarası 270. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Bank Account$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Bank Account]</code>.</p>
+<p class="not">Bakiye FlowField&#x27;dır, <code>Bank Account Ledger Entry</code> tablosundaki <code>Amount</code> toplanır. Ayrı bir kasa tablosu yoktur.</p>
+<p>Birincil anahtar: <code>No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Banka hesabı numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Name</code></td><td>Ad</td><td>Text (100)</td></tr>
+<tr><td><code>Search Name</code></td><td>Arama adı</td><td>Code (100)</td></tr>
+<tr><td><code>Name 2</code></td><td>Adın devamı</td><td>Text (50)</td></tr>
+<tr><td><code>Address</code></td><td>Adres</td><td>Text (100)</td></tr>
+<tr><td><code>Address 2</code></td><td>Adresin devamı</td><td>Text (50)</td></tr>
+<tr><td><code>City</code></td><td>İl/ilçe</td><td>Text (30)</td></tr>
+<tr><td><code>Contact</code></td><td>İlgili kişi</td><td>Text (100)</td></tr>
+<tr><td><code>Phone No.</code></td><td>Telefon</td><td>Text (30)</td></tr>
+<tr><td><code>Telex No.</code></td><td>Teleks</td><td>Text (20)</td></tr>
+<tr><td><code>Bank Account No.</code></td><td>Banka hesap numarası</td><td>Text (30)</td></tr>
+<tr><td><code>Transit No.</code></td><td>Transit numarası</td><td>Text (20)</td></tr>
+<tr><td><code>Territory Code</code></td><td>Satış bölgesi kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td>1. genel boyut değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td>2. genel boyut değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Chain Name</code></td><td>Zincir adı</td><td>Code (10)</td></tr>
+<tr><td><code>Min. Balance</code></td><td>En az bakiye</td><td>Decimal</td></tr>
+<tr><td><code>Bank Acc. Posting Group</code></td><td>Banka hesabı muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Currency Code</code></td><td>Para birimi kodu (boş: yerel para birimi)</td><td>Code (10)</td></tr>
+<tr><td><code>Language Code</code></td><td>Dil kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Format Region</code></td><td>Sayı ve tarih biçimi bölgesi</td><td>Text (80)</td></tr>
+<tr><td><code>Statistics Group</code></td><td>İstatistik grubu</td><td>Integer</td></tr>
+<tr><td><code>Our Contact Code</code></td><td>Bizdeki sorumlu kişi kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Country/Region Code</code></td><td>Ülke/bölge kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Amount</code></td><td>Tutar</td><td>Decimal</td></tr>
+<tr><td><code>Comment</code></td><td>Yorum var mı; FlowField, SQL&#x27;de yok, kaynağı Comment Line</td><td>Boolean</td></tr>
+<tr><td><code>Blocked</code></td><td>Bloke</td><td>Boolean</td></tr>
+<tr><td><code>Last Statement No.</code></td><td>Son ekstre numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Last Payment Statement No.</code></td><td>Son ödeme ekstresi numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Pmt. Rec. No. Series</code></td><td>Ödeme mutabakatı numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Last Date Modified</code></td><td>Son değişiklik tarihi</td><td>Date</td></tr>
+<tr><td><code>Date Filter</code></td><td>Tarih süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Date</td></tr>
+<tr><td><code>Global Dimension 1 Filter</code></td><td>1. genel boyut süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 2 Filter</code></td><td>2. genel boyut süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (20)</td></tr>
+<tr><td><code>Balance</code></td><td>Bakiye; FlowField, SQL&#x27;de yok, kaynağı Bank Account Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Balance (LCY)</code></td><td>Bakiye, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Bank Account Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Net Change</code></td><td>Dönem net değişimi; FlowField, SQL&#x27;de yok, kaynağı Bank Account Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Net Change (LCY)</code></td><td>Dönem net değişimi, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Bank Account Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Total on Checks</code></td><td>Çeklerin toplamı; FlowField, SQL&#x27;de yok, kaynağı Check Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Use as Default for Currency</code></td><td>Bu para birimi için varsayılan</td><td>Boolean</td></tr>
+<tr><td><code>Fax No.</code></td><td>Faks</td><td>Text (30)</td></tr>
+<tr><td><code>Telex Answer Back</code></td><td>Teleks yanıt kodu</td><td>Text (20)</td></tr>
+<tr><td><code>Post Code</code></td><td>Posta kodu</td><td>Code (20)</td></tr>
+<tr><td><code>County</code></td><td>Bölge/eyalet</td><td>Text (30)</td></tr>
+<tr><td><code>Last Check No.</code></td><td>Son çek numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Balance Last Statement</code></td><td>Son ekstre bakiyesi</td><td>Decimal</td></tr>
+<tr><td><code>Balance at Date</code></td><td>Tarih itibarıyla bakiye; FlowField, SQL&#x27;de yok, kaynağı Bank Account Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Balance at Date (LCY)</code></td><td>Tarih itibarıyla bakiye, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Bank Account Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Debit Amount</code></td><td>Borç tutarı; FlowField, SQL&#x27;de yok, kaynağı Bank Account Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Credit Amount</code></td><td>Alacak tutarı; FlowField, SQL&#x27;de yok, kaynağı Bank Account Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Debit Amount (LCY)</code></td><td>Borç tutarı, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Bank Account Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Credit Amount (LCY)</code></td><td>Alacak tutarı, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Bank Account Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Bank Branch No.</code></td><td>Banka şube kodu</td><td>Text (20)</td></tr>
+<tr><td><code>E-Mail</code></td><td>E-posta</td><td>Text (80)</td></tr>
+<tr><td><code>Home Page</code></td><td>Web sitesi</td><td>Text (255)</td></tr>
+<tr><td><code>No. Series</code></td><td>Numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Check Report ID</code></td><td>Çek raporu numarası</td><td>Integer</td></tr>
+<tr><td><code>Check Report Name</code></td><td>Çek raporu adı; FlowField, SQL&#x27;de yok, kaynağı AllObjWithCaption</td><td>Text (250)</td></tr>
+<tr><td><code>IBAN</code></td><td>IBAN</td><td>Code (50)</td></tr>
+<tr><td><code>SWIFT Code</code></td><td>SWIFT kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Bank Statement Import Format</code></td><td>Banka ekstresi içe aktarma biçimi</td><td>Code (20)</td></tr>
+<tr><td><code>Credit Transfer Msg. Nos.</code></td><td>Havale mesajı numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Direct Debit Msg. Nos.</code></td><td>Otomatik tahsilat mesajı numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>SEPA Direct Debit Exp. Format</code></td><td>SEPA otomatik tahsilat dosya biçimi</td><td>Code (20)</td></tr>
+<tr><td><code>Bank Stmt. Service Record ID</code></td><td>Banka ekstresi servisi kaydı</td><td>RecordId</td></tr>
+<tr><td><code>Transaction Import Timespan</code></td><td>İçe aktarılacak gün aralığı</td><td>Integer</td></tr>
+<tr><td><code>Automatic Stmt. Import Enabled</code></td><td>Ekstre kendiliğinden içe aktarılsın</td><td>Boolean</td></tr>
+<tr><td><code>IntercompanyEnable</code></td><td>Şirketler arası kullanıma açık</td><td>Boolean</td></tr>
+<tr><td><code>Image</code></td><td>Resim (medya)</td><td>Media</td></tr>
+<tr><td><code>Creditor No.</code></td><td>Alacaklı numarası</td><td>Code (35)</td></tr>
+<tr><td><code>Payment Export Format</code></td><td>Ödeme dosyası biçimi</td><td>Code (20)</td></tr>
+<tr><td><code>Bank Clearing Code</code></td><td>Banka takas kodu</td><td>Text (50)</td></tr>
+<tr><td><code>Bank Clearing Standard</code></td><td>Banka takas standardı</td><td>Text (50)</td></tr>
+<tr><td><code>Match Tolerance Type</code></td><td>Eşleştirme toleransı türü (0 Yüzde, 1 Tutar)</td><td>Option</td></tr>
+<tr><td><code>Match Tolerance Value</code></td><td>Eşleştirme toleransı değeri</td><td>Decimal</td></tr>
+<tr><td><code>Disable Automatic Pmt Matching</code></td><td>Ödemeleri otomatik eşleştirmeyi kapat</td><td>Boolean</td></tr>
+<tr><td><code>Disable Bank Rec. Optimization</code></td><td>Banka mutabakatı iyileştirmesini kapat</td><td>Boolean</td></tr>
+<tr><td><code>Positive Pay Export Code</code></td><td>Çek bildirimi (Positive Pay) dosya kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Check Transmitted</code></td><td>Çek iletildi</td><td>Boolean</td></tr>
+<tr><td><code>Mobile Phone No.</code></td><td>Cep telefonu</td><td>Text (30)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>City</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>City ile eşleşir; Country/Region Code = &#x27;&#x27; iken</td></tr>
+<tr><td><code>Territory Code</code></td><td><a href="Territory.html"><code>Territory</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 1</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 2</td></tr>
+<tr><td><code>Bank Acc. Posting Group</code></td><td><a href="Bank_Account_Posting_Group.html"><code>Bank Account Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Language Code</code></td><td><a href="Language.html"><code>Language</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Our Contact Code</code></td><td><a href="Salesperson_Purchaser.html"><code>Salesperson/Purchaser</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Pmt. Rec. No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Post Code</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>anahtarla eşleşir; Country/Region Code = &#x27;&#x27; iken</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>SWIFT Code</code></td><td><a href="SWIFT_Code.html"><code>SWIFT Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Bank Statement Import Format</code></td><td><a href="Bank_Export_Import_Setup.html"><code>Bank Export/Import Setup</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Credit Transfer Msg. Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Direct Debit Msg. Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>SEPA Direct Debit Exp. Format</code></td><td><a href="Bank_Export_Import_Setup.html"><code>Bank Export/Import Setup</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Payment Export Format</code></td><td><a href="Bank_Export_Import_Setup.html"><code>Bank Export/Import Setup</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Bank Clearing Standard</code></td><td><a href="Bank_Clearing_Standard.html"><code>Bank Clearing Standard</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Positive Pay Export Code</code></td><td><a href="Bank_Export_Import_Setup.html"><code>Bank Export/Import Setup</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="G_L_Entry.html"><code>G/L Entry</code></a>, <a href="Gen_Journal_Line.html"><code>Gen. Journal Line</code></a>, <a href="Gen_Journal_Batch.html"><code>Gen. Journal Batch</code></a>, <a href="Gen_Journal_Template.html"><code>Gen. Journal Template</code></a>, <a href="Posted_Gen_Journal_Batch.html"><code>Posted Gen. Journal Batch</code></a>, <a href="Posted_Gen_Journal_Line.html"><code>Posted Gen. Journal Line</code></a>, <a href="Standard_General_Journal_Line.html"><code>Standard General Journal Line</code></a>, <a href="Reversal_Entry.html"><code>Reversal Entry</code></a>, <a href="Exch_Rate_Adjmt_Ledg_Entry.html"><code>Exch. Rate Adjmt. Ledg. Entry</code></a>, <a href="Alloc_Account_Distribution.html"><code>Alloc. Account Distribution</code></a>, <a href="Cust_Ledger_Entry.html"><code>Cust. Ledger Entry</code></a>, <a href="Reminder_Header.html"><code>Reminder Header</code></a>, <a href="Issued_Reminder_Header.html"><code>Issued Reminder Header</code></a>, <a href="Finance_Charge_Memo_Header.html"><code>Finance Charge Memo Header</code></a>, <a href="Issued_Fin_Charge_Memo_Header.html"><code>Issued Fin. Charge Memo Header</code></a>, <a href="Vendor_Ledger_Entry.html"><code>Vendor Ledger Entry</code></a>, <a href="Bank_Account_Ledger_Entry.html"><code>Bank Account Ledger Entry</code></a>, <a href="Check_Ledger_Entry.html"><code>Check Ledger Entry</code></a>, <a href="Bank_Acc_Reconciliation.html"><code>Bank Acc. Reconciliation</code></a>, <a href="Bank_Acc_Reconciliation_Line.html"><code>Bank Acc. Reconciliation Line</code></a>, <a href="Bank_Account_Statement.html"><code>Bank Account Statement</code></a>, <a href="Bank_Account_Statement_Line.html"><code>Bank Account Statement Line</code></a>, <a href="Applied_Payment_Entry.html"><code>Applied Payment Entry</code></a>, <a href="Posted_Payment_Recon_Hdr.html"><code>Posted Payment Recon. Hdr</code></a>, <a href="Posted_Payment_Recon_Line.html"><code>Posted Payment Recon. Line</code></a>, <a href="Text_to_Account_Mapping.html"><code>Text-to-Account Mapping</code></a>, <a href="Payment_Method.html"><code>Payment Method</code></a>, <a href="Payment_Registration_Setup.html"><code>Payment Registration Setup</code></a>, <a href="Credit_Transfer_Register.html"><code>Credit Transfer Register</code></a>, <a href="Direct_Debit_Collection.html"><code>Direct Debit Collection</code></a>, <a href="Sales_Header.html"><code>Sales Header</code></a>, <a href="Sales_Shipment_Header.html"><code>Sales Shipment Header</code></a>, <a href="Sales_Invoice_Header.html"><code>Sales Invoice Header</code></a>, <a href="Sales_Cr_Memo_Header.html"><code>Sales Cr.Memo Header</code></a>, <a href="Return_Receipt_Header.html"><code>Return Receipt Header</code></a>, <a href="Sales_Header_Archive.html"><code>Sales Header Archive</code></a>, <a href="Purchase_Header.html"><code>Purchase Header</code></a>, <a href="Purch_Rcpt_Header.html"><code>Purch. Rcpt. Header</code></a>, <a href="Purch_Inv_Header.html"><code>Purch. Inv. Header</code></a>, <a href="Purch_Cr_Memo_Hdr_.html"><code>Purch. Cr. Memo Hdr.</code></a>, <a href="Return_Shipment_Header.html"><code>Return Shipment Header</code></a>, <a href="Purchase_Header_Archive.html"><code>Purchase Header Archive</code></a>, <a href="FA_Ledger_Entry.html"><code>FA Ledger Entry</code></a>, <a href="Maintenance_Ledger_Entry.html"><code>Maintenance Ledger Entry</code></a>, <a href="Employee_Ledger_Entry.html"><code>Employee Ledger Entry</code></a>, <a href="Service_Header.html"><code>Service Header</code></a>, <a href="Service_Shipment_Header.html"><code>Service Shipment Header</code></a>, <a href="Service_Invoice_Header.html"><code>Service Invoice Header</code></a>, <a href="Service_Cr_Memo_Header.html"><code>Service Cr.Memo Header</code></a>, <a href="Contact_Business_Relation.html"><code>Contact Business Relation</code></a>, <a href="IC_Inbox_Jnl_Line.html"><code>IC Inbox Jnl. Line</code></a>, <a href="Comment_Line.html"><code>Comment Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/04-banka-odeme.md#bank-account">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

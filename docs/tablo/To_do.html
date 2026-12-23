@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>To-do tablosu: Görevler | Business Central</title>
+<meta name="description" content="Business Central To-do tablosu: Görevler. 56 alanın Türkçe açıklaması ve tipi: No., Team Code, Salesperson Code, Campaign No., Contact No., Opportunity No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/To_do.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "To-do", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/To_do.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m15">CRM ve İlişki Yönetimi</a></nav>
+<h1><code>To-do</code> tablosu</h1>
+<p>Görevler. Business Central veritabanında, CRM ve İlişki Yönetimi modülünde yer alır.</p>
+<p class="not">Tablo numarası 5080. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$To-do$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$To-do]</code>.</p>
+<p>Birincil anahtar: <code>No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Numara</td><td>Code (20)</td></tr>
+<tr><td><code>Team Code</code></td><td>Ekip kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Salesperson Code</code></td><td>Satış temsilcisi kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Campaign No.</code></td><td>Kampanya numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Contact No.</code></td><td>İlgili kişi numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Opportunity No.</code></td><td>Fırsat numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Segment No.</code></td><td>Segment numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Type</code></td><td>Tür (0 boş, 1 Toplantı, 2 Telefon görüşmesi)</td><td>Enum</td></tr>
+<tr><td><code>Date</code></td><td>Tarih</td><td>Date</td></tr>
+<tr><td><code>Status</code></td><td>Durum (0 Başlamadı, 1 Sürüyor, 2 Tamamlandı, 3 Bekliyor, 4 Ertelendi)</td><td>Enum</td></tr>
+<tr><td><code>Priority</code></td><td>Öncelik (0 Düşük, 1 Normal, 2 Yüksek)</td><td>Option</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Closed</code></td><td>Kapandı</td><td>Boolean</td></tr>
+<tr><td><code>Date Closed</code></td><td>Kapanış tarihi</td><td>Date</td></tr>
+<tr><td><code>No. Series</code></td><td>Numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Comment</code></td><td>Yorum var mı; FlowField, SQL&#x27;de yok, kaynağı Rlshp. Mgt. Comment Line</td><td>Boolean</td></tr>
+<tr><td><code>Canceled</code></td><td>İptal edildi</td><td>Boolean</td></tr>
+<tr><td><code>Contact Name</code></td><td>İlgili kişi adı; FlowField, SQL&#x27;de yok, kaynağı Contact</td><td>Text (100)</td></tr>
+<tr><td><code>Team Name</code></td><td>Ekip adı; FlowField, SQL&#x27;de yok, kaynağı Team</td><td>Text (50)</td></tr>
+<tr><td><code>Salesperson Name</code></td><td>Satış temsilcisi adı; FlowField, SQL&#x27;de yok, kaynağı Salesperson/Purchaser</td><td>Text (50)</td></tr>
+<tr><td><code>Campaign Description</code></td><td>Kampanya açıklaması; FlowField, SQL&#x27;de yok, kaynağı Campaign</td><td>Text (100)</td></tr>
+<tr><td><code>Contact Company No.</code></td><td>İlgili kişinin şirket numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Contact Company Name</code></td><td>İlgili kişinin şirketi; FlowField, SQL&#x27;de yok, kaynağı Contact</td><td>Text (100)</td></tr>
+<tr><td><code>Recurring</code></td><td>Yinelenen</td><td>Boolean</td></tr>
+<tr><td><code>Recurring Date Interval</code></td><td>Yineleme aralığı</td><td>DateFormula</td></tr>
+<tr><td><code>Calc. Due Date From</code></td><td>Vadenin hesaplandığı tarih</td><td>Option</td></tr>
+<tr><td><code>Opportunity Description</code></td><td>Fırsat açıklaması; FlowField, SQL&#x27;de yok, kaynağı Opportunity</td><td>Text (100)</td></tr>
+<tr><td><code>Start Time</code></td><td>Başlangıç saati</td><td>Time</td></tr>
+<tr><td><code>Duration</code></td><td>Süre</td><td>Duration</td></tr>
+<tr><td><code>Opportunity Entry No.</code></td><td>Fırsat hareketi numarası</td><td>Integer</td></tr>
+<tr><td><code>Last Date Modified</code></td><td>Son değişiklik tarihi</td><td>Date</td></tr>
+<tr><td><code>Last Time Modified</code></td><td>Son değişiklik saati</td><td>Time</td></tr>
+<tr><td><code>All Day Event</code></td><td>Tüm gün süren etkinlik</td><td>Boolean</td></tr>
+<tr><td><code>Location</code></td><td>Lokasyon</td><td>Text (100)</td></tr>
+<tr><td><code>Organizer To-do No.</code></td><td>Düzenleyicinin görev numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Interaction Template Code</code></td><td>Etkileşim şablonu kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Language Code</code></td><td>Dil kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Attachment No.</code></td><td>Ek numarası</td><td>Integer</td></tr>
+<tr><td><code>Subject</code></td><td>Konu</td><td>Text (100)</td></tr>
+<tr><td><code>Unit Cost (LCY)</code></td><td>Birim maliyet, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Unit Duration (Min.)</code></td><td>Birim süre (dakika)</td><td>Decimal</td></tr>
+<tr><td><code>No. of Attendees</code></td><td>Katılımcı sayısı; FlowField, SQL&#x27;de yok, kaynağı Attendee</td><td>Integer</td></tr>
+<tr><td><code>Attendees Accepted No.</code></td><td>Kabul eden katılımcı sayısı; FlowField, SQL&#x27;de yok, kaynağı Attendee</td><td>Integer</td></tr>
+<tr><td><code>System To-do Type</code></td><td>Sistem görev türü</td><td>Option</td></tr>
+<tr><td><code>Completed By</code></td><td>Tamamlayan</td><td>Code (20)</td></tr>
+<tr><td><code>Ending Date</code></td><td>Bitiş tarihi</td><td>Date</td></tr>
+<tr><td><code>Ending Time</code></td><td>Bitiş saati</td><td>Time</td></tr>
+<tr><td><code>Wizard Step</code></td><td>Sihirbaz adımı</td><td>Option</td></tr>
+<tr><td><code>Team To-do</code></td><td>Ekip görevi</td><td>Boolean</td></tr>
+<tr><td><code>Send on finish</code></td><td>Bitince gönder</td><td>Boolean</td></tr>
+<tr><td><code>Segment Description</code></td><td>Segment açıklaması</td><td>Text (100)</td></tr>
+<tr><td><code>Team Meeting Organizer</code></td><td>Ekip toplantısı düzenleyicisi</td><td>Code (20)</td></tr>
+<tr><td><code>Activity Code</code></td><td>Aktivite kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Wizard Contact Name</code></td><td>Sihirbaz: ilgili kişi adı</td><td>Text (100)</td></tr>
+<tr><td><code>Wizard Campaign Description</code></td><td>Sihirbaz: kampanya açıklaması</td><td>Text (100)</td></tr>
+<tr><td><code>Wizard Opportunity Description</code></td><td>Sihirbaz: fırsat açıklaması</td><td>Text (100)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Team Code</code></td><td><a href="Team.html"><code>Team</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Salesperson Code</code></td><td><a href="Salesperson_Purchaser.html"><code>Salesperson/Purchaser</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Campaign No.</code></td><td><a href="Campaign.html"><code>Campaign</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Contact No.</code></td><td><a href="Contact.html"><code>Contact</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Opportunity No.</code></td><td><a href="Opportunity.html"><code>Opportunity</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Segment No.</code></td><td><a href="Segment_Header.html"><code>Segment Header</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Contact Company No.</code></td><td><a href="Contact.html"><code>Contact</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Opportunity Entry No.</code></td><td><a href="Opportunity_Entry.html"><code>Opportunity Entry</code></a></td><td>Entry No. ile eşleşir</td></tr>
+<tr><td><code>Organizer To-do No.</code></td><td><a href="To_do.html"><code>To-do</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Interaction Template Code</code></td><td><a href="Interaction_Template.html"><code>Interaction Template</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Language Code</code></td><td><a href="Language.html"><code>Language</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Completed By</code></td><td><a href="Salesperson_Purchaser.html"><code>Salesperson/Purchaser</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Activity Code</code></td><td><a href="Activity.html"><code>Activity</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Interaction_Log_Entry.html"><code>Interaction Log Entry</code></a>, <a href="Segment_Line.html"><code>Segment Line</code></a>, <a href="Attendee.html"><code>Attendee</code></a>, <a href="Rlshp_Mgt_Comment_Line.html"><code>Rlshp. Mgt. Comment Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/16-crm.md#to-do">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

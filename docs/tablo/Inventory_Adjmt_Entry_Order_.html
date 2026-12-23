@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Inventory Adjmt. Entry (Order) tablosu: Üretim ve montaj emirlerinin maliyet düzeltme durumu | Business Central</title>
+<meta name="description" content="Business Central Inventory Adjmt. Entry (Order) tablosu: Üretim ve montaj emirlerinin maliyet düzeltme durumu. 31 alanın Türkçe açıklaması ve tipi: Order Type, Order No., Order Line No., Item No., Indirect Cost %, Overhead Rate.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Inventory_Adjmt_Entry_Order_.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Inventory Adjmt. Entry (Order)", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Inventory_Adjmt_Entry_Order_.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m7">Stok</a></nav>
+<h1><code>Inventory Adjmt. Entry (Order)</code> tablosu</h1>
+<p>Üretim ve montaj emirlerinin maliyet düzeltme durumu. Business Central veritabanında, Stok modülünde yer alır.</p>
+<p class="not">Tablo numarası 5896. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Inventory Adjmt_ Entry (Order)$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Inventory Adjmt_ Entry (Order)]</code>.</p>
+<p>Birincil anahtar: <code>Order Type, Order No., Order Line No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Order Type</code></td><td>Emir türü (0 boş, 1 Üretim, 2 Transfer, 3 Servis, 4 Montaj)</td><td>Enum</td></tr>
+<tr><td><code>Order No.</code></td><td>Sipariş numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Order Line No.</code></td><td>Sipariş satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Item No.</code></td><td>Stok numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Indirect Cost %</code></td><td>Dolaylı maliyet (%)</td><td>Decimal</td></tr>
+<tr><td><code>Overhead Rate</code></td><td>Genel gider oranı</td><td>Decimal</td></tr>
+<tr><td><code>Cost is Adjusted</code></td><td>Maliyeti düzeltildi</td><td>Boolean</td></tr>
+<tr><td><code>Allow Online Adjustment</code></td><td>Çevrimiçi maliyet düzeltmeye izin ver</td><td>Boolean</td></tr>
+<tr><td><code>Unit Cost</code></td><td>Birim maliyet</td><td>Decimal</td></tr>
+<tr><td><code>Direct Cost</code></td><td>Doğrudan maliyet</td><td>Decimal</td></tr>
+<tr><td><code>Indirect Cost</code></td><td>Dolaylı maliyet</td><td>Decimal</td></tr>
+<tr><td><code>Single-Level Material Cost</code></td><td>Tek düzey malzeme maliyeti</td><td>Decimal</td></tr>
+<tr><td><code>Single-Level Capacity Cost</code></td><td>Tek düzey kapasite maliyeti</td><td>Decimal</td></tr>
+<tr><td><code>Single-Level Subcontrd. Cost</code></td><td>Tek düzey fason maliyeti</td><td>Decimal</td></tr>
+<tr><td><code>Single-Level Cap. Ovhd Cost</code></td><td>Tek düzey kapasite genel gideri</td><td>Decimal</td></tr>
+<tr><td><code>Single-Level Mfg. Ovhd Cost</code></td><td>Tek düzey üretim genel gideri</td><td>Decimal</td></tr>
+<tr><td><code>Direct Cost (ACY)</code></td><td>Doğrudan maliyet, ek raporlama para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Indirect Cost (ACY)</code></td><td>Dolaylı maliyet, ek raporlama para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Single-Lvl Material Cost (ACY)</code></td><td>Tek düzey malzeme maliyeti, ek raporlama para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Single-Lvl Capacity Cost (ACY)</code></td><td>Tek düzey kapasite maliyeti, ek raporlama para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Single-Lvl Subcontrd Cost(ACY)</code></td><td>Tek düzey fason maliyeti, ek raporlama para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Single-Lvl Cap. Ovhd Cost(ACY)</code></td><td>Tek düzey kapasite genel gideri, ek raporlama para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Single-Lvl Mfg. Ovhd Cost(ACY)</code></td><td>Tek düzey üretim genel gideri, ek raporlama para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Completely Invoiced</code></td><td>Tamamı faturalandı</td><td>Boolean</td></tr>
+<tr><td><code>Is Finished</code></td><td>Bitti</td><td>Boolean</td></tr>
+<tr><td><code>Direct Cost Non-Inventory</code></td><td>Stok dışı doğrudan maliyet</td><td>Decimal</td></tr>
+<tr><td><code>Direct Cost Non-Inv. (ACY)</code></td><td>Stok dışı doğrudan maliyet, ek raporlama para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Single-Lvl Mat. Non-Invt. Cost</code></td><td>Tek düzey stok dışı malzeme maliyeti</td><td>Decimal</td></tr>
+<tr><td><code>Single-Lvl Mat.NonInvCost(ACY)</code></td><td>Tek düzey stok dışı malzeme maliyeti, ek raporlama para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Routing No.</code></td><td>Rota numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Routing Reference No.</code></td><td>Rota referans numarası</td><td>Integer</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Item No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Routing No.</code></td><td><a href="Routing_Header.html"><code>Routing Header</code></a></td><td>No. ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/08-stok.md#inventory-adjmt-entry-order">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

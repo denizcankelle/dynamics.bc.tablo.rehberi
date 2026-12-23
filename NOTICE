@@ -1,0 +1,16 @@
+Business Central Tablo Rehberi
+Copyright 2026 Denizcan Kelle
+
+Bu çalışma Microsoft'un resmî dokümanı değildir. Microsoft Corporation ile bir
+bağlantısı yoktur ve Microsoft tarafından onaylanmamıştır.
+
+Tablo ve alan adları, numaraları, tipleri, anahtarlar, ilişkiler ve seçenek
+değerleri aşağıdaki açık lisanslı kaynaktan alındı. Türkçe açıklamalar bu rehber
+için yazıldı, kaynaktan açıklama metni alınmadı:
+
+- microsoft/BCApps, releases/29.x dalı, d5194e5cc6578aacaed13a61d8b57e79ddf743ca
+  MIT License, Copyright (c) Microsoft Corporation
+
+Microsoft, Dynamics 365, Business Central, Dynamics NAV, Dataverse ve SQL Server,
+Microsoft Corporation'ın ABD'deki ve diğer ülkelerdeki markaları veya tescilli
+markalarıdır.

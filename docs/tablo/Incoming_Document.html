@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Incoming Document tablosu: Gelen belgeler (satıcı faturası taramaları vb.) | Business Central</title>
+<meta name="description" content="Business Central Incoming Document tablosu: Gelen belgeler (satıcı faturası taramaları vb.). 47 alanın Türkçe açıklaması ve tipi: Entry No., Description, Created Date-Time, Created By User ID, Created By User Name, Released.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Incoming_Document.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Incoming Document", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Incoming_Document.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m20">Sistem, Onay ve Entegrasyon</a></nav>
+<h1><code>Incoming Document</code> tablosu</h1>
+<p>Gelen belgeler (satıcı faturası taramaları vb.). Business Central veritabanında, Sistem, Onay ve Entegrasyon modülünde yer alır.</p>
+<p class="not">Tablo numarası 130. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Incoming Document$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Incoming Document]</code>.</p>
+<p>Birincil anahtar: <code>Entry No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Entry No.</code></td><td>Kayıt numarası</td><td>Integer</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Created Date-Time</code></td><td>Oluşturma zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Created By User ID</code></td><td>Oluşturan kullanıcı</td><td>Guid</td></tr>
+<tr><td><code>Created By User Name</code></td><td>Oluşturan kullanıcının adı; FlowField, SQL&#x27;de yok, kaynağı User</td><td>Code (50)</td></tr>
+<tr><td><code>Released</code></td><td>Serbest bırakıldı</td><td>Boolean</td></tr>
+<tr><td><code>Released Date-Time</code></td><td>Serbest bırakma zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Released By User ID</code></td><td>Serbest bırakan kullanıcı</td><td>Guid</td></tr>
+<tr><td><code>Released By User Name</code></td><td>Serbest bırakan kullanıcının adı; FlowField, SQL&#x27;de yok, kaynağı User</td><td>Code (50)</td></tr>
+<tr><td><code>Last Date-Time Modified</code></td><td>Son değişiklik zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Last Modified By User ID</code></td><td>Son değiştiren kullanıcı</td><td>Guid</td></tr>
+<tr><td><code>Last Modified By User Name</code></td><td>Son değiştiren kullanıcının adı; FlowField, SQL&#x27;de yok, kaynağı User</td><td>Code (50)</td></tr>
+<tr><td><code>Posted</code></td><td>Kaydedildi</td><td>Boolean</td></tr>
+<tr><td><code>Posted Date-Time</code></td><td>Kaydedilme zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Document Type</code></td><td>Belge türü (0 Günlük, 1 Satış faturası, 2 Satış alacak dekontu, 3 Satınalma faturası, 4 Satınalma alacak dekontu, 5 boş, 6 Servis faturası, 7 Servis alacak dekontu)</td><td>Enum</td></tr>
+<tr><td><code>Document No.</code></td><td>Belge numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Posting Date</code></td><td>Kayıt (muhasebeleştirme) tarihi</td><td>Date</td></tr>
+<tr><td><code>Status</code></td><td>Durum (0 Yeni, 1 Serbest bırakıldı, 2 Reddedildi, 3 Kaydedildi, 4 Oluşturuldu, 5 Başarısız, 6 Onay bekliyor)</td><td>Enum</td></tr>
+<tr><td><code>URL</code></td><td>Web adresi</td><td>Text (1024)</td></tr>
+<tr><td><code>Vendor Name</code></td><td>Satıcı adı</td><td>Text (100)</td></tr>
+<tr><td><code>Vendor VAT Registration No.</code></td><td>Satıcının vergi numarası</td><td>Text (30)</td></tr>
+<tr><td><code>Vendor IBAN</code></td><td>Satıcının IBAN&#x27;ı</td><td>Code (50)</td></tr>
+<tr><td><code>Document Date</code></td><td>Belge tarihi</td><td>Date</td></tr>
+<tr><td><code>Vendor Bank Branch No.</code></td><td>Satıcının banka şube kodu</td><td>Text (20)</td></tr>
+<tr><td><code>Vendor Bank Account No.</code></td><td>Satıcının banka hesap numarası</td><td>Text (30)</td></tr>
+<tr><td><code>Vendor No.</code></td><td>Satıcı numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Data Exchange Type</code></td><td>Veri alışverişi türü</td><td>Code (20)</td></tr>
+<tr><td><code>OCR Data Corrected</code></td><td>OCR verisi düzeltildi</td><td>Boolean</td></tr>
+<tr><td><code>OCR Status</code></td><td>OCR durumu (0 boş, 1 Hazır, 2 Gönderildi, 3 Hata, 4 Başarılı, 5 Doğrulama bekliyor)</td><td>Option</td></tr>
+<tr><td><code>OCR Track ID</code></td><td>OCR izleme numarası</td><td>Text (20)</td></tr>
+<tr><td><code>OCR Service Doc. Template Code</code></td><td>OCR belge şablonu kodu</td><td>Code (20)</td></tr>
+<tr><td><code>OCR Service Doc. Template Name</code></td><td>OCR belge şablonu adı; FlowField, SQL&#x27;de yok, kaynağı OCR Service Document Template</td><td>Text (50)</td></tr>
+<tr><td><code>OCR Process Finished</code></td><td>OCR işlemi bitti</td><td>Boolean</td></tr>
+<tr><td><code>Created Doc. Error Msg. Type</code></td><td>Belge oluşturma hatası türü (0 boş, 1 Hata, 2 Uyarı)</td><td>Option</td></tr>
+<tr><td><code>Vendor Id</code></td><td>Satıcı kaydının SystemId değeri</td><td>Guid</td></tr>
+<tr><td><code>Currency Code</code></td><td>Para birimi kodu (boş: yerel para birimi)</td><td>Code (10)</td></tr>
+<tr><td><code>Amount Excl. VAT</code></td><td>KDV hariç tutar</td><td>Decimal</td></tr>
+<tr><td><code>Amount Incl. VAT</code></td><td>KDV dahil tutar</td><td>Decimal</td></tr>
+<tr><td><code>VAT Amount</code></td><td>KDV tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Due Date</code></td><td>Vade tarihi</td><td>Date</td></tr>
+<tr><td><code>Vendor Invoice No.</code></td><td>Satıcının fatura numarası</td><td>Code (35)</td></tr>
+<tr><td><code>Order No.</code></td><td>Sipariş numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Vendor Phone No.</code></td><td>Satıcının telefonu</td><td>Text (30)</td></tr>
+<tr><td><code>Related Record ID</code></td><td>İlgili kaydın RecordID değeri</td><td>RecordId</td></tr>
+<tr><td><code>Job Queue Status</code></td><td>İş kuyruğu durumu (0 boş, 1 Zamanlandı, 2 Hata, 3 İşleniyor)</td><td>Enum</td></tr>
+<tr><td><code>Job Queue Entry ID</code></td><td>İş kuyruğu kaydı</td><td>Guid</td></tr>
+<tr><td><code>Processed</code></td><td>İşlendi</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Vendor No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Vendor Id</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>SystemId ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Gen_Journal_Line.html"><code>Gen. Journal Line</code></a>, <a href="Posted_Gen_Journal_Line.html"><code>Posted Gen. Journal Line</code></a>, <a href="Sales_Header.html"><code>Sales Header</code></a>, <a href="Sales_Header_Archive.html"><code>Sales Header Archive</code></a>, <a href="Purchase_Header.html"><code>Purchase Header</code></a>, <a href="Purchase_Header_Archive.html"><code>Purchase Header Archive</code></a>, <a href="Service_Header.html"><code>Service Header</code></a>, <a href="Incoming_Document_Attachment.html"><code>Incoming Document Attachment</code></a>, <a href="Data_Exch_.html"><code>Data Exch.</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/21-sistem.md#incoming-document">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>
