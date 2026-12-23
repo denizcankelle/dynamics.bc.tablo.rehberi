@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shpfy Orders to Import table: Orders waiting to be imported | Business Central</title>
+<meta name="description" content="Business Central table Shpfy Orders to Import: Orders waiting to be imported. Descriptions and types of its 33 fields: Entry No., Shop Id, Shop Code, Id, Order No., Created At.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Shpfy_Orders_to_Import.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Shpfy_Orders_to_Import.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Shpfy_Orders_to_Import.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Shpfy Orders to Import", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Shpfy_Orders_to_Import.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m23">Shopify Connector</a></nav>
+<h1><code>Shpfy Orders to Import</code> table</h1>
+<p>Orders waiting to be imported. Part of the Shopify Connector module in the Business Central database.</p>
+<p class="not">Table number 30121. SQL name: <code>[COMPANY NAME$Shpfy Orders to Import$ec255f57-31d0-4ca2-b751-f2fa7c745abb]</code> (Shopify Connector app).</p>
+<p>Primary key: <code>Entry No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Entry No.</code></td><td>Running number that identifies the entry</td><td>Integer</td></tr>
+<tr><td><code>Shop Id</code></td><td>Internal number of the Shopify shop</td><td>Integer</td></tr>
+<tr><td><code>Shop Code</code></td><td>Shopify shop it belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Id</code></td><td>Shopify ID</td><td>BigInteger</td></tr>
+<tr><td><code>Order No.</code></td><td>Number of the order it belongs to</td><td>Text (50)</td></tr>
+<tr><td><code>Created At</code></td><td>Date and time created</td><td>DateTime</td></tr>
+<tr><td><code>Updated At</code></td><td>Time last updated in Shopify</td><td>DateTime</td></tr>
+<tr><td><code>Test</code></td><td>Sandbox environment</td><td>Boolean</td></tr>
+<tr><td><code>Confirmed</code></td><td>Confirmed</td><td>Boolean</td></tr>
+<tr><td><code>Fully Paid</code></td><td>Fully paid</td><td>Boolean</td></tr>
+<tr><td><code>Unpaid</code></td><td>Unpaid</td><td>Boolean</td></tr>
+<tr><td><code>Financial Status</code></td><td>Payment status (0 blank, 1 Pending, 2 Authorized, 3 Partially Paid, 4 Paid, 5 Partially Refunded, 6 Refunded, 7 Voided, 8 Expired, 99 Unknown)</td><td>Enum</td></tr>
+<tr><td><code>Fulfillment Status</code></td><td>Fulfillment status (0 blank, 2 Fulfilled, 3 In Progress, 4 Open, 5 Pending Fulfillment, 6 Restocked, 7 Unfulfilled, 8 Partially Fulfilled, 9 On Hold, 10 Scheduled, 11 Request Declined)</td><td>Enum</td></tr>
+<tr><td><code>Order Amount</code></td><td>Order amount</td><td>Decimal</td></tr>
+<tr><td><code>Currency Code</code></td><td>Currency code (blank: local currency)</td><td>Code (10)</td></tr>
+<tr><td><code>Total Quantity of Items</code></td><td>Total quantity of items</td><td>Integer</td></tr>
+<tr><td><code>Number of Order Lines</code></td><td>Number of order lines</td><td>Integer</td></tr>
+<tr><td><code>Tags</code></td><td>Tags</td><td>Text (2048)</td></tr>
+<tr><td><code>Attribute Key Filter</code></td><td>Filter on attribute name; FlowFilter, not in SQL</td><td>Text (100)</td></tr>
+<tr><td><code>Attribute Key Exists</code></td><td>Attribute exists; FlowField, not in SQL, calculated from Shpfy Order Attribute</td><td>Boolean</td></tr>
+<tr><td><code>Channel Name</code></td><td>Sales channel name</td><td>Text (100)</td></tr>
+<tr><td><code>Purchasing Entity</code></td><td>Purchasing entity (0 blank, 1 Customer, 2 Company)</td><td>Enum</td></tr>
+<tr><td><code>High Risk</code></td><td>High risk</td><td>Boolean</td></tr>
+<tr><td><code>Sell-to Country/Region Code</code></td><td>Sell-to customer: country/region code</td><td>Code (20)</td></tr>
+<tr><td><code>Ship-to Country/Region Code</code></td><td>Ship-to address: country/region code</td><td>Code (20)</td></tr>
+<tr><td><code>Bill-to Country/Region Code</code></td><td>Bill-to customer: country/region code</td><td>Code (20)</td></tr>
+<tr><td><code>VAT Amount</code></td><td>Amount of VAT</td><td>Decimal</td></tr>
+<tr><td><code>Presentment VAT Amount</code></td><td>VAT amount, in the currency shown to the customer</td><td>Decimal</td></tr>
+<tr><td><code>Channel Liable Taxes</code></td><td>Sales channel is liable for the tax</td><td>Boolean</td></tr>
+<tr><td><code>Import Action</code></td><td>Import action (0 New, 1 Update)</td><td>Enum</td></tr>
+<tr><td><code>Has Error</code></td><td>Has an error</td><td>Boolean</td></tr>
+<tr><td><code>Error Message</code></td><td>Text of the error that occurred</td><td>Blob</td></tr>
+<tr><td><code>Error Call Stack</code></td><td>Code path that led to the error</td><td>Blob</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Shop Code</code></td><td><a href="Shpfy_Shop.html"><code>Shpfy Shop</code></a></td><td>Matches Code; Shop Id = Shop Id</td></tr>
+<tr><td><code>Channel Name</code></td><td><a href="Shpfy_Sales_Channel.html"><code>Shpfy Sales Channel</code></a></td><td>Matches Name; Shop Code = Shop Code</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/24-shopify.md#shpfy-orders-to-import">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Shpfy_Orders_to_Import.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

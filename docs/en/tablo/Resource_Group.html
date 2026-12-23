@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Resource Group table: Resource groups | Business Central</title>
+<meta name="description" content="Business Central table Resource Group: Resource groups. Descriptions and types of its 18 fields: No., Name, Date Filter, Capacity, Qty. on Order (Job), Qty. Quoted (Job).">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Resource_Group.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Resource_Group.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Resource_Group.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Resource Group", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Resource_Group.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m11">Projects and Resources</a></nav>
+<h1><code>Resource Group</code> table</h1>
+<p>Resource groups. Part of the Projects and Resources module in the Business Central database.</p>
+<p class="not">Table number 152. SQL name: <code>[COMPANY NAME$Resource Group$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Resource Group]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Number that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Name</code></td><td>Name shown for the record</td><td>Text (50)</td></tr>
+<tr><td><code>Date Filter</code></td><td>Date filter; FlowFilter, not in SQL</td><td>Date</td></tr>
+<tr><td><code>Capacity</code></td><td>How much work it can do at the same time; FlowField, not in SQL, calculated from Res. Capacity Entry</td><td>Decimal</td></tr>
+<tr><td><code>Qty. on Order (Job)</code></td><td>Quantity on orders for projects; FlowField, not in SQL, calculated from Job Planning Line</td><td>Decimal</td></tr>
+<tr><td><code>Qty. Quoted (Job)</code></td><td>Quantity quoted for projects; FlowField, not in SQL, calculated from Job Planning Line</td><td>Decimal</td></tr>
+<tr><td><code>Unit of Measure Filter</code></td><td>Filter on unit of measure; FlowFilter, not in SQL</td><td>Code (10)</td></tr>
+<tr><td><code>Usage (Qty.)</code></td><td>Quantity used; FlowField, not in SQL, calculated from Res. Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Usage (Cost)</code></td><td>Usage cost; FlowField, not in SQL, calculated from Res. Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Usage (Price)</code></td><td>Usage price; FlowField, not in SQL, calculated from Res. Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Sales (Qty.)</code></td><td>Sales quantity; FlowField, not in SQL, calculated from Res. Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Sales (Cost)</code></td><td>Cost of the sale; FlowField, not in SQL, calculated from Res. Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Sales (Price)</code></td><td>Sales price; FlowField, not in SQL, calculated from Res. Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Chargeable Filter</code></td><td>Filter on chargeable; FlowFilter, not in SQL</td><td>Boolean</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td>Value code of global dimension 1</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td>Value code of global dimension 2</td><td>Code (20)</td></tr>
+<tr><td><code>No. of Resources Assigned</code></td><td>Number of resources in the group; FlowField, not in SQL, calculated from Resource</td><td>Integer</td></tr>
+<tr><td><code>Qty. on Service Order</code></td><td>Quantity on service orders; FlowField, not in SQL, calculated from Service Order Allocation</td><td>Decimal</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Global Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 1</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 2</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Price_List_Line.html"><code>Price List Line</code></a>, <a href="Price_Worksheet_Line.html"><code>Price Worksheet Line</code></a>, <a href="Dtld_Price_Calculation_Setup.html"><code>Dtld. Price Calculation Setup</code></a>, <a href="Job_Planning_Line.html"><code>Job Planning Line</code></a>, <a href="Job_Ledger_Entry.html"><code>Job Ledger Entry</code></a>, <a href="Job_Journal_Line.html"><code>Job Journal Line</code></a>, <a href="Job_Planning_Line_Archive.html"><code>Job Planning Line Archive</code></a>, <a href="Resource.html"><code>Resource</code></a>, <a href="Res_Ledger_Entry.html"><code>Res. Ledger Entry</code></a>, <a href="Res_Journal_Line.html"><code>Res. Journal Line</code></a>, <a href="Res_Capacity_Entry.html"><code>Res. Capacity Entry</code></a>, <a href="Job_Resource_Price.html"><code>Job Resource Price</code></a>, <a href="Resource_Cost.html"><code>Resource Cost</code></a>, <a href="Resource_Price.html"><code>Resource Price</code></a>, <a href="Resource_Price_Change.html"><code>Resource Price Change</code></a>, <a href="Contract_Service_Discount.html"><code>Contract/Service Discount</code></a>, <a href="Service_Order_Allocation.html"><code>Service Order Allocation</code></a>, <a href="Service_Order_Allocat_Archive.html"><code>Service Order Allocat. Archive</code></a>, <a href="Filed_Contract_Serv_Discount.html"><code>Filed Contract/Serv. Discount</code></a>, <a href="Serv_Price_Adjustment_Detail.html"><code>Serv. Price Adjustment Detail</code></a>, <a href="Comment_Line.html"><code>Comment Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/12-proje-kaynak.md#resource-group">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Resource_Group.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

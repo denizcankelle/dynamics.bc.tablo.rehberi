@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EA Corp Card Statement table: Imported card statements | Business Central</title>
+<meta name="description" content="Business Central table EA Corp Card Statement: Imported card statements. Descriptions and types of its 34 fields: Statement Entry No., Provider Code, Started DT, Ended DT, Source Ref, Status.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/EA_Corp_Card_Statement.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/EA_Corp_Card_Statement.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/EA_Corp_Card_Statement.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "EA Corp Card Statement", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/EA_Corp_Card_Statement.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m27">Employee Expenses</a></nav>
+<h1><code>EA Corp Card Statement</code> table</h1>
+<p>Imported card statements. Part of the Employee Expenses module in the Business Central database.</p>
+<p class="not">Table number 7422. SQL name: <code>[COMPANY NAME$EA Corp Card Statement$66efe10c-8033-403b-a86d-77c0887178ba]</code> (Expense Agent app).</p>
+<p>Primary key: <code>Statement Entry No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Statement Entry No.</code></td><td>Statement entry number</td><td>Integer</td></tr>
+<tr><td><code>Provider Code</code></td><td>Card provider code</td><td>Code (20)</td></tr>
+<tr><td><code>Started DT</code></td><td>Time started</td><td>DateTime</td></tr>
+<tr><td><code>Ended DT</code></td><td>End date and time</td><td>DateTime</td></tr>
+<tr><td><code>Source Ref</code></td><td>Source reference</td><td>Text (100)</td></tr>
+<tr><td><code>Status</code></td><td>Stage the record is in (0 Importing, 1 Imported, 2 Failed, 3 Validated, 4 Closed, 5 Reconciliation Required)</td><td>Enum</td></tr>
+<tr><td><code>Imported</code></td><td>Number of records imported</td><td>Integer</td></tr>
+<tr><td><code>Rejected</code></td><td>Number of rejected records</td><td>Integer</td></tr>
+<tr><td><code>Duplicates</code></td><td>Number of duplicates</td><td>Integer</td></tr>
+<tr><td><code>Exceptions</code></td><td>Number of transactions with problems</td><td>Integer</td></tr>
+<tr><td><code>Data Exch Entry No.</code></td><td>Data exchange entry number</td><td>Integer</td></tr>
+<tr><td><code>Imported Transactions</code></td><td>Number of transactions imported; FlowField, not in SQL, calculated from EA Corp Card Trans</td><td>Integer</td></tr>
+<tr><td><code>Source File Name</code></td><td>Name of the source file</td><td>Text (250)</td></tr>
+<tr><td><code>Source Payload Hash</code></td><td>Hash of the source file</td><td>Text (64)</td></tr>
+<tr><td><code>Statement No.</code></td><td>Bank statement it belongs to</td><td>Code (50)</td></tr>
+<tr><td><code>Statement Date</code></td><td>Date of the bank statement</td><td>Date</td></tr>
+<tr><td><code>Period Start Date</code></td><td>Period start</td><td>Date</td></tr>
+<tr><td><code>Period End Date</code></td><td>Period end</td><td>Date</td></tr>
+<tr><td><code>Currency Code</code></td><td>Currency code (blank: local currency)</td><td>Code (10)</td></tr>
+<tr><td><code>Statement Total</code></td><td>Statement total</td><td>Decimal</td></tr>
+<tr><td><code>Transaction Total</code></td><td>Total of the transactions; FlowField, not in SQL, calculated from EA Corp Card Trans</td><td>Decimal</td></tr>
+<tr><td><code>Matched Transactions</code></td><td>Number of matched transactions; FlowField, not in SQL, calculated from EA Corp Card Trans</td><td>Integer</td></tr>
+<tr><td><code>Settlement Entry No.</code></td><td>Number of the settlement entry; FlowField, not in SQL, calculated from EA Corp Card Settlement Line</td><td>Integer</td></tr>
+<tr><td><code>Reconciled Transactions</code></td><td>Number of reconciled transactions</td><td>Integer</td></tr>
+<tr><td><code>Reconciled Amount</code></td><td>Reconciled amount</td><td>Decimal</td></tr>
+<tr><td><code>Closed At</code></td><td>Time closed</td><td>DateTime</td></tr>
+<tr><td><code>Closed By User ID</code></td><td>User who closed it</td><td>Code (50)</td></tr>
+<tr><td><code>Prev. Reconciled Transactions</code></td><td>Number of transactions reconciled previously</td><td>Integer</td></tr>
+<tr><td><code>Prev. Reconciled Amount</code></td><td>Amount reconciled previously</td><td>Decimal</td></tr>
+<tr><td><code>Previous Closed At</code></td><td>Previous closing time</td><td>DateTime</td></tr>
+<tr><td><code>Previous Closed By User ID</code></td><td>User who closed it previously</td><td>Code (50)</td></tr>
+<tr><td><code>Reconciliation Invalidated At</code></td><td>Time the reconciliation became invalid</td><td>DateTime</td></tr>
+<tr><td><code>Reconciliation Invalidated By</code></td><td>User who invalidated the reconciliation</td><td>Code (50)</td></tr>
+<tr><td><code>Recon. Invalidation Reason</code></td><td>Reason the reconciliation became invalid</td><td>Text (250)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Provider Code</code></td><td><a href="EA_Corp_Card_Provider.html"><code>EA Corp Card Provider</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Data Exch Entry No.</code></td><td><a href="Data_Exch_.html"><code>Data Exch.</code></a></td><td>Matches Entry No.</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="EA_Corp_Card_Trans.html"><code>EA Corp Card Trans</code></a>, <a href="EA_Corp_Card_Settlement_Line.html"><code>EA Corp Card Settlement Line</code></a>, <a href="EA_Corp_Card_Exception.html"><code>EA Corp Card Exception</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/28-masraf.md#ea-corp-card-statement">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/EA_Corp_Card_Statement.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

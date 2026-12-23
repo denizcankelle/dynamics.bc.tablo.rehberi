@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Posted Bank Deposit Header table: Posted bank deposit headers | Business Central</title>
+<meta name="description" content="Business Central table Posted Bank Deposit Header: Posted bank deposit headers. Descriptions and types of its 20 fields: No., Bank Account No., Currency Code, Currency Factor, Posting Date, Total Deposit Amount.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Posted_Bank_Deposit_Header.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Posted_Bank_Deposit_Header.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Posted_Bank_Deposit_Header.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Posted Bank Deposit Header", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Posted_Bank_Deposit_Header.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m28">Other Official Extensions</a></nav>
+<h1><code>Posted Bank Deposit Header</code> table</h1>
+<p>Posted bank deposit headers. Part of the Other Official Extensions module in the Business Central database.</p>
+<p class="not">Table number 1691. SQL name: <code>[COMPANY NAME$Posted Bank Deposit Header$7a129d06-5fd6-4fb6-b82b-0bf539c779d0]</code> (Bank Deposits app).</p>
+<p>Primary key: <code>No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Number that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Bank Account No.</code></td><td>Number of the bank account</td><td>Code (20)</td></tr>
+<tr><td><code>Currency Code</code></td><td>Currency code (blank: local currency)</td><td>Code (10)</td></tr>
+<tr><td><code>Currency Factor</code></td><td>Currency factor (foreign amount / local amount)</td><td>Decimal</td></tr>
+<tr><td><code>Posting Date</code></td><td>Date the entry is posted on</td><td>Date</td></tr>
+<tr><td><code>Total Deposit Amount</code></td><td>Total amount deposited</td><td>Decimal</td></tr>
+<tr><td><code>Document Date</code></td><td>Date on the document itself</td><td>Date</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td>Value code of shortcut dimension 1</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td>Value code of shortcut dimension 2</td><td>Code (20)</td></tr>
+<tr><td><code>Bank Acc. Posting Group</code></td><td>Bank account posting group</td><td>Code (20)</td></tr>
+<tr><td><code>Language Code</code></td><td>Language used for texts and documents</td><td>Code (10)</td></tr>
+<tr><td><code>No. Printed</code></td><td>Number of times printed</td><td>Integer</td></tr>
+<tr><td><code>Reason Code</code></td><td>Code that explains why the entry was made</td><td>Code (10)</td></tr>
+<tr><td><code>Correction</code></td><td>Corrective entry (debit/credit posted with a negative amount)</td><td>Boolean</td></tr>
+<tr><td><code>No. Series</code></td><td>Number series the number was taken from</td><td>Code (20)</td></tr>
+<tr><td><code>Posting Description</code></td><td>Description copied to the posted entries</td><td>Text (100)</td></tr>
+<tr><td><code>Comment</code></td><td>Has comments; FlowField, not in SQL, calculated from Bank Acc. Comment Line</td><td>Boolean</td></tr>
+<tr><td><code>Total Deposit Lines</code></td><td>Total of the lines; FlowField, not in SQL, calculated from Posted Bank Deposit Line</td><td>Decimal</td></tr>
+<tr><td><code>Format Region</code></td><td>Region for number and date formats</td><td>Text (80)</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td>Dimension set number</td><td>Integer</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Bank Account No.</code></td><td><a href="Bank_Account.html"><code>Bank Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 1</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 2</td></tr>
+<tr><td><code>Bank Acc. Posting Group</code></td><td><a href="Bank_Account_Posting_Group.html"><code>Bank Account Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Language Code</code></td><td><a href="Language.html"><code>Language</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Reason Code</code></td><td><a href="Reason_Code.html"><code>Reason Code</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Matches Dimension Set ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Posted_Bank_Deposit_Line.html"><code>Posted Bank Deposit Line</code></a>, <a href="Bank_Acc_Comment_Line.html"><code>Bank Acc. Comment Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/29-diger-eklentiler.md#posted-bank-deposit-header">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Posted_Bank_Deposit_Header.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

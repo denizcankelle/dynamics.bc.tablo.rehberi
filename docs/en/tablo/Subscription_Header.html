@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Subscription Header table: Subscriptions (products or services supplied to a customer) | Business Central</title>
+<meta name="description" content="Business Central table Subscription Header: Subscriptions (products or services supplied to a customer). Descriptions and types of its 64 fields: End-User Customer No., No., Bill-to Customer No., Bill-to Name, Bill-to Name 2, Bill-to Address.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Subscription_Header.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Subscription_Header.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Subscription_Header.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Subscription Header", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Subscription_Header.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m24">Subscription and Contract Billing</a></nav>
+<h1><code>Subscription Header</code> table</h1>
+<p>Subscriptions (products or services supplied to a customer). Part of the Subscription and Contract Billing module in the Business Central database.</p>
+<p class="not">Table number 8057. SQL name: <code>[COMPANY NAME$Subscription Header$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c]</code> (Subscription Billing app).</p>
+<p>Primary key: <code>No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>End-User Customer No.</code></td><td>Number of the end-user customer</td><td>Code (20)</td></tr>
+<tr><td><code>No.</code></td><td>Number that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Bill-to Customer No.</code></td><td>Number of the customer that is billed</td><td>Code (20)</td></tr>
+<tr><td><code>Bill-to Name</code></td><td>Bill-to customer: name</td><td>Text (100)</td></tr>
+<tr><td><code>Bill-to Name 2</code></td><td>Bill-to customer: second name line</td><td>Text (50)</td></tr>
+<tr><td><code>Bill-to Address</code></td><td>Bill-to customer: street address</td><td>Text (100)</td></tr>
+<tr><td><code>Bill-to Address 2</code></td><td>Bill-to customer: second address line</td><td>Text (50)</td></tr>
+<tr><td><code>Bill-to City</code></td><td>Bill-to customer: city</td><td>Text (30)</td></tr>
+<tr><td><code>Bill-to Contact</code></td><td>Bill-to customer: contact</td><td>Text (100)</td></tr>
+<tr><td><code>Ship-to Code</code></td><td>Ship-to address code</td><td>Code (10)</td></tr>
+<tr><td><code>Ship-to Name</code></td><td>Ship-to address: name</td><td>Text (100)</td></tr>
+<tr><td><code>Ship-to Name 2</code></td><td>Ship-to address: second name line</td><td>Text (50)</td></tr>
+<tr><td><code>Ship-to Address</code></td><td>Ship-to address: street address</td><td>Text (100)</td></tr>
+<tr><td><code>Ship-to Address 2</code></td><td>Ship-to address: second address line</td><td>Text (50)</td></tr>
+<tr><td><code>Ship-to City</code></td><td>Ship-to address: city</td><td>Text (30)</td></tr>
+<tr><td><code>Ship-to Contact</code></td><td>Ship-to address: contact</td><td>Text (100)</td></tr>
+<tr><td><code>Item No.</code></td><td>Number of the item card; to be removed</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Serial No.</code></td><td>Serial number of the individual unit</td><td>Code (50)</td></tr>
+<tr><td><code>Version</code></td><td>Product version</td><td>Text (100)</td></tr>
+<tr><td><code>Key</code></td><td>License or product key</td><td>Text (100)</td></tr>
+<tr><td><code>Provision Start Date</code></td><td>Provision start date</td><td>Date</td></tr>
+<tr><td><code>Provision End Date</code></td><td>Provision end date</td><td>Date</td></tr>
+<tr><td><code>Quantity</code></td><td>Number of units</td><td>Decimal</td></tr>
+<tr><td><code>Customer Price Group</code></td><td>Price group that decides which sales prices apply</td><td>Code (10)</td></tr>
+<tr><td><code>Type</code></td><td>Kind of record (0 Item, 1 G/L Account)</td><td>Enum</td></tr>
+<tr><td><code>Source No.</code></td><td>Number of the source or resource</td><td>Code (20)</td></tr>
+<tr><td><code>Created in Contract line</code></td><td>Created in a contract line</td><td>Boolean</td></tr>
+<tr><td><code>End-User Customer Name</code></td><td>Name of the end-user customer</td><td>Text (100)</td></tr>
+<tr><td><code>End-User Customer Name 2</code></td><td>Second line of the end-user customer name</td><td>Text (50)</td></tr>
+<tr><td><code>End-User Address</code></td><td>Address of the end user</td><td>Text (100)</td></tr>
+<tr><td><code>End-User Address 2</code></td><td>Second line of the end user&#x27;s address</td><td>Text (50)</td></tr>
+<tr><td><code>End-User City</code></td><td>City of the end user</td><td>Text (30)</td></tr>
+<tr><td><code>End-User Contact</code></td><td>Contact of the end user</td><td>Text (100)</td></tr>
+<tr><td><code>Bill-to Post Code</code></td><td>Bill-to customer: postal code</td><td>Code (20)</td></tr>
+<tr><td><code>Bill-to County</code></td><td>Bill-to customer: county or state</td><td>Text (30)</td></tr>
+<tr><td><code>Bill-to Country/Region Code</code></td><td>Bill-to customer: country/region code</td><td>Code (10)</td></tr>
+<tr><td><code>End-User Post Code</code></td><td>Postal code of the end user</td><td>Code (20)</td></tr>
+<tr><td><code>End-User County</code></td><td>County or state of the end user</td><td>Text (30)</td></tr>
+<tr><td><code>End-User Country/Region Code</code></td><td>Country/region code of the end user</td><td>Code (10)</td></tr>
+<tr><td><code>Ship-to Post Code</code></td><td>Ship-to address: postal code</td><td>Code (20)</td></tr>
+<tr><td><code>Ship-to County</code></td><td>Ship-to address: county or state</td><td>Text (30)</td></tr>
+<tr><td><code>Ship-to Country/Region Code</code></td><td>Ship-to address: country/region code</td><td>Code (10)</td></tr>
+<tr><td><code>Customer Reference</code></td><td>Customer reference</td><td>Text (35)</td></tr>
+<tr><td><code>Archived Sub. Lines exist</code></td><td>Has archived lines; FlowField, not in SQL, calculated from Subscription Line Archive</td><td>Boolean</td></tr>
+<tr><td><code>Variant Code</code></td><td>Code of the item variant (color, size and so on)</td><td>Code (10)</td></tr>
+<tr><td><code>No. Series</code></td><td>Number series the number was taken from</td><td>Code (20)</td></tr>
+<tr><td><code>End-User Phone No.</code></td><td>Phone of the end user</td><td>Text (30)</td></tr>
+<tr><td><code>End-User E-Mail</code></td><td>Email of the end user</td><td>Text (80)</td></tr>
+<tr><td><code>End-User Fax No.</code></td><td>Fax of the end user</td><td>Text (30)</td></tr>
+<tr><td><code>Planned Sub. Lines exist</code></td><td>Has planned lines; FlowField, not in SQL, calculated from Planned Subscription Line</td><td>Boolean</td></tr>
+<tr><td><code>End-User Contact No.</code></td><td>Contact number of the end user</td><td>Code (20)</td></tr>
+<tr><td><code>Bill-to Contact No.</code></td><td>Number of the contact that is billed</td><td>Code (20)</td></tr>
+<tr><td><code>Unit of Measure</code></td><td>Unit the quantity is in</td><td>Code (10)</td></tr>
+<tr><td><code>Vendor No.</code></td><td>Number of the vendor card</td><td>Code (20)</td></tr>
+<tr><td><code>Vendor Name</code></td><td>Vendor name</td><td>Text (100)</td></tr>
+<tr><td><code>Vendor Name 2</code></td><td>Second line of the vendor name</td><td>Text (50)</td></tr>
+<tr><td><code>Vendor Item No.</code></td><td>Item number used by the vendor</td><td>Text (50)</td></tr>
+<tr><td><code>Manufacturer Code</code></td><td>Manufacturer code</td><td>Code (10)</td></tr>
+<tr><td><code>Manufacturer Name</code></td><td>Name of the manufacturer</td><td>Text (50)</td></tr>
+<tr><td><code>Salesperson Code</code></td><td>Salesperson responsible</td><td>Code (20)</td></tr>
+<tr><td><code>Sales Order No.</code></td><td>Sales order it is linked to</td><td>Code (20)</td></tr>
+<tr><td><code>Item Ledger Entry No.</code></td><td>Item ledger entry it belongs to</td><td>Integer</td></tr>
+<tr><td><code>Last Sales Invoice No.</code></td><td>Last sales invoice number</td><td>Code (20)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>End-User Customer No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Bill-to Customer No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Bill-to Name</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>Bill-to City</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>Matches City; when Bill-to Country/Region Code = &#x27;&#x27;</td></tr>
+<tr><td><code>Ship-to Code</code></td><td><a href="Ship_to_Address.html"><code>Ship-to Address</code></a></td><td>Matches Code; Customer No. = End-User Customer No.</td></tr>
+<tr><td><code>Ship-to City</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>Matches City; when Ship-to Country/Region Code = &#x27;&#x27;</td></tr>
+<tr><td><code>Item No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Customer Price Group</code></td><td><a href="Customer_Price_Group.html"><code>Customer Price Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>Matches No.; when Type = Item</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.; when Type = G/L Account</td></tr>
+<tr><td><code>End-User Customer Name</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>End-User City</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>Matches City; when End-User Country/Region Code = &#x27;&#x27;</td></tr>
+<tr><td><code>Bill-to Post Code</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>Matches the key</td></tr>
+<tr><td><code>Bill-to Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>End-User Post Code</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>Matches the key; when End-User Country/Region Code = &#x27;&#x27;</td></tr>
+<tr><td><code>End-User Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Ship-to Post Code</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>Matches the key; when Ship-to Country/Region Code = &#x27;&#x27;</td></tr>
+<tr><td><code>Ship-to Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Variant Code</code></td><td><a href="Item_Variant.html"><code>Item Variant</code></a></td><td>Matches Code; Item No. = Source No.</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>End-User Contact No.</code></td><td><a href="Contact.html"><code>Contact</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Bill-to Contact No.</code></td><td><a href="Contact.html"><code>Contact</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Unit of Measure</code></td><td><a href="Item_Unit_of_Measure.html"><code>Item Unit of Measure</code></a></td><td>Matches Code; Item No. = Source No.; when Type = Item</td></tr>
+<tr><td><code>Unit of Measure</code></td><td><a href="Unit_of_Measure.html"><code>Unit of Measure</code></a></td><td>Matches Code; when Type = G/L Account</td></tr>
+<tr><td><code>Vendor No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Vendor Name</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>Manufacturer Code</code></td><td><a href="Manufacturer.html"><code>Manufacturer</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Manufacturer Name</code></td><td><a href="Manufacturer.html"><code>Manufacturer</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>Salesperson Code</code></td><td><a href="Salesperson_Purchaser.html"><code>Salesperson/Purchaser</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Item Ledger Entry No.</code></td><td><a href="Item_Ledger_Entry.html"><code>Item Ledger Entry</code></a></td><td>Matches Entry No.</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Billing_Line.html"><code>Billing Line</code></a>, <a href="Billing_Line_Archive.html"><code>Billing Line Archive</code></a>, <a href="Contract_Billing_Err_Log.html"><code>Contract Billing Err. Log</code></a>, <a href="Sub_Contr_Price_Update_Line.html"><code>Sub. Contr. Price Update Line</code></a>, <a href="Planned_Subscription_Line.html"><code>Planned Subscription Line</code></a>, <a href="Sub_Contract_Renewal_Line.html"><code>Sub. Contract Renewal Line</code></a>, <a href="Sub_Contr_Analysis_Entry.html"><code>Sub. Contr. Analysis Entry</code></a>, <a href="Cust_Sub_Contract_Line.html"><code>Cust. Sub. Contract Line</code></a>, <a href="Imported_Subscription_Header.html"><code>Imported Subscription Header</code></a>, <a href="Imported_Subscription_Line.html"><code>Imported Subscription Line</code></a>, <a href="Sales_Subscription_Line.html"><code>Sales Subscription Line</code></a>, <a href="Subscription_Line.html"><code>Subscription Line</code></a>, <a href="Subscription_Line_Archive.html"><code>Subscription Line Archive</code></a>, <a href="Usage_Data_Billing.html"><code>Usage Data Billing</code></a>, <a href="Usage_Data_Generic_Import.html"><code>Usage Data Generic Import</code></a>, <a href="Usage_Data_Supp_Subscription.html"><code>Usage Data Supp. Subscription</code></a>, <a href="Vend_Sub_Contract_Line.html"><code>Vend. Sub. Contract Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/25-abonelik.md#subscription-header">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Subscription_Header.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

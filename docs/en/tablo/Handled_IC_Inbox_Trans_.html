@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Handled IC Inbox Trans. table: Handled inbox transactions | Business Central</title>
+<meta name="description" content="Business Central table Handled IC Inbox Trans.: Handled inbox transactions. Descriptions and types of its 13 fields: Transaction No., IC Partner Code, Source Type, IC Source Type, Document Type, Document No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Handled_IC_Inbox_Trans_.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Handled_IC_Inbox_Trans_.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Handled_IC_Inbox_Trans_.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Handled IC Inbox Trans.", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Handled_IC_Inbox_Trans_.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m18">Intercompany Transactions and Consolidation</a></nav>
+<h1><code>Handled IC Inbox Trans.</code> table</h1>
+<p>Handled inbox transactions. Part of the Intercompany Transactions and Consolidation module in the Business Central database.</p>
+<p class="not">Table number 420. SQL name: <code>[COMPANY NAME$Handled IC Inbox Trans_$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Handled IC Inbox Trans_]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Transaction No., IC Partner Code, Transaction Source, Document Type</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Transaction No.</code></td><td>Number shared by all entries posted together</td><td>Integer</td></tr>
+<tr><td><code>IC Partner Code</code></td><td>Intercompany partner code</td><td>Code (20)</td></tr>
+<tr><td><code>Source Type</code></td><td>Type of record it comes from (0 Journal, 1 Sales Document, 2 Purchase Document); to be removed</td><td>Enum</td></tr>
+<tr><td><code>IC Source Type</code></td><td>Intercompany source type (0 Journal, 1 Sales Document, 2 Purchase Document)</td><td>Enum</td></tr>
+<tr><td><code>Document Type</code></td><td>Type of document the record belongs to (0 blank, 1 Payment, 2 Invoice, 3 Credit Memo, 4 Refund, 5 Order, 6 Return Order)</td><td>Enum</td></tr>
+<tr><td><code>Document No.</code></td><td>Number of the document the record belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Posting Date</code></td><td>Date the entry is posted on</td><td>Date</td></tr>
+<tr><td><code>Transaction Source</code></td><td>Source of the transaction (0 Returned by Partner, 1 Created by Partner)</td><td>Option</td></tr>
+<tr><td><code>Document Date</code></td><td>Date on the document itself</td><td>Date</td></tr>
+<tr><td><code>Status</code></td><td>Stage the record is in (0 Accepted, 1 Posted, 2 blank, 3 Returned to IC Partner, 4 Cancelled)</td><td>Option</td></tr>
+<tr><td><code>Source Line No.</code></td><td>Line number in the source</td><td>Integer</td></tr>
+<tr><td><code>IC Account Type</code></td><td>Intercompany account type (0 G/L Account, 1 Bank Account)</td><td>Enum</td></tr>
+<tr><td><code>IC Account No.</code></td><td>Intercompany account number</td><td>Code (20)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>IC Partner Code</code></td><td><a href="IC_Partner.html"><code>IC Partner</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/19-sirketler-arasi.md#handled-ic-inbox-trans">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Handled_IC_Inbox_Trans_.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

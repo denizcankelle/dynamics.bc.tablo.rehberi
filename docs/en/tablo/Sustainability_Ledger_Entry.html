@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sustainability Ledger Entry table: Sustainability ledger entries (emissions, water, waste) | Business Central</title>
+<meta name="description" content="Business Central table Sustainability Ledger Entry: Sustainability ledger entries (emissions, water, waste). Descriptions and types of its 65 fields: Journal Template Name, Journal Batch Name, Line No., Posting Date, Document No., Document Type.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Sustainability_Ledger_Entry.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Sustainability_Ledger_Entry.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Sustainability_Ledger_Entry.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Sustainability Ledger Entry", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Sustainability_Ledger_Entry.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m26">Sustainability</a></nav>
+<h1><code>Sustainability Ledger Entry</code> table</h1>
+<p>Sustainability ledger entries (emissions, water, waste). Part of the Sustainability module in the Business Central database.</p>
+<p class="not">Table number 6216. SQL name: <code>[COMPANY NAME$Sustainability Ledger Entry$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af]</code> (Sustainability app).</p>
+<p>Primary key: <code>Entry No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Journal Template Name</code></td><td>Name of the journal template</td><td>Code (10)</td></tr>
+<tr><td><code>Journal Batch Name</code></td><td>Name of the journal batch</td><td>Code (10)</td></tr>
+<tr><td><code>Line No.</code></td><td>Line number that keeps the lines in order</td><td>Integer</td></tr>
+<tr><td><code>Posting Date</code></td><td>Date the entry is posted on</td><td>Date</td></tr>
+<tr><td><code>Document No.</code></td><td>Number of the document the record belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Document Type</code></td><td>Type of document the record belongs to (0 blank, 1 Invoice, 2 Credit Memo, 3 GHG Credit)</td><td>Enum</td></tr>
+<tr><td><code>Account No.</code></td><td>Number of the account; the account type decides the table</td><td>Code (20)</td></tr>
+<tr><td><code>Account Name</code></td><td>Name of the account</td><td>Text (100)</td></tr>
+<tr><td><code>Account Category</code></td><td>Category of the account in reports</td><td>Code (20)</td></tr>
+<tr><td><code>Account Subcategory</code></td><td>Sustainability account subcategory</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Manual Input</code></td><td>Manual input</td><td>Boolean</td></tr>
+<tr><td><code>Unit of Measure</code></td><td>Unit the quantity is in</td><td>Code (10)</td></tr>
+<tr><td><code>Fuel/Electricity</code></td><td>Amount of fuel/electricity</td><td>Decimal</td></tr>
+<tr><td><code>Distance</code></td><td>Distance</td><td>Decimal</td></tr>
+<tr><td><code>Custom Amount</code></td><td>Custom amount</td><td>Decimal</td></tr>
+<tr><td><code>Installation Multiplier</code></td><td>Installation multiplier</td><td>Decimal</td></tr>
+<tr><td><code>Time Factor</code></td><td>Time factor</td><td>Decimal</td></tr>
+<tr><td><code>Emission CO2</code></td><td>CO2 emission</td><td>Decimal</td></tr>
+<tr><td><code>Emission CH4</code></td><td>CH4 emission</td><td>Decimal</td></tr>
+<tr><td><code>Emission N2O</code></td><td>N2O emission</td><td>Decimal</td></tr>
+<tr><td><code>Country/Region Code</code></td><td>Country or region in the address</td><td>Code (10)</td></tr>
+<tr><td><code>Responsibility Center</code></td><td>Branch or unit responsible for the record</td><td>Code (10)</td></tr>
+<tr><td><code>Recurring Method</code></td><td>Recurring method (0 blank, 1 Fixed, 2 Variable)</td><td>Enum</td></tr>
+<tr><td><code>Recurring Frequency</code></td><td>How often it is repeated, as a date formula</td><td>DateFormula</td></tr>
+<tr><td><code>Expiration Date</code></td><td>End date or expiration date</td><td>Date</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td>Dimension set number</td><td>Integer</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td>Value code of global dimension 1</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td>Value code of global dimension 2</td><td>Code (20)</td></tr>
+<tr><td><code>Source Code</code></td><td>Code of the process that created the entry</td><td>Code (10)</td></tr>
+<tr><td><code>Reason Code</code></td><td>Code that explains why the entry was made</td><td>Code (10)</td></tr>
+<tr><td><code>CO2e Emission</code></td><td>CO2 equivalent emission</td><td>Decimal</td></tr>
+<tr><td><code>Carbon Fee</code></td><td>Carbon fee</td><td>Decimal</td></tr>
+<tr><td><code>Water Intensity</code></td><td>Amount of water</td><td>Decimal</td></tr>
+<tr><td><code>Discharged Into Water</code></td><td>Amount discharged into water</td><td>Decimal</td></tr>
+<tr><td><code>Waste Intensity</code></td><td>Amount of waste</td><td>Decimal</td></tr>
+<tr><td><code>Water/Waste Intensity Type</code></td><td>Water/waste type (0 blank, 1 Withdrawn, 2 Discharged, 3 Consumed, 4 Recycled, 5 Generated, 6 Disposed, 7 Recovered)</td><td>Enum</td></tr>
+<tr><td><code>Water Type</code></td><td>Water type (0 blank, 1 Surface water, 2 Sea water, 3 Ground water, 4 Third party water, 5 Produced water)</td><td>Enum</td></tr>
+<tr><td><code>Energy Source Code</code></td><td>Energy source code</td><td>Code (20)</td></tr>
+<tr><td><code>Energy Consumption</code></td><td>Energy consumption</td><td>Decimal</td></tr>
+<tr><td><code>Collected from G/L Entries</code></td><td>Amount collected from G/L entries</td><td>Boolean</td></tr>
+<tr><td><code>Collect From Date</code></td><td>First date of the entries to collect</td><td>Date</td></tr>
+<tr><td><code>Collect To Date</code></td><td>Last date of the entries to collect</td><td>Date</td></tr>
+<tr><td><code>Emission Scope</code></td><td>Emission scope (0 blank, 1 Scope 1, 2 Scope 2, 3 Scope 3, 4 Water/Waste, 5 Out of Scope)</td><td>Enum</td></tr>
+<tr><td><code>CO2</code></td><td>Carbon dioxide (CO2) is tracked</td><td>Boolean</td></tr>
+<tr><td><code>CH4</code></td><td>Methane (CH4) is tracked</td><td>Boolean</td></tr>
+<tr><td><code>N2O</code></td><td>Nitrous oxide (N2O) is tracked</td><td>Boolean</td></tr>
+<tr><td><code>Calculation Foundation</code></td><td>Basis for the calculation (0 blank, 1 Fuel/Electricity, 2 Distance, 3 Installations, 4 Custom)</td><td>Enum</td></tr>
+<tr><td><code>Emission Factor CO2</code></td><td>CO2 emission factor</td><td>Decimal</td></tr>
+<tr><td><code>Emission Factor CH4</code></td><td>CH4 emission factor</td><td>Decimal</td></tr>
+<tr><td><code>Emission Factor N2O</code></td><td>N2O emission factor</td><td>Decimal</td></tr>
+<tr><td><code>Renewable Energy</code></td><td>Renewable energy</td><td>Boolean</td></tr>
+<tr><td><code>Entry No.</code></td><td>Running number that identifies the entry</td><td>Integer</td></tr>
+<tr><td><code>Shortcut Dimension 3 Code</code></td><td>Value code of shortcut dimension 3; FlowField, not in SQL, calculated from Dimension Set Entry</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 4 Code</code></td><td>Value code of shortcut dimension 4; FlowField, not in SQL, calculated from Dimension Set Entry</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 5 Code</code></td><td>Value code of shortcut dimension 5; FlowField, not in SQL, calculated from Dimension Set Entry</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 6 Code</code></td><td>Value code of shortcut dimension 6; FlowField, not in SQL, calculated from Dimension Set Entry</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 7 Code</code></td><td>Value code of shortcut dimension 7; FlowField, not in SQL, calculated from Dimension Set Entry</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 8 Code</code></td><td>Value code of shortcut dimension 8; FlowField, not in SQL, calculated from Dimension Set Entry</td><td>Code (20)</td></tr>
+<tr><td><code>User ID</code></td><td>User the record belongs to or who created it</td><td>Code (50)</td></tr>
+<tr><td><code>Correction</code></td><td>Corrective entry (debit/credit posted with a negative amount)</td><td>Boolean</td></tr>
+<tr><td><code>Reversed</code></td><td>The entry has been reversed</td><td>Boolean</td></tr>
+<tr><td><code>Reversed by Entry No.</code></td><td>Number of the entry that reverses this one</td><td>Integer</td></tr>
+<tr><td><code>Reversed Entry No.</code></td><td>Number of the entry that was reversed</td><td>Integer</td></tr>
+<tr><td><code>G/L Entry No.</code></td><td>Entry in the general ledger</td><td>Integer</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Journal Template Name</code></td><td><a href="Sustainability_Jnl_Template.html"><code>Sustainability Jnl. Template</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>Journal Batch Name</code></td><td><a href="Sustainability_Jnl_Batch.html"><code>Sustainability Jnl. Batch</code></a></td><td>Matches Name; Journal Template Name = Journal Template Name</td></tr>
+<tr><td><code>Account No.</code></td><td><a href="Sustainability_Account.html"><code>Sustainability Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Account Category</code></td><td><a href="Sustain_Account_Category.html"><code>Sustain. Account Category</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Account Subcategory</code></td><td><a href="Sustain_Account_Subcategory.html"><code>Sustain. Account Subcategory</code></a></td><td>Matches Code; Category Code = Account Category</td></tr>
+<tr><td><code>Unit of Measure</code></td><td><a href="Unit_of_Measure.html"><code>Unit of Measure</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Responsibility Center</code></td><td><a href="Responsibility_Center.html"><code>Responsibility Center</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Matches Dimension Set ID</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 1</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 2</td></tr>
+<tr><td><code>Source Code</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Reason Code</code></td><td><a href="Reason_Code.html"><code>Reason Code</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Energy Source Code</code></td><td><a href="Sustainability_Energy_Source.html"><code>Sustainability Energy Source</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>User ID</code></td><td><a href="User.html"><code>User</code></a></td><td>Matches User Name</td></tr>
+<tr><td><code>Reversed by Entry No.</code></td><td><a href="Sustainability_Ledger_Entry.html"><code>Sustainability Ledger Entry</code></a></td><td>Matches Entry No.</td></tr>
+<tr><td><code>Reversed Entry No.</code></td><td><a href="Sustainability_Ledger_Entry.html"><code>Sustainability Ledger Entry</code></a></td><td>Matches Entry No.</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Sust_G_L_Sust_Ledger_Rel_.html"><code>Sust. G/L - Sust. Ledger Rel.</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/27-surdurulebilirlik.md#sustainability-ledger-entry">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Sustainability_Ledger_Entry.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

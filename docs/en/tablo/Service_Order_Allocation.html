@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Service Order Allocation table: Resource allocations of a service order | Business Central</title>
+<meta name="description" content="Business Central table Service Order Allocation: Resource allocations of a service order. Descriptions and types of its 19 fields: Entry No., Status, Document No., Allocation Date, Resource No., Resource Group No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Service_Order_Allocation.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Service_Order_Allocation.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Service_Order_Allocation.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Service Order Allocation", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Service_Order_Allocation.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m14">Service</a></nav>
+<h1><code>Service Order Allocation</code> table</h1>
+<p>Resource allocations of a service order. Part of the Service module in the Business Central database.</p>
+<p class="not">Table number 5950. SQL name: <code>[COMPANY NAME$Service Order Allocation$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Service Order Allocation]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Entry No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Entry No.</code></td><td>Running number that identifies the entry</td><td>Integer</td></tr>
+<tr><td><code>Status</code></td><td>Stage the record is in (0 Nonactive, 1 Active, 2 Finished, 3 Canceled, 4 Reallocation Needed)</td><td>Option</td></tr>
+<tr><td><code>Document No.</code></td><td>Number of the document the record belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Allocation Date</code></td><td>Date assigned</td><td>Date</td></tr>
+<tr><td><code>Resource No.</code></td><td>Number of the source or resource</td><td>Code (20)</td></tr>
+<tr><td><code>Resource Group No.</code></td><td>Group the resource belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Service Item Line No.</code></td><td>Line number of the service item</td><td>Integer</td></tr>
+<tr><td><code>Allocated Hours</code></td><td>Allocated hours</td><td>Decimal</td></tr>
+<tr><td><code>Starting Time</code></td><td>Time of day it starts</td><td>Time</td></tr>
+<tr><td><code>Finishing Time</code></td><td>Time of day it ends</td><td>Time</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Reason Code</code></td><td>Code that explains why the entry was made</td><td>Code (10)</td></tr>
+<tr><td><code>Service Item No.</code></td><td>Service item (customer equipment) it concerns</td><td>Code (20)</td></tr>
+<tr><td><code>Posted</code></td><td>The record has been posted</td><td>Boolean</td></tr>
+<tr><td><code>Service Item Description</code></td><td>Description of the service item; FlowField, not in SQL, calculated from Service Item Line</td><td>Text (100)</td></tr>
+<tr><td><code>Service Item Serial No.</code></td><td>Serial number of the service item</td><td>Code (50)</td></tr>
+<tr><td><code>Repair Status</code></td><td>Repair status; FlowField, not in SQL, calculated from Service Item Line</td><td>Code (20)</td></tr>
+<tr><td><code>Service Started</code></td><td>Service has started</td><td>Boolean</td></tr>
+<tr><td><code>Document Type</code></td><td>Type of document the record belongs to (0 Quote, 1 Order, 2 Invoice, 3 Credit Memo)</td><td>Enum</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Resource No.</code></td><td><a href="Resource.html"><code>Resource</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Resource Group No.</code></td><td><a href="Resource_Group.html"><code>Resource Group</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Service Item Line No.</code></td><td><a href="Service_Item_Line.html"><code>Service Item Line</code></a></td><td>Matches Line No.; Document Type = Document Type; Document No. = Document No.</td></tr>
+<tr><td><code>Reason Code</code></td><td><a href="Reason_Code.html"><code>Reason Code</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Service Item No.</code></td><td><a href="Service_Item.html"><code>Service Item</code></a></td><td>Matches No.; when Document Type ≠ Credit Memo</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/15-servis.md#service-order-allocation">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Service_Order_Allocation.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

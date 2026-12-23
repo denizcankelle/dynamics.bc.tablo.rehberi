@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Job Resource Price table: Project-specific resource prices in the old pricing structure | Business Central</title>
+<meta name="description" content="Business Central table Job Resource Price: Project-specific resource prices in the old pricing structure. Descriptions and types of its 12 fields: Job No., Job Task No., Type, Code, Work Type Code, Unit Price.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Job_Resource_Price.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Job_Resource_Price.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Job_Resource_Price.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Job Resource Price", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Job_Resource_Price.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m11">Projects and Resources</a></nav>
+<h1><code>Job Resource Price</code> table</h1>
+<p>Project-specific resource prices in the old pricing structure. Part of the Projects and Resources module in the Business Central database.</p>
+<p class="not">Table number 1012. SQL name: <code>[COMPANY NAME$Job Resource Price$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Job Resource Price]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Job No., Job Task No., Type, Code, Work Type Code, Currency Code</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Job No.</code></td><td>Project number</td><td>Code (20)</td></tr>
+<tr><td><code>Job Task No.</code></td><td>Project task number</td><td>Code (20)</td></tr>
+<tr><td><code>Type</code></td><td>Kind of record (0 Resource, 1 Group(Resource), 2 All)</td><td>Option</td></tr>
+<tr><td><code>Code</code></td><td>Short code that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Work Type Code</code></td><td>Type of work, such as overtime</td><td>Code (10)</td></tr>
+<tr><td><code>Unit Price</code></td><td>Unit sales price</td><td>Decimal</td></tr>
+<tr><td><code>Currency Code</code></td><td>Currency code (blank: local currency)</td><td>Code (10)</td></tr>
+<tr><td><code>Unit Cost Factor</code></td><td>Unit cost factor</td><td>Decimal</td></tr>
+<tr><td><code>Line Discount %</code></td><td>Discount percentage on the line</td><td>Decimal</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Apply Job Price</code></td><td>Apply the project price</td><td>Boolean</td></tr>
+<tr><td><code>Apply Job Discount</code></td><td>Apply the project discount</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Job No.</code></td><td><a href="Job.html"><code>Job</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Job Task No.</code></td><td><a href="Job_Task.html"><code>Job Task</code></a></td><td>Matches Job Task No.; Job No. = Job No.</td></tr>
+<tr><td><code>Code</code></td><td><a href="Resource.html"><code>Resource</code></a></td><td>Matches No.; when Type = Resource</td></tr>
+<tr><td><code>Code</code></td><td><a href="Resource_Group.html"><code>Resource Group</code></a></td><td>Matches No.; when Type = Group(Resource)</td></tr>
+<tr><td><code>Work Type Code</code></td><td><a href="Work_Type.html"><code>Work Type</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/12-proje-kaynak.md#job-resource-price">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Job_Resource_Price.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

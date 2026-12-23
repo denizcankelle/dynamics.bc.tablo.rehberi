@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Direct Debit Collection Entry table: Direct debit file lines | Business Central</title>
+<meta name="description" content="Business Central table Direct Debit Collection Entry: Direct debit file lines. Descriptions and types of its 23 fields: Direct Debit Collection No., Entry No., Customer No., Applies-to Entry No., Transfer Date, Currency Code.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Direct_Debit_Collection_Entry.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Direct_Debit_Collection_Entry.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Direct_Debit_Collection_Entry.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Direct Debit Collection Entry", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Direct_Debit_Collection_Entry.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m3">Banking and Payments</a></nav>
+<h1><code>Direct Debit Collection Entry</code> table</h1>
+<p>Direct debit file lines. Part of the Banking and Payments module in the Business Central database.</p>
+<p class="not">Table number 1208. SQL name: <code>[COMPANY NAME$Direct Debit Collection Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Direct Debit Collection Entry]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Direct Debit Collection No., Entry No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Direct Debit Collection No.</code></td><td>Direct debit number</td><td>Integer</td></tr>
+<tr><td><code>Entry No.</code></td><td>Running number that identifies the entry</td><td>Integer</td></tr>
+<tr><td><code>Customer No.</code></td><td>Number of the customer card</td><td>Code (20)</td></tr>
+<tr><td><code>Applies-to Entry No.</code></td><td>Number of the entry to apply to</td><td>Integer</td></tr>
+<tr><td><code>Transfer Date</code></td><td>Transfer date of the payment</td><td>Date</td></tr>
+<tr><td><code>Currency Code</code></td><td>Currency code (blank: local currency)</td><td>Code (10)</td></tr>
+<tr><td><code>Transfer Amount</code></td><td>Transfer amount</td><td>Decimal</td></tr>
+<tr><td><code>Transaction ID</code></td><td>Bank transaction number</td><td>Text (35)</td></tr>
+<tr><td><code>Sequence Type</code></td><td>Sequence type (0 One Off, 1 First, 2 Recurring, 3 Last)</td><td>Option</td></tr>
+<tr><td><code>Status</code></td><td>Stage the record is in (0 New, 1 File Created, 2 Rejected, 3 Posted)</td><td>Option</td></tr>
+<tr><td><code>Mandate ID</code></td><td>Instruction or mandate number</td><td>Code (35)</td></tr>
+<tr><td><code>Mandate Type of Payment</code></td><td>Payment type of the mandate (0 One Off, 1 Recurrent); FlowField, not in SQL, calculated from SEPA Direct Debit Mandate</td><td>Option</td></tr>
+<tr><td><code>Customer Name</code></td><td>Customer name; FlowField, not in SQL, calculated from Customer</td><td>Text (100)</td></tr>
+<tr><td><code>Applies-to Entry Document No.</code></td><td>Document number of the entry to apply; FlowField, not in SQL, calculated from Cust. Ledger Entry</td><td>Code (20)</td></tr>
+<tr><td><code>Applies-to Entry Description</code></td><td>Description of the entry to apply; FlowField, not in SQL, calculated from Cust. Ledger Entry</td><td>Text (100)</td></tr>
+<tr><td><code>Applies-to Entry Posting Date</code></td><td>Posting date of the entry to apply; FlowField, not in SQL, calculated from Cust. Ledger Entry</td><td>Date</td></tr>
+<tr><td><code>Applies-to Entry Currency Code</code></td><td>Currency of the entry to apply; FlowField, not in SQL, calculated from Cust. Ledger Entry</td><td>Code (10)</td></tr>
+<tr><td><code>Applies-to Entry Amount</code></td><td>Amount of the entry to apply; FlowField, not in SQL, calculated from Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Applies-to Entry Rem. Amount</code></td><td>Remaining amount of the entry to apply; FlowField, not in SQL, calculated from Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Applies-to Entry Open</code></td><td>Whether the entry to apply is open; FlowField, not in SQL, calculated from Cust. Ledger Entry</td><td>Boolean</td></tr>
+<tr><td><code>Direct Debit Collection Status</code></td><td>Direct debit status (0 New, 1 Canceled, 2 File Created, 3 Posted, 4 Closed); FlowField, not in SQL, calculated from Direct Debit Collection</td><td>Option</td></tr>
+<tr><td><code>Payment Reference</code></td><td>Reference text or number for the payment; FlowField, not in SQL, calculated from Cust. Ledger Entry</td><td>Code (50)</td></tr>
+<tr><td><code>Message to Recipient</code></td><td>Message to the recipient</td><td>Text (140)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Direct Debit Collection No.</code></td><td><a href="Direct_Debit_Collection.html"><code>Direct Debit Collection</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Customer No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Applies-to Entry No.</code></td><td><a href="Cust_Ledger_Entry.html"><code>Cust. Ledger Entry</code></a></td><td>Matches Entry No.; Customer No. = Customer No.</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Mandate ID</code></td><td><a href="SEPA_Direct_Debit_Mandate.html"><code>SEPA Direct Debit Mandate</code></a></td><td>Matches ID; Customer No. = Customer No.</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/04-banka-odeme.md#direct-debit-collection-entry">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Direct_Debit_Collection_Entry.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

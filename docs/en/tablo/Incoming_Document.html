@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Incoming Document table: Incoming documents (scanned vendor invoices and so on) | Business Central</title>
+<meta name="description" content="Business Central table Incoming Document: Incoming documents (scanned vendor invoices and so on). Descriptions and types of its 47 fields: Entry No., Description, Created Date-Time, Created By User ID, Created By User Name, Released.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Incoming_Document.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Incoming_Document.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Incoming_Document.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Incoming Document", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Incoming_Document.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m20">System and Approvals</a></nav>
+<h1><code>Incoming Document</code> table</h1>
+<p>Incoming documents (scanned vendor invoices and so on). Part of the System and Approvals module in the Business Central database.</p>
+<p class="not">Table number 130. SQL name: <code>[COMPANY NAME$Incoming Document$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Incoming Document]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Entry No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Entry No.</code></td><td>Running number that identifies the entry</td><td>Integer</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Created Date-Time</code></td><td>Date and time created</td><td>DateTime</td></tr>
+<tr><td><code>Created By User ID</code></td><td>User who created it</td><td>Guid</td></tr>
+<tr><td><code>Created By User Name</code></td><td>Name of the user who created it; FlowField, not in SQL, calculated from User</td><td>Code (50)</td></tr>
+<tr><td><code>Released</code></td><td>Released</td><td>Boolean</td></tr>
+<tr><td><code>Released Date-Time</code></td><td>Time it was released</td><td>DateTime</td></tr>
+<tr><td><code>Released By User ID</code></td><td>User who released it</td><td>Guid</td></tr>
+<tr><td><code>Released By User Name</code></td><td>Name of the user who released it; FlowField, not in SQL, calculated from User</td><td>Code (50)</td></tr>
+<tr><td><code>Last Date-Time Modified</code></td><td>Date and time of the last change</td><td>DateTime</td></tr>
+<tr><td><code>Last Modified By User ID</code></td><td>User who last changed it</td><td>Guid</td></tr>
+<tr><td><code>Last Modified By User Name</code></td><td>Name of the user who last changed it; FlowField, not in SQL, calculated from User</td><td>Code (50)</td></tr>
+<tr><td><code>Posted</code></td><td>The record has been posted</td><td>Boolean</td></tr>
+<tr><td><code>Posted Date-Time</code></td><td>Time posted</td><td>DateTime</td></tr>
+<tr><td><code>Document Type</code></td><td>Type of document the record belongs to (0 Journal, 1 Sales Invoice, 2 Sales Credit Memo, 3 Purchase Invoice, 4 Purchase Credit Memo, 5 blank, 6 Service Invoice, 7 Service Credit Memo)</td><td>Enum</td></tr>
+<tr><td><code>Document No.</code></td><td>Number of the document the record belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Posting Date</code></td><td>Date the entry is posted on</td><td>Date</td></tr>
+<tr><td><code>Status</code></td><td>Stage the record is in (0 New, 1 Released, 2 Rejected, 3 Posted, 4 Created, 5 Failed, 6 Pending Approval)</td><td>Enum</td></tr>
+<tr><td><code>URL</code></td><td>Web address</td><td>Text (1024)</td></tr>
+<tr><td><code>Vendor Name</code></td><td>Vendor name</td><td>Text (100)</td></tr>
+<tr><td><code>Vendor VAT Registration No.</code></td><td>VAT registration number of the vendor</td><td>Text (30)</td></tr>
+<tr><td><code>Vendor IBAN</code></td><td>IBAN of the vendor</td><td>Code (50)</td></tr>
+<tr><td><code>Document Date</code></td><td>Date on the document itself</td><td>Date</td></tr>
+<tr><td><code>Vendor Bank Branch No.</code></td><td>Bank branch code of the vendor</td><td>Text (20)</td></tr>
+<tr><td><code>Vendor Bank Account No.</code></td><td>Bank account number of the vendor</td><td>Text (30)</td></tr>
+<tr><td><code>Vendor No.</code></td><td>Number of the vendor card</td><td>Code (20)</td></tr>
+<tr><td><code>Data Exchange Type</code></td><td>Data exchange type</td><td>Code (20)</td></tr>
+<tr><td><code>OCR Data Corrected</code></td><td>OCR data was corrected</td><td>Boolean</td></tr>
+<tr><td><code>OCR Status</code></td><td>OCR status (0 blank, 1 Ready, 2 Sent, 3 Error, 4 Success, 5 Awaiting Verification)</td><td>Option</td></tr>
+<tr><td><code>OCR Track ID</code></td><td>OCR tracking number</td><td>Text (20)</td></tr>
+<tr><td><code>OCR Service Doc. Template Code</code></td><td>Code of the OCR document template</td><td>Code (20)</td></tr>
+<tr><td><code>OCR Service Doc. Template Name</code></td><td>Name of the OCR document template; FlowField, not in SQL, calculated from OCR Service Document Template</td><td>Text (50)</td></tr>
+<tr><td><code>OCR Process Finished</code></td><td>OCR processing is finished</td><td>Boolean</td></tr>
+<tr><td><code>Created Doc. Error Msg. Type</code></td><td>Type of the document creation error (0 blank, 1 Error, 2 Warning)</td><td>Option</td></tr>
+<tr><td><code>Vendor Id</code></td><td>SystemId of the vendor</td><td>Guid</td></tr>
+<tr><td><code>Currency Code</code></td><td>Currency code (blank: local currency)</td><td>Code (10)</td></tr>
+<tr><td><code>Amount Excl. VAT</code></td><td>Amount excluding VAT</td><td>Decimal</td></tr>
+<tr><td><code>Amount Incl. VAT</code></td><td>Total with VAT added</td><td>Decimal</td></tr>
+<tr><td><code>VAT Amount</code></td><td>Amount of VAT</td><td>Decimal</td></tr>
+<tr><td><code>Due Date</code></td><td>Date the payment or delivery is due</td><td>Date</td></tr>
+<tr><td><code>Vendor Invoice No.</code></td><td>Invoice number of the vendor</td><td>Code (35)</td></tr>
+<tr><td><code>Order No.</code></td><td>Number of the order it belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Vendor Phone No.</code></td><td>Phone of the vendor</td><td>Text (30)</td></tr>
+<tr><td><code>Related Record ID</code></td><td>RecordID of the related record</td><td>RecordId</td></tr>
+<tr><td><code>Job Queue Status</code></td><td>Job queue status (0 blank, 1 Scheduled, 2 Error, 3 Processing)</td><td>Enum</td></tr>
+<tr><td><code>Job Queue Entry ID</code></td><td>Job queue entry</td><td>Guid</td></tr>
+<tr><td><code>Processed</code></td><td>Processed</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Created By User ID</code></td><td><a href="User.html"><code>User</code></a></td><td>Matches User Security ID</td></tr>
+<tr><td><code>Released By User ID</code></td><td><a href="User.html"><code>User</code></a></td><td>Matches User Security ID</td></tr>
+<tr><td><code>Last Modified By User ID</code></td><td><a href="User.html"><code>User</code></a></td><td>Matches User Security ID</td></tr>
+<tr><td><code>Vendor No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Data Exchange Type</code></td><td><a href="Data_Exchange_Type.html"><code>Data Exchange Type</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>OCR Service Doc. Template Code</code></td><td><a href="OCR_Service_Document_Template.html"><code>OCR Service Document Template</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Vendor Id</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>Matches SystemId</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Gen_Journal_Line.html"><code>Gen. Journal Line</code></a>, <a href="Posted_Gen_Journal_Line.html"><code>Posted Gen. Journal Line</code></a>, <a href="Sales_Header.html"><code>Sales Header</code></a>, <a href="Sales_Header_Archive.html"><code>Sales Header Archive</code></a>, <a href="Purchase_Header.html"><code>Purchase Header</code></a>, <a href="Purchase_Header_Archive.html"><code>Purchase Header Archive</code></a>, <a href="Service_Header.html"><code>Service Header</code></a>, <a href="Service_Header_Archive.html"><code>Service Header Archive</code></a>, <a href="Incoming_Document_Attachment.html"><code>Incoming Document Attachment</code></a>, <a href="Data_Exch_.html"><code>Data Exch.</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/21-sistem.md#incoming-document">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Incoming_Document.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

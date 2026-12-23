@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sustainability Value Entry table: CO2 equivalent values of inventory and production entries | Business Central</title>
+<meta name="description" content="Business Central table Sustainability Value Entry: CO2 equivalent values of inventory and production entries. Descriptions and types of its 41 fields: Entry No., Item No., Posting Date, Item Ledger Entry Type, Document No., Item Ledger Entry No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Sustainability_Value_Entry.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Sustainability_Value_Entry.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Sustainability_Value_Entry.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Sustainability Value Entry", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Sustainability_Value_Entry.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m26">Sustainability</a></nav>
+<h1><code>Sustainability Value Entry</code> table</h1>
+<p>CO2 equivalent values of inventory and production entries. Part of the Sustainability module in the Business Central database.</p>
+<p class="not">Table number 6227. SQL name: <code>[COMPANY NAME$Sustainability Value Entry$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af]</code> (Sustainability app).</p>
+<p>Primary key: <code>Entry No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Entry No.</code></td><td>Running number that identifies the entry</td><td>Integer</td></tr>
+<tr><td><code>Item No.</code></td><td>Number of the item card</td><td>Code (20)</td></tr>
+<tr><td><code>Posting Date</code></td><td>Date the entry is posted on</td><td>Date</td></tr>
+<tr><td><code>Item Ledger Entry Type</code></td><td>Item ledger entry type (0 Purchase, 1 Sale, 2 Positive Adjmt., 3 Negative Adjmt., 4 Transfer, 5 Consumption, 6 Output, 7 blank, 8 Assembly Consumption, 9 Assembly Output)</td><td>Enum</td></tr>
+<tr><td><code>Document No.</code></td><td>Number of the document the record belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Item Ledger Entry No.</code></td><td>Item ledger entry it belongs to</td><td>Integer</td></tr>
+<tr><td><code>Valued Quantity</code></td><td>Valued quantity</td><td>Decimal</td></tr>
+<tr><td><code>Item Ledger Entry Quantity</code></td><td>Quantity of the item ledger entry</td><td>Decimal</td></tr>
+<tr><td><code>Invoiced Quantity</code></td><td>Quantity that has been invoiced</td><td>Decimal</td></tr>
+<tr><td><code>CO2e per Unit</code></td><td>CO2 equivalent per unit</td><td>Decimal</td></tr>
+<tr><td><code>User ID</code></td><td>User the record belongs to or who created it</td><td>Code (50)</td></tr>
+<tr><td><code>Source Code</code></td><td>Code of the process that created the entry</td><td>Code (10)</td></tr>
+<tr><td><code>Applies-to Entry</code></td><td>Number of the inbound entry it is applied to</td><td>Integer</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td>Value code of global dimension 1</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td>Value code of global dimension 2</td><td>Code (20)</td></tr>
+<tr><td><code>Expected Emission</code></td><td>Expected emission (not final)</td><td>Boolean</td></tr>
+<tr><td><code>CO2e Amount (Actual)</code></td><td>CO2 equivalent amount (actual)</td><td>Decimal</td></tr>
+<tr><td><code>CO2e Amount (Expected)</code></td><td>CO2 equivalent amount (expected)</td><td>Decimal</td></tr>
+<tr><td><code>Journal Batch Name</code></td><td>Name of the journal batch</td><td>Code (10)</td></tr>
+<tr><td><code>Document Date</code></td><td>Date on the document itself</td><td>Date</td></tr>
+<tr><td><code>External Document No.</code></td><td>Document number used by the other party</td><td>Code (35)</td></tr>
+<tr><td><code>Document Type</code></td><td>Type of document the record belongs to</td><td>Enum</td></tr>
+<tr><td><code>Document Line No.</code></td><td>Line in the document it belongs to</td><td>Integer</td></tr>
+<tr><td><code>Account No.</code></td><td>Number of the account; the account type decides the table</td><td>Code (20)</td></tr>
+<tr><td><code>Account Name</code></td><td>Name of the account</td><td>Text (100)</td></tr>
+<tr><td><code>Account Category</code></td><td>Category of the account in reports</td><td>Code (20)</td></tr>
+<tr><td><code>Account Subcategory</code></td><td>Sustainability account subcategory</td><td>Code (20)</td></tr>
+<tr><td><code>Entry Type</code></td><td>Entry type (0 Direct Cost, 1 Revaluation, 2 Rounding, 3 Indirect Cost, 4 Variance, 5 Total, 10 Direct Cost - Non Inventory)</td><td>Enum</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td>Dimension set number</td><td>Integer</td></tr>
+<tr><td><code>Job No.</code></td><td>Project number</td><td>Code (20)</td></tr>
+<tr><td><code>Job Task No.</code></td><td>Project task number</td><td>Code (20)</td></tr>
+<tr><td><code>Capacity Ledger Entry No.</code></td><td>Capacity ledger entry number</td><td>Integer</td></tr>
+<tr><td><code>Type</code></td><td>Kind of record (0 blank, 1 Work Center, 2 Machine Center, 3 Resource, 4 Item, 5 G/L Account, 6 Charge (Item), 7 Fixed Asset)</td><td>Enum</td></tr>
+<tr><td><code>No.</code></td><td>Number that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Adjustment</code></td><td>Adjustment entry for costs</td><td>Boolean</td></tr>
+<tr><td><code>Shortcut Dimension 3 Code</code></td><td>Value code of shortcut dimension 3; FlowField, not in SQL, calculated from Dimension Set Entry</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 4 Code</code></td><td>Value code of shortcut dimension 4; FlowField, not in SQL, calculated from Dimension Set Entry</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 5 Code</code></td><td>Value code of shortcut dimension 5; FlowField, not in SQL, calculated from Dimension Set Entry</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 6 Code</code></td><td>Value code of shortcut dimension 6; FlowField, not in SQL, calculated from Dimension Set Entry</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 7 Code</code></td><td>Value code of shortcut dimension 7; FlowField, not in SQL, calculated from Dimension Set Entry</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 8 Code</code></td><td>Value code of shortcut dimension 8; FlowField, not in SQL, calculated from Dimension Set Entry</td><td>Code (20)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Item No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Item Ledger Entry No.</code></td><td><a href="Item_Ledger_Entry.html"><code>Item Ledger Entry</code></a></td><td>Matches Entry No.</td></tr>
+<tr><td><code>User ID</code></td><td><a href="User.html"><code>User</code></a></td><td>Matches User Name</td></tr>
+<tr><td><code>Source Code</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 1</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 2</td></tr>
+<tr><td><code>Account No.</code></td><td><a href="Sustainability_Account.html"><code>Sustainability Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Account Category</code></td><td><a href="Sustain_Account_Category.html"><code>Sustain. Account Category</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Account Subcategory</code></td><td><a href="Sustain_Account_Subcategory.html"><code>Sustain. Account Subcategory</code></a></td><td>Matches Code; Category Code = Account Category</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Matches Dimension Set ID</td></tr>
+<tr><td><code>Job No.</code></td><td><a href="Job.html"><code>Job</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Job Task No.</code></td><td><a href="Job_Task.html"><code>Job Task</code></a></td><td>Matches Job Task No.; Job No. = Job No.</td></tr>
+<tr><td><code>Capacity Ledger Entry No.</code></td><td><a href="Capacity_Ledger_Entry.html"><code>Capacity Ledger Entry</code></a></td><td>Matches Entry No.</td></tr>
+<tr><td><code>No.</code></td><td><a href="Machine_Center.html"><code>Machine Center</code></a></td><td>Matches No.; when Type = Machine Center</td></tr>
+<tr><td><code>No.</code></td><td><a href="Work_Center.html"><code>Work Center</code></a></td><td>Matches No.; when Type = Work Center</td></tr>
+<tr><td><code>No.</code></td><td><a href="Resource.html"><code>Resource</code></a></td><td>Matches No.; when Type = Resource</td></tr>
+<tr><td><code>No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>Matches No.; when Type = Item</td></tr>
+<tr><td><code>No.</code></td><td><a href="Item_Charge.html"><code>Item Charge</code></a></td><td>Matches No.; when Type = Charge (Item)</td></tr>
+<tr><td><code>No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.; when Type = G/L Account</td></tr>
+<tr><td><code>No.</code></td><td><a href="Fixed_Asset.html"><code>Fixed Asset</code></a></td><td>Matches No.; when Type = Fixed Asset</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/27-surdurulebilirlik.md#sustainability-value-entry">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Sustainability_Value_Entry.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

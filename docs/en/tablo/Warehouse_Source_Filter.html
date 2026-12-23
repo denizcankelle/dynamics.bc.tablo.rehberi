@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Warehouse Source Filter table: Saved filters that select sources for a warehouse document | Business Central</title>
+<meta name="description" content="Business Central table Warehouse Source Filter: Saved filters that select sources for a warehouse document. Descriptions and types of its 48 fields: Code, Description, Item No. Filter, Variant Code Filter, Unit of Measure Filter, Sell-to Customer No. Filter.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Warehouse_Source_Filter.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Warehouse_Source_Filter.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Warehouse_Source_Filter.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Warehouse Source Filter", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Warehouse_Source_Filter.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m8">Warehouse Management</a></nav>
+<h1><code>Warehouse Source Filter</code> table</h1>
+<p>Saved filters that select sources for a warehouse document. Part of the Warehouse Management module in the Business Central database.</p>
+<p class="not">Table number 5771. SQL name: <code>[COMPANY NAME$Warehouse Source Filter$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Warehouse Source Filter]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Type, Code</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Code</code></td><td>Short code that identifies the record</td><td>Code (10)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Item No. Filter</code></td><td>Filter on item number</td><td>Code (100)</td></tr>
+<tr><td><code>Variant Code Filter</code></td><td>Filter on variant code</td><td>Code (100)</td></tr>
+<tr><td><code>Unit of Measure Filter</code></td><td>Filter on unit of measure</td><td>Code (100)</td></tr>
+<tr><td><code>Sell-to Customer No. Filter</code></td><td>Sell-to customer: filter on customer number</td><td>Code (100)</td></tr>
+<tr><td><code>Buy-from Vendor No. Filter</code></td><td>Buy-from vendor: filter on vendor number</td><td>Code (100)</td></tr>
+<tr><td><code>Customer No. Filter</code></td><td>Filter on customer number</td><td>Code (100)</td></tr>
+<tr><td><code>Planned Delivery Date Filter</code></td><td>Filter on planned delivery date; FlowFilter, not in SQL</td><td>Date</td></tr>
+<tr><td><code>Shipment Method Code Filter</code></td><td>Filter on shipment method code</td><td>Code (100)</td></tr>
+<tr><td><code>Shipping Agent Code Filter</code></td><td>Filter on shipping agent code</td><td>Code (100)</td></tr>
+<tr><td><code>Shipping Advice Filter</code></td><td>Filter on shipping advice (partial or complete)</td><td>Code (100)</td></tr>
+<tr><td><code>Do Not Fill Qty. to Handle</code></td><td>Do not fill in the quantity to handle</td><td>Boolean</td></tr>
+<tr><td><code>Show Filter Request</code></td><td>Show the filter window</td><td>Boolean</td></tr>
+<tr><td><code>Shipping Agent Service Filter</code></td><td>Filter on shipping agent services</td><td>Code (100)</td></tr>
+<tr><td><code>In-Transit Code Filter</code></td><td>Filter on in-transit location code</td><td>Code (100)</td></tr>
+<tr><td><code>Transfer-from Code Filter</code></td><td>Transfer-from location: filter on location code</td><td>Code (100)</td></tr>
+<tr><td><code>Transfer-to Code Filter</code></td><td>Transfer-to location: filter on location code</td><td>Code (100)</td></tr>
+<tr><td><code>Planned Shipment Date Filter</code></td><td>Filter on planned shipment date; FlowFilter, not in SQL</td><td>Date</td></tr>
+<tr><td><code>Planned Receipt Date Filter</code></td><td>Filter on planned receipt date; FlowFilter, not in SQL</td><td>Date</td></tr>
+<tr><td><code>Expected Receipt Date Filter</code></td><td>Filter on expected receipt date; FlowFilter, not in SQL</td><td>Date</td></tr>
+<tr><td><code>Shipment Date Filter</code></td><td>Filter on shipment date; FlowFilter, not in SQL</td><td>Date</td></tr>
+<tr><td><code>Receipt Date Filter</code></td><td>Filter on receipt date; FlowFilter, not in SQL</td><td>Date</td></tr>
+<tr><td><code>Sales Shipment Date Filter</code></td><td>Filter on sales shipment date; FlowFilter, not in SQL</td><td>Date</td></tr>
+<tr><td><code>Job No.</code></td><td>Project number</td><td>Code (20)</td></tr>
+<tr><td><code>Reserved From Stock</code></td><td>Condition for being reserved from stock (0 blank, 1 None, 2 Partial, 3 Full and Partial, 4 Full)</td><td>Enum</td></tr>
+<tr><td><code>Source No. Filter</code></td><td>Filter on source number</td><td>Code (100)</td></tr>
+<tr><td><code>Source Document</code></td><td>Source document</td><td>Code (250)</td></tr>
+<tr><td><code>Type</code></td><td>Kind of record (0 Inbound, 1 Outbound)</td><td>Option</td></tr>
+<tr><td><code>Sales Orders</code></td><td>Get sales orders</td><td>Boolean</td></tr>
+<tr><td><code>Sales Return Orders</code></td><td>Get sales return orders</td><td>Boolean</td></tr>
+<tr><td><code>Purchase Orders</code></td><td>Get purchase orders</td><td>Boolean</td></tr>
+<tr><td><code>Purchase Return Orders</code></td><td>Get purchase return orders</td><td>Boolean</td></tr>
+<tr><td><code>Inbound Transfers</code></td><td>Get inbound transfers</td><td>Boolean</td></tr>
+<tr><td><code>Outbound Transfers</code></td><td>Get outbound transfers</td><td>Boolean</td></tr>
+<tr><td><code>Partial</code></td><td>Documents that accept partial shipment</td><td>Boolean</td></tr>
+<tr><td><code>Complete</code></td><td>Documents that require complete shipment</td><td>Boolean</td></tr>
+<tr><td><code>Job Task No. Filter</code></td><td>Filter on project task number</td><td>Code (100)</td></tr>
+<tr><td><code>Planned Delivery Date</code></td><td>Filter on planned delivery date</td><td>Text (250)</td></tr>
+<tr><td><code>Planned Shipment Date</code></td><td>Filter on planned shipment date</td><td>Text (250)</td></tr>
+<tr><td><code>Planned Receipt Date</code></td><td>Filter on planned receipt date</td><td>Text (250)</td></tr>
+<tr><td><code>Expected Receipt Date</code></td><td>Filter on expected receipt date</td><td>Text (250)</td></tr>
+<tr><td><code>Shipment Date</code></td><td>Filter on shipment date</td><td>Text (250)</td></tr>
+<tr><td><code>Receipt Date</code></td><td>Filter on receipt date</td><td>Text (250)</td></tr>
+<tr><td><code>Sales Shipment Date</code></td><td>Sales shipment date</td><td>Text (250)</td></tr>
+<tr><td><code>Prod. Order No.</code></td><td>Production order number</td><td>Code (20)</td></tr>
+<tr><td><code>Prod. Order Line No. Filter</code></td><td>Filter on production order line number</td><td>Text (100)</td></tr>
+<tr><td><code>Service Orders</code></td><td>Get service orders</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Item No. Filter</code></td><td><a href="Item.html"><code>Item</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Variant Code Filter</code></td><td><a href="Item_Variant.html"><code>Item Variant</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Unit of Measure Filter</code></td><td><a href="Unit_of_Measure.html"><code>Unit of Measure</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Sell-to Customer No. Filter</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Buy-from Vendor No. Filter</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Customer No. Filter</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Shipment Method Code Filter</code></td><td><a href="Shipment_Method.html"><code>Shipment Method</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Shipping Agent Code Filter</code></td><td><a href="Shipping_Agent.html"><code>Shipping Agent</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Shipping Agent Service Filter</code></td><td><a href="Shipping_Agent_Services.html"><code>Shipping Agent Services</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>In-Transit Code Filter</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Transfer-from Code Filter</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Transfer-to Code Filter</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Job No.</code></td><td><a href="Job.html"><code>Job</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Job Task No. Filter</code></td><td><a href="Job_Task.html"><code>Job Task</code></a></td><td>Matches Job Task No.; Job No. = Job No.</td></tr>
+<tr><td><code>Prod. Order No.</code></td><td><a href="Production_Order.html"><code>Production Order</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Prod. Order Line No. Filter</code></td><td><a href="Prod_Order_Line.html"><code>Prod. Order Line</code></a></td><td>Matches Line No.; Prod. Order No. = Prod. Order No.</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/09-depo.md#warehouse-source-filter">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Warehouse_Source_Filter.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

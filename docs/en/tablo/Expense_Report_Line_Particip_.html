@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Expense Report Line Particip. table: Participants of an expense report line | Business Central</title>
+<meta name="description" content="Business Central table Expense Report Line Particip.: Participants of an expense report line. Descriptions and types of its 13 fields: Expense Report No., Expense Report Line No., Line No., Expense No., Expense Category Code, Expense Subcategory Code.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Expense_Report_Line_Particip_.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Expense_Report_Line_Particip_.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Expense_Report_Line_Particip_.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Expense Report Line Particip.", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Expense_Report_Line_Particip_.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m27">Employee Expenses</a></nav>
+<h1><code>Expense Report Line Particip.</code> table</h1>
+<p>Participants of an expense report line. Part of the Employee Expenses module in the Business Central database.</p>
+<p class="not">Table number 6908. SQL name: <code>[COMPANY NAME$Expense Report Line Particip_$66efe10c-8033-403b-a86d-77c0887178ba]</code> (Expense Agent app).</p>
+<p>Primary key: <code>Expense Report No., Expense Report Line No., Line No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Expense Report No.</code></td><td>Expense report it is included in</td><td>Code (20)</td></tr>
+<tr><td><code>Expense Report Line No.</code></td><td>Line number of the expense report</td><td>Integer</td></tr>
+<tr><td><code>Line No.</code></td><td>Line number that keeps the lines in order</td><td>Integer</td></tr>
+<tr><td><code>Expense No.</code></td><td>Expense it belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Expense Category Code</code></td><td>Category of the expense, such as travel</td><td>Code (20)</td></tr>
+<tr><td><code>Expense Subcategory Code</code></td><td>Subcategory of the expense</td><td>Code (20)</td></tr>
+<tr><td><code>Participant Type</code></td><td>Participant type (0 Employee, 1 External)</td><td>Enum</td></tr>
+<tr><td><code>Participant Employee No.</code></td><td>Employee number of the participant</td><td>Code (20)</td></tr>
+<tr><td><code>Participant Name</code></td><td>Name of the participant</td><td>Text (100)</td></tr>
+<tr><td><code>Participant Organization</code></td><td>Organization of the participant</td><td>Text (100)</td></tr>
+<tr><td><code>Participant Country/Region</code></td><td>Country of the participant</td><td>Code (10)</td></tr>
+<tr><td><code>Participant Title</code></td><td>Job title of the participant</td><td>Text (30)</td></tr>
+<tr><td><code>Participant Email</code></td><td>Email of the participant</td><td>Text (80)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Expense Report No.</code></td><td><a href="Expense_Report_Header.html"><code>Expense Report Header</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Expense Report Line No.</code></td><td><a href="Expense_Report_Line.html"><code>Expense Report Line</code></a></td><td>Matches Line No.; Document No. = Expense Report No.</td></tr>
+<tr><td><code>Expense No.</code></td><td><a href="Expense.html"><code>Expense</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Expense Category Code</code></td><td><a href="Expense_Category.html"><code>Expense Category</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Participant Employee No.</code></td><td><a href="Employee.html"><code>Employee</code></a></td><td>Matches No.; when Participant Type = Employee</td></tr>
+<tr><td><code>Participant Country/Region</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/28-masraf.md#expense-report-line-particip">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Expense_Report_Line_Particip_.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

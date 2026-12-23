@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calendar Absence Entry table: Absences recorded in the calendar | Business Central</title>
+<meta name="description" content="Business Central table Calendar Absence Entry: Absences recorded in the calendar. Descriptions and types of its 12 fields: Capacity Type, No., Date, Starting Time, Ending Time, Work Center No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Calendar_Absence_Entry.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Calendar_Absence_Entry.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Calendar_Absence_Entry.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Calendar Absence Entry", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Calendar_Absence_Entry.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m9">Production and Assembly</a></nav>
+<h1><code>Calendar Absence Entry</code> table</h1>
+<p>Absences recorded in the calendar. Part of the Production and Assembly module in the Business Central database.</p>
+<p class="not">Table number 99000760. SQL name: <code>[COMPANY NAME$Calendar Absence Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Calendar Absence Entry]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Capacity Type, No., Date, Starting Time, Ending Time</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Capacity Type</code></td><td>Capacity type (0 Work Center, 1 Machine Center)</td><td>Enum</td></tr>
+<tr><td><code>No.</code></td><td>Number that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Date</code></td><td>Date of the record</td><td>Date</td></tr>
+<tr><td><code>Starting Time</code></td><td>Time of day it starts</td><td>Time</td></tr>
+<tr><td><code>Ending Time</code></td><td>Time of day it ends</td><td>Time</td></tr>
+<tr><td><code>Work Center No.</code></td><td>Work center where the operation is done</td><td>Code (20)</td></tr>
+<tr><td><code>Work Center Group Code</code></td><td>Group the work center belongs to</td><td>Code (10)</td></tr>
+<tr><td><code>Capacity</code></td><td>How much work it can do at the same time</td><td>Decimal</td></tr>
+<tr><td><code>Starting Date-Time</code></td><td>Start date and time</td><td>DateTime</td></tr>
+<tr><td><code>Ending Date-Time</code></td><td>End date and time</td><td>DateTime</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Updated</code></td><td>Updated</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td><a href="Work_Center.html"><code>Work Center</code></a></td><td>Matches No.; when Capacity Type = Work Center</td></tr>
+<tr><td><code>No.</code></td><td><a href="Machine_Center.html"><code>Machine Center</code></a></td><td>Matches No.; when Capacity Type = Machine Center</td></tr>
+<tr><td><code>Work Center No.</code></td><td><a href="Work_Center.html"><code>Work Center</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Work Center Group Code</code></td><td><a href="Work_Center_Group.html"><code>Work Center Group</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/10-uretim.md#calendar-absence-entry">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Calendar_Absence_Entry.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

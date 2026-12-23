@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Acc. Schedule Line table: Rows of a financial report row definition | Business Central</title>
+<meta name="description" content="Business Central table Acc. Schedule Line: Rows of a financial report row definition. Descriptions and types of its 39 fields: Schedule Name, Line No., Row No., Description, Totaling, Totaling Type.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Acc_Schedule_Line.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Acc_Schedule_Line.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Acc_Schedule_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Acc. Schedule Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Acc_Schedule_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m0">Finance and General Ledger</a></nav>
+<h1><code>Acc. Schedule Line</code> table</h1>
+<p>Rows of a financial report row definition. Part of the Finance and General Ledger module in the Business Central database.</p>
+<p class="not">Table number 85. SQL name: <code>[COMPANY NAME$Acc_ Schedule Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Acc_ Schedule Line]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Schedule Name, Line No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Schedule Name</code></td><td>Name of the row definition</td><td>Code (10)</td></tr>
+<tr><td><code>Line No.</code></td><td>Line number that keeps the lines in order</td><td>Integer</td></tr>
+<tr><td><code>Row No.</code></td><td>Row number shown in the report</td><td>Code (10)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Totaling</code></td><td>Range of accounts to total</td><td>Text (250)</td></tr>
+<tr><td><code>Totaling Type</code></td><td>Totaling type (0 Posting Accounts, 1 Total Accounts, 2 Formula, 5 Set Base For Percent, 6 Cost Type, 7 Cost Type Total, 8 Cash Flow Entry Accounts, 9 Cash Flow Total Accounts, 10 Account Category, 2620 Statistical Account, 6210 Sustainability Accounts)</td><td>Enum</td></tr>
+<tr><td><code>New Page</code></td><td>Start on a new page in the report</td><td>Boolean</td></tr>
+<tr><td><code>Indentation</code></td><td>Indentation level</td><td>Integer</td></tr>
+<tr><td><code>Date Filter</code></td><td>Date filter; FlowFilter, not in SQL</td><td>Date</td></tr>
+<tr><td><code>Dimension 1 Filter</code></td><td>Filter on dimension 1; FlowFilter, not in SQL</td><td>Code (20)</td></tr>
+<tr><td><code>Dimension 2 Filter</code></td><td>Filter on dimension 2; FlowFilter, not in SQL</td><td>Code (20)</td></tr>
+<tr><td><code>G/L Budget Filter</code></td><td>Filter on G/L budgets; FlowFilter, not in SQL</td><td>Code (10)</td></tr>
+<tr><td><code>Business Unit Filter</code></td><td>Filter on business units; FlowFilter, not in SQL</td><td>Code (20)</td></tr>
+<tr><td><code>Show</code></td><td>Condition for showing the line (0 Yes, 1 No, 2 If Any Column Not Zero, 3 When Positive Balance, 4 When Negative Balance)</td><td>Enum</td></tr>
+<tr><td><code>Dimension 3 Filter</code></td><td>Filter on dimension 3; FlowFilter, not in SQL</td><td>Code (20)</td></tr>
+<tr><td><code>Dimension 4 Filter</code></td><td>Filter on dimension 4; FlowFilter, not in SQL</td><td>Code (20)</td></tr>
+<tr><td><code>Dimension 1 Totaling</code></td><td>Totaling range for dimension 1</td><td>Text (250)</td></tr>
+<tr><td><code>Dimension 2 Totaling</code></td><td>Totaling range for dimension 2</td><td>Text (250)</td></tr>
+<tr><td><code>Dimension 3 Totaling</code></td><td>Totaling range for dimension 3</td><td>Text (250)</td></tr>
+<tr><td><code>Dimension 4 Totaling</code></td><td>Totaling range for dimension 4</td><td>Text (250)</td></tr>
+<tr><td><code>Bold</code></td><td>Bold</td><td>Boolean</td></tr>
+<tr><td><code>Italic</code></td><td>Italic</td><td>Boolean</td></tr>
+<tr><td><code>Underline</code></td><td>Underlined</td><td>Boolean</td></tr>
+<tr><td><code>Show Opposite Sign</code></td><td>Show with the opposite sign</td><td>Boolean</td></tr>
+<tr><td><code>Row Type</code></td><td>Line type (0 Net Change, 1 Balance at Date, 2 Beginning Balance)</td><td>Option</td></tr>
+<tr><td><code>Amount Type</code></td><td>Amount type (0 Net Amount, 1 Debit Amount, 2 Credit Amount, 6210 Carbon Fee, 6211 CO2e)</td><td>Enum</td></tr>
+<tr><td><code>Double Underline</code></td><td>Double underlined</td><td>Boolean</td></tr>
+<tr><td><code>Hide Currency Symbol</code></td><td>Hide the currency symbol</td><td>Boolean</td></tr>
+<tr><td><code>Dimension 5 Filter</code></td><td>Filter on dimension 5; FlowFilter, not in SQL</td><td>Text (250)</td></tr>
+<tr><td><code>Dimension 6 Filter</code></td><td>Filter on dimension 6; FlowFilter, not in SQL</td><td>Text (250)</td></tr>
+<tr><td><code>Dimension 7 Filter</code></td><td>Filter on dimension 7; FlowFilter, not in SQL</td><td>Text (250)</td></tr>
+<tr><td><code>Dimension 8 Filter</code></td><td>Filter on dimension 8; FlowFilter, not in SQL</td><td>Text (250)</td></tr>
+<tr><td><code>Internal Description</code></td><td>Description seen only inside the company</td><td>Text (500)</td></tr>
+<tr><td><code>Cash Flow Forecast Filter</code></td><td>Filter on cash flow forecasts; FlowFilter, not in SQL</td><td>Code (20)</td></tr>
+<tr><td><code>Cost Center Filter</code></td><td>Filter on cost centers; FlowFilter, not in SQL</td><td>Code (20)</td></tr>
+<tr><td><code>Cost Object Filter</code></td><td>Filter on cost objects; FlowFilter, not in SQL</td><td>Code (20)</td></tr>
+<tr><td><code>Cost Center Totaling</code></td><td>Total of the cost centers</td><td>Text (80)</td></tr>
+<tr><td><code>Cost Object Totaling</code></td><td>Total of the cost objects</td><td>Text (80)</td></tr>
+<tr><td><code>Cost Budget Filter</code></td><td>Filter on cost budgets; FlowFilter, not in SQL</td><td>Code (10)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Schedule Name</code></td><td><a href="Acc_Schedule_Name.html"><code>Acc. Schedule Name</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>Totaling</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.; when Totaling Type = Posting Accounts</td></tr>
+<tr><td><code>Totaling</code></td><td><a href="G_L_Account_Category.html"><code>G/L Account Category</code></a></td><td>Matches Entry No.; when Totaling Type = Account Category</td></tr>
+<tr><td><code>Totaling</code></td><td><a href="Cash_Flow_Account.html"><code>Cash Flow Account</code></a></td><td>Matches No.; when Totaling Type = Cash Flow Entry Accounts</td></tr>
+<tr><td><code>Totaling</code></td><td><a href="Cost_Type.html"><code>Cost Type</code></a></td><td>Matches No.; when Totaling Type = Cost Type</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Acc_Sched_Chart_Setup_Line.html"><code>Acc. Sched. Chart Setup Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/01-finans.md#acc-schedule-line">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Acc_Schedule_Line.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

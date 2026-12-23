@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Intrastat Report Setup table: Intrastat setup (single row) | Business Central</title>
+<meta name="description" content="Business Central table Intrastat Report Setup: Intrastat setup (single row). Descriptions and types of its 40 fields: Code, Report Receipts, Report Shipments, Default Trans. - Purchase, Default Trans. - Return, Intrastat Contact Type.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Intrastat_Report_Setup.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Intrastat_Report_Setup.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Intrastat_Report_Setup.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Intrastat Report Setup", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Intrastat_Report_Setup.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m28">Other Official Extensions</a></nav>
+<h1><code>Intrastat Report Setup</code> table</h1>
+<p>Intrastat setup (single row). Part of the Other Official Extensions module in the Business Central database.</p>
+<p class="not">Table number 4810. SQL name: <code>[COMPANY NAME$Intrastat Report Setup$70912191-3c4c-49fc-a1de-bc6ea1ac9da6]</code> (Intrastat Core app).</p>
+<p>Primary key: <code>Code</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Code</code></td><td>Short code that identifies the record</td><td>Code (10)</td></tr>
+<tr><td><code>Report Receipts</code></td><td>Report receipts</td><td>Boolean</td></tr>
+<tr><td><code>Report Shipments</code></td><td>Report shipments</td><td>Boolean</td></tr>
+<tr><td><code>Default Trans. - Purchase</code></td><td>Default transaction type for purchases</td><td>Code (10)</td></tr>
+<tr><td><code>Default Trans. - Return</code></td><td>Default transaction type for returns</td><td>Code (10)</td></tr>
+<tr><td><code>Intrastat Contact Type</code></td><td>Type of the contact responsible for the report (0 blank, 1 Contact, 2 Vendor)</td><td>Enum</td></tr>
+<tr><td><code>Intrastat Contact No.</code></td><td>Number of the contact responsible for the report</td><td>Code (20)</td></tr>
+<tr><td><code>Cust. VAT No. on File</code></td><td>How the customer VAT number is written in the file (0 VAT Reg. No., 1 EU Country Code + VAT Reg. No, 2 VAT Reg. No. Without EU Country Code)</td><td>Enum</td></tr>
+<tr><td><code>Vend. VAT No. on File</code></td><td>How the vendor VAT number is written in the file (0 VAT Reg. No., 1 EU Country Code + VAT Reg. No, 2 VAT Reg. No. Without EU Country Code)</td><td>Enum</td></tr>
+<tr><td><code>Company VAT No. on File</code></td><td>How the company VAT number is written in the file (0 VAT Reg. No., 1 EU Country Code + VAT Reg. No, 2 VAT Reg. No. Without EU Country Code)</td><td>Enum</td></tr>
+<tr><td><code>Default Trans. Spec. Code</code></td><td>Default transaction specification code</td><td>Code (10)</td></tr>
+<tr><td><code>Default Trans. Spec. Ret. Code</code></td><td>Default transaction specification code for returns</td><td>Code (10)</td></tr>
+<tr><td><code>Intrastat Nos.</code></td><td>Number series for Intrastat reports</td><td>Code (20)</td></tr>
+<tr><td><code>Split Files</code></td><td>Write receipts and shipments to separate files</td><td>Boolean</td></tr>
+<tr><td><code>Zip Files</code></td><td>Compress the files (zip)</td><td>Boolean</td></tr>
+<tr><td><code>Data Exch. Def. Code</code></td><td>Data exchange definition code</td><td>Code (20)</td></tr>
+<tr><td><code>Data Exch. Def. Name</code></td><td>Name of the data exchange definition; FlowField, not in SQL, calculated from Data Exch. Def</td><td>Text (100)</td></tr>
+<tr><td><code>Data Exch. Def. Code - Receipt</code></td><td>Code of the data definition for the receipts file</td><td>Code (20)</td></tr>
+<tr><td><code>Data Exch. Def. Name - Receipt</code></td><td>Name of the data definition for the receipts file; FlowField, not in SQL, calculated from Data Exch. Def</td><td>Text (100)</td></tr>
+<tr><td><code>Data Exch. Def. Code - Shpt.</code></td><td>Code of the data definition for the shipments file</td><td>Code (20)</td></tr>
+<tr><td><code>Data Exch. Def. Name - Shpt.</code></td><td>Name of the data definition for the shipments file; FlowField, not in SQL, calculated from Data Exch. Def</td><td>Text (100)</td></tr>
+<tr><td><code>Shipments Based On</code></td><td>Address the shipment country is taken from (0 Sell-to Country, 1 Bill-to Country, 2 Ship-to Country)</td><td>Enum</td></tr>
+<tr><td><code>Def. Private Person VAT No.</code></td><td>Default VAT registration number for private persons</td><td>Text (50)</td></tr>
+<tr><td><code>Def. 3-Party Trade VAT No.</code></td><td>Default VAT registration number for 3-party trade</td><td>Text (50)</td></tr>
+<tr><td><code>Def. VAT for Unknown State</code></td><td>Default VAT registration number when the status is unknown</td><td>Text (50)</td></tr>
+<tr><td><code>Def. Country/Region Code</code></td><td>Default country/region code; FlowField, not in SQL, calculated from Company Information</td><td>Code (10)</td></tr>
+<tr><td><code>Suppl. Units Weight</code></td><td>Weight reporting for items with a supplementary unit (0 blank, 1 Weight)</td><td>Enum</td></tr>
+<tr><td><code>Get Partner VAT For</code></td><td>Flow for which the partner&#x27;s VAT number is required (0 Shipment, 1 Receipt, 2 Both)</td><td>Enum</td></tr>
+<tr><td><code>Include Drop Shipment</code></td><td>Include drop shipments</td><td>Boolean</td></tr>
+<tr><td><code>Def. Country Code for Item Tr.</code></td><td>Default country code for tracked items (0 blank, 1 Purchase Header)</td><td>Enum</td></tr>
+<tr><td><code>Sales VAT No. Based On</code></td><td>Partner the VAT number is taken from for sales (0 Sell-to Customer, 1 Bill-to Customer, 2 Document)</td><td>Enum</td></tr>
+<tr><td><code>Purchase VAT No. Based On</code></td><td>Partner the VAT number is taken from for purchases (0 Buy-from Vendor, 1 Pay-to Vendor, 2 Document)</td><td>Enum</td></tr>
+<tr><td><code>Project VAT No. Based On</code></td><td>Partner the VAT number is taken from for projects (0 Sell-to Customer, 1 Bill-to Customer)</td><td>Enum</td></tr>
+<tr><td><code>Sales Intrastat Info Based On</code></td><td>Address or partner that Intrastat data is based on for sales (0 Sell-to Customer, 1 Bill-to Customer)</td><td>Enum</td></tr>
+<tr><td><code>Purch. Intrastat Info Based On</code></td><td>Address or partner that Intrastat data is based on for purchases (0 Buy-from Vendor, 1 Pay-to Vendor)</td><td>Enum</td></tr>
+<tr><td><code>Transaction Type Mandatory</code></td><td>Transaction type is mandatory</td><td>Boolean</td></tr>
+<tr><td><code>Transaction Spec. Mandatory</code></td><td>Transaction specification is mandatory</td><td>Boolean</td></tr>
+<tr><td><code>Transport Method Mandatory</code></td><td>Transport method is mandatory</td><td>Boolean</td></tr>
+<tr><td><code>Shipment Method Mandatory</code></td><td>Shipment method is mandatory</td><td>Boolean</td></tr>
+<tr><td><code>Max. No. of Lines in File</code></td><td>Maximum number of lines in the file</td><td>Integer</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Default Trans. - Purchase</code></td><td><a href="Transaction_Type.html"><code>Transaction Type</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Default Trans. - Return</code></td><td><a href="Transaction_Type.html"><code>Transaction Type</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Intrastat Contact No.</code></td><td><a href="Contact.html"><code>Contact</code></a></td><td>Matches No.; when Intrastat Contact Type = Contact</td></tr>
+<tr><td><code>Intrastat Contact No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>Matches No.; when Intrastat Contact Type = Vendor</td></tr>
+<tr><td><code>Default Trans. Spec. Code</code></td><td><a href="Transaction_Specification.html"><code>Transaction Specification</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Default Trans. Spec. Ret. Code</code></td><td><a href="Transaction_Specification.html"><code>Transaction Specification</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Intrastat Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Data Exch. Def. Code</code></td><td><a href="Data_Exch_Def.html"><code>Data Exch. Def</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Data Exch. Def. Code - Receipt</code></td><td><a href="Data_Exch_Def.html"><code>Data Exch. Def</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Data Exch. Def. Code - Shpt.</code></td><td><a href="Data_Exch_Def.html"><code>Data Exch. Def</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/29-diger-eklentiler.md#intrastat-report-setup">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Intrastat_Report_Setup.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

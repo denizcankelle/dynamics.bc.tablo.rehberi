@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>E-Document table: E-documents: electronic invoices sent and received | Business Central</title>
+<meta name="description" content="Business Central table E-Document: E-documents: electronic invoices sent and received. Descriptions and types of its 57 fields: Entry No, Document Record ID, Bill-to/Pay-to No., Bill-to/Pay-to Name, Document No., Document Type.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/E_Document.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/E_Document.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/E_Document.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "E-Document", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/E_Document.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m21">Electronic Documents</a></nav>
+<h1><code>E-Document</code> table</h1>
+<p>E-documents: electronic invoices sent and received. Part of the Electronic Documents module in the Business Central database.</p>
+<p class="not">Table number 6121. SQL name: <code>[COMPANY NAME$E-Document$e1d97edc-c239-46b4-8d84-6368bdf67c8b]</code> (E-Document Core app).</p>
+<p class="not">This table belongs to the E-Document Core app. E-invoicing solutions for Turkey (e-Fatura) are mostly partner extensions with their own tables.</p>
+<p class="not">Fields added by official extensions are at the end of the list; they exist only if the extension is installed. In SQL, the app ID is appended to the column name: E-Document Connector - Avalara <code>$f35c56a6-7c5f-4dbe-89c4-fef5145d00f4</code>; E-Document Connector - Continia <code>$31ef535a-1182-4354-98e8-e0e66a587055</code>; E-Document Connector - Pagero <code>$d852a468-263e-49e5-bfda-f09e33342b89</code>; E-Document Connector - SignUp <code>$b56171bd-9a8e-47ad-a527-99f476d5af83</code>; E-Document Connector - Logiq <code>$f4a198ad-cd8c-44bb-aff1-814e0e28ab79</code>; E-Document Connector - B2Brouter <code>$b4305a63-f987-425b-8520-ca9ccf7b22b6</code>; E-Document Connector - FORNAV <code>$0addc017-80c4-40ad-bac6-5852f4fc4c55</code>; E-Document Connector - Microsoft 365 <code>$ec6b3b0e-f983-408b-8476-bafb4368ecbc</code>.</p>
+<p>Primary key: <code>Entry No</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Entry No</code></td><td>Running number that identifies the entry</td><td>Integer</td></tr>
+<tr><td><code>Document Record ID</code></td><td>RecordID of the document</td><td>RecordId</td></tr>
+<tr><td><code>Bill-to/Pay-to No.</code></td><td>Number of the customer billed or the vendor paid</td><td>Code (20)</td></tr>
+<tr><td><code>Bill-to/Pay-to Name</code></td><td>Name of the customer billed or the vendor paid</td><td>Text (100)</td></tr>
+<tr><td><code>Document No.</code></td><td>Number of the document the record belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Document Type</code></td><td>Type of document the record belongs to</td><td>Enum</td></tr>
+<tr><td><code>Document Date</code></td><td>Date on the document itself</td><td>Date</td></tr>
+<tr><td><code>Due Date</code></td><td>Date the payment or delivery is due</td><td>Date</td></tr>
+<tr><td><code>Amount Incl. VAT</code></td><td>Total with VAT added</td><td>Decimal</td></tr>
+<tr><td><code>Amount Excl. VAT</code></td><td>Amount excluding VAT</td><td>Decimal</td></tr>
+<tr><td><code>Index In Batch</code></td><td>Order in the batch</td><td>Integer</td></tr>
+<tr><td><code>Order No.</code></td><td>Number of the order it belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Posting Date</code></td><td>Date the entry is posted on</td><td>Date</td></tr>
+<tr><td><code>Direction</code></td><td>Direction (0 Outgoing, 1 Incoming)</td><td>Enum</td></tr>
+<tr><td><code>Incoming E-Document No.</code></td><td>Number of the incoming e-document</td><td>Text (50)</td></tr>
+<tr><td><code>Table ID</code></td><td>Number of the table referred to</td><td>Integer</td></tr>
+<tr><td><code>Table Name</code></td><td>Name of the table referred to; FlowField, not in SQL, calculated from AllObjWithCaption</td><td>Text (250)</td></tr>
+<tr><td><code>Status</code></td><td>Stage the record is in (0 In progress, 1 Processed, 2 Error, 3 Canceled)</td><td>Enum</td></tr>
+<tr><td><code>Document Sending Profile</code></td><td>How documents are sent: printer, email, e-document</td><td>Code (20)</td></tr>
+<tr><td><code>Source Type</code></td><td>Type of record it comes from (0 Customer, 1 Vendor, 2 Location, 3 Company)</td><td>Enum</td></tr>
+<tr><td><code>Data Exch. Def. Code</code></td><td>Data exchange definition code</td><td>Code (20)</td></tr>
+<tr><td><code>Receiving Company VAT Reg. No.</code></td><td>VAT registration number of the receiving company</td><td>Text (20)</td></tr>
+<tr><td><code>Receiving Company GLN</code></td><td>GLN of the receiving company</td><td>Code (13)</td></tr>
+<tr><td><code>Receiving Company Name</code></td><td>Name of the receiving company</td><td>Text (150)</td></tr>
+<tr><td><code>Receiving Company Address</code></td><td>Address of the receiving company</td><td>Text (200)</td></tr>
+<tr><td><code>Currency Code</code></td><td>Currency code (blank: local currency)</td><td>Code (10)</td></tr>
+<tr><td><code>Workflow Code</code></td><td>Workflow it belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Workflow Step Instance ID</code></td><td>Workflow step instance (GUID)</td><td>Guid</td></tr>
+<tr><td><code>Job Queue Entry ID</code></td><td>Job queue entry</td><td>Guid</td></tr>
+<tr><td><code>Journal Line System ID</code></td><td>SystemId of the journal line created</td><td>Guid</td></tr>
+<tr><td><code>Receiving Company Id</code></td><td>ID of the receiving company in the service</td><td>Text (250)</td></tr>
+<tr><td><code>Unstructured Data Entry No.</code></td><td>Data entry number of the original file (PDF)</td><td>Integer</td></tr>
+<tr><td><code>Structured Data Entry No.</code></td><td>Data entry number of the structured data (XML)</td><td>Integer</td></tr>
+<tr><td><code>Service</code></td><td>E-document service code</td><td>Code (20)</td></tr>
+<tr><td><code>File Name</code></td><td>Name of the file with its extension</td><td>Text (256)</td></tr>
+<tr><td><code>Service Integration</code></td><td>Service connection (0 No Integration, 6361 Pagero, 6370 Avalara, 6381 OneDrive, 6382 SharePoint, 6383 Outlook, 6390 Continia, 6410 FORNAV, 6432 Logiq, 6440 ExFlow E-Invoicing, 6490 B2Brouter)</td><td>Enum</td></tr>
+<tr><td><code>Source Details</code></td><td>Source details</td><td>Text (2048)</td></tr>
+<tr><td><code>Additional Source Details</code></td><td>Additional source details</td><td>Text (2048)</td></tr>
+<tr><td><code>Import Processing Status</code></td><td>Import phase (0 Unprocessed, 1 Readable, 2 Ready for draft, 3 Draft ready, 4 Processed); FlowField, not in SQL, calculated from E-Document Service Status</td><td>Enum</td></tr>
+<tr><td><code>Structure Data Impl.</code></td><td>How it is converted to structured data (0 Unspecified, 1 Already Structured, 2 Azure Document Intelligence, 3 MLLM Extraction)</td><td>Enum</td></tr>
+<tr><td><code>Read into Draft Impl.</code></td><td>How it is read into a draft (0 Unspecified, 1 Blank Draft, 2 ADI, 3 PEPPOL, 4 MLLM, 5 Data Exchange Purchase)</td><td>Enum</td></tr>
+<tr><td><code>Process Draft Impl.</code></td><td>How the draft is processed (0 Purchase Document, 1 Purchase Invoice, 2 Purchase Credit Memo, 3 Sales Order)</td><td>Enum</td></tr>
+<tr><td><code>Receiving Company Reg. No.</code></td><td>Registration number of the receiving company</td><td>Text (20)</td></tr>
+<tr><td><code>Clearance Date</code></td><td>Time it was cleared by the tax authority</td><td>DateTime</td></tr>
+<tr><td><code>Last Clearance Request Time</code></td><td>Time of the last approval request</td><td>DateTime</td></tr>
+<tr><td><code>Avalara Document Id</code></td><td>Avalara document ID; added by E-Document Connector - Avalara</td><td>Text (50)</td></tr>
+<tr><td><code>Avalara Response Value</code></td><td>Response value from Avalara; added by E-Document Connector - Avalara</td><td>Text (100)</td></tr>
+<tr><td><code>Continia Document Id</code></td><td>Continia document ID; added by E-Document Connector - Continia</td><td>Guid</td></tr>
+<tr><td><code>File Id</code></td><td>File ID; added by E-Document Connector - Pagero</td><td>Text (50)</td></tr>
+<tr><td><code>Document Id</code></td><td>Document ID; added by E-Document Connector - Pagero</td><td>Text (50)</td></tr>
+<tr><td><code>SignUp Document Id</code></td><td>SignUp document ID; added by E-Document Connector - SignUp</td><td>Text (50)</td></tr>
+<tr><td><code>Logiq External Document Id</code></td><td>Logiq document ID; added by E-Document Connector - Logiq</td><td>Text (50)</td></tr>
+<tr><td><code>B2Brouter File Id</code></td><td>B2Brouter file ID; added by E-Document Connector - B2Brouter</td><td>Integer</td></tr>
+<tr><td><code>ForNAV Edoc. ID</code></td><td>ForNAV e-document ID; added by E-Document Connector - FORNAV</td><td>Text (80)</td></tr>
+<tr><td><code>Outlook Mail Message Id</code></td><td>Outlook message ID; added by E-Document Connector - Microsoft 365</td><td>Text (2048)</td></tr>
+<tr><td><code>Outlook Message Attachment Id</code></td><td>Outlook attachment ID; added by E-Document Connector - Microsoft 365</td><td>Text (2048)</td></tr>
+<tr><td><code>Drive Item Id</code></td><td>OneDrive/SharePoint file ID; added by E-Document Connector - Microsoft 365</td><td>Text (2048)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Document Sending Profile</code></td><td><a href="Document_Sending_Profile.html"><code>Document Sending Profile</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Data Exch. Def. Code</code></td><td><a href="Data_Exch_Def.html"><code>Data Exch. Def</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Workflow Code</code></td><td><a href="Workflow.html"><code>Workflow</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Job Queue Entry ID</code></td><td><a href="Job_Queue_Entry.html"><code>Job Queue Entry</code></a></td><td>Matches ID</td></tr>
+<tr><td><code>Unstructured Data Entry No.</code></td><td><a href="E_Doc_Data_Storage.html"><code>E-Doc. Data Storage</code></a></td><td>Matches Entry No.</td></tr>
+<tr><td><code>Structured Data Entry No.</code></td><td><a href="E_Doc_Data_Storage.html"><code>E-Doc. Data Storage</code></a></td><td>Matches Entry No.</td></tr>
+<tr><td><code>Service</code></td><td><a href="E_Document_Service.html"><code>E-Document Service</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Sales_Header.html"><code>Sales Header</code></a>, <a href="Document_Attachment.html"><code>Document Attachment</code></a>, <a href="E_Document_Service_Status.html"><code>E-Document Service Status</code></a>, <a href="E_Document_Log.html"><code>E-Document Log</code></a>, <a href="E_Document_Integration_Log.html"><code>E-Document Integration Log</code></a>, <a href="E_Doc_Mapping_Log.html"><code>E-Doc. Mapping Log</code></a>, <a href="E_Document_Purchase_Header.html"><code>E-Document Purchase Header</code></a>, <a href="E_Document_Purchase_Line.html"><code>E-Document Purchase Line</code></a>, <a href="E_Document_Header_Mapping.html"><code>E-Document Header Mapping</code></a>, <a href="E_Document_Line_Mapping.html"><code>E-Document Line Mapping</code></a>, <a href="E_Document_Line_Field.html"><code>E-Document Line - Field</code></a>, <a href="E_Doc_Imported_Line.html"><code>E-Doc. Imported Line</code></a>, <a href="E_Doc_Order_Match.html"><code>E-Doc. Order Match</code></a>, <a href="E_Document_Sales_Header.html"><code>E-Document Sales Header</code></a>, <a href="E_Document_Sales_Line.html"><code>E-Document Sales Line</code></a>, <a href="E_Document_Message.html"><code>E-Document Message</code></a>, <a href="E_Doc_External_Reference.html"><code>E-Doc. External Reference</code></a>, <a href="E_Doc_Payment_Occurrence.html"><code>E-Doc. Payment Occurrence</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/22-e-belge.md#e-document">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/E_Document.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

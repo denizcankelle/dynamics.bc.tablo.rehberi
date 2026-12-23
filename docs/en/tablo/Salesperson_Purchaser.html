@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Salesperson/Purchaser table: Salespeople and purchasers | Business Central</title>
+<meta name="description" content="Business Central table Salesperson/Purchaser: Salespeople and purchasers. Descriptions and types of its 42 fields: Code, Name, Commission %, Image, Privacy Blocked, Coupled to Dataverse.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Salesperson_Purchaser.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Salesperson_Purchaser.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Salesperson_Purchaser.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Salesperson/Purchaser", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Salesperson_Purchaser.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m15">CRM and Relationship Management</a></nav>
+<h1><code>Salesperson/Purchaser</code> table</h1>
+<p>Salespeople and purchasers. Part of the CRM and Relationship Management module in the Business Central database.</p>
+<p class="not">Table number 13. SQL name: <code>[COMPANY NAME$Salesperson_Purchaser$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Salesperson_Purchaser]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Code</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Code</code></td><td>Short code that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Name</code></td><td>Name shown for the record</td><td>Text (50)</td></tr>
+<tr><td><code>Commission %</code></td><td>Commission (%)</td><td>Decimal</td></tr>
+<tr><td><code>Image</code></td><td>Image (media)</td><td>Media</td></tr>
+<tr><td><code>Privacy Blocked</code></td><td>Blocked for privacy reasons</td><td>Boolean</td></tr>
+<tr><td><code>Coupled to Dataverse</code></td><td>Coupled to Dataverse; FlowField, not in SQL, calculated from CRM Integration Record</td><td>Boolean</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td>Value code of global dimension 1</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td>Value code of global dimension 2</td><td>Code (20)</td></tr>
+<tr><td><code>E-Mail</code></td><td>Email address</td><td>Text (80)</td></tr>
+<tr><td><code>Phone No.</code></td><td>Phone</td><td>Text (30)</td></tr>
+<tr><td><code>Next Task Date</code></td><td>Date of the next to-do; FlowField, not in SQL, calculated from To-do</td><td>Date</td></tr>
+<tr><td><code>No. of Opportunities</code></td><td>Number of opportunities; FlowField, not in SQL, calculated from Opportunity Entry</td><td>Integer</td></tr>
+<tr><td><code>Estimated Value (LCY)</code></td><td>Estimated value, in local currency; FlowField, not in SQL, calculated from Opportunity Entry</td><td>Decimal</td></tr>
+<tr><td><code>Calcd. Current Value (LCY)</code></td><td>Calculated current value, in local currency; FlowField, not in SQL, calculated from Opportunity Entry</td><td>Decimal</td></tr>
+<tr><td><code>Date Filter</code></td><td>Date filter; FlowFilter, not in SQL</td><td>Date</td></tr>
+<tr><td><code>No. of Interactions</code></td><td>Number of interactions; FlowField, not in SQL, calculated from Interaction Log Entry</td><td>Integer</td></tr>
+<tr><td><code>Cost (LCY)</code></td><td>Cost, in local currency; FlowField, not in SQL, calculated from Interaction Log Entry</td><td>Decimal</td></tr>
+<tr><td><code>Duration (Min.)</code></td><td>Duration (minutes); FlowField, not in SQL, calculated from Interaction Log Entry</td><td>Decimal</td></tr>
+<tr><td><code>Job Title</code></td><td>Position of the person in the company</td><td>Text (30)</td></tr>
+<tr><td><code>Action Taken Filter</code></td><td>Filter on action taken (0 blank, 1 Next, 2 Previous, 3 Updated, 4 Jumped, 5 Won, 6 Lost); FlowFilter, not in SQL</td><td>Enum</td></tr>
+<tr><td><code>Sales Cycle Filter</code></td><td>Filter on sales cycles; FlowFilter, not in SQL</td><td>Code (10)</td></tr>
+<tr><td><code>Sales Cycle Stage Filter</code></td><td>Filter on sales cycle stages; FlowFilter, not in SQL</td><td>Integer</td></tr>
+<tr><td><code>Probability % Filter</code></td><td>Filter on probability (%); FlowFilter, not in SQL</td><td>Decimal</td></tr>
+<tr><td><code>Completed % Filter</code></td><td>Filter on completion (%); FlowFilter, not in SQL</td><td>Decimal</td></tr>
+<tr><td><code>Avg. Estimated Value (LCY)</code></td><td>Average estimated value, in local currency; FlowField, not in SQL, calculated from Opportunity Entry</td><td>Decimal</td></tr>
+<tr><td><code>Avg.Calcd. Current Value (LCY)</code></td><td>Average calculated current value, in local currency; FlowField, not in SQL, calculated from Opportunity Entry</td><td>Decimal</td></tr>
+<tr><td><code>Contact Filter</code></td><td>Filter on contacts; FlowFilter, not in SQL</td><td>Code (20)</td></tr>
+<tr><td><code>Contact Company Filter</code></td><td>Filter on the contact&#x27;s company; FlowFilter, not in SQL</td><td>Code (20)</td></tr>
+<tr><td><code>Campaign Filter</code></td><td>Filter on campaigns; FlowFilter, not in SQL</td><td>Code (20)</td></tr>
+<tr><td><code>Estimated Value Filter</code></td><td>Filter on estimated value; FlowFilter, not in SQL</td><td>Decimal</td></tr>
+<tr><td><code>Calcd. Current Value Filter</code></td><td>Filter on the calculated current value; FlowFilter, not in SQL</td><td>Decimal</td></tr>
+<tr><td><code>Chances of Success % Filter</code></td><td>Filter on the chance of success (%); FlowFilter, not in SQL</td><td>Decimal</td></tr>
+<tr><td><code>Task Status Filter</code></td><td>Filter on task status (0 Not Started, 1 In Progress, 2 Completed, 3 Waiting, 4 Postponed); FlowFilter, not in SQL</td><td>Enum</td></tr>
+<tr><td><code>Closed Task Filter</code></td><td>Filter on closed to-dos; FlowFilter, not in SQL</td><td>Boolean</td></tr>
+<tr><td><code>Priority Filter</code></td><td>Filter on priority (0 Low, 1 Normal, 2 High); FlowFilter, not in SQL</td><td>Option</td></tr>
+<tr><td><code>Team Filter</code></td><td>Filter on teams; FlowFilter, not in SQL</td><td>Code (10)</td></tr>
+<tr><td><code>Opportunity Entry Exists</code></td><td>Has opportunities; FlowField, not in SQL, calculated from Opportunity Entry</td><td>Boolean</td></tr>
+<tr><td><code>Task Entry Exists</code></td><td>Has to-dos; FlowField, not in SQL, calculated from To-do</td><td>Boolean</td></tr>
+<tr><td><code>Close Opportunity Filter</code></td><td>Filter on close opportunity codes; FlowFilter, not in SQL</td><td>Code (10)</td></tr>
+<tr><td><code>Search E-Mail</code></td><td>Email used in the search</td><td>Code (80)</td></tr>
+<tr><td><code>E-Mail 2</code></td><td>Second email address</td><td>Text (80)</td></tr>
+<tr><td><code>Blocked</code></td><td>Not allowed to be used in new transactions</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Global Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 1</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 2</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Gen_Journal_Line.html"><code>Gen. Journal Line</code></a>, <a href="Posted_Gen_Journal_Line.html"><code>Posted Gen. Journal Line</code></a>, <a href="Standard_General_Journal_Line.html"><code>Standard General Journal Line</code></a>, <a href="Customer.html"><code>Customer</code></a>, <a href="Cust_Ledger_Entry.html"><code>Cust. Ledger Entry</code></a>, <a href="Ship_to_Address.html"><code>Ship-to Address</code></a>, <a href="Customer_Templ_.html"><code>Customer Templ.</code></a>, <a href="Vendor.html"><code>Vendor</code></a>, <a href="Vendor_Ledger_Entry.html"><code>Vendor Ledger Entry</code></a>, <a href="Vendor_Templ_.html"><code>Vendor Templ.</code></a>, <a href="Bank_Account.html"><code>Bank Account</code></a>, <a href="Bank_Account_Ledger_Entry.html"><code>Bank Account Ledger Entry</code></a>, <a href="Sales_Header.html"><code>Sales Header</code></a>, <a href="Sales_Shipment_Header.html"><code>Sales Shipment Header</code></a>, <a href="Sales_Invoice_Header.html"><code>Sales Invoice Header</code></a>, <a href="Sales_Cr_Memo_Header.html"><code>Sales Cr.Memo Header</code></a>, <a href="Return_Receipt_Header.html"><code>Return Receipt Header</code></a>, <a href="Sales_Header_Archive.html"><code>Sales Header Archive</code></a>, <a href="Purchase_Header.html"><code>Purchase Header</code></a>, <a href="Purch_Rcpt_Header.html"><code>Purch. Rcpt. Header</code></a>, <a href="Purch_Inv_Header.html"><code>Purch. Inv. Header</code></a>, <a href="Purch_Cr_Memo_Hdr_.html"><code>Purch. Cr. Memo Hdr.</code></a>, <a href="Return_Shipment_Header.html"><code>Return Shipment Header</code></a>, <a href="Purchase_Header_Archive.html"><code>Purchase Header Archive</code></a>, <a href="Value_Entry.html"><code>Value Entry</code></a>, <a href="Item_Journal_Line.html"><code>Item Journal Line</code></a>, <a href="Standard_Item_Journal_Line.html"><code>Standard Item Journal Line</code></a>, <a href="Invt_Document_Header.html"><code>Invt. Document Header</code></a>, <a href="Invt_Document_Line.html"><code>Invt. Document Line</code></a>, <a href="Invt_Receipt_Header.html"><code>Invt. Receipt Header</code></a>, <a href="Invt_Receipt_Line.html"><code>Invt. Receipt Line</code></a>, <a href="Invt_Shipment_Header.html"><code>Invt. Shipment Header</code></a>, <a href="Invt_Shipment_Line.html"><code>Invt. Shipment Line</code></a>, <a href="Phys_Inventory_Ledger_Entry.html"><code>Phys. Inventory Ledger Entry</code></a>, <a href="Requisition_Line.html"><code>Requisition Line</code></a>, <a href="Employee.html"><code>Employee</code></a>, <a href="Employee_Ledger_Entry.html"><code>Employee Ledger Entry</code></a>, <a href="Service_Header.html"><code>Service Header</code></a>, <a href="Service_Shipment_Header.html"><code>Service Shipment Header</code></a>, <a href="Service_Invoice_Header.html"><code>Service Invoice Header</code></a>, <a href="Service_Cr_Memo_Header.html"><code>Service Cr.Memo Header</code></a>, <a href="Service_Contract_Header.html"><code>Service Contract Header</code></a>, <a href="Service_Header_Archive.html"><code>Service Header Archive</code></a>, <a href="Filed_Service_Contract_Header.html"><code>Filed Service Contract Header</code></a>, <a href="Contact.html"><code>Contact</code></a>, <a href="Interaction_Log_Entry.html"><code>Interaction Log Entry</code></a>, <a href="Campaign.html"><code>Campaign</code></a>, <a href="Campaign_Entry.html"><code>Campaign Entry</code></a>, <a href="Opportunity.html"><code>Opportunity</code></a>, <a href="Opportunity_Entry.html"><code>Opportunity Entry</code></a>, <a href="Segment_Header.html"><code>Segment Header</code></a>, <a href="Segment_Line.html"><code>Segment Line</code></a>, <a href="To_do.html"><code>To-do</code></a>, <a href="Attendee.html"><code>Attendee</code></a>, <a href="Team_Salesperson.html"><code>Team Salesperson</code></a>, <a href="Marketing_Setup.html"><code>Marketing Setup</code></a>, <a href="User_Setup.html"><code>User Setup</code></a>, <a href="Shpfy_Staff_Member.html"><code>Shpfy Staff Member</code></a>, <a href="Contract_Billing_Err_Log.html"><code>Contract Billing Err. Log</code></a>, <a href="Customer_Subscription_Contract.html"><code>Customer Subscription Contract</code></a>, <a href="Imported_Cust_Sub_Contract.html"><code>Imported Cust. Sub. Contract</code></a>, <a href="Subscription_Header.html"><code>Subscription Header</code></a>, <a href="Vendor_Subscription_Contract.html"><code>Vendor Subscription Contract</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/16-crm.md#salespersonpurchaser">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Salesperson_Purchaser.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sust. ESG Reporting Line table: Line definitions of ESG reports | Business Central</title>
+<meta name="description" content="Business Central table Sust. ESG Reporting Line: Line definitions of ESG reports. Descriptions and types of its 33 fields: ESG Reporting Template Name, ESG Reporting Name, Line No., Grouping, Row No., Description.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Sust_ESG_Reporting_Line.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Sust_ESG_Reporting_Line.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Sust_ESG_Reporting_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Sust. ESG Reporting Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Sust_ESG_Reporting_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m26">Sustainability</a></nav>
+<h1><code>Sust. ESG Reporting Line</code> table</h1>
+<p>Line definitions of ESG reports. Part of the Sustainability module in the Business Central database.</p>
+<p class="not">Table number 6230. SQL name: <code>[COMPANY NAME$Sust_ ESG Reporting Line$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af]</code> (Sustainability app).</p>
+<p>Primary key: <code>ESG Reporting Template Name, ESG Reporting Name, Line No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ESG Reporting Template Name</code></td><td>Name of the ESG reporting template</td><td>Code (10)</td></tr>
+<tr><td><code>ESG Reporting Name</code></td><td>Name of the ESG report</td><td>Code (10)</td></tr>
+<tr><td><code>Line No.</code></td><td>Line number that keeps the lines in order</td><td>Integer</td></tr>
+<tr><td><code>Grouping</code></td><td>Grouped by</td><td>Text (100)</td></tr>
+<tr><td><code>Row No.</code></td><td>Row number shown in the report</td><td>Code (10)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (500)</td></tr>
+<tr><td><code>Reporting Code</code></td><td>Reporting code</td><td>Text (100)</td></tr>
+<tr><td><code>Field Type</code></td><td>Field type (0 Table Field, 1 Formula, 2 Text, 3 Title)</td><td>Enum</td></tr>
+<tr><td><code>Table No.</code></td><td>Number of the table referred to</td><td>Integer</td></tr>
+<tr><td><code>Field No.</code></td><td>Number of the field in its table</td><td>Integer</td></tr>
+<tr><td><code>Source</code></td><td>Where the data comes from</td><td>Text (250)</td></tr>
+<tr><td><code>Field Caption</code></td><td>Name of the field in its table</td><td>Text (250)</td></tr>
+<tr><td><code>Value Settings</code></td><td>How the value is totaled (0 blank, 1 Sum, 2 Count)</td><td>Enum</td></tr>
+<tr><td><code>Account Filter</code></td><td>Filter on accounts</td><td>Text (250)</td></tr>
+<tr><td><code>Date Filter</code></td><td>Date filter; FlowFilter, not in SQL</td><td>Date</td></tr>
+<tr><td><code>Reporting Unit</code></td><td>Reporting unit</td><td>Code (20)</td></tr>
+<tr><td><code>Row Type</code></td><td>Line type (0 Net Change, 1 Balance at Date, 2 Year to Date, 3 Beginning Balance)</td><td>Option</td></tr>
+<tr><td><code>Row Totaling</code></td><td>Row totaling</td><td>Text (50)</td></tr>
+<tr><td><code>Calculate With</code></td><td>Sign used in the calculation (0 Sign, 1 Opposite Sign)</td><td>Option</td></tr>
+<tr><td><code>Show</code></td><td>Show on the report</td><td>Boolean</td></tr>
+<tr><td><code>Show With</code></td><td>Sign used when showing the value (0 Sign, 1 Opposite Sign)</td><td>Option</td></tr>
+<tr><td><code>Rounding</code></td><td>Rounding</td><td>Enum</td></tr>
+<tr><td><code>Goal SystemID</code></td><td>SystemId of the goal</td><td>Guid</td></tr>
+<tr><td><code>Concept Link</code></td><td>Link to the concept</td><td>Text (840)</td></tr>
+<tr><td><code>Concept</code></td><td>Concept</td><td>Text (400)</td></tr>
+<tr><td><code>Coupled to Dataverse</code></td><td>Coupled to Dataverse; FlowField, not in SQL, calculated from CRM Integration Record</td><td>Boolean</td></tr>
+<tr><td><code>Derived From SystemId</code></td><td>SystemId of the record it was derived from</td><td>Guid</td></tr>
+<tr><td><code>Assessment ID</code></td><td>Assessment ID</td><td>Guid</td></tr>
+<tr><td><code>Standard Requirement ID</code></td><td>ID of the standard requirement</td><td>Guid</td></tr>
+<tr><td><code>Parent Standard Requirement ID</code></td><td>ID of the parent standard requirement</td><td>Guid</td></tr>
+<tr><td><code>Requirement Concept ID</code></td><td>ID of the requirement concept</td><td>Guid</td></tr>
+<tr><td><code>Concept ID</code></td><td>Concept ID</td><td>Guid</td></tr>
+<tr><td><code>Assessment Requirement ID</code></td><td>ID of the assessment requirement</td><td>Guid</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>ESG Reporting Template Name</code></td><td><a href="Sust_ESG_Reporting_Template.html"><code>Sust. ESG Reporting Template</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>ESG Reporting Name</code></td><td><a href="Sust_ESG_Reporting_Name.html"><code>Sust. ESG Reporting Name</code></a></td><td>Matches Name; ESG Reporting Template Name = ESG Reporting Template Name</td></tr>
+<tr><td><code>Reporting Unit</code></td><td><a href="Sust_ESG_Reporting_Unit.html"><code>Sust. ESG Reporting Unit</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Derived From SystemId</code></td><td><a href="Sust_ESG_Reporting_Line.html"><code>Sust. ESG Reporting Line</code></a></td><td>Matches SystemId</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Sust_Posted_ESG_Report_Line.html"><code>Sust. Posted ESG Report Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/27-surdurulebilirlik.md#sust-esg-reporting-line">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Sust_ESG_Reporting_Line.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

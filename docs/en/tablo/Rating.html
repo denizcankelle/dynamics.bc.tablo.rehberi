@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rating table: Points given to answers in profile ratings | Business Central</title>
+<meta name="description" content="Business Central table Rating: Points given to answers in profile ratings. Descriptions and types of its 6 fields: Profile Questionnaire Code, Profile Questionnaire Line No., Rating Profile Quest. Code, Rating Profile Quest. Line No., Points, Profile Question Description.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Rating.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Rating.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Rating.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Rating", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Rating.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m15">CRM and Relationship Management</a></nav>
+<h1><code>Rating</code> table</h1>
+<p>Points given to answers in profile ratings. Part of the CRM and Relationship Management module in the Business Central database.</p>
+<p class="not">Table number 5111. SQL name: <code>[COMPANY NAME$Rating$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Rating]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Profile Questionnaire Code, Profile Questionnaire Line No., Rating Profile Quest. Code, Rating Profile Quest. Line No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Profile Questionnaire Code</code></td><td>Profile questionnaire code</td><td>Code (20)</td></tr>
+<tr><td><code>Profile Questionnaire Line No.</code></td><td>Line number of the profile questionnaire</td><td>Integer</td></tr>
+<tr><td><code>Rating Profile Quest. Code</code></td><td>Code of the rated questionnaire</td><td>Code (20)</td></tr>
+<tr><td><code>Rating Profile Quest. Line No.</code></td><td>Line number of the rated questionnaire</td><td>Integer</td></tr>
+<tr><td><code>Points</code></td><td>Points or score</td><td>Decimal</td></tr>
+<tr><td><code>Profile Question Description</code></td><td>Description of the problem; FlowField, not in SQL, calculated from Profile Questionnaire Line</td><td>Text (250)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Profile Questionnaire Code</code></td><td><a href="Profile_Questionnaire_Header.html"><code>Profile Questionnaire Header</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Profile Questionnaire Line No.</code></td><td><a href="Profile_Questionnaire_Line.html"><code>Profile Questionnaire Line</code></a></td><td>Matches Line No.; Profile Questionnaire Code = Profile Questionnaire Code</td></tr>
+<tr><td><code>Rating Profile Quest. Code</code></td><td><a href="Profile_Questionnaire_Header.html"><code>Profile Questionnaire Header</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Rating Profile Quest. Line No.</code></td><td><a href="Profile_Questionnaire_Line.html"><code>Profile Questionnaire Line</code></a></td><td>Matches Line No.; Profile Questionnaire Code = Rating Profile Quest. Code</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/16-crm.md#rating">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Rating.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

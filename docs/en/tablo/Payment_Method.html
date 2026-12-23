@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Payment Method table: Payment methods (cash, bank transfer, check) | Business Central</title>
+<meta name="description" content="Business Central table Payment Method: Payment methods (cash, bank transfer, check). Descriptions and types of its 9 fields: Code, Description, Bal. Account Type, Bal. Account No., Direct Debit, Direct Debit Pmt. Terms Code.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Payment_Method.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Payment_Method.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Payment_Method.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Payment Method", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Payment_Method.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m3">Banking and Payments</a></nav>
+<h1><code>Payment Method</code> table</h1>
+<p>Payment methods (cash, bank transfer, check). Part of the Banking and Payments module in the Business Central database.</p>
+<p class="not">Table number 289. SQL name: <code>[COMPANY NAME$Payment Method$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Payment Method]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Code</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Code</code></td><td>Short code that identifies the record</td><td>Code (10)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Bal. Account Type</code></td><td>Balancing account type (0 G/L Account, 1 Bank Account)</td><td>Enum</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td>Balancing account number</td><td>Code (20)</td></tr>
+<tr><td><code>Direct Debit</code></td><td>Direct debit</td><td>Boolean</td></tr>
+<tr><td><code>Direct Debit Pmt. Terms Code</code></td><td>Payment terms code for direct debits</td><td>Code (10)</td></tr>
+<tr><td><code>Pmt. Export Line Definition</code></td><td>Line definition of the payment file</td><td>Code (20)</td></tr>
+<tr><td><code>Last Modified Date Time</code></td><td>Date and time last changed</td><td>DateTime</td></tr>
+<tr><td><code>Payment Means Code</code></td><td>Payment means code for e-invoices</td><td>Code (3)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Bal. Account No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.; when Bal. Account Type = G/L Account</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="Bank_Account.html"><code>Bank Account</code></a></td><td>Matches No.; when Bal. Account Type = Bank Account</td></tr>
+<tr><td><code>Direct Debit Pmt. Terms Code</code></td><td><a href="Payment_Terms.html"><code>Payment Terms</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Gen_Journal_Line.html"><code>Gen. Journal Line</code></a>, <a href="Posted_Gen_Journal_Line.html"><code>Posted Gen. Journal Line</code></a>, <a href="Customer.html"><code>Customer</code></a>, <a href="Cust_Ledger_Entry.html"><code>Cust. Ledger Entry</code></a>, <a href="Customer_Templ_.html"><code>Customer Templ.</code></a>, <a href="Vendor.html"><code>Vendor</code></a>, <a href="Vendor_Ledger_Entry.html"><code>Vendor Ledger Entry</code></a>, <a href="Vendor_Templ_.html"><code>Vendor Templ.</code></a>, <a href="Payment_Method_Translation.html"><code>Payment Method Translation</code></a>, <a href="Sales_Header.html"><code>Sales Header</code></a>, <a href="Sales_Shipment_Header.html"><code>Sales Shipment Header</code></a>, <a href="Sales_Invoice_Header.html"><code>Sales Invoice Header</code></a>, <a href="Sales_Cr_Memo_Header.html"><code>Sales Cr.Memo Header</code></a>, <a href="Return_Receipt_Header.html"><code>Return Receipt Header</code></a>, <a href="Sales_Header_Archive.html"><code>Sales Header Archive</code></a>, <a href="Standard_Customer_Sales_Code.html"><code>Standard Customer Sales Code</code></a>, <a href="Purchase_Header.html"><code>Purchase Header</code></a>, <a href="Purch_Rcpt_Header.html"><code>Purch. Rcpt. Header</code></a>, <a href="Purch_Inv_Header.html"><code>Purch. Inv. Header</code></a>, <a href="Purch_Cr_Memo_Hdr_.html"><code>Purch. Cr. Memo Hdr.</code></a>, <a href="Return_Shipment_Header.html"><code>Return Shipment Header</code></a>, <a href="Purchase_Header_Archive.html"><code>Purchase Header Archive</code></a>, <a href="Job.html"><code>Job</code></a>, <a href="Job_Task.html"><code>Job Task</code></a>, <a href="Job_Archive.html"><code>Job Archive</code></a>, <a href="Job_Task_Archive.html"><code>Job Task Archive</code></a>, <a href="Employee_Ledger_Entry.html"><code>Employee Ledger Entry</code></a>, <a href="Service_Header.html"><code>Service Header</code></a>, <a href="Service_Shipment_Header.html"><code>Service Shipment Header</code></a>, <a href="Service_Invoice_Header.html"><code>Service Invoice Header</code></a>, <a href="Service_Cr_Memo_Header.html"><code>Service Cr.Memo Header</code></a>, <a href="Service_Contract_Header.html"><code>Service Contract Header</code></a>, <a href="Service_Header_Archive.html"><code>Service Header Archive</code></a>, <a href="Filed_Service_Contract_Header.html"><code>Filed Service Contract Header</code></a>, <a href="Shpfy_Order_Header.html"><code>Shpfy Order Header</code></a>, <a href="Shpfy_Payment_Method_Mapping.html"><code>Shpfy Payment Method Mapping</code></a>, <a href="Customer_Subscription_Contract.html"><code>Customer Subscription Contract</code></a>, <a href="Imported_Cust_Sub_Contract.html"><code>Imported Cust. Sub. Contract</code></a>, <a href="Vendor_Subscription_Contract.html"><code>Vendor Subscription Contract</code></a>, <a href="Intrastat_Report_Line.html"><code>Intrastat Report Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/04-banka-odeme.md#payment-method">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Payment_Method.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

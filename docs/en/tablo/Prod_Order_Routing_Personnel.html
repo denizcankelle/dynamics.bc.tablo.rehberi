@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prod. Order Routing Personnel table: Personnel of production order operations | Business Central</title>
+<meta name="description" content="Business Central table Prod. Order Routing Personnel: Personnel of production order operations. Descriptions and types of its 8 fields: Routing No., Line No., No., Description, Operation No., Status.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Prod_Order_Routing_Personnel.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Prod_Order_Routing_Personnel.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Prod_Order_Routing_Personnel.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Prod. Order Routing Personnel", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Prod_Order_Routing_Personnel.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m9">Production and Assembly</a></nav>
+<h1><code>Prod. Order Routing Personnel</code> table</h1>
+<p>Personnel of production order operations. Part of the Production and Assembly module in the Business Central database.</p>
+<p class="not">Table number 5412. SQL name: <code>[COMPANY NAME$Prod_ Order Routing Personnel$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Prod_ Order Routing Personnel]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Status, Prod. Order No., Routing Reference No., Routing No., Operation No., Line No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Routing No.</code></td><td>Routing (list of operations) used in production</td><td>Code (20)</td></tr>
+<tr><td><code>Line No.</code></td><td>Line number that keeps the lines in order</td><td>Integer</td></tr>
+<tr><td><code>No.</code></td><td>Number that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Operation No.</code></td><td>Step in the routing</td><td>Code (10)</td></tr>
+<tr><td><code>Status</code></td><td>Stage the record is in (0 Simulated, 1 Planned, 2 Firm Planned, 3 Released, 4 Finished)</td><td>Enum</td></tr>
+<tr><td><code>Prod. Order No.</code></td><td>Production order number</td><td>Code (20)</td></tr>
+<tr><td><code>Routing Reference No.</code></td><td>Links the operation to the production order lines</td><td>Integer</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Routing No.</code></td><td><a href="Routing_Header.html"><code>Routing Header</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Operation No.</code></td><td><a href="Prod_Order_Routing_Line.html"><code>Prod. Order Routing Line</code></a></td><td>Matches Operation No.; Status = Status; Prod. Order No. = Prod. Order No.; Routing No. = Routing No.</td></tr>
+<tr><td><code>Prod. Order No.</code></td><td><a href="Production_Order.html"><code>Production Order</code></a></td><td>Matches No.; Status = Status</td></tr>
+<tr><td><code>Routing Reference No.</code></td><td><a href="Prod_Order_Routing_Line.html"><code>Prod. Order Routing Line</code></a></td><td>Matches Routing Reference No.; Routing No. = Routing No.; Operation No. = Operation No.; Prod. Order No. = Prod. Order No.; Status = Status</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/10-uretim.md#prod-order-routing-personnel">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Prod_Order_Routing_Personnel.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

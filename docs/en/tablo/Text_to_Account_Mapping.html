@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Text-to-Account Mapping table: Mappings from statement text to accounts | Business Central</title>
+<meta name="description" content="Business Central table Text-to-Account Mapping: Mappings from statement text to accounts. Descriptions and types of its 7 fields: Line No., Mapping Text, Debit Acc. No., Credit Acc. No., Bal. Source Type, Bal. Source No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Text_to_Account_Mapping.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Text_to_Account_Mapping.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Text_to_Account_Mapping.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Text-to-Account Mapping", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Text_to_Account_Mapping.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m3">Banking and Payments</a></nav>
+<h1><code>Text-to-Account Mapping</code> table</h1>
+<p>Mappings from statement text to accounts. Part of the Banking and Payments module in the Business Central database.</p>
+<p class="not">Table number 1251. SQL name: <code>[COMPANY NAME$Text-to-Account Mapping$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Text-to-Account Mapping]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Line No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Line No.</code></td><td>Line number that keeps the lines in order</td><td>Integer</td></tr>
+<tr><td><code>Mapping Text</code></td><td>Text to find</td><td>Text (250)</td></tr>
+<tr><td><code>Debit Acc. No.</code></td><td>Debit account number</td><td>Code (20)</td></tr>
+<tr><td><code>Credit Acc. No.</code></td><td>Credit account number</td><td>Code (20)</td></tr>
+<tr><td><code>Bal. Source Type</code></td><td>Source type of the balancing side (0 G/L Account, 1 Customer, 2 Vendor, 3 Bank Account)</td><td>Option</td></tr>
+<tr><td><code>Bal. Source No.</code></td><td>Source number of the balancing side</td><td>Code (20)</td></tr>
+<tr><td><code>Vendor No.</code></td><td>Number of the vendor card</td><td>Code (20)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Debit Acc. No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Credit Acc. No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Bal. Source No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.; when Bal. Source Type = G/L Account</td></tr>
+<tr><td><code>Bal. Source No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches No.; when Bal. Source Type = Customer</td></tr>
+<tr><td><code>Bal. Source No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>Matches No.; when Bal. Source Type = Vendor</td></tr>
+<tr><td><code>Bal. Source No.</code></td><td><a href="Bank_Account.html"><code>Bank Account</code></a></td><td>Matches No.; when Bal. Source Type = Bank Account</td></tr>
+<tr><td><code>Vendor No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>Matches No.</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/04-banka-odeme.md#text-to-account-mapping">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Text_to_Account_Mapping.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

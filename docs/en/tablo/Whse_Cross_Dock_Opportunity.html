@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Whse. Cross-Dock Opportunity table: Cross-dock opportunities: documents inbound goods can be shipped to directly | Business Central</title>
+<meta name="description" content="Business Central table Whse. Cross-Dock Opportunity: Cross-dock opportunities: documents inbound goods can be shipped to directly. Descriptions and types of its 36 fields: Source Template Name, Source Name/No., Source Line No., Line No., From Source Type, From Source Subtype.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Whse_Cross_Dock_Opportunity.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Whse_Cross_Dock_Opportunity.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Whse_Cross_Dock_Opportunity.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Whse. Cross-Dock Opportunity", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Whse_Cross_Dock_Opportunity.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m8">Warehouse Management</a></nav>
+<h1><code>Whse. Cross-Dock Opportunity</code> table</h1>
+<p>Cross-dock opportunities: documents inbound goods can be shipped to directly. Part of the Warehouse Management module in the Business Central database.</p>
+<p class="not">Table number 5768. SQL name: <code>[COMPANY NAME$Whse_ Cross-Dock Opportunity$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Whse_ Cross-Dock Opportunity]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Source Template Name, Source Name/No., Source Line No., Line No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Source Template Name</code></td><td>Template of the source worksheet</td><td>Code (10)</td></tr>
+<tr><td><code>Source Name/No.</code></td><td>Source name or number</td><td>Code (20)</td></tr>
+<tr><td><code>Source Line No.</code></td><td>Line number in the source</td><td>Integer</td></tr>
+<tr><td><code>Line No.</code></td><td>Line number that keeps the lines in order</td><td>Integer</td></tr>
+<tr><td><code>From Source Type</code></td><td>Source type of the inbound goods (table number)</td><td>Integer</td></tr>
+<tr><td><code>From Source Subtype</code></td><td>Source subtype of the inbound goods</td><td>Option</td></tr>
+<tr><td><code>From Source No.</code></td><td>Document number of the inbound goods</td><td>Code (20)</td></tr>
+<tr><td><code>From Source Line No.</code></td><td>Document line number of the inbound goods</td><td>Integer</td></tr>
+<tr><td><code>From Source Subline No.</code></td><td>Subline number of the inbound goods</td><td>Integer</td></tr>
+<tr><td><code>From Source Document</code></td><td>Source document of the inbound goods</td><td>Option</td></tr>
+<tr><td><code>To Source Type</code></td><td>Source type of the demand (table number)</td><td>Integer</td></tr>
+<tr><td><code>To Source Subtype</code></td><td>Source subtype of the demand</td><td>Option</td></tr>
+<tr><td><code>To Source No.</code></td><td>Document number of the demand</td><td>Code (20)</td></tr>
+<tr><td><code>To Source Line No.</code></td><td>Document line number of the demand</td><td>Integer</td></tr>
+<tr><td><code>To Source Subline No.</code></td><td>Subline number of the demand</td><td>Integer</td></tr>
+<tr><td><code>To Source Document</code></td><td>Source document of the demand</td><td>Option</td></tr>
+<tr><td><code>Item No.</code></td><td>Number of the item card</td><td>Code (20)</td></tr>
+<tr><td><code>Variant Code</code></td><td>Code of the item variant (color, size and so on)</td><td>Code (10)</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td>Code of the unit the quantity is in</td><td>Code (10)</td></tr>
+<tr><td><code>Qty. per Unit of Measure</code></td><td>Base quantity per unit of measure</td><td>Decimal</td></tr>
+<tr><td><code>Location Code</code></td><td>Location (warehouse) code</td><td>Code (10)</td></tr>
+<tr><td><code>Qty. Needed</code></td><td>Quantity needed</td><td>Decimal</td></tr>
+<tr><td><code>Qty. Needed (Base)</code></td><td>Quantity needed (in base unit)</td><td>Decimal</td></tr>
+<tr><td><code>Qty. to Cross-Dock</code></td><td>Quantity to cross-dock</td><td>Decimal</td></tr>
+<tr><td><code>Qty. to Cross-Dock (Base)</code></td><td>Quantity to cross-dock (in base unit)</td><td>Decimal</td></tr>
+<tr><td><code>Qty. Cross-Docked (Base)</code></td><td>Quantity cross-docked (in base unit); FlowField, not in SQL, calculated from Whse. Cross-Dock Opportunity</td><td>Decimal</td></tr>
+<tr><td><code>Total Qty. Needed (Base)</code></td><td>Total quantity needed (in base unit); FlowField, not in SQL, calculated from Whse. Cross-Dock Opportunity</td><td>Decimal</td></tr>
+<tr><td><code>Reserved Quantity</code></td><td>Reserved quantity; FlowField, not in SQL, calculated from Reservation Entry</td><td>Decimal</td></tr>
+<tr><td><code>Reserved Qty. (Base)</code></td><td>Reserved quantity (in base unit); FlowField, not in SQL, calculated from Reservation Entry</td><td>Decimal</td></tr>
+<tr><td><code>To-Src. Unit of Measure Code</code></td><td>Unit of measure code of the demand</td><td>Code (10)</td></tr>
+<tr><td><code>To-Src. Qty. per Unit of Meas.</code></td><td>Base quantity in the unit of measure of the demand</td><td>Decimal</td></tr>
+<tr><td><code>Due Date</code></td><td>Date the payment or delivery is due</td><td>Date</td></tr>
+<tr><td><code>Pick Qty.</code></td><td>Pick quantity</td><td>Decimal</td></tr>
+<tr><td><code>Pick Qty. (Base)</code></td><td>Pick quantity (in base unit)</td><td>Decimal</td></tr>
+<tr><td><code>Picked Qty.</code></td><td>Quantity picked</td><td>Decimal</td></tr>
+<tr><td><code>Picked Qty. (Base)</code></td><td>Quantity picked (in base unit)</td><td>Decimal</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Item No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Variant Code</code></td><td><a href="Item_Variant.html"><code>Item Variant</code></a></td><td>Matches Code; Item No. = Item No.</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td><a href="Item_Unit_of_Measure.html"><code>Item Unit of Measure</code></a></td><td>Matches Code; Item No. = Item No.</td></tr>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>To-Src. Unit of Measure Code</code></td><td><a href="Item_Unit_of_Measure.html"><code>Item Unit of Measure</code></a></td><td>Matches Code; Item No. = Item No.</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/09-depo.md#whse-cross-dock-opportunity">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Whse_Cross_Dock_Opportunity.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

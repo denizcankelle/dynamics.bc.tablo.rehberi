@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Consolidation Process table: Consolidation runs | Business Central</title>
+<meta name="description" content="Business Central table Consolidation Process: Consolidation runs. Descriptions and types of its 10 fields: Id, Status, Starting Date, Ending Date, Journal Template Name, Journal Batch Name.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Consolidation_Process.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Consolidation_Process.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Consolidation_Process.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Consolidation Process", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Consolidation_Process.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m18">Intercompany Transactions and Consolidation</a></nav>
+<h1><code>Consolidation Process</code> table</h1>
+<p>Consolidation runs. Part of the Intercompany Transactions and Consolidation module in the Business Central database.</p>
+<p class="not">Table number 1830. SQL name: <code>[COMPANY NAME$Consolidation Process$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Consolidation Process]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Id</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Id</code></td><td>Running number that identifies the entry</td><td>Integer</td></tr>
+<tr><td><code>Status</code></td><td>Stage the record is in (0 Not Started, 1 In Progress, 2 Failed, 3 Completed)</td><td>Option</td></tr>
+<tr><td><code>Starting Date</code></td><td>First day it is valid or takes place</td><td>Date</td></tr>
+<tr><td><code>Ending Date</code></td><td>Last day it is valid or takes place</td><td>Date</td></tr>
+<tr><td><code>Journal Template Name</code></td><td>Name of the journal template</td><td>Code (10)</td></tr>
+<tr><td><code>Journal Batch Name</code></td><td>Name of the journal batch</td><td>Code (10)</td></tr>
+<tr><td><code>Document No.</code></td><td>Number of the document the record belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Parent Currency Code</code></td><td>Currency code of the parent company</td><td>Code (10)</td></tr>
+<tr><td><code>Dimensions to Transfer</code></td><td>Dimensions to transfer</td><td>Text (250)</td></tr>
+<tr><td><code>Error</code></td><td>Text of the error that occurred</td><td>Text (2048)</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Bus_Unit_In_Cons_Process.html"><code>Bus. Unit In Cons. Process</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/19-sirketler-arasi.md#consolidation-process">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Consolidation_Process.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

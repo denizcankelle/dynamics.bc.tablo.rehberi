@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Qlty. Inspection Template Line table: Tests of an inspection template | Business Central</title>
+<meta name="description" content="Business Central table Qlty. Inspection Template Line: Tests of an inspection template. Descriptions and types of its 10 fields: Template Code, Line No., Test Code, Description, Test Value Type, Allowable Values.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Qlty_Inspection_Template_Line.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Qlty_Inspection_Template_Line.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Qlty_Inspection_Template_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Qlty. Inspection Template Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Qlty_Inspection_Template_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m25">Quality Management</a></nav>
+<h1><code>Qlty. Inspection Template Line</code> table</h1>
+<p>Tests of an inspection template. Part of the Quality Management module in the Business Central database.</p>
+<p class="not">Table number 20403. SQL name: <code>[COMPANY NAME$Qlty_ Inspection Template Line$bc7b3891-f61b-4883-bbb3-384cdef88bec]</code> (Quality Management app).</p>
+<p>Primary key: <code>Template Code, Line No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Template Code</code></td><td>Template it is based on</td><td>Code (20)</td></tr>
+<tr><td><code>Line No.</code></td><td>Line number that keeps the lines in order</td><td>Integer</td></tr>
+<tr><td><code>Test Code</code></td><td>Test code</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Test Value Type</code></td><td>Type of the test value (0 Decimal, 1 Integer, 2 Boolean, 3 Text, 4 Option, 5 Table Lookup, 6 Date and Time, 7 Date, 8 Label, 10 Text Expression); FlowField, not in SQL, calculated from Qlty. Test</td><td>Enum</td></tr>
+<tr><td><code>Allowable Values</code></td><td>Allowed values; FlowField, not in SQL, calculated from Qlty. Test</td><td>Text (500)</td></tr>
+<tr><td><code>Copied From Template Code</code></td><td>Code of the template it was copied from</td><td>Code (20)</td></tr>
+<tr><td><code>Default Value</code></td><td>Default value; FlowField, not in SQL, calculated from Qlty. Test</td><td>Text (250)</td></tr>
+<tr><td><code>Expression Formula</code></td><td>Calculation formula</td><td>Text (500)</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td>Code of the unit the quantity is in</td><td>Code (10)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Template Code</code></td><td><a href="Qlty_Inspection_Template_Hdr_.html"><code>Qlty. Inspection Template Hdr.</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Test Code</code></td><td><a href="Qlty_Test.html"><code>Qlty. Test</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td><a href="Unit_of_Measure.html"><code>Unit of Measure</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Qlty_I_Result_Condit_Conf_.html"><code>Qlty. I. Result Condit. Conf.</code></a>, <a href="Qlty_Inspection_Line.html"><code>Qlty. Inspection Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/26-kalite.md#qlty-inspection-template-line">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Qlty_Inspection_Template_Line.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

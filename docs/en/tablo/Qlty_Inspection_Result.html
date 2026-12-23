@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Qlty. Inspection Result table: Inspection results (accept, reject) and the actions they allow | Business Central</title>
+<meta name="description" content="Business Central table Qlty. Inspection Result: Inspection results (accept, reject) and the actions they allow. Descriptions and types of its 24 fields: Code, Description, Evaluation Sequence, Copy Behavior, Result Visibility, Default Number Condition.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Qlty_Inspection_Result.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Qlty_Inspection_Result.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Qlty_Inspection_Result.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Qlty. Inspection Result", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Qlty_Inspection_Result.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m25">Quality Management</a></nav>
+<h1><code>Qlty. Inspection Result</code> table</h1>
+<p>Inspection results (accept, reject) and the actions they allow. Part of the Quality Management module in the Business Central database.</p>
+<p class="not">Table number 20411. SQL name: <code>[COMPANY NAME$Qlty_ Inspection Result$bc7b3891-f61b-4883-bbb3-384cdef88bec]</code> (Quality Management app).</p>
+<p>Primary key: <code>Code</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Code</code></td><td>Short code that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Evaluation Sequence</code></td><td>Evaluation sequence</td><td>Integer</td></tr>
+<tr><td><code>Copy Behavior</code></td><td>How it is copied to new tests (0 Automatically copy the result, 1 Do not automatically copy)</td><td>Enum</td></tr>
+<tr><td><code>Result Visibility</code></td><td>Visibility of the result (0 Configuration only, 1 Promoted)</td><td>Enum</td></tr>
+<tr><td><code>Default Number Condition</code></td><td>Default condition for numeric tests</td><td>Text (500)</td></tr>
+<tr><td><code>Default Text Condition</code></td><td>Default condition for text tests</td><td>Text (500)</td></tr>
+<tr><td><code>Default Boolean Condition</code></td><td>Default condition for yes/no tests</td><td>Text (500)</td></tr>
+<tr><td><code>Result Category</code></td><td>Category of the result (0 Uncategorized, 1 Acceptable, 2 Not acceptable)</td><td>Enum</td></tr>
+<tr><td><code>Finish Allowed</code></td><td>Whether the inspection can be finished (0 Allow Finish, 1 Do Not Allow Finish)</td><td>Enum</td></tr>
+<tr><td><code>Item Tracking Allow Sales</code></td><td>Sale allowed with this result (0 Allow, 1 Block, 2 Allow finished only)</td><td>Enum</td></tr>
+<tr><td><code>Item Tracking Allow Asm. Cons.</code></td><td>Assembly consumption allowed with this result (0 Allow, 1 Block, 2 Allow finished only)</td><td>Enum</td></tr>
+<tr><td><code>Item Tracking Allow Consump.</code></td><td>Production consumption allowed with this result (0 Allow, 1 Block, 2 Allow finished only)</td><td>Enum</td></tr>
+<tr><td><code>Item Tracking Allow Output</code></td><td>Production output allowed with this result (0 Allow, 1 Block, 2 Allow finished only)</td><td>Enum</td></tr>
+<tr><td><code>Item Tracking Allow Purchase</code></td><td>Purchase allowed with this result (0 Allow, 1 Block, 2 Allow finished only)</td><td>Enum</td></tr>
+<tr><td><code>Item Tracking Allow Transfer</code></td><td>Transfer allowed with this result (0 Allow, 1 Block, 2 Allow finished only)</td><td>Enum</td></tr>
+<tr><td><code>Item Tracking Allow Asm. Out.</code></td><td>Assembly output allowed with this result (0 Allow, 1 Block, 2 Allow finished only)</td><td>Enum</td></tr>
+<tr><td><code>Item Tracking Allow Invt. Mov.</code></td><td>Inventory movement allowed with this result (0 Allow, 1 Block, 2 Allow finished only)</td><td>Enum</td></tr>
+<tr><td><code>Item Tracking Allow Invt. Pick</code></td><td>Inventory pick allowed with this result (0 Allow, 1 Block, 2 Allow finished only)</td><td>Enum</td></tr>
+<tr><td><code>Item Tracking Allow Invt. PA</code></td><td>Inventory put-away allowed with this result (0 Allow, 1 Block, 2 Allow finished only)</td><td>Enum</td></tr>
+<tr><td><code>Item Tracking Allow Movement</code></td><td>Warehouse movement allowed with this result (0 Allow, 1 Block, 2 Allow finished only)</td><td>Enum</td></tr>
+<tr><td><code>Item Tracking Allow Pick</code></td><td>Warehouse pick allowed with this result (0 Allow, 1 Block, 2 Allow finished only)</td><td>Enum</td></tr>
+<tr><td><code>Item Tracking Allow Put-Away</code></td><td>Warehouse put-away allowed with this result (0 Allow, 1 Block, 2 Allow finished only)</td><td>Enum</td></tr>
+<tr><td><code>Override Style</code></td><td>Color on the screen</td><td>Text (100)</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Qlty_I_Result_Condit_Conf_.html"><code>Qlty. I. Result Condit. Conf.</code></a>, <a href="Qlty_Inspection_Header.html"><code>Qlty. Inspection Header</code></a>, <a href="Qlty_Inspection_Line.html"><code>Qlty. Inspection Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/26-kalite.md#qlty-inspection-result">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Qlty_Inspection_Result.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Date Compr. Register table: Date compression runs | Business Central</title>
+<meta name="description" content="Business Central table Date Compr. Register: Date compression runs. Descriptions and types of its 15 fields: No., Creation Date, Table Caption, Period Length, Ending Date, No. of New Records.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Date_Compr_Register.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Date_Compr_Register.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Date_Compr_Register.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Date Compr. Register", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Date_Compr_Register.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m0">Finance and General Ledger</a></nav>
+<h1><code>Date Compr. Register</code> table</h1>
+<p>Date compression runs. Part of the Finance and General Ledger module in the Business Central database.</p>
+<p class="not">Table number 87. SQL name: <code>[COMPANY NAME$Date Compr_ Register$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Date Compr_ Register]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Number that identifies the record</td><td>Integer</td></tr>
+<tr><td><code>Creation Date</code></td><td>Date created</td><td>Date</td></tr>
+<tr><td><code>Table Caption</code></td><td>Name of the table referred to; FlowField, not in SQL, calculated from AllObjWithCaption</td><td>Text (250)</td></tr>
+<tr><td><code>Period Length</code></td><td>Period length (0 Day, 1 Week, 2 Month, 3 Quarter, 4 Year, 5 Period)</td><td>Option</td></tr>
+<tr><td><code>Ending Date</code></td><td>Last day it is valid or takes place</td><td>Date</td></tr>
+<tr><td><code>No. of New Records</code></td><td>Number of new records created</td><td>Integer</td></tr>
+<tr><td><code>No. Records Deleted</code></td><td>Number of records deleted</td><td>Integer</td></tr>
+<tr><td><code>User ID</code></td><td>User the record belongs to or who created it</td><td>Code (50)</td></tr>
+<tr><td><code>Filter</code></td><td>Filter</td><td>Text (250)</td></tr>
+<tr><td><code>Starting Date</code></td><td>First day it is valid or takes place</td><td>Date</td></tr>
+<tr><td><code>Table ID</code></td><td>Number of the table referred to</td><td>Integer</td></tr>
+<tr><td><code>Register No.</code></td><td>Register number</td><td>Integer</td></tr>
+<tr><td><code>Source Code</code></td><td>Code of the process that created the entry</td><td>Code (10)</td></tr>
+<tr><td><code>Retain Field Contents</code></td><td>Protected field contents</td><td>Text (80)</td></tr>
+<tr><td><code>Retain Totals</code></td><td>Totals that are retained</td><td>Text (80)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>User ID</code></td><td><a href="User.html"><code>User</code></a></td><td>Matches User Name</td></tr>
+<tr><td><code>Register No.</code></td><td><a href="G_L_Register.html"><code>G/L Register</code></a></td><td>Matches No.; when Table ID = 17</td></tr>
+<tr><td><code>Register No.</code></td><td><a href="Item_Register.html"><code>Item Register</code></a></td><td>Matches No.; when Table ID = 32</td></tr>
+<tr><td><code>Register No.</code></td><td><a href="Resource_Register.html"><code>Resource Register</code></a></td><td>Matches No.; when Table ID = 203</td></tr>
+<tr><td><code>Register No.</code></td><td><a href="Job_Register.html"><code>Job Register</code></a></td><td>Matches No.; when Table ID = 169</td></tr>
+<tr><td><code>Register No.</code></td><td><a href="FA_Register.html"><code>FA Register</code></a></td><td>Matches No.; when Table ID = 5601</td></tr>
+<tr><td><code>Register No.</code></td><td><a href="Insurance_Register.html"><code>Insurance Register</code></a></td><td>Matches No.; when Table ID = 5629</td></tr>
+<tr><td><code>Register No.</code></td><td><a href="Warehouse_Register.html"><code>Warehouse Register</code></a></td><td>Matches No.; when Table ID = 7312</td></tr>
+<tr><td><code>Source Code</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/01-finans.md#date-compr-register">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Date_Compr_Register.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Family table: Production families (items produced together) | Business Central</title>
+<meta name="description" content="Business Central table Family: Production families (items produced together). Descriptions and types of its 7 fields: No., Description, Description 2, Search Name, Blocked, Last Date Modified.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Family.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Family.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Family.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Family", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Family.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m9">Production and Assembly</a></nav>
+<h1><code>Family</code> table</h1>
+<p>Production families (items produced together). Part of the Production and Assembly module in the Business Central database.</p>
+<p class="not">Table number 99000773. SQL name: <code>[COMPANY NAME$Family$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Family]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Number that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Description 2</code></td><td>Second description line</td><td>Text (50)</td></tr>
+<tr><td><code>Search Name</code></td><td>Alternative name used when searching</td><td>Code (100)</td></tr>
+<tr><td><code>Blocked</code></td><td>Not allowed to be used in new transactions</td><td>Boolean</td></tr>
+<tr><td><code>Last Date Modified</code></td><td>Date last changed</td><td>Date</td></tr>
+<tr><td><code>Routing No.</code></td><td>Routing (list of operations) used in production</td><td>Code (20)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Routing No.</code></td><td><a href="Routing_Header.html"><code>Routing Header</code></a></td><td>Matches No.</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Warehouse_Activity_Header.html"><code>Warehouse Activity Header</code></a>, <a href="Warehouse_Activity_Line.html"><code>Warehouse Activity Line</code></a>, <a href="Registered_Whse_Activity_Line.html"><code>Registered Whse. Activity Line</code></a>, <a href="Warehouse_Request.html"><code>Warehouse Request</code></a>, <a href="Posted_Invt_Pick_Header.html"><code>Posted Invt. Pick Header</code></a>, <a href="Posted_Invt_Pick_Line.html"><code>Posted Invt. Pick Line</code></a>, <a href="Posted_Invt_Put_away_Header.html"><code>Posted Invt. Put-away Header</code></a>, <a href="Posted_Invt_Put_away_Line.html"><code>Posted Invt. Put-away Line</code></a>, <a href="Registered_Invt_Movement_Hdr_.html"><code>Registered Invt. Movement Hdr.</code></a>, <a href="Registered_Invt_Movement_Line.html"><code>Registered Invt. Movement Line</code></a>, <a href="Production_Order.html"><code>Production Order</code></a>, <a href="Family_Line.html"><code>Family Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/10-uretim.md#family">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Family.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

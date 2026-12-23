@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shpfy Refund Header table: Shopify refund headers | Business Central</title>
+<meta name="description" content="Business Central table Shpfy Refund Header: Shopify refund headers. Descriptions and types of its 24 fields: Refund Id, Order Id, Created At, Updated At, Return Id, Total Refunded Amount.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Shpfy_Refund_Header.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Shpfy_Refund_Header.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Shpfy_Refund_Header.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Shpfy Refund Header", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Shpfy_Refund_Header.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m23">Shopify Connector</a></nav>
+<h1><code>Shpfy Refund Header</code> table</h1>
+<p>Shopify refund headers. Part of the Shopify Connector module in the Business Central database.</p>
+<p class="not">Table number 30142. SQL name: <code>[COMPANY NAME$Shpfy Refund Header$ec255f57-31d0-4ca2-b751-f2fa7c745abb]</code> (Shopify Connector app).</p>
+<p>Primary key: <code>Refund Id</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Refund Id</code></td><td>Refund ID</td><td>BigInteger</td></tr>
+<tr><td><code>Order Id</code></td><td>Order ID in Shopify</td><td>BigInteger</td></tr>
+<tr><td><code>Created At</code></td><td>Date and time created</td><td>DateTime</td></tr>
+<tr><td><code>Updated At</code></td><td>Time last updated in Shopify</td><td>DateTime</td></tr>
+<tr><td><code>Return Id</code></td><td>Return ID</td><td>BigInteger</td></tr>
+<tr><td><code>Total Refunded Amount</code></td><td>Total amount refunded</td><td>Decimal</td></tr>
+<tr><td><code>Pres. Tot. Refunded Amount</code></td><td>Total amount refunded, in the currency shown to the customer</td><td>Decimal</td></tr>
+<tr><td><code>Note</code></td><td>Free text note</td><td>Blob</td></tr>
+<tr><td><code>Shop Code</code></td><td>Shopify shop it belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Has Processing Error</code></td><td>Has processing errors</td><td>Boolean</td></tr>
+<tr><td><code>Last Error Description</code></td><td>Description of the last error</td><td>Blob</td></tr>
+<tr><td><code>Last Error Call Stack</code></td><td>Call stack of the last error</td><td>Blob</td></tr>
+<tr><td><code>Sell-to Customer No.</code></td><td>Number of the customer that placed the order; FlowField, not in SQL, calculated from Shpfy Order Header</td><td>Code (20)</td></tr>
+<tr><td><code>Bill-to Customer No.</code></td><td>Number of the customer that is billed; FlowField, not in SQL, calculated from Shpfy Order Header</td><td>Code (20)</td></tr>
+<tr><td><code>Sell-to Customer Name</code></td><td>Sell-to customer: customer name; FlowField, not in SQL, calculated from Shpfy Order Header</td><td>Text (50)</td></tr>
+<tr><td><code>Bill-to Customer Name</code></td><td>Bill-to customer: customer name; FlowField, not in SQL, calculated from Shpfy Order Header</td><td>Text (50)</td></tr>
+<tr><td><code>Shopify Order No.</code></td><td>Shopify order number; FlowField, not in SQL, calculated from Shpfy Order Header</td><td>Text (50)</td></tr>
+<tr><td><code>Return No.</code></td><td>Return number; FlowField, not in SQL, calculated from Shpfy Return Header</td><td>Text (30)</td></tr>
+<tr><td><code>Is Processed</code></td><td>Processed; FlowField, not in SQL, calculated from Shpfy Doc. Link To Doc.</td><td>Boolean</td></tr>
+<tr><td><code>Currency Code</code></td><td>Currency code (blank: local currency)</td><td>Code (10)</td></tr>
+<tr><td><code>Presentment Currency Code</code></td><td>Currency shown to the customer</td><td>Code (10)</td></tr>
+<tr><td><code>Tax Area Code</code></td><td>Sales tax area (US and Canada); FlowField, not in SQL, calculated from Shpfy Order Header</td><td>Code (20)</td></tr>
+<tr><td><code>Tax Liable</code></td><td>Whether it is liable for sales tax; FlowField, not in SQL, calculated from Shpfy Order Header</td><td>Boolean</td></tr>
+<tr><td><code>Tax Exempt</code></td><td>Exempt from tax; FlowField, not in SQL, calculated from Shpfy Order Header</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Sales_Cr_Memo_Header.html"><code>Sales Cr.Memo Header</code></a>, <a href="Sales_Cr_Memo_Line.html"><code>Sales Cr.Memo Line</code></a>, <a href="Return_Receipt_Header.html"><code>Return Receipt Header</code></a>, <a href="Return_Receipt_Line.html"><code>Return Receipt Line</code></a>, <a href="Shpfy_Refund_Line.html"><code>Shpfy Refund Line</code></a>, <a href="Shpfy_Refund_Shipping_Line.html"><code>Shpfy Refund Shipping Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/24-shopify.md#shpfy-refund-header">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Shpfy_Refund_Header.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

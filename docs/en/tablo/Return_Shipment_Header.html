@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Return Shipment Header table: Posted return shipment headers (returns to vendors) | Business Central</title>
+<meta name="description" content="Business Central table Return Shipment Header: Posted return shipment headers (returns to vendors). Descriptions and types of its 89 fields: Buy-from Vendor No., No., Pay-to Vendor No., Pay-to Name, Pay-to Name 2, Pay-to Address.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Return_Shipment_Header.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Return_Shipment_Header.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Return_Shipment_Header.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Return Shipment Header", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Return_Shipment_Header.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m5">Purchasing</a></nav>
+<h1><code>Return Shipment Header</code> table</h1>
+<p>Posted return shipment headers (returns to vendors). Part of the Purchasing module in the Business Central database.</p>
+<p class="not">Table number 6650. SQL name: <code>[COMPANY NAME$Return Shipment Header$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Return Shipment Header]</code> in NAV (if that version has it).</p>
+<p class="not">Fields added by official extensions are at the end of the list; they exist only if the extension is installed. In SQL, the app ID is appended to the column name: Withholding Tax <code>$c31ee575-3fc7-4388-98ee-d75aa2fc5f87</code>.</p>
+<p>Primary key: <code>No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Buy-from Vendor No.</code></td><td>Number of the vendor the order was placed with</td><td>Code (20)</td></tr>
+<tr><td><code>No.</code></td><td>Number that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Pay-to Vendor No.</code></td><td>Number of the vendor that is paid</td><td>Code (20)</td></tr>
+<tr><td><code>Pay-to Name</code></td><td>Pay-to vendor: name</td><td>Text (100)</td></tr>
+<tr><td><code>Pay-to Name 2</code></td><td>Pay-to vendor: second name line</td><td>Text (50)</td></tr>
+<tr><td><code>Pay-to Address</code></td><td>Pay-to vendor: street address</td><td>Text (100)</td></tr>
+<tr><td><code>Pay-to Address 2</code></td><td>Pay-to vendor: second address line</td><td>Text (50)</td></tr>
+<tr><td><code>Pay-to City</code></td><td>Pay-to vendor: city</td><td>Text (30)</td></tr>
+<tr><td><code>Pay-to Contact</code></td><td>Pay-to vendor: contact</td><td>Text (100)</td></tr>
+<tr><td><code>Your Reference</code></td><td>The other party&#x27;s reference</td><td>Text (35)</td></tr>
+<tr><td><code>Ship-to Code</code></td><td>Ship-to address code</td><td>Code (10)</td></tr>
+<tr><td><code>Ship-to Name</code></td><td>Ship-to address: name</td><td>Text (100)</td></tr>
+<tr><td><code>Ship-to Name 2</code></td><td>Ship-to address: second name line</td><td>Text (50)</td></tr>
+<tr><td><code>Ship-to Address</code></td><td>Ship-to address: street address</td><td>Text (100)</td></tr>
+<tr><td><code>Ship-to Address 2</code></td><td>Ship-to address: second address line</td><td>Text (50)</td></tr>
+<tr><td><code>Ship-to City</code></td><td>Ship-to address: city</td><td>Text (30)</td></tr>
+<tr><td><code>Ship-to Contact</code></td><td>Ship-to address: contact</td><td>Text (100)</td></tr>
+<tr><td><code>Posting Date</code></td><td>Date the entry is posted on</td><td>Date</td></tr>
+<tr><td><code>Expected Receipt Date</code></td><td>Date the goods are expected to arrive</td><td>Date</td></tr>
+<tr><td><code>Posting Description</code></td><td>Description copied to the posted entries</td><td>Text (100)</td></tr>
+<tr><td><code>Payment Terms Code</code></td><td>Terms that set the due date and payment discount</td><td>Code (10)</td></tr>
+<tr><td><code>Due Date</code></td><td>Date the payment or delivery is due</td><td>Date</td></tr>
+<tr><td><code>Payment Discount %</code></td><td>Discount percentage for early payment</td><td>Decimal</td></tr>
+<tr><td><code>Pmt. Discount Date</code></td><td>Date until which the payment discount applies</td><td>Date</td></tr>
+<tr><td><code>Shipment Method Code</code></td><td>Delivery terms (Incoterms) code</td><td>Code (10)</td></tr>
+<tr><td><code>Location Code</code></td><td>Location (warehouse) code</td><td>Code (10)</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td>Value code of shortcut dimension 1</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td>Value code of shortcut dimension 2</td><td>Code (20)</td></tr>
+<tr><td><code>Vendor Posting Group</code></td><td>Group that decides the payables account</td><td>Code (20)</td></tr>
+<tr><td><code>Currency Code</code></td><td>Currency code (blank: local currency)</td><td>Code (10)</td></tr>
+<tr><td><code>Currency Factor</code></td><td>Currency factor (foreign amount / local amount)</td><td>Decimal</td></tr>
+<tr><td><code>Invoice Disc. Code</code></td><td>Invoice discount code</td><td>Code (20)</td></tr>
+<tr><td><code>Language Code</code></td><td>Language used for texts and documents</td><td>Code (10)</td></tr>
+<tr><td><code>Format Region</code></td><td>Region for number and date formats</td><td>Text (80)</td></tr>
+<tr><td><code>Purchaser Code</code></td><td>Purchaser responsible</td><td>Code (20)</td></tr>
+<tr><td><code>Comment</code></td><td>Has comments; FlowField, not in SQL, calculated from Purch. Comment Line</td><td>Boolean</td></tr>
+<tr><td><code>No. Printed</code></td><td>Number of times printed</td><td>Integer</td></tr>
+<tr><td><code>On Hold</code></td><td>On hold mark</td><td>Code (3)</td></tr>
+<tr><td><code>Applies-to Doc. Type</code></td><td>Type of the document to apply to (0 blank, 1 Payment, 2 Invoice, 3 Credit Memo, 4 Finance Charge Memo, 5 Reminder, 6 Refund)</td><td>Enum</td></tr>
+<tr><td><code>Applies-to Doc. No.</code></td><td>Number of the document to apply to</td><td>Code (20)</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td>Balancing account number</td><td>Code (20)</td></tr>
+<tr><td><code>VAT Registration No.</code></td><td>VAT registration number (tax number)</td><td>Text (20)</td></tr>
+<tr><td><code>Sell-to Customer No.</code></td><td>Number of the customer that placed the order</td><td>Code (20)</td></tr>
+<tr><td><code>Reason Code</code></td><td>Code that explains why the entry was made</td><td>Code (10)</td></tr>
+<tr><td><code>Gen. Bus. Posting Group</code></td><td>General business posting group</td><td>Code (20)</td></tr>
+<tr><td><code>Transaction Type</code></td><td>Transaction type (Intrastat)</td><td>Code (10)</td></tr>
+<tr><td><code>Transport Method</code></td><td>Transport method (Intrastat)</td><td>Code (10)</td></tr>
+<tr><td><code>VAT Country/Region Code</code></td><td>Country or region that decides the VAT treatment</td><td>Code (10)</td></tr>
+<tr><td><code>Buy-from Vendor Name</code></td><td>Buy-from vendor: vendor name</td><td>Text (100)</td></tr>
+<tr><td><code>Buy-from Vendor Name 2</code></td><td>Buy-from vendor: second line of the vendor name</td><td>Text (50)</td></tr>
+<tr><td><code>Buy-from Address</code></td><td>Buy-from vendor: street address</td><td>Text (100)</td></tr>
+<tr><td><code>Buy-from Address 2</code></td><td>Buy-from vendor: second address line</td><td>Text (50)</td></tr>
+<tr><td><code>Buy-from City</code></td><td>Buy-from vendor: city</td><td>Text (30)</td></tr>
+<tr><td><code>Buy-from Contact</code></td><td>Buy-from vendor: contact</td><td>Text (100)</td></tr>
+<tr><td><code>Pay-to Post Code</code></td><td>Pay-to vendor: postal code</td><td>Code (20)</td></tr>
+<tr><td><code>Pay-to County</code></td><td>Pay-to vendor: county or state</td><td>Text (30)</td></tr>
+<tr><td><code>Pay-to Country/Region Code</code></td><td>Pay-to vendor: country/region code</td><td>Code (10)</td></tr>
+<tr><td><code>Buy-from Post Code</code></td><td>Buy-from vendor: postal code</td><td>Code (20)</td></tr>
+<tr><td><code>Buy-from County</code></td><td>Buy-from vendor: county or state</td><td>Text (30)</td></tr>
+<tr><td><code>Buy-from Country/Region Code</code></td><td>Buy-from vendor: country/region code</td><td>Code (10)</td></tr>
+<tr><td><code>Ship-to Post Code</code></td><td>Ship-to address: postal code</td><td>Code (20)</td></tr>
+<tr><td><code>Ship-to County</code></td><td>Ship-to address: county or state</td><td>Text (30)</td></tr>
+<tr><td><code>Ship-to Country/Region Code</code></td><td>Ship-to address: country/region code</td><td>Code (10)</td></tr>
+<tr><td><code>Bal. Account Type</code></td><td>Balancing account type (0 G/L Account, 1 Bank Account)</td><td>Enum</td></tr>
+<tr><td><code>Order Address Code</code></td><td>Alternative address of the vendor for orders</td><td>Code (10)</td></tr>
+<tr><td><code>Entry Point</code></td><td>Port or airport the goods enter the country through</td><td>Code (10)</td></tr>
+<tr><td><code>Correction</code></td><td>Corrective entry (debit/credit posted with a negative amount)</td><td>Boolean</td></tr>
+<tr><td><code>Document Date</code></td><td>Date on the document itself</td><td>Date</td></tr>
+<tr><td><code>Area</code></td><td>Area (Intrastat)</td><td>Code (10)</td></tr>
+<tr><td><code>Transaction Specification</code></td><td>Transaction specification (Intrastat)</td><td>Code (10)</td></tr>
+<tr><td><code>Payment Method Code</code></td><td>How it is paid: cash, bank transfer, check</td><td>Code (10)</td></tr>
+<tr><td><code>No. Series</code></td><td>Number series the number was taken from</td><td>Code (20)</td></tr>
+<tr><td><code>User ID</code></td><td>User the record belongs to or who created it</td><td>Code (50)</td></tr>
+<tr><td><code>Source Code</code></td><td>Code of the process that created the entry</td><td>Code (10)</td></tr>
+<tr><td><code>Tax Area Code</code></td><td>Sales tax area (US and Canada)</td><td>Code (20)</td></tr>
+<tr><td><code>Tax Liable</code></td><td>Whether it is liable for sales tax</td><td>Boolean</td></tr>
+<tr><td><code>VAT Bus. Posting Group</code></td><td>VAT business posting group</td><td>Code (20)</td></tr>
+<tr><td><code>VAT Base Discount %</code></td><td>Discount deducted before VAT is calculated</td><td>Decimal</td></tr>
+<tr><td><code>Ship-to Phone No.</code></td><td>Ship-to address: phone</td><td>Text (30)</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td>Dimension set number</td><td>Integer</td></tr>
+<tr><td><code>Campaign No.</code></td><td>Marketing campaign it is linked to</td><td>Code (20)</td></tr>
+<tr><td><code>Buy-from Contact No.</code></td><td>Buy-from vendor: contact number</td><td>Code (20)</td></tr>
+<tr><td><code>Pay-to Contact No.</code></td><td>Pay-to vendor: contact number</td><td>Code (20)</td></tr>
+<tr><td><code>Responsibility Center</code></td><td>Branch or unit responsible for the record</td><td>Code (10)</td></tr>
+<tr><td><code>Vendor Authorization No.</code></td><td>Return authorization number from the vendor</td><td>Code (35)</td></tr>
+<tr><td><code>Return Order No.</code></td><td>Return order it belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Return Order No. Series</code></td><td>Number series for return orders</td><td>Code (20)</td></tr>
+<tr><td><code>Price Calculation Method</code></td><td>Price calculation method (0 blank, 1 Lowest Price)</td><td>Enum</td></tr>
+<tr><td><code>Wthldg. Tax Bus. Post. Group</code></td><td>Withholding tax business posting group; added by Withholding Tax</td><td>Code (20)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Buy-from Vendor No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Pay-to Vendor No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Pay-to City</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>Matches City; when Pay-to Country/Region Code = &#x27;&#x27;</td></tr>
+<tr><td><code>Ship-to Code</code></td><td><a href="Ship_to_Address.html"><code>Ship-to Address</code></a></td><td>Matches Code; Customer No. = Sell-to Customer No.</td></tr>
+<tr><td><code>Ship-to City</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>Matches City; when Ship-to Country/Region Code = &#x27;&#x27;</td></tr>
+<tr><td><code>Payment Terms Code</code></td><td><a href="Payment_Terms.html"><code>Payment Terms</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Shipment Method Code</code></td><td><a href="Shipment_Method.html"><code>Shipment Method</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 1</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 2</td></tr>
+<tr><td><code>Vendor Posting Group</code></td><td><a href="Vendor_Posting_Group.html"><code>Vendor Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Language Code</code></td><td><a href="Language.html"><code>Language</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Purchaser Code</code></td><td><a href="Salesperson_Purchaser.html"><code>Salesperson/Purchaser</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.; when Bal. Account Type = G/L Account</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="Bank_Account.html"><code>Bank Account</code></a></td><td>Matches No.; when Bal. Account Type = Bank Account</td></tr>
+<tr><td><code>Sell-to Customer No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Reason Code</code></td><td><a href="Reason_Code.html"><code>Reason Code</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Gen. Bus. Posting Group</code></td><td><a href="Gen_Business_Posting_Group.html"><code>Gen. Business Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Transaction Type</code></td><td><a href="Transaction_Type.html"><code>Transaction Type</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Transport Method</code></td><td><a href="Transport_Method.html"><code>Transport Method</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>VAT Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Buy-from City</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>Matches City; when Buy-from Country/Region Code = &#x27;&#x27;</td></tr>
+<tr><td><code>Pay-to Post Code</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>Matches the key; when Pay-to Country/Region Code = &#x27;&#x27;</td></tr>
+<tr><td><code>Pay-to Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Buy-from Post Code</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>Matches the key; when Buy-from Country/Region Code = &#x27;&#x27;</td></tr>
+<tr><td><code>Buy-from Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Ship-to Post Code</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>Matches the key; when Ship-to Country/Region Code = &#x27;&#x27;</td></tr>
+<tr><td><code>Ship-to Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Order Address Code</code></td><td><a href="Order_Address.html"><code>Order Address</code></a></td><td>Matches Code; Vendor No. = Buy-from Vendor No.</td></tr>
+<tr><td><code>Entry Point</code></td><td><a href="Entry_Exit_Point.html"><code>Entry/Exit Point</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Area</code></td><td><a href="Area.html"><code>Area</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Transaction Specification</code></td><td><a href="Transaction_Specification.html"><code>Transaction Specification</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Payment Method Code</code></td><td><a href="Payment_Method.html"><code>Payment Method</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>User ID</code></td><td><a href="User.html"><code>User</code></a></td><td>Matches User Name</td></tr>
+<tr><td><code>Source Code</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Tax Area Code</code></td><td><a href="Tax_Area.html"><code>Tax Area</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>VAT Bus. Posting Group</code></td><td><a href="VAT_Business_Posting_Group.html"><code>VAT Business Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Matches Dimension Set ID</td></tr>
+<tr><td><code>Campaign No.</code></td><td><a href="Campaign.html"><code>Campaign</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Buy-from Contact No.</code></td><td><a href="Contact.html"><code>Contact</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Pay-to Contact No.</code></td><td><a href="Contact.html"><code>Contact</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Responsibility Center</code></td><td><a href="Responsibility_Center.html"><code>Responsibility Center</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Return Order No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Wthldg. Tax Bus. Post. Group</code></td><td><a href="Wthldg_Tax_Bus_Post_Group.html"><code>Wthldg. Tax Bus. Post. Group</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Purchase_Header.html"><code>Purchase Header</code></a>, <a href="Return_Shipment_Line.html"><code>Return Shipment Line</code></a>, <a href="Purchase_Header_Archive.html"><code>Purchase Header Archive</code></a>, <a href="Item_Charge_Assignment_Purch_.html"><code>Item Charge Assignment (Purch)</code></a>, <a href="Posted_Invt_Pick_Header.html"><code>Posted Invt. Pick Header</code></a>, <a href="Posted_Invt_Put_away_Header.html"><code>Posted Invt. Put-away Header</code></a>, <a href="Registered_Invt_Movement_Hdr_.html"><code>Registered Invt. Movement Hdr.</code></a>, <a href="Certificate_of_Supply.html"><code>Certificate of Supply</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/06-satinalma.md#return-shipment-header">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Return_Shipment_Header.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

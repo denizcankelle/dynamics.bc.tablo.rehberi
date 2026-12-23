@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fixed Asset table: Fixed asset card | Business Central</title>
+<meta name="description" content="Business Central table Fixed Asset: Fixed asset card. Descriptions and types of its 46 fields: No., Description, Search Description, Description 2, FA Class Code, FA Subclass Code.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Fixed_Asset.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Fixed_Asset.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Fixed_Asset.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Fixed Asset", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Fixed_Asset.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m12">Fixed Assets</a></nav>
+<h1><code>Fixed Asset</code> table</h1>
+<p>Fixed asset card. Part of the Fixed Assets module in the Business Central database.</p>
+<p class="not">Table number 5600. SQL name: <code>[COMPANY NAME$Fixed Asset$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Fixed Asset]</code> in NAV (if that version has it).</p>
+<p class="not">Fields added by official extensions are at the end of the list; they exist only if the extension is installed. In SQL, the app ID is appended to the column name: Sustainability <code>$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af</code>; Intrastat Core <code>$70912191-3c4c-49fc-a1de-bc6ea1ac9da6</code>; Withholding Tax <code>$c31ee575-3fc7-4388-98ee-d75aa2fc5f87</code>; Excise Taxes <code>$a7bd3b4e-5469-4185-88b5-06745dd4c153</code>.</p>
+<p>Primary key: <code>No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Fixed asset number</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Search Description</code></td><td>Alternative description used when searching</td><td>Code (100)</td></tr>
+<tr><td><code>Description 2</code></td><td>Second description line</td><td>Text (50)</td></tr>
+<tr><td><code>FA Class Code</code></td><td>Fixed asset class code</td><td>Code (10)</td></tr>
+<tr><td><code>FA Subclass Code</code></td><td>Fixed asset subclass code</td><td>Code (10)</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td>Value code of global dimension 1</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td>Value code of global dimension 2</td><td>Code (20)</td></tr>
+<tr><td><code>Location Code</code></td><td>Location (warehouse) code</td><td>Code (10)</td></tr>
+<tr><td><code>FA Location Code</code></td><td>Fixed asset location code</td><td>Code (10)</td></tr>
+<tr><td><code>Vendor No.</code></td><td>Number of the vendor card</td><td>Code (20)</td></tr>
+<tr><td><code>Main Asset/Component</code></td><td>Main asset or component (0 blank, 1 Main Asset, 2 Component)</td><td>Enum</td></tr>
+<tr><td><code>Component of Main Asset</code></td><td>Main asset it belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Budgeted Asset</code></td><td>Budgeted asset</td><td>Boolean</td></tr>
+<tr><td><code>Warranty Date</code></td><td>Warranty expiration date</td><td>Date</td></tr>
+<tr><td><code>Responsible Employee</code></td><td>Employee responsible</td><td>Code (20)</td></tr>
+<tr><td><code>Serial No.</code></td><td>Serial number of the individual unit</td><td>Text (50)</td></tr>
+<tr><td><code>Last Date Modified</code></td><td>Date last changed</td><td>Date</td></tr>
+<tr><td><code>Insured</code></td><td>Insured; FlowField, not in SQL, calculated from Ins. Coverage Ledger Entry</td><td>Boolean</td></tr>
+<tr><td><code>Comment</code></td><td>Has comments; FlowField, not in SQL, calculated from Comment Line</td><td>Boolean</td></tr>
+<tr><td><code>Blocked</code></td><td>Not allowed to be used in new transactions</td><td>Boolean</td></tr>
+<tr><td><code>Maintenance Vendor No.</code></td><td>Number of the vendor that does the maintenance</td><td>Code (20)</td></tr>
+<tr><td><code>Under Maintenance</code></td><td>Under maintenance</td><td>Boolean</td></tr>
+<tr><td><code>Next Service Date</code></td><td>Next maintenance date</td><td>Date</td></tr>
+<tr><td><code>Inactive</code></td><td>Not in use at the moment</td><td>Boolean</td></tr>
+<tr><td><code>FA Posting Date Filter</code></td><td>Filter on fixed asset posting date; FlowFilter, not in SQL</td><td>Date</td></tr>
+<tr><td><code>No. Series</code></td><td>Number series the number was taken from</td><td>Code (20)</td></tr>
+<tr><td><code>FA Posting Group</code></td><td>Fixed asset posting group</td><td>Code (20)</td></tr>
+<tr><td><code>Acquired</code></td><td>Acquired; FlowField, not in SQL, calculated from FA Depreciation Book</td><td>Boolean</td></tr>
+<tr><td><code>Image</code></td><td>Image (media)</td><td>Media</td></tr>
+<tr><td><code>FA Location Id</code></td><td>SystemId of the fixed asset location</td><td>Guid</td></tr>
+<tr><td><code>Responsible Employee Id</code></td><td>SystemId of the responsible employee</td><td>Guid</td></tr>
+<tr><td><code>Default Sust. Account</code></td><td>Default sustainability account; added by Sustainability</td><td>Code (20)</td></tr>
+<tr><td><code>Default CO2 Emission</code></td><td>Default CO2 emission; added by Sustainability</td><td>Decimal</td></tr>
+<tr><td><code>Default CH4 Emission</code></td><td>Default CH4 emission; added by Sustainability</td><td>Decimal</td></tr>
+<tr><td><code>Default N2O Emission</code></td><td>Default N2O emission; added by Sustainability</td><td>Decimal</td></tr>
+<tr><td><code>Exclude from Intrastat Report</code></td><td>Leave out of the Intrastat report; added by Intrastat Core</td><td>Boolean</td></tr>
+<tr><td><code>Tariff No.</code></td><td>Customs tariff number; added by Intrastat Core</td><td>Code (20)</td></tr>
+<tr><td><code>Country/Region of Origin Code</code></td><td>Country/region code of origin; added by Intrastat Core</td><td>Code (10)</td></tr>
+<tr><td><code>Gross Weight</code></td><td>Weight including packaging; added by Intrastat Core</td><td>Decimal</td></tr>
+<tr><td><code>Net Weight</code></td><td>Weight without packaging; added by Intrastat Core</td><td>Decimal</td></tr>
+<tr><td><code>Supplementary Unit of Measure</code></td><td>Supplementary unit of measure (Intrastat); added by Intrastat Core</td><td>Code (10)</td></tr>
+<tr><td><code>Wthldg. Tax Prod. Post. Group</code></td><td>Withholding tax product posting group; added by Withholding Tax</td><td>Code (20)</td></tr>
+<tr><td><code>Excise Tax Type</code></td><td>Excise tax type; added by Excise Taxes</td><td>Code (20)</td></tr>
+<tr><td><code>Quantity for Excise Tax</code></td><td>Taxable quantity; added by Excise Taxes</td><td>Decimal</td></tr>
+<tr><td><code>Excise Unit of Measure Code</code></td><td>Unit of measure for the taxable quantity; added by Excise Taxes</td><td>Code (10)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>FA Class Code</code></td><td><a href="FA_Class.html"><code>FA Class</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>FA Subclass Code</code></td><td><a href="FA_Subclass.html"><code>FA Subclass</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 1</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 2</td></tr>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>FA Location Code</code></td><td><a href="FA_Location.html"><code>FA Location</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Vendor No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Component of Main Asset</code></td><td><a href="Fixed_Asset.html"><code>Fixed Asset</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Responsible Employee</code></td><td><a href="Employee.html"><code>Employee</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Maintenance Vendor No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>FA Posting Group</code></td><td><a href="FA_Posting_Group.html"><code>FA Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>FA Location Id</code></td><td><a href="FA_Location.html"><code>FA Location</code></a></td><td>Matches SystemId</td></tr>
+<tr><td><code>Responsible Employee Id</code></td><td><a href="Employee.html"><code>Employee</code></a></td><td>Matches SystemId</td></tr>
+<tr><td><code>Default Sust. Account</code></td><td><a href="Sustainability_Account.html"><code>Sustainability Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Tariff No.</code></td><td><a href="Tariff_Number.html"><code>Tariff Number</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Country/Region of Origin Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Supplementary Unit of Measure</code></td><td><a href="Unit_of_Measure.html"><code>Unit of Measure</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Wthldg. Tax Prod. Post. Group</code></td><td><a href="Wthldg_Tax_Prod_Post_Group.html"><code>Wthldg. Tax Prod. Post. Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Excise Tax Type</code></td><td><a href="Excise_Tax_Type.html"><code>Excise Tax Type</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Excise Unit of Measure Code</code></td><td><a href="Unit_of_Measure.html"><code>Unit of Measure</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="G_L_Entry.html"><code>G/L Entry</code></a>, <a href="Gen_Journal_Line.html"><code>Gen. Journal Line</code></a>, <a href="Gen_Journal_Batch.html"><code>Gen. Journal Batch</code></a>, <a href="Gen_Journal_Template.html"><code>Gen. Journal Template</code></a>, <a href="Posted_Gen_Journal_Batch.html"><code>Posted Gen. Journal Batch</code></a>, <a href="Posted_Gen_Journal_Line.html"><code>Posted Gen. Journal Line</code></a>, <a href="Standard_General_Journal_Line.html"><code>Standard General Journal Line</code></a>, <a href="Reversal_Entry.html"><code>Reversal Entry</code></a>, <a href="Cust_Ledger_Entry.html"><code>Cust. Ledger Entry</code></a>, <a href="Vendor_Ledger_Entry.html"><code>Vendor Ledger Entry</code></a>, <a href="Bank_Account_Ledger_Entry.html"><code>Bank Account Ledger Entry</code></a>, <a href="Check_Ledger_Entry.html"><code>Check Ledger Entry</code></a>, <a href="Bank_Acc_Reconciliation_Line.html"><code>Bank Acc. Reconciliation Line</code></a>, <a href="Applied_Payment_Entry.html"><code>Applied Payment Entry</code></a>, <a href="Posted_Payment_Recon_Line.html"><code>Posted Payment Recon. Line</code></a>, <a href="Sales_Line.html"><code>Sales Line</code></a>, <a href="Sales_Shipment_Line.html"><code>Sales Shipment Line</code></a>, <a href="Sales_Invoice_Line.html"><code>Sales Invoice Line</code></a>, <a href="Sales_Cr_Memo_Line.html"><code>Sales Cr.Memo Line</code></a>, <a href="Return_Receipt_Line.html"><code>Return Receipt Line</code></a>, <a href="Sales_Line_Archive.html"><code>Sales Line Archive</code></a>, <a href="Standard_Sales_Line.html"><code>Standard Sales Line</code></a>, <a href="Purchase_Line.html"><code>Purchase Line</code></a>, <a href="Purch_Rcpt_Line.html"><code>Purch. Rcpt. Line</code></a>, <a href="Purch_Inv_Line.html"><code>Purch. Inv. Line</code></a>, <a href="Purch_Cr_Memo_Line.html"><code>Purch. Cr. Memo Line</code></a>, <a href="Return_Shipment_Line.html"><code>Return Shipment Line</code></a>, <a href="Purchase_Line_Archive.html"><code>Purchase Line Archive</code></a>, <a href="Standard_Purchase_Line.html"><code>Standard Purchase Line</code></a>, <a href="Invt_Document_Line.html"><code>Invt. Document Line</code></a>, <a href="Invt_Shipment_Line.html"><code>Invt. Shipment Line</code></a>, <a href="FA_Ledger_Entry.html"><code>FA Ledger Entry</code></a>, <a href="FA_Depreciation_Book.html"><code>FA Depreciation Book</code></a>, <a href="FA_Journal_Line.html"><code>FA Journal Line</code></a>, <a href="FA_Reclass_Journal_Line.html"><code>FA Reclass. Journal Line</code></a>, <a href="Main_Asset_Component.html"><code>Main Asset Component</code></a>, <a href="Maintenance_Ledger_Entry.html"><code>Maintenance Ledger Entry</code></a>, <a href="Maintenance_Registration.html"><code>Maintenance Registration</code></a>, <a href="Ins_Coverage_Ledger_Entry.html"><code>Ins. Coverage Ledger Entry</code></a>, <a href="Insurance_Journal_Line.html"><code>Insurance Journal Line</code></a>, <a href="Total_Value_Insured.html"><code>Total Value Insured</code></a>, <a href="Employee_Ledger_Entry.html"><code>Employee Ledger Entry</code></a>, <a href="Cash_Flow_Forecast_Entry.html"><code>Cash Flow Forecast Entry</code></a>, <a href="Cash_Flow_Worksheet_Line.html"><code>Cash Flow Worksheet Line</code></a>, <a href="Comment_Line.html"><code>Comment Line</code></a>, <a href="E_Document_Purchase_Line.html"><code>E-Document Purchase Line</code></a>, <a href="E_Document_Line_Mapping.html"><code>E-Document Line Mapping</code></a>, <a href="E_Document_Sales_Line.html"><code>E-Document Sales Line</code></a>, <a href="Sust_Excise_Jnl_Line.html"><code>Sust. Excise Jnl. Line</code></a>, <a href="Sust_Excise_Taxes_Trans_Log.html"><code>Sust. Excise Taxes Trans. Log</code></a>, <a href="Sustainability_Value_Entry.html"><code>Sustainability Value Entry</code></a>, <a href="Expense_Report_Line.html"><code>Expense Report Line</code></a>, <a href="Posted_Expense_Report_Line.html"><code>Posted Expense Report Line</code></a>, <a href="Intrastat_Report_Line.html"><code>Intrastat Report Line</code></a>, <a href="Excise_Tax_Rate.html"><code>Excise Tax Rate</code></a>, <a href="Excise_Tax_Item_FA_Rate.html"><code>Excise Tax Item/FA Rate</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/13-duran-varlik.md#fixed-asset">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Fixed_Asset.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>E-Doc. Service Supported Type table: Document types supported by the service | Business Central</title>
+<meta name="description" content="Business Central table E-Doc. Service Supported Type: Document types supported by the service. Descriptions and types of its 5 fields: E-Document Service Code, Source Document Type, Direction, Profile Id, Profile Name.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/E_Doc_Service_Supported_Type.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/E_Doc_Service_Supported_Type.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/E_Doc_Service_Supported_Type.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "E-Doc. Service Supported Type", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/E_Doc_Service_Supported_Type.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m21">Electronic Documents</a></nav>
+<h1><code>E-Doc. Service Supported Type</code> table</h1>
+<p>Document types supported by the service. Part of the Electronic Documents module in the Business Central database.</p>
+<p class="not">Table number 6122. SQL name: <code>[COMPANY NAME$E-Doc_ Service Supported Type$e1d97edc-c239-46b4-8d84-6368bdf67c8b]</code> (E-Document Core app).</p>
+<p class="not">Fields added by official extensions are at the end of the list; they exist only if the extension is installed. In SQL, the app ID is appended to the column name: E-Document Connector - SignUp <code>$b56171bd-9a8e-47ad-a527-99f476d5af83</code>.</p>
+<p>Primary key: <code>E-Document Service Code, Source Document Type</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>E-Document Service Code</code></td><td>E-document service code</td><td>Code (20)</td></tr>
+<tr><td><code>Source Document Type</code></td><td>Type of the source document</td><td>Enum</td></tr>
+<tr><td><code>Direction</code></td><td>Direction (0 Both, 1 Outgoing, 2 Incoming)</td><td>Enum</td></tr>
+<tr><td><code>Profile Id</code></td><td>Profile ID; added by E-Document Connector - SignUp</td><td>Integer</td></tr>
+<tr><td><code>Profile Name</code></td><td>Profile name; FlowField, not in SQL, calculated from SignUp Metadata Profile; added by E-Document Connector - SignUp</td><td>Text (250)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>E-Document Service Code</code></td><td><a href="E_Document_Service.html"><code>E-Document Service</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Profile Id</code></td><td><a href="SignUp_Metadata_Profile.html"><code>SignUp Metadata Profile</code></a></td><td>Matches Profile ID</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/22-e-belge.md#e-doc-service-supported-type">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/E_Doc_Service_Supported_Type.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

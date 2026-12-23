@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dimension table: Dimension definitions (department, project, region and so on) | Business Central</title>
+<meta name="description" content="Business Central table Dimension: Dimension definitions (department, project, region and so on). Descriptions and types of its 9 fields: Code, Name, Code Caption, Filter Caption, Description, Blocked.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Dimension.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Dimension.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Dimension.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Dimension", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Dimension.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m0">Finance and General Ledger</a></nav>
+<h1><code>Dimension</code> table</h1>
+<p>Dimension definitions (department, project, region and so on). Part of the Finance and General Ledger module in the Business Central database.</p>
+<p class="not">Table number 348. SQL name: <code>[COMPANY NAME$Dimension$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Dimension]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Code</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Code</code></td><td>Short code that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Name</code></td><td>Name shown for the record</td><td>Text (30)</td></tr>
+<tr><td><code>Code Caption</code></td><td>Caption of the code field</td><td>Text (80)</td></tr>
+<tr><td><code>Filter Caption</code></td><td>Caption of the filter field</td><td>Text (80)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Blocked</code></td><td>Not allowed to be used in new transactions</td><td>Boolean</td></tr>
+<tr><td><code>Consolidation Code</code></td><td>Consolidation code</td><td>Code (20)</td></tr>
+<tr><td><code>Map-to IC Dimension Code</code></td><td>Code of the mapped intercompany dimension</td><td>Code (20)</td></tr>
+<tr><td><code>Last Modified Date Time</code></td><td>Date and time last changed</td><td>DateTime</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Map-to IC Dimension Code</code></td><td><a href="IC_Dimension.html"><code>IC Dimension</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="General_Ledger_Setup.html"><code>General Ledger Setup</code></a>, <a href="G_L_Budget_Name.html"><code>G/L Budget Name</code></a>, <a href="Dimension_Value.html"><code>Dimension Value</code></a>, <a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a>, <a href="Default_Dimension.html"><code>Default Dimension</code></a>, <a href="Dimension_Combination.html"><code>Dimension Combination</code></a>, <a href="Dimension_Value_Combination.html"><code>Dimension Value Combination</code></a>, <a href="Dimension_Translation.html"><code>Dimension Translation</code></a>, <a href="Analysis_View.html"><code>Analysis View</code></a>, <a href="Analysis_View_Filter.html"><code>Analysis View Filter</code></a>, <a href="Gen_Jnl_Dim_Filter.html"><code>Gen. Jnl. Dim. Filter</code></a>, <a href="Dim_Correction_Change.html"><code>Dim Correction Change</code></a>, <a href="Dimensions_Template.html"><code>Dimensions Template</code></a>, <a href="Change_Global_Dim_Header.html"><code>Change Global Dim. Header</code></a>, <a href="Sales_Receivables_Setup.html"><code>Sales &amp; Receivables Setup</code></a>, <a href="Inventory_Setup.html"><code>Inventory Setup</code></a>, <a href="Item_Budget_Name.html"><code>Item Budget Name</code></a>, <a href="Item_Analysis_View.html"><code>Item Analysis View</code></a>, <a href="Item_Analysis_View_Filter.html"><code>Item Analysis View Filter</code></a>, <a href="Analysis_Line.html"><code>Analysis Line</code></a>, <a href="Job_Task_Dimension.html"><code>Job Task Dimension</code></a>, <a href="Cost_Accounting_Setup.html"><code>Cost Accounting Setup</code></a>, <a href="IC_Dimension.html"><code>IC Dimension</code></a>, <a href="IC_Dimension_Value.html"><code>IC Dimension Value</code></a>, <a href="Subscription_Contract_Setup.html"><code>Subscription Contract Setup</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/01-finans.md#dimension">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Dimension.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

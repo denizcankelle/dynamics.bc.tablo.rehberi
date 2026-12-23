@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Expense Report Header table: Open expense report headers | Business Central</title>
+<meta name="description" content="Business Central table Expense Report Header: Open expense report headers. Descriptions and types of its 62 fields: No., Expense User No., Expense User Name, Expense Report Date, Posting Date, Description.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Expense_Report_Header.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Expense_Report_Header.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Expense_Report_Header.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Expense Report Header", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Expense_Report_Header.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m27">Employee Expenses</a></nav>
+<h1><code>Expense Report Header</code> table</h1>
+<p>Open expense report headers. Part of the Employee Expenses module in the Business Central database.</p>
+<p class="not">Table number 6906. SQL name: <code>[COMPANY NAME$Expense Report Header$66efe10c-8033-403b-a86d-77c0887178ba]</code> (Expense Agent app).</p>
+<p>Primary key: <code>No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Number that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Expense User No.</code></td><td>Number of the user who incurred the expense</td><td>Code (20)</td></tr>
+<tr><td><code>Expense User Name</code></td><td>Name of the expense user</td><td>Text (100)</td></tr>
+<tr><td><code>Expense Report Date</code></td><td>Expense report date</td><td>Date</td></tr>
+<tr><td><code>Posting Date</code></td><td>Date the entry is posted on</td><td>Date</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Amount (LCY)</code></td><td>Amount, in local currency; FlowField, not in SQL, calculated from Expense Report Line</td><td>Decimal</td></tr>
+<tr><td><code>Non-Refundable Amount (LCY)</code></td><td>Non-refundable amount, in local currency; FlowField, not in SQL, calculated from Expense Report Line</td><td>Decimal</td></tr>
+<tr><td><code>Reimbursable Amount</code></td><td>Amount to reimburse; FlowField, not in SQL, calculated from Expense Report Line</td><td>Decimal</td></tr>
+<tr><td><code>Reimbursable Amount (LCY)</code></td><td>Amount to reimburse, in local currency; FlowField, not in SQL, calculated from Expense Report Line</td><td>Decimal</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td>Value code of shortcut dimension 1</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td>Value code of shortcut dimension 2</td><td>Code (20)</td></tr>
+<tr><td><code>Employee Posting Group</code></td><td>Group that decides the employee payables account</td><td>Code (20)</td></tr>
+<tr><td><code>Language Code</code></td><td>Language used for texts and documents</td><td>Code (10)</td></tr>
+<tr><td><code>Comment</code></td><td>Has comments</td><td>Boolean</td></tr>
+<tr><td><code>Reason Code</code></td><td>Code that explains why the entry was made</td><td>Code (10)</td></tr>
+<tr><td><code>No. Series</code></td><td>Number series the number was taken from</td><td>Code (20)</td></tr>
+<tr><td><code>Posting No. Series</code></td><td>Number series for posting</td><td>Code (20)</td></tr>
+<tr><td><code>Status</code></td><td>Stage the record is in (0 Open, 1 Pending Approval, 2 Released, 3 Approved, 4 Rejected, 5 Processed for Payment, 6 Completed, 7 Interim Approved)</td><td>Enum</td></tr>
+<tr><td><code>Anti-Corruption Attestation</code></td><td>Anti-corruption attestation</td><td>Boolean</td></tr>
+<tr><td><code>Anti-Corruption Description</code></td><td>Anti-corruption description</td><td>Text (100)</td></tr>
+<tr><td><code>Corrected</code></td><td>Corrected or adjusted</td><td>Boolean</td></tr>
+<tr><td><code>Responsibility Center</code></td><td>Branch or unit responsible for the record</td><td>Code (20)</td></tr>
+<tr><td><code>Reimbursement Currency Code</code></td><td>Reimbursement currency code</td><td>Code (10)</td></tr>
+<tr><td><code>Corrected Document No.</code></td><td>Number of the corrected document</td><td>Code (20)</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td>Dimension set number</td><td>Integer</td></tr>
+<tr><td><code>VAT Amount (LCY)</code></td><td>VAT amount, in local currency; FlowField, not in SQL, calculated from Expense Report Line</td><td>Decimal</td></tr>
+<tr><td><code>Amount without VAT (LCY)</code></td><td>Amount excluding VAT, in local currency; FlowField, not in SQL, calculated from Expense Report Line</td><td>Decimal</td></tr>
+<tr><td><code>Refundable Amount (LCY)</code></td><td>Refundable amount, in local currency; FlowField, not in SQL, calculated from Expense Report Line</td><td>Decimal</td></tr>
+<tr><td><code>Refundable Amount</code></td><td>Refundable amount; FlowField, not in SQL, calculated from Expense Report Line</td><td>Decimal</td></tr>
+<tr><td><code>VAT Bus. Posting Group</code></td><td>VAT business posting group</td><td>Code (20)</td></tr>
+<tr><td><code>Submission DateTime</code></td><td>Time it was sent for approval</td><td>DateTime</td></tr>
+<tr><td><code>Approved/Rejected DateTime</code></td><td>Time it was approved or rejected</td><td>DateTime</td></tr>
+<tr><td><code>Approved/Rejected By</code></td><td>Who approved or rejected it</td><td>Code (50)</td></tr>
+<tr><td><code>Approved/Rejected Exp.User No.</code></td><td>Number of the user who approved or rejected it</td><td>Code (50)</td></tr>
+<tr><td><code>Approved/Rejected Exp.UserName</code></td><td>Name of the user who approved or rejected it; FlowField, not in SQL, calculated from Expense User</td><td>Text (100)</td></tr>
+<tr><td><code>Approver Expense User No.</code></td><td>Number of the expense user who has to approve it</td><td>Code (20)</td></tr>
+<tr><td><code>Approver Expense User ID</code></td><td>Expense user who has to approve it</td><td>Code (50)</td></tr>
+<tr><td><code>Created By</code></td><td>User who created it</td><td>Code (50)</td></tr>
+<tr><td><code>Approver Comment</code></td><td>Comment from the approver</td><td>Blob</td></tr>
+<tr><td><code>Submitter Comment</code></td><td>Comment from the submitter</td><td>Blob</td></tr>
+<tr><td><code>Reimbursement Currency Factor</code></td><td>Reimbursement currency factor</td><td>Decimal</td></tr>
+<tr><td><code>Pending Approval By</code></td><td>Person whose approval is awaited; FlowFilter, not in SQL; to be removed</td><td>Code (20)</td></tr>
+<tr><td><code>Submitter Expense User No.</code></td><td>Number of the submitting expense user</td><td>Code (20)</td></tr>
+<tr><td><code>Submitter Expense User ID</code></td><td>Expense user who submitted it</td><td>Code (50)</td></tr>
+<tr><td><code>Created By Exp. User Id</code></td><td>Expense user who created it</td><td>Guid</td></tr>
+<tr><td><code>Modified By Exp. User Id</code></td><td>Expense user who made the change</td><td>Guid</td></tr>
+<tr><td><code>Posting No.</code></td><td>Number of the posted document to be created</td><td>Code (20)</td></tr>
+<tr><td><code>Last Posting No.</code></td><td>Number of the last posted document</td><td>Code (20)</td></tr>
+<tr><td><code>Has VAT Specification</code></td><td>Has a VAT breakdown; FlowField, not in SQL, calculated from Expense Report Line VAT Spec.</td><td>Boolean</td></tr>
+<tr><td><code>Approved Reclaim VAT (LCY)</code></td><td>VAT approved for reclaim, in local currency; FlowField, not in SQL, calculated from Expense Report Line VAT Spec.</td><td>Decimal</td></tr>
+<tr><td><code>Final Approver No.</code></td><td>Number of the final approver</td><td>Code (20)</td></tr>
+<tr><td><code>Final Approver Name</code></td><td>Name of the final approver; FlowField, not in SQL, calculated from Expense User</td><td>Text (100)</td></tr>
+<tr><td><code>Interim Approver No.</code></td><td>Number of the interim approver</td><td>Code (20)</td></tr>
+<tr><td><code>Interim Approver Name</code></td><td>Name of the interim approver; FlowField, not in SQL, calculated from Expense User</td><td>Text (100)</td></tr>
+<tr><td><code>Alternate Approver No.</code></td><td>Number of the alternate approver</td><td>Code (20)</td></tr>
+<tr><td><code>Alternate Approver Name</code></td><td>Name of the alternate approver; FlowField, not in SQL, calculated from Expense User</td><td>Text (100)</td></tr>
+<tr><td><code>Primary Final Approver No.</code></td><td>Number of the original final approver</td><td>Code (20)</td></tr>
+<tr><td><code>Primary Interim Approver No.</code></td><td>Number of the original interim approver</td><td>Code (20)</td></tr>
+<tr><td><code>Spend Request No.</code></td><td>Spend request it was approved under</td><td>Code (20)</td></tr>
+<tr><td><code>Spend Request Close</code></td><td>Close the spend request</td><td>Boolean</td></tr>
+<tr><td><code>Travel Request SystemId</code></td><td>SystemId of the travel request; FlowField, not in SQL, calculated from Spend Request</td><td>Guid</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Expense User No.</code></td><td><a href="Expense_User.html"><code>Expense User</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 1</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 2</td></tr>
+<tr><td><code>Employee Posting Group</code></td><td><a href="Employee_Posting_Group.html"><code>Employee Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Language Code</code></td><td><a href="Language.html"><code>Language</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Reason Code</code></td><td><a href="Reason_Code.html"><code>Reason Code</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Responsibility Center</code></td><td><a href="Responsibility_Center.html"><code>Responsibility Center</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Reimbursement Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Matches Dimension Set ID</td></tr>
+<tr><td><code>VAT Bus. Posting Group</code></td><td><a href="VAT_Business_Posting_Group.html"><code>VAT Business Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Approved/Rejected By</code></td><td><a href="User.html"><code>User</code></a></td><td>Matches User Name</td></tr>
+<tr><td><code>Approved/Rejected Exp.User No.</code></td><td><a href="Expense_User.html"><code>Expense User</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Approver Expense User No.</code></td><td><a href="Expense_User.html"><code>Expense User</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Approver Expense User ID</code></td><td><a href="User.html"><code>User</code></a></td><td>Matches User Name</td></tr>
+<tr><td><code>Created By</code></td><td><a href="User.html"><code>User</code></a></td><td>Matches User Name</td></tr>
+<tr><td><code>Submitter Expense User No.</code></td><td><a href="Expense_User.html"><code>Expense User</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Submitter Expense User ID</code></td><td><a href="User.html"><code>User</code></a></td><td>Matches User Name</td></tr>
+<tr><td><code>Last Posting No.</code></td><td><a href="Expense_Report_Header.html"><code>Expense Report Header</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Final Approver No.</code></td><td><a href="Expense_User.html"><code>Expense User</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Interim Approver No.</code></td><td><a href="Expense_User.html"><code>Expense User</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Alternate Approver No.</code></td><td><a href="Expense_User.html"><code>Expense User</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Primary Final Approver No.</code></td><td><a href="Expense_User.html"><code>Expense User</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Primary Interim Approver No.</code></td><td><a href="Expense_User.html"><code>Expense User</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Spend Request No.</code></td><td><a href="Spend_Request.html"><code>Spend Request</code></a></td><td>Matches No.</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Sales_Shipment_Line.html"><code>Sales Shipment Line</code></a>, <a href="Sales_Invoice_Line.html"><code>Sales Invoice Line</code></a>, <a href="Expense.html"><code>Expense</code></a>, <a href="Expense_Report_Line.html"><code>Expense Report Line</code></a>, <a href="Expense_Report_Line_Item.html"><code>Expense Report Line Item</code></a>, <a href="Expense_Report_Line_VAT_Spec_.html"><code>Expense Report Line VAT Spec.</code></a>, <a href="Expense_Report_Line_Particip_.html"><code>Expense Report Line Particip.</code></a>, <a href="Expense_Report_Line_Per_Diem.html"><code>Expense Report Line Per Diem</code></a>, <a href="Expense_Report_Rule_Violation.html"><code>Expense Report Rule Violation</code></a>, <a href="Exp_Report_Change_Log_Entry.html"><code>Exp. Report Change Log Entry</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/28-masraf.md#expense-report-header">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Expense_Report_Header.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

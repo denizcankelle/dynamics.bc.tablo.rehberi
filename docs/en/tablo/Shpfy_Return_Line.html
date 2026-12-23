@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shpfy Return Line table: Shopify return lines | Business Central</title>
+<meta name="description" content="Business Central table Shpfy Return Line: Shopify return lines. Descriptions and types of its 24 fields: Return Line Id, Return Id, Fulfillment Line Id, Order Line Id, Quantity, Return Reason.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Shpfy_Return_Line.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Shpfy_Return_Line.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Shpfy_Return_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Shpfy Return Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Shpfy_Return_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m23">Shopify Connector</a></nav>
+<h1><code>Shpfy Return Line</code> table</h1>
+<p>Shopify return lines. Part of the Shopify Connector module in the Business Central database.</p>
+<p class="not">Table number 30141. SQL name: <code>[COMPANY NAME$Shpfy Return Line$ec255f57-31d0-4ca2-b751-f2fa7c745abb]</code> (Shopify Connector app).</p>
+<p>Primary key: <code>Return Line Id</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Return Line Id</code></td><td>Return line ID</td><td>BigInteger</td></tr>
+<tr><td><code>Return Id</code></td><td>Return ID</td><td>BigInteger</td></tr>
+<tr><td><code>Fulfillment Line Id</code></td><td>Fulfillment line ID</td><td>BigInteger</td></tr>
+<tr><td><code>Order Line Id</code></td><td>Shopify order line ID</td><td>BigInteger</td></tr>
+<tr><td><code>Quantity</code></td><td>Number of units</td><td>Integer</td></tr>
+<tr><td><code>Return Reason</code></td><td>Return reason (0 blank, 1 Color, 2 Defective, 3 Not as Described, 4 Other, 5 Size Too Large, 6 Size Too Small, 7 Style, 8 Unknown, 9 Unwanted, 10 Wrong Item)</td><td>Enum</td></tr>
+<tr><td><code>Return Reason Note</code></td><td>Note on the return reason</td><td>Blob</td></tr>
+<tr><td><code>Refundable Quantity</code></td><td>Refundable quantity</td><td>Integer</td></tr>
+<tr><td><code>Refunded Quantity</code></td><td>Refunded quantity</td><td>Integer</td></tr>
+<tr><td><code>Weight Unit</code></td><td>Weight unit</td><td>Code (20)</td></tr>
+<tr><td><code>Weight</code></td><td>Weight of one unit or of the line</td><td>Decimal</td></tr>
+<tr><td><code>Discounted Total Amount</code></td><td>Total amount after discount</td><td>Decimal</td></tr>
+<tr><td><code>Presentment Disc. Total Amt.</code></td><td>Total amount after discount, in the currency shown to the customer</td><td>Decimal</td></tr>
+<tr><td><code>Customer Note</code></td><td>Note from the customer</td><td>Blob</td></tr>
+<tr><td><code>Type</code></td><td>Kind of record (0 Default, 1 Unverified)</td><td>Enum</td></tr>
+<tr><td><code>Unit Price</code></td><td>Unit sales price</td><td>Decimal</td></tr>
+<tr><td><code>Unit Price Currency</code></td><td>Currency of the unit price</td><td>Code (10)</td></tr>
+<tr><td><code>Return Reason Name</code></td><td>Name of the return reason</td><td>Text (100)</td></tr>
+<tr><td><code>Return Reason Handle</code></td><td>Shopify code of the return reason</td><td>Text (100)</td></tr>
+<tr><td><code>Item No.</code></td><td>Number of the item card; FlowField, not in SQL, calculated from Shpfy Order Line</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record; FlowField, not in SQL, calculated from Shpfy Order Line</td><td>Text (100)</td></tr>
+<tr><td><code>Variant Code</code></td><td>Code of the item variant (color, size and so on); FlowField, not in SQL, calculated from Shpfy Order Line</td><td>Code (10)</td></tr>
+<tr><td><code>Location Id</code></td><td>Shopify location ID</td><td>BigInteger</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td>Code of the unit the quantity is in; FlowField, not in SQL, calculated from Shpfy Order Line</td><td>Code (10)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Return Id</code></td><td><a href="Shpfy_Return_Header.html"><code>Shpfy Return Header</code></a></td><td>Matches Return Id</td></tr>
+<tr><td><code>Fulfillment Line Id</code></td><td><a href="Shpfy_Fulfillment_Line.html"><code>Shpfy Fulfillment Line</code></a></td><td>Matches Fulfillment Line Id</td></tr>
+<tr><td><code>Order Line Id</code></td><td><a href="Shpfy_Order_Line.html"><code>Shpfy Order Line</code></a></td><td>Matches Line Id</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/24-shopify.md#shpfy-return-line">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Shpfy_Return_Line.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

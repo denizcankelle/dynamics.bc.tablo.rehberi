@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FA Depreciation Book table: Depreciation book settings and values of a fixed asset | Business Central</title>
+<meta name="description" content="Business Central table FA Depreciation Book: Depreciation book settings and values of a fixed asset. Descriptions and types of its 71 fields: FA No., Depreciation Book Code, Depreciation Method, Depreciation Starting Date, Straight-Line %, No. of Depreciation Years.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/FA_Depreciation_Book.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/FA_Depreciation_Book.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/FA_Depreciation_Book.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "FA Depreciation Book", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/FA_Depreciation_Book.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m12">Fixed Assets</a></nav>
+<h1><code>FA Depreciation Book</code> table</h1>
+<p>Depreciation book settings and values of a fixed asset. Part of the Fixed Assets module in the Business Central database.</p>
+<p class="not">Table number 5612. SQL name: <code>[COMPANY NAME$FA Depreciation Book$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$FA Depreciation Book]</code> in NAV (if that version has it).</p>
+<p class="not">Acquisition cost, depreciation and book value are FlowFields calculated from <code>FA Ledger Entry</code>.</p>
+<p class="not">Fields added by official extensions are at the end of the list; they exist only if the extension is installed. In SQL, the app ID is appended to the column name: Sustainability <code>$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af</code>.</p>
+<p>Primary key: <code>FA No., Depreciation Book Code</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>FA No.</code></td><td>Fixed asset number</td><td>Code (20)</td></tr>
+<tr><td><code>Depreciation Book Code</code></td><td>Depreciation book the values belong to</td><td>Code (10)</td></tr>
+<tr><td><code>Depreciation Method</code></td><td>Depreciation method (0 Straight-Line, 1 Declining-Balance 1, 2 Declining-Balance 2, 3 DB1/SL, 4 DB2/SL, 5 User-Defined, 6 Manual)</td><td>Enum</td></tr>
+<tr><td><code>Depreciation Starting Date</code></td><td>Date depreciation starts</td><td>Date</td></tr>
+<tr><td><code>Straight-Line %</code></td><td>Straight-line depreciation rate (%)</td><td>Decimal</td></tr>
+<tr><td><code>No. of Depreciation Years</code></td><td>Depreciation life in years</td><td>Decimal</td></tr>
+<tr><td><code>No. of Depreciation Months</code></td><td>Depreciation life in months</td><td>Decimal</td></tr>
+<tr><td><code>Fixed Depr. Amount</code></td><td>Fixed depreciation amount</td><td>Decimal</td></tr>
+<tr><td><code>Declining-Balance %</code></td><td>Declining-balance rate (%)</td><td>Decimal</td></tr>
+<tr><td><code>Depreciation Table Code</code></td><td>Depreciation table code</td><td>Code (10)</td></tr>
+<tr><td><code>Final Rounding Amount</code></td><td>Last rounding amount</td><td>Decimal</td></tr>
+<tr><td><code>Ending Book Value</code></td><td>Book value at the end of the period</td><td>Decimal</td></tr>
+<tr><td><code>FA Posting Group</code></td><td>Fixed asset posting group</td><td>Code (20)</td></tr>
+<tr><td><code>Depreciation Ending Date</code></td><td>Date depreciation ends</td><td>Date</td></tr>
+<tr><td><code>Acquisition Cost</code></td><td>Acquisition cost; FlowField, not in SQL, calculated from FA Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Depreciation</code></td><td>Depreciation; FlowField, not in SQL, calculated from FA Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Book Value</code></td><td>Net book value; FlowField, not in SQL, calculated from FA Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Proceeds on Disposal</code></td><td>Proceeds on disposal; FlowField, not in SQL, calculated from FA Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Gain/Loss</code></td><td>Gain or loss; FlowField, not in SQL, calculated from FA Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Write-Down</code></td><td>Write-down; FlowField, not in SQL, calculated from FA Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Appreciation</code></td><td>Appreciation; FlowField, not in SQL, calculated from FA Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Custom 1</code></td><td>Custom amount 1; FlowField, not in SQL, calculated from FA Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Custom 2</code></td><td>Custom amount 2; FlowField, not in SQL, calculated from FA Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Depreciable Basis</code></td><td>Basis for depreciation; FlowField, not in SQL, calculated from FA Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Salvage Value</code></td><td>Value left at the end of the depreciation; FlowField, not in SQL, calculated from FA Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Book Value on Disposal</code></td><td>Book value on disposal; FlowField, not in SQL, calculated from FA Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Maintenance</code></td><td>Maintenance; FlowField, not in SQL, calculated from Maintenance Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Maintenance Code Filter</code></td><td>Filter on maintenance codes; FlowFilter, not in SQL</td><td>Code (10)</td></tr>
+<tr><td><code>FA Posting Date Filter</code></td><td>Filter on fixed asset posting date; FlowFilter, not in SQL</td><td>Date</td></tr>
+<tr><td><code>Acquisition Date</code></td><td>Acquisition date</td><td>Date</td></tr>
+<tr><td><code>G/L Acquisition Date</code></td><td>Acquisition date in G/L</td><td>Date</td></tr>
+<tr><td><code>Disposal Date</code></td><td>Disposal date</td><td>Date</td></tr>
+<tr><td><code>Last Acquisition Cost Date</code></td><td>Last acquisition cost date</td><td>Date</td></tr>
+<tr><td><code>Last Depreciation Date</code></td><td>Last depreciation date</td><td>Date</td></tr>
+<tr><td><code>Last Write-Down Date</code></td><td>Last write-down date</td><td>Date</td></tr>
+<tr><td><code>Last Appreciation Date</code></td><td>Last appreciation date</td><td>Date</td></tr>
+<tr><td><code>Last Custom 1 Date</code></td><td>Last custom 1 date</td><td>Date</td></tr>
+<tr><td><code>Last Custom 2 Date</code></td><td>Last custom 2 date</td><td>Date</td></tr>
+<tr><td><code>Last Salvage Value Date</code></td><td>Last salvage value date</td><td>Date</td></tr>
+<tr><td><code>FA Exchange Rate</code></td><td>Fixed asset exchange rate</td><td>Decimal</td></tr>
+<tr><td><code>Fixed Depr. Amount below Zero</code></td><td>Fixed depreciation when the book value is below zero</td><td>Decimal</td></tr>
+<tr><td><code>Last Date Modified</code></td><td>Date last changed</td><td>Date</td></tr>
+<tr><td><code>First User-Defined Depr. Date</code></td><td>First user-defined depreciation date</td><td>Date</td></tr>
+<tr><td><code>Use FA Ledger Check</code></td><td>Use the fixed asset ledger check</td><td>Boolean</td></tr>
+<tr><td><code>Last Maintenance Date</code></td><td>Last maintenance date</td><td>Date</td></tr>
+<tr><td><code>Depr. below Zero %</code></td><td>Depreciation rate below zero (%)</td><td>Decimal</td></tr>
+<tr><td><code>Projected Disposal Date</code></td><td>Projected disposal date</td><td>Date</td></tr>
+<tr><td><code>Projected Proceeds on Disposal</code></td><td>Projected proceeds on disposal</td><td>Decimal</td></tr>
+<tr><td><code>Depr. Starting Date (Custom 1)</code></td><td>Depreciation start (custom 1)</td><td>Date</td></tr>
+<tr><td><code>Depr. Ending Date (Custom 1)</code></td><td>Depreciation end (custom 1)</td><td>Date</td></tr>
+<tr><td><code>Accum. Depr. % (Custom 1)</code></td><td>Accumulated depreciation percentage (custom 1)</td><td>Decimal</td></tr>
+<tr><td><code>Depr. This Year % (Custom 1)</code></td><td>This year&#x27;s depreciation percentage (custom 1)</td><td>Decimal</td></tr>
+<tr><td><code>Property Class (Custom 1)</code></td><td>Asset class (0 blank, 1 Personal Property, 2 Real Property)</td><td>Option</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Main Asset/Component</code></td><td>Main asset or component (0 blank, 1 Main Asset, 2 Component)</td><td>Enum</td></tr>
+<tr><td><code>Component of Main Asset</code></td><td>Main asset it belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>FA Add.-Currency Factor</code></td><td>Additional currency factor for fixed assets</td><td>Decimal</td></tr>
+<tr><td><code>Use Half-Year Convention</code></td><td>Use the half-year convention</td><td>Boolean</td></tr>
+<tr><td><code>Use DB% First Fiscal Year</code></td><td>Use the declining-balance rate in the first fiscal year</td><td>Boolean</td></tr>
+<tr><td><code>Temp. Ending Date</code></td><td>Temporary ending date</td><td>Date</td></tr>
+<tr><td><code>Temp. Fixed Depr. Amount</code></td><td>Temporary fixed depreciation amount</td><td>Decimal</td></tr>
+<tr><td><code>Ignore Def. Ending Book Value</code></td><td>Ignore the default ending book value</td><td>Boolean</td></tr>
+<tr><td><code>Use Bonus Depreciation</code></td><td>Use bonus depreciation</td><td>Boolean</td></tr>
+<tr><td><code>Bonus Depr. Applied Amount</code></td><td>Bonus depreciation amount applied; FlowField, not in SQL, calculated from FA Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Bonus Depreciation %</code></td><td>Bonus depreciation rate (%)</td><td>Decimal</td></tr>
+<tr><td><code>Default FA Depreciation Book</code></td><td>Default depreciation book</td><td>Boolean</td></tr>
+<tr><td><code>Derogatory Amount</code></td><td>Derogatory depreciation amount; FlowField, not in SQL, calculated from FA Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Last Derogatory</code></td><td>Last derogatory depreciation date</td><td>Date</td></tr>
+<tr><td><code>Acquisition Total CO2e</code></td><td>Total CO2 equivalent of the acquisition; FlowField, not in SQL, calculated from FA Ledger Entry; added by Sustainability</td><td>Decimal</td></tr>
+<tr><td><code>Book Total CO2e</code></td><td>Total CO2 equivalent in the book; FlowField, not in SQL, calculated from FA Ledger Entry; added by Sustainability</td><td>Decimal</td></tr>
+<tr><td><code>Proceeds on Disposal CO2e</code></td><td>CO2 equivalent of the disposal; FlowField, not in SQL, calculated from FA Ledger Entry; added by Sustainability</td><td>Decimal</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>FA No.</code></td><td><a href="Fixed_Asset.html"><code>Fixed Asset</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Depreciation Book Code</code></td><td><a href="Depreciation_Book.html"><code>Depreciation Book</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Depreciation Table Code</code></td><td><a href="Depreciation_Table_Header.html"><code>Depreciation Table Header</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>FA Posting Group</code></td><td><a href="FA_Posting_Group.html"><code>FA Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Component of Main Asset</code></td><td><a href="Fixed_Asset.html"><code>Fixed Asset</code></a></td><td>Matches No.</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Invt_Document_Line.html"><code>Invt. Document Line</code></a>, <a href="Invt_Shipment_Line.html"><code>Invt. Shipment Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/13-duran-varlik.md#fa-depreciation-book">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/FA_Depreciation_Book.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

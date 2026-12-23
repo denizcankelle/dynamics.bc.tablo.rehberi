@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VAT Posting Setup table: VAT posting setup: rates and accounts by business and product group | Business Central</title>
+<meta name="description" content="Business Central table VAT Posting Setup: VAT posting setup: rates and accounts by business and product group. Descriptions and types of its 24 fields: VAT Bus. Posting Group, VAT Prod. Posting Group, VAT Calculation Type, VAT %, Unrealized VAT Type, Adjust for Payment Discount.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/VAT_Posting_Setup.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/VAT_Posting_Setup.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/VAT_Posting_Setup.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "VAT Posting Setup", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/VAT_Posting_Setup.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m16">VAT and Tax</a></nav>
+<h1><code>VAT Posting Setup</code> table</h1>
+<p>VAT posting setup: rates and accounts by business and product group. Part of the VAT and Tax module in the Business Central database.</p>
+<p class="not">Table number 325. SQL name: <code>[COMPANY NAME$VAT Posting Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$VAT Posting Setup]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>VAT Bus. Posting Group, VAT Prod. Posting Group</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>VAT Bus. Posting Group</code></td><td>VAT business posting group</td><td>Code (20)</td></tr>
+<tr><td><code>VAT Prod. Posting Group</code></td><td>VAT product posting group</td><td>Code (20)</td></tr>
+<tr><td><code>VAT Calculation Type</code></td><td>VAT calculation type (0 Normal VAT, 1 Reverse Charge VAT, 2 Full VAT, 3 Sales Tax, 4 No Taxable VAT)</td><td>Enum</td></tr>
+<tr><td><code>VAT %</code></td><td>VAT rate (%)</td><td>Decimal</td></tr>
+<tr><td><code>Unrealized VAT Type</code></td><td>Unrealized VAT type (0 blank, 1 Percentage, 2 First, 3 Last, 4 First (Fully Paid), 5 Last (Fully Paid))</td><td>Option</td></tr>
+<tr><td><code>Adjust for Payment Discount</code></td><td>Adjust VAT for payment discounts</td><td>Boolean</td></tr>
+<tr><td><code>Sales VAT Account</code></td><td>Account for sales VAT (output VAT)</td><td>Code (20)</td></tr>
+<tr><td><code>Sales VAT Unreal. Account</code></td><td>Account for unrealized sales VAT</td><td>Code (20)</td></tr>
+<tr><td><code>Purchase VAT Account</code></td><td>Purchase VAT account (deductible VAT)</td><td>Code (20)</td></tr>
+<tr><td><code>Purch. VAT Unreal. Account</code></td><td>Account for unrealized purchase VAT</td><td>Code (20)</td></tr>
+<tr><td><code>Reverse Chrg. VAT Acc.</code></td><td>Account for reverse charge VAT</td><td>Code (20)</td></tr>
+<tr><td><code>Reverse Chrg. VAT Unreal. Acc.</code></td><td>Account for unrealized reverse charge VAT</td><td>Code (20)</td></tr>
+<tr><td><code>VAT Identifier</code></td><td>Groups lines that have the same VAT rate</td><td>Code (20)</td></tr>
+<tr><td><code>EU Service</code></td><td>EU service, not goods</td><td>Boolean</td></tr>
+<tr><td><code>VAT Clause Code</code></td><td>Legal VAT text printed on documents</td><td>Code (20)</td></tr>
+<tr><td><code>Certificate of Supply Required</code></td><td>Certificate of supply is required</td><td>Boolean</td></tr>
+<tr><td><code>Tax Category</code></td><td>Tax category</td><td>Code (10)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Blocked</code></td><td>Not allowed to be used in new transactions</td><td>Boolean</td></tr>
+<tr><td><code>Sale VAT Reporting Code</code></td><td>Sales VAT reporting code</td><td>Code (20)</td></tr>
+<tr><td><code>Purch. VAT Reporting Code</code></td><td>Purchase VAT reporting code</td><td>Code (20)</td></tr>
+<tr><td><code>Non-Deductible VAT %</code></td><td>Non-deductible VAT rate (%)</td><td>Decimal</td></tr>
+<tr><td><code>Non-Ded. Purchase VAT Account</code></td><td>Account for non-deductible purchase VAT</td><td>Code (20)</td></tr>
+<tr><td><code>Allow Non-Deductible VAT</code></td><td>Allow non-deductible VAT (0 Do Not Allow, 1 Allow)</td><td>Enum</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>VAT Bus. Posting Group</code></td><td><a href="VAT_Business_Posting_Group.html"><code>VAT Business Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>VAT Prod. Posting Group</code></td><td><a href="VAT_Product_Posting_Group.html"><code>VAT Product Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Sales VAT Account</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Sales VAT Unreal. Account</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Purchase VAT Account</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Purch. VAT Unreal. Account</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Reverse Chrg. VAT Acc.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Reverse Chrg. VAT Unreal. Acc.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>VAT Clause Code</code></td><td><a href="VAT_Clause.html"><code>VAT Clause</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Sale VAT Reporting Code</code></td><td><a href="VAT_Reporting_Code.html"><code>VAT Reporting Code</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Purch. VAT Reporting Code</code></td><td><a href="VAT_Reporting_Code.html"><code>VAT Reporting Code</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Non-Ded. Purchase VAT Account</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/17-kdv-vergi.md#vat-posting-setup">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/VAT_Posting_Setup.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

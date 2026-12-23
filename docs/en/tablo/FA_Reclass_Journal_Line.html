@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FA Reclass. Journal Line table: Fixed asset reclassification journal lines | Business Central</title>
+<meta name="description" content="Business Central table FA Reclass. Journal Line: Fixed asset reclassification journal lines. Descriptions and types of its 25 fields: Journal Template Name, Journal Batch Name, Line No., FA No., New FA No., FA Posting Date.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/FA_Reclass_Journal_Line.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/FA_Reclass_Journal_Line.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/FA_Reclass_Journal_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "FA Reclass. Journal Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/FA_Reclass_Journal_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m12">Fixed Assets</a></nav>
+<h1><code>FA Reclass. Journal Line</code> table</h1>
+<p>Fixed asset reclassification journal lines. Part of the Fixed Assets module in the Business Central database.</p>
+<p class="not">Table number 5624. SQL name: <code>[COMPANY NAME$FA Reclass_ Journal Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$FA Reclass_ Journal Line]</code> in NAV (if that version has it).</p>
+<p class="not">Fields added by official extensions are at the end of the list; they exist only if the extension is installed. In SQL, the app ID is appended to the column name: Sustainability <code>$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af</code>.</p>
+<p>Primary key: <code>Journal Template Name, Journal Batch Name, Line No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Journal Template Name</code></td><td>Name of the journal template</td><td>Code (10)</td></tr>
+<tr><td><code>Journal Batch Name</code></td><td>Name of the journal batch</td><td>Code (10)</td></tr>
+<tr><td><code>Line No.</code></td><td>Line number that keeps the lines in order</td><td>Integer</td></tr>
+<tr><td><code>FA No.</code></td><td>Fixed asset number</td><td>Code (20)</td></tr>
+<tr><td><code>New FA No.</code></td><td>New fixed asset number</td><td>Code (20)</td></tr>
+<tr><td><code>FA Posting Date</code></td><td>Fixed asset posting date</td><td>Date</td></tr>
+<tr><td><code>Posting Date</code></td><td>Date the entry is posted on</td><td>Date</td></tr>
+<tr><td><code>Depreciation Book Code</code></td><td>Depreciation book the values belong to</td><td>Code (10)</td></tr>
+<tr><td><code>Reclassify Acq. Cost Amount</code></td><td>Reclassified acquisition cost amount</td><td>Decimal</td></tr>
+<tr><td><code>Reclassify Acq. Cost %</code></td><td>Reclassified acquisition cost (%)</td><td>Decimal</td></tr>
+<tr><td><code>Reclassify Acquisition Cost</code></td><td>Reclassify the acquisition cost</td><td>Boolean</td></tr>
+<tr><td><code>Reclassify Depreciation</code></td><td>Reclassify the depreciation</td><td>Boolean</td></tr>
+<tr><td><code>Reclassify Write-Down</code></td><td>Reclassify write-downs</td><td>Boolean</td></tr>
+<tr><td><code>Reclassify Appreciation</code></td><td>Reclassify appreciation</td><td>Boolean</td></tr>
+<tr><td><code>Reclassify Custom 1</code></td><td>Reclassify the custom 1 amount</td><td>Boolean</td></tr>
+<tr><td><code>Reclassify Custom 2</code></td><td>Reclassify the custom 2 amount</td><td>Boolean</td></tr>
+<tr><td><code>Reclassify Salvage Value</code></td><td>Reclassify the salvage value</td><td>Boolean</td></tr>
+<tr><td><code>Insert Bal. Account</code></td><td>Add a balancing account</td><td>Boolean</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Document No.</code></td><td>Number of the document the record belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Calc. DB1 Depr. Amount</code></td><td>Calculate the declining-balance amount</td><td>Boolean</td></tr>
+<tr><td><code>Reclass. Derogatory</code></td><td>Reclassify derogatory depreciation</td><td>Boolean</td></tr>
+<tr><td><code>Sust. Account No.</code></td><td>Sustainability account number; added by Sustainability</td><td>Code (20)</td></tr>
+<tr><td><code>New Sust. Account No.</code></td><td>New sustainability account number; added by Sustainability</td><td>Code (20)</td></tr>
+<tr><td><code>Reclassify CO2e %</code></td><td>Percentage of CO2 equivalent to reclassify; added by Sustainability</td><td>Decimal</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Journal Template Name</code></td><td><a href="FA_Reclass_Journal_Template.html"><code>FA Reclass. Journal Template</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>Journal Batch Name</code></td><td><a href="FA_Reclass_Journal_Batch.html"><code>FA Reclass. Journal Batch</code></a></td><td>Matches Name; Journal Template Name = Journal Template Name</td></tr>
+<tr><td><code>FA No.</code></td><td><a href="Fixed_Asset.html"><code>Fixed Asset</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>New FA No.</code></td><td><a href="Fixed_Asset.html"><code>Fixed Asset</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Depreciation Book Code</code></td><td><a href="Depreciation_Book.html"><code>Depreciation Book</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Sust. Account No.</code></td><td><a href="Sustainability_Account.html"><code>Sustainability Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>New Sust. Account No.</code></td><td><a href="Sustainability_Account.html"><code>Sustainability Account</code></a></td><td>Matches No.</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/13-duran-varlik.md#fa-reclass-journal-line">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/FA_Reclass_Journal_Line.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

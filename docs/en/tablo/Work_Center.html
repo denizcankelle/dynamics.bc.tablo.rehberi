@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Work Center table: Work centers | Business Central</title>
+<meta name="description" content="Business Central table Work Center: Work centers. Descriptions and types of its 56 fields: No., Name, Search Name, Name 2, Address, Address 2.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Work_Center.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Work_Center.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Work_Center.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Work Center", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Work_Center.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m9">Production and Assembly</a></nav>
+<h1><code>Work Center</code> table</h1>
+<p>Work centers. Part of the Production and Assembly module in the Business Central database.</p>
+<p class="not">Table number 99000754. SQL name: <code>[COMPANY NAME$Work Center$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Work Center]</code> in NAV (if that version has it).</p>
+<p class="not">Fields added by official extensions are at the end of the list; they exist only if the extension is installed. In SQL, the app ID is appended to the column name: Sustainability <code>$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af</code>.</p>
+<p>Primary key: <code>No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Work center where the operation is done</td><td>Code (20)</td></tr>
+<tr><td><code>Name</code></td><td>Name shown for the record</td><td>Text (100)</td></tr>
+<tr><td><code>Search Name</code></td><td>Alternative name used when searching</td><td>Code (100)</td></tr>
+<tr><td><code>Name 2</code></td><td>Second name line</td><td>Text (50)</td></tr>
+<tr><td><code>Address</code></td><td>Street address</td><td>Text (100)</td></tr>
+<tr><td><code>Address 2</code></td><td>Second address line</td><td>Text (50)</td></tr>
+<tr><td><code>City</code></td><td>City in the address</td><td>Text (30)</td></tr>
+<tr><td><code>Post Code</code></td><td>Postal code</td><td>Code (20)</td></tr>
+<tr><td><code>Alternate Work Center</code></td><td>Alternative work center</td><td>Code (20)</td></tr>
+<tr><td><code>Work Center Group Code</code></td><td>Group the work center belongs to</td><td>Code (10)</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td>Value code of global dimension 1</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td>Value code of global dimension 2</td><td>Code (20)</td></tr>
+<tr><td><code>Subcontractor No.</code></td><td>Subcontractor (vendor) number</td><td>Code (20)</td></tr>
+<tr><td><code>Direct Unit Cost</code></td><td>Direct unit cost (purchase price)</td><td>Decimal</td></tr>
+<tr><td><code>Indirect Cost %</code></td><td>Percentage added to the purchase cost for overhead</td><td>Decimal</td></tr>
+<tr><td><code>Unit Cost</code></td><td>Cost of one unit</td><td>Decimal</td></tr>
+<tr><td><code>Queue Time</code></td><td>Queue time</td><td>Decimal</td></tr>
+<tr><td><code>Queue Time Unit of Meas. Code</code></td><td>Unit of the queue time</td><td>Code (10)</td></tr>
+<tr><td><code>Last Date Modified</code></td><td>Date last changed</td><td>Date</td></tr>
+<tr><td><code>Comment</code></td><td>Has comments; FlowField, not in SQL, calculated from Manufacturing Comment Line</td><td>Boolean</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td>Code of the unit the quantity is in</td><td>Code (10)</td></tr>
+<tr><td><code>Capacity</code></td><td>How much work it can do at the same time</td><td>Decimal</td></tr>
+<tr><td><code>Efficiency</code></td><td>Efficiency (%)</td><td>Decimal</td></tr>
+<tr><td><code>Maximum Efficiency</code></td><td>Maximum efficiency (%)</td><td>Decimal</td></tr>
+<tr><td><code>Minimum Efficiency</code></td><td>Minimum efficiency (%)</td><td>Decimal</td></tr>
+<tr><td><code>Calendar Rounding Precision</code></td><td>Rounding precision for the calendar</td><td>Decimal</td></tr>
+<tr><td><code>Simulation Type</code></td><td>Simulation type (0 Moves, 1 Moves When Necessary, 2 Critical)</td><td>Option</td></tr>
+<tr><td><code>Shop Calendar Code</code></td><td>Shop calendar code</td><td>Code (10)</td></tr>
+<tr><td><code>Blocked</code></td><td>Not allowed to be used in new transactions</td><td>Boolean</td></tr>
+<tr><td><code>Date Filter</code></td><td>Date filter; FlowFilter, not in SQL</td><td>Date</td></tr>
+<tr><td><code>Work Shift Filter</code></td><td>Filter on work shifts; FlowFilter, not in SQL</td><td>Code (10)</td></tr>
+<tr><td><code>Capacity (Total)</code></td><td>Total capacity; FlowField, not in SQL, calculated from Calendar Entry</td><td>Decimal</td></tr>
+<tr><td><code>Capacity (Effective)</code></td><td>Effective capacity; FlowField, not in SQL, calculated from Calendar Entry</td><td>Decimal</td></tr>
+<tr><td><code>Prod. Order Need (Qty.)</code></td><td>Capacity need of the production order; FlowField, not in SQL, calculated from Prod. Order Capacity Need</td><td>Decimal</td></tr>
+<tr><td><code>Prod. Order Need Amount</code></td><td>Amount of capacity need of the production order; FlowField, not in SQL, calculated from Prod. Order Routing Line</td><td>Decimal</td></tr>
+<tr><td><code>Prod. Order Status Filter</code></td><td>Filter on production order status (0 Simulated, 1 Planned, 2 Firm Planned, 3 Released, 4 Finished); FlowFilter, not in SQL</td><td>Enum</td></tr>
+<tr><td><code>Unit Cost Calculation</code></td><td>Account for unit cost (0 Time, 1 Units)</td><td>Enum</td></tr>
+<tr><td><code>Specific Unit Cost</code></td><td>Unit cost specific to the operation</td><td>Boolean</td></tr>
+<tr><td><code>Consolidated Calendar</code></td><td>Merged calendar</td><td>Boolean</td></tr>
+<tr><td><code>Flushing Method</code></td><td>Flushing method (0 Manual, 1 Forward, 2 Backward)</td><td>Enum</td></tr>
+<tr><td><code>No. Series</code></td><td>Number series the number was taken from</td><td>Code (20)</td></tr>
+<tr><td><code>Overhead Rate</code></td><td>Fixed overhead amount added per unit</td><td>Decimal</td></tr>
+<tr><td><code>Gen. Prod. Posting Group</code></td><td>General product posting group</td><td>Code (20)</td></tr>
+<tr><td><code>County</code></td><td>County or state</td><td>Text (30)</td></tr>
+<tr><td><code>Country/Region Code</code></td><td>Country or region in the address</td><td>Code (10)</td></tr>
+<tr><td><code>Location Code</code></td><td>Location (warehouse) code</td><td>Code (10)</td></tr>
+<tr><td><code>Open Shop Floor Bin Code</code></td><td>Open shop floor bin code</td><td>Code (20)</td></tr>
+<tr><td><code>To-Production Bin Code</code></td><td>Bin code goods are moved to for production</td><td>Code (20)</td></tr>
+<tr><td><code>From-Production Bin Code</code></td><td>Bin code goods come out of production to</td><td>Code (20)</td></tr>
+<tr><td><code>Calendar Entries Avail. Until</code></td><td>Last date the calendar was calculated; FlowField, not in SQL, calculated from Calendar Entry</td><td>Date</td></tr>
+<tr><td><code>Default Sust. Account</code></td><td>Default sustainability account; added by Sustainability</td><td>Code (20)</td></tr>
+<tr><td><code>Default CO2 Emission</code></td><td>Default CO2 emission; added by Sustainability</td><td>Decimal</td></tr>
+<tr><td><code>Default CH4 Emission</code></td><td>Default CH4 emission; added by Sustainability</td><td>Decimal</td></tr>
+<tr><td><code>Default N2O Emission</code></td><td>Default N2O emission; added by Sustainability</td><td>Decimal</td></tr>
+<tr><td><code>CO2e per Unit</code></td><td>CO2 equivalent per unit; added by Sustainability</td><td>Decimal</td></tr>
+<tr><td><code>CO2e Last Date Modified</code></td><td>Date the CO2 equivalent was last changed; added by Sustainability</td><td>Date</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>City</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>Matches City; when Country/Region Code = &#x27;&#x27;</td></tr>
+<tr><td><code>Post Code</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>Matches the key; when Country/Region Code = &#x27;&#x27;</td></tr>
+<tr><td><code>Alternate Work Center</code></td><td><a href="Work_Center.html"><code>Work Center</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Work Center Group Code</code></td><td><a href="Work_Center_Group.html"><code>Work Center Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 1</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 2</td></tr>
+<tr><td><code>Subcontractor No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Queue Time Unit of Meas. Code</code></td><td><a href="Capacity_Unit_of_Measure.html"><code>Capacity Unit of Measure</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td><a href="Capacity_Unit_of_Measure.html"><code>Capacity Unit of Measure</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Shop Calendar Code</code></td><td><a href="Shop_Calendar.html"><code>Shop Calendar</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Gen. Prod. Posting Group</code></td><td><a href="Gen_Product_Posting_Group.html"><code>Gen. Product Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Open Shop Floor Bin Code</code></td><td><a href="Bin.html"><code>Bin</code></a></td><td>Matches Code; Location Code = Location Code</td></tr>
+<tr><td><code>To-Production Bin Code</code></td><td><a href="Bin.html"><code>Bin</code></a></td><td>Matches Code; Location Code = Location Code</td></tr>
+<tr><td><code>From-Production Bin Code</code></td><td><a href="Bin.html"><code>Bin</code></a></td><td>Matches Code; Location Code = Location Code</td></tr>
+<tr><td><code>Default Sust. Account</code></td><td><a href="Sustainability_Account.html"><code>Sustainability Account</code></a></td><td>Matches No.</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Vendor.html"><code>Vendor</code></a>, <a href="Purchase_Line.html"><code>Purchase Line</code></a>, <a href="Purch_Rcpt_Line.html"><code>Purch. Rcpt. Line</code></a>, <a href="Purch_Inv_Line.html"><code>Purch. Inv. Line</code></a>, <a href="Purch_Cr_Memo_Line.html"><code>Purch. Cr. Memo Line</code></a>, <a href="Purchase_Line_Archive.html"><code>Purchase Line Archive</code></a>, <a href="Value_Entry.html"><code>Value Entry</code></a>, <a href="Item_Journal_Line.html"><code>Item Journal Line</code></a>, <a href="Standard_Item_Journal_Line.html"><code>Standard Item Journal Line</code></a>, <a href="Transfer_Line.html"><code>Transfer Line</code></a>, <a href="Transfer_Shipment_Line.html"><code>Transfer Shipment Line</code></a>, <a href="Transfer_Receipt_Line.html"><code>Transfer Receipt Line</code></a>, <a href="Direct_Trans_Line.html"><code>Direct Trans. Line</code></a>, <a href="Standard_Cost_Worksheet.html"><code>Standard Cost Worksheet</code></a>, <a href="Prod_Order_Routing_Line.html"><code>Prod. Order Routing Line</code></a>, <a href="Prod_Order_Capacity_Need.html"><code>Prod. Order Capacity Need</code></a>, <a href="Routing_Line.html"><code>Routing Line</code></a>, <a href="Machine_Center.html"><code>Machine Center</code></a>, <a href="Capacity_Ledger_Entry.html"><code>Capacity Ledger Entry</code></a>, <a href="Calendar_Entry.html"><code>Calendar Entry</code></a>, <a href="Calendar_Absence_Entry.html"><code>Calendar Absence Entry</code></a>, <a href="Capacity_Constrained_Resource.html"><code>Capacity Constrained Resource</code></a>, <a href="Manufacturing_Comment_Line.html"><code>Manufacturing Comment Line</code></a>, <a href="Registered_Absence.html"><code>Registered Absence</code></a>, <a href="Requisition_Line.html"><code>Requisition Line</code></a>, <a href="Planning_Routing_Line.html"><code>Planning Routing Line</code></a>, <a href="Sustainability_Value_Entry.html"><code>Sustainability Value Entry</code></a>, <a href="Subcontractor_Price.html"><code>Subcontractor Price</code></a>, <a href="Subcontractor_WIP_Ledger_Entry.html"><code>Subcontractor WIP Ledger Entry</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/10-uretim.md#work-center">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Work_Center.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

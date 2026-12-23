@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Continia Activated Net. Prof. table: Document profiles activated in the Continia registration | Business Central</title>
+<meta name="description" content="Business Central table Continia Activated Net. Prof.: Document profiles activated in the Continia registration. Descriptions and types of its 11 fields: Network, Identifier Type Id, Identifier Value, Network Profile Id, Profile Direction, Id.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Continia_Activated_Net_Prof_.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Continia_Activated_Net_Prof_.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Continia_Activated_Net_Prof_.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Continia Activated Net. Prof.", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Continia_Activated_Net_Prof_.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m21">Electronic Documents</a></nav>
+<h1><code>Continia Activated Net. Prof.</code> table</h1>
+<p>Document profiles activated in the Continia registration. Part of the Electronic Documents module in the Business Central database.</p>
+<p class="not">Table number 6392. SQL name: <code>[COMPANY NAME$Continia Activated Net_ Prof_$31ef535a-1182-4354-98e8-e0e66a587055]</code> (E-Document Connector - Continia app).</p>
+<p>Primary key: <code>Network, Identifier Type Id, Identifier Value, Network Profile Id</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Network</code></td><td>E-document network (0 Peppol, 1 NemHandel)</td><td>Enum</td></tr>
+<tr><td><code>Identifier Type Id</code></td><td>Identifier type</td><td>Guid</td></tr>
+<tr><td><code>Identifier Value</code></td><td>Identifier value</td><td>Code (50)</td></tr>
+<tr><td><code>Network Profile Id</code></td><td>Network profile ID</td><td>Guid</td></tr>
+<tr><td><code>Profile Direction</code></td><td>Direction of the profile (0 Outbound, 1 Inbound, 2 Both)</td><td>Enum</td></tr>
+<tr><td><code>Id</code></td><td>Record ID (GUID)</td><td>Guid</td></tr>
+<tr><td><code>Created</code></td><td>Date and time created</td><td>DateTime</td></tr>
+<tr><td><code>Updated</code></td><td>Time updated</td><td>DateTime</td></tr>
+<tr><td><code>Disabled</code></td><td>Time it was turned off</td><td>DateTime</td></tr>
+<tr><td><code>Network Profile Description</code></td><td>Description of the network profile; FlowField, not in SQL, calculated from Continia Network Profile</td><td>Text (250)</td></tr>
+<tr><td><code>E-Document Service Code</code></td><td>E-document service code</td><td>Code (20)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Identifier Type Id</code></td><td><a href="Continia_Network_Identifier.html"><code>Continia Network Identifier</code></a></td><td>Matches Id; Network = Network</td></tr>
+<tr><td><code>Network Profile Id</code></td><td><a href="Continia_Network_Profile.html"><code>Continia Network Profile</code></a></td><td>Matches Id; Network = Network</td></tr>
+<tr><td><code>E-Document Service Code</code></td><td><a href="E_Document_Service.html"><code>E-Document Service</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/22-e-belge.md#continia-activated-net-prof">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Continia_Activated_Net_Prof_.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Transfer Route table: Transfer routes between locations | Business Central</title>
+<meta name="description" content="Business Central table Transfer Route: Transfer routes between locations. Descriptions and types of its 7 fields: Transfer-from Code, Transfer-to Code, In-Transit Code, Shipping Agent Code, Shipping Agent Service Code, Direct Transfer.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Transfer_Route.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Transfer_Route.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Transfer_Route.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Transfer Route", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Transfer_Route.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m7">Inventory</a></nav>
+<h1><code>Transfer Route</code> table</h1>
+<p>Transfer routes between locations. Part of the Inventory module in the Business Central database.</p>
+<p class="not">Table number 5742. SQL name: <code>[COMPANY NAME$Transfer Route$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Transfer Route]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Transfer-from Code, Transfer-to Code</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Transfer-from Code</code></td><td>Location code the goods are taken from</td><td>Code (10)</td></tr>
+<tr><td><code>Transfer-to Code</code></td><td>Destination location code</td><td>Code (10)</td></tr>
+<tr><td><code>In-Transit Code</code></td><td>In-transit location code</td><td>Code (10)</td></tr>
+<tr><td><code>Shipping Agent Code</code></td><td>Carrier that ships the goods</td><td>Code (10)</td></tr>
+<tr><td><code>Shipping Agent Service Code</code></td><td>Service level of the carrier, such as overnight</td><td>Code (10)</td></tr>
+<tr><td><code>Direct Transfer</code></td><td>Moved without an in-transit location</td><td>Boolean</td></tr>
+<tr><td><code>Direct Transfer Posting</code></td><td>Posting of the direct transfer (0 blank, 10 Shipment and Receipt, 20 Direct Transfer)</td><td>Enum</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Transfer-from Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Transfer-to Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>In-Transit Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Shipping Agent Code</code></td><td><a href="Shipping_Agent.html"><code>Shipping Agent</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Shipping Agent Service Code</code></td><td><a href="Shipping_Agent_Services.html"><code>Shipping Agent Services</code></a></td><td>Matches Code; Shipping Agent Code = Shipping Agent Code</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/08-stok.md#transfer-route">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Transfer_Route.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

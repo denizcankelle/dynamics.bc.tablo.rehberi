@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Exp. Report Change Log Entry table: Changes made to expense reports | Business Central</title>
+<meta name="description" content="Business Central table Exp. Report Change Log Entry: Changes made to expense reports. Descriptions and types of its 11 fields: Entry No., Source Table ID, Source Record System ID, Document No., Document Line No., Expense No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Exp_Report_Change_Log_Entry.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Exp_Report_Change_Log_Entry.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Exp_Report_Change_Log_Entry.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Exp. Report Change Log Entry", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Exp_Report_Change_Log_Entry.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m27">Employee Expenses</a></nav>
+<h1><code>Exp. Report Change Log Entry</code> table</h1>
+<p>Changes made to expense reports. Part of the Employee Expenses module in the Business Central database.</p>
+<p class="not">Table number 6944. SQL name: <code>[COMPANY NAME$Exp_ Report Change Log Entry$66efe10c-8033-403b-a86d-77c0887178ba]</code> (Expense Agent app).</p>
+<p>Primary key: <code>Entry No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Entry No.</code></td><td>Running number that identifies the entry</td><td>BigInteger</td></tr>
+<tr><td><code>Source Table ID</code></td><td>Number of the source table</td><td>Integer</td></tr>
+<tr><td><code>Source Record System ID</code></td><td>SystemId of the source record</td><td>Guid</td></tr>
+<tr><td><code>Document No.</code></td><td>Number of the document the record belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Document Line No.</code></td><td>Line in the document it belongs to</td><td>Integer</td></tr>
+<tr><td><code>Expense No.</code></td><td>Expense it belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Table ID</code></td><td>Number of the table referred to</td><td>Integer</td></tr>
+<tr><td><code>Field No.</code></td><td>Number of the field in its table</td><td>Integer</td></tr>
+<tr><td><code>Field Caption</code></td><td>Name of the field in its table; FlowField, not in SQL, calculated from Field</td><td>Text (80)</td></tr>
+<tr><td><code>Old Value</code></td><td>Value before the change</td><td>Text (2048)</td></tr>
+<tr><td><code>New Value</code></td><td>Value after the change</td><td>Text (2048)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Source Record System ID</code></td><td><a href="Expense_Report_Header.html"><code>Expense Report Header</code></a></td><td>Matches SystemId; when Source Table ID = Database :: Expense Report Header</td></tr>
+<tr><td><code>Source Record System ID</code></td><td><a href="Posted_Expense_Report_Header.html"><code>Posted Expense Report Header</code></a></td><td>Matches SystemId; when Source Table ID = Database :: Posted Expense Report Header</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/28-masraf.md#exp-report-change-log-entry">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Exp_Report_Change_Log_Entry.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sub. Contract Renewal Line table: Contract lines to renew | Business Central</title>
+<meta name="description" content="Business Central table Sub. Contract Renewal Line: Contract lines to renew. Descriptions and types of its 20 fields: Subscription Header No., Subscription Line Entry No., Linked to Sub. Line Entry No., Linked to Sub. Contract No., Linked to Sub. Contr. Line No., Subscription Contract No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Sub_Contract_Renewal_Line.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Sub_Contract_Renewal_Line.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Sub_Contract_Renewal_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Sub. Contract Renewal Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Sub_Contract_Renewal_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m24">Subscription and Contract Billing</a></nav>
+<h1><code>Sub. Contract Renewal Line</code> table</h1>
+<p>Contract lines to renew. Part of the Subscription and Contract Billing module in the Business Central database.</p>
+<p class="not">Table number 8001. SQL name: <code>[COMPANY NAME$Sub_ Contract Renewal Line$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c]</code> (Subscription Billing app).</p>
+<p>Primary key: <code>Subscription Line Entry No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Subscription Header No.</code></td><td>Subscription number</td><td>Code (20)</td></tr>
+<tr><td><code>Subscription Line Entry No.</code></td><td>Entry number of the subscription line</td><td>Integer</td></tr>
+<tr><td><code>Linked to Sub. Line Entry No.</code></td><td>Linked subscription line</td><td>Integer</td></tr>
+<tr><td><code>Linked to Sub. Contract No.</code></td><td>Number of the linked contract</td><td>Code (20)</td></tr>
+<tr><td><code>Linked to Sub. Contr. Line No.</code></td><td>Line number in the linked contract</td><td>Integer</td></tr>
+<tr><td><code>Subscription Contract No.</code></td><td>Subscription contract it belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Subscription Contract Line No.</code></td><td>Line number in the subscription contract</td><td>Integer</td></tr>
+<tr><td><code>Error Message</code></td><td>Text of the error that occurred</td><td>Text (500)</td></tr>
+<tr><td><code>Partner</code></td><td>Partner (0 Customer, 1 Vendor); FlowField, not in SQL, calculated from Subscription Line</td><td>Enum</td></tr>
+<tr><td><code>Subscription t Description</code></td><td>Description of the subscription; FlowField, not in SQL, calculated from Subscription Header</td><td>Text (100)</td></tr>
+<tr><td><code>Subscription Line Description</code></td><td>Description of the subscription line; FlowField, not in SQL, calculated from Subscription Line</td><td>Text (100)</td></tr>
+<tr><td><code>Subscription Line Start Date</code></td><td>Start date of the subscription line; FlowField, not in SQL, calculated from Subscription Line</td><td>Date</td></tr>
+<tr><td><code>Subscription Line End Date</code></td><td>End date of the subscription line; FlowField, not in SQL, calculated from Subscription Line</td><td>Date</td></tr>
+<tr><td><code>Price</code></td><td>Price of one unit; FlowField, not in SQL, calculated from Subscription Line</td><td>Decimal</td></tr>
+<tr><td><code>Amount</code></td><td>Amount, usually in the document currency; FlowField, not in SQL, calculated from Subscription Line</td><td>Decimal</td></tr>
+<tr><td><code>Billing Rhythm</code></td><td>Billing rhythm (how often it is billed); FlowField, not in SQL, calculated from Subscription Line</td><td>DateFormula</td></tr>
+<tr><td><code>Planned Sub. Line exists</code></td><td>Has planned lines; FlowField, not in SQL, calculated from Planned Subscription Line</td><td>Boolean</td></tr>
+<tr><td><code>Currency Code</code></td><td>Currency code (blank: local currency); FlowField, not in SQL, calculated from Subscription Line</td><td>Code (10)</td></tr>
+<tr><td><code>Agreed Sub. Line Start Date</code></td><td>Agreed starting date</td><td>Date</td></tr>
+<tr><td><code>Renewal Term</code></td><td>Renewal term</td><td>DateFormula</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Subscription Header No.</code></td><td><a href="Subscription_Header.html"><code>Subscription Header</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Subscription Line Entry No.</code></td><td><a href="Subscription_Line.html"><code>Subscription Line</code></a></td><td>Matches Entry No.</td></tr>
+<tr><td><code>Linked to Sub. Contract No.</code></td><td><a href="Customer_Subscription_Contract.html"><code>Customer Subscription Contract</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Linked to Sub. Contr. Line No.</code></td><td><a href="Cust_Sub_Contract_Line.html"><code>Cust. Sub. Contract Line</code></a></td><td>Matches Line No.; Subscription Contract No. = Linked to Sub. Contract No.</td></tr>
+<tr><td><code>Subscription Contract No.</code></td><td><a href="Customer_Subscription_Contract.html"><code>Customer Subscription Contract</code></a></td><td>Matches No.; when Partner = Customer</td></tr>
+<tr><td><code>Subscription Contract No.</code></td><td><a href="Vendor_Subscription_Contract.html"><code>Vendor Subscription Contract</code></a></td><td>Matches No.; when Partner = Vendor</td></tr>
+<tr><td><code>Subscription Contract Line No.</code></td><td><a href="Cust_Sub_Contract_Line.html"><code>Cust. Sub. Contract Line</code></a></td><td>Matches Line No.; Subscription Contract No. = Subscription Contract No.; when Partner = Customer</td></tr>
+<tr><td><code>Subscription Contract Line No.</code></td><td><a href="Vend_Sub_Contract_Line.html"><code>Vend. Sub. Contract Line</code></a></td><td>Matches Line No.; Subscription Contract No. = Subscription Contract No.; when Partner = Vendor</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/25-abonelik.md#sub-contract-renewal-line">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Sub_Contract_Renewal_Line.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

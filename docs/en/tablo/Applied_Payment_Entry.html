@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Applied Payment Entry table: Entries that a statement line is applied to | Business Central</title>
+<meta name="description" content="Business Central table Applied Payment Entry: Entries that a statement line is applied to. Descriptions and types of its 18 fields: Bank Account No., Statement No., Statement Line No., Statement Type, Account Type, Account No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Applied_Payment_Entry.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Applied_Payment_Entry.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Applied_Payment_Entry.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Applied Payment Entry", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Applied_Payment_Entry.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m3">Banking and Payments</a></nav>
+<h1><code>Applied Payment Entry</code> table</h1>
+<p>Entries that a statement line is applied to. Part of the Banking and Payments module in the Business Central database.</p>
+<p class="not">Table number 1294. SQL name: <code>[COMPANY NAME$Applied Payment Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Applied Payment Entry]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Statement Type, Bank Account No., Statement No., Statement Line No., Account Type, Account No., Applies-to Entry No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Bank Account No.</code></td><td>Number of the bank account</td><td>Code (20)</td></tr>
+<tr><td><code>Statement No.</code></td><td>Bank statement it belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Statement Line No.</code></td><td>Line on the bank statement</td><td>Integer</td></tr>
+<tr><td><code>Statement Type</code></td><td>Statement type (0 Bank Reconciliation, 1 Payment Application)</td><td>Enum</td></tr>
+<tr><td><code>Account Type</code></td><td>Account type (0 G/L Account, 1 Customer, 2 Vendor, 3 Bank Account, 4 Fixed Asset, 5 IC Partner, 6 Employee, 10 Allocation Account)</td><td>Enum</td></tr>
+<tr><td><code>Account No.</code></td><td>Number of the account; the account type decides the table</td><td>Code (20)</td></tr>
+<tr><td><code>Applies-to Entry No.</code></td><td>Number of the entry to apply to</td><td>Integer</td></tr>
+<tr><td><code>Applied Amount</code></td><td>Amount settled against other entries</td><td>Decimal</td></tr>
+<tr><td><code>Applied Pmt. Discount</code></td><td>Payment discount given</td><td>Decimal</td></tr>
+<tr><td><code>Quality</code></td><td>Match score</td><td>Integer</td></tr>
+<tr><td><code>Posting Date</code></td><td>Date the entry is posted on</td><td>Date</td></tr>
+<tr><td><code>Document Type</code></td><td>Type of document the record belongs to (0 blank, 1 Payment, 2 Invoice, 3 Credit Memo, 4 Finance Charge Memo, 5 Reminder, 6 Refund)</td><td>Enum</td></tr>
+<tr><td><code>Document No.</code></td><td>Number of the document the record belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Currency Code</code></td><td>Currency code (blank: local currency)</td><td>Code (10)</td></tr>
+<tr><td><code>Due Date</code></td><td>Date the payment or delivery is due</td><td>Date</td></tr>
+<tr><td><code>External Document No.</code></td><td>Document number used by the other party</td><td>Code (35)</td></tr>
+<tr><td><code>Match Confidence</code></td><td>Match confidence (0 None, 1 Low, 2 Medium, 3 High, 4 High - Text-to-Account Mapping, 5 Manual, 6 Accepted)</td><td>Enum</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Bank Account No.</code></td><td><a href="Bank_Account.html"><code>Bank Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Statement No.</code></td><td><a href="Bank_Acc_Reconciliation.html"><code>Bank Acc. Reconciliation</code></a></td><td>Matches Statement No.; Bank Account No. = Bank Account No.; Statement Type = Statement Type</td></tr>
+<tr><td><code>Account No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.; when Account Type = G/L Account</td></tr>
+<tr><td><code>Account No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches No.; when Account Type = Customer</td></tr>
+<tr><td><code>Account No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>Matches No.; when Account Type = Vendor</td></tr>
+<tr><td><code>Account No.</code></td><td><a href="Bank_Account.html"><code>Bank Account</code></a></td><td>Matches No.; when Account Type = Bank Account</td></tr>
+<tr><td><code>Account No.</code></td><td><a href="Fixed_Asset.html"><code>Fixed Asset</code></a></td><td>Matches No.; when Account Type = Fixed Asset</td></tr>
+<tr><td><code>Account No.</code></td><td><a href="IC_Partner.html"><code>IC Partner</code></a></td><td>Matches Code; when Account Type = IC Partner</td></tr>
+<tr><td><code>Applies-to Entry No.</code></td><td><a href="G_L_Entry.html"><code>G/L Entry</code></a></td><td>Matches Entry No.; when Account Type = G/L Account</td></tr>
+<tr><td><code>Applies-to Entry No.</code></td><td><a href="Cust_Ledger_Entry.html"><code>Cust. Ledger Entry</code></a></td><td>Matches Entry No.; when Account Type = Customer</td></tr>
+<tr><td><code>Applies-to Entry No.</code></td><td><a href="Vendor_Ledger_Entry.html"><code>Vendor Ledger Entry</code></a></td><td>Matches Entry No.; when Account Type = Vendor</td></tr>
+<tr><td><code>Applies-to Entry No.</code></td><td><a href="Bank_Account_Ledger_Entry.html"><code>Bank Account Ledger Entry</code></a></td><td>Matches Entry No.; when Account Type = Bank Account</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/04-banka-odeme.md#applied-payment-entry">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Applied_Payment_Entry.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

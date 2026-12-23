@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shpfy Return Header table: Shopify return headers | Business Central</title>
+<meta name="description" content="Business Central table Shpfy Return Header: Shopify return headers. Descriptions and types of its 15 fields: Return Id, Order Id, Return No., Status, Total Quantity, Decline Reason.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Shpfy_Return_Header.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Shpfy_Return_Header.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Shpfy_Return_Header.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Shpfy Return Header", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Shpfy_Return_Header.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m23">Shopify Connector</a></nav>
+<h1><code>Shpfy Return Header</code> table</h1>
+<p>Shopify return headers. Part of the Shopify Connector module in the Business Central database.</p>
+<p class="not">Table number 30147. SQL name: <code>[COMPANY NAME$Shpfy Return Header$ec255f57-31d0-4ca2-b751-f2fa7c745abb]</code> (Shopify Connector app).</p>
+<p>Primary key: <code>Return Id</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Return Id</code></td><td>Return ID</td><td>BigInteger</td></tr>
+<tr><td><code>Order Id</code></td><td>Order ID in Shopify</td><td>BigInteger</td></tr>
+<tr><td><code>Return No.</code></td><td>Return number</td><td>Text (30)</td></tr>
+<tr><td><code>Status</code></td><td>Stage the record is in (0 Canceled, 1 Closed, 2 Declined, 3 Open, 4 Requested)</td><td>Enum</td></tr>
+<tr><td><code>Total Quantity</code></td><td>Total quantity</td><td>Integer</td></tr>
+<tr><td><code>Decline Reason</code></td><td>Reason for the rejection (0 blank, 1 Final Sale, 2 Other, 3 Return Period Ended)</td><td>Enum</td></tr>
+<tr><td><code>Decline Note</code></td><td>Rejection note</td><td>Blob</td></tr>
+<tr><td><code>Shop Code</code></td><td>Shopify shop it belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Discounted Total Amount</code></td><td>Total amount after discount; FlowField, not in SQL, calculated from Shpfy Return Line</td><td>Decimal</td></tr>
+<tr><td><code>Presentment Disc. Total Amt.</code></td><td>Total amount after discount, in the currency shown to the customer; FlowField, not in SQL, calculated from Shpfy Return Line</td><td>Decimal</td></tr>
+<tr><td><code>Sell-to Customer No.</code></td><td>Number of the customer that placed the order; FlowField, not in SQL, calculated from Shpfy Order Header</td><td>Code (20)</td></tr>
+<tr><td><code>Bill-to Customer No.</code></td><td>Number of the customer that is billed; FlowField, not in SQL, calculated from Shpfy Order Header</td><td>Code (20)</td></tr>
+<tr><td><code>Sell-to Customer Name</code></td><td>Sell-to customer: customer name; FlowField, not in SQL, calculated from Shpfy Order Header</td><td>Text (50)</td></tr>
+<tr><td><code>Bill-to Customer Name</code></td><td>Bill-to customer: customer name; FlowField, not in SQL, calculated from Shpfy Order Header</td><td>Text (50)</td></tr>
+<tr><td><code>Shopify Order No.</code></td><td>Shopify order number; FlowField, not in SQL, calculated from Shpfy Order Header</td><td>Text (50)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Order Id</code></td><td><a href="Shpfy_Order_Header.html"><code>Shpfy Order Header</code></a></td><td>Matches Shopify Order Id</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Shpfy_Return_Line.html"><code>Shpfy Return Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/24-shopify.md#shpfy-return-header">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Shpfy_Return_Header.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

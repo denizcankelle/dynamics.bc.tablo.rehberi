@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VAT Registration Log Details table: Results of a VAT number check by field | Business Central</title>
+<meta name="description" content="Business Central table VAT Registration Log Details: Results of a VAT number check by field. Descriptions and types of its 8 fields: Log Entry No., Field Name, Account Type, Account No., Requested, Response.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/VAT_Registration_Log_Details.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/VAT_Registration_Log_Details.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/VAT_Registration_Log_Details.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "VAT Registration Log Details", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/VAT_Registration_Log_Details.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m16">VAT and Tax</a></nav>
+<h1><code>VAT Registration Log Details</code> table</h1>
+<p>Results of a VAT number check by field. Part of the VAT and Tax module in the Business Central database.</p>
+<p class="not">Table number 227. SQL name: <code>[COMPANY NAME$VAT Registration Log Details$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$VAT Registration Log Details]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Log Entry No., Field Name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Log Entry No.</code></td><td>Log entry number</td><td>Integer</td></tr>
+<tr><td><code>Field Name</code></td><td>Name of the field in its table (0 Name, 1 Address, 2 Street, 3 Post Code, 4 City)</td><td>Enum</td></tr>
+<tr><td><code>Account Type</code></td><td>Account type (0 Customer, 1 Vendor, 2 Contact, 3 Company Information)</td><td>Enum</td></tr>
+<tr><td><code>Account No.</code></td><td>Number of the account; the account type decides the table</td><td>Code (20)</td></tr>
+<tr><td><code>Requested</code></td><td>Requested value</td><td>Text (150)</td></tr>
+<tr><td><code>Response</code></td><td>Response from the service</td><td>Text (150)</td></tr>
+<tr><td><code>Current Value</code></td><td>Value on the card</td><td>Text (150)</td></tr>
+<tr><td><code>Status</code></td><td>Stage the record is in (0 Not Valid, 1 Accepted, 2 Applied, 3 Valid)</td><td>Enum</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Log Entry No.</code></td><td><a href="VAT_Registration_Log.html"><code>VAT Registration Log</code></a></td><td>Matches Entry No.</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/17-kdv-vergi.md#vat-registration-log-details">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/VAT_Registration_Log_Details.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reservation Entry table: Reservations, tracking entries and serial/lot details of document lines | Business Central</title>
+<meta name="description" content="Business Central table Reservation Entry: Reservations, tracking entries and serial/lot details of document lines. Descriptions and types of its 45 fields: Entry No., Item No., Location Code, Quantity (Base), Reservation Status, Description.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Reservation_Entry.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Reservation_Entry.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Reservation_Entry.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Reservation Entry", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Reservation_Entry.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m10">Planning and Reservations</a></nav>
+<h1><code>Reservation Entry</code> table</h1>
+<p>Reservations, tracking entries and serial/lot details of document lines. Part of the Planning and Reservations module in the Business Central database.</p>
+<p class="not">Table number 337. SQL name: <code>[COMPANY NAME$Reservation Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Reservation Entry]</code> in NAV (if that version has it).</p>
+<p class="not">Serial and lot numbers of unposted documents are kept here too. Find the source document by <code>Source Type</code> (table number), <code>Source Subtype</code> and <code>Source ID</code>.</p>
+<p>Primary key: <code>Entry No., Positive</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Entry No.</code></td><td>Running number that identifies the entry</td><td>Integer</td></tr>
+<tr><td><code>Item No.</code></td><td>Number of the item card</td><td>Code (20)</td></tr>
+<tr><td><code>Location Code</code></td><td>Location (warehouse) code</td><td>Code (10)</td></tr>
+<tr><td><code>Quantity (Base)</code></td><td>Quantity (in base unit)</td><td>Decimal</td></tr>
+<tr><td><code>Reservation Status</code></td><td>Reservation status (0 Reservation, 1 Tracking, 2 Surplus, 3 Prospect)</td><td>Enum</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Creation Date</code></td><td>Date created</td><td>Date</td></tr>
+<tr><td><code>Transferred from Entry No.</code></td><td>Entry number it was transferred to</td><td>Integer</td></tr>
+<tr><td><code>Source Type</code></td><td>Type of record it comes from</td><td>Integer</td></tr>
+<tr><td><code>Source Subtype</code></td><td>Source subtype (document type)</td><td>Option</td></tr>
+<tr><td><code>Source ID</code></td><td>Number of the source document</td><td>Code (20)</td></tr>
+<tr><td><code>Source Batch Name</code></td><td>Name of the source batch</td><td>Code (10)</td></tr>
+<tr><td><code>Source Prod. Order Line</code></td><td>Source production order line</td><td>Integer</td></tr>
+<tr><td><code>Source Ref. No.</code></td><td>Line number in the source</td><td>Integer</td></tr>
+<tr><td><code>Item Ledger Entry No.</code></td><td>Item ledger entry it belongs to</td><td>Integer</td></tr>
+<tr><td><code>Expected Receipt Date</code></td><td>Date the goods are expected to arrive</td><td>Date</td></tr>
+<tr><td><code>Shipment Date</code></td><td>Date the goods leave the warehouse</td><td>Date</td></tr>
+<tr><td><code>Serial No.</code></td><td>Serial number of the individual unit</td><td>Code (50)</td></tr>
+<tr><td><code>Created By</code></td><td>User who created it</td><td>Code (50)</td></tr>
+<tr><td><code>Changed By</code></td><td>User who made the change</td><td>Code (50)</td></tr>
+<tr><td><code>Positive</code></td><td>Whether the amount is positive</td><td>Boolean</td></tr>
+<tr><td><code>Qty. per Unit of Measure</code></td><td>Base quantity per unit of measure</td><td>Decimal</td></tr>
+<tr><td><code>Quantity</code></td><td>Number of units</td><td>Decimal</td></tr>
+<tr><td><code>Action Message Adjustment</code></td><td>Adjustment for action messages; FlowField, not in SQL, calculated from Action Message Entry</td><td>Decimal</td></tr>
+<tr><td><code>Binding</code></td><td>Commitment type (0 blank, 1 Order-to-Order)</td><td>Enum</td></tr>
+<tr><td><code>Suppressed Action Msg.</code></td><td>Undisplayed action message</td><td>Boolean</td></tr>
+<tr><td><code>Planning Flexibility</code></td><td>Planning flexibility (0 Unlimited, 1 None)</td><td>Enum</td></tr>
+<tr><td><code>Appl.-to Item Entry</code></td><td>Number of the item entry to apply to</td><td>Integer</td></tr>
+<tr><td><code>Warranty Date</code></td><td>Warranty expiration date</td><td>Date</td></tr>
+<tr><td><code>Expiration Date</code></td><td>End date or expiration date</td><td>Date</td></tr>
+<tr><td><code>Qty. to Handle (Base)</code></td><td>Quantity to handle (in base unit)</td><td>Decimal</td></tr>
+<tr><td><code>Qty. to Invoice (Base)</code></td><td>Quantity to invoice (in base unit)</td><td>Decimal</td></tr>
+<tr><td><code>Quantity Invoiced (Base)</code></td><td>Invoiced quantity (in base unit)</td><td>Decimal</td></tr>
+<tr><td><code>New Serial No.</code></td><td>Serial number after reclassification</td><td>Code (50)</td></tr>
+<tr><td><code>New Lot No.</code></td><td>Lot number after reclassification</td><td>Code (50)</td></tr>
+<tr><td><code>Disallow Cancellation</code></td><td>Do not allow cancellation</td><td>Boolean</td></tr>
+<tr><td><code>Lot No.</code></td><td>Lot (batch) the goods belong to</td><td>Code (50)</td></tr>
+<tr><td><code>Variant Code</code></td><td>Code of the item variant (color, size and so on)</td><td>Code (10)</td></tr>
+<tr><td><code>Appl.-from Item Entry</code></td><td>Number of the source item entry (for the cost on returns)</td><td>Integer</td></tr>
+<tr><td><code>Correction</code></td><td>Corrective entry (debit/credit posted with a negative amount)</td><td>Boolean</td></tr>
+<tr><td><code>New Expiration Date</code></td><td>New expiration date</td><td>Date</td></tr>
+<tr><td><code>Item Tracking</code></td><td>Type of tracking (0 None, 1 Lot No., 2 Lot and Serial No., 3 Serial No., 4 Package No., 5 Lot and Package No., 6 Serial and Package No., 7 Lot and Serial and Package No.)</td><td>Enum</td></tr>
+<tr><td><code>Untracked Surplus</code></td><td>Untracked surplus</td><td>Boolean</td></tr>
+<tr><td><code>Package No.</code></td><td>Package used in item tracking</td><td>Code (50)</td></tr>
+<tr><td><code>New Package No.</code></td><td>Package number after reclassification</td><td>Code (50)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Item No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Transferred from Entry No.</code></td><td><a href="Reservation_Entry.html"><code>Reservation Entry</code></a></td><td>Matches the key</td></tr>
+<tr><td><code>Item Ledger Entry No.</code></td><td><a href="Item_Ledger_Entry.html"><code>Item Ledger Entry</code></a></td><td>Matches Entry No.</td></tr>
+<tr><td><code>Created By</code></td><td><a href="User.html"><code>User</code></a></td><td>Matches User Name</td></tr>
+<tr><td><code>Changed By</code></td><td><a href="User.html"><code>User</code></a></td><td>Matches User Name</td></tr>
+<tr><td><code>Variant Code</code></td><td><a href="Item_Variant.html"><code>Item Variant</code></a></td><td>Matches Code; Item No. = Item No.</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Action_Message_Entry.html"><code>Action Message Entry</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/11-planlama.md#reservation-entry">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Reservation_Entry.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

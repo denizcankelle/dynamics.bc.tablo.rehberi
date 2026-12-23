@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Serv. Price Adjustment Detail table: Lines covered by a service price adjustment | Business Central</title>
+<meta name="description" content="Business Central table Serv. Price Adjustment Detail: Lines covered by a service price adjustment. Descriptions and types of its 6 fields: Serv. Price Adjmt. Gr. Code, Type, No., Work Type, Gen. Prod. Posting Group, Description.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Serv_Price_Adjustment_Detail.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Serv_Price_Adjustment_Detail.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Serv_Price_Adjustment_Detail.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Serv. Price Adjustment Detail", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Serv_Price_Adjustment_Detail.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m14">Service</a></nav>
+<h1><code>Serv. Price Adjustment Detail</code> table</h1>
+<p>Lines covered by a service price adjustment. Part of the Service module in the Business Central database.</p>
+<p class="not">Table number 6083. SQL name: <code>[COMPANY NAME$Serv_ Price Adjustment Detail$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Serv_ Price Adjustment Detail]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Serv. Price Adjmt. Gr. Code, Type, No., Work Type, Gen. Prod. Posting Group</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Serv. Price Adjmt. Gr. Code</code></td><td>Service price adjustment group code</td><td>Code (10)</td></tr>
+<tr><td><code>Type</code></td><td>Kind of record (0 Item, 1 Resource, 2 Resource Group, 3 Service Cost, 4 G/L Account)</td><td>Option</td></tr>
+<tr><td><code>No.</code></td><td>Number that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Work Type</code></td><td>Work type</td><td>Code (10)</td></tr>
+<tr><td><code>Gen. Prod. Posting Group</code></td><td>General product posting group</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Serv. Price Adjmt. Gr. Code</code></td><td><a href="Service_Price_Adjustment_Group.html"><code>Service Price Adjustment Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>Matches No.; when Type = Item</td></tr>
+<tr><td><code>No.</code></td><td><a href="Resource.html"><code>Resource</code></a></td><td>Matches No.; when Type = Resource</td></tr>
+<tr><td><code>No.</code></td><td><a href="Resource_Group.html"><code>Resource Group</code></a></td><td>Matches No.; when Type = Resource Group</td></tr>
+<tr><td><code>No.</code></td><td><a href="Service_Cost.html"><code>Service Cost</code></a></td><td>Matches Code; when Type = Service Cost</td></tr>
+<tr><td><code>No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.; when Type = G/L Account</td></tr>
+<tr><td><code>Work Type</code></td><td><a href="Work_Type.html"><code>Work Type</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Gen. Prod. Posting Group</code></td><td><a href="Gen_Product_Posting_Group.html"><code>Gen. Product Posting Group</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/15-servis.md#serv-price-adjustment-detail">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Serv_Price_Adjustment_Detail.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

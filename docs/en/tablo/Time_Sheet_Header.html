@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Time Sheet Header table: Time sheet headers | Business Central</title>
+<meta name="description" content="Business Central table Time Sheet Header: Time sheet headers. Descriptions and types of its 28 fields: No., Starting Date, Ending Date, Resource No., Resource Name, Owner User ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Time_Sheet_Header.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Time_Sheet_Header.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Time_Sheet_Header.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Time Sheet Header", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Time_Sheet_Header.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m11">Projects and Resources</a></nav>
+<h1><code>Time Sheet Header</code> table</h1>
+<p>Time sheet headers. Part of the Projects and Resources module in the Business Central database.</p>
+<p class="not">Table number 950. SQL name: <code>[COMPANY NAME$Time Sheet Header$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Time Sheet Header]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Number that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Starting Date</code></td><td>First day it is valid or takes place</td><td>Date</td></tr>
+<tr><td><code>Ending Date</code></td><td>Last day it is valid or takes place</td><td>Date</td></tr>
+<tr><td><code>Resource No.</code></td><td>Number of the source or resource</td><td>Code (20)</td></tr>
+<tr><td><code>Resource Name</code></td><td>Resource name; FlowField, not in SQL, calculated from Resource</td><td>Text (100)</td></tr>
+<tr><td><code>Owner User ID</code></td><td>User who owns it</td><td>Code (50)</td></tr>
+<tr><td><code>Approver User ID</code></td><td>User who has to approve it</td><td>Code (50)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Unit of Measure</code></td><td>Unit the quantity is in; FlowField, not in SQL, calculated from Resource</td><td>Code (10)</td></tr>
+<tr><td><code>Open Exists</code></td><td>Has open lines; FlowField, not in SQL, calculated from Time Sheet Line</td><td>Boolean</td></tr>
+<tr><td><code>Submitted Exists</code></td><td>Has submitted lines; FlowField, not in SQL, calculated from Time Sheet Line</td><td>Boolean</td></tr>
+<tr><td><code>Rejected Exists</code></td><td>Has rejected lines; FlowField, not in SQL, calculated from Time Sheet Line</td><td>Boolean</td></tr>
+<tr><td><code>Approved Exists</code></td><td>Has approved lines; FlowField, not in SQL, calculated from Time Sheet Line</td><td>Boolean</td></tr>
+<tr><td><code>Posted Exists</code></td><td>Has posted lines; FlowField, not in SQL, calculated from Time Sheet Posting Entry</td><td>Boolean</td></tr>
+<tr><td><code>Lines Exist</code></td><td>Has lines; FlowField, not in SQL, calculated from Time Sheet Line</td><td>Boolean</td></tr>
+<tr><td><code>Quantity</code></td><td>Number of units; FlowField, not in SQL, calculated from Time Sheet Detail</td><td>Decimal</td></tr>
+<tr><td><code>Posted Quantity</code></td><td>Quantity posted; FlowField, not in SQL, calculated from Time Sheet Posting Entry</td><td>Decimal</td></tr>
+<tr><td><code>Comment</code></td><td>Has comments; FlowField, not in SQL, calculated from Time Sheet Comment Line</td><td>Boolean</td></tr>
+<tr><td><code>Status Filter</code></td><td>Filter on status (0 Open, 1 Submitted, 2 Rejected, 3 Approved); FlowFilter, not in SQL</td><td>Enum</td></tr>
+<tr><td><code>Job No. Filter</code></td><td>Filter on project number; FlowFilter, not in SQL</td><td>Code (20)</td></tr>
+<tr><td><code>Job Task No. Filter</code></td><td>Filter on project task number; FlowFilter, not in SQL</td><td>Code (20)</td></tr>
+<tr><td><code>Date Filter</code></td><td>Date filter; FlowFilter, not in SQL</td><td>Date</td></tr>
+<tr><td><code>Posted Filter</code></td><td>Filter on posted records; FlowFilter, not in SQL</td><td>Boolean</td></tr>
+<tr><td><code>Type Filter</code></td><td>Filter on type (0 blank, 1 Resource, 2 Project, 3 Service, 4 Absence, 5 Assembly Order); FlowFilter, not in SQL</td><td>Enum</td></tr>
+<tr><td><code>Quantity Open</code></td><td>Open quantity; FlowField, not in SQL, calculated from Time Sheet Detail</td><td>Decimal</td></tr>
+<tr><td><code>Quantity Submitted</code></td><td>Quantity sent; FlowField, not in SQL, calculated from Time Sheet Detail</td><td>Decimal</td></tr>
+<tr><td><code>Quantity Approved</code></td><td>Approved quantity; FlowField, not in SQL, calculated from Time Sheet Detail</td><td>Decimal</td></tr>
+<tr><td><code>Quantity Rejected</code></td><td>Rejected quantity; FlowField, not in SQL, calculated from Time Sheet Detail</td><td>Decimal</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Resource No.</code></td><td><a href="Resource.html"><code>Resource</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Owner User ID</code></td><td><a href="User_Setup.html"><code>User Setup</code></a></td><td>Matches User ID</td></tr>
+<tr><td><code>Approver User ID</code></td><td><a href="User_Setup.html"><code>User Setup</code></a></td><td>Matches User ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Job_Journal_Line.html"><code>Job Journal Line</code></a>, <a href="Res_Journal_Line.html"><code>Res. Journal Line</code></a>, <a href="Time_Sheet_Line.html"><code>Time Sheet Line</code></a>, <a href="Time_Sheet_Detail.html"><code>Time Sheet Detail</code></a>, <a href="Time_Sheet_Posting_Entry.html"><code>Time Sheet Posting Entry</code></a>, <a href="Service_Line.html"><code>Service Line</code></a>, <a href="Service_Shipment_Line.html"><code>Service Shipment Line</code></a>, <a href="Service_Line_Archive.html"><code>Service Line Archive</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/12-proje-kaynak.md#time-sheet-header">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Time_Sheet_Header.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

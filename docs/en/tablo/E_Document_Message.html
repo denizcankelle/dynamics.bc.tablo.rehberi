@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>E-Document Message table: Response messages sent and received about an e-document | Business Central</title>
+<meta name="description" content="Business Central table E-Document Message: Response messages sent and received about an e-document. Descriptions and types of its 15 fields: Entry No., E-Document Entry No., Message Type, Direction, Status, Data Storage Entry No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/E_Document_Message.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/E_Document_Message.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/E_Document_Message.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "E-Document Message", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/E_Document_Message.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m21">Electronic Documents</a></nav>
+<h1><code>E-Document Message</code> table</h1>
+<p>Response messages sent and received about an e-document. Part of the Electronic Documents module in the Business Central database.</p>
+<p class="not">Table number 6432. SQL name: <code>[COMPANY NAME$E-Document Message$e1d97edc-c239-46b4-8d84-6368bdf67c8b]</code> (E-Document Core app).</p>
+<p>Primary key: <code>Entry No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Entry No.</code></td><td>Running number that identifies the entry</td><td>Integer</td></tr>
+<tr><td><code>E-Document Entry No.</code></td><td>Entry of the e-document it belongs to</td><td>Integer</td></tr>
+<tr><td><code>Message Type</code></td><td>Message type (0 Unknown, 1 PEPPOL Order Response)</td><td>Enum</td></tr>
+<tr><td><code>Direction</code></td><td>Direction (0 Outgoing, 1 Incoming)</td><td>Enum</td></tr>
+<tr><td><code>Status</code></td><td>Stage the record is in (0 Created, 1 Sent, 2 Queued, 3 Error, 4 Received, 5 Pending response, 6 Response error)</td><td>Enum</td></tr>
+<tr><td><code>Data Storage Entry No.</code></td><td>Data entry number of the message file</td><td>Integer</td></tr>
+<tr><td><code>Created At</code></td><td>Date and time created</td><td>DateTime</td></tr>
+<tr><td><code>Response Type</code></td><td>Response type (0 None, 1 Acknowledged, 2 Accepted, 3 Rejected, 4 Conditionally accepted)</td><td>Enum</td></tr>
+<tr><td><code>Service</code></td><td>E-document service code</td><td>Code (20)</td></tr>
+<tr><td><code>Last Attempt At</code></td><td>Time of the last attempt</td><td>DateTime</td></tr>
+<tr><td><code>Retry Count</code></td><td>Number of attempts</td><td>Integer</td></tr>
+<tr><td><code>Last Error</code></td><td>Last error message</td><td>Text (2048)</td></tr>
+<tr><td><code>External Message ID</code></td><td>External message ID</td><td>Text (250)</td></tr>
+<tr><td><code>External Document ID</code></td><td>External document ID</td><td>Text (250)</td></tr>
+<tr><td><code>Received At</code></td><td>Time received</td><td>DateTime</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>E-Document Entry No.</code></td><td><a href="E_Document.html"><code>E-Document</code></a></td><td>Matches Entry No</td></tr>
+<tr><td><code>Data Storage Entry No.</code></td><td><a href="E_Doc_Data_Storage.html"><code>E-Doc. Data Storage</code></a></td><td>Matches Entry No.</td></tr>
+<tr><td><code>Service</code></td><td><a href="E_Document_Service.html"><code>E-Document Service</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/22-e-belge.md#e-document-message">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/E_Document_Message.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

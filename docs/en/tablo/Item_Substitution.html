@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Item Substitution table: Item substitutes | Business Central</title>
+<meta name="description" content="Business Central table Item Substitution: Item substitutes. Descriptions and types of its 15 fields: No., Variant Code, Substitute No., Substitute Variant Code, Description, Inventory.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Item_Substitution.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Item_Substitution.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Item_Substitution.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Item Substitution", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Item_Substitution.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m7">Inventory</a></nav>
+<h1><code>Item Substitution</code> table</h1>
+<p>Item substitutes. Part of the Inventory module in the Business Central database.</p>
+<p class="not">Table number 5715. SQL name: <code>[COMPANY NAME$Item Substitution$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Item Substitution]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Type, No., Variant Code, Substitute Type, Substitute No., Substitute Variant Code</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Number that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Variant Code</code></td><td>Code of the item variant (color, size and so on)</td><td>Code (10)</td></tr>
+<tr><td><code>Substitute No.</code></td><td>Number of the substitute</td><td>Code (20)</td></tr>
+<tr><td><code>Substitute Variant Code</code></td><td>Variant code of the substitute</td><td>Code (10)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Inventory</code></td><td>Quantity on hand</td><td>Decimal</td></tr>
+<tr><td><code>Interchangeable</code></td><td>Interchangeable in both directions</td><td>Boolean</td></tr>
+<tr><td><code>Condition</code></td><td>Has a condition; FlowField, not in SQL, calculated from Substitution Condition</td><td>Boolean</td></tr>
+<tr><td><code>Location Filter</code></td><td>Filter on locations; FlowFilter, not in SQL</td><td>Code (10)</td></tr>
+<tr><td><code>Type</code></td><td>Kind of record (0 Item, 1 Catalog Item)</td><td>Enum</td></tr>
+<tr><td><code>Substitute Type</code></td><td>Substitute type (0 Item, 1 Catalog Item)</td><td>Enum</td></tr>
+<tr><td><code>Sub. Item No.</code></td><td>Item number of the substitute; FlowField, not in SQL, calculated from Nonstock Item</td><td>Code (20)</td></tr>
+<tr><td><code>Relations Level</code></td><td>Relationship level</td><td>Integer</td></tr>
+<tr><td><code>Quantity Avail. on Shpt. Date</code></td><td>Quantity available on the shipment date</td><td>Decimal</td></tr>
+<tr><td><code>Shipment Date</code></td><td>Date the goods leave the warehouse</td><td>Date</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>Matches No.; when Type = Item</td></tr>
+<tr><td><code>No.</code></td><td><a href="Nonstock_Item.html"><code>Nonstock Item</code></a></td><td>Matches Entry No.; when Type = Nonstock Item</td></tr>
+<tr><td><code>Variant Code</code></td><td><a href="Item_Variant.html"><code>Item Variant</code></a></td><td>Matches Code; Item No. = No.</td></tr>
+<tr><td><code>Substitute No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>Matches No.; when Substitute Type = Item</td></tr>
+<tr><td><code>Substitute No.</code></td><td><a href="Nonstock_Item.html"><code>Nonstock Item</code></a></td><td>Matches Entry No.; when Substitute Type = Nonstock Item</td></tr>
+<tr><td><code>Substitute Variant Code</code></td><td><a href="Item_Variant.html"><code>Item Variant</code></a></td><td>Matches Code; Item No. = Substitute No.; when Substitute Type = Item</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Substitution_Condition.html"><code>Substitution Condition</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/08-stok.md#item-substitution">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Item_Substitution.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

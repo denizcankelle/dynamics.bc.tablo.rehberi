@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Employee table: Employee card | Business Central</title>
+<meta name="description" content="Business Central table Employee: Employee card. Descriptions and types of its 83 fields: No., First Name, Middle Name, Last Name, Initials, Job Title.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Employee.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Employee.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Employee.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Employee", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Employee.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m13">Human Resources</a></nav>
+<h1><code>Employee</code> table</h1>
+<p>Employee card. Part of the Human Resources module in the Business Central database.</p>
+<p class="not">Table number 5200. SQL name: <code>[COMPANY NAME$Employee$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Employee]</code> in NAV (if that version has it).</p>
+<p class="not">Fields added by official extensions are at the end of the list; they exist only if the extension is installed. In SQL, the app ID is appended to the column name: Expense Agent <code>$66efe10c-8033-403b-a86d-77c0887178ba</code>; Withholding Tax <code>$c31ee575-3fc7-4388-98ee-d75aa2fc5f87</code>.</p>
+<p>Primary key: <code>No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Number of the employee card</td><td>Code (20)</td></tr>
+<tr><td><code>First Name</code></td><td>Name shown for the record</td><td>Text (30)</td></tr>
+<tr><td><code>Middle Name</code></td><td>Middle name</td><td>Text (30)</td></tr>
+<tr><td><code>Last Name</code></td><td>Family name</td><td>Text (30)</td></tr>
+<tr><td><code>Initials</code></td><td>Initials</td><td>Text (30)</td></tr>
+<tr><td><code>Job Title</code></td><td>Position of the person in the company</td><td>Text (30)</td></tr>
+<tr><td><code>Search Name</code></td><td>Alternative name used when searching</td><td>Code (250)</td></tr>
+<tr><td><code>Address</code></td><td>Street address</td><td>Text (100)</td></tr>
+<tr><td><code>Address 2</code></td><td>Second address line</td><td>Text (50)</td></tr>
+<tr><td><code>City</code></td><td>City in the address</td><td>Text (30)</td></tr>
+<tr><td><code>Post Code</code></td><td>Postal code</td><td>Code (20)</td></tr>
+<tr><td><code>County</code></td><td>County or state</td><td>Text (30)</td></tr>
+<tr><td><code>Phone No.</code></td><td>Phone</td><td>Text (30)</td></tr>
+<tr><td><code>Mobile Phone No.</code></td><td>Mobile phone</td><td>Text (30)</td></tr>
+<tr><td><code>E-Mail</code></td><td>Email address</td><td>Text (80)</td></tr>
+<tr><td><code>Alt. Address Code</code></td><td>Code of the alternative address</td><td>Code (10)</td></tr>
+<tr><td><code>Alt. Address Start Date</code></td><td>Start of the alternative address period</td><td>Date</td></tr>
+<tr><td><code>Alt. Address End Date</code></td><td>End of the alternative address period</td><td>Date</td></tr>
+<tr><td><code>Birth Date</code></td><td>Date of birth</td><td>Date</td></tr>
+<tr><td><code>Social Security No.</code></td><td>Social security number</td><td>Text (30)</td></tr>
+<tr><td><code>Union Code</code></td><td>Union code</td><td>Code (10)</td></tr>
+<tr><td><code>Union Membership No.</code></td><td>Union membership number</td><td>Text (30)</td></tr>
+<tr><td><code>Gender</code></td><td>Gender (0 blank, 1 Female, 2 Male, 3 Non-binary/gender diverse, 4 Self-Described, 5 I don&#x27;t wish to answer)</td><td>Enum</td></tr>
+<tr><td><code>Country/Region Code</code></td><td>Country or region in the address</td><td>Code (10)</td></tr>
+<tr><td><code>Manager No.</code></td><td>Employee number of the manager</td><td>Code (20)</td></tr>
+<tr><td><code>Emplymt. Contract Code</code></td><td>Employment contract code</td><td>Code (10)</td></tr>
+<tr><td><code>Statistics Group Code</code></td><td>Statistics group code</td><td>Code (10)</td></tr>
+<tr><td><code>Employment Date</code></td><td>Date employed</td><td>Date</td></tr>
+<tr><td><code>Status</code></td><td>Stage the record is in (0 Active, 1 Inactive, 2 Terminated)</td><td>Enum</td></tr>
+<tr><td><code>Inactive Date</code></td><td>Date it became inactive</td><td>Date</td></tr>
+<tr><td><code>Cause of Inactivity Code</code></td><td>Cause of inactivity code</td><td>Code (10)</td></tr>
+<tr><td><code>Termination Date</code></td><td>Termination date</td><td>Date</td></tr>
+<tr><td><code>Grounds for Term. Code</code></td><td>Grounds for termination code</td><td>Code (10)</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td>Value code of global dimension 1</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td>Value code of global dimension 2</td><td>Code (20)</td></tr>
+<tr><td><code>Resource No.</code></td><td>Number of the source or resource</td><td>Code (20)</td></tr>
+<tr><td><code>Comment</code></td><td>Has comments; FlowField, not in SQL, calculated from Human Resource Comment Line</td><td>Boolean</td></tr>
+<tr><td><code>Last Date Modified</code></td><td>Date last changed</td><td>Date</td></tr>
+<tr><td><code>Date Filter</code></td><td>Date filter; FlowFilter, not in SQL</td><td>Date</td></tr>
+<tr><td><code>Global Dimension 1 Filter</code></td><td>Filter on global dimension 1; FlowFilter, not in SQL</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 2 Filter</code></td><td>Filter on global dimension 2; FlowFilter, not in SQL</td><td>Code (20)</td></tr>
+<tr><td><code>Cause of Absence Filter</code></td><td>Filter on cause of absence; FlowFilter, not in SQL</td><td>Code (10)</td></tr>
+<tr><td><code>Total Absence (Base)</code></td><td>Total absence (in base unit); FlowField, not in SQL, calculated from Employee Absence</td><td>Decimal</td></tr>
+<tr><td><code>Extension</code></td><td>Phone extension</td><td>Text (30)</td></tr>
+<tr><td><code>Employee No. Filter</code></td><td>Filter on employee number; FlowFilter, not in SQL</td><td>Code (20)</td></tr>
+<tr><td><code>Pager</code></td><td>Pager</td><td>Text (30)</td></tr>
+<tr><td><code>Fax No.</code></td><td>Fax</td><td>Text (30)</td></tr>
+<tr><td><code>Company E-Mail</code></td><td>Company email</td><td>Text (80)</td></tr>
+<tr><td><code>Title</code></td><td>Title</td><td>Text (30)</td></tr>
+<tr><td><code>Salespers./Purch. Code</code></td><td>Salesperson or purchaser code</td><td>Code (20)</td></tr>
+<tr><td><code>No. Series</code></td><td>Number series the number was taken from</td><td>Code (20)</td></tr>
+<tr><td><code>Last Modified Date Time</code></td><td>Date and time last changed</td><td>DateTime</td></tr>
+<tr><td><code>Employee Posting Group</code></td><td>Group that decides the employee payables account</td><td>Code (20)</td></tr>
+<tr><td><code>Bank Branch No.</code></td><td>Bank branch code</td><td>Text (20)</td></tr>
+<tr><td><code>Bank Account No.</code></td><td>Number of the bank account</td><td>Text (30)</td></tr>
+<tr><td><code>IBAN</code></td><td>IBAN</td><td>Code (50)</td></tr>
+<tr><td><code>Balance</code></td><td>Balance; FlowField, not in SQL, calculated from Detailed Employee Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>SWIFT Code</code></td><td>International bank code (BIC)</td><td>Code (20)</td></tr>
+<tr><td><code>Balance (LCY)</code></td><td>Balance, in local currency; FlowField, not in SQL, calculated from Detailed Employee Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Currency Code</code></td><td>Currency code (blank: local currency)</td><td>Code (10)</td></tr>
+<tr><td><code>Application Method</code></td><td>Application method (0 Manual, 1 Apply to Oldest)</td><td>Enum</td></tr>
+<tr><td><code>Currency Filter</code></td><td>Filter on currencies; FlowFilter, not in SQL</td><td>Code (10)</td></tr>
+<tr><td><code>Engagement Type</code></td><td>Type of employment contract (0 Full time, 1 Part Time, 2 Temporary)</td><td>Enum</td></tr>
+<tr><td><code>Collective Bargain. Agmt. Info</code></td><td>Collective agreement information</td><td>Boolean</td></tr>
+<tr><td><code>Board Member</code></td><td>Member of the board</td><td>Boolean</td></tr>
+<tr><td><code>Manager Role</code></td><td>Administration task</td><td>Boolean</td></tr>
+<tr><td><code>Payroll</code></td><td>Payroll wage</td><td>Decimal</td></tr>
+<tr><td><code>Payroll Currency Code</code></td><td>Payroll currency code</td><td>Code (10)</td></tr>
+<tr><td><code>Payroll (LCY)</code></td><td>Payroll wage, in local currency</td><td>Decimal</td></tr>
+<tr><td><code>Payroll Currency Factor</code></td><td>Payroll exchange rate factor</td><td>Decimal</td></tr>
+<tr><td><code>Nationality</code></td><td>Nationality</td><td>Code (20)</td></tr>
+<tr><td><code>Working Type</code></td><td>Run mode (0 Week, 1 Month, 2 Year)</td><td>Enum</td></tr>
+<tr><td><code>Working Hours</code></td><td>Working hours</td><td>Decimal</td></tr>
+<tr><td><code>Image</code></td><td>Image (media)</td><td>Media</td></tr>
+<tr><td><code>Privacy Blocked</code></td><td>Blocked for privacy reasons</td><td>Boolean</td></tr>
+<tr><td><code>Allow Multiple Posting Groups</code></td><td>Lets one card use more than one posting group</td><td>Boolean</td></tr>
+<tr><td><code>Cost Center Code</code></td><td>Cost center in cost accounting</td><td>Code (20)</td></tr>
+<tr><td><code>Cost Object Code</code></td><td>Cost object in cost accounting</td><td>Code (20)</td></tr>
+<tr><td><code>Is Expense User</code></td><td>Whether the person is an expense user; FlowField, not in SQL, calculated from Expense User; added by Expense Agent</td><td>Boolean</td></tr>
+<tr><td><code>Travel Request SystemId Filter</code></td><td>Filter on the SystemId of the travel request; FlowFilter, not in SQL; added by Expense Agent</td><td>Guid</td></tr>
+<tr><td><code>Wthldg. Tax Bus. Post. Group</code></td><td>Withholding tax business posting group; added by Withholding Tax</td><td>Code (20)</td></tr>
+<tr><td><code>Withholding Certificate No.</code></td><td>Number of the withholding tax certificate; added by Withholding Tax</td><td>Code (20)</td></tr>
+<tr><td><code>Withholding Tax Exempt</code></td><td>Exempt from withholding tax; added by Withholding Tax</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>City</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>Matches City; when Country/Region Code = &#x27;&#x27;</td></tr>
+<tr><td><code>Post Code</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>Matches the key; when Country/Region Code = &#x27;&#x27;</td></tr>
+<tr><td><code>Alt. Address Code</code></td><td><a href="Alternative_Address.html"><code>Alternative Address</code></a></td><td>Matches Code; Employee No. = No.</td></tr>
+<tr><td><code>Union Code</code></td><td><a href="Union.html"><code>Union</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Manager No.</code></td><td><a href="Employee.html"><code>Employee</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Emplymt. Contract Code</code></td><td><a href="Employment_Contract.html"><code>Employment Contract</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Statistics Group Code</code></td><td><a href="Employee_Statistics_Group.html"><code>Employee Statistics Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Cause of Inactivity Code</code></td><td><a href="Cause_of_Inactivity.html"><code>Cause of Inactivity</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Grounds for Term. Code</code></td><td><a href="Grounds_for_Termination.html"><code>Grounds for Termination</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 1</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 2</td></tr>
+<tr><td><code>Resource No.</code></td><td><a href="Resource.html"><code>Resource</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Salespers./Purch. Code</code></td><td><a href="Salesperson_Purchaser.html"><code>Salesperson/Purchaser</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Employee Posting Group</code></td><td><a href="Employee_Posting_Group.html"><code>Employee Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>SWIFT Code</code></td><td><a href="SWIFT_Code.html"><code>SWIFT Code</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Payroll Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Nationality</code></td><td><a href="Nationality.html"><code>Nationality</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Cost Center Code</code></td><td><a href="Cost_Center.html"><code>Cost Center</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Cost Object Code</code></td><td><a href="Cost_Object.html"><code>Cost Object</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Wthldg. Tax Bus. Post. Group</code></td><td><a href="Wthldg_Tax_Bus_Post_Group.html"><code>Wthldg. Tax Bus. Post. Group</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="G_L_Entry.html"><code>G/L Entry</code></a>, <a href="Gen_Journal_Line.html"><code>Gen. Journal Line</code></a>, <a href="Posted_Gen_Journal_Line.html"><code>Posted Gen. Journal Line</code></a>, <a href="Reversal_Entry.html"><code>Reversal Entry</code></a>, <a href="Default_Dimension.html"><code>Default Dimension</code></a>, <a href="Spend_Request.html"><code>Spend Request</code></a>, <a href="Bank_Account_Ledger_Entry.html"><code>Bank Account Ledger Entry</code></a>, <a href="Bank_Acc_Reconciliation_Line.html"><code>Bank Acc. Reconciliation Line</code></a>, <a href="Phys_Invt_Order_Header.html"><code>Phys. Invt. Order Header</code></a>, <a href="Phys_Invt_Record_Header.html"><code>Phys. Invt. Record Header</code></a>, <a href="Phys_Invt_Record_Line.html"><code>Phys. Invt. Record Line</code></a>, <a href="Pstd_Phys_Invt_Order_Hdr.html"><code>Pstd. Phys. Invt. Order Hdr</code></a>, <a href="Pstd_Phys_Invt_Record_Hdr.html"><code>Pstd. Phys. Invt. Record Hdr</code></a>, <a href="Pstd_Phys_Invt_Record_Line.html"><code>Pstd. Phys. Invt. Record Line</code></a>, <a href="Fixed_Asset.html"><code>Fixed Asset</code></a>, <a href="Employee_Ledger_Entry.html"><code>Employee Ledger Entry</code></a>, <a href="Detailed_Employee_Ledger_Entry.html"><code>Detailed Employee Ledger Entry</code></a>, <a href="Alternative_Address.html"><code>Alternative Address</code></a>, <a href="Employee_Absence.html"><code>Employee Absence</code></a>, <a href="Employee_Qualification.html"><code>Employee Qualification</code></a>, <a href="Employee_Relative.html"><code>Employee Relative</code></a>, <a href="Misc_Article_Information.html"><code>Misc. Article Information</code></a>, <a href="Confidential_Information.html"><code>Confidential Information</code></a>, <a href="Human_Resource_Comment_Line.html"><code>Human Resource Comment Line</code></a>, <a href="Employee_Templ_.html"><code>Employee Templ.</code></a>, <a href="HR_Confidential_Comment_Line.html"><code>HR Confidential Comment Line</code></a>, <a href="Contact_Business_Relation.html"><code>Contact Business Relation</code></a>, <a href="User_Setup.html"><code>User Setup</code></a>, <a href="Expense_Participant.html"><code>Expense Participant</code></a>, <a href="Expense_Report_Line_Particip_.html"><code>Expense Report Line Particip.</code></a>, <a href="Posted_Exp_Rep_Line_Particip.html"><code>Posted Exp. Rep. Line Particip</code></a>, <a href="Expense_Ledger_Entry.html"><code>Expense Ledger Entry</code></a>, <a href="Expense_User.html"><code>Expense User</code></a>, <a href="Withholding_Tax_Entry.html"><code>Withholding Tax Entry</code></a>, <a href="WHT_Threshold_Accumulator.html"><code>WHT Threshold Accumulator</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/14-insan-kaynaklari.md#employee">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Employee.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

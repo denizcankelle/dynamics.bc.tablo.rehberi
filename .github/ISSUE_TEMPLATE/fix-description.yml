@@ -1,0 +1,39 @@
+name: Fix a description (English)
+description: Report a wrong or missing table or field description.
+title: "Fix: "
+body:
+  - type: markdown
+    attributes:
+      value: Do not share real company data, personal information in screenshots, passwords or connection details. Do not copy text from Microsoft documentation; use your own words.
+  - type: input
+    id: table
+    attributes:
+      label: Table
+      placeholder: Sales Line
+    validations:
+      required: true
+  - type: input
+    id: field
+    attributes:
+      label: Field
+      description: Leave empty if the fix is about the table itself.
+      placeholder: Outstanding Quantity
+  - type: textarea
+    id: description
+    attributes:
+      label: Correct description
+      description: If the field holds codes, list the codes and what they mean.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Business Central or NAV version
+      placeholder: Business Central 29.1
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: How do you know?
+      description: For example, I checked page inspection (Ctrl+Alt+F1), I tried it in the program, or it is from my own report.

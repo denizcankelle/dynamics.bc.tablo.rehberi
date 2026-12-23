@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VAT Reports Configuration table: Codeunits that run for each VAT report type | Business Central</title>
+<meta name="description" content="Business Central table VAT Reports Configuration: Codeunits that run for each VAT report type. Descriptions and types of its 14 fields: VAT Report Type, VAT Report Version, Suggest Lines Codeunit ID, Suggest Lines Codeunit Caption, Content Codeunit ID, Content Codeunit Caption.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/VAT_Reports_Configuration.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/VAT_Reports_Configuration.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/VAT_Reports_Configuration.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "VAT Reports Configuration", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/VAT_Reports_Configuration.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m16">VAT and Tax</a></nav>
+<h1><code>VAT Reports Configuration</code> table</h1>
+<p>Codeunits that run for each VAT report type. Part of the VAT and Tax module in the Business Central database.</p>
+<p class="not">Table number 746. SQL name: <code>[COMPANY NAME$VAT Reports Configuration$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$VAT Reports Configuration]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>VAT Report Type, VAT Report Version</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>VAT Report Type</code></td><td>VAT report type (0 EC Sales List, 1 VAT Return, 2 Intrastat Report, 5010 Service Declaration)</td><td>Enum</td></tr>
+<tr><td><code>VAT Report Version</code></td><td>VAT report version</td><td>Code (10)</td></tr>
+<tr><td><code>Suggest Lines Codeunit ID</code></td><td>Number of the codeunit that suggests lines</td><td>Integer</td></tr>
+<tr><td><code>Suggest Lines Codeunit Caption</code></td><td>Name of the codeunit that suggests lines; FlowField, not in SQL, calculated from AllObjWithCaption</td><td>Text (250)</td></tr>
+<tr><td><code>Content Codeunit ID</code></td><td>Number of the codeunit that generates the content</td><td>Integer</td></tr>
+<tr><td><code>Content Codeunit Caption</code></td><td>Name of the codeunit that generates the content; FlowField, not in SQL, calculated from AllObjWithCaption</td><td>Text (250)</td></tr>
+<tr><td><code>Submission Codeunit ID</code></td><td>Number of the submission codeunit</td><td>Integer</td></tr>
+<tr><td><code>Submission Codeunit Caption</code></td><td>Name of the submission codeunit; FlowField, not in SQL, calculated from AllObjWithCaption</td><td>Text (250)</td></tr>
+<tr><td><code>Response Handler Codeunit ID</code></td><td>Number of the codeunit that handles the response</td><td>Integer</td></tr>
+<tr><td><code>Resp. Handler Codeunit Caption</code></td><td>Name of the codeunit that handles the response; FlowField, not in SQL, calculated from AllObjWithCaption</td><td>Text (250)</td></tr>
+<tr><td><code>Validate Codeunit ID</code></td><td>Number of the validating codeunit</td><td>Integer</td></tr>
+<tr><td><code>Validate Codeunit Caption</code></td><td>Name of the validating codeunit; FlowField, not in SQL, calculated from AllObjWithCaption</td><td>Text (250)</td></tr>
+<tr><td><code>VAT Statement Template</code></td><td>VAT statement template</td><td>Code (10)</td></tr>
+<tr><td><code>VAT Statement Name</code></td><td>VAT statement name</td><td>Code (10)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>VAT Statement Template</code></td><td><a href="VAT_Statement_Template.html"><code>VAT Statement Template</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>VAT Statement Name</code></td><td><a href="VAT_Statement_Name.html"><code>VAT Statement Name</code></a></td><td>Matches Name</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="VAT_Report_Header.html"><code>VAT Report Header</code></a>, <a href="VAT_Statement_Report_Line.html"><code>VAT Statement Report Line</code></a>, <a href="VAT_Report_Setup.html"><code>VAT Report Setup</code></a>, <a href="Document_Attachment.html"><code>Document Attachment</code></a>, <a href="Service_Declaration_Header.html"><code>Service Declaration Header</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/17-kdv-vergi.md#vat-reports-configuration">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/VAT_Reports_Configuration.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

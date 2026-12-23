@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prod. Order Routing Line table: Operations of a production order | Business Central</title>
+<meta name="description" content="Business Central table Prod. Order Routing Line: Operations of a production order. Descriptions and types of its 75 fields: Routing No., Routing Reference No., Operation No., Next Operation No., Previous Operation No., Type.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Prod_Order_Routing_Line.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Prod_Order_Routing_Line.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Prod_Order_Routing_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Prod. Order Routing Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Prod_Order_Routing_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m9">Production and Assembly</a></nav>
+<h1><code>Prod. Order Routing Line</code> table</h1>
+<p>Operations of a production order. Part of the Production and Assembly module in the Business Central database.</p>
+<p class="not">Table number 5409. SQL name: <code>[COMPANY NAME$Prod_ Order Routing Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Prod_ Order Routing Line]</code> in NAV (if that version has it).</p>
+<p class="not">Fields added by official extensions are at the end of the list; they exist only if the extension is installed. In SQL, the app ID is appended to the column name: Sustainability <code>$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af</code>; Subcontracting <code>$1f32a50d-0057-4b95-b5df-cc04d7e89470</code>.</p>
+<p>Primary key: <code>Status, Prod. Order No., Routing Reference No., Routing No., Operation No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Routing No.</code></td><td>Routing (list of operations) used in production</td><td>Code (20)</td></tr>
+<tr><td><code>Routing Reference No.</code></td><td>Links the operation to the production order lines</td><td>Integer</td></tr>
+<tr><td><code>Operation No.</code></td><td>Step in the routing</td><td>Code (10)</td></tr>
+<tr><td><code>Next Operation No.</code></td><td>Number of the next operation</td><td>Code (30)</td></tr>
+<tr><td><code>Previous Operation No.</code></td><td>Number of the previous operation</td><td>Code (30)</td></tr>
+<tr><td><code>Type</code></td><td>Kind of record (0 Work Center, 1 Machine Center)</td><td>Enum</td></tr>
+<tr><td><code>No.</code></td><td>Number that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Work Center No.</code></td><td>Work center where the operation is done</td><td>Code (20)</td></tr>
+<tr><td><code>Work Center Group Code</code></td><td>Group the work center belongs to</td><td>Code (10)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Setup Time</code></td><td>Time needed to prepare the operation</td><td>Decimal</td></tr>
+<tr><td><code>Run Time</code></td><td>Time needed per unit or lot</td><td>Decimal</td></tr>
+<tr><td><code>Wait Time</code></td><td>Wait time</td><td>Decimal</td></tr>
+<tr><td><code>Move Time</code></td><td>Move time</td><td>Decimal</td></tr>
+<tr><td><code>Fixed Scrap Quantity</code></td><td>Fixed scrap quantity</td><td>Decimal</td></tr>
+<tr><td><code>Lot Size</code></td><td>Quantity the production times or costs are based on</td><td>Decimal</td></tr>
+<tr><td><code>Scrap Factor %</code></td><td>Scrap percentage</td><td>Decimal</td></tr>
+<tr><td><code>Setup Time Unit of Meas. Code</code></td><td>Unit of the setup time</td><td>Code (10)</td></tr>
+<tr><td><code>Run Time Unit of Meas. Code</code></td><td>Unit of the run time</td><td>Code (10)</td></tr>
+<tr><td><code>Wait Time Unit of Meas. Code</code></td><td>Unit of the wait time</td><td>Code (10)</td></tr>
+<tr><td><code>Move Time Unit of Meas. Code</code></td><td>Unit of the move time</td><td>Code (10)</td></tr>
+<tr><td><code>Description 2</code></td><td>Second description line</td><td>Text (50)</td></tr>
+<tr><td><code>Minimum Process Time</code></td><td>Minimum processing time</td><td>Decimal</td></tr>
+<tr><td><code>Maximum Process Time</code></td><td>Maximum processing time</td><td>Decimal</td></tr>
+<tr><td><code>Concurrent Capacities</code></td><td>Number of concurrent capacities</td><td>Decimal</td></tr>
+<tr><td><code>Send-Ahead Quantity</code></td><td>Send-ahead quantity</td><td>Decimal</td></tr>
+<tr><td><code>Routing Link Code</code></td><td>Links a component to a routing operation</td><td>Code (10)</td></tr>
+<tr><td><code>Standard Task Code</code></td><td>Standard task the operation is based on</td><td>Code (10)</td></tr>
+<tr><td><code>Unit Cost per</code></td><td>Cost per unit</td><td>Decimal</td></tr>
+<tr><td><code>Recalculate</code></td><td>To be recalculated</td><td>Boolean</td></tr>
+<tr><td><code>Sequence No. (Forward)</code></td><td>Forward sequence number</td><td>Integer</td></tr>
+<tr><td><code>Sequence No. (Backward)</code></td><td>Backward sequence number</td><td>Integer</td></tr>
+<tr><td><code>Fixed Scrap Qty. (Accum.)</code></td><td>Accumulated fixed scrap quantity</td><td>Decimal</td></tr>
+<tr><td><code>Scrap Factor % (Accumulated)</code></td><td>Accumulated scrap percentage</td><td>Decimal</td></tr>
+<tr><td><code>Sequence No. (Actual)</code></td><td>Sequence number (actual)</td><td>Integer</td></tr>
+<tr><td><code>Direct Unit Cost</code></td><td>Direct unit cost (purchase price)</td><td>Decimal</td></tr>
+<tr><td><code>Indirect Cost %</code></td><td>Percentage added to the purchase cost for overhead</td><td>Decimal</td></tr>
+<tr><td><code>Overhead Rate</code></td><td>Fixed overhead amount added per unit</td><td>Decimal</td></tr>
+<tr><td><code>Starting Time</code></td><td>Time of day it starts</td><td>Time</td></tr>
+<tr><td><code>Starting Date</code></td><td>First day it is valid or takes place</td><td>Date</td></tr>
+<tr><td><code>Ending Time</code></td><td>Time of day it ends</td><td>Time</td></tr>
+<tr><td><code>Ending Date</code></td><td>Last day it is valid or takes place</td><td>Date</td></tr>
+<tr><td><code>Status</code></td><td>Stage the record is in (0 Simulated, 1 Planned, 2 Firm Planned, 3 Released, 4 Finished)</td><td>Enum</td></tr>
+<tr><td><code>Prod. Order No.</code></td><td>Production order number</td><td>Code (20)</td></tr>
+<tr><td><code>Unit Cost Calculation</code></td><td>Account for unit cost (0 Time, 1 Units)</td><td>Enum</td></tr>
+<tr><td><code>Input Quantity</code></td><td>Input quantity</td><td>Decimal</td></tr>
+<tr><td><code>Critical Path</code></td><td>Critical path</td><td>Boolean</td></tr>
+<tr><td><code>Routing Status</code></td><td>Status of the routing line (0 blank, 1 Planned, 2 In Progress, 3 Finished)</td><td>Enum</td></tr>
+<tr><td><code>Flushing Method</code></td><td>Flushing method (0 Manual, 1 Forward, 2 Backward)</td><td>Enum</td></tr>
+<tr><td><code>Expected Operation Cost Amt.</code></td><td>Expected operation cost</td><td>Decimal</td></tr>
+<tr><td><code>Expected Capacity Need</code></td><td>Expected capacity need</td><td>Decimal</td></tr>
+<tr><td><code>Expected Capacity Ovhd. Cost</code></td><td>Expected capacity overhead cost</td><td>Decimal</td></tr>
+<tr><td><code>Starting Date-Time</code></td><td>Start date and time</td><td>DateTime</td></tr>
+<tr><td><code>Ending Date-Time</code></td><td>End date and time</td><td>DateTime</td></tr>
+<tr><td><code>Schedule Manually</code></td><td>Schedule manually</td><td>Boolean</td></tr>
+<tr><td><code>Location Code</code></td><td>Location (warehouse) code</td><td>Code (10)</td></tr>
+<tr><td><code>Open Shop Floor Bin Code</code></td><td>Open shop floor bin code</td><td>Code (20)</td></tr>
+<tr><td><code>To-Production Bin Code</code></td><td>Bin code goods are moved to for production</td><td>Code (20)</td></tr>
+<tr><td><code>From-Production Bin Code</code></td><td>Bin code goods come out of production to</td><td>Code (20)</td></tr>
+<tr><td><code>Posted Output Quantity</code></td><td>Output quantity posted; FlowField, not in SQL, calculated from Capacity Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Posted Scrap Quantity</code></td><td>Scrap quantity posted; FlowField, not in SQL, calculated from Capacity Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Posted Run Time</code></td><td>Run time posted; FlowField, not in SQL, calculated from Capacity Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Posted Setup Time</code></td><td>Setup time posted; FlowField, not in SQL, calculated from Capacity Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Sust. Account No.</code></td><td>Sustainability account number; added by Sustainability</td><td>Code (20)</td></tr>
+<tr><td><code>Sust. Account Name</code></td><td>Sustainability account name; added by Sustainability</td><td>Text (100)</td></tr>
+<tr><td><code>Sust. Account Category</code></td><td>Sustainability account category; added by Sustainability</td><td>Code (20)</td></tr>
+<tr><td><code>Sust. Account Subcategory</code></td><td>Sustainability account subcategory; added by Sustainability</td><td>Code (20)</td></tr>
+<tr><td><code>CO2e per Unit</code></td><td>CO2 equivalent per unit; added by Sustainability</td><td>Decimal</td></tr>
+<tr><td><code>Total CO2e</code></td><td>Total CO2 equivalent; added by Sustainability</td><td>Decimal</td></tr>
+<tr><td><code>Posted Total CO2e</code></td><td>Total CO2 equivalent posted; added by Sustainability</td><td>Decimal</td></tr>
+<tr><td><code>Vendor No. Subc. Price</code></td><td>Vendor number for the subcontractor price; added by Subcontracting</td><td>Code (20)</td></tr>
+<tr><td><code>Subcontracting</code></td><td>Subcontracting; FlowField, not in SQL, calculated from Work Center; added by Subcontracting</td><td>Boolean</td></tr>
+<tr><td><code>Transfer WIP Item</code></td><td>Transfer of work in process; added by Subcontracting</td><td>Boolean</td></tr>
+<tr><td><code>WIP Qty. (Base) at Subc.</code></td><td>Quantity of work in process at the subcontractor (in base unit); FlowField, not in SQL, calculated from Subcontractor WIP Ledger Entry; added by Subcontracting</td><td>Decimal</td></tr>
+<tr><td><code>WIP Qty. (Base) in Transit</code></td><td>Quantity of work in process in transit (in base unit); FlowField, not in SQL, calculated from Subcontractor WIP Ledger Entry; added by Subcontracting</td><td>Decimal</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Routing No.</code></td><td><a href="Routing_Header.html"><code>Routing Header</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>No.</code></td><td><a href="Work_Center.html"><code>Work Center</code></a></td><td>Matches No.; when Type = Work Center</td></tr>
+<tr><td><code>No.</code></td><td><a href="Machine_Center.html"><code>Machine Center</code></a></td><td>Matches No.; when Type = Machine Center</td></tr>
+<tr><td><code>Work Center No.</code></td><td><a href="Work_Center.html"><code>Work Center</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Work Center Group Code</code></td><td><a href="Work_Center_Group.html"><code>Work Center Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Setup Time Unit of Meas. Code</code></td><td><a href="Capacity_Unit_of_Measure.html"><code>Capacity Unit of Measure</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Run Time Unit of Meas. Code</code></td><td><a href="Capacity_Unit_of_Measure.html"><code>Capacity Unit of Measure</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Wait Time Unit of Meas. Code</code></td><td><a href="Capacity_Unit_of_Measure.html"><code>Capacity Unit of Measure</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Move Time Unit of Meas. Code</code></td><td><a href="Capacity_Unit_of_Measure.html"><code>Capacity Unit of Measure</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Routing Link Code</code></td><td><a href="Routing_Link.html"><code>Routing Link</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Standard Task Code</code></td><td><a href="Standard_Task.html"><code>Standard Task</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Prod. Order No.</code></td><td><a href="Production_Order.html"><code>Production Order</code></a></td><td>Matches No.; Status = Status</td></tr>
+<tr><td><code>Sust. Account No.</code></td><td><a href="Sustainability_Account.html"><code>Sustainability Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Sust. Account Category</code></td><td><a href="Sustain_Account_Category.html"><code>Sustain. Account Category</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Sust. Account Subcategory</code></td><td><a href="Sustain_Account_Subcategory.html"><code>Sustain. Account Subcategory</code></a></td><td>Matches Code; Category Code = Sust. Account Category</td></tr>
+<tr><td><code>Vendor No. Subc. Price</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>Matches No.</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Purchase_Line.html"><code>Purchase Line</code></a>, <a href="Purch_Rcpt_Line.html"><code>Purch. Rcpt. Line</code></a>, <a href="Purch_Inv_Line.html"><code>Purch. Inv. Line</code></a>, <a href="Purch_Cr_Memo_Line.html"><code>Purch. Cr. Memo Line</code></a>, <a href="Purchase_Line_Archive.html"><code>Purchase Line Archive</code></a>, <a href="Item_Journal_Line.html"><code>Item Journal Line</code></a>, <a href="Transfer_Line.html"><code>Transfer Line</code></a>, <a href="Transfer_Shipment_Line.html"><code>Transfer Shipment Line</code></a>, <a href="Transfer_Receipt_Line.html"><code>Transfer Receipt Line</code></a>, <a href="Direct_Trans_Line.html"><code>Direct Trans. Line</code></a>, <a href="Prod_Order_Rtng_Comment_Line.html"><code>Prod. Order Rtng Comment Line</code></a>, <a href="Prod_Order_Routing_Personnel.html"><code>Prod. Order Routing Personnel</code></a>, <a href="Prod_Order_Routing_Tool.html"><code>Prod. Order Routing Tool</code></a>, <a href="Prod_Order_Rtng_Qlty_Meas_.html"><code>Prod. Order Rtng Qlty Meas.</code></a>, <a href="Requisition_Line.html"><code>Requisition Line</code></a>, <a href="Subcontractor_WIP_Ledger_Entry.html"><code>Subcontractor WIP Ledger Entry</code></a>, <a href="Subc_Prod_Rtng_Comment.html"><code>Subc. Prod. Rtng. Comment</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/10-uretim.md#prod-order-routing-line">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Prod_Order_Routing_Line.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

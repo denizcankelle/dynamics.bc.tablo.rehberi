@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Permission table: Object permissions of permission sets in the old format | Business Central</title>
+<meta name="description" content="Business Central table Permission: Object permissions of permission sets in the old format. Descriptions and types of its 12 fields: Role ID, Role Name, Object Type, Object ID, Object Name, Read Permission.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Permission.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Permission.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Permission.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Permission", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Permission.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m29">Platform (System) Tables</a></nav>
+<h1><code>Permission</code> table</h1>
+<p>Object permissions of permission sets in the old format. Part of the Platform (System) Tables module in the Business Central database.</p>
+<p class="not">Table number 2000000005. SQL name: <code>[Permission]</code>. This is a platform table: its name has no company name or app ID.</p>
+<p class="not">It is in the application database; if application and company data are kept in separate databases, look there.</p>
+<p class="not">Microsoft has announced its removal; Expanded Permission replaces it.</p>
+<p>Primary key: <code>Role ID, Object Type, Object ID *</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Role ID</code></td><td>Permission set code</td><td>Code (20)</td></tr>
+<tr><td><code>Role Name</code></td><td>Name of the permission set; may be a calculated field without an SQL column *</td><td>Text (30)</td></tr>
+<tr><td><code>Object Type</code></td><td>Type of object the permission is for</td><td>Option</td></tr>
+<tr><td><code>Object ID</code></td><td>Object number (0: all objects of that type)</td><td>Integer</td></tr>
+<tr><td><code>Object Name</code></td><td>Object name; may be a calculated field without an SQL column *</td><td>Text (249)</td></tr>
+<tr><td><code>Read Permission</code></td><td>Read permission</td><td>Option</td></tr>
+<tr><td><code>Insert Permission</code></td><td>Insert permission</td><td>Option</td></tr>
+<tr><td><code>Modify Permission</code></td><td>Modify permission</td><td>Option</td></tr>
+<tr><td><code>Delete Permission</code></td><td>Delete permission</td><td>Option</td></tr>
+<tr><td><code>Execute Permission</code></td><td>Execute permission</td><td>Option</td></tr>
+<tr><td><code>Security Filter</code></td><td>Record-level security filter</td><td>TableFilter</td></tr>
+<tr><td><code>AL Object Name</code></td><td>Object name in AL code</td><td>Text (30)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/30-platform.md#permission">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Permission.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

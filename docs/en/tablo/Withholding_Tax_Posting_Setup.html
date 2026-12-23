@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Withholding Tax Posting Setup table: Withholding tax posting setup: rates and accounts by business and product group | Business Central</title>
+<meta name="description" content="Business Central table Withholding Tax Posting Setup: Withholding tax posting setup: rates and accounts by business and product group. Descriptions and types of its 22 fields: Wthldg. Tax Bus. Post. Group, Wthldg. Tax Prod. Post. Group, Withholding Tax %, Prepaid Wthldg. Tax Acc. Code, Payable Wthldg. Tax Acc. Code, Wthldg. Tax Rep Line No Series.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Withholding_Tax_Posting_Setup.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Withholding_Tax_Posting_Setup.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Withholding_Tax_Posting_Setup.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Withholding Tax Posting Setup", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Withholding_Tax_Posting_Setup.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m28">Other Official Extensions</a></nav>
+<h1><code>Withholding Tax Posting Setup</code> table</h1>
+<p>Withholding tax posting setup: rates and accounts by business and product group. Part of the Other Official Extensions module in the Business Central database.</p>
+<p class="not">Table number 6786. SQL name: <code>[COMPANY NAME$Withholding Tax Posting Setup$c31ee575-3fc7-4388-98ee-d75aa2fc5f87]</code> (Withholding Tax app).</p>
+<p>Primary key: <code>Wthldg. Tax Bus. Post. Group, Wthldg. Tax Prod. Post. Group</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Wthldg. Tax Bus. Post. Group</code></td><td>Withholding tax business posting group</td><td>Code (20)</td></tr>
+<tr><td><code>Wthldg. Tax Prod. Post. Group</code></td><td>Withholding tax product posting group</td><td>Code (20)</td></tr>
+<tr><td><code>Withholding Tax %</code></td><td>Withholding tax rate (%)</td><td>Decimal</td></tr>
+<tr><td><code>Prepaid Wthldg. Tax Acc. Code</code></td><td>Account for prepaid (withheld) withholding tax</td><td>Code (20)</td></tr>
+<tr><td><code>Payable Wthldg. Tax Acc. Code</code></td><td>Account for withholding tax payable</td><td>Code (20)</td></tr>
+<tr><td><code>Wthldg. Tax Rep Line No Series</code></td><td>Number series for withholding tax report lines</td><td>Code (20)</td></tr>
+<tr><td><code>Revenue Type</code></td><td>Revenue type</td><td>Code (10)</td></tr>
+<tr><td><code>Bal. Prepaid Account Type</code></td><td>Balancing account type for prepaid withholding tax (0 Bank Account, 1 G/L Account)</td><td>Option</td></tr>
+<tr><td><code>Bal. Prepaid Account No.</code></td><td>Balancing account for prepaid withholding tax</td><td>Code (20)</td></tr>
+<tr><td><code>Bal. Payable Account Type</code></td><td>Balancing account type for withholding tax payable (0 Bank Account, 1 G/L Account)</td><td>Option</td></tr>
+<tr><td><code>Bal. Payable Account No.</code></td><td>Balancing account for withholding tax payable</td><td>Code (20)</td></tr>
+<tr><td><code>Purch. Wthldg. Tax Adj. Acc No</code></td><td>Adjustment account for purchase withholding tax</td><td>Code (20)</td></tr>
+<tr><td><code>Sales Wthldg. Tax Adj. Acc No</code></td><td>Adjustment account for sales withholding tax</td><td>Code (20)</td></tr>
+<tr><td><code>Sequence</code></td><td>Position in the order</td><td>Integer</td></tr>
+<tr><td><code>Realized Withholding Tax Type</code></td><td>When the withholding tax is realized (0 blank, 1 Invoice, 2 Payment, 3 Earliest)</td><td>Option</td></tr>
+<tr><td><code>Wthldg. Tax Min. Inv. Amount</code></td><td>Minimum invoice amount for withholding tax</td><td>Decimal</td></tr>
+<tr><td><code>Wthldg. Tax Calculation Rule</code></td><td>How the minimum amount is compared (0 Less than, 1 Less than or equal to, 2 Equal to, 3 Greater than, 4 Greater than or equal to)</td><td>Option</td></tr>
+<tr><td><code>Calculation Base</code></td><td>Calculation base (0 Gross, 1 Net (Gross-up))</td><td>Enum</td></tr>
+<tr><td><code>Calculation Method</code></td><td>Calculation method (0 Simple, 1 Compound)</td><td>Enum</td></tr>
+<tr><td><code>WHT Threshold Base</code></td><td>Basis of the threshold (0 Record/Line, 1 Document, 2 Category in Period, 3 Total in Period)</td><td>Enum</td></tr>
+<tr><td><code>WHT Threshold Period</code></td><td>Period the threshold is tracked for (0 blank, 1 Month, 2 Quarter, 3 Year, 4 Fiscal Period)</td><td>Enum</td></tr>
+<tr><td><code>Tax Amount Above Threshold</code></td><td>Withhold only on the amount above the threshold</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Wthldg. Tax Bus. Post. Group</code></td><td><a href="Wthldg_Tax_Bus_Post_Group.html"><code>Wthldg. Tax Bus. Post. Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Wthldg. Tax Prod. Post. Group</code></td><td><a href="Wthldg_Tax_Prod_Post_Group.html"><code>Wthldg. Tax Prod. Post. Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Prepaid Wthldg. Tax Acc. Code</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Payable Wthldg. Tax Acc. Code</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Wthldg. Tax Rep Line No Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Revenue Type</code></td><td><a href="Withholding_Tax_Revenue_Types.html"><code>Withholding Tax Revenue Types</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Bal. Prepaid Account No.</code></td><td><a href="Bank_Account.html"><code>Bank Account</code></a></td><td>Matches No.; when Bal. Prepaid Account Type = Bank Account</td></tr>
+<tr><td><code>Bal. Prepaid Account No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.; when Bal. Prepaid Account Type = G/L Account</td></tr>
+<tr><td><code>Bal. Payable Account No.</code></td><td><a href="Bank_Account.html"><code>Bank Account</code></a></td><td>Matches No.; when Bal. Payable Account Type = Bank Account</td></tr>
+<tr><td><code>Bal. Payable Account No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.; when Bal. Payable Account Type = G/L Account</td></tr>
+<tr><td><code>Purch. Wthldg. Tax Adj. Acc No</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Sales Wthldg. Tax Adj. Acc No</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/29-diger-eklentiler.md#withholding-tax-posting-setup">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Withholding_Tax_Posting_Setup.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

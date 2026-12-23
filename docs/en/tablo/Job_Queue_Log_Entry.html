@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Job Queue Log Entry table: Run log of the job queue | Business Central</title>
+<meta name="description" content="Business Central table Job Queue Log Entry: Run log of the job queue. Descriptions and types of its 19 fields: Entry No., ID, User ID, Start Date/Time, End Date/Time, Object Type to Run.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Job_Queue_Log_Entry.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Job_Queue_Log_Entry.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Job_Queue_Log_Entry.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Job Queue Log Entry", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Job_Queue_Log_Entry.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m20">System and Approvals</a></nav>
+<h1><code>Job Queue Log Entry</code> table</h1>
+<p>Run log of the job queue. Part of the System and Approvals module in the Business Central database.</p>
+<p class="not">Table number 474. SQL name: <code>[COMPANY NAME$Job Queue Log Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Job Queue Log Entry]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Entry No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Entry No.</code></td><td>Running number that identifies the entry</td><td>Integer</td></tr>
+<tr><td><code>ID</code></td><td>Identification number</td><td>Guid</td></tr>
+<tr><td><code>User ID</code></td><td>User the record belongs to or who created it</td><td>Text (65)</td></tr>
+<tr><td><code>Start Date/Time</code></td><td>Start date and time</td><td>DateTime</td></tr>
+<tr><td><code>End Date/Time</code></td><td>End date and time</td><td>DateTime</td></tr>
+<tr><td><code>Object Type to Run</code></td><td>Type of the object to run (0 blank, 1 blank, 2 blank, 3 Report, 4 blank, 5 Codeunit)</td><td>Option</td></tr>
+<tr><td><code>Object ID to Run</code></td><td>Number of the object to run</td><td>Integer</td></tr>
+<tr><td><code>Object Caption to Run</code></td><td>Name of the object to run; FlowField, not in SQL, calculated from AllObjWithCaption</td><td>Text (250)</td></tr>
+<tr><td><code>Status</code></td><td>Stage the record is in (0 Success, 1 In Process, 2 Error)</td><td>Option</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (250)</td></tr>
+<tr><td><code>Error Message</code></td><td>Text of the error that occurred</td><td>Text (2048)</td></tr>
+<tr><td><code>Job Queue Category Code</code></td><td>Jobs in the same category do not run at the same time</td><td>Code (10)</td></tr>
+<tr><td><code>Error Call Stack</code></td><td>Code path that led to the error</td><td>Blob</td></tr>
+<tr><td><code>Parameter String</code></td><td>Parameter text</td><td>Text (250)</td></tr>
+<tr><td><code>Error Message Register Id</code></td><td>Number of the error message register</td><td>Guid</td></tr>
+<tr><td><code>XML</code></td><td>Job parameters (XML)</td><td>Blob</td></tr>
+<tr><td><code>System Task Id</code></td><td>System task number</td><td>Guid</td></tr>
+<tr><td><code>User Session ID</code></td><td>Number of the user session</td><td>Integer</td></tr>
+<tr><td><code>User Service Instance ID</code></td><td>Server instance number</td><td>Integer</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>User ID</code></td><td><a href="User.html"><code>User</code></a></td><td>Matches User Name</td></tr>
+<tr><td><code>Job Queue Category Code</code></td><td><a href="Job_Queue_Category.html"><code>Job Queue Category</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Error Message Register Id</code></td><td><a href="Error_Message_Register.html"><code>Error Message Register</code></a></td><td>Matches ID</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/21-sistem.md#job-queue-log-entry">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Job_Queue_Log_Entry.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

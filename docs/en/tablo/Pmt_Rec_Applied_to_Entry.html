@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pmt. Rec. Applied-to Entry table: Entries applied in a payment reconciliation | Business Central</title>
+<meta name="description" content="Business Central table Pmt. Rec. Applied-to Entry: Entries applied in a payment reconciliation. Descriptions and types of its 7 fields: Entry No., Entry Type, Bank Account No., Statement No., Statement Line No., Applied by Entry No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Pmt_Rec_Applied_to_Entry.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Pmt_Rec_Applied_to_Entry.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Pmt_Rec_Applied_to_Entry.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Pmt. Rec. Applied-to Entry", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Pmt_Rec_Applied_to_Entry.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m3">Banking and Payments</a></nav>
+<h1><code>Pmt. Rec. Applied-to Entry</code> table</h1>
+<p>Entries applied in a payment reconciliation. Part of the Banking and Payments module in the Business Central database.</p>
+<p class="not">Table number 185. SQL name: <code>[COMPANY NAME$Pmt_ Rec_ Applied-to Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Pmt_ Rec_ Applied-to Entry]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Entry No., Entry Type, Bank Account No., Statement No., Statement Line No., Applied by Entry No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Entry No.</code></td><td>Running number that identifies the entry</td><td>Integer</td></tr>
+<tr><td><code>Entry Type</code></td><td>Entry type (0 blank, 1 Customer, 2 Vendor, 3 Bank Account, 4 Fixed Asset, 5 IC Partner, 6 Employee)</td><td>Enum</td></tr>
+<tr><td><code>Bank Account No.</code></td><td>Number of the bank account</td><td>Code (20)</td></tr>
+<tr><td><code>Statement No.</code></td><td>Bank statement it belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Statement Line No.</code></td><td>Line on the bank statement</td><td>Integer</td></tr>
+<tr><td><code>Applied by Entry No.</code></td><td>Number of the closing entry</td><td>Integer</td></tr>
+<tr><td><code>Amount</code></td><td>Amount, usually in the document currency</td><td>Decimal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/04-banka-odeme.md#pmt-rec-applied-to-entry">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Pmt_Rec_Applied_to_Entry.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

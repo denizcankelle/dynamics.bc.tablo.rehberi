@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Deferral Template table: Templates for deferring revenue and expenses | Business Central</title>
+<meta name="description" content="Business Central table Deferral Template: Templates for deferring revenue and expenses. Descriptions and types of its 8 fields: Deferral Code, Description, Deferral Account, Deferral %, Calc. Method, Start Date.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Deferral_Template.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Deferral_Template.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Deferral_Template.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Deferral Template", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Deferral_Template.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m0">Finance and General Ledger</a></nav>
+<h1><code>Deferral Template</code> table</h1>
+<p>Templates for deferring revenue and expenses. Part of the Finance and General Ledger module in the Business Central database.</p>
+<p class="not">Table number 1700. SQL name: <code>[COMPANY NAME$Deferral Template$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Deferral Template]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Deferral Code</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Deferral Code</code></td><td>Deferral template code</td><td>Code (10)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Deferral Account</code></td><td>Deferral account</td><td>Code (20)</td></tr>
+<tr><td><code>Deferral %</code></td><td>Deferred percentage</td><td>Decimal</td></tr>
+<tr><td><code>Calc. Method</code></td><td>Calculation method (0 Straight-Line, 1 Equal per Period, 2 Days per Period, 3 User-Defined)</td><td>Enum</td></tr>
+<tr><td><code>Start Date</code></td><td>First day it is valid or takes place (0 Posting Date, 1 Beginning of Period, 2 End of Period, 3 Beginning of Next Period, 4 Beginning of Next Calendar Year)</td><td>Enum</td></tr>
+<tr><td><code>No. of Periods</code></td><td>How many periods it covers</td><td>Integer</td></tr>
+<tr><td><code>Period Description</code></td><td>Period description</td><td>Text (100)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Deferral Account</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="G_L_Account.html"><code>G/L Account</code></a>, <a href="Gen_Journal_Line.html"><code>Gen. Journal Line</code></a>, <a href="Posted_Gen_Journal_Line.html"><code>Posted Gen. Journal Line</code></a>, <a href="Posted_Deferral_Header.html"><code>Posted Deferral Header</code></a>, <a href="Deferral_Header_Archive.html"><code>Deferral Header Archive</code></a>, <a href="Sales_Line.html"><code>Sales Line</code></a>, <a href="Sales_Invoice_Line.html"><code>Sales Invoice Line</code></a>, <a href="Sales_Cr_Memo_Line.html"><code>Sales Cr.Memo Line</code></a>, <a href="Sales_Line_Archive.html"><code>Sales Line Archive</code></a>, <a href="Purchase_Line.html"><code>Purchase Line</code></a>, <a href="Purch_Inv_Line.html"><code>Purch. Inv. Line</code></a>, <a href="Purch_Cr_Memo_Line.html"><code>Purch. Cr. Memo Line</code></a>, <a href="Purchase_Line_Archive.html"><code>Purchase Line Archive</code></a>, <a href="Item.html"><code>Item</code></a>, <a href="Item_Templ_.html"><code>Item Templ.</code></a>, <a href="Resource.html"><code>Resource</code></a>, <a href="E_Document_Purchase_Line.html"><code>E-Document Purchase Line</code></a>, <a href="E_Document_Line_Mapping.html"><code>E-Document Line Mapping</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/01-finans.md#deferral-template">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Deferral_Template.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

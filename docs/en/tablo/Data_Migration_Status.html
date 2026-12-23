@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Data Migration Status table: Progress of data migration by table | Business Central</title>
+<meta name="description" content="Business Central table Data Migration Status: Progress of data migration by table. Descriptions and types of its 9 fields: Migration Type, Destination Table ID, Total Number, Migrated Number, Progress Percent, Status.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Data_Migration_Status.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Data_Migration_Status.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Data_Migration_Status.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Data Migration Status", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Data_Migration_Status.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m22">Data Transfer and Integration</a></nav>
+<h1><code>Data Migration Status</code> table</h1>
+<p>Progress of data migration by table. Part of the Data Transfer and Integration module in the Business Central database.</p>
+<p class="not">Table number 1799. SQL name: <code>[COMPANY NAME$Data Migration Status$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Data Migration Status]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Migration Type, Destination Table ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Migration Type</code></td><td>Migration type</td><td>Text (250)</td></tr>
+<tr><td><code>Destination Table ID</code></td><td>Number of the target table</td><td>Integer</td></tr>
+<tr><td><code>Total Number</code></td><td>Total number of records</td><td>Integer</td></tr>
+<tr><td><code>Migrated Number</code></td><td>Number of records transferred</td><td>Integer</td></tr>
+<tr><td><code>Progress Percent</code></td><td>Progress (%)</td><td>Decimal</td></tr>
+<tr><td><code>Status</code></td><td>Stage the record is in (0 Pending, 1 In Progress, 2 Completed, 3 Completed with Errors, 4 Stopped, 5 Failed)</td><td>Option</td></tr>
+<tr><td><code>Source Staging Table ID</code></td><td>Number of the source staging table</td><td>Integer</td></tr>
+<tr><td><code>Migration Codeunit To Run</code></td><td>Number of the codeunit that runs the migration</td><td>Integer</td></tr>
+<tr><td><code>Error Count</code></td><td>Number of errors; FlowField, not in SQL, calculated from Data Migration Error</td><td>Integer</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/23-veri-entegrasyon.md#data-migration-status">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Data_Migration_Status.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

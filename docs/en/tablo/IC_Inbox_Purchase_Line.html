@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IC Inbox Purchase Line table: Purchase document lines in the inbox | Business Central</title>
+<meta name="description" content="Business Central table IC Inbox Purchase Line: Purchase document lines in the inbox. Descriptions and types of its 34 fields: Document Type, Document No., Line No., Description, Description 2, Quantity.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/IC_Inbox_Purchase_Line.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/IC_Inbox_Purchase_Line.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/IC_Inbox_Purchase_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "IC Inbox Purchase Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/IC_Inbox_Purchase_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m18">Intercompany Transactions and Consolidation</a></nav>
+<h1><code>IC Inbox Purchase Line</code> table</h1>
+<p>Purchase document lines in the inbox. Part of the Intercompany Transactions and Consolidation module in the Business Central database.</p>
+<p class="not">Table number 437. SQL name: <code>[COMPANY NAME$IC Inbox Purchase Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$IC Inbox Purchase Line]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>IC Transaction No., IC Partner Code, Transaction Source, Line No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Document Type</code></td><td>Type of document the record belongs to (0 Order, 1 Invoice, 2 Credit Memo, 3 Return Order)</td><td>Enum</td></tr>
+<tr><td><code>Document No.</code></td><td>Number of the document the record belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Line No.</code></td><td>Line number that keeps the lines in order</td><td>Integer</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Description 2</code></td><td>Second description line</td><td>Text (50)</td></tr>
+<tr><td><code>Quantity</code></td><td>Number of units</td><td>Decimal</td></tr>
+<tr><td><code>Direct Unit Cost</code></td><td>Direct unit cost (purchase price)</td><td>Decimal</td></tr>
+<tr><td><code>Line Discount %</code></td><td>Discount percentage on the line</td><td>Decimal</td></tr>
+<tr><td><code>Line Discount Amount</code></td><td>Discount on the line as an amount</td><td>Decimal</td></tr>
+<tr><td><code>Amount</code></td><td>Amount, usually in the document currency</td><td>Decimal</td></tr>
+<tr><td><code>Amount Including VAT</code></td><td>Total with VAT added</td><td>Decimal</td></tr>
+<tr><td><code>Job No.</code></td><td>Project number</td><td>Code (20)</td></tr>
+<tr><td><code>Indirect Cost %</code></td><td>Percentage added to the purchase cost for overhead</td><td>Decimal</td></tr>
+<tr><td><code>Receipt No.</code></td><td>Posted receipt it refers to</td><td>Code (20)</td></tr>
+<tr><td><code>Receipt Line No.</code></td><td>Line on the posted receipt</td><td>Integer</td></tr>
+<tr><td><code>Inv. Discount Amount</code></td><td>Invoice discount amount</td><td>Decimal</td></tr>
+<tr><td><code>Drop Shipment</code></td><td>Drop shipment (vendor to customer)</td><td>Boolean</td></tr>
+<tr><td><code>Currency Code</code></td><td>Currency code (blank: local currency)</td><td>Code (10)</td></tr>
+<tr><td><code>VAT Base Amount</code></td><td>Amount VAT is calculated on</td><td>Decimal</td></tr>
+<tr><td><code>Unit Cost</code></td><td>Cost of one unit</td><td>Decimal</td></tr>
+<tr><td><code>Line Amount</code></td><td>Line total after the line discount</td><td>Decimal</td></tr>
+<tr><td><code>VAT Difference</code></td><td>Manual correction of the calculated VAT</td><td>Decimal</td></tr>
+<tr><td><code>IC Partner Ref. Type</code></td><td>Reference type of the intercompany partner (0 blank, 1 G/L Account, 2 Item, 5 Charge (Item), 6 Cross Reference, 7 Common Item No., 8 Vendor Item No.)</td><td>Enum</td></tr>
+<tr><td><code>IC Partner Reference</code></td><td>Reference of the intercompany partner</td><td>Code (20)</td></tr>
+<tr><td><code>IC Partner Code</code></td><td>Intercompany partner code</td><td>Code (20)</td></tr>
+<tr><td><code>IC Transaction No.</code></td><td>Intercompany transaction number</td><td>Integer</td></tr>
+<tr><td><code>Transaction Source</code></td><td>Source of the transaction (0 Returned by Partner, 1 Created by Partner)</td><td>Option</td></tr>
+<tr><td><code>Item Ref.</code></td><td>Item reference (0 Local Item No., 1 Cross Reference, 2 Vendor Item No.)</td><td>Option</td></tr>
+<tr><td><code>IC Item Reference No.</code></td><td>Intercompany item reference number</td><td>Code (50)</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td>Code of the unit the quantity is in</td><td>Code (10)</td></tr>
+<tr><td><code>Requested Receipt Date</code></td><td>Receipt date asked of the vendor</td><td>Date</td></tr>
+<tr><td><code>Promised Receipt Date</code></td><td>Receipt date promised by the vendor</td><td>Date</td></tr>
+<tr><td><code>Return Shipment No.</code></td><td>Posted return shipment it refers to</td><td>Code (20)</td></tr>
+<tr><td><code>Return Shipment Line No.</code></td><td>Line on the posted return shipment</td><td>Integer</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>IC Partner Reference</code></td><td><a href="Standard_Text.html"><code>Standard Text</code></a></td><td>Matches Code; when IC Partner Ref. Type = blank</td></tr>
+<tr><td><code>IC Partner Reference</code></td><td><a href="IC_G_L_Account.html"><code>IC G/L Account</code></a></td><td>Matches No.; when IC Partner Ref. Type = G/L Account</td></tr>
+<tr><td><code>IC Partner Reference</code></td><td><a href="Item.html"><code>Item</code></a></td><td>Matches No.; when IC Partner Ref. Type = Item</td></tr>
+<tr><td><code>IC Partner Reference</code></td><td><a href="Item_Charge.html"><code>Item Charge</code></a></td><td>Matches No.; when IC Partner Ref. Type = Charge (Item)</td></tr>
+<tr><td><code>IC Partner Code</code></td><td><a href="IC_Partner.html"><code>IC Partner</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/19-sirketler-arasi.md#ic-inbox-purchase-line">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/IC_Inbox_Purchase_Line.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

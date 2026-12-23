@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gen. Journal Batch table: General journal batches | Business Central</title>
+<meta name="description" content="Business Central table Gen. Journal Batch: General journal batches. Descriptions and types of its 20 fields: Journal Template Name, Name, Description, Reason Code, Bal. Account Type, Bal. Account No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Gen_Journal_Batch.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Gen_Journal_Batch.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Gen_Journal_Batch.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Gen. Journal Batch", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Gen_Journal_Batch.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m0">Finance and General Ledger</a></nav>
+<h1><code>Gen. Journal Batch</code> table</h1>
+<p>General journal batches. Part of the Finance and General Ledger module in the Business Central database.</p>
+<p class="not">Table number 232. SQL name: <code>[COMPANY NAME$Gen_ Journal Batch$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Gen_ Journal Batch]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Journal Template Name, Name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Journal Template Name</code></td><td>Name of the journal template</td><td>Code (10)</td></tr>
+<tr><td><code>Name</code></td><td>Name shown for the record</td><td>Code (10)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Reason Code</code></td><td>Code that explains why the entry was made</td><td>Code (10)</td></tr>
+<tr><td><code>Bal. Account Type</code></td><td>Balancing account type (0 G/L Account, 1 Customer, 2 Vendor, 3 Bank Account, 4 Fixed Asset, 5 IC Partner, 6 Employee, 10 Allocation Account)</td><td>Enum</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td>Balancing account number</td><td>Code (20)</td></tr>
+<tr><td><code>No. Series</code></td><td>Number series the number was taken from</td><td>Code (20)</td></tr>
+<tr><td><code>Posting No. Series</code></td><td>Number series for posting</td><td>Code (20)</td></tr>
+<tr><td><code>Copy VAT Setup to Jnl. Lines</code></td><td>Copy the VAT setup to journal lines</td><td>Boolean</td></tr>
+<tr><td><code>Allow VAT Difference</code></td><td>Allow VAT differences</td><td>Boolean</td></tr>
+<tr><td><code>Allow Payment Export</code></td><td>Allow payment files to be created</td><td>Boolean</td></tr>
+<tr><td><code>Bank Statement Import Format</code></td><td>Format for importing bank statements</td><td>Code (20)</td></tr>
+<tr><td><code>Template Type</code></td><td>Template type (0 General, 1 Sales, 2 Purchases, 3 Cash Receipts, 4 Payments, 5 Assets, 6 Intercompany, 7 Projects, 15 Bank Deposits); FlowField, not in SQL, calculated from Gen. Journal Template</td><td>Enum</td></tr>
+<tr><td><code>Recurring</code></td><td>Recurring or duplicate; FlowField, not in SQL, calculated from Gen. Journal Template</td><td>Boolean</td></tr>
+<tr><td><code>Suggest Balancing Amount</code></td><td>Suggest the balancing amount</td><td>Boolean</td></tr>
+<tr><td><code>Pending Approval</code></td><td>Waiting for approval</td><td>Boolean</td></tr>
+<tr><td><code>Copy to Posted Jnl. Lines</code></td><td>Copy lines to the posted journal</td><td>Boolean</td></tr>
+<tr><td><code>No. of Lines</code></td><td>Number of lines; FlowField, not in SQL, calculated from Gen. Journal Line</td><td>Integer</td></tr>
+<tr><td><code>Last Modified DateTime</code></td><td>Date and time last changed</td><td>DateTime</td></tr>
+<tr><td><code>BalAccountId</code></td><td>SystemId of the balancing account</td><td>Guid</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Journal Template Name</code></td><td><a href="Gen_Journal_Template.html"><code>Gen. Journal Template</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>Reason Code</code></td><td><a href="Reason_Code.html"><code>Reason Code</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.; when Bal. Account Type = G/L Account</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches No.; when Bal. Account Type = Customer</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>Matches No.; when Bal. Account Type = Vendor</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="Bank_Account.html"><code>Bank Account</code></a></td><td>Matches No.; when Bal. Account Type = Bank Account</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="Fixed_Asset.html"><code>Fixed Asset</code></a></td><td>Matches No.; when Bal. Account Type = Fixed Asset</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="IC_Partner.html"><code>IC Partner</code></a></td><td>Matches Code; when Bal. Account Type = IC Partner</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Posting No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Bank Statement Import Format</code></td><td><a href="Bank_Export_Import_Setup.html"><code>Bank Export/Import Setup</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Gen_Journal_Line.html"><code>Gen. Journal Line</code></a>, <a href="Gen_Jnl_Allocation.html"><code>Gen. Jnl. Allocation</code></a>, <a href="Posted_Gen_Journal_Line.html"><code>Posted Gen. Journal Line</code></a>, <a href="General_Ledger_Setup.html"><code>General Ledger Setup</code></a>, <a href="Gen_Jnl_Dim_Filter.html"><code>Gen. Jnl. Dim. Filter</code></a>, <a href="Payroll_Setup.html"><code>Payroll Setup</code></a>, <a href="Payment_Registration_Setup.html"><code>Payment Registration Setup</code></a>, <a href="Payment_Jnl_Export_Error_Text.html"><code>Payment Jnl. Export Error Text</code></a>, <a href="Sales_Receivables_Setup.html"><code>Sales &amp; Receivables Setup</code></a>, <a href="Inventory_Setup.html"><code>Inventory Setup</code></a>, <a href="FA_Journal_Setup.html"><code>FA Journal Setup</code></a>, <a href="Cost_Entry.html"><code>Cost Entry</code></a>, <a href="IC_Setup.html"><code>IC Setup</code></a>, <a href="Workflow_Step_Argument.html"><code>Workflow Step Argument</code></a>, <a href="Incoming_Documents_Setup.html"><code>Incoming Documents Setup</code></a>, <a href="E_Document_Service.html"><code>E-Document Service</code></a>, <a href="Subscription_Contract_Setup.html"><code>Subscription Contract Setup</code></a>, <a href="Bank_Deposit_Header.html"><code>Bank Deposit Header</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/01-finans.md#gen-journal-batch">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Gen_Journal_Batch.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Handled IC Outbox Purch. Hdr table: Purchase document headers in the handled outbox | Business Central</title>
+<meta name="description" content="Business Central table Handled IC Outbox Purch. Hdr: Purchase document headers in the handled outbox. Descriptions and types of its 29 fields: Document Type, Buy-from Vendor No., No., Pay-to Vendor No., Your Reference, Ship-to Name.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Handled_IC_Outbox_Purch_Hdr.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Handled_IC_Outbox_Purch_Hdr.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Handled_IC_Outbox_Purch_Hdr.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Handled IC Outbox Purch. Hdr", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Handled_IC_Outbox_Purch_Hdr.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m18">Intercompany Transactions and Consolidation</a></nav>
+<h1><code>Handled IC Outbox Purch. Hdr</code> table</h1>
+<p>Purchase document headers in the handled outbox. Part of the Intercompany Transactions and Consolidation module in the Business Central database.</p>
+<p class="not">Table number 432. SQL name: <code>[COMPANY NAME$Handled IC Outbox Purch_ Hdr$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Handled IC Outbox Purch_ Hdr]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>IC Transaction No., IC Partner Code, Transaction Source</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Document Type</code></td><td>Type of document the record belongs to (0 blank, 1 Order, 2 Invoice, 3 Credit Memo, 5 Return Order)</td><td>Enum</td></tr>
+<tr><td><code>Buy-from Vendor No.</code></td><td>Number of the vendor the order was placed with</td><td>Code (20)</td></tr>
+<tr><td><code>No.</code></td><td>Number that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Pay-to Vendor No.</code></td><td>Number of the vendor that is paid</td><td>Code (20)</td></tr>
+<tr><td><code>Your Reference</code></td><td>The other party&#x27;s reference</td><td>Text (35)</td></tr>
+<tr><td><code>Ship-to Name</code></td><td>Ship-to address: name</td><td>Text (100)</td></tr>
+<tr><td><code>Ship-to Address</code></td><td>Ship-to address: street address</td><td>Text (100)</td></tr>
+<tr><td><code>Ship-to Address 2</code></td><td>Ship-to address: second address line</td><td>Text (50)</td></tr>
+<tr><td><code>Ship-to City</code></td><td>Ship-to address: city</td><td>Text (30)</td></tr>
+<tr><td><code>Posting Date</code></td><td>Date the entry is posted on</td><td>Date</td></tr>
+<tr><td><code>Expected Receipt Date</code></td><td>Date the goods are expected to arrive</td><td>Date</td></tr>
+<tr><td><code>Due Date</code></td><td>Date the payment or delivery is due</td><td>Date</td></tr>
+<tr><td><code>Payment Discount %</code></td><td>Discount percentage for early payment</td><td>Decimal</td></tr>
+<tr><td><code>Pmt. Discount Date</code></td><td>Date until which the payment discount applies</td><td>Date</td></tr>
+<tr><td><code>Currency Code</code></td><td>Currency code (blank: local currency)</td><td>Code (10)</td></tr>
+<tr><td><code>Prices Including VAT</code></td><td>Prices include VAT</td><td>Boolean</td></tr>
+<tr><td><code>Vendor Invoice No.</code></td><td>Invoice number of the vendor</td><td>Code (35)</td></tr>
+<tr><td><code>Vendor Cr. Memo No.</code></td><td>Credit memo number of the vendor</td><td>Code (35)</td></tr>
+<tr><td><code>Sell-to Customer No.</code></td><td>Number of the customer that placed the order</td><td>Code (20)</td></tr>
+<tr><td><code>Ship-to Post Code</code></td><td>Ship-to address: postal code</td><td>Code (20)</td></tr>
+<tr><td><code>Ship-to County</code></td><td>Ship-to address: county or state</td><td>Text (30)</td></tr>
+<tr><td><code>Ship-to Country/Region Code</code></td><td>Ship-to address: country/region code</td><td>Code (10)</td></tr>
+<tr><td><code>Document Date</code></td><td>Date on the document itself</td><td>Date</td></tr>
+<tr><td><code>IC Partner Code</code></td><td>Intercompany partner code</td><td>Code (20)</td></tr>
+<tr><td><code>IC Transaction No.</code></td><td>Intercompany transaction number</td><td>Integer</td></tr>
+<tr><td><code>Transaction Source</code></td><td>Source of the transaction (0 Rejected by Current Company, 1 Created by Current Company)</td><td>Option</td></tr>
+<tr><td><code>Ship-to Phone No.</code></td><td>Ship-to address: phone</td><td>Text (30)</td></tr>
+<tr><td><code>Requested Receipt Date</code></td><td>Receipt date asked of the vendor</td><td>Date</td></tr>
+<tr><td><code>Promised Receipt Date</code></td><td>Receipt date promised by the vendor</td><td>Date</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Buy-from Vendor No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Pay-to Vendor No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Ship-to Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>IC Partner Code</code></td><td><a href="IC_Partner.html"><code>IC Partner</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/19-sirketler-arasi.md#handled-ic-outbox-purch-hdr">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Handled_IC_Outbox_Purch_Hdr.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

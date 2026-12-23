@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Item Charge Assignment (Purch) table: Assignment of item charges (freight, customs) to purchase lines | Business Central</title>
+<meta name="description" content="Business Central table Item Charge Assignment (Purch): Assignment of item charges (freight, customs) to purchase lines. Descriptions and types of its 20 fields: Document Type, Document No., Document Line No., Line No., Item Charge No., Item No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Item_Charge_Assignment_Purch_.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Item_Charge_Assignment_Purch_.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Item_Charge_Assignment_Purch_.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Item Charge Assignment (Purch)", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Item_Charge_Assignment_Purch_.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m5">Purchasing</a></nav>
+<h1><code>Item Charge Assignment (Purch)</code> table</h1>
+<p>Assignment of item charges (freight, customs) to purchase lines. Part of the Purchasing module in the Business Central database.</p>
+<p class="not">Table number 5805. SQL name: <code>[COMPANY NAME$Item Charge Assignment (Purch)$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Item Charge Assignment (Purch)]</code> in NAV (if that version has it).</p>
+<p class="not">Fields added by official extensions are at the end of the list; they exist only if the extension is installed. In SQL, the app ID is appended to the column name: Sustainability <code>$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af</code>.</p>
+<p>Primary key: <code>Document Type, Document No., Document Line No., Line No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Document Type</code></td><td>Type of document the record belongs to (0 Quote, 1 Order, 2 Invoice, 3 Credit Memo, 4 Blanket Order, 5 Return Order)</td><td>Enum</td></tr>
+<tr><td><code>Document No.</code></td><td>Number of the document the record belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Document Line No.</code></td><td>Line in the document it belongs to</td><td>Integer</td></tr>
+<tr><td><code>Line No.</code></td><td>Line number that keeps the lines in order</td><td>Integer</td></tr>
+<tr><td><code>Item Charge No.</code></td><td>Item charge such as freight or insurance</td><td>Code (20)</td></tr>
+<tr><td><code>Item No.</code></td><td>Number of the item card</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Qty. to Assign</code></td><td>Quantity to assign</td><td>Decimal</td></tr>
+<tr><td><code>Qty. Assigned</code></td><td>Quantity assigned</td><td>Decimal</td></tr>
+<tr><td><code>Unit Cost</code></td><td>Cost of one unit</td><td>Decimal</td></tr>
+<tr><td><code>Amount to Assign</code></td><td>Amount to assign</td><td>Decimal</td></tr>
+<tr><td><code>Applies-to Doc. Type</code></td><td>Type of the document to apply to (0 Quote, 1 Order, 2 Invoice, 3 Credit Memo, 4 Blanket Order, 5 Return Order, 6 Receipt, 7 Transfer Receipt, 8 Return Shipment, 9 Sales Shipment, 10 Return Receipt)</td><td>Enum</td></tr>
+<tr><td><code>Applies-to Doc. No.</code></td><td>Number of the document to apply to</td><td>Code (20)</td></tr>
+<tr><td><code>Applies-to Doc. Line No.</code></td><td>Line number in the assigned document</td><td>Integer</td></tr>
+<tr><td><code>Applies-to Doc. Line Amount</code></td><td>Amount of the assigned document line</td><td>Decimal</td></tr>
+<tr><td><code>Qty. to Handle</code></td><td>Quantity to handle</td><td>Decimal</td></tr>
+<tr><td><code>Amount to Handle</code></td><td>Amount to process</td><td>Decimal</td></tr>
+<tr><td><code>CO2e per Unit</code></td><td>CO2 equivalent per unit; added by Sustainability</td><td>Decimal</td></tr>
+<tr><td><code>CO2e to Assign</code></td><td>CO2 equivalent to assign; added by Sustainability</td><td>Decimal</td></tr>
+<tr><td><code>CO2e to Handle</code></td><td>CO2 equivalent to handle; added by Sustainability</td><td>Decimal</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Document No.</code></td><td><a href="Purchase_Header.html"><code>Purchase Header</code></a></td><td>Matches No.; Document Type = Document Type</td></tr>
+<tr><td><code>Document Line No.</code></td><td><a href="Purchase_Line.html"><code>Purchase Line</code></a></td><td>Matches Line No.; Document Type = Document Type; Document No. = Document No.</td></tr>
+<tr><td><code>Item Charge No.</code></td><td><a href="Item_Charge.html"><code>Item Charge</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Item No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Applies-to Doc. No.</code></td><td><a href="Purchase_Header.html"><code>Purchase Header</code></a></td><td>Matches No.; when Applies-to Doc. Type = Order</td></tr>
+<tr><td><code>Applies-to Doc. No.</code></td><td><a href="Purch_Rcpt_Header.html"><code>Purch. Rcpt. Header</code></a></td><td>Matches No.; when Applies-to Doc. Type = Receipt</td></tr>
+<tr><td><code>Applies-to Doc. No.</code></td><td><a href="Return_Shipment_Header.html"><code>Return Shipment Header</code></a></td><td>Matches No.; when Applies-to Doc. Type = Return Shipment</td></tr>
+<tr><td><code>Applies-to Doc. Line No.</code></td><td><a href="Purchase_Line.html"><code>Purchase Line</code></a></td><td>Matches Line No.; Document No. = Applies-to Doc. No.; when Applies-to Doc. Type = Order</td></tr>
+<tr><td><code>Applies-to Doc. Line No.</code></td><td><a href="Purch_Rcpt_Line.html"><code>Purch. Rcpt. Line</code></a></td><td>Matches Line No.; Document No. = Applies-to Doc. No.; when Applies-to Doc. Type = Receipt</td></tr>
+<tr><td><code>Applies-to Doc. Line No.</code></td><td><a href="Return_Shipment_Line.html"><code>Return Shipment Line</code></a></td><td>Matches Line No.; Document No. = Applies-to Doc. No.; when Applies-to Doc. Type = Return Shipment</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/06-satinalma.md#item-charge-assignment-purch">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Item_Charge_Assignment_Purch_.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

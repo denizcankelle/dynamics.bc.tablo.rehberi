@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Integration Field Mapping table: Dataverse/CRM field mappings | Business Central</title>
+<meta name="description" content="Business Central table Integration Field Mapping: Dataverse/CRM field mappings. Descriptions and types of its 19 fields: No., Integration Table Mapping Name, Field No., Integration Table Field No., Direction, Constant Value.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Integration_Field_Mapping.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Integration_Field_Mapping.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Integration_Field_Mapping.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Integration Field Mapping", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Integration_Field_Mapping.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m22">Data Transfer and Integration</a></nav>
+<h1><code>Integration Field Mapping</code> table</h1>
+<p>Dataverse/CRM field mappings. Part of the Data Transfer and Integration module in the Business Central database.</p>
+<p class="not">Table number 5336. SQL name: <code>[COMPANY NAME$Integration Field Mapping$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Integration Field Mapping]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Number that identifies the record</td><td>Integer</td></tr>
+<tr><td><code>Integration Table Mapping Name</code></td><td>Name of the integration table mapping</td><td>Code (20)</td></tr>
+<tr><td><code>Field No.</code></td><td>Number of the field in its table</td><td>Integer</td></tr>
+<tr><td><code>Integration Table Field No.</code></td><td>Field number in the integration table</td><td>Integer</td></tr>
+<tr><td><code>Direction</code></td><td>Direction (0 Bidirectional, 1 ToIntegrationTable, 2 FromIntegrationTable)</td><td>Option</td></tr>
+<tr><td><code>Constant Value</code></td><td>Constant value</td><td>Text (100)</td></tr>
+<tr><td><code>Validate Field</code></td><td>Validate the field</td><td>Boolean</td></tr>
+<tr><td><code>Validate Integration Table Fld</code></td><td>Validate the integration field</td><td>Boolean</td></tr>
+<tr><td><code>Clear Value on Failed Sync</code></td><td>Clear the value if synchronization fails</td><td>Boolean</td></tr>
+<tr><td><code>Status</code></td><td>Stage the record is in (0 Enabled, 1 Disabled)</td><td>Option</td></tr>
+<tr><td><code>Not Null</code></td><td>Cannot be empty</td><td>Boolean</td></tr>
+<tr><td><code>Transformation Rule</code></td><td>Transformation rule</td><td>Code (20)</td></tr>
+<tr><td><code>Transformation Direction</code></td><td>Direction of the transformation (0 To Integration Table, 1 From Integration Table)</td><td>Enum</td></tr>
+<tr><td><code>Use For Match-Based Coupling</code></td><td>Use in field matching</td><td>Boolean</td></tr>
+<tr><td><code>Case-Sensitive Matching</code></td><td>Case sensitive</td><td>Boolean</td></tr>
+<tr><td><code>Match Priority</code></td><td>Matching priority</td><td>Integer</td></tr>
+<tr><td><code>Field Caption</code></td><td>Name of the field in its table</td><td>Text (250)</td></tr>
+<tr><td><code>Integration Field Caption</code></td><td>Name of the integration field</td><td>Text (250)</td></tr>
+<tr><td><code>User Defined</code></td><td>User-defined</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Integration Table Mapping Name</code></td><td><a href="Integration_Table_Mapping.html"><code>Integration Table Mapping</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>Transformation Rule</code></td><td><a href="Transformation_Rule.html"><code>Transformation Rule</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/23-veri-entegrasyon.md#integration-field-mapping">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Integration_Field_Mapping.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Employee Posting Group table: Employee posting groups | Business Central</title>
+<meta name="description" content="Business Central table Employee Posting Group: Employee posting groups. Descriptions and types of its 10 fields: Code, Payables Account, Debit Curr. Appln. Rndg. Acc., Credit Curr. Appln. Rndg. Acc., Debit Rounding Account, Credit Rounding Account.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Employee_Posting_Group.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Employee_Posting_Group.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Employee_Posting_Group.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Employee Posting Group", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Employee_Posting_Group.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m13">Human Resources</a></nav>
+<h1><code>Employee Posting Group</code> table</h1>
+<p>Employee posting groups. Part of the Human Resources module in the Business Central database.</p>
+<p class="not">Table number 5221. SQL name: <code>[COMPANY NAME$Employee Posting Group$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Employee Posting Group]</code> in NAV (if that version has it).</p>
+<p class="not">Fields added by official extensions are at the end of the list; they exist only if the extension is installed. In SQL, the app ID is appended to the column name: Expense Agent <code>$66efe10c-8033-403b-a86d-77c0887178ba</code>.</p>
+<p>Primary key: <code>Code</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Code</code></td><td>Short code that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Payables Account</code></td><td>Payables account</td><td>Code (20)</td></tr>
+<tr><td><code>Debit Curr. Appln. Rndg. Acc.</code></td><td>Debit account for application rounding of currency amounts</td><td>Code (20)</td></tr>
+<tr><td><code>Credit Curr. Appln. Rndg. Acc.</code></td><td>Credit account for application rounding of currency amounts</td><td>Code (20)</td></tr>
+<tr><td><code>Debit Rounding Account</code></td><td>Debit account for rounding</td><td>Code (20)</td></tr>
+<tr><td><code>Credit Rounding Account</code></td><td>Credit account for rounding</td><td>Code (20)</td></tr>
+<tr><td><code>Expense Report Payable Account</code></td><td>Account for expense report payables; added by Expense Agent</td><td>Code (20)</td></tr>
+<tr><td><code>Exp. Report Prepayment Account</code></td><td>Account for expense prepayments; added by Expense Agent</td><td>Code (20)</td></tr>
+<tr><td><code>Expense Payable Bank Paid Acc.</code></td><td>Account for expense liabilities paid by bank; added by Expense Agent</td><td>Code (20)</td></tr>
+<tr><td><code>Expense Payable Card Paid Acc.</code></td><td>Account for expense liabilities paid by card; added by Expense Agent</td><td>Code (20)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Payables Account</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Debit Curr. Appln. Rndg. Acc.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Credit Curr. Appln. Rndg. Acc.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Debit Rounding Account</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Credit Rounding Account</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Expense Report Payable Account</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Exp. Report Prepayment Account</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Expense Payable Bank Paid Acc.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Expense Payable Card Paid Acc.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Gen_Journal_Line.html"><code>Gen. Journal Line</code></a>, <a href="Exch_Rate_Adjmt_Reg_.html"><code>Exch. Rate Adjmt. Reg.</code></a>, <a href="Employee.html"><code>Employee</code></a>, <a href="Employee_Ledger_Entry.html"><code>Employee Ledger Entry</code></a>, <a href="Detailed_Employee_Ledger_Entry.html"><code>Detailed Employee Ledger Entry</code></a>, <a href="Employee_Templ_.html"><code>Employee Templ.</code></a>, <a href="Alt_Employee_Posting_Group.html"><code>Alt. Employee Posting Group</code></a>, <a href="Expense_Report_Header.html"><code>Expense Report Header</code></a>, <a href="Posted_Expense_Report_Header.html"><code>Posted Expense Report Header</code></a>, <a href="Expense_Ledger_Entry.html"><code>Expense Ledger Entry</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/14-insan-kaynaklari.md#employee-posting-group">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Employee_Posting_Group.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Service Contract Header table: Headers of service contracts and contract quotes | Business Central</title>
+<meta name="description" content="Business Central table Service Contract Header: Headers of service contracts and contract quotes. Descriptions and types of its 106 fields: Contract No., Contract Type, Description, Description 2, Status, Change Status.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Service_Contract_Header.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Service_Contract_Header.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Service_Contract_Header.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Service Contract Header", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Service_Contract_Header.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m14">Service</a></nav>
+<h1><code>Service Contract Header</code> table</h1>
+<p>Headers of service contracts and contract quotes. Part of the Service module in the Business Central database.</p>
+<p class="not">Table number 5965. SQL name: <code>[COMPANY NAME$Service Contract Header$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Service Contract Header]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Contract Type, Contract No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Contract No.</code></td><td>Number of the contract it belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Contract Type</code></td><td>Contract type (0 Quote, 1 Contract, 2 Template)</td><td>Enum</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Description 2</code></td><td>Second description line</td><td>Text (50)</td></tr>
+<tr><td><code>Status</code></td><td>Stage the record is in (0 blank, 1 Signed, 2 Cancelled)</td><td>Enum</td></tr>
+<tr><td><code>Change Status</code></td><td>Whether it is open for changes (0 Open, 1 Locked)</td><td>Enum</td></tr>
+<tr><td><code>Customer No.</code></td><td>Number of the customer card</td><td>Code (20)</td></tr>
+<tr><td><code>Name</code></td><td>Name shown for the record; FlowField, not in SQL, calculated from Customer</td><td>Text (100)</td></tr>
+<tr><td><code>Address</code></td><td>Street address; FlowField, not in SQL, calculated from Customer</td><td>Text (100)</td></tr>
+<tr><td><code>Address 2</code></td><td>Second address line; FlowField, not in SQL, calculated from Customer</td><td>Text (50)</td></tr>
+<tr><td><code>Post Code</code></td><td>Postal code; FlowField, not in SQL, calculated from Customer</td><td>Code (20)</td></tr>
+<tr><td><code>City</code></td><td>City in the address; FlowField, not in SQL, calculated from Customer</td><td>Text (30)</td></tr>
+<tr><td><code>Contact Name</code></td><td>Name of the contact person</td><td>Text (100)</td></tr>
+<tr><td><code>Your Reference</code></td><td>The other party&#x27;s reference</td><td>Text (35)</td></tr>
+<tr><td><code>Salesperson Code</code></td><td>Salesperson responsible</td><td>Code (20)</td></tr>
+<tr><td><code>Bill-to Customer No.</code></td><td>Number of the customer that is billed</td><td>Code (20)</td></tr>
+<tr><td><code>Bill-to Name</code></td><td>Bill-to customer: name; FlowField, not in SQL, calculated from Customer</td><td>Text (100)</td></tr>
+<tr><td><code>Bill-to Address</code></td><td>Bill-to customer: street address; FlowField, not in SQL, calculated from Customer</td><td>Text (100)</td></tr>
+<tr><td><code>Bill-to Address 2</code></td><td>Bill-to customer: second address line; FlowField, not in SQL, calculated from Customer</td><td>Text (50)</td></tr>
+<tr><td><code>Bill-to Post Code</code></td><td>Bill-to customer: postal code; FlowField, not in SQL, calculated from Customer</td><td>Code (20)</td></tr>
+<tr><td><code>Bill-to City</code></td><td>Bill-to customer: city; FlowField, not in SQL, calculated from Customer</td><td>Text (30)</td></tr>
+<tr><td><code>Ship-to Code</code></td><td>Ship-to address code</td><td>Code (10)</td></tr>
+<tr><td><code>Ship-to Name</code></td><td>Ship-to address: name; FlowField, not in SQL, calculated from Ship-to Address</td><td>Text (100)</td></tr>
+<tr><td><code>Ship-to Address</code></td><td>Ship-to address: street address; FlowField, not in SQL, calculated from Ship-to Address</td><td>Text (100)</td></tr>
+<tr><td><code>Ship-to Address 2</code></td><td>Ship-to address: second address line; FlowField, not in SQL, calculated from Ship-to Address</td><td>Text (50)</td></tr>
+<tr><td><code>Ship-to Post Code</code></td><td>Ship-to address: postal code; FlowField, not in SQL, calculated from Ship-to Address</td><td>Code (20)</td></tr>
+<tr><td><code>Ship-to City</code></td><td>Ship-to address: city; FlowField, not in SQL, calculated from Ship-to Address</td><td>Text (30)</td></tr>
+<tr><td><code>Serv. Contract Acc. Gr. Code</code></td><td>Account group code of the service contract</td><td>Code (10)</td></tr>
+<tr><td><code>Invoice Period</code></td><td>Invoice period (0 Month, 1 Two Months, 2 Quarter, 3 Half Year, 4 Year, 5 None)</td><td>Enum</td></tr>
+<tr><td><code>Last Invoice Date</code></td><td>Last invoice date</td><td>Date</td></tr>
+<tr><td><code>Next Invoice Date</code></td><td>Next invoice date</td><td>Date</td></tr>
+<tr><td><code>Starting Date</code></td><td>First day it is valid or takes place</td><td>Date</td></tr>
+<tr><td><code>Expiration Date</code></td><td>End date or expiration date</td><td>Date</td></tr>
+<tr><td><code>First Service Date</code></td><td>Date of the first service</td><td>Date</td></tr>
+<tr><td><code>Max. Labor Unit Price</code></td><td>Highest unit price for labor</td><td>Decimal</td></tr>
+<tr><td><code>Calcd. Annual Amount</code></td><td>Calculated annual amount; FlowField, not in SQL, calculated from Service Contract Line</td><td>Decimal</td></tr>
+<tr><td><code>Annual Amount</code></td><td>Annual amount</td><td>Decimal</td></tr>
+<tr><td><code>Amount per Period</code></td><td>Period amount</td><td>Decimal</td></tr>
+<tr><td><code>Combine Invoices</code></td><td>Combine invoices</td><td>Boolean</td></tr>
+<tr><td><code>Prepaid</code></td><td>Prepaid</td><td>Boolean</td></tr>
+<tr><td><code>Next Invoice Period</code></td><td>Next invoice period</td><td>Text (30)</td></tr>
+<tr><td><code>Service Zone Code</code></td><td>Geographic service area</td><td>Code (10)</td></tr>
+<tr><td><code>Language Code</code></td><td>Language used for texts and documents</td><td>Code (10)</td></tr>
+<tr><td><code>Format Region</code></td><td>Region for number and date formats</td><td>Text (80)</td></tr>
+<tr><td><code>Cancel Reason Code</code></td><td>Cancellation reason code</td><td>Code (10)</td></tr>
+<tr><td><code>Last Price Update Date</code></td><td>Date the price was last updated</td><td>Date</td></tr>
+<tr><td><code>Next Price Update Date</code></td><td>Next price update date</td><td>Date</td></tr>
+<tr><td><code>Last Price Update %</code></td><td>Last price increase (%)</td><td>Decimal</td></tr>
+<tr><td><code>Response Time (Hours)</code></td><td>Time allowed for responding</td><td>Decimal</td></tr>
+<tr><td><code>Contract Lines on Invoice</code></td><td>Show contract lines on the invoice</td><td>Boolean</td></tr>
+<tr><td><code>No. of Posted Invoices</code></td><td>Number of posted invoices; FlowField, not in SQL, calculated from Service Document Register</td><td>Integer</td></tr>
+<tr><td><code>No. of Unposted Invoices</code></td><td>Number of unposted invoices; FlowField, not in SQL, calculated from Service Document Register</td><td>Integer</td></tr>
+<tr><td><code>Service Period</code></td><td>Service period</td><td>DateFormula</td></tr>
+<tr><td><code>Payment Terms Code</code></td><td>Terms that set the due date and payment discount</td><td>Code (10)</td></tr>
+<tr><td><code>Invoice after Service</code></td><td>Invoice after service</td><td>Boolean</td></tr>
+<tr><td><code>Quote Type</code></td><td>Quote type (0 Quote 1, 1 Quote 2, 2 Quote 3, 3 Quote 4, 4 Quote 5, 5 Quote 6, 6 Quote 7, 7 Quote 8)</td><td>Enum</td></tr>
+<tr><td><code>Allow Unbalanced Amounts</code></td><td>Allow amounts that do not balance</td><td>Boolean</td></tr>
+<tr><td><code>Contract Group Code</code></td><td>Group the contract belongs to</td><td>Code (10)</td></tr>
+<tr><td><code>Service Order Type</code></td><td>Classification of service orders</td><td>Code (10)</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td>Value code of shortcut dimension 1</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td>Value code of shortcut dimension 2</td><td>Code (20)</td></tr>
+<tr><td><code>Accept Before</code></td><td>Last acceptance date</td><td>Date</td></tr>
+<tr><td><code>Automatic Credit Memos</code></td><td>Create credit memos automatically</td><td>Boolean</td></tr>
+<tr><td><code>Template No.</code></td><td>Template number</td><td>Code (20)</td></tr>
+<tr><td><code>Price Update Period</code></td><td>Price update interval</td><td>DateFormula</td></tr>
+<tr><td><code>Price Inv. Increase Code</code></td><td>Text code for the price increase</td><td>Code (20)</td></tr>
+<tr><td><code>Print Increase Text</code></td><td>Print the increase text</td><td>Boolean</td></tr>
+<tr><td><code>Currency Code</code></td><td>Currency code (blank: local currency)</td><td>Code (10)</td></tr>
+<tr><td><code>No. Series</code></td><td>Number series the number was taken from</td><td>Code (20)</td></tr>
+<tr><td><code>Probability</code></td><td>Probability (%)</td><td>Decimal</td></tr>
+<tr><td><code>Comment</code></td><td>Has comments; FlowField, not in SQL, calculated from Service Comment Line</td><td>Boolean</td></tr>
+<tr><td><code>Responsibility Center</code></td><td>Branch or unit responsible for the record</td><td>Code (10)</td></tr>
+<tr><td><code>Phone No.</code></td><td>Phone</td><td>Text (30)</td></tr>
+<tr><td><code>Fax No.</code></td><td>Fax</td><td>Text (30)</td></tr>
+<tr><td><code>E-Mail</code></td><td>Email address</td><td>Text (80)</td></tr>
+<tr><td><code>Bill-to County</code></td><td>Bill-to customer: county or state; FlowField, not in SQL, calculated from Customer</td><td>Text (30)</td></tr>
+<tr><td><code>County</code></td><td>County or state; FlowField, not in SQL, calculated from Customer</td><td>Text (30)</td></tr>
+<tr><td><code>Ship-to County</code></td><td>Ship-to address: county or state; FlowField, not in SQL, calculated from Ship-to Address</td><td>Text (30)</td></tr>
+<tr><td><code>Country/Region Code</code></td><td>Country or region in the address; FlowField, not in SQL, calculated from Customer</td><td>Code (10)</td></tr>
+<tr><td><code>Bill-to Country/Region Code</code></td><td>Bill-to customer: country/region code; FlowField, not in SQL, calculated from Customer</td><td>Code (10)</td></tr>
+<tr><td><code>Ship-to Country/Region Code</code></td><td>Ship-to address: country/region code; FlowField, not in SQL, calculated from Ship-to Address</td><td>Code (10)</td></tr>
+<tr><td><code>Name 2</code></td><td>Second name line; FlowField, not in SQL, calculated from Customer</td><td>Text (50)</td></tr>
+<tr><td><code>Bill-to Name 2</code></td><td>Bill-to customer: second name line; FlowField, not in SQL, calculated from Customer</td><td>Text (50)</td></tr>
+<tr><td><code>Ship-to Name 2</code></td><td>Ship-to address: second name line; FlowField, not in SQL, calculated from Ship-to Address</td><td>Text (50)</td></tr>
+<tr><td><code>Next Invoice Period Start</code></td><td>Start of the next invoice period</td><td>Date</td></tr>
+<tr><td><code>Next Invoice Period End</code></td><td>End of the next invoice period</td><td>Date</td></tr>
+<tr><td><code>Contract Invoice Amount</code></td><td>Amount invoiced for the contract; FlowField, not in SQL, calculated from Service Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Contract Prepaid Amount</code></td><td>Prepaid amount of the contract; FlowField, not in SQL, calculated from Service Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Contract Discount Amount</code></td><td>Discount amount of the contract; FlowField, not in SQL, calculated from Service Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Contract Cost Amount</code></td><td>Cost amount of the contract; FlowField, not in SQL, calculated from Service Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Contract Gain/Loss Amount</code></td><td>Contract gain/loss amount; FlowField, not in SQL, calculated from Contract Gain/Loss Entry</td><td>Decimal</td></tr>
+<tr><td><code>No. of Posted Credit Memos</code></td><td>Number of posted credit memos; FlowField, not in SQL, calculated from Service Document Register</td><td>Integer</td></tr>
+<tr><td><code>No. of Unposted Credit Memos</code></td><td>Number of unposted credit memos; FlowField, not in SQL, calculated from Service Document Register</td><td>Integer</td></tr>
+<tr><td><code>Type Filter</code></td><td>Filter on type (0 blank, 1 Resource, 2 Item, 3 Service Cost, 4 Service Contract, 5 G/L Account); FlowFilter, not in SQL</td><td>Enum</td></tr>
+<tr><td><code>Reason Code Filter</code></td><td>Filter on reason codes; FlowFilter, not in SQL</td><td>Code (10)</td></tr>
+<tr><td><code>Posted Service Order Filter</code></td><td>Filter on having posted service orders; FlowFilter, not in SQL</td><td>Code (20)</td></tr>
+<tr><td><code>Date Filter</code></td><td>Date filter; FlowFilter, not in SQL</td><td>Date</td></tr>
+<tr><td><code>Item Filter</code></td><td>Filter on items; FlowFilter, not in SQL</td><td>Code (20)</td></tr>
+<tr><td><code>Payment Method Code</code></td><td>How it is paid: cash, bank transfer, check</td><td>Code (10)</td></tr>
+<tr><td><code>Ship-to Phone No.</code></td><td>Ship-to address: phone; FlowField, not in SQL, calculated from Ship-to Address</td><td>Text (30)</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td>Dimension set number</td><td>Integer</td></tr>
+<tr><td><code>Direct Debit Mandate ID</code></td><td>Direct debit mandate number</td><td>Code (35)</td></tr>
+<tr><td><code>Contact No.</code></td><td>Number of the contact card</td><td>Code (20)</td></tr>
+<tr><td><code>Bill-to Contact No.</code></td><td>Number of the contact that is billed</td><td>Code (20)</td></tr>
+<tr><td><code>Bill-to Contact</code></td><td>Bill-to customer: contact</td><td>Text (100)</td></tr>
+<tr><td><code>Last Invoice Period End</code></td><td>End of the last invoice period</td><td>Date</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Customer No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Salesperson Code</code></td><td><a href="Salesperson_Purchaser.html"><code>Salesperson/Purchaser</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Bill-to Customer No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Ship-to Code</code></td><td><a href="Ship_to_Address.html"><code>Ship-to Address</code></a></td><td>Matches Code; Customer No. = Customer No.</td></tr>
+<tr><td><code>Serv. Contract Acc. Gr. Code</code></td><td><a href="Service_Contract_Account_Group.html"><code>Service Contract Account Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Service Zone Code</code></td><td><a href="Service_Zone.html"><code>Service Zone</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Language Code</code></td><td><a href="Language.html"><code>Language</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Cancel Reason Code</code></td><td><a href="Reason_Code.html"><code>Reason Code</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Payment Terms Code</code></td><td><a href="Payment_Terms.html"><code>Payment Terms</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Contract Group Code</code></td><td><a href="Contract_Group.html"><code>Contract Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Service Order Type</code></td><td><a href="Service_Order_Type.html"><code>Service Order Type</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 1</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 2</td></tr>
+<tr><td><code>Price Inv. Increase Code</code></td><td><a href="Standard_Text.html"><code>Standard Text</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Responsibility Center</code></td><td><a href="Responsibility_Center.html"><code>Responsibility Center</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Payment Method Code</code></td><td><a href="Payment_Method.html"><code>Payment Method</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Matches Dimension Set ID</td></tr>
+<tr><td><code>Direct Debit Mandate ID</code></td><td><a href="SEPA_Direct_Debit_Mandate.html"><code>SEPA Direct Debit Mandate</code></a></td><td>Matches ID; Customer No. = Bill-to Customer No.</td></tr>
+<tr><td><code>Contact No.</code></td><td><a href="Contact.html"><code>Contact</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Bill-to Contact No.</code></td><td><a href="Contact.html"><code>Contact</code></a></td><td>Matches No.</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Sales_Line_Archive.html"><code>Sales Line Archive</code></a>, <a href="Service_Header.html"><code>Service Header</code></a>, <a href="Service_Item_Line.html"><code>Service Item Line</code></a>, <a href="Service_Line.html"><code>Service Line</code></a>, <a href="Service_Shipment_Header.html"><code>Service Shipment Header</code></a>, <a href="Service_Shipment_Item_Line.html"><code>Service Shipment Item Line</code></a>, <a href="Service_Shipment_Line.html"><code>Service Shipment Line</code></a>, <a href="Service_Invoice_Header.html"><code>Service Invoice Header</code></a>, <a href="Service_Invoice_Line.html"><code>Service Invoice Line</code></a>, <a href="Service_Cr_Memo_Header.html"><code>Service Cr.Memo Header</code></a>, <a href="Service_Cr_Memo_Line.html"><code>Service Cr.Memo Line</code></a>, <a href="Service_Item_Log.html"><code>Service Item Log</code></a>, <a href="Service_Ledger_Entry.html"><code>Service Ledger Entry</code></a>, <a href="Warranty_Ledger_Entry.html"><code>Warranty Ledger Entry</code></a>, <a href="Service_Contract_Line.html"><code>Service Contract Line</code></a>, <a href="Contract_Change_Log.html"><code>Contract Change Log</code></a>, <a href="Contract_Gain_Loss_Entry.html"><code>Contract Gain/Loss Entry</code></a>, <a href="Contract_Service_Discount.html"><code>Contract/Service Discount</code></a>, <a href="Service_Hour.html"><code>Service Hour</code></a>, <a href="Service_Comment_Line.html"><code>Service Comment Line</code></a>, <a href="Service_Header_Archive.html"><code>Service Header Archive</code></a>, <a href="Service_Item_Line_Archive.html"><code>Service Item Line Archive</code></a>, <a href="Service_Line_Archive.html"><code>Service Line Archive</code></a>, <a href="Service_Comment_Line_Archive.html"><code>Service Comment Line Archive</code></a>, <a href="Filed_Service_Contract_Header.html"><code>Filed Service Contract Header</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/15-servis.md#service-contract-header">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Service_Contract_Header.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

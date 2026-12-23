@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Exp. Invt. Order Tracking table: Expected serial, lot and package numbers on a physical inventory order | Business Central</title>
+<meta name="description" content="Business Central table Exp. Invt. Order Tracking: Expected serial, lot and package numbers on a physical inventory order. Descriptions and types of its 7 fields: Order No, Order Line No., Serial No., Lot No., Package No., Expiration Date.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Exp_Invt_Order_Tracking.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Exp_Invt_Order_Tracking.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Exp_Invt_Order_Tracking.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Exp. Invt. Order Tracking", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Exp_Invt_Order_Tracking.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m7">Inventory</a></nav>
+<h1><code>Exp. Invt. Order Tracking</code> table</h1>
+<p>Expected serial, lot and package numbers on a physical inventory order. Part of the Inventory module in the Business Central database.</p>
+<p class="not">Table number 6026. SQL name: <code>[COMPANY NAME$Exp_ Invt_ Order Tracking$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Exp_ Invt_ Order Tracking]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Order No, Order Line No., Serial No., Lot No., Package No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Order No</code></td><td>Physical inventory order number</td><td>Code (20)</td></tr>
+<tr><td><code>Order Line No.</code></td><td>Line in the order it belongs to</td><td>Integer</td></tr>
+<tr><td><code>Serial No.</code></td><td>Serial number of the individual unit</td><td>Code (50)</td></tr>
+<tr><td><code>Lot No.</code></td><td>Lot (batch) the goods belong to</td><td>Code (50)</td></tr>
+<tr><td><code>Package No.</code></td><td>Package used in item tracking</td><td>Code (50)</td></tr>
+<tr><td><code>Expiration Date</code></td><td>End date or expiration date</td><td>Date</td></tr>
+<tr><td><code>Quantity (Base)</code></td><td>Quantity (in base unit)</td><td>Decimal</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Order No</code></td><td><a href="Phys_Invt_Order_Header.html"><code>Phys. Invt. Order Header</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Order Line No.</code></td><td><a href="Phys_Invt_Order_Line.html"><code>Phys. Invt. Order Line</code></a></td><td>Matches Line No.; Document No. = Order No</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/08-stok.md#exp-invt-order-tracking">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Exp_Invt_Order_Tracking.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

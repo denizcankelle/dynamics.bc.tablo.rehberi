@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Posted Invt. Pick Header table: Posted inventory pick headers | Business Central</title>
+<meta name="description" content="Business Central table Posted Invt. Pick Header: Posted inventory pick headers. Descriptions and types of its 21 fields: No., Location Code, Assigned User ID, Assignment Date, Assignment Time, Registering Date.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Posted_Invt_Pick_Header.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Posted_Invt_Pick_Header.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Posted_Invt_Pick_Header.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Posted Invt. Pick Header", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Posted_Invt_Pick_Header.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m8">Warehouse Management</a></nav>
+<h1><code>Posted Invt. Pick Header</code> table</h1>
+<p>Posted inventory pick headers. Part of the Warehouse Management module in the Business Central database.</p>
+<p class="not">Table number 7342. SQL name: <code>[COMPANY NAME$Posted Invt_ Pick Header$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Posted Invt_ Pick Header]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Number that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Location Code</code></td><td>Location (warehouse) code</td><td>Code (10)</td></tr>
+<tr><td><code>Assigned User ID</code></td><td>Assigned user</td><td>Code (50)</td></tr>
+<tr><td><code>Assignment Date</code></td><td>Date assigned</td><td>Date</td></tr>
+<tr><td><code>Assignment Time</code></td><td>Time assigned</td><td>Time</td></tr>
+<tr><td><code>Registering Date</code></td><td>Date registered in the warehouse</td><td>Date</td></tr>
+<tr><td><code>No. Series</code></td><td>Number series the number was taken from</td><td>Code (20)</td></tr>
+<tr><td><code>Comment</code></td><td>Has comments; FlowField, not in SQL, calculated from Warehouse Comment Line</td><td>Boolean</td></tr>
+<tr><td><code>Invt Pick No.</code></td><td>Inventory pick number</td><td>Code (20)</td></tr>
+<tr><td><code>No. Printed</code></td><td>Number of times printed</td><td>Integer</td></tr>
+<tr><td><code>Posting Date</code></td><td>Date the entry is posted on</td><td>Date</td></tr>
+<tr><td><code>Bin Mandatory</code></td><td>Bin is mandatory; FlowField, not in SQL, calculated from Location</td><td>Boolean</td></tr>
+<tr><td><code>Source No.</code></td><td>Number of the source or resource</td><td>Code (20)</td></tr>
+<tr><td><code>Source Document</code></td><td>Source document (0 blank, 1 Sales Order, 4 Sales Return Order, 5 Purchase Order, 8 Purchase Return Order, 9 Inbound Transfer, 10 Outbound Transfer, 11 Prod. Consumption, 12 Prod. Output, 18 Service Order, 20 Assembly Consumption, 21 Assembly Order, 22 Project Usage)</td><td>Enum</td></tr>
+<tr><td><code>Source Type</code></td><td>Type of record it comes from</td><td>Integer</td></tr>
+<tr><td><code>Source Subtype</code></td><td>Source subtype (document type)</td><td>Option</td></tr>
+<tr><td><code>Destination Type</code></td><td>Destination type (0 blank, 1 Customer, 2 Vendor, 3 Location, 4 Item, 5 Family, 6 Sales Order)</td><td>Enum</td></tr>
+<tr><td><code>Destination No.</code></td><td>Customer, vendor or location the goods go to</td><td>Code (20)</td></tr>
+<tr><td><code>External Document No.</code></td><td>Document number used by the other party</td><td>Code (35)</td></tr>
+<tr><td><code>Shipment Date</code></td><td>Date the goods leave the warehouse</td><td>Date</td></tr>
+<tr><td><code>External Document No.2</code></td><td>Second external document number</td><td>Code (35)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Assigned User ID</code></td><td><a href="Warehouse_Employee.html"><code>Warehouse Employee</code></a></td><td>Matches the key; Location Code = Location Code</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="Purch_Rcpt_Header.html"><code>Purch. Rcpt. Header</code></a></td><td>Matches No.; No. = Source No.; when Source Type = 120</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="Sales_Shipment_Header.html"><code>Sales Shipment Header</code></a></td><td>Matches No.; No. = Source No.; when Source Type = 110</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="Return_Shipment_Header.html"><code>Return Shipment Header</code></a></td><td>Matches No.; No. = Source No.; when Source Type = 6650</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="Return_Receipt_Header.html"><code>Return Receipt Header</code></a></td><td>Matches No.; No. = Source No.; when Source Type = 6660</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="Transfer_Shipment_Header.html"><code>Transfer Shipment Header</code></a></td><td>Matches No.; No. = Source No.; when Source Type = 5744</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="Transfer_Receipt_Header.html"><code>Transfer Receipt Header</code></a></td><td>Matches No.; No. = Source No.; when Source Type = 5746</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="Production_Order.html"><code>Production Order</code></a></td><td>Matches No.; No. = Source No.; when Source Type = 5405</td></tr>
+<tr><td><code>Destination No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>Matches No.; when Destination Type = Vendor</td></tr>
+<tr><td><code>Destination No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches No.; when Destination Type = Customer</td></tr>
+<tr><td><code>Destination No.</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Matches Code; when Destination Type = Location</td></tr>
+<tr><td><code>Destination No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>Matches No.; when Destination Type = Item</td></tr>
+<tr><td><code>Destination No.</code></td><td><a href="Sales_Header.html"><code>Sales Header</code></a></td><td>Matches No.; when Destination Type = Sales Order</td></tr>
+<tr><td><code>Destination No.</code></td><td><a href="Family.html"><code>Family</code></a></td><td>Matches No.; when Destination Type = Family</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/09-depo.md#posted-invt-pick-header">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Posted_Invt_Pick_Header.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

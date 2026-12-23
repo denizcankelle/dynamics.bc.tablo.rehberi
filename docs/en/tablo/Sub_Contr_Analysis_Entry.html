@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sub. Contr. Analysis Entry table: Contract analysis entries (MRR and cost) | Business Central</title>
+<meta name="description" content="Business Central table Sub. Contr. Analysis Entry: Contract analysis entries (MRR and cost). Descriptions and types of its 48 fields: Entry No., Subscription Header No., Subscription Package Code, Template, Description, Subscription Line Start Date.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Sub_Contr_Analysis_Entry.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Sub_Contr_Analysis_Entry.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Sub_Contr_Analysis_Entry.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Sub. Contr. Analysis Entry", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Sub_Contr_Analysis_Entry.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m24">Subscription and Contract Billing</a></nav>
+<h1><code>Sub. Contr. Analysis Entry</code> table</h1>
+<p>Contract analysis entries (MRR and cost). Part of the Subscription and Contract Billing module in the Business Central database.</p>
+<p class="not">Table number 8019. SQL name: <code>[COMPANY NAME$Sub_ Contr_ Analysis Entry$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c]</code> (Subscription Billing app).</p>
+<p>Primary key: <code>Entry No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Entry No.</code></td><td>Running number that identifies the entry</td><td>Integer</td></tr>
+<tr><td><code>Subscription Header No.</code></td><td>Subscription number</td><td>Code (20)</td></tr>
+<tr><td><code>Subscription Package Code</code></td><td>Code of the subscription package</td><td>Code (20)</td></tr>
+<tr><td><code>Template</code></td><td>Template it is based on</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Subscription Line Start Date</code></td><td>Start date of the subscription line</td><td>Date</td></tr>
+<tr><td><code>Subscription Line End Date</code></td><td>End date of the subscription line</td><td>Date</td></tr>
+<tr><td><code>Next Billing Date</code></td><td>Date the next bill covers from</td><td>Date</td></tr>
+<tr><td><code>Calculation Base Amount</code></td><td>Amount the price is calculated from</td><td>Decimal</td></tr>
+<tr><td><code>Calculation Base %</code></td><td>Percentage taken of the base (%)</td><td>Decimal</td></tr>
+<tr><td><code>Price</code></td><td>Price of one unit</td><td>Decimal</td></tr>
+<tr><td><code>Discount %</code></td><td>Discount as a percentage</td><td>Decimal</td></tr>
+<tr><td><code>Discount Amount</code></td><td>Discount as an amount</td><td>Decimal</td></tr>
+<tr><td><code>Amount</code></td><td>Amount, usually in the document currency</td><td>Decimal</td></tr>
+<tr><td><code>Billing Base Period</code></td><td>Period the amount covers</td><td>DateFormula</td></tr>
+<tr><td><code>Invoicing Item No.</code></td><td>Item number to use on the invoice</td><td>Code (20)</td></tr>
+<tr><td><code>Partner</code></td><td>Partner (0 Customer, 1 Vendor)</td><td>Enum</td></tr>
+<tr><td><code>Subscription Contract No.</code></td><td>Subscription contract it belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Notice Period</code></td><td>Notice needed to cancel the contract</td><td>DateFormula</td></tr>
+<tr><td><code>Initial Term</code></td><td>Minimum length of the contract at the start</td><td>DateFormula</td></tr>
+<tr><td><code>Extension Term</code></td><td>Length of each automatic extension</td><td>DateFormula</td></tr>
+<tr><td><code>Billing Rhythm</code></td><td>Billing rhythm (how often it is billed)</td><td>DateFormula</td></tr>
+<tr><td><code>Cancellation Possible Until</code></td><td>Last date it can be canceled</td><td>Date</td></tr>
+<tr><td><code>Term Until</code></td><td>End of the term</td><td>Date</td></tr>
+<tr><td><code>Subscription Contract Line No.</code></td><td>Line number in the subscription contract</td><td>Integer</td></tr>
+<tr><td><code>Price (LCY)</code></td><td>Price, in local currency</td><td>Decimal</td></tr>
+<tr><td><code>Discount Amount (LCY)</code></td><td>Discount amount, in local currency</td><td>Decimal</td></tr>
+<tr><td><code>Amount (LCY)</code></td><td>Amount, in local currency</td><td>Decimal</td></tr>
+<tr><td><code>Currency Code</code></td><td>Currency code (blank: local currency)</td><td>Code (10)</td></tr>
+<tr><td><code>Currency Factor</code></td><td>Currency factor (foreign amount / local amount)</td><td>Decimal</td></tr>
+<tr><td><code>Currency Factor Date</code></td><td>Date the exchange rate was taken from</td><td>Date</td></tr>
+<tr><td><code>Calculation Base Amount (LCY)</code></td><td>Calculation base amount, in local currency</td><td>Decimal</td></tr>
+<tr><td><code>Discount</code></td><td>Discount line</td><td>Boolean</td></tr>
+<tr><td><code>Quantity</code></td><td>Number of units</td><td>Decimal</td></tr>
+<tr><td><code>Unit Cost</code></td><td>Cost of one unit</td><td>Decimal</td></tr>
+<tr><td><code>Unit Cost (LCY)</code></td><td>Unit cost, in local currency</td><td>Decimal</td></tr>
+<tr><td><code>Renewal Term</code></td><td>Renewal term</td><td>DateFormula</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td>Dimension set number</td><td>Integer</td></tr>
+<tr><td><code>Analysis Date</code></td><td>Analysis date</td><td>Date</td></tr>
+<tr><td><code>Monthly Recurr. Revenue (LCY)</code></td><td>Monthly recurring revenue (MRR), in local currency</td><td>Decimal</td></tr>
+<tr><td><code>Monthly Recurring Cost (LCY)</code></td><td>Monthly recurring cost, in local currency</td><td>Decimal</td></tr>
+<tr><td><code>Subscription Line Entry No.</code></td><td>Entry number of the subscription line</td><td>Integer</td></tr>
+<tr><td><code>Partner No.</code></td><td>Number of the customer or vendor</td><td>Code (20)</td></tr>
+<tr><td><code>Usage Based Billing</code></td><td>Billed by actual usage</td><td>Boolean</td></tr>
+<tr><td><code>Sub. Header Source Type</code></td><td>Source type of the subscription (item or G/L account) (0 Item, 1 G/L Account)</td><td>Enum</td></tr>
+<tr><td><code>Sub. Header Source No.</code></td><td>Source number of the subscription (item or G/L account)</td><td>Code (20)</td></tr>
+<tr><td><code>Service Object Item No.</code></td><td>Item number of the subscription; to be removed</td><td>Code (20)</td></tr>
+<tr><td><code>Subscription Description</code></td><td>Description of the subscription</td><td>Text (100)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Subscription Header No.</code></td><td><a href="Subscription_Header.html"><code>Subscription Header</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Subscription Package Code</code></td><td><a href="Subscription_Package.html"><code>Subscription Package</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Template</code></td><td><a href="Sub_Package_Line_Template.html"><code>Sub. Package Line Template</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Invoicing Item No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Subscription Contract No.</code></td><td><a href="Customer_Subscription_Contract.html"><code>Customer Subscription Contract</code></a></td><td>Matches No.; Sell-to Customer No. = Partner No.; when Partner = Customer</td></tr>
+<tr><td><code>Subscription Contract No.</code></td><td><a href="Vendor_Subscription_Contract.html"><code>Vendor Subscription Contract</code></a></td><td>Matches No.; when Partner = Vendor</td></tr>
+<tr><td><code>Subscription Contract Line No.</code></td><td><a href="Cust_Sub_Contract_Line.html"><code>Cust. Sub. Contract Line</code></a></td><td>Matches Line No.; Subscription Contract No. = Subscription Contract No.; when Partner = Customer</td></tr>
+<tr><td><code>Subscription Contract Line No.</code></td><td><a href="Vend_Sub_Contract_Line.html"><code>Vend. Sub. Contract Line</code></a></td><td>Matches Line No.; Subscription Contract No. = Subscription Contract No.; when Partner = Vendor</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Matches Dimension Set ID</td></tr>
+<tr><td><code>Partner No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches No.; when Partner = Customer</td></tr>
+<tr><td><code>Partner No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>Matches No.; when Partner = Vendor</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/25-abonelik.md#sub-contr-analysis-entry">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Sub_Contr_Analysis_Entry.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

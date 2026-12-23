@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VAT Report Header table: VAT report headers | Business Central</title>
+<meta name="description" content="Business Central table VAT Report Header: VAT report headers. Descriptions and types of its 25 fields: No., VAT Report Config. Code, VAT Report Type, Start Date, End Date, Status.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/VAT_Report_Header.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/VAT_Report_Header.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/VAT_Report_Header.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "VAT Report Header", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/VAT_Report_Header.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m16">VAT and Tax</a></nav>
+<h1><code>VAT Report Header</code> table</h1>
+<p>VAT report headers. Part of the VAT and Tax module in the Business Central database.</p>
+<p class="not">Table number 740. SQL name: <code>[COMPANY NAME$VAT Report Header$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$VAT Report Header]</code> in NAV (if that version has it).</p>
+<p class="not">Fields added by official extensions are at the end of the list; they exist only if the extension is installed. In SQL, the app ID is appended to the column name: VAT Group Management <code>$c50a4bf0-db51-4ad2-88d5-fe2287da0eb8</code>.</p>
+<p>Primary key: <code>VAT Report Config. Code, No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Number that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>VAT Report Config. Code</code></td><td>VAT report configuration code (0 EC Sales List, 1 VAT Return, 2 Intrastat Report, 5010 Service Declaration)</td><td>Enum</td></tr>
+<tr><td><code>VAT Report Type</code></td><td>VAT report type (0 Standard, 1 Corrective, 2 Supplementary)</td><td>Option</td></tr>
+<tr><td><code>Start Date</code></td><td>First day it is valid or takes place</td><td>Date</td></tr>
+<tr><td><code>End Date</code></td><td>Last day it is valid or takes place</td><td>Date</td></tr>
+<tr><td><code>Status</code></td><td>Stage the record is in (0 Open, 1 Released, 2 Submitted, 3 Accepted, 4 Closed, 5 Rejected, 6 Canceled)</td><td>Enum</td></tr>
+<tr><td><code>No. Series</code></td><td>Number series the number was taken from</td><td>Code (20)</td></tr>
+<tr><td><code>Original Report No.</code></td><td>Number of the original report</td><td>Code (20)</td></tr>
+<tr><td><code>Period Type</code></td><td>Period type (0 blank, 1 blank, 2 Month, 3 Quarter, 4 Year, 5 Bi-Monthly, 6 Half-Year, 7 Half-Month, 8 Weekly)</td><td>Option</td></tr>
+<tr><td><code>Period No.</code></td><td>Period number</td><td>Integer</td></tr>
+<tr><td><code>Period Year</code></td><td>Period year</td><td>Integer</td></tr>
+<tr><td><code>Message Id</code></td><td>Message number</td><td>Text (250)</td></tr>
+<tr><td><code>Statement Template Name</code></td><td>Name of the VAT statement template</td><td>Code (10)</td></tr>
+<tr><td><code>Statement Name</code></td><td>VAT statement name</td><td>Code (10)</td></tr>
+<tr><td><code>VAT Report Version</code></td><td>VAT report version</td><td>Code (10)</td></tr>
+<tr><td><code>Submitted By</code></td><td>User who sent it</td><td>Guid</td></tr>
+<tr><td><code>Submitted Date</code></td><td>Date sent</td><td>Date</td></tr>
+<tr><td><code>Return Period No.</code></td><td>Number of the return period</td><td>Code (20)</td></tr>
+<tr><td><code>Additional Information</code></td><td>Extra information about the record</td><td>Code (50)</td></tr>
+<tr><td><code>Created Date-Time</code></td><td>Date and time created</td><td>DateTime</td></tr>
+<tr><td><code>Country/Region Filter</code></td><td>Filter on country/region</td><td>Text (250)</td></tr>
+<tr><td><code>Amounts in Add. Rep. Currency</code></td><td>Amounts are in the additional reporting currency</td><td>Boolean</td></tr>
+<tr><td><code>VAT Group Return</code></td><td>VAT group return; added by VAT Group Management</td><td>Boolean</td></tr>
+<tr><td><code>VAT Group Status</code></td><td>VAT group status; added by VAT Group Management</td><td>Text (20)</td></tr>
+<tr><td><code>VAT Group Settlement Posted</code></td><td>VAT group settlement has been posted; added by VAT Group Management</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>VAT Report Config. Code</code></td><td><a href="VAT_Reports_Configuration.html"><code>VAT Reports Configuration</code></a></td><td>Matches VAT Report Type</td></tr>
+<tr><td><code>Statement Template Name</code></td><td><a href="VAT_Statement_Template.html"><code>VAT Statement Template</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>Statement Name</code></td><td><a href="VAT_Statement_Name.html"><code>VAT Statement Name</code></a></td><td>Matches Name; Statement Template Name = Statement Template Name</td></tr>
+<tr><td><code>VAT Report Version</code></td><td><a href="VAT_Reports_Configuration.html"><code>VAT Reports Configuration</code></a></td><td>Matches VAT Report Version; VAT Report Type = VAT Report Config. Code</td></tr>
+<tr><td><code>Submitted By</code></td><td><a href="User.html"><code>User</code></a></td><td>Matches User Security ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="VAT_Report_Line.html"><code>VAT Report Line</code></a>, <a href="VAT_Return_Period.html"><code>VAT Return Period</code></a>, <a href="VAT_Statement_Report_Line.html"><code>VAT Statement Report Line</code></a>, <a href="VAT_Report_Archive.html"><code>VAT Report Archive</code></a>, <a href="VAT_Report_Line_Relation.html"><code>VAT Report Line Relation</code></a>, <a href="VAT_Group_Calculation.html"><code>VAT Group Calculation</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/17-kdv-vergi.md#vat-report-header">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/VAT_Report_Header.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

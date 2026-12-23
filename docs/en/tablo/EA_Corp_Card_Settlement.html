@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EA Corp Card Settlement table: Settlement of card balances | Business Central</title>
+<meta name="description" content="Business Central table EA Corp Card Settlement: Settlement of card balances. Descriptions and types of its 24 fields: Settlement Entry No., Provider Code, Settlement No., Settlement Date, Currency Code, Settlement Amount.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/EA_Corp_Card_Settlement.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/EA_Corp_Card_Settlement.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/EA_Corp_Card_Settlement.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "EA Corp Card Settlement", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/EA_Corp_Card_Settlement.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m27">Employee Expenses</a></nav>
+<h1><code>EA Corp Card Settlement</code> table</h1>
+<p>Settlement of card balances. Part of the Employee Expenses module in the Business Central database.</p>
+<p class="not">Table number 7430. SQL name: <code>[COMPANY NAME$EA Corp Card Settlement$66efe10c-8033-403b-a86d-77c0887178ba]</code> (Expense Agent app).</p>
+<p>Primary key: <code>Settlement Entry No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Settlement Entry No.</code></td><td>Number of the settlement entry</td><td>Integer</td></tr>
+<tr><td><code>Provider Code</code></td><td>Card provider code</td><td>Code (20)</td></tr>
+<tr><td><code>Settlement No.</code></td><td>Payment number</td><td>Code (50)</td></tr>
+<tr><td><code>Settlement Date</code></td><td>Payment date</td><td>Date</td></tr>
+<tr><td><code>Currency Code</code></td><td>Currency code (blank: local currency)</td><td>Code (10)</td></tr>
+<tr><td><code>Settlement Amount</code></td><td>Payment amount</td><td>Decimal</td></tr>
+<tr><td><code>Corp Card Bank Account No.</code></td><td>Bank account of the corporate card</td><td>Code (20)</td></tr>
+<tr><td><code>Payment Bank Account No.</code></td><td>Bank account the payment is made from</td><td>Code (20)</td></tr>
+<tr><td><code>Status</code></td><td>Stage the record is in (0 Open, 1 Ready to Post, 2 Posted, 3 Reversed)</td><td>Enum</td></tr>
+<tr><td><code>Statement Total</code></td><td>Statement total; FlowField, not in SQL, calculated from EA Corp Card Settlement Line</td><td>Decimal</td></tr>
+<tr><td><code>Statement Count</code></td><td>Number of statements; FlowField, not in SQL, calculated from EA Corp Card Settlement Line</td><td>Integer</td></tr>
+<tr><td><code>Posted Document No.</code></td><td>Posted document number</td><td>Code (20)</td></tr>
+<tr><td><code>Posted Date</code></td><td>Date posted</td><td>Date</td></tr>
+<tr><td><code>Corp Card Bank Acc. Entry No.</code></td><td>Bank entry on the card account</td><td>Integer</td></tr>
+<tr><td><code>Payment Bank Acc. Entry No.</code></td><td>Bank entry on the payment account</td><td>Integer</td></tr>
+<tr><td><code>G/L Register No.</code></td><td>Number of the G/L register</td><td>Integer</td></tr>
+<tr><td><code>Transaction No.</code></td><td>Number shared by all entries posted together</td><td>Integer</td></tr>
+<tr><td><code>Reversal Reason</code></td><td>Reason for the reversal</td><td>Text (250)</td></tr>
+<tr><td><code>Reversal Transaction No.</code></td><td>Transaction number of the reversal</td><td>Integer</td></tr>
+<tr><td><code>Reversal G/L Register No.</code></td><td>G/L register number of the reversal</td><td>Integer</td></tr>
+<tr><td><code>Corp Card Reversal Entry No.</code></td><td>Reversal entry number on the card account</td><td>Integer</td></tr>
+<tr><td><code>Payment Reversal Entry No.</code></td><td>Reversal entry number on the payment account</td><td>Integer</td></tr>
+<tr><td><code>Reversed At</code></td><td>Time of the reversal</td><td>DateTime</td></tr>
+<tr><td><code>Reversed By User ID</code></td><td>User who posted the reversal</td><td>Code (50)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Provider Code</code></td><td><a href="EA_Corp_Card_Provider.html"><code>EA Corp Card Provider</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Corp Card Bank Account No.</code></td><td><a href="Bank_Account.html"><code>Bank Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Payment Bank Account No.</code></td><td><a href="Bank_Account.html"><code>Bank Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Corp Card Bank Acc. Entry No.</code></td><td><a href="Bank_Account_Ledger_Entry.html"><code>Bank Account Ledger Entry</code></a></td><td>Matches Entry No.</td></tr>
+<tr><td><code>Payment Bank Acc. Entry No.</code></td><td><a href="Bank_Account_Ledger_Entry.html"><code>Bank Account Ledger Entry</code></a></td><td>Matches Entry No.</td></tr>
+<tr><td><code>G/L Register No.</code></td><td><a href="G_L_Register.html"><code>G/L Register</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Reversal G/L Register No.</code></td><td><a href="G_L_Register.html"><code>G/L Register</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Corp Card Reversal Entry No.</code></td><td><a href="Bank_Account_Ledger_Entry.html"><code>Bank Account Ledger Entry</code></a></td><td>Matches Entry No.</td></tr>
+<tr><td><code>Payment Reversal Entry No.</code></td><td><a href="Bank_Account_Ledger_Entry.html"><code>Bank Account Ledger Entry</code></a></td><td>Matches Entry No.</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Gen_Journal_Line.html"><code>Gen. Journal Line</code></a>, <a href="Bank_Account_Ledger_Entry.html"><code>Bank Account Ledger Entry</code></a>, <a href="EA_Corp_Card_Settlement_Line.html"><code>EA Corp Card Settlement Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/28-masraf.md#ea-corp-card-settlement">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/EA_Corp_Card_Settlement.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

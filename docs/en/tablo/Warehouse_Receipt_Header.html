@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Warehouse Receipt Header table: Open warehouse receipt headers | Business Central</title>
+<meta name="description" content="Business Central table Warehouse Receipt Header: Open warehouse receipt headers. Descriptions and types of its 19 fields: No., Location Code, Assigned User ID, Assignment Date, Assignment Time, Sorting Method.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Warehouse_Receipt_Header.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Warehouse_Receipt_Header.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Warehouse_Receipt_Header.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Warehouse Receipt Header", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Warehouse_Receipt_Header.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m8">Warehouse Management</a></nav>
+<h1><code>Warehouse Receipt Header</code> table</h1>
+<p>Open warehouse receipt headers. Part of the Warehouse Management module in the Business Central database.</p>
+<p class="not">Table number 7316. SQL name: <code>[COMPANY NAME$Warehouse Receipt Header$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Warehouse Receipt Header]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Number that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Location Code</code></td><td>Location (warehouse) code</td><td>Code (10)</td></tr>
+<tr><td><code>Assigned User ID</code></td><td>Assigned user</td><td>Code (50)</td></tr>
+<tr><td><code>Assignment Date</code></td><td>Date assigned</td><td>Date</td></tr>
+<tr><td><code>Assignment Time</code></td><td>Time assigned</td><td>Time</td></tr>
+<tr><td><code>Sorting Method</code></td><td>Sorting method (0 None, 1 Item, 2 Document, 3 Shelf or Bin, 4 Due Date, 5 Ship-to)</td><td>Enum</td></tr>
+<tr><td><code>No. Series</code></td><td>Number series the number was taken from</td><td>Code (20)</td></tr>
+<tr><td><code>Zone Code</code></td><td>Area of the warehouse</td><td>Code (10)</td></tr>
+<tr><td><code>Bin Code</code></td><td>Bin (storage place) in the warehouse</td><td>Code (20)</td></tr>
+<tr><td><code>Document Status</code></td><td>Document status (0 blank, 1 Partially Received, 2 Completely Received)</td><td>Option</td></tr>
+<tr><td><code>Comment</code></td><td>Has comments; FlowField, not in SQL, calculated from Warehouse Comment Line</td><td>Boolean</td></tr>
+<tr><td><code>Posting Date</code></td><td>Date the entry is posted on</td><td>Date</td></tr>
+<tr><td><code>Vendor Shipment No.</code></td><td>Shipment (delivery note) number of the vendor</td><td>Code (35)</td></tr>
+<tr><td><code>Cross-Dock Zone Code</code></td><td>Cross-dock zone code</td><td>Code (10)</td></tr>
+<tr><td><code>Cross-Dock Bin Code</code></td><td>Cross-dock bin code</td><td>Code (20)</td></tr>
+<tr><td><code>Create Posted Header</code></td><td>Create a posted header</td><td>Boolean</td></tr>
+<tr><td><code>Receiving No.</code></td><td>Number of the receipt to be created</td><td>Code (20)</td></tr>
+<tr><td><code>Last Receiving No.</code></td><td>Last receipt number</td><td>Code (20)</td></tr>
+<tr><td><code>Receiving No. Series</code></td><td>Number series for receipts</td><td>Code (20)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Assigned User ID</code></td><td><a href="Warehouse_Employee.html"><code>Warehouse Employee</code></a></td><td>Matches the key; Location Code = Location Code</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Zone Code</code></td><td><a href="Zone.html"><code>Zone</code></a></td><td>Matches Code; Location Code = Location Code</td></tr>
+<tr><td><code>Bin Code</code></td><td><a href="Bin.html"><code>Bin</code></a></td><td>Matches Code; Location Code = Location Code; when Zone Code = &#x27;&#x27;</td></tr>
+<tr><td><code>Cross-Dock Zone Code</code></td><td><a href="Zone.html"><code>Zone</code></a></td><td>Matches Code; Location Code = Location Code</td></tr>
+<tr><td><code>Cross-Dock Bin Code</code></td><td><a href="Bin.html"><code>Bin</code></a></td><td>Matches Code; Location Code = Location Code; when Cross-Dock Zone Code = &#x27;&#x27;</td></tr>
+<tr><td><code>Last Receiving No.</code></td><td><a href="Posted_Whse_Receipt_Header.html"><code>Posted Whse. Receipt Header</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Receiving No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/09-depo.md#warehouse-receipt-header">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Warehouse_Receipt_Header.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

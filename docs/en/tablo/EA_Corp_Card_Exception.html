@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EA Corp Card Exception table: Problems with card transactions | Business Central</title>
+<meta name="description" content="Business Central table EA Corp Card Exception: Problems with card transactions. Descriptions and types of its 9 fields: Entry No., Statement Entry No., Trans Entry No., Exception Type, Message, Resolved.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/EA_Corp_Card_Exception.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/EA_Corp_Card_Exception.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/EA_Corp_Card_Exception.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "EA Corp Card Exception", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/EA_Corp_Card_Exception.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m27">Employee Expenses</a></nav>
+<h1><code>EA Corp Card Exception</code> table</h1>
+<p>Problems with card transactions. Part of the Employee Expenses module in the Business Central database.</p>
+<p class="not">Table number 7423. SQL name: <code>[COMPANY NAME$EA Corp Card Exception$66efe10c-8033-403b-a86d-77c0887178ba]</code> (Expense Agent app).</p>
+<p>Primary key: <code>Entry No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Entry No.</code></td><td>Running number that identifies the entry</td><td>Integer</td></tr>
+<tr><td><code>Statement Entry No.</code></td><td>Statement entry number</td><td>Integer</td></tr>
+<tr><td><code>Trans Entry No.</code></td><td>Entry number of the card transaction</td><td>Integer</td></tr>
+<tr><td><code>Exception Type</code></td><td>Type of the problem (0 Card Not Found, 1 Employee Not Found, 2 Duplicate Detected, 3 Mapping Missing, 4 Validation, 5 Integration, 6 Post-Import Processing)</td><td>Enum</td></tr>
+<tr><td><code>Message</code></td><td>Text of the message</td><td>Text (250)</td></tr>
+<tr><td><code>Resolved</code></td><td>Resolved</td><td>Boolean</td></tr>
+<tr><td><code>Resolved By</code></td><td>User who resolved it</td><td>Code (50)</td></tr>
+<tr><td><code>Resolved DT</code></td><td>Time resolved</td><td>DateTime</td></tr>
+<tr><td><code>Created DT</code></td><td>Date and time created</td><td>DateTime</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Statement Entry No.</code></td><td><a href="EA_Corp_Card_Statement.html"><code>EA Corp Card Statement</code></a></td><td>Matches Statement Entry No.</td></tr>
+<tr><td><code>Trans Entry No.</code></td><td><a href="EA_Corp_Card_Trans.html"><code>EA Corp Card Trans</code></a></td><td>Matches Entry No.</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/28-masraf.md#ea-corp-card-exception">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/EA_Corp_Card_Exception.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

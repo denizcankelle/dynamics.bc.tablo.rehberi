@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Manufacturing Setup table: Manufacturing setup (single row) | Business Central</title>
+<meta name="description" content="Business Central table Manufacturing Setup: Manufacturing setup (single row). Descriptions and types of its 42 fields: Primary Key, Normal Starting Time, Normal Ending Time, Doc. No. Is Prod. Order No., Cost Incl. Setup, Dynamic Low-Level Code.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Manufacturing_Setup.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Manufacturing_Setup.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Manufacturing_Setup.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Manufacturing Setup", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Manufacturing_Setup.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m9">Production and Assembly</a></nav>
+<h1><code>Manufacturing Setup</code> table</h1>
+<p>Manufacturing setup (single row). Part of the Production and Assembly module in the Business Central database.</p>
+<p class="not">Table number 99000765. SQL name: <code>[COMPANY NAME$Manufacturing Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Manufacturing Setup]</code> in NAV (if that version has it).</p>
+<p class="not">Fields added by official extensions are at the end of the list; they exist only if the extension is installed. In SQL, the app ID is appended to the column name: Subcontracting <code>$1f32a50d-0057-4b95-b5df-cc04d7e89470</code>.</p>
+<p>Primary key: <code>Primary Key</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Primary Key</code></td><td>Primary key (the table has a single row, the value is blank)</td><td>Code (10)</td></tr>
+<tr><td><code>Normal Starting Time</code></td><td>Normal starting time</td><td>Time</td></tr>
+<tr><td><code>Normal Ending Time</code></td><td>Normal ending time</td><td>Time</td></tr>
+<tr><td><code>Doc. No. Is Prod. Order No.</code></td><td>Document number is the production order number</td><td>Boolean</td></tr>
+<tr><td><code>Cost Incl. Setup</code></td><td>Cost includes setup</td><td>Boolean</td></tr>
+<tr><td><code>Dynamic Low-Level Code</code></td><td>Calculate the low-level code immediately</td><td>Boolean</td></tr>
+<tr><td><code>Planning Warning</code></td><td>Planning warning</td><td>Boolean</td></tr>
+<tr><td><code>Simulated Order Nos.</code></td><td>Number series for simulated orders</td><td>Code (20)</td></tr>
+<tr><td><code>Planned Order Nos.</code></td><td>Number series for planned orders</td><td>Code (20)</td></tr>
+<tr><td><code>Firm Planned Order Nos.</code></td><td>Number series for firm planned orders</td><td>Code (20)</td></tr>
+<tr><td><code>Released Order Nos.</code></td><td>Number series for released orders</td><td>Code (20)</td></tr>
+<tr><td><code>Work Center Nos.</code></td><td>Number series for work centers</td><td>Code (20)</td></tr>
+<tr><td><code>Machine Center Nos.</code></td><td>Number series for machine centers</td><td>Code (20)</td></tr>
+<tr><td><code>Production BOM Nos.</code></td><td>Number series for production BOMs</td><td>Code (20)</td></tr>
+<tr><td><code>Routing Nos.</code></td><td>Number series for routings</td><td>Code (20)</td></tr>
+<tr><td><code>Current Production Forecast</code></td><td>Current production forecast; to be removed</td><td>Code (10)</td></tr>
+<tr><td><code>Use Forecast on Variants</code></td><td>Use the forecast by variant; to be removed</td><td>Boolean</td></tr>
+<tr><td><code>Use Forecast on Locations</code></td><td>Use the forecast by location; to be removed</td><td>Boolean</td></tr>
+<tr><td><code>Combined MPS/MRP Calculation</code></td><td>Calculate MPS and MRP together; to be removed</td><td>Boolean</td></tr>
+<tr><td><code>Components at Location</code></td><td>Location where the components are held</td><td>Code (10)</td></tr>
+<tr><td><code>Default Dampener Period</code></td><td>Default time for small changes; to be removed</td><td>DateFormula</td></tr>
+<tr><td><code>Default Dampener %</code></td><td>Default threshold for small changes (%); to be removed</td><td>Decimal</td></tr>
+<tr><td><code>Default Safety Lead Time</code></td><td>Default safety lead time; to be removed</td><td>DateFormula</td></tr>
+<tr><td><code>Blank Overflow Level</code></td><td>Meaning of a blank overflow level (0 Allow Default Calculation, 1 Use Item/SKU Values Only); to be removed</td><td>Option</td></tr>
+<tr><td><code>Show Capacity In</code></td><td>Unit for showing capacity</td><td>Code (10)</td></tr>
+<tr><td><code>Default Consum. Calc. Based on</code></td><td>Default basis for calculating consumption (0 Actual Output, 1 Expected Output)</td><td>Option</td></tr>
+<tr><td><code>Finish Order without Output</code></td><td>Allow orders to be finished without output</td><td>Boolean</td></tr>
+<tr><td><code>Inc. Non. Inv. Cost To Prod</code></td><td>Include non-inventory cost in production</td><td>Boolean</td></tr>
+<tr><td><code>Load SKU Cost on Manufacturing</code></td><td>Use the stockkeeping unit cost in production</td><td>Boolean</td></tr>
+<tr><td><code>Manual Scheduling</code></td><td>Manual scheduling</td><td>Boolean</td></tr>
+<tr><td><code>Safety Lead Time for Man. Sch.</code></td><td>Safety lead time for manual scheduling</td><td>DateFormula</td></tr>
+<tr><td><code>Default Gen. Bus. Post. Group</code></td><td>Default general business posting group</td><td>Code (20)</td></tr>
+<tr><td><code>Copy Loc. to Cap. Val. Entries</code></td><td>Copy the location to the capacity value entry</td><td>Boolean</td></tr>
+<tr><td><code>Default Flushing Method</code></td><td>Default flushing method (0 Manual, 1 Forward, 2 Backward, 3 Pick + Forward, 4 Pick + Backward, 6 Pick + Manual)</td><td>Enum</td></tr>
+<tr><td><code>Preset Output Quantity</code></td><td>How the output quantity is prefilled (0 Expected Quantity, 1 Zero on All Operations, 2 Zero on Last Operation)</td><td>Option</td></tr>
+<tr><td><code>Legacy Subcontracting</code></td><td>Use the legacy subcontracting setup; to be removed</td><td>Boolean</td></tr>
+<tr><td><code>Create Prod. Order Info Line</code></td><td>Create an information line for the production order; added by Subcontracting</td><td>Boolean</td></tr>
+<tr><td><code>Subcontracting Template Name</code></td><td>Template of the subcontracting worksheet; added by Subcontracting</td><td>Code (10)</td></tr>
+<tr><td><code>Subcontracting Batch Name</code></td><td>Batch of the subcontracting worksheet; added by Subcontracting</td><td>Code (10)</td></tr>
+<tr><td><code>Component Direct Unit Cost</code></td><td>Direct unit cost of the component; added by Subcontracting</td><td>Option</td></tr>
+<tr><td><code>Subc. Comp. Transfer Lead Time</code></td><td>Lead time for sending components to the subcontractor; added by Subcontracting</td><td>DateFormula</td></tr>
+<tr><td><code>Subc. Default Comp. Location</code></td><td>Default location for subcontracting components; added by Subcontracting</td><td>Enum</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Simulated Order Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Planned Order Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Firm Planned Order Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Released Order Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Work Center Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Machine Center Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Production BOM Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Routing Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Current Production Forecast</code></td><td><a href="Production_Forecast_Name.html"><code>Production Forecast Name</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>Components at Location</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Show Capacity In</code></td><td><a href="Capacity_Unit_of_Measure.html"><code>Capacity Unit of Measure</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Default Gen. Bus. Post. Group</code></td><td><a href="Gen_Business_Posting_Group.html"><code>Gen. Business Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Subcontracting Template Name</code></td><td><a href="Req_Wksh_Template.html"><code>Req. Wksh. Template</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>Subcontracting Batch Name</code></td><td><a href="Requisition_Wksh_Name.html"><code>Requisition Wksh. Name</code></a></td><td>Matches Name; Worksheet Template Name = Subcontracting Template Name</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/10-uretim.md#manufacturing-setup">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Manufacturing_Setup.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

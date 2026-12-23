@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cash Flow Setup table: Cash flow setup (single row) | Business Central</title>
+<meta name="description" content="Business Central table Cash Flow Setup: Cash flow setup (single row). Descriptions and types of its 28 fields: Primary Key, Cash Flow Forecast No. Series, Receivables CF Account No., Payables CF Account No., Sales Order CF Account No., Purch. Order CF Account No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Cash_Flow_Setup.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Cash_Flow_Setup.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Cash_Flow_Setup.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Cash Flow Setup", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Cash_Flow_Setup.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m17">Cost Accounting and Cash Flow</a></nav>
+<h1><code>Cash Flow Setup</code> table</h1>
+<p>Cash flow setup (single row). Part of the Cost Accounting and Cash Flow module in the Business Central database.</p>
+<p class="not">Table number 843. SQL name: <code>[COMPANY NAME$Cash Flow Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Cash Flow Setup]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Primary Key</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Primary Key</code></td><td>Primary key (the table has a single row, the value is blank)</td><td>Code (10)</td></tr>
+<tr><td><code>Cash Flow Forecast No. Series</code></td><td>Number series for cash flow forecasts</td><td>Code (20)</td></tr>
+<tr><td><code>Receivables CF Account No.</code></td><td>Cash flow account for receivables</td><td>Code (20)</td></tr>
+<tr><td><code>Payables CF Account No.</code></td><td>Cash flow account for payables</td><td>Code (20)</td></tr>
+<tr><td><code>Sales Order CF Account No.</code></td><td>Cash flow account for sales orders</td><td>Code (20)</td></tr>
+<tr><td><code>Purch. Order CF Account No.</code></td><td>Cash flow account for purchase orders</td><td>Code (20)</td></tr>
+<tr><td><code>FA Budget CF Account No.</code></td><td>Cash flow account for the fixed asset budget</td><td>Code (20)</td></tr>
+<tr><td><code>FA Disposal CF Account No.</code></td><td>Cash flow account for disposals</td><td>Code (20)</td></tr>
+<tr><td><code>CF No. on Chart in Role Center</code></td><td>Forecast shown on the role center</td><td>Code (20)</td></tr>
+<tr><td><code>Job CF Account No.</code></td><td>Cash flow account for projects</td><td>Code (20)</td></tr>
+<tr><td><code>Automatic Update Frequency</code></td><td>How often it is updated automatically (0 Never, 1 Daily, 2 Weekly)</td><td>Option</td></tr>
+<tr><td><code>Tax CF Account No.</code></td><td>Cash flow account for taxes</td><td>Code (20)</td></tr>
+<tr><td><code>Taxable Period</code></td><td>Tax period (0 Monthly, 1 Quarterly, 2 Accounting Period, 3 Yearly)</td><td>Option</td></tr>
+<tr><td><code>Tax Payment Window</code></td><td>Tax payment period</td><td>DateFormula</td></tr>
+<tr><td><code>Tax Bal. Account Type</code></td><td>Tax balancing account type (0 blank, 1 Vendor, 2 G/L Account)</td><td>Option</td></tr>
+<tr><td><code>Tax Bal. Account No.</code></td><td>Tax balancing account number</td><td>Code (20)</td></tr>
+<tr><td><code>API Key</code></td><td>Where the API key is stored</td><td>Text (250)</td></tr>
+<tr><td><code>API URL</code></td><td>Address of the forecasting service</td><td>Text (250)</td></tr>
+<tr><td><code>Variance %</code></td><td>Accepted variance (%)</td><td>Integer</td></tr>
+<tr><td><code>Historical Periods</code></td><td>Number of historical periods</td><td>Integer</td></tr>
+<tr><td><code>Horizon</code></td><td>Number of periods to forecast</td><td>Integer</td></tr>
+<tr><td><code>Period Type</code></td><td>Period type (0 Day, 1 Week, 2 Month, 3 Quarter, 4 Year)</td><td>Option</td></tr>
+<tr><td><code>TimeOut</code></td><td>Timeout (seconds)</td><td>Integer</td></tr>
+<tr><td><code>Service Pass API Key ID</code></td><td>Storage ID of the API key</td><td>Guid</td></tr>
+<tr><td><code>Time Series Model</code></td><td>Time series model (0 ARIMA, 1 ETS, 2 STL, 3 ETS+ARIMA, 4 ETS+STL, 5 ALL, 6 TBATS)</td><td>Option</td></tr>
+<tr><td><code>Azure AI Enabled</code></td><td>Azure AI forecasting is on</td><td>Boolean</td></tr>
+<tr><td><code>Show AzureAI Notification</code></td><td>Show the Azure AI notification</td><td>Boolean</td></tr>
+<tr><td><code>Service CF Account No.</code></td><td>Cash flow account for service orders</td><td>Code (20)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Cash Flow Forecast No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Receivables CF Account No.</code></td><td><a href="Cash_Flow_Account.html"><code>Cash Flow Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Payables CF Account No.</code></td><td><a href="Cash_Flow_Account.html"><code>Cash Flow Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Sales Order CF Account No.</code></td><td><a href="Cash_Flow_Account.html"><code>Cash Flow Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Purch. Order CF Account No.</code></td><td><a href="Cash_Flow_Account.html"><code>Cash Flow Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>FA Budget CF Account No.</code></td><td><a href="Cash_Flow_Account.html"><code>Cash Flow Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>FA Disposal CF Account No.</code></td><td><a href="Cash_Flow_Account.html"><code>Cash Flow Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Job CF Account No.</code></td><td><a href="Cash_Flow_Account.html"><code>Cash Flow Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Tax CF Account No.</code></td><td><a href="Cash_Flow_Account.html"><code>Cash Flow Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Tax Bal. Account No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.; when Tax Bal. Account Type = G/L Account</td></tr>
+<tr><td><code>Tax Bal. Account No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>Matches No.; when Tax Bal. Account Type = Vendor</td></tr>
+<tr><td><code>Service CF Account No.</code></td><td><a href="Cash_Flow_Account.html"><code>Cash Flow Account</code></a></td><td>Matches No.</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/18-maliyet-nakit.md#cash-flow-setup">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Cash_Flow_Setup.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

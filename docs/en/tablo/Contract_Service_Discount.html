@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contract/Service Discount table: Service discounts in a contract | Business Central</title>
+<meta name="description" content="Business Central table Contract/Service Discount: Service discounts in a contract. Descriptions and types of its 6 fields: Contract Type, Contract No., Type, No., Starting Date, Discount %.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Contract_Service_Discount.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Contract_Service_Discount.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Contract_Service_Discount.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Contract/Service Discount", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Contract_Service_Discount.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m14">Service</a></nav>
+<h1><code>Contract/Service Discount</code> table</h1>
+<p>Service discounts in a contract. Part of the Service module in the Business Central database.</p>
+<p class="not">Table number 5972. SQL name: <code>[COMPANY NAME$Contract_Service Discount$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Contract_Service Discount]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Contract Type, Contract No., Type, No., Starting Date</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Contract Type</code></td><td>Contract type (0 Quote, 1 Contract, 2 Template)</td><td>Enum</td></tr>
+<tr><td><code>Contract No.</code></td><td>Number of the contract it belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Type</code></td><td>Kind of record (0 Service Item Group, 1 Resource Group, 2 Cost)</td><td>Enum</td></tr>
+<tr><td><code>No.</code></td><td>Number that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Starting Date</code></td><td>First day it is valid or takes place</td><td>Date</td></tr>
+<tr><td><code>Discount %</code></td><td>Discount as a percentage</td><td>Decimal</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Contract No.</code></td><td><a href="Service_Contract_Template.html"><code>Service Contract Template</code></a></td><td>Matches No.; when Contract Type = Template</td></tr>
+<tr><td><code>Contract No.</code></td><td><a href="Service_Contract_Header.html"><code>Service Contract Header</code></a></td><td>Matches Contract No.; when Contract Type = Contract</td></tr>
+<tr><td><code>No.</code></td><td><a href="Service_Item_Group.html"><code>Service Item Group</code></a></td><td>Matches Code; when Type = Service Item Group</td></tr>
+<tr><td><code>No.</code></td><td><a href="Resource_Group.html"><code>Resource Group</code></a></td><td>Matches No.; when Type = Resource Group</td></tr>
+<tr><td><code>No.</code></td><td><a href="Service_Cost.html"><code>Service Cost</code></a></td><td>Matches Code; when Type = Cost</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/15-servis.md#contractservice-discount">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Contract_Service_Discount.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

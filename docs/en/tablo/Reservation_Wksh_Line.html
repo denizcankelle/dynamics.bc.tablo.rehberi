@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reservation Wksh. Line table: Reservation worksheet lines | Business Central</title>
+<meta name="description" content="Business Central table Reservation Wksh. Line: Reservation worksheet lines. Descriptions and types of its 36 fields: Journal Batch Name, Line No., Source Type, Source Subtype, Source ID, Source Batch Name.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Reservation_Wksh_Line.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Reservation_Wksh_Line.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Reservation_Wksh_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Reservation Wksh. Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Reservation_Wksh_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m10">Planning and Reservations</a></nav>
+<h1><code>Reservation Wksh. Line</code> table</h1>
+<p>Reservation worksheet lines. Part of the Planning and Reservations module in the Business Central database.</p>
+<p class="not">Table number 346. SQL name: <code>[COMPANY NAME$Reservation Wksh_ Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Reservation Wksh_ Line]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Journal Batch Name, Line No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Journal Batch Name</code></td><td>Name of the journal batch</td><td>Code (10)</td></tr>
+<tr><td><code>Line No.</code></td><td>Line number that keeps the lines in order</td><td>Integer</td></tr>
+<tr><td><code>Source Type</code></td><td>Type of record it comes from</td><td>Integer</td></tr>
+<tr><td><code>Source Subtype</code></td><td>Source subtype (document type)</td><td>Integer</td></tr>
+<tr><td><code>Source ID</code></td><td>Number of the source document</td><td>Code (20)</td></tr>
+<tr><td><code>Source Batch Name</code></td><td>Name of the source batch</td><td>Code (10)</td></tr>
+<tr><td><code>Source Prod. Order Line</code></td><td>Source production order line</td><td>Integer</td></tr>
+<tr><td><code>Source Ref. No.</code></td><td>Line number in the source</td><td>Integer</td></tr>
+<tr><td><code>Record ID</code></td><td>RecordID of the record</td><td>RecordId</td></tr>
+<tr><td><code>Item No.</code></td><td>Number of the item card</td><td>Code (20)</td></tr>
+<tr><td><code>Variant Code</code></td><td>Code of the item variant (color, size and so on)</td><td>Code (10)</td></tr>
+<tr><td><code>Location Code</code></td><td>Location (warehouse) code</td><td>Code (10)</td></tr>
+<tr><td><code>Sell-to Customer No.</code></td><td>Number of the customer that placed the order</td><td>Code (20)</td></tr>
+<tr><td><code>Sell-to Customer Name</code></td><td>Sell-to customer: customer name</td><td>Text (100)</td></tr>
+<tr><td><code>Priority</code></td><td>Order of importance</td><td>Integer</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Description 2</code></td><td>Second description line</td><td>Text (100)</td></tr>
+<tr><td><code>Demand Date</code></td><td>Demand date</td><td>Date</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td>Code of the unit the quantity is in</td><td>Code (10)</td></tr>
+<tr><td><code>Qty. per Unit of Measure</code></td><td>Base quantity per unit of measure</td><td>Decimal</td></tr>
+<tr><td><code>Remaining Qty. to Reserve</code></td><td>Quantity still to be reserved</td><td>Decimal</td></tr>
+<tr><td><code>Rem. Qty. to Reserve (Base)</code></td><td>Quantity still to be reserved (in base unit)</td><td>Decimal</td></tr>
+<tr><td><code>Qty. to Reserve</code></td><td>Quantity to reserve</td><td>Decimal</td></tr>
+<tr><td><code>Qty. to Reserve (Base)</code></td><td>Quantity to reserve (in base unit)</td><td>Decimal</td></tr>
+<tr><td><code>Available Qty. to Reserve</code></td><td>Quantity that can be reserved</td><td>Decimal</td></tr>
+<tr><td><code>Avail. Qty. to Reserve (Base)</code></td><td>Quantity that can be reserved (in base unit)</td><td>Decimal</td></tr>
+<tr><td><code>Qty. in Stock</code></td><td>Quantity in stock</td><td>Decimal</td></tr>
+<tr><td><code>Qty. in Stock (Base)</code></td><td>Quantity in stock (in base unit)</td><td>Decimal</td></tr>
+<tr><td><code>Qty. Reserved in Stock</code></td><td>Quantity reserved from stock</td><td>Decimal</td></tr>
+<tr><td><code>Qty. Reserv. in Stock (Base)</code></td><td>Quantity reserved from stock (in base unit)</td><td>Decimal</td></tr>
+<tr><td><code>Qty. in Whse. Handling</code></td><td>Quantity in the warehouse activity</td><td>Decimal</td></tr>
+<tr><td><code>Qty. in Whse. Handling (Base)</code></td><td>Quantity in the warehouse activity (in base unit)</td><td>Decimal</td></tr>
+<tr><td><code>Accept</code></td><td>Accept</td><td>Boolean</td></tr>
+<tr><td><code>Serial No.</code></td><td>Serial number of the individual unit</td><td>Code (50)</td></tr>
+<tr><td><code>Lot No.</code></td><td>Lot (batch) the goods belong to</td><td>Code (50)</td></tr>
+<tr><td><code>Package No.</code></td><td>Package used in item tracking</td><td>Code (50)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Journal Batch Name</code></td><td><a href="Reservation_Wksh_Batch.html"><code>Reservation Wksh. Batch</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>Item No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Variant Code</code></td><td><a href="Item_Variant.html"><code>Item Variant</code></a></td><td>Matches Code; Item No. = Item No.</td></tr>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Sell-to Customer No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Sell-to Customer Name</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td><a href="Item_Unit_of_Measure.html"><code>Item Unit of Measure</code></a></td><td>Matches Code; Item No. = Item No.</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/11-planlama.md#reservation-wksh-line">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Reservation_Wksh_Line.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

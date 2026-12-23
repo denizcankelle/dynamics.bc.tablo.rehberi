@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shpfy FulFillment Order Header table: Shopify fulfillment order headers | Business Central</title>
+<meta name="description" content="Business Central table Shpfy FulFillment Order Header: Shopify fulfillment order headers. Descriptions and types of its 10 fields: Shopify Fulfillment Order Id, Shopify Order Id, Status, Shop Id, Shop Code, Shopify Location Id.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Shpfy_FulFillment_Order_Header.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Shpfy_FulFillment_Order_Header.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Shpfy_FulFillment_Order_Header.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Shpfy FulFillment Order Header", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Shpfy_FulFillment_Order_Header.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m23">Shopify Connector</a></nav>
+<h1><code>Shpfy FulFillment Order Header</code> table</h1>
+<p>Shopify fulfillment order headers. Part of the Shopify Connector module in the Business Central database.</p>
+<p class="not">Table number 30143. SQL name: <code>[COMPANY NAME$Shpfy FulFillment Order Header$ec255f57-31d0-4ca2-b751-f2fa7c745abb]</code> (Shopify Connector app).</p>
+<p>Primary key: <code>Shopify Fulfillment Order Id</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Shopify Fulfillment Order Id</code></td><td>Fulfillment order ID</td><td>BigInteger</td></tr>
+<tr><td><code>Shopify Order Id</code></td><td>Order ID in Shopify</td><td>BigInteger</td></tr>
+<tr><td><code>Status</code></td><td>Stage the record is in</td><td>Text (50)</td></tr>
+<tr><td><code>Shop Id</code></td><td>Internal number of the Shopify shop</td><td>Integer</td></tr>
+<tr><td><code>Shop Code</code></td><td>Shopify shop it belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Shopify Location Id</code></td><td>Shopify location ID</td><td>BigInteger</td></tr>
+<tr><td><code>Updated At</code></td><td>Time last updated in Shopify</td><td>DateTime</td></tr>
+<tr><td><code>Shopify Order No.</code></td><td>Shopify order number; FlowField, not in SQL, calculated from Shpfy Order Header</td><td>Text (50)</td></tr>
+<tr><td><code>Delivery Method Type</code></td><td>Delivery method (0 blank, 1 Local, 2 None, 3 Pick Up, 4 Retail, 5 Shipping, 6 Pickup Point)</td><td>Enum</td></tr>
+<tr><td><code>Request Status</code></td><td>Status of the request (0 blank, 1 Accepted, 2 Cancellation Accepted, 3 Cancellation Rejected, 4 Cancellation Requested, 5 Closed, 6 Rejected, 7 Submitted, 8 Unsubmitted)</td><td>Enum</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Shop Code</code></td><td><a href="Shpfy_Shop.html"><code>Shpfy Shop</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/24-shopify.md#shpfy-fulfillment-order-header">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Shpfy_FulFillment_Order_Header.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

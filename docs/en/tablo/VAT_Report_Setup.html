@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VAT Report Setup table: VAT reporting setup (single row) | Business Central</title>
+<meta name="description" content="Business Central table VAT Report Setup: VAT reporting setup (single row). Descriptions and types of its 24 fields: Primary key, No. Series, Modify Submitted Reports, VAT Return No. Series, VAT Return Period No. Series, Report Version.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/VAT_Report_Setup.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/VAT_Report_Setup.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/VAT_Report_Setup.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "VAT Report Setup", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/VAT_Report_Setup.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m16">VAT and Tax</a></nav>
+<h1><code>VAT Report Setup</code> table</h1>
+<p>VAT reporting setup (single row). Part of the VAT and Tax module in the Business Central database.</p>
+<p class="not">Table number 743. SQL name: <code>[COMPANY NAME$VAT Report Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$VAT Report Setup]</code> in NAV (if that version has it).</p>
+<p class="not">Fields added by official extensions are at the end of the list; they exist only if the extension is installed. In SQL, the app ID is appended to the column name: VAT Group Management <code>$c50a4bf0-db51-4ad2-88d5-fe2287da0eb8</code>.</p>
+<p>Primary key: <code>Primary key</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Primary key</code></td><td>Primary key</td><td>Code (10)</td></tr>
+<tr><td><code>No. Series</code></td><td>Number series the number was taken from</td><td>Code (20)</td></tr>
+<tr><td><code>Modify Submitted Reports</code></td><td>Allow changes to submitted reports</td><td>Boolean</td></tr>
+<tr><td><code>VAT Return No. Series</code></td><td>Number series for VAT returns</td><td>Code (20)</td></tr>
+<tr><td><code>VAT Return Period No. Series</code></td><td>Number series for VAT return periods</td><td>Code (20)</td></tr>
+<tr><td><code>Report Version</code></td><td>Report version</td><td>Code (10)</td></tr>
+<tr><td><code>Update Period Job Frequency</code></td><td>How often the periods are updated (0 Never, 1 Daily, 2 Weekly)</td><td>Option</td></tr>
+<tr><td><code>Manual Receive Period CU ID</code></td><td>Number of the codeunit that gets periods manually</td><td>Integer</td></tr>
+<tr><td><code>Manual Receive Period CU Cap</code></td><td>Name of the codeunit that gets periods manually; FlowField, not in SQL, calculated from AllObjWithCaption</td><td>Text (250)</td></tr>
+<tr><td><code>Auto Receive Period CU ID</code></td><td>Number of the codeunit that gets periods automatically</td><td>Integer</td></tr>
+<tr><td><code>Auto Receive Period CU Cap</code></td><td>Name of the codeunit that gets periods automatically; FlowField, not in SQL, calculated from AllObjWithCaption</td><td>Text (250)</td></tr>
+<tr><td><code>Receive Submitted Return CU ID</code></td><td>Number of the codeunit that receives submitted returns</td><td>Integer</td></tr>
+<tr><td><code>Receive Submitted Return CUCap</code></td><td>Name of the codeunit that receives submitted returns; FlowField, not in SQL, calculated from AllObjWithCaption</td><td>Text (250)</td></tr>
+<tr><td><code>Period Reminder Calculation</code></td><td>Reminder formula for the period</td><td>DateFormula</td></tr>
+<tr><td><code>Report VAT Base</code></td><td>Report the base amount</td><td>Boolean</td></tr>
+<tr><td><code>Report VAT Note</code></td><td>Report the VAT note</td><td>Boolean</td></tr>
+<tr><td><code>VAT Group Role</code></td><td>Role in the VAT group; added by VAT Group Management</td><td>Enum</td></tr>
+<tr><td><code>Group Member ID</code></td><td>VAT group member ID; added by VAT Group Management</td><td>Guid</td></tr>
+<tr><td><code>Group Representative API URL</code></td><td>API address of the group representative; added by VAT Group Management</td><td>Text (250)</td></tr>
+<tr><td><code>Group Representative Company</code></td><td>Company of the group representative; added by VAT Group Management</td><td>Text (30)</td></tr>
+<tr><td><code>Client Secret Key</code></td><td>Storage key of the client secret; added by VAT Group Management</td><td>Guid</td></tr>
+<tr><td><code>Redirect URL</code></td><td>Redirect address; added by VAT Group Management</td><td>Text (250)</td></tr>
+<tr><td><code>Group Settlement Account</code></td><td>Account for VAT group settlement; added by VAT Group Management</td><td>Code (20)</td></tr>
+<tr><td><code>VAT Settlement Account</code></td><td>Account for VAT settlement; added by VAT Group Management</td><td>Code (20)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>VAT Return No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>VAT Return Period No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Report Version</code></td><td><a href="VAT_Reports_Configuration.html"><code>VAT Reports Configuration</code></a></td><td>Matches VAT Report Version</td></tr>
+<tr><td><code>Group Settlement Account</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>VAT Settlement Account</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/17-kdv-vergi.md#vat-report-setup">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/VAT_Report_Setup.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

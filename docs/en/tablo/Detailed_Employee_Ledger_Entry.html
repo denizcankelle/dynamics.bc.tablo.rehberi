@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Detailed Employee Ledger Entry table: Details of employee ledger entries | Business Central</title>
+<meta name="description" content="Business Central table Detailed Employee Ledger Entry: Details of employee ledger entries. Descriptions and types of its 30 fields: Entry No., Employee Ledger Entry No., Entry Type, Posting Date, Document Type, Document No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Detailed_Employee_Ledger_Entry.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Detailed_Employee_Ledger_Entry.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Detailed_Employee_Ledger_Entry.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Detailed Employee Ledger Entry", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Detailed_Employee_Ledger_Entry.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m13">Human Resources</a></nav>
+<h1><code>Detailed Employee Ledger Entry</code> table</h1>
+<p>Details of employee ledger entries. Part of the Human Resources module in the Business Central database.</p>
+<p class="not">Table number 5223. SQL name: <code>[COMPANY NAME$Detailed Employee Ledger Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Detailed Employee Ledger Entry]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Entry No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Entry No.</code></td><td>Running number that identifies the entry</td><td>Integer</td></tr>
+<tr><td><code>Employee Ledger Entry No.</code></td><td>Employee ledger entry number</td><td>Integer</td></tr>
+<tr><td><code>Entry Type</code></td><td>Entry type</td><td>Enum</td></tr>
+<tr><td><code>Posting Date</code></td><td>Date the entry is posted on</td><td>Date</td></tr>
+<tr><td><code>Document Type</code></td><td>Type of document the record belongs to (0 blank, 1 Payment, 2 Invoice, 3 Credit Memo, 4 Finance Charge Memo, 5 Reminder, 6 Refund)</td><td>Enum</td></tr>
+<tr><td><code>Document No.</code></td><td>Number of the document the record belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Amount</code></td><td>Amount, usually in the document currency</td><td>Decimal</td></tr>
+<tr><td><code>Amount (LCY)</code></td><td>Amount, in local currency</td><td>Decimal</td></tr>
+<tr><td><code>Employee No.</code></td><td>Number of the employee card</td><td>Code (20)</td></tr>
+<tr><td><code>Currency Code</code></td><td>Currency code (blank: local currency)</td><td>Code (10)</td></tr>
+<tr><td><code>User ID</code></td><td>User the record belongs to or who created it</td><td>Code (50)</td></tr>
+<tr><td><code>Source Code</code></td><td>Code of the process that created the entry</td><td>Code (10)</td></tr>
+<tr><td><code>Transaction No.</code></td><td>Number shared by all entries posted together</td><td>Integer</td></tr>
+<tr><td><code>Journal Batch Name</code></td><td>Name of the journal batch</td><td>Code (10)</td></tr>
+<tr><td><code>Reason Code</code></td><td>Code that explains why the entry was made</td><td>Code (10)</td></tr>
+<tr><td><code>Debit Amount</code></td><td>Amount if the entry is a debit</td><td>Decimal</td></tr>
+<tr><td><code>Credit Amount</code></td><td>Amount if the entry is a credit</td><td>Decimal</td></tr>
+<tr><td><code>Debit Amount (LCY)</code></td><td>Debit amount, in local currency</td><td>Decimal</td></tr>
+<tr><td><code>Credit Amount (LCY)</code></td><td>Credit amount, in local currency</td><td>Decimal</td></tr>
+<tr><td><code>Initial Entry Global Dim. 1</code></td><td>Global dimension 1 of the initial entry</td><td>Code (20)</td></tr>
+<tr><td><code>Initial Entry Global Dim. 2</code></td><td>Global dimension 2 of the initial entry</td><td>Code (20)</td></tr>
+<tr><td><code>Initial Document Type</code></td><td>Document type of the initial entry (0 blank, 1 Payment, 2 Invoice, 3 Credit Memo, 4 Finance Charge Memo, 5 Reminder, 6 Refund)</td><td>Enum</td></tr>
+<tr><td><code>Applied Empl. Ledger Entry No.</code></td><td>Number of the applied employee entry</td><td>Integer</td></tr>
+<tr><td><code>Unapplied</code></td><td>Unapplied</td><td>Boolean</td></tr>
+<tr><td><code>Unapplied by Entry No.</code></td><td>Number of the entry that undid the application</td><td>Integer</td></tr>
+<tr><td><code>Application No.</code></td><td>Application number</td><td>Integer</td></tr>
+<tr><td><code>Ledger Entry Amount</code></td><td>Included in the amount of the main entry</td><td>Boolean</td></tr>
+<tr><td><code>Posting Group</code></td><td>Group that decides which G/L accounts are used</td><td>Code (20)</td></tr>
+<tr><td><code>Exch. Rate Adjmt. Reg. No.</code></td><td>Number of the exchange rate adjustment register</td><td>Integer</td></tr>
+<tr><td><code>G/L Register No.</code></td><td>Number of the G/L register</td><td>Integer</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Employee Ledger Entry No.</code></td><td><a href="Employee_Ledger_Entry.html"><code>Employee Ledger Entry</code></a></td><td>Matches Entry No.</td></tr>
+<tr><td><code>Employee No.</code></td><td><a href="Employee.html"><code>Employee</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>User ID</code></td><td><a href="User.html"><code>User</code></a></td><td>Matches User Name</td></tr>
+<tr><td><code>Source Code</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Transaction No.</code></td><td><a href="G_L_Transaction.html"><code>G/L Transaction</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Reason Code</code></td><td><a href="Reason_Code.html"><code>Reason Code</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Initial Entry Global Dim. 1</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 1</td></tr>
+<tr><td><code>Initial Entry Global Dim. 2</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 2</td></tr>
+<tr><td><code>Unapplied by Entry No.</code></td><td><a href="Detailed_Employee_Ledger_Entry.html"><code>Detailed Employee Ledger Entry</code></a></td><td>Matches Entry No.</td></tr>
+<tr><td><code>Posting Group</code></td><td><a href="Employee_Posting_Group.html"><code>Employee Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Exch. Rate Adjmt. Reg. No.</code></td><td><a href="Exch_Rate_Adjmt_Reg_.html"><code>Exch. Rate Adjmt. Reg.</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>G/L Register No.</code></td><td><a href="G_L_Register.html"><code>G/L Register</code></a></td><td>Matches No.</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/14-insan-kaynaklari.md#detailed-employee-ledger-entry">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Detailed_Employee_Ledger_Entry.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

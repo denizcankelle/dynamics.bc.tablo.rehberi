@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bank Acc. Reconciliation Line table: Lines of open bank reconciliations (statement lines) | Business Central</title>
+<meta name="description" content="Business Central table Bank Acc. Reconciliation Line: Lines of open bank reconciliations (statement lines). Descriptions and types of its 35 fields: Bank Account No., Statement No., Statement Line No., Document No., Transaction Date, Description.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Bank_Acc_Reconciliation_Line.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Bank_Acc_Reconciliation_Line.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Bank_Acc_Reconciliation_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Bank Acc. Reconciliation Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Bank_Acc_Reconciliation_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m3">Banking and Payments</a></nav>
+<h1><code>Bank Acc. Reconciliation Line</code> table</h1>
+<p>Lines of open bank reconciliations (statement lines). Part of the Banking and Payments module in the Business Central database.</p>
+<p class="not">Table number 274. SQL name: <code>[COMPANY NAME$Bank Acc_ Reconciliation Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Bank Acc_ Reconciliation Line]</code> in NAV (if that version has it).</p>
+<p class="not">Fields added by official extensions are at the end of the list; they exist only if the extension is installed. In SQL, the app ID is appended to the column name: Expense Agent <code>$66efe10c-8033-403b-a86d-77c0887178ba</code>.</p>
+<p>Primary key: <code>Statement Type, Bank Account No., Statement No., Statement Line No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Bank Account No.</code></td><td>Number of the bank account</td><td>Code (20)</td></tr>
+<tr><td><code>Statement No.</code></td><td>Bank statement it belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Statement Line No.</code></td><td>Line on the bank statement</td><td>Integer</td></tr>
+<tr><td><code>Document No.</code></td><td>Number of the document the record belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Transaction Date</code></td><td>Transaction date</td><td>Date</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Statement Amount</code></td><td>Statement amount</td><td>Decimal</td></tr>
+<tr><td><code>Difference</code></td><td>Difference</td><td>Decimal</td></tr>
+<tr><td><code>Applied Amount</code></td><td>Amount settled against other entries</td><td>Decimal</td></tr>
+<tr><td><code>Applied Entries</code></td><td>Number of applied entries</td><td>Integer</td></tr>
+<tr><td><code>Value Date</code></td><td>Value date</td><td>Date</td></tr>
+<tr><td><code>Ready for Application</code></td><td>Ready to match</td><td>Boolean</td></tr>
+<tr><td><code>Check No.</code></td><td>Number printed on the check</td><td>Code (20)</td></tr>
+<tr><td><code>Related-Party Name</code></td><td>Name of the related party</td><td>Text (250)</td></tr>
+<tr><td><code>Additional Transaction Info</code></td><td>Additional transaction information</td><td>Text (100)</td></tr>
+<tr><td><code>Data Exch. Entry No.</code></td><td>Data exchange entry number</td><td>Integer</td></tr>
+<tr><td><code>Data Exch. Line No.</code></td><td>Data exchange line number</td><td>Integer</td></tr>
+<tr><td><code>Statement Type</code></td><td>Statement type (0 Bank Reconciliation, 1 Payment Application)</td><td>Enum</td></tr>
+<tr><td><code>Account Type</code></td><td>Account type (0 G/L Account, 1 Customer, 2 Vendor, 3 Bank Account, 4 Fixed Asset, 5 IC Partner, 6 Employee, 10 Allocation Account)</td><td>Enum</td></tr>
+<tr><td><code>Account No.</code></td><td>Number of the account; the account type decides the table</td><td>Code (20)</td></tr>
+<tr><td><code>Transaction Text</code></td><td>Transaction text</td><td>Text (140)</td></tr>
+<tr><td><code>Related-Party Bank Acc. No.</code></td><td>Bank account of the related party</td><td>Text (100)</td></tr>
+<tr><td><code>Related-Party Address</code></td><td>Address of the related party</td><td>Text (100)</td></tr>
+<tr><td><code>Related-Party City</code></td><td>City of the related party</td><td>Text (50)</td></tr>
+<tr><td><code>Payment Reference No.</code></td><td>Payment reference number</td><td>Code (50)</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td>Value code of shortcut dimension 1</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td>Value code of shortcut dimension 2</td><td>Code (20)</td></tr>
+<tr><td><code>Match Confidence</code></td><td>Match confidence (0 None, 1 Low, 2 Medium, 3 High, 4 High - Text-to-Account Mapping, 5 Manual, 6 Accepted); FlowField, not in SQL, calculated from Applied Payment Entry</td><td>Enum</td></tr>
+<tr><td><code>Match Quality</code></td><td>Match score; FlowField, not in SQL, calculated from Applied Payment Entry</td><td>Integer</td></tr>
+<tr><td><code>Sorting Order</code></td><td>Sorting value</td><td>Integer</td></tr>
+<tr><td><code>Parent Line No.</code></td><td>Number of the parent line</td><td>Integer</td></tr>
+<tr><td><code>Transaction ID</code></td><td>Bank transaction number</td><td>Text (50)</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td>Dimension set number</td><td>Integer</td></tr>
+<tr><td><code>EA Corp Card Trans Entry No.</code></td><td>Entry number of the card transaction; added by Expense Agent</td><td>Integer</td></tr>
+<tr><td><code>EA Posted Exp. Report No.</code></td><td>Posted expense report number; added by Expense Agent</td><td>Code (20)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Bank Account No.</code></td><td><a href="Bank_Account.html"><code>Bank Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Statement No.</code></td><td><a href="Bank_Acc_Reconciliation.html"><code>Bank Acc. Reconciliation</code></a></td><td>Matches Statement No.; Bank Account No. = Bank Account No.</td></tr>
+<tr><td><code>Data Exch. Entry No.</code></td><td><a href="Data_Exch_.html"><code>Data Exch.</code></a></td><td>Matches Entry No.</td></tr>
+<tr><td><code>Account No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.; when Account Type = G/L Account</td></tr>
+<tr><td><code>Account No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches No.; when Account Type = Customer</td></tr>
+<tr><td><code>Account No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>Matches No.; when Account Type = Vendor</td></tr>
+<tr><td><code>Account No.</code></td><td><a href="Bank_Account.html"><code>Bank Account</code></a></td><td>Matches No.; when Account Type = Bank Account</td></tr>
+<tr><td><code>Account No.</code></td><td><a href="Fixed_Asset.html"><code>Fixed Asset</code></a></td><td>Matches No.; when Account Type = Fixed Asset</td></tr>
+<tr><td><code>Account No.</code></td><td><a href="IC_Partner.html"><code>IC Partner</code></a></td><td>Matches Code; when Account Type = IC Partner</td></tr>
+<tr><td><code>Account No.</code></td><td><a href="Employee.html"><code>Employee</code></a></td><td>Matches No.; when Account Type = Employee</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 1</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 2</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Matches Dimension Set ID</td></tr>
+<tr><td><code>EA Corp Card Trans Entry No.</code></td><td><a href="EA_Corp_Card_Trans.html"><code>EA Corp Card Trans</code></a></td><td>Matches Entry No.</td></tr>
+<tr><td><code>EA Posted Exp. Report No.</code></td><td><a href="Posted_Expense_Report_Header.html"><code>Posted Expense Report Header</code></a></td><td>Matches No.</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Bank_Account_Ledger_Entry.html"><code>Bank Account Ledger Entry</code></a>, <a href="Check_Ledger_Entry.html"><code>Check Ledger Entry</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/04-banka-odeme.md#bank-acc-reconciliation-line">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Bank_Acc_Reconciliation_Line.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

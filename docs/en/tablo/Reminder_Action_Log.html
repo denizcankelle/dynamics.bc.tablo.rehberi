@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reminder Action Log table: Log of reminder automation steps | Business Central</title>
+<meta name="description" content="Business Central table Reminder Action Log: Log of reminder automation steps. Descriptions and types of its 11 fields: Id, Run Id, Reminder Action Group ID, Reminder Action ID, Total Records Processed, Total Errors.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Reminder_Action_Log.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Reminder_Action_Log.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Reminder_Action_Log.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Reminder Action Log", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Reminder_Action_Log.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m1">Customers and Receivables</a></nav>
+<h1><code>Reminder Action Log</code> table</h1>
+<p>Log of reminder automation steps. Part of the Customers and Receivables module in the Business Central database.</p>
+<p class="not">Table number 6752. SQL name: <code>[COMPANY NAME$Reminder Action Log$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Reminder Action Log]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Id</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Id</code></td><td>Running number that identifies the entry</td><td>Integer</td></tr>
+<tr><td><code>Run Id</code></td><td>Run number</td><td>Integer</td></tr>
+<tr><td><code>Reminder Action Group ID</code></td><td>Reminder action group</td><td>Code (50)</td></tr>
+<tr><td><code>Reminder Action ID</code></td><td>Reminder action code</td><td>Code (50)</td></tr>
+<tr><td><code>Total Records Processed</code></td><td>Total number of records processed</td><td>Integer</td></tr>
+<tr><td><code>Total Errors</code></td><td>Total number of errors; to be removed</td><td>Integer</td></tr>
+<tr><td><code>Last Record Processed</code></td><td>Last record processed</td><td>RecordId</td></tr>
+<tr><td><code>Status</code></td><td>Stage the record is in (0 blank, 1 Running, 2 Failed, 3 Completed)</td><td>Enum</td></tr>
+<tr><td><code>Status summary</code></td><td>Status summary</td><td>Text (1024)</td></tr>
+<tr><td><code>Details</code></td><td>Details</td><td>Blob</td></tr>
+<tr><td><code>JobQueueID</code></td><td>Job queue entry</td><td>Guid</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/02-musteri.md#reminder-action-log">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Reminder_Action_Log.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

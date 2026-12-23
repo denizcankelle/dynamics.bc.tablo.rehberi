@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Custom Report Layout table: Report layouts created by users | Business Central</title>
+<meta name="description" content="Business Central table Custom Report Layout: Report layouts created by users. Descriptions and types of its 14 fields: Code, Report ID, Report Name, Company Name, Type, Layout.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Custom_Report_Layout.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Custom_Report_Layout.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Custom_Report_Layout.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Custom Report Layout", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Custom_Report_Layout.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m19">General Setup and Master Data</a></nav>
+<h1><code>Custom Report Layout</code> table</h1>
+<p>Report layouts created by users. Part of the General Setup and Master Data module in the Business Central database.</p>
+<p class="not">Table number 9650. SQL name: <code>[Custom Report Layout$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[Custom Report Layout]</code> in NAV (if that version has it).</p>
+<p class="not">It is independent of companies: all companies use the same table, and the SQL name has no company name.</p>
+<p>Primary key: <code>Code</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Code</code></td><td>Short code that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Report ID</code></td><td>Report number</td><td>Integer</td></tr>
+<tr><td><code>Report Name</code></td><td>Name of the report; FlowField, not in SQL, calculated from AllObjWithCaption</td><td>Text (250)</td></tr>
+<tr><td><code>Company Name</code></td><td>Name of the company the record belongs to</td><td>Text (30)</td></tr>
+<tr><td><code>Type</code></td><td>Kind of record (0 RDLC, 1 Word)</td><td>Enum</td></tr>
+<tr><td><code>Layout</code></td><td>Report layout file</td><td>Blob</td></tr>
+<tr><td><code>Last Modified</code></td><td>Date and time of the last change</td><td>DateTime</td></tr>
+<tr><td><code>Last Modified by User</code></td><td>User who last changed it</td><td>Code (50)</td></tr>
+<tr><td><code>File Extension</code></td><td>File name extension</td><td>Text (30)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (250)</td></tr>
+<tr><td><code>Custom XML Part</code></td><td>Data schema of the Word layout (XML)</td><td>Blob</td></tr>
+<tr><td><code>App ID</code></td><td>GUID of the app (extension)</td><td>Guid</td></tr>
+<tr><td><code>Built-In</code></td><td>Built-in layout</td><td>Boolean</td></tr>
+<tr><td><code>Layout Last Updated</code></td><td>Time the layout was last updated</td><td>DateTime</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Company Name</code></td><td><a href="Company.html"><code>Company</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>Last Modified by User</code></td><td><a href="User.html"><code>User</code></a></td><td>Matches User Name</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Interaction_Tmpl_Language.html"><code>Interaction Tmpl. Language</code></a>, <a href="Report_Selections.html"><code>Report Selections</code></a>, <a href="Custom_Report_Selection.html"><code>Custom Report Selection</code></a>, <a href="Report_Layout_Selection.html"><code>Report Layout Selection</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/20-genel.md#custom-report-layout">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Custom_Report_Layout.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

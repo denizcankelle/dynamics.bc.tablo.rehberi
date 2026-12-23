@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Whse. Put-away Request table: Requests for put-aways | Business Central</title>
+<meta name="description" content="Business Central table Whse. Put-away Request: Requests for put-aways. Descriptions and types of its 7 fields: Document Type, Document No., Location Code, Zone Code, Bin Code, Completely Put Away.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Whse_Put_away_Request.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Whse_Put_away_Request.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Whse_Put_away_Request.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Whse. Put-away Request", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Whse_Put_away_Request.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m8">Warehouse Management</a></nav>
+<h1><code>Whse. Put-away Request</code> table</h1>
+<p>Requests for put-aways. Part of the Warehouse Management module in the Business Central database.</p>
+<p class="not">Table number 7324. SQL name: <code>[COMPANY NAME$Whse_ Put-away Request$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Whse_ Put-away Request]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Document Type, Document No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Document Type</code></td><td>Type of document the record belongs to (0 Receipt, 1 Internal Put-away, 2 Production)</td><td>Enum</td></tr>
+<tr><td><code>Document No.</code></td><td>Number of the document the record belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Location Code</code></td><td>Location (warehouse) code</td><td>Code (10)</td></tr>
+<tr><td><code>Zone Code</code></td><td>Area of the warehouse</td><td>Code (10)</td></tr>
+<tr><td><code>Bin Code</code></td><td>Bin (storage place) in the warehouse</td><td>Code (20)</td></tr>
+<tr><td><code>Completely Put Away</code></td><td>Completely put away</td><td>Boolean</td></tr>
+<tr><td><code>Status</code></td><td>Stage the record is in (0 Open, 1 Released)</td><td>Option</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Document No.</code></td><td><a href="Posted_Whse_Receipt_Header.html"><code>Posted Whse. Receipt Header</code></a></td><td>Matches No.; when Document Type = Receipt</td></tr>
+<tr><td><code>Document No.</code></td><td><a href="Whse_Internal_Put_away_Header.html"><code>Whse. Internal Put-away Header</code></a></td><td>Matches No.; when Document Type = Internal Put-away</td></tr>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Zone Code</code></td><td><a href="Zone.html"><code>Zone</code></a></td><td>Matches Code; Location Code = Location Code</td></tr>
+<tr><td><code>Bin Code</code></td><td><a href="Bin.html"><code>Bin</code></a></td><td>Matches Code; Location Code = Location Code; when Zone Code = &#x27;&#x27;</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/09-depo.md#whse-put-away-request">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Whse_Put_away_Request.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

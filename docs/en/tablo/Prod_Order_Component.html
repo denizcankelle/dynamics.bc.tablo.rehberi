@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prod. Order Component table: Production order components (raw materials needed) | Business Central</title>
+<meta name="description" content="Business Central table Prod. Order Component: Production order components (raw materials needed). Descriptions and types of its 75 fields: Status, Prod. Order No., Prod. Order Line No., Line No., Item No., Description.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Prod_Order_Component.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Prod_Order_Component.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Prod_Order_Component.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Prod. Order Component", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Prod_Order_Component.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m9">Production and Assembly</a></nav>
+<h1><code>Prod. Order Component</code> table</h1>
+<p>Production order components (raw materials needed). Part of the Production and Assembly module in the Business Central database.</p>
+<p class="not">Table number 5407. SQL name: <code>[COMPANY NAME$Prod_ Order Component$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Prod_ Order Component]</code> in NAV (if that version has it).</p>
+<p class="not">Fields added by official extensions are at the end of the list; they exist only if the extension is installed. In SQL, the app ID is appended to the column name: Sustainability <code>$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af</code>; Subcontracting <code>$1f32a50d-0057-4b95-b5df-cc04d7e89470</code>.</p>
+<p>Primary key: <code>Status, Prod. Order No., Prod. Order Line No., Line No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Status</code></td><td>Stage the record is in (0 Simulated, 1 Planned, 2 Firm Planned, 3 Released, 4 Finished)</td><td>Enum</td></tr>
+<tr><td><code>Prod. Order No.</code></td><td>Production order number</td><td>Code (20)</td></tr>
+<tr><td><code>Prod. Order Line No.</code></td><td>Production order line number</td><td>Integer</td></tr>
+<tr><td><code>Line No.</code></td><td>Line number that keeps the lines in order</td><td>Integer</td></tr>
+<tr><td><code>Item No.</code></td><td>Number of the item card</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td>Code of the unit the quantity is in</td><td>Code (10)</td></tr>
+<tr><td><code>Quantity</code></td><td>Number of units</td><td>Decimal</td></tr>
+<tr><td><code>Position</code></td><td>Position in the assembly</td><td>Code (10)</td></tr>
+<tr><td><code>Position 2</code></td><td>Second location</td><td>Code (10)</td></tr>
+<tr><td><code>Position 3</code></td><td>Third location</td><td>Code (10)</td></tr>
+<tr><td><code>Lead-Time Offset</code></td><td>Days a component is needed later than the start</td><td>DateFormula</td></tr>
+<tr><td><code>Routing Link Code</code></td><td>Links a component to a routing operation</td><td>Code (10)</td></tr>
+<tr><td><code>Scrap %</code></td><td>Share of material expected to be lost</td><td>Decimal</td></tr>
+<tr><td><code>Variant Code</code></td><td>Code of the item variant (color, size and so on)</td><td>Code (10)</td></tr>
+<tr><td><code>Qty. Rounding Precision</code></td><td>Rounding precision for quantities</td><td>Decimal</td></tr>
+<tr><td><code>Qty. Rounding Precision (Base)</code></td><td>Rounding precision for quantities (in base unit)</td><td>Decimal</td></tr>
+<tr><td><code>Expected Quantity</code></td><td>Expected quantity</td><td>Decimal</td></tr>
+<tr><td><code>Remaining Quantity</code></td><td>Quantity that is still open</td><td>Decimal</td></tr>
+<tr><td><code>Act. Consumption (Qty)</code></td><td>Actual consumption quantity; FlowField, not in SQL, calculated from Item Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Flushing Method</code></td><td>Flushing method (0 Manual, 1 Forward, 2 Backward, 3 Pick + Forward, 4 Pick + Backward, 6 Pick + Manual)</td><td>Enum</td></tr>
+<tr><td><code>Description 2</code></td><td>Second description line</td><td>Text (50)</td></tr>
+<tr><td><code>Location Code</code></td><td>Location (warehouse) code</td><td>Code (10)</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td>Value code of shortcut dimension 1</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td>Value code of shortcut dimension 2</td><td>Code (20)</td></tr>
+<tr><td><code>Bin Code</code></td><td>Bin (storage place) in the warehouse</td><td>Code (20)</td></tr>
+<tr><td><code>Supplied-by Line No.</code></td><td>Number of the supplying line</td><td>Integer</td></tr>
+<tr><td><code>Planning Level Code</code></td><td>Planning level</td><td>Integer</td></tr>
+<tr><td><code>Item Low-Level Code</code></td><td>Low-level code of the item in BOMs</td><td>Integer</td></tr>
+<tr><td><code>Length</code></td><td>Number of characters or the measured length</td><td>Decimal</td></tr>
+<tr><td><code>Width</code></td><td>Width</td><td>Decimal</td></tr>
+<tr><td><code>Weight</code></td><td>Weight of one unit or of the line</td><td>Decimal</td></tr>
+<tr><td><code>Depth</code></td><td>Depth</td><td>Decimal</td></tr>
+<tr><td><code>Calculation Formula</code></td><td>Formula for calculating the quantity (0 blank, 1 Length, 2 Length * Width, 3 Length * Width * Depth, 4 Weight, 5 Fixed Quantity)</td><td>Enum</td></tr>
+<tr><td><code>Quantity per</code></td><td>Quantity per unit</td><td>Decimal</td></tr>
+<tr><td><code>Unit Cost</code></td><td>Cost of one unit</td><td>Decimal</td></tr>
+<tr><td><code>Cost Amount</code></td><td>Total cost of the quantity</td><td>Decimal</td></tr>
+<tr><td><code>Due Date</code></td><td>Date the payment or delivery is due</td><td>Date</td></tr>
+<tr><td><code>Due Time</code></td><td>Due time</td><td>Time</td></tr>
+<tr><td><code>Qty. per Unit of Measure</code></td><td>Base quantity per unit of measure</td><td>Decimal</td></tr>
+<tr><td><code>Remaining Qty. (Base)</code></td><td>Remaining quantity (in base unit)</td><td>Decimal</td></tr>
+<tr><td><code>Quantity (Base)</code></td><td>Quantity (in base unit)</td><td>Decimal</td></tr>
+<tr><td><code>Reserved Qty. (Base)</code></td><td>Reserved quantity (in base unit); FlowField, not in SQL, calculated from Reservation Entry</td><td>Decimal</td></tr>
+<tr><td><code>Reserved Quantity</code></td><td>Reserved quantity; FlowField, not in SQL, calculated from Reservation Entry</td><td>Decimal</td></tr>
+<tr><td><code>Expected Qty. (Base)</code></td><td>Expected quantity (in base unit)</td><td>Decimal</td></tr>
+<tr><td><code>Due Date-Time</code></td><td>Due date and time</td><td>DateTime</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td>Dimension set number</td><td>Integer</td></tr>
+<tr><td><code>Substitution Available</code></td><td>Has a substitute; FlowField, not in SQL, calculated from Item Substitution</td><td>Boolean</td></tr>
+<tr><td><code>Original Item No.</code></td><td>Original item number</td><td>Code (20)</td></tr>
+<tr><td><code>Original Variant Code</code></td><td>Original variant code</td><td>Code (10)</td></tr>
+<tr><td><code>Pick Qty.</code></td><td>Pick quantity; FlowField, not in SQL, calculated from Warehouse Activity Line</td><td>Decimal</td></tr>
+<tr><td><code>Qty. Picked</code></td><td>Quantity picked</td><td>Decimal</td></tr>
+<tr><td><code>Qty. Picked (Base)</code></td><td>Quantity picked (in base unit)</td><td>Decimal</td></tr>
+<tr><td><code>Completely Picked</code></td><td>Everything on the line has been picked</td><td>Boolean</td></tr>
+<tr><td><code>Pick Qty. (Base)</code></td><td>Pick quantity (in base unit); FlowField, not in SQL, calculated from Warehouse Activity Line</td><td>Decimal</td></tr>
+<tr><td><code>Direct Unit Cost</code></td><td>Direct unit cost (purchase price)</td><td>Decimal</td></tr>
+<tr><td><code>Indirect Cost %</code></td><td>Percentage added to the purchase cost for overhead</td><td>Decimal</td></tr>
+<tr><td><code>Overhead Rate</code></td><td>Fixed overhead amount added per unit</td><td>Decimal</td></tr>
+<tr><td><code>Direct Cost Amount</code></td><td>Direct cost amount</td><td>Decimal</td></tr>
+<tr><td><code>Overhead Amount</code></td><td>Overhead amount</td><td>Decimal</td></tr>
+<tr><td><code>Sust. Account No.</code></td><td>Sustainability account number; added by Sustainability</td><td>Code (20)</td></tr>
+<tr><td><code>Sust. Account Name</code></td><td>Sustainability account name; added by Sustainability</td><td>Text (100)</td></tr>
+<tr><td><code>Sust. Account Category</code></td><td>Sustainability account category; added by Sustainability</td><td>Code (20)</td></tr>
+<tr><td><code>Sust. Account Subcategory</code></td><td>Sustainability account subcategory; added by Sustainability</td><td>Code (20)</td></tr>
+<tr><td><code>CO2e per Unit</code></td><td>CO2 equivalent per unit; added by Sustainability</td><td>Decimal</td></tr>
+<tr><td><code>Total CO2e</code></td><td>Total CO2 equivalent; added by Sustainability</td><td>Decimal</td></tr>
+<tr><td><code>Posted Total CO2e</code></td><td>Total CO2 equivalent posted; added by Sustainability</td><td>Decimal</td></tr>
+<tr><td><code>Component Supply Method</code></td><td>How components are supplied to the subcontractor; added by Subcontracting</td><td>Enum</td></tr>
+<tr><td><code>Subc. Original Location Code</code></td><td>Original location code before subcontracting; added by Subcontracting</td><td>Code (10)</td></tr>
+<tr><td><code>Subc. Qty. transf. to Subcontr</code></td><td>Quantity sent to the subcontractor; FlowField, not in SQL, calculated from Item Ledger Entry; added by Subcontracting</td><td>Decimal</td></tr>
+<tr><td><code>Subc. Qty. in Transit (Base)</code></td><td>Quantity in transit to the subcontractor (in base unit); FlowField, not in SQL, calculated from Transfer Line; added by Subcontracting</td><td>Decimal</td></tr>
+<tr><td><code>Subc. Qty.on TransOrder (Base)</code></td><td>Quantity on subcontracting transfer orders (in base unit); FlowField, not in SQL, calculated from Transfer Line; added by Subcontracting</td><td>Decimal</td></tr>
+<tr><td><code>Subc. Orig. Bin Code</code></td><td>Original bin code before subcontracting; added by Subcontracting</td><td>Code (20)</td></tr>
+<tr><td><code>RetQtyInTransit (Base)</code></td><td>Return quantity in transit (in base unit); FlowField, not in SQL, calculated from Transfer Line; added by Subcontracting</td><td>Decimal</td></tr>
+<tr><td><code>RetQtyOnTransOrder (Base)</code></td><td>Return quantity on transfer orders (in base unit); FlowField, not in SQL, calculated from Transfer Line; added by Subcontracting</td><td>Decimal</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Prod. Order No.</code></td><td><a href="Production_Order.html"><code>Production Order</code></a></td><td>Matches No.; Status = Status</td></tr>
+<tr><td><code>Prod. Order Line No.</code></td><td><a href="Prod_Order_Line.html"><code>Prod. Order Line</code></a></td><td>Matches Line No.; Status = Status; Prod. Order No. = Prod. Order No.</td></tr>
+<tr><td><code>Item No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td><a href="Item_Unit_of_Measure.html"><code>Item Unit of Measure</code></a></td><td>Matches Code; Item No. = Item No.</td></tr>
+<tr><td><code>Routing Link Code</code></td><td><a href="Routing_Link.html"><code>Routing Link</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Variant Code</code></td><td><a href="Item_Variant.html"><code>Item Variant</code></a></td><td>Matches Code; Item No. = Item No.</td></tr>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 1</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 2</td></tr>
+<tr><td><code>Bin Code</code></td><td><a href="Bin.html"><code>Bin</code></a></td><td>Matches Code; Location Code = Location Code</td></tr>
+<tr><td><code>Supplied-by Line No.</code></td><td><a href="Prod_Order_Line.html"><code>Prod. Order Line</code></a></td><td>Matches Line No.; Status = Status; Prod. Order No. = Prod. Order No.; Line No. = Supplied-by Line No.</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Matches Dimension Set ID</td></tr>
+<tr><td><code>Original Item No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Original Variant Code</code></td><td><a href="Item_Variant.html"><code>Item Variant</code></a></td><td>Matches Code; Item No. = Original Item No.</td></tr>
+<tr><td><code>Sust. Account No.</code></td><td><a href="Sustainability_Account.html"><code>Sustainability Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Sust. Account Category</code></td><td><a href="Sustain_Account_Category.html"><code>Sustain. Account Category</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Sust. Account Subcategory</code></td><td><a href="Sustain_Account_Subcategory.html"><code>Sustain. Account Subcategory</code></a></td><td>Matches Code; Category Code = Sust. Account Category</td></tr>
+<tr><td><code>Subc. Original Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Subc. Orig. Bin Code</code></td><td><a href="Bin.html"><code>Bin</code></a></td><td>Matches the key</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Item_Journal_Line.html"><code>Item Journal Line</code></a>, <a href="Transfer_Line.html"><code>Transfer Line</code></a>, <a href="Transfer_Shipment_Line.html"><code>Transfer Shipment Line</code></a>, <a href="Transfer_Receipt_Line.html"><code>Transfer Receipt Line</code></a>, <a href="Direct_Trans_Line.html"><code>Direct Trans. Line</code></a>, <a href="Prod_Order_Comp_Cmt_Line.html"><code>Prod. Order Comp. Cmt Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/10-uretim.md#prod-order-component">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Prod_Order_Component.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

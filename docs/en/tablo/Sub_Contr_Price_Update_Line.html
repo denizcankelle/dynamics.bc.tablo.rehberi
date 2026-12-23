@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sub. Contr. Price Update Line table: Proposal lines for updating prices in bulk | Business Central</title>
+<meta name="description" content="Business Central table Sub. Contr. Price Update Line: Proposal lines for updating prices in bulk. Descriptions and types of its 27 fields: Entry No., Subscription Header No., Subscription Line Entry No., Partner, Partner No., Partner Name.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Sub_Contr_Price_Update_Line.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Sub_Contr_Price_Update_Line.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Sub_Contr_Price_Update_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Sub. Contr. Price Update Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Sub_Contr_Price_Update_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m24">Subscription and Contract Billing</a></nav>
+<h1><code>Sub. Contr. Price Update Line</code> table</h1>
+<p>Proposal lines for updating prices in bulk. Part of the Subscription and Contract Billing module in the Business Central database.</p>
+<p class="not">Table number 8004. SQL name: <code>[COMPANY NAME$Sub_ Contr_ Price Update Line$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c]</code> (Subscription Billing app).</p>
+<p>Primary key: <code>Entry No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Entry No.</code></td><td>Running number that identifies the entry</td><td>Integer</td></tr>
+<tr><td><code>Subscription Header No.</code></td><td>Subscription number</td><td>Code (20)</td></tr>
+<tr><td><code>Subscription Line Entry No.</code></td><td>Entry number of the subscription line</td><td>Integer</td></tr>
+<tr><td><code>Partner</code></td><td>Partner (0 Customer, 1 Vendor)</td><td>Enum</td></tr>
+<tr><td><code>Partner No.</code></td><td>Number of the customer or vendor</td><td>Code (20)</td></tr>
+<tr><td><code>Partner Name</code></td><td>Name of the customer or vendor</td><td>Text (100)</td></tr>
+<tr><td><code>Subscription Contract No.</code></td><td>Subscription contract it belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Sub. Contract Description</code></td><td>Contract description</td><td>Text (100)</td></tr>
+<tr><td><code>Subscription Description</code></td><td>Description of the subscription</td><td>Text (100)</td></tr>
+<tr><td><code>Subscription Line Description</code></td><td>Description of the subscription line</td><td>Text (100)</td></tr>
+<tr><td><code>Old Price</code></td><td>Old price</td><td>Decimal</td></tr>
+<tr><td><code>New Price</code></td><td>New price</td><td>Decimal</td></tr>
+<tr><td><code>Additional Amount</code></td><td>Additional amount</td><td>Decimal</td></tr>
+<tr><td><code>Old Amount</code></td><td>Old amount</td><td>Decimal</td></tr>
+<tr><td><code>New Amount</code></td><td>New amount</td><td>Decimal</td></tr>
+<tr><td><code>Old Calculation Base</code></td><td>Previous calculation base</td><td>Decimal</td></tr>
+<tr><td><code>New Calculation Base</code></td><td>New calculation base</td><td>Decimal</td></tr>
+<tr><td><code>Old Calculation Base %</code></td><td>Previous calculation base percentage</td><td>Decimal</td></tr>
+<tr><td><code>New Calculation Base %</code></td><td>New calculation base percentage</td><td>Decimal</td></tr>
+<tr><td><code>Discount %</code></td><td>Discount as a percentage</td><td>Decimal</td></tr>
+<tr><td><code>Discount Amount</code></td><td>Discount as an amount</td><td>Decimal</td></tr>
+<tr><td><code>Quantity</code></td><td>Number of units</td><td>Decimal</td></tr>
+<tr><td><code>Next Price Update</code></td><td>Next price update date</td><td>Date</td></tr>
+<tr><td><code>Perform Update On</code></td><td>Date it applies to</td><td>Date</td></tr>
+<tr><td><code>Currency Code</code></td><td>Currency code (blank: local currency)</td><td>Code (10)</td></tr>
+<tr><td><code>Indent</code></td><td>Indentation</td><td>Integer</td></tr>
+<tr><td><code>Price Update Template Code</code></td><td>Price update template code</td><td>Code (20)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Subscription Header No.</code></td><td><a href="Subscription_Header.html"><code>Subscription Header</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Price Update Template Code</code></td><td><a href="Price_Update_Template.html"><code>Price Update Template</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/25-abonelik.md#sub-contr-price-update-line">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Sub_Contr_Price_Update_Line.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

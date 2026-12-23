@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Service Item table: Service item card (equipment at the customer) | Business Central</title>
+<meta name="description" content="Business Central table Service Item: Service item card (equipment at the customer). Descriptions and types of its 82 fields: No., Serial No., Service Item Group Code, Description, Description 2, Status.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Service_Item.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Service_Item.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Service_Item.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Service Item", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Service_Item.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m14">Service</a></nav>
+<h1><code>Service Item</code> table</h1>
+<p>Service item card (equipment at the customer). Part of the Service module in the Business Central database.</p>
+<p class="not">Table number 5940. SQL name: <code>[COMPANY NAME$Service Item$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Service Item]</code> in NAV (if that version has it).</p>
+<p class="not">Fields added by official extensions are at the end of the list; they exist only if the extension is installed. In SQL, the app ID is appended to the column name: Field Service Integration <code>$1ba1031e-eae9-4f20-b9d2-d19b6d1e3f29</code>.</p>
+<p>Primary key: <code>No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Service item (customer equipment) it concerns</td><td>Code (20)</td></tr>
+<tr><td><code>Serial No.</code></td><td>Serial number of the individual unit</td><td>Code (50)</td></tr>
+<tr><td><code>Service Item Group Code</code></td><td>Group the service item belongs to</td><td>Code (10)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Description 2</code></td><td>Second description line</td><td>Text (50)</td></tr>
+<tr><td><code>Status</code></td><td>Stage the record is in (0 blank, 1 Own Service Item, 2 Installed, 3 Temporarily Installed, 4 Defective)</td><td>Enum</td></tr>
+<tr><td><code>Priority</code></td><td>Order of importance (0 Low, 1 Medium, 2 High)</td><td>Enum</td></tr>
+<tr><td><code>Customer No.</code></td><td>Number of the customer card</td><td>Code (20)</td></tr>
+<tr><td><code>Ship-to Code</code></td><td>Ship-to address code</td><td>Code (10)</td></tr>
+<tr><td><code>Item No.</code></td><td>Number of the item card</td><td>Code (20)</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td>Code of the unit the quantity is in</td><td>Code (10)</td></tr>
+<tr><td><code>Location of Service Item</code></td><td>Where the service item is located</td><td>Text (30)</td></tr>
+<tr><td><code>Sales Unit Price</code></td><td>Unit sales price</td><td>Decimal</td></tr>
+<tr><td><code>Sales Unit Cost</code></td><td>Unit cost at the time of sale</td><td>Decimal</td></tr>
+<tr><td><code>Warranty Starting Date (Labor)</code></td><td>Start of the labor warranty</td><td>Date</td></tr>
+<tr><td><code>Warranty Ending Date (Labor)</code></td><td>End of the labor warranty</td><td>Date</td></tr>
+<tr><td><code>Warranty Starting Date (Parts)</code></td><td>Start of the parts warranty</td><td>Date</td></tr>
+<tr><td><code>Warranty Ending Date (Parts)</code></td><td>End of the parts warranty</td><td>Date</td></tr>
+<tr><td><code>Warranty % (Parts)</code></td><td>Warranty percentage for parts</td><td>Decimal</td></tr>
+<tr><td><code>Warranty % (Labor)</code></td><td>Warranty percentage for labor</td><td>Decimal</td></tr>
+<tr><td><code>Response Time (Hours)</code></td><td>Time allowed for responding</td><td>Decimal</td></tr>
+<tr><td><code>Installation Date</code></td><td>Installation date</td><td>Date</td></tr>
+<tr><td><code>Sales Date</code></td><td>Date of sale</td><td>Date</td></tr>
+<tr><td><code>Last Service Date</code></td><td>Last service date</td><td>Date</td></tr>
+<tr><td><code>Default Contract Value</code></td><td>Default contract value</td><td>Decimal</td></tr>
+<tr><td><code>Default Contract Discount %</code></td><td>Default contract discount (%)</td><td>Decimal</td></tr>
+<tr><td><code>No. of Active Contracts</code></td><td>Number of active contracts; FlowField, not in SQL, calculated from Service Contract Line</td><td>Integer</td></tr>
+<tr><td><code>Vendor No.</code></td><td>Number of the vendor card</td><td>Code (20)</td></tr>
+<tr><td><code>Vendor Item No.</code></td><td>Item number used by the vendor</td><td>Code (50)</td></tr>
+<tr><td><code>Blocked</code></td><td>Not allowed to be used in new transactions (0 blank, 10 Service Contract, 20 All)</td><td>Enum</td></tr>
+<tr><td><code>No. Series</code></td><td>Number series the number was taken from</td><td>Code (20)</td></tr>
+<tr><td><code>Item Description</code></td><td>Item description; FlowField, not in SQL, calculated from Item</td><td>Text (100)</td></tr>
+<tr><td><code>Name</code></td><td>Name shown for the record; FlowField, not in SQL, calculated from Customer</td><td>Text (100)</td></tr>
+<tr><td><code>Address</code></td><td>Street address; FlowField, not in SQL, calculated from Customer</td><td>Text (100)</td></tr>
+<tr><td><code>Address 2</code></td><td>Second address line; FlowField, not in SQL, calculated from Customer</td><td>Text (50)</td></tr>
+<tr><td><code>Post Code</code></td><td>Postal code; FlowField, not in SQL, calculated from Customer</td><td>Code (20)</td></tr>
+<tr><td><code>City</code></td><td>City in the address; FlowField, not in SQL, calculated from Customer</td><td>Text (30)</td></tr>
+<tr><td><code>Contact</code></td><td>Name of the contact person; FlowField, not in SQL, calculated from Customer</td><td>Text (100)</td></tr>
+<tr><td><code>Phone No.</code></td><td>Phone; FlowField, not in SQL, calculated from Customer</td><td>Text (30)</td></tr>
+<tr><td><code>Ship-to Name</code></td><td>Ship-to address: name; FlowField, not in SQL, calculated from Ship-to Address</td><td>Text (100)</td></tr>
+<tr><td><code>Ship-to Address</code></td><td>Ship-to address: street address; FlowField, not in SQL, calculated from Ship-to Address</td><td>Text (100)</td></tr>
+<tr><td><code>Ship-to Address 2</code></td><td>Ship-to address: second address line; FlowField, not in SQL, calculated from Ship-to Address</td><td>Text (50)</td></tr>
+<tr><td><code>Ship-to Post Code</code></td><td>Ship-to address: postal code; FlowField, not in SQL, calculated from Ship-to Address</td><td>Code (20)</td></tr>
+<tr><td><code>Ship-to City</code></td><td>Ship-to address: city; FlowField, not in SQL, calculated from Ship-to Address</td><td>Text (30)</td></tr>
+<tr><td><code>Ship-to Contact</code></td><td>Ship-to address: contact; FlowField, not in SQL, calculated from Ship-to Address</td><td>Text (100)</td></tr>
+<tr><td><code>Ship-to Phone No.</code></td><td>Ship-to address: phone; FlowField, not in SQL, calculated from Ship-to Address</td><td>Text (30)</td></tr>
+<tr><td><code>Usage (Cost)</code></td><td>Usage cost; FlowField, not in SQL, calculated from Service Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Usage (Amount)</code></td><td>Usage amount; FlowField, not in SQL, calculated from Service Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Invoiced Amount</code></td><td>Invoiced amount; FlowField, not in SQL, calculated from Service Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Total Quantity</code></td><td>Total quantity; FlowField, not in SQL, calculated from Service Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Total Qty. Invoiced</code></td><td>Total quantity invoiced; FlowField, not in SQL, calculated from Service Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Resources Used</code></td><td>Amount of resources used; FlowField, not in SQL, calculated from Service Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Parts Used</code></td><td>Amount of parts used; FlowField, not in SQL, calculated from Service Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Cost Used</code></td><td>Amount of expenses used; FlowField, not in SQL, calculated from Service Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Vendor Name</code></td><td>Vendor name; FlowField, not in SQL, calculated from Vendor</td><td>Text (100)</td></tr>
+<tr><td><code>Vendor Item Name</code></td><td>Product name used by the vendor</td><td>Text (100)</td></tr>
+<tr><td><code>Comment</code></td><td>Has comments; FlowField, not in SQL, calculated from Service Comment Line</td><td>Boolean</td></tr>
+<tr><td><code>Service Item Components</code></td><td>Service item has components; FlowField, not in SQL, calculated from Service Item Component</td><td>Boolean</td></tr>
+<tr><td><code>Preferred Resource</code></td><td>Preferred resource</td><td>Code (20)</td></tr>
+<tr><td><code>Variant Code</code></td><td>Code of the item variant (color, size and so on)</td><td>Code (10)</td></tr>
+<tr><td><code>County</code></td><td>County or state; FlowField, not in SQL, calculated from Customer</td><td>Text (30)</td></tr>
+<tr><td><code>Ship-to County</code></td><td>Ship-to address: county or state; FlowField, not in SQL, calculated from Ship-to Address</td><td>Text (30)</td></tr>
+<tr><td><code>Contract Cost</code></td><td>Contract cost; FlowField, not in SQL, calculated from Service Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Country/Region Code</code></td><td>Country or region in the address; FlowField, not in SQL, calculated from Customer</td><td>Code (10)</td></tr>
+<tr><td><code>Ship-to Country/Region Code</code></td><td>Ship-to address: country/region code; FlowField, not in SQL, calculated from Ship-to Address</td><td>Code (10)</td></tr>
+<tr><td><code>Name 2</code></td><td>Second name line; FlowField, not in SQL, calculated from Customer</td><td>Text (50)</td></tr>
+<tr><td><code>Ship-to Name 2</code></td><td>Ship-to address: second name line; FlowField, not in SQL, calculated from Ship-to Address</td><td>Text (50)</td></tr>
+<tr><td><code>Service Price Group Code</code></td><td>Price group for service work</td><td>Code (10)</td></tr>
+<tr><td><code>Default Contract Cost</code></td><td>Default contract cost</td><td>Decimal</td></tr>
+<tr><td><code>Prepaid Amount</code></td><td>Prepaid amount; FlowField, not in SQL, calculated from Service Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Search Description</code></td><td>Alternative description used when searching</td><td>Code (100)</td></tr>
+<tr><td><code>Service Contracts</code></td><td>Has service contracts; FlowField, not in SQL, calculated from Service Contract Line</td><td>Boolean</td></tr>
+<tr><td><code>Total Qty. Consumed</code></td><td>Total quantity consumed; FlowField, not in SQL, calculated from Service Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Date Filter</code></td><td>Date filter; FlowFilter, not in SQL</td><td>Date</td></tr>
+<tr><td><code>Type Filter</code></td><td>Filter on type (0 blank, 1 Resource, 2 Item, 3 Service Cost, 4 Service Contract, 5 G/L Account); FlowFilter, not in SQL</td><td>Enum</td></tr>
+<tr><td><code>Contract Filter</code></td><td>Filter on contracts; FlowFilter, not in SQL</td><td>Code (20)</td></tr>
+<tr><td><code>Service Order Filter</code></td><td>Filter on service orders; FlowFilter, not in SQL</td><td>Code (20)</td></tr>
+<tr><td><code>Sales/Serv. Shpt. Document No.</code></td><td>Document number of the sales/service shipment</td><td>Code (20)</td></tr>
+<tr><td><code>Sales/Serv. Shpt. Line No.</code></td><td>Line number of the sales/service shipment</td><td>Integer</td></tr>
+<tr><td><code>Shipment Type</code></td><td>Shipment type (0 Sales, 1 Service)</td><td>Enum</td></tr>
+<tr><td><code>Ship-to E-Mail</code></td><td>Ship-to address: email address; FlowField, not in SQL, calculated from Ship-to Address</td><td>Text (80)</td></tr>
+<tr><td><code>Coupled to FS</code></td><td>Coupled to a Field Service record; FlowField, not in SQL, calculated from CRM Integration Record; added by Field Service Integration</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Service Item Group Code</code></td><td><a href="Service_Item_Group.html"><code>Service Item Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Customer No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Ship-to Code</code></td><td><a href="Ship_to_Address.html"><code>Ship-to Address</code></a></td><td>Matches Code; Customer No. = Customer No.</td></tr>
+<tr><td><code>Item No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td><a href="Item_Unit_of_Measure.html"><code>Item Unit of Measure</code></a></td><td>Matches Code; Item No. = Item No.; when Item No. ≠ &#x27;&#x27;</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td><a href="Unit_of_Measure.html"><code>Unit of Measure</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Vendor No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Preferred Resource</code></td><td><a href="Resource.html"><code>Resource</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Variant Code</code></td><td><a href="Item_Variant.html"><code>Item Variant</code></a></td><td>Matches Code; Item No. = Item No.</td></tr>
+<tr><td><code>Service Price Group Code</code></td><td><a href="Service_Price_Group.html"><code>Service Price Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Sales/Serv. Shpt. Document No.</code></td><td><a href="Sales_Shipment_Line.html"><code>Sales Shipment Line</code></a></td><td>Matches Document No.; when Shipment Type = Sales</td></tr>
+<tr><td><code>Sales/Serv. Shpt. Document No.</code></td><td><a href="Service_Shipment_Line.html"><code>Service Shipment Line</code></a></td><td>Matches Document No.; when Shipment Type = Service</td></tr>
+<tr><td><code>Sales/Serv. Shpt. Line No.</code></td><td><a href="Sales_Shipment_Line.html"><code>Sales Shipment Line</code></a></td><td>Matches Line No.; Document No. = Sales/Serv. Shpt. Document No.; when Shipment Type = Sales</td></tr>
+<tr><td><code>Sales/Serv. Shpt. Line No.</code></td><td><a href="Service_Shipment_Line.html"><code>Service Shipment Line</code></a></td><td>Matches Line No.; Document No. = Sales/Serv. Shpt. Document No.; when Shipment Type = Service</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Sales_Line_Archive.html"><code>Sales Line Archive</code></a>, <a href="Service_Item_Line.html"><code>Service Item Line</code></a>, <a href="Service_Line.html"><code>Service Line</code></a>, <a href="Service_Shipment_Item_Line.html"><code>Service Shipment Item Line</code></a>, <a href="Service_Shipment_Line.html"><code>Service Shipment Line</code></a>, <a href="Service_Invoice_Line.html"><code>Service Invoice Line</code></a>, <a href="Service_Cr_Memo_Line.html"><code>Service Cr.Memo Line</code></a>, <a href="Service_Item_Component.html"><code>Service Item Component</code></a>, <a href="Service_Item_Log.html"><code>Service Item Log</code></a>, <a href="Service_Ledger_Entry.html"><code>Service Ledger Entry</code></a>, <a href="Warranty_Ledger_Entry.html"><code>Warranty Ledger Entry</code></a>, <a href="Service_Contract_Line.html"><code>Service Contract Line</code></a>, <a href="Service_Order_Allocation.html"><code>Service Order Allocation</code></a>, <a href="Loaner_Entry.html"><code>Loaner Entry</code></a>, <a href="Resource_Skill.html"><code>Resource Skill</code></a>, <a href="Service_Comment_Line.html"><code>Service Comment Line</code></a>, <a href="Service_Item_Line_Archive.html"><code>Service Item Line Archive</code></a>, <a href="Service_Line_Archive.html"><code>Service Line Archive</code></a>, <a href="Service_Order_Allocat_Archive.html"><code>Service Order Allocat. Archive</code></a>, <a href="Filed_Contract_Line.html"><code>Filed Contract Line</code></a>, <a href="Service_Line_Price_Adjmt_.html"><code>Service Line Price Adjmt.</code></a>, <a href="Troubleshooting_Setup.html"><code>Troubleshooting Setup</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/15-servis.md#service-item">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Service_Item.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

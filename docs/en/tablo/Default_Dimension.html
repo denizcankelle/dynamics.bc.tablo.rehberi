@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Default Dimension table: Default dimensions linked to master records (accounts, customers, items and so on) | Business Central</title>
+<meta name="description" content="Business Central table Default Dimension: Default dimensions linked to master records (accounts, customers, items and so on). Descriptions and types of its 13 fields: Table ID, No., Dimension Code, Dimension Value Code, Value Posting, Table Caption.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Default_Dimension.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Default_Dimension.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Default_Dimension.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Default Dimension", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Default_Dimension.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m0">Finance and General Ledger</a></nav>
+<h1><code>Default Dimension</code> table</h1>
+<p>Default dimensions linked to master records (accounts, customers, items and so on). Part of the Finance and General Ledger module in the Business Central database.</p>
+<p class="not">Table number 352. SQL name: <code>[COMPANY NAME$Default Dimension$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Default Dimension]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Table ID, No., Dimension Code</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Table ID</code></td><td>Number of the table referred to</td><td>Integer</td></tr>
+<tr><td><code>No.</code></td><td>Number that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Dimension Code</code></td><td>Dimension it refers to, such as department</td><td>Code (20)</td></tr>
+<tr><td><code>Dimension Value Code</code></td><td>Value chosen for the dimension</td><td>Code (20)</td></tr>
+<tr><td><code>Value Posting</code></td><td>Rule for when a dimension value is mandatory (0 blank, 1 Code Mandatory, 2 Same Code, 3 No Code)</td><td>Enum</td></tr>
+<tr><td><code>Table Caption</code></td><td>Name of the table referred to; FlowField, not in SQL, calculated from AllObjWithCaption</td><td>Text (250)</td></tr>
+<tr><td><code>Multi Selection Action</code></td><td>Bulk selection action (0 blank, 1 Change, 2 Delete)</td><td>Option</td></tr>
+<tr><td><code>Parent Type</code></td><td>Type of the parent record (0 blank, 1 Customer, 2 Item, 3 Vendor, 4 Employee)</td><td>Enum</td></tr>
+<tr><td><code>Allowed Values Filter</code></td><td>Filter on allowed values</td><td>Text (250)</td></tr>
+<tr><td><code>Dimension Value Name</code></td><td>Name of the dimension value; FlowField, not in SQL, calculated from Dimension Value</td><td>Text (50)</td></tr>
+<tr><td><code>ParentId</code></td><td>SystemId of the parent record</td><td>Guid</td></tr>
+<tr><td><code>DimensionId</code></td><td>SystemId of the dimension</td><td>Guid</td></tr>
+<tr><td><code>DimensionValueId</code></td><td>SystemId of the dimension value</td><td>Guid</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Dimension Code</code></td><td><a href="Dimension.html"><code>Dimension</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Dimension Value Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Dimension Code = Dimension Code</td></tr>
+<tr><td><code>ParentId</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches SystemId; when Table ID = 15</td></tr>
+<tr><td><code>ParentId</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches SystemId; when Table ID = 18</td></tr>
+<tr><td><code>ParentId</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>Matches SystemId; when Table ID = 23</td></tr>
+<tr><td><code>ParentId</code></td><td><a href="Employee.html"><code>Employee</code></a></td><td>Matches SystemId; when Table ID = 5200</td></tr>
+<tr><td><code>DimensionId</code></td><td><a href="Dimension.html"><code>Dimension</code></a></td><td>Matches SystemId</td></tr>
+<tr><td><code>DimensionValueId</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches SystemId</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/01-finans.md#default-dimension">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Default_Dimension.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

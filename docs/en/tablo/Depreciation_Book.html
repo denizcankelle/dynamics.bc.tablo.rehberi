@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Depreciation Book table: Depreciation books (tax, management and so on) | Business Central</title>
+<meta name="description" content="Business Central table Depreciation Book: Depreciation books (tax, management and so on). Descriptions and types of its 50 fields: Code, Description, G/L Integration - Acq. Cost, G/L Integration - Depreciation, G/L Integration - Write-Down, G/L Integration - Appreciation.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Depreciation_Book.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Depreciation_Book.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Depreciation_Book.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Depreciation Book", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Depreciation_Book.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m12">Fixed Assets</a></nav>
+<h1><code>Depreciation Book</code> table</h1>
+<p>Depreciation books (tax, management and so on). Part of the Fixed Assets module in the Business Central database.</p>
+<p class="not">Table number 5611. SQL name: <code>[COMPANY NAME$Depreciation Book$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Depreciation Book]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Code</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Code</code></td><td>Short code that identifies the record</td><td>Code (10)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>G/L Integration - Acq. Cost</code></td><td>G/L integration: acquisition cost</td><td>Boolean</td></tr>
+<tr><td><code>G/L Integration - Depreciation</code></td><td>G/L integration: depreciation</td><td>Boolean</td></tr>
+<tr><td><code>G/L Integration - Write-Down</code></td><td>G/L integration: write-down</td><td>Boolean</td></tr>
+<tr><td><code>G/L Integration - Appreciation</code></td><td>G/L integration: appreciation</td><td>Boolean</td></tr>
+<tr><td><code>G/L Integration - Custom 1</code></td><td>G/L integration: custom 1</td><td>Boolean</td></tr>
+<tr><td><code>G/L Integration - Custom 2</code></td><td>G/L integration: custom 2</td><td>Boolean</td></tr>
+<tr><td><code>G/L Integration - Disposal</code></td><td>G/L integration: disposal</td><td>Boolean</td></tr>
+<tr><td><code>G/L Integration - Maintenance</code></td><td>G/L integration: maintenance</td><td>Boolean</td></tr>
+<tr><td><code>Disposal Calculation Method</code></td><td>How the disposal is calculated (0 Net, 1 Gross)</td><td>Option</td></tr>
+<tr><td><code>Use Custom 1 Depreciation</code></td><td>Use custom 1 depreciation</td><td>Boolean</td></tr>
+<tr><td><code>Allow Depr. below Zero</code></td><td>Allow depreciation below zero</td><td>Boolean</td></tr>
+<tr><td><code>Use FA Exch. Rate in Duplic.</code></td><td>Use the FA exchange rate when copying</td><td>Boolean</td></tr>
+<tr><td><code>Part of Duplication List</code></td><td>Included in the copy list</td><td>Boolean</td></tr>
+<tr><td><code>G/L Integration - Bonus Depr.</code></td><td>G/L integration: bonus depreciation</td><td>Boolean</td></tr>
+<tr><td><code>Last Date Modified</code></td><td>Date last changed</td><td>Date</td></tr>
+<tr><td><code>Allow Indexation</code></td><td>Allow indexation</td><td>Boolean</td></tr>
+<tr><td><code>Use Same FA+G/L Posting Dates</code></td><td>Fixed asset and G/L posting dates must be the same</td><td>Boolean</td></tr>
+<tr><td><code>Default Exchange Rate</code></td><td>Default exchange rate</td><td>Decimal</td></tr>
+<tr><td><code>Use FA Ledger Check</code></td><td>Use the fixed asset ledger check</td><td>Boolean</td></tr>
+<tr><td><code>Use Rounding in Periodic Depr.</code></td><td>Round periodic depreciation</td><td>Boolean</td></tr>
+<tr><td><code>New Fiscal Year Starting Date</code></td><td>Start of a new fiscal year</td><td>Date</td></tr>
+<tr><td><code>No. of Days in Fiscal Year</code></td><td>Number of days in the fiscal year</td><td>Integer</td></tr>
+<tr><td><code>Allow Changes in Depr. Fields</code></td><td>Allow changes to the depreciation fields</td><td>Boolean</td></tr>
+<tr><td><code>Default Final Rounding Amount</code></td><td>Default final rounding amount</td><td>Decimal</td></tr>
+<tr><td><code>Default Ending Book Value</code></td><td>Default ending value of the period</td><td>Decimal</td></tr>
+<tr><td><code>Periodic Depr. Date Calc.</code></td><td>How the date of periodic depreciation is calculated (0 Last Entry, 1 Last Depr. Entry)</td><td>Option</td></tr>
+<tr><td><code>Mark Errors as Corrections</code></td><td>Mark errors as corrections</td><td>Boolean</td></tr>
+<tr><td><code>Add-Curr Exch Rate - Acq. Cost</code></td><td>Additional currency rate: acquisition cost</td><td>Boolean</td></tr>
+<tr><td><code>Add.-Curr. Exch. Rate - Depr.</code></td><td>Additional currency rate: depreciation</td><td>Boolean</td></tr>
+<tr><td><code>Add-Curr Exch Rate -Write-Down</code></td><td>Additional currency rate: write-down</td><td>Boolean</td></tr>
+<tr><td><code>Add-Curr. Exch. Rate - Apprec.</code></td><td>Additional currency rate: appreciation</td><td>Boolean</td></tr>
+<tr><td><code>Add-Curr. Exch Rate - Custom 1</code></td><td>Additional currency rate: custom 1</td><td>Boolean</td></tr>
+<tr><td><code>Add-Curr. Exch Rate - Custom 2</code></td><td>Additional currency rate: custom 2</td><td>Boolean</td></tr>
+<tr><td><code>Add.-Curr. Exch. Rate - Disp.</code></td><td>Additional currency rate: disposal</td><td>Boolean</td></tr>
+<tr><td><code>Add.-Curr. Exch. Rate - Maint.</code></td><td>Additional currency rate: maintenance</td><td>Boolean</td></tr>
+<tr><td><code>Use Default Dimension</code></td><td>Use the default dimension</td><td>Boolean</td></tr>
+<tr><td><code>Subtract Disc. in Purch. Inv.</code></td><td>Deduct the discount on purchase invoices</td><td>Boolean</td></tr>
+<tr><td><code>Allow Correction of Disposal</code></td><td>Allow correction of disposals</td><td>Boolean</td></tr>
+<tr><td><code>Allow more than 360/365 Days</code></td><td>Allow more than 360/365 days</td><td>Boolean</td></tr>
+<tr><td><code>VAT on Net Disposal Entries</code></td><td>VAT on net disposal entries</td><td>Boolean</td></tr>
+<tr><td><code>Allow Acq. Cost below Zero</code></td><td>Allow the acquisition cost to go below zero</td><td>Boolean</td></tr>
+<tr><td><code>Allow Identical Document No.</code></td><td>Allow the same document number</td><td>Boolean</td></tr>
+<tr><td><code>Fiscal Year 365 Days</code></td><td>Fiscal year of 365 days</td><td>Boolean</td></tr>
+<tr><td><code>Use Bonus Depreciation</code></td><td>Use bonus depreciation</td><td>Boolean</td></tr>
+<tr><td><code>Derogatory Calc.</code></td><td>Book the derogatory depreciation is calculated for</td><td>Code (10)</td></tr>
+<tr><td><code>Derogatory Book Code</code></td><td>Derogatory depreciation book code; FlowField, not in SQL, calculated from Depreciation Book</td><td>Code (10)</td></tr>
+<tr><td><code>Integration G/L - Derogatory</code></td><td>G/L integration: derogatory depreciation</td><td>Boolean</td></tr>
+<tr><td><code>Use Accounting Period</code></td><td>Use the accounting period</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Derogatory Calc.</code></td><td><a href="Depreciation_Book.html"><code>Depreciation Book</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Gen_Journal_Line.html"><code>Gen. Journal Line</code></a>, <a href="Posted_Gen_Journal_Line.html"><code>Posted Gen. Journal Line</code></a>, <a href="Sales_Line.html"><code>Sales Line</code></a>, <a href="Sales_Shipment_Line.html"><code>Sales Shipment Line</code></a>, <a href="Sales_Invoice_Line.html"><code>Sales Invoice Line</code></a>, <a href="Sales_Cr_Memo_Line.html"><code>Sales Cr.Memo Line</code></a>, <a href="Return_Receipt_Line.html"><code>Return Receipt Line</code></a>, <a href="Sales_Line_Archive.html"><code>Sales Line Archive</code></a>, <a href="Purchase_Line.html"><code>Purchase Line</code></a>, <a href="Purch_Rcpt_Line.html"><code>Purch. Rcpt. Line</code></a>, <a href="Purch_Inv_Line.html"><code>Purch. Inv. Line</code></a>, <a href="Purch_Cr_Memo_Line.html"><code>Purch. Cr. Memo Line</code></a>, <a href="Return_Shipment_Line.html"><code>Return Shipment Line</code></a>, <a href="Purchase_Line_Archive.html"><code>Purchase Line Archive</code></a>, <a href="FA_Ledger_Entry.html"><code>FA Ledger Entry</code></a>, <a href="FA_Depreciation_Book.html"><code>FA Depreciation Book</code></a>, <a href="FA_Journal_Line.html"><code>FA Journal Line</code></a>, <a href="FA_Setup.html"><code>FA Setup</code></a>, <a href="FA_Posting_Type_Setup.html"><code>FA Posting Type Setup</code></a>, <a href="FA_Reclass_Journal_Line.html"><code>FA Reclass. Journal Line</code></a>, <a href="Maintenance_Ledger_Entry.html"><code>Maintenance Ledger Entry</code></a>, <a href="FA_Journal_Setup.html"><code>FA Journal Setup</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/13-duran-varlik.md#depreciation-book">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Depreciation_Book.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

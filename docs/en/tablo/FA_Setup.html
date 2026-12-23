@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FA Setup table: Fixed asset setup (single row) | Business Central</title>
+<meta name="description" content="Business Central table FA Setup: Fixed asset setup (single row). Descriptions and types of its 11 fields: Primary Key, Allow Posting to Main Assets, Default Depr. Book, Allow FA Posting From, Allow FA Posting To, Insurance Depr. Book.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/FA_Setup.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/FA_Setup.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/FA_Setup.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "FA Setup", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/FA_Setup.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m12">Fixed Assets</a></nav>
+<h1><code>FA Setup</code> table</h1>
+<p>Fixed asset setup (single row). Part of the Fixed Assets module in the Business Central database.</p>
+<p class="not">Table number 5603. SQL name: <code>[COMPANY NAME$FA Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$FA Setup]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Primary Key</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Primary Key</code></td><td>Primary key (the table has a single row, the value is blank)</td><td>Code (10)</td></tr>
+<tr><td><code>Allow Posting to Main Assets</code></td><td>Allow posting to main assets</td><td>Boolean</td></tr>
+<tr><td><code>Default Depr. Book</code></td><td>Default depreciation book</td><td>Code (10)</td></tr>
+<tr><td><code>Allow FA Posting From</code></td><td>First date fixed asset posting is allowed</td><td>Date</td></tr>
+<tr><td><code>Allow FA Posting To</code></td><td>Last date fixed asset posting is allowed</td><td>Date</td></tr>
+<tr><td><code>Insurance Depr. Book</code></td><td>Depreciation book for insurance</td><td>Code (10)</td></tr>
+<tr><td><code>Automatic Insurance Posting</code></td><td>Post insurance automatically</td><td>Boolean</td></tr>
+<tr><td><code>Fixed Asset Nos.</code></td><td>Number series for fixed assets</td><td>Code (20)</td></tr>
+<tr><td><code>Insurance Nos.</code></td><td>Number series for insurance</td><td>Code (20)</td></tr>
+<tr><td><code>Bonus Depreciation %</code></td><td>Bonus depreciation rate (%)</td><td>Decimal</td></tr>
+<tr><td><code>Bonus Depr. Effective Date</code></td><td>Date bonus depreciation takes effect</td><td>Date</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Default Depr. Book</code></td><td><a href="Depreciation_Book.html"><code>Depreciation Book</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Insurance Depr. Book</code></td><td><a href="Depreciation_Book.html"><code>Depreciation Book</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Fixed Asset Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Insurance Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/13-duran-varlik.md#fa-setup">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/FA_Setup.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

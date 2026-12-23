@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>User Task Group Member table: Members of a task group | Business Central</title>
+<meta name="description" content="Business Central table User Task Group Member: Members of a task group. Descriptions and types of its 3 fields: User Task Group Code, User Security ID, User Name.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/User_Task_Group_Member.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/User_Task_Group_Member.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/User_Task_Group_Member.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "User Task Group Member", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/User_Task_Group_Member.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m20">System and Approvals</a></nav>
+<h1><code>User Task Group Member</code> table</h1>
+<p>Members of a task group. Part of the System and Approvals module in the Business Central database.</p>
+<p class="not">Table number 1176. SQL name: <code>[COMPANY NAME$User Task Group Member$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$User Task Group Member]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>User Task Group Code, User Security ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>User Task Group Code</code></td><td>Task group code</td><td>Code (20)</td></tr>
+<tr><td><code>User Security ID</code></td><td>Security ID (GUID) of the user</td><td>Guid</td></tr>
+<tr><td><code>User Name</code></td><td>Sign-in name of the user; FlowField, not in SQL, calculated from User</td><td>Code (50)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>User Task Group Code</code></td><td><a href="User_Task_Group.html"><code>User Task Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>User Security ID</code></td><td><a href="User.html"><code>User</code></a></td><td>Matches User Security ID</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/21-sistem.md#user-task-group-member">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/User_Task_Group_Member.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

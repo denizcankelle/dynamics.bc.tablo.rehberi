@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tax Jurisdiction table: Tax jurisdictions | Business Central</title>
+<meta name="description" content="Business Central table Tax Jurisdiction: Tax jurisdictions. Descriptions and types of its 15 fields: Code, Description, Tax Account (Sales), Tax Account (Purchases), Report-to Jurisdiction, Date Filter.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Tax_Jurisdiction.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Tax_Jurisdiction.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Tax_Jurisdiction.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Tax Jurisdiction", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Tax_Jurisdiction.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m16">VAT and Tax</a></nav>
+<h1><code>Tax Jurisdiction</code> table</h1>
+<p>Tax jurisdictions. Part of the VAT and Tax module in the Business Central database.</p>
+<p class="not">Table number 320. SQL name: <code>[COMPANY NAME$Tax Jurisdiction$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Tax Jurisdiction]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Code</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Code</code></td><td>Short code that identifies the record</td><td>Code (10)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Tax Account (Sales)</code></td><td>Account for sales tax</td><td>Code (20)</td></tr>
+<tr><td><code>Tax Account (Purchases)</code></td><td>Account for purchase tax</td><td>Code (20)</td></tr>
+<tr><td><code>Report-to Jurisdiction</code></td><td>Tax jurisdiction reported to</td><td>Code (10)</td></tr>
+<tr><td><code>Date Filter</code></td><td>Date filter; FlowFilter, not in SQL</td><td>Date</td></tr>
+<tr><td><code>Tax Group Filter</code></td><td>Filter on tax groups; FlowFilter, not in SQL</td><td>Code (20)</td></tr>
+<tr><td><code>Unreal. Tax Acc. (Sales)</code></td><td>Account for unrealized sales tax</td><td>Code (20)</td></tr>
+<tr><td><code>Unreal. Tax Acc. (Purchases)</code></td><td>Account for unrealized purchase tax</td><td>Code (20)</td></tr>
+<tr><td><code>Reverse Charge (Purchases)</code></td><td>Reverse charge tax account for purchases</td><td>Code (20)</td></tr>
+<tr><td><code>Unreal. Rev. Charge (Purch.)</code></td><td>Unrealized reverse charge tax account for purchases</td><td>Code (20)</td></tr>
+<tr><td><code>Unrealized VAT Type</code></td><td>Unrealized VAT type (0 blank, 1 Percentage, 2 First, 3 Last, 4 First (Fully Paid), 5 Last (Fully Paid))</td><td>Option</td></tr>
+<tr><td><code>Calculate Tax on Tax</code></td><td>Calculate tax on tax</td><td>Boolean</td></tr>
+<tr><td><code>Adjust for Payment Discount</code></td><td>Adjust VAT for payment discounts</td><td>Boolean</td></tr>
+<tr><td><code>Name</code></td><td>Name shown for the record</td><td>Text (30)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Tax Account (Sales)</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Tax Account (Purchases)</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Report-to Jurisdiction</code></td><td><a href="Tax_Jurisdiction.html"><code>Tax Jurisdiction</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Unreal. Tax Acc. (Sales)</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Unreal. Tax Acc. (Purchases)</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Reverse Charge (Purchases)</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Unreal. Rev. Charge (Purch.)</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Detailed_Cust_Ledg_Entry.html"><code>Detailed Cust. Ledg. Entry</code></a>, <a href="Detailed_Vendor_Ledg_Entry.html"><code>Detailed Vendor Ledg. Entry</code></a>, <a href="VAT_Entry.html"><code>VAT Entry</code></a>, <a href="VAT_Statement_Line.html"><code>VAT Statement Line</code></a>, <a href="Tax_Area_Line.html"><code>Tax Area Line</code></a>, <a href="Tax_Detail.html"><code>Tax Detail</code></a>, <a href="Tax_Jurisdiction_Translation.html"><code>Tax Jurisdiction Translation</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/17-kdv-vergi.md#tax-jurisdiction">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Tax_Jurisdiction.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>G/L Register table: G/L registers: first and last entry numbers of each posting | Business Central</title>
+<meta name="description" content="Business Central table G/L Register: G/L registers: first and last entry numbers of each posting. Descriptions and types of its 16 fields: No., From Entry No., To Entry No., Creation Date, Source Code, User ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/G_L_Register.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/G_L_Register.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/G_L_Register.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "G/L Register", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/G_L_Register.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m0">Finance and General Ledger</a></nav>
+<h1><code>G/L Register</code> table</h1>
+<p>G/L registers: first and last entry numbers of each posting. Part of the Finance and General Ledger module in the Business Central database.</p>
+<p class="not">Table number 45. SQL name: <code>[COMPANY NAME$G_L Register$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$G_L Register]</code> in NAV (if that version has it).</p>
+<p class="not">Fields added by official extensions are at the end of the list; they exist only if the extension is installed. In SQL, the app ID is appended to the column name: Withholding Tax <code>$c31ee575-3fc7-4388-98ee-d75aa2fc5f87</code>.</p>
+<p>Primary key: <code>No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Number that identifies the record</td><td>Integer</td></tr>
+<tr><td><code>From Entry No.</code></td><td>Original entry number</td><td>Integer</td></tr>
+<tr><td><code>To Entry No.</code></td><td>Last entry number used</td><td>Integer</td></tr>
+<tr><td><code>Creation Date</code></td><td>Date created</td><td>Date</td></tr>
+<tr><td><code>Source Code</code></td><td>Code of the process that created the entry</td><td>Code (10)</td></tr>
+<tr><td><code>User ID</code></td><td>User the record belongs to or who created it</td><td>Code (50)</td></tr>
+<tr><td><code>Journal Batch Name</code></td><td>Name of the journal batch</td><td>Code (10)</td></tr>
+<tr><td><code>From VAT Entry No.</code></td><td>First VAT entry number</td><td>Integer</td></tr>
+<tr><td><code>To VAT Entry No.</code></td><td>Last VAT entry number</td><td>Integer</td></tr>
+<tr><td><code>Reversed</code></td><td>The entry has been reversed</td><td>Boolean</td></tr>
+<tr><td><code>Creation Time</code></td><td>Time created</td><td>Time</td></tr>
+<tr><td><code>Journal Templ. Name</code></td><td>Name of the journal template</td><td>Code (10)</td></tr>
+<tr><td><code>No. of Transactions</code></td><td>Number of transactions; FlowField, not in SQL, calculated from G/L Transaction</td><td>Integer</td></tr>
+<tr><td><code>Posting Date</code></td><td>Date the entry is posted on</td><td>Date</td></tr>
+<tr><td><code>From Withholding Tax Entry No.</code></td><td>First withholding tax entry number; added by Withholding Tax</td><td>Integer</td></tr>
+<tr><td><code>To Withholding Tax Entry No.</code></td><td>Last withholding tax entry number; added by Withholding Tax</td><td>Integer</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>From Entry No.</code></td><td><a href="G_L_Entry.html"><code>G/L Entry</code></a></td><td>Matches Entry No.</td></tr>
+<tr><td><code>To Entry No.</code></td><td><a href="G_L_Entry.html"><code>G/L Entry</code></a></td><td>Matches Entry No.</td></tr>
+<tr><td><code>Source Code</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>User ID</code></td><td><a href="User.html"><code>User</code></a></td><td>Matches User Name</td></tr>
+<tr><td><code>From VAT Entry No.</code></td><td><a href="VAT_Entry.html"><code>VAT Entry</code></a></td><td>Matches Entry No.</td></tr>
+<tr><td><code>To VAT Entry No.</code></td><td><a href="VAT_Entry.html"><code>VAT Entry</code></a></td><td>Matches Entry No.</td></tr>
+<tr><td><code>From Withholding Tax Entry No.</code></td><td><a href="Withholding_Tax_Entry.html"><code>Withholding Tax Entry</code></a></td><td>Matches Entry No.</td></tr>
+<tr><td><code>To Withholding Tax Entry No.</code></td><td><a href="Withholding_Tax_Entry.html"><code>Withholding Tax Entry</code></a></td><td>Matches Entry No.</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="G_L_Entry.html"><code>G/L Entry</code></a>, <a href="Posted_Gen_Journal_Line.html"><code>Posted Gen. Journal Line</code></a>, <a href="Reversal_Entry.html"><code>Reversal Entry</code></a>, <a href="Date_Compr_Register.html"><code>Date Compr. Register</code></a>, <a href="Cust_Ledger_Entry.html"><code>Cust. Ledger Entry</code></a>, <a href="Detailed_Cust_Ledg_Entry.html"><code>Detailed Cust. Ledg. Entry</code></a>, <a href="Vendor_Ledger_Entry.html"><code>Vendor Ledger Entry</code></a>, <a href="Detailed_Vendor_Ledg_Entry.html"><code>Detailed Vendor Ledg. Entry</code></a>, <a href="G_L_Item_Ledger_Relation.html"><code>G/L - Item Ledger Relation</code></a>, <a href="FA_Register.html"><code>FA Register</code></a>, <a href="Employee_Ledger_Entry.html"><code>Employee Ledger Entry</code></a>, <a href="Detailed_Employee_Ledger_Entry.html"><code>Detailed Employee Ledger Entry</code></a>, <a href="VAT_Entry.html"><code>VAT Entry</code></a>, <a href="EA_Corp_Card_Settlement.html"><code>EA Corp Card Settlement</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/01-finans.md#gl-register">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/G_L_Register.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

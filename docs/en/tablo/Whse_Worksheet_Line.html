@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Whse. Worksheet Line table: Warehouse worksheet lines | Business Central</title>
+<meta name="description" content="Business Central table Whse. Worksheet Line: Warehouse worksheet lines. Descriptions and types of its 45 fields: Worksheet Template Name, Name, Line No., Source Type, Source Subtype, Source No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Whse_Worksheet_Line.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Whse_Worksheet_Line.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Whse_Worksheet_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Whse. Worksheet Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Whse_Worksheet_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m8">Warehouse Management</a></nav>
+<h1><code>Whse. Worksheet Line</code> table</h1>
+<p>Warehouse worksheet lines. Part of the Warehouse Management module in the Business Central database.</p>
+<p class="not">Table number 7326. SQL name: <code>[COMPANY NAME$Whse_ Worksheet Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Whse_ Worksheet Line]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Worksheet Template Name, Name, Location Code, Line No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Worksheet Template Name</code></td><td>Name of the worksheet template</td><td>Code (10)</td></tr>
+<tr><td><code>Name</code></td><td>Name shown for the record</td><td>Code (10)</td></tr>
+<tr><td><code>Line No.</code></td><td>Line number that keeps the lines in order</td><td>Integer</td></tr>
+<tr><td><code>Source Type</code></td><td>Type of record it comes from</td><td>Integer</td></tr>
+<tr><td><code>Source Subtype</code></td><td>Source subtype (document type)</td><td>Option</td></tr>
+<tr><td><code>Source No.</code></td><td>Number of the source or resource</td><td>Code (20)</td></tr>
+<tr><td><code>Source Line No.</code></td><td>Line number in the source</td><td>Integer</td></tr>
+<tr><td><code>Source Subline No.</code></td><td>Subline number in the source</td><td>Integer</td></tr>
+<tr><td><code>Source Document</code></td><td>Source document (0 blank, 1 Sales Order, 4 Sales Return Order, 5 Purchase Order, 8 Purchase Return Order, 9 Inbound Transfer, 10 Outbound Transfer, 11 Prod. Consumption, 12 Prod. Output, 18 Service Order, 20 Assembly Consumption, 21 Assembly Order, 22 Project Usage)</td><td>Enum</td></tr>
+<tr><td><code>Location Code</code></td><td>Location (warehouse) code</td><td>Code (10)</td></tr>
+<tr><td><code>Shelf No.</code></td><td>Where the item is kept on the shelf</td><td>Code (10)</td></tr>
+<tr><td><code>From Zone Code</code></td><td>Zone code the goods are taken from</td><td>Code (10)</td></tr>
+<tr><td><code>From Bin Code</code></td><td>Bin code the goods are taken from</td><td>Code (20)</td></tr>
+<tr><td><code>To Bin Code</code></td><td>Destination bin code</td><td>Code (20)</td></tr>
+<tr><td><code>To Zone Code</code></td><td>Destination zone code</td><td>Code (10)</td></tr>
+<tr><td><code>Item No.</code></td><td>Number of the item card</td><td>Code (20)</td></tr>
+<tr><td><code>Quantity</code></td><td>Number of units</td><td>Decimal</td></tr>
+<tr><td><code>Qty. (Base)</code></td><td>Quantity (in base unit)</td><td>Decimal</td></tr>
+<tr><td><code>Qty. Outstanding</code></td><td>Quantity not yet shipped or received</td><td>Decimal</td></tr>
+<tr><td><code>Qty. Outstanding (Base)</code></td><td>Outstanding quantity (in base unit)</td><td>Decimal</td></tr>
+<tr><td><code>Qty. to Handle</code></td><td>Quantity to handle</td><td>Decimal</td></tr>
+<tr><td><code>Qty. to Handle (Base)</code></td><td>Quantity to handle (in base unit)</td><td>Decimal</td></tr>
+<tr><td><code>Qty. Handled</code></td><td>Quantity handled</td><td>Decimal</td></tr>
+<tr><td><code>Qty. Handled (Base)</code></td><td>Quantity handled (in base unit)</td><td>Decimal</td></tr>
+<tr><td><code>From Unit of Measure Code</code></td><td>Unit of measure code the goods are taken in</td><td>Code (10)</td></tr>
+<tr><td><code>Qty. per From Unit of Measure</code></td><td>Base quantity in the unit of measure the goods are taken in</td><td>Decimal</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td>Code of the unit the quantity is in</td><td>Code (10)</td></tr>
+<tr><td><code>Qty. per Unit of Measure</code></td><td>Base quantity per unit of measure</td><td>Decimal</td></tr>
+<tr><td><code>Variant Code</code></td><td>Code of the item variant (color, size and so on)</td><td>Code (10)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Description 2</code></td><td>Second description line</td><td>Text (50)</td></tr>
+<tr><td><code>Sorting Sequence No.</code></td><td>Sorting number</td><td>Integer</td></tr>
+<tr><td><code>Due Date</code></td><td>Date the payment or delivery is due</td><td>Date</td></tr>
+<tr><td><code>Destination Type</code></td><td>Destination type (0 blank, 1 Customer, 2 Vendor, 3 Location, 4 Item, 5 Family, 6 Sales Order)</td><td>Enum</td></tr>
+<tr><td><code>Destination No.</code></td><td>Customer, vendor or location the goods go to</td><td>Code (20)</td></tr>
+<tr><td><code>Shipping Agent Code</code></td><td>Carrier that ships the goods</td><td>Code (10)</td></tr>
+<tr><td><code>Shipping Agent Service Code</code></td><td>Service level of the carrier, such as overnight</td><td>Code (10)</td></tr>
+<tr><td><code>Shipment Method Code</code></td><td>Delivery terms (Incoterms) code</td><td>Code (10)</td></tr>
+<tr><td><code>Shipping Advice</code></td><td>Shipping advice (0 Partial, 1 Complete)</td><td>Enum</td></tr>
+<tr><td><code>Shipment Date</code></td><td>Date the goods leave the warehouse</td><td>Date</td></tr>
+<tr><td><code>Whse. Document Type</code></td><td>Warehouse document type (0 blank, 1 Receipt, 2 Shipment, 3 Internal Put-away, 4 Internal Pick, 5 Production, 6 Whse. Mov.-Worksheet, 7 Internal Movement, 8 Assembly, 9 Project)</td><td>Enum</td></tr>
+<tr><td><code>Whse. Document No.</code></td><td>Warehouse document number</td><td>Code (20)</td></tr>
+<tr><td><code>Whse. Document Line No.</code></td><td>Line number in the warehouse document</td><td>Integer</td></tr>
+<tr><td><code>Qty. Rounding Precision</code></td><td>Rounding precision for quantities</td><td>Decimal</td></tr>
+<tr><td><code>Qty. Rounding Precision (Base)</code></td><td>Rounding precision for quantities (in base unit)</td><td>Decimal</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Worksheet Template Name</code></td><td><a href="Whse_Worksheet_Template.html"><code>Whse. Worksheet Template</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>From Zone Code</code></td><td><a href="Zone.html"><code>Zone</code></a></td><td>Matches Code; Location Code = Location Code</td></tr>
+<tr><td><code>To Bin Code</code></td><td><a href="Bin.html"><code>Bin</code></a></td><td>Matches Code; Location Code = Location Code; Code = To Bin Code; when To Zone Code = &#x27;&#x27;</td></tr>
+<tr><td><code>To Zone Code</code></td><td><a href="Zone.html"><code>Zone</code></a></td><td>Matches Code; Location Code = Location Code</td></tr>
+<tr><td><code>Item No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>From Unit of Measure Code</code></td><td><a href="Item_Unit_of_Measure.html"><code>Item Unit of Measure</code></a></td><td>Matches Code; Item No. = Item No.</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td><a href="Item_Unit_of_Measure.html"><code>Item Unit of Measure</code></a></td><td>Matches Code; Item No. = Item No.</td></tr>
+<tr><td><code>Variant Code</code></td><td><a href="Item_Variant.html"><code>Item Variant</code></a></td><td>Matches Code; Item No. = Item No.</td></tr>
+<tr><td><code>Destination No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches No.; when Destination Type = Customer</td></tr>
+<tr><td><code>Destination No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>Matches No.; when Destination Type = Vendor</td></tr>
+<tr><td><code>Destination No.</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Matches Code; when Destination Type = Location</td></tr>
+<tr><td><code>Shipping Agent Code</code></td><td><a href="Shipping_Agent.html"><code>Shipping Agent</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Shipping Agent Service Code</code></td><td><a href="Shipping_Agent_Services.html"><code>Shipping Agent Services</code></a></td><td>Matches Code; Shipping Agent Code = Shipping Agent Code</td></tr>
+<tr><td><code>Shipment Method Code</code></td><td><a href="Shipment_Method.html"><code>Shipment Method</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Whse. Document No.</code></td><td><a href="Posted_Whse_Receipt_Header.html"><code>Posted Whse. Receipt Header</code></a></td><td>Matches No.; No. = Whse. Document No.; when Whse. Document Type = Receipt</td></tr>
+<tr><td><code>Whse. Document No.</code></td><td><a href="Warehouse_Shipment_Header.html"><code>Warehouse Shipment Header</code></a></td><td>Matches No.; No. = Whse. Document No.; when Whse. Document Type = Shipment</td></tr>
+<tr><td><code>Whse. Document No.</code></td><td><a href="Whse_Internal_Put_away_Header.html"><code>Whse. Internal Put-away Header</code></a></td><td>Matches No.; No. = Whse. Document No.; when Whse. Document Type = Internal Put-away</td></tr>
+<tr><td><code>Whse. Document No.</code></td><td><a href="Whse_Internal_Pick_Header.html"><code>Whse. Internal Pick Header</code></a></td><td>Matches No.; No. = Whse. Document No.; when Whse. Document Type = Internal Pick</td></tr>
+<tr><td><code>Whse. Document No.</code></td><td><a href="Job.html"><code>Job</code></a></td><td>Matches No.; No. = Whse. Document No.; when Whse. Document Type = Job</td></tr>
+<tr><td><code>Whse. Document No.</code></td><td><a href="Assembly_Header.html"><code>Assembly Header</code></a></td><td>Matches No.; No. = Whse. Document No.; when Whse. Document Type = Assembly</td></tr>
+<tr><td><code>Whse. Document No.</code></td><td><a href="Production_Order.html"><code>Production Order</code></a></td><td>Matches No.; No. = Whse. Document No.; when Whse. Document Type = Production</td></tr>
+<tr><td><code>Whse. Document Line No.</code></td><td><a href="Posted_Whse_Receipt_Line.html"><code>Posted Whse. Receipt Line</code></a></td><td>Matches Line No.; No. = Whse. Document No.; Line No. = Whse. Document Line No.; when Whse. Document Type = Receipt</td></tr>
+<tr><td><code>Whse. Document Line No.</code></td><td><a href="Warehouse_Shipment_Line.html"><code>Warehouse Shipment Line</code></a></td><td>Matches Line No.; No. = Whse. Document No.; Line No. = Whse. Document Line No.; when Whse. Document Type = Shipment</td></tr>
+<tr><td><code>Whse. Document Line No.</code></td><td><a href="Whse_Internal_Put_away_Line.html"><code>Whse. Internal Put-away Line</code></a></td><td>Matches Line No.; No. = Whse. Document No.; Line No. = Whse. Document Line No.; when Whse. Document Type = Internal Put-away</td></tr>
+<tr><td><code>Whse. Document Line No.</code></td><td><a href="Whse_Internal_Pick_Line.html"><code>Whse. Internal Pick Line</code></a></td><td>Matches Line No.; No. = Whse. Document No.; Line No. = Whse. Document Line No.; when Whse. Document Type = Internal Pick</td></tr>
+<tr><td><code>Whse. Document Line No.</code></td><td><a href="Job_Planning_Line.html"><code>Job Planning Line</code></a></td><td>Matches Job Contract Entry No.; Job No. = Whse. Document No.; Job Contract Entry No. = Whse. Document Line No.; when Whse. Document Type = Job</td></tr>
+<tr><td><code>Whse. Document Line No.</code></td><td><a href="Assembly_Line.html"><code>Assembly Line</code></a></td><td>Matches Line No.; Document No. = Whse. Document No.; Line No. = Whse. Document Line No.; when Whse. Document Type = Assembly</td></tr>
+<tr><td><code>Whse. Document Line No.</code></td><td><a href="Prod_Order_Line.html"><code>Prod. Order Line</code></a></td><td>Matches Line No.; Prod. Order No. = Whse. Document No.; Line No. = Line No.; when Whse. Document Type = Production</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/09-depo.md#whse-worksheet-line">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Whse_Worksheet_Line.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

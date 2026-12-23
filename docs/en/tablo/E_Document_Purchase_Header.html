@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>E-Document Purchase Header table: Draft purchase document header read from an incoming e-invoice | Business Central</title>
+<meta name="description" content="Business Central table E-Document Purchase Header: Draft purchase document header read from an incoming e-invoice. Descriptions and types of its 43 fields: E-Document Entry No., Customer Company Name, Customer Company Id, Purchase Order No., Sales Invoice No., Invoice Date.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/E_Document_Purchase_Header.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/E_Document_Purchase_Header.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/E_Document_Purchase_Header.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "E-Document Purchase Header", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/E_Document_Purchase_Header.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m21">Electronic Documents</a></nav>
+<h1><code>E-Document Purchase Header</code> table</h1>
+<p>Draft purchase document header read from an incoming e-invoice. Part of the Electronic Documents module in the Business Central database.</p>
+<p class="not">Table number 6100. SQL name: <code>[COMPANY NAME$E-Document Purchase Header$e1d97edc-c239-46b4-8d84-6368bdf67c8b]</code> (E-Document Core app).</p>
+<p>Primary key: <code>E-Document Entry No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>E-Document Entry No.</code></td><td>Entry of the e-document it belongs to</td><td>Integer</td></tr>
+<tr><td><code>Customer Company Name</code></td><td>Name of the receiving company as written on the document</td><td>Text (250)</td></tr>
+<tr><td><code>Customer Company Id</code></td><td>ID of the receiving company as written on the document</td><td>Text (250)</td></tr>
+<tr><td><code>Purchase Order No.</code></td><td>Purchase order it is linked to</td><td>Text (100)</td></tr>
+<tr><td><code>Sales Invoice No.</code></td><td>Invoice number of the vendor</td><td>Text (100)</td></tr>
+<tr><td><code>Invoice Date</code></td><td>Invoice date</td><td>Date</td></tr>
+<tr><td><code>Due Date</code></td><td>Date the payment or delivery is due</td><td>Date</td></tr>
+<tr><td><code>Document Date</code></td><td>Date on the document itself</td><td>Date</td></tr>
+<tr><td><code>Vendor Company Name</code></td><td>Vendor name as written on the document</td><td>Text (250)</td></tr>
+<tr><td><code>Vendor Address</code></td><td>Address of the vendor</td><td>Text (250)</td></tr>
+<tr><td><code>Vendor Address Recipient</code></td><td>Contact at the vendor address</td><td>Text (250)</td></tr>
+<tr><td><code>Customer Address</code></td><td>Address of the recipient</td><td>Text (250)</td></tr>
+<tr><td><code>Customer Address Recipient</code></td><td>Contact at the recipient address</td><td>Text (250)</td></tr>
+<tr><td><code>Billing Address</code></td><td>Billing address</td><td>Text (250)</td></tr>
+<tr><td><code>Billing Address Recipient</code></td><td>Contact at the billing address</td><td>Text (250)</td></tr>
+<tr><td><code>Shipping Address</code></td><td>Shipping address</td><td>Text (250)</td></tr>
+<tr><td><code>Shipping Address Recipient</code></td><td>Contact at the shipping address</td><td>Text (250)</td></tr>
+<tr><td><code>Sub Total</code></td><td>Subtotal</td><td>Decimal</td></tr>
+<tr><td><code>Total Discount</code></td><td>Total discount</td><td>Decimal</td></tr>
+<tr><td><code>Total VAT</code></td><td>Total VAT</td><td>Decimal</td></tr>
+<tr><td><code>Total</code></td><td>Total</td><td>Decimal</td></tr>
+<tr><td><code>Amount Due</code></td><td>Amount to pay</td><td>Decimal</td></tr>
+<tr><td><code>Previous Unpaid Balance</code></td><td>Previous unpaid balance</td><td>Decimal</td></tr>
+<tr><td><code>Currency Code</code></td><td>Currency code (blank: local currency)</td><td>Code (10)</td></tr>
+<tr><td><code>Remittance Address</code></td><td>Remittance address</td><td>Text (250)</td></tr>
+<tr><td><code>Remittance Address Recipient</code></td><td>Contact at the remittance address</td><td>Text (250)</td></tr>
+<tr><td><code>Service Address</code></td><td>Service address</td><td>Text (250)</td></tr>
+<tr><td><code>Service Address Recipient</code></td><td>Contact at the service address</td><td>Text (250)</td></tr>
+<tr><td><code>Service Start Date</code></td><td>Service start date</td><td>Date</td></tr>
+<tr><td><code>Service End Date</code></td><td>Service end date</td><td>Date</td></tr>
+<tr><td><code>Vendor VAT Id</code></td><td>VAT registration number of the vendor</td><td>Text (100)</td></tr>
+<tr><td><code>Customer VAT Id</code></td><td>VAT registration number of the recipient</td><td>Text (100)</td></tr>
+<tr><td><code>Payment Terms</code></td><td>Payment terms</td><td>Text (250)</td></tr>
+<tr><td><code>Customer GLN</code></td><td>GLN of the recipient</td><td>Text (13)</td></tr>
+<tr><td><code>Vendor GLN</code></td><td>GLN of the vendor</td><td>Text (13)</td></tr>
+<tr><td><code>Vendor External Id</code></td><td>External ID of the vendor</td><td>Text (250)</td></tr>
+<tr><td><code>Vendor Contact Name</code></td><td>Contact person at the vendor</td><td>Text (250)</td></tr>
+<tr><td><code>Posting Description</code></td><td>Description copied to the posted entries</td><td>Text (100)</td></tr>
+<tr><td><code>Applies-to Doc. No.</code></td><td>Number of the document to apply to</td><td>Text (100)</td></tr>
+<tr><td><code>Vendor Invoice No.</code></td><td>Invoice number of the vendor</td><td>Text (100)</td></tr>
+<tr><td><code>Several Invoices Referenced</code></td><td>Refers to more than one invoice</td><td>Boolean</td></tr>
+<tr><td><code>[BC] Vendor No.</code></td><td>Matched vendor</td><td>Code (20)</td></tr>
+<tr><td><code>[BC] Purchase Order No.</code></td><td>Matched purchase order</td><td>Code (20)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>E-Document Entry No.</code></td><td><a href="E_Document.html"><code>E-Document</code></a></td><td>Matches Entry No</td></tr>
+<tr><td><code>[BC] Vendor No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>[BC] Purchase Order No.</code></td><td><a href="Purchase_Header.html"><code>Purchase Header</code></a></td><td>Matches No.</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/22-e-belge.md#e-document-purchase-header">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/E_Document_Purchase_Header.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

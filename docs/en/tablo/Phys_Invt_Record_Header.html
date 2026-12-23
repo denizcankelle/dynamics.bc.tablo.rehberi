@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Phys. Invt. Record Header table: Physical inventory recording headers | Business Central</title>
+<meta name="description" content="Business Central table Phys. Invt. Record Header: Physical inventory recording headers. Descriptions and types of its 13 fields: Order No., Recording No., Description, Status, Comment, Person Responsible.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Phys_Invt_Record_Header.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Phys_Invt_Record_Header.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Phys_Invt_Record_Header.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Phys. Invt. Record Header", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Phys_Invt_Record_Header.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m7">Inventory</a></nav>
+<h1><code>Phys. Invt. Record Header</code> table</h1>
+<p>Physical inventory recording headers. Part of the Inventory module in the Business Central database.</p>
+<p class="not">Table number 5877. SQL name: <code>[COMPANY NAME$Phys_ Invt_ Record Header$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Phys_ Invt_ Record Header]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Order No., Recording No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Order No.</code></td><td>Number of the order it belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Recording No.</code></td><td>Physical inventory recording it belongs to</td><td>Integer</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Status</code></td><td>Stage the record is in (0 Open, 1 Finished)</td><td>Option</td></tr>
+<tr><td><code>Comment</code></td><td>Has comments; FlowField, not in SQL, calculated from Phys. Invt. Comment Line</td><td>Boolean</td></tr>
+<tr><td><code>Person Responsible</code></td><td>Employee in charge</td><td>Code (20)</td></tr>
+<tr><td><code>Allow Recording Without Order</code></td><td>Allow recording of items that are not on the order</td><td>Boolean</td></tr>
+<tr><td><code>Date Recorded</code></td><td>Date recorded</td><td>Date</td></tr>
+<tr><td><code>Time Recorded</code></td><td>Time recorded</td><td>Time</td></tr>
+<tr><td><code>Person Recorded</code></td><td>Person who did the count</td><td>Code (20)</td></tr>
+<tr><td><code>Recorded by User ID</code></td><td>User who entered the recording</td><td>Code (50)</td></tr>
+<tr><td><code>Location Code</code></td><td>Location (warehouse) code</td><td>Code (10)</td></tr>
+<tr><td><code>Bin Code</code></td><td>Bin (storage place) in the warehouse</td><td>Code (20)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Order No.</code></td><td><a href="Phys_Invt_Order_Header.html"><code>Phys. Invt. Order Header</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Person Responsible</code></td><td><a href="Employee.html"><code>Employee</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Person Recorded</code></td><td><a href="Employee.html"><code>Employee</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Recorded by User ID</code></td><td><a href="User.html"><code>User</code></a></td><td>Matches User Name</td></tr>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Bin Code</code></td><td><a href="Bin.html"><code>Bin</code></a></td><td>Matches Code; Location Code = Location Code</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Phys_Invt_Record_Line.html"><code>Phys. Invt. Record Line</code></a>, <a href="Phys_Invt_Comment_Line.html"><code>Phys. Invt. Comment Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/08-stok.md#phys-invt-record-header">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Phys_Invt_Record_Header.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

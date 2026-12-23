@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IC G/L Account table: Shared intercompany chart of accounts | Business Central</title>
+<meta name="description" content="Business Central table IC G/L Account: Shared intercompany chart of accounts. Descriptions and types of its 7 fields: No., Name, Account Type, Income/Balance, Blocked, Map-to G/L Acc. No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/IC_G_L_Account.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/IC_G_L_Account.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/IC_G_L_Account.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "IC G/L Account", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/IC_G_L_Account.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m18">Intercompany Transactions and Consolidation</a></nav>
+<h1><code>IC G/L Account</code> table</h1>
+<p>Shared intercompany chart of accounts. Part of the Intercompany Transactions and Consolidation module in the Business Central database.</p>
+<p class="not">Table number 410. SQL name: <code>[COMPANY NAME$IC G_L Account$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$IC G_L Account]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Number that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Name</code></td><td>Name shown for the record</td><td>Text (100)</td></tr>
+<tr><td><code>Account Type</code></td><td>Account type (0 Posting, 1 Heading, 2 Total, 3 Begin-Total, 4 End-Total)</td><td>Enum</td></tr>
+<tr><td><code>Income/Balance</code></td><td>Income statement or balance sheet account (0 Income Statement, 1 Balance Sheet)</td><td>Enum</td></tr>
+<tr><td><code>Blocked</code></td><td>Not allowed to be used in new transactions</td><td>Boolean</td></tr>
+<tr><td><code>Map-to G/L Acc. No.</code></td><td>Mapped G/L account number</td><td>Code (20)</td></tr>
+<tr><td><code>Indentation</code></td><td>Indentation level</td><td>Integer</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Map-to G/L Acc. No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="G_L_Account.html"><code>G/L Account</code></a>, <a href="Gen_Journal_Line.html"><code>Gen. Journal Line</code></a>, <a href="Posted_Gen_Journal_Line.html"><code>Posted Gen. Journal Line</code></a>, <a href="Standard_General_Journal_Line.html"><code>Standard General Journal Line</code></a>, <a href="Resource.html"><code>Resource</code></a>, <a href="IC_Inbox_Jnl_Line.html"><code>IC Inbox Jnl. Line</code></a>, <a href="IC_Outbox_Jnl_Line.html"><code>IC Outbox Jnl. Line</code></a>, <a href="IC_Inbox_Sales_Line.html"><code>IC Inbox Sales Line</code></a>, <a href="IC_Inbox_Purchase_Line.html"><code>IC Inbox Purchase Line</code></a>, <a href="IC_Outbox_Sales_Line.html"><code>IC Outbox Sales Line</code></a>, <a href="IC_Outbox_Purchase_Line.html"><code>IC Outbox Purchase Line</code></a>, <a href="Handled_IC_Inbox_Jnl_Line.html"><code>Handled IC Inbox Jnl. Line</code></a>, <a href="Handled_IC_Inbox_Sales_Line.html"><code>Handled IC Inbox Sales Line</code></a>, <a href="Handled_IC_Inbox_Purch_Line.html"><code>Handled IC Inbox Purch. Line</code></a>, <a href="Handled_IC_Outbox_Jnl_Line.html"><code>Handled IC Outbox Jnl. Line</code></a>, <a href="Handled_IC_Outbox_Sales_Line.html"><code>Handled IC Outbox Sales Line</code></a>, <a href="Handled_IC_Outbox_Purch_Line.html"><code>Handled IC Outbox Purch. Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/19-sirketler-arasi.md#ic-gl-account">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/IC_G_L_Account.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

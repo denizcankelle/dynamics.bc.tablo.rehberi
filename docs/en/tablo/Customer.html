@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Customer table: Customer card | Business Central</title>
+<meta name="description" content="Business Central table Customer: Customer card. Descriptions and types of its 176 fields: No., Name, Search Name, Name 2, Address, Address 2.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Customer.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Customer.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Customer.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Customer", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Customer.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m1">Customers and Receivables</a></nav>
+<h1><code>Customer</code> table</h1>
+<p>Customer card. Part of the Customers and Receivables module in the Business Central database.</p>
+<p class="not">Table number 18. SQL name: <code>[COMPANY NAME$Customer$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Customer]</code> in NAV (if that version has it).</p>
+<p class="not">The balance (<code>Balance (LCY)</code>) is a FlowField and has no SQL column. Sum <code>Amount (LCY)</code> in <code>Detailed Cust. Ledg. Entry</code> to get it.</p>
+<p class="not">Fields added by official extensions are at the end of the list; they exist only if the extension is installed. In SQL, the app ID is appended to the column name: E-Document Core <code>$e1d97edc-c239-46b4-8d84-6368bdf67c8b</code>; Subscription Billing <code>$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c</code>; Intrastat Core <code>$70912191-3c4c-49fc-a1de-bc6ea1ac9da6</code>.</p>
+<p>Primary key: <code>No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Number of the customer card</td><td>Code (20)</td></tr>
+<tr><td><code>Name</code></td><td>Name shown for the record</td><td>Text (100)</td></tr>
+<tr><td><code>Search Name</code></td><td>Alternative name used when searching</td><td>Code (100)</td></tr>
+<tr><td><code>Name 2</code></td><td>Second name line</td><td>Text (50)</td></tr>
+<tr><td><code>Address</code></td><td>Street address</td><td>Text (100)</td></tr>
+<tr><td><code>Address 2</code></td><td>Second address line</td><td>Text (50)</td></tr>
+<tr><td><code>City</code></td><td>City in the address</td><td>Text (30)</td></tr>
+<tr><td><code>Contact</code></td><td>Name of the contact person</td><td>Text (100)</td></tr>
+<tr><td><code>Phone No.</code></td><td>Phone</td><td>Text (30)</td></tr>
+<tr><td><code>Telex No.</code></td><td>Telex number (old field)</td><td>Text (20)</td></tr>
+<tr><td><code>Document Sending Profile</code></td><td>How documents are sent: printer, email, e-document</td><td>Code (20)</td></tr>
+<tr><td><code>Ship-to Code</code></td><td>Ship-to address code</td><td>Code (10)</td></tr>
+<tr><td><code>Our Account No.</code></td><td>Our account number with the other party</td><td>Text (20)</td></tr>
+<tr><td><code>Territory Code</code></td><td>Sales territory it belongs to</td><td>Code (10)</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td>Value code of global dimension 1</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td>Value code of global dimension 2</td><td>Code (20)</td></tr>
+<tr><td><code>Chain Name</code></td><td>Chain name</td><td>Code (10)</td></tr>
+<tr><td><code>Budgeted Amount</code></td><td>Amount planned in the budget</td><td>Decimal</td></tr>
+<tr><td><code>Credit Limit (LCY)</code></td><td>Credit limit, in local currency</td><td>Decimal</td></tr>
+<tr><td><code>Customer Posting Group</code></td><td>Group that decides the receivables account</td><td>Code (20)</td></tr>
+<tr><td><code>Currency Code</code></td><td>Currency code (blank: local currency)</td><td>Code (10)</td></tr>
+<tr><td><code>Customer Price Group</code></td><td>Price group that decides which sales prices apply</td><td>Code (10)</td></tr>
+<tr><td><code>Language Code</code></td><td>Language used for texts and documents</td><td>Code (10)</td></tr>
+<tr><td><code>Registration Number</code></td><td>Official registration number of the company</td><td>Text (50)</td></tr>
+<tr><td><code>Statistics Group</code></td><td>Group used in statistics</td><td>Integer</td></tr>
+<tr><td><code>Payment Terms Code</code></td><td>Terms that set the due date and payment discount</td><td>Code (10)</td></tr>
+<tr><td><code>Fin. Charge Terms Code</code></td><td>Finance charge terms code</td><td>Code (10)</td></tr>
+<tr><td><code>Salesperson Code</code></td><td>Salesperson responsible</td><td>Code (20)</td></tr>
+<tr><td><code>Shipment Method Code</code></td><td>Delivery terms (Incoterms) code</td><td>Code (10)</td></tr>
+<tr><td><code>Shipping Agent Code</code></td><td>Carrier that ships the goods</td><td>Code (10)</td></tr>
+<tr><td><code>Place of Export</code></td><td>Place of export</td><td>Code (20)</td></tr>
+<tr><td><code>Invoice Disc. Code</code></td><td>Invoice discount code</td><td>Code (20)</td></tr>
+<tr><td><code>Customer Disc. Group</code></td><td>Customer discount group</td><td>Code (20)</td></tr>
+<tr><td><code>Country/Region Code</code></td><td>Country or region in the address</td><td>Code (10)</td></tr>
+<tr><td><code>Collection Method</code></td><td>Collection method</td><td>Code (20)</td></tr>
+<tr><td><code>Amount</code></td><td>Amount, usually in the document currency</td><td>Decimal</td></tr>
+<tr><td><code>Comment</code></td><td>Has comments; FlowField, not in SQL, calculated from Comment Line</td><td>Boolean</td></tr>
+<tr><td><code>Blocked</code></td><td>Not allowed to be used in new transactions (0 blank, 1 Ship, 2 Invoice, 3 All)</td><td>Enum</td></tr>
+<tr><td><code>Invoice Copies</code></td><td>Number of invoice copies; to be removed</td><td>Integer</td></tr>
+<tr><td><code>Last Statement No.</code></td><td>Number of the last statement</td><td>Integer</td></tr>
+<tr><td><code>Print Statements</code></td><td>Whether statements are printed</td><td>Boolean</td></tr>
+<tr><td><code>Bill-to Customer No.</code></td><td>Number of the customer that is billed</td><td>Code (20)</td></tr>
+<tr><td><code>Priority</code></td><td>Order of importance</td><td>Integer</td></tr>
+<tr><td><code>Payment Method Code</code></td><td>How it is paid: cash, bank transfer, check</td><td>Code (10)</td></tr>
+<tr><td><code>Format Region</code></td><td>Region for number and date formats</td><td>Text (80)</td></tr>
+<tr><td><code>First Transaction Date</code></td><td>Date of the first transaction; FlowField, not in SQL, calculated from Cust. Ledger Entry</td><td>Date</td></tr>
+<tr><td><code>Last Modified Date Time</code></td><td>Date and time last changed</td><td>DateTime</td></tr>
+<tr><td><code>Last Date Modified</code></td><td>Date last changed</td><td>Date</td></tr>
+<tr><td><code>Date Filter</code></td><td>Date filter; FlowFilter, not in SQL</td><td>Date</td></tr>
+<tr><td><code>Global Dimension 1 Filter</code></td><td>Filter on global dimension 1; FlowFilter, not in SQL</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 2 Filter</code></td><td>Filter on global dimension 2; FlowFilter, not in SQL</td><td>Code (20)</td></tr>
+<tr><td><code>Balance</code></td><td>Balance; FlowField, not in SQL, calculated from Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Balance (LCY)</code></td><td>Balance, in local currency; FlowField, not in SQL, calculated from Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Net Change</code></td><td>Net change in the period; FlowField, not in SQL, calculated from Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Net Change (LCY)</code></td><td>Net change in the period, in local currency; FlowField, not in SQL, calculated from Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Sales (LCY)</code></td><td>Sales amount, in local currency; FlowField, not in SQL, calculated from Cust. Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Profit (LCY)</code></td><td>Profit, in local currency; FlowField, not in SQL, calculated from Cust. Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Inv. Discounts (LCY)</code></td><td>Invoice discounts, in local currency; FlowField, not in SQL, calculated from Cust. Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Pmt. Discounts (LCY)</code></td><td>Payment discounts, in local currency; FlowField, not in SQL, calculated from Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Balance Due</code></td><td>Balance due; FlowField, not in SQL, calculated from Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Balance Due (LCY)</code></td><td>Balance due, in local currency; FlowField, not in SQL, calculated from Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Payments</code></td><td>Payments; FlowField, not in SQL, calculated from Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Invoice Amounts</code></td><td>Invoice amounts; FlowField, not in SQL, calculated from Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Cr. Memo Amounts</code></td><td>Amounts of credit memos; FlowField, not in SQL, calculated from Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Finance Charge Memo Amounts</code></td><td>Amount of finance charge memos; FlowField, not in SQL, calculated from Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Payments (LCY)</code></td><td>Payments, in local currency; FlowField, not in SQL, calculated from Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Inv. Amounts (LCY)</code></td><td>Invoice amounts, in local currency; FlowField, not in SQL, calculated from Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Cr. Memo Amounts (LCY)</code></td><td>Amounts of credit memos, in local currency; FlowField, not in SQL, calculated from Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Fin. Charge Memo Amounts (LCY)</code></td><td>Amount of finance charge memos, in local currency; FlowField, not in SQL, calculated from Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Outstanding Orders</code></td><td>Amount on open orders; FlowField, not in SQL, calculated from Sales Line</td><td>Decimal</td></tr>
+<tr><td><code>Shipped Not Invoiced</code></td><td>Amount shipped but not invoiced; FlowField, not in SQL, calculated from Sales Line</td><td>Decimal</td></tr>
+<tr><td><code>Application Method</code></td><td>Application method (0 Manual, 1 Apply to Oldest)</td><td>Enum</td></tr>
+<tr><td><code>Prices Including VAT</code></td><td>Prices include VAT</td><td>Boolean</td></tr>
+<tr><td><code>Location Code</code></td><td>Location (warehouse) code</td><td>Code (10)</td></tr>
+<tr><td><code>Fax No.</code></td><td>Fax</td><td>Text (30)</td></tr>
+<tr><td><code>Telex Answer Back</code></td><td>Telex answer back code</td><td>Text (20)</td></tr>
+<tr><td><code>VAT Registration No.</code></td><td>VAT registration number (tax number)</td><td>Text (20)</td></tr>
+<tr><td><code>Combine Shipments</code></td><td>Combine shipments in one invoice</td><td>Boolean</td></tr>
+<tr><td><code>Gen. Bus. Posting Group</code></td><td>General business posting group</td><td>Code (20)</td></tr>
+<tr><td><code>GLN</code></td><td>Global Location Number (GLN)</td><td>Code (13)</td></tr>
+<tr><td><code>Post Code</code></td><td>Postal code</td><td>Code (20)</td></tr>
+<tr><td><code>County</code></td><td>County or state</td><td>Text (30)</td></tr>
+<tr><td><code>EORI Number</code></td><td>EORI (customs) number</td><td>Text (40)</td></tr>
+<tr><td><code>Use GLN in Electronic Document</code></td><td>Use the GLN in electronic documents</td><td>Boolean</td></tr>
+<tr><td><code>Debit Amount</code></td><td>Amount if the entry is a debit; FlowField, not in SQL, calculated from Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Credit Amount</code></td><td>Amount if the entry is a credit; FlowField, not in SQL, calculated from Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Debit Amount (LCY)</code></td><td>Debit amount, in local currency; FlowField, not in SQL, calculated from Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Credit Amount (LCY)</code></td><td>Credit amount, in local currency; FlowField, not in SQL, calculated from Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>E-Mail</code></td><td>Email address</td><td>Text (80)</td></tr>
+<tr><td><code>Home Page</code></td><td>Website</td><td>Text (255)</td></tr>
+<tr><td><code>Reminder Terms Code</code></td><td>Terms that decide when reminders are sent</td><td>Code (10)</td></tr>
+<tr><td><code>Reminder Amounts</code></td><td>Reminder amounts; FlowField, not in SQL, calculated from Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Reminder Amounts (LCY)</code></td><td>Reminder amounts, in local currency; FlowField, not in SQL, calculated from Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>No. Series</code></td><td>Number series the number was taken from</td><td>Code (20)</td></tr>
+<tr><td><code>Tax Area Code</code></td><td>Sales tax area (US and Canada)</td><td>Code (20)</td></tr>
+<tr><td><code>Tax Liable</code></td><td>Whether it is liable for sales tax</td><td>Boolean</td></tr>
+<tr><td><code>VAT Bus. Posting Group</code></td><td>VAT business posting group</td><td>Code (20)</td></tr>
+<tr><td><code>Currency Filter</code></td><td>Filter on currencies; FlowFilter, not in SQL</td><td>Code (10)</td></tr>
+<tr><td><code>Outstanding Orders (LCY)</code></td><td>Amount on open orders, in local currency; FlowField, not in SQL, calculated from Sales Line</td><td>Decimal</td></tr>
+<tr><td><code>Shipped Not Invoiced (LCY)</code></td><td>Amount shipped but not invoiced, in local currency; FlowField, not in SQL, calculated from Sales Line</td><td>Decimal</td></tr>
+<tr><td><code>Reserve</code></td><td>Reservation setting (0 Never, 1 Optional, 2 Always)</td><td>Enum</td></tr>
+<tr><td><code>Block Payment Tolerance</code></td><td>Block payment tolerance</td><td>Boolean</td></tr>
+<tr><td><code>Pmt. Disc. Tolerance (LCY)</code></td><td>Payment discount tolerance, in local currency; FlowField, not in SQL, calculated from Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Pmt. Tolerance (LCY)</code></td><td>Payment tolerance, in local currency; FlowField, not in SQL, calculated from Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>IC Partner Code</code></td><td>Intercompany partner code</td><td>Code (20)</td></tr>
+<tr><td><code>Refunds</code></td><td>Refunds; FlowField, not in SQL, calculated from Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Refunds (LCY)</code></td><td>Refunds, in local currency; FlowField, not in SQL, calculated from Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Other Amounts</code></td><td>Other amounts; FlowField, not in SQL, calculated from Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Other Amounts (LCY)</code></td><td>Other amounts, in local currency; FlowField, not in SQL, calculated from Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Prepayment %</code></td><td>Prepayment percentage</td><td>Decimal</td></tr>
+<tr><td><code>Outstanding Invoices (LCY)</code></td><td>Amount of unposted invoices, in local currency; FlowField, not in SQL, calculated from Sales Line</td><td>Decimal</td></tr>
+<tr><td><code>Outstanding Invoices</code></td><td>Amount of unposted invoices; FlowField, not in SQL, calculated from Sales Line</td><td>Decimal</td></tr>
+<tr><td><code>Bill-to No. Of Archived Doc.</code></td><td>Bill-to customer: number of archived documents; FlowField, not in SQL, calculated from Sales Header Archive</td><td>Integer</td></tr>
+<tr><td><code>Sell-to No. Of Archived Doc.</code></td><td>Sell-to customer: number of archived documents; FlowField, not in SQL, calculated from Sales Header Archive</td><td>Integer</td></tr>
+<tr><td><code>Partner Type</code></td><td>Partner type (0 blank, 1 Company, 2 Person)</td><td>Enum</td></tr>
+<tr><td><code>Intrastat Partner Type</code></td><td>Intrastat partner type (0 blank, 1 Company, 2 Person)</td><td>Enum</td></tr>
+<tr><td><code>Exclude from Pmt. Practices</code></td><td>Excluded from the payment practices report</td><td>Boolean</td></tr>
+<tr><td><code>Image</code></td><td>Image (media)</td><td>Media</td></tr>
+<tr><td><code>Privacy Blocked</code></td><td>Blocked for privacy reasons</td><td>Boolean</td></tr>
+<tr><td><code>Disable Search by Name</code></td><td>Turn off search by name</td><td>Boolean</td></tr>
+<tr><td><code>Allow Multiple Posting Groups</code></td><td>Lets one card use more than one posting group</td><td>Boolean</td></tr>
+<tr><td><code>Preferred Bank Account Code</code></td><td>Code of the preferred bank account</td><td>Code (20)</td></tr>
+<tr><td><code>Coupled to Dataverse</code></td><td>Coupled to Dataverse; FlowField, not in SQL, calculated from CRM Integration Record</td><td>Boolean</td></tr>
+<tr><td><code>Cash Flow Payment Terms Code</code></td><td>Payment terms code for cash flow</td><td>Code (10)</td></tr>
+<tr><td><code>Primary Contact No.</code></td><td>Number of the primary contact</td><td>Code (20)</td></tr>
+<tr><td><code>Contact Type</code></td><td>Contact type (0 Company, 1 Person)</td><td>Enum</td></tr>
+<tr><td><code>Mobile Phone No.</code></td><td>Mobile phone</td><td>Text (30)</td></tr>
+<tr><td><code>Responsibility Center</code></td><td>Branch or unit responsible for the record</td><td>Code (10)</td></tr>
+<tr><td><code>Shipping Advice</code></td><td>Shipping advice (0 Partial, 1 Complete)</td><td>Enum</td></tr>
+<tr><td><code>Shipping Time</code></td><td>Time from shipment to delivery</td><td>DateFormula</td></tr>
+<tr><td><code>Shipping Agent Service Code</code></td><td>Service level of the carrier, such as overnight</td><td>Code (10)</td></tr>
+<tr><td><code>Price Calculation Method</code></td><td>Price calculation method (0 blank, 1 Lowest Price)</td><td>Enum</td></tr>
+<tr><td><code>Allow Line Disc.</code></td><td>Allow line discount</td><td>Boolean</td></tr>
+<tr><td><code>No. of Quotes</code></td><td>Number of quotes; FlowField, not in SQL, calculated from Sales Header</td><td>Integer</td></tr>
+<tr><td><code>No. of Blanket Orders</code></td><td>Number of blanket orders; FlowField, not in SQL, calculated from Sales Header</td><td>Integer</td></tr>
+<tr><td><code>No. of Orders</code></td><td>Number of orders; FlowField, not in SQL, calculated from Sales Header</td><td>Integer</td></tr>
+<tr><td><code>No. of Invoices</code></td><td>Number of invoices; FlowField, not in SQL, calculated from Sales Header</td><td>Integer</td></tr>
+<tr><td><code>No. of Return Orders</code></td><td>Number of return orders; FlowField, not in SQL, calculated from Sales Header</td><td>Integer</td></tr>
+<tr><td><code>No. of Credit Memos</code></td><td>Number of credit memos; FlowField, not in SQL, calculated from Sales Header</td><td>Integer</td></tr>
+<tr><td><code>No. of Pstd. Shipments</code></td><td>Number of posted shipments; FlowField, not in SQL, calculated from Sales Shipment Header</td><td>Integer</td></tr>
+<tr><td><code>No. of Pstd. Invoices</code></td><td>Number of posted invoices; FlowField, not in SQL, calculated from Sales Invoice Header</td><td>Integer</td></tr>
+<tr><td><code>No. of Pstd. Return Receipts</code></td><td>Number of posted return receipts; FlowField, not in SQL, calculated from Return Receipt Header</td><td>Integer</td></tr>
+<tr><td><code>No. of Pstd. Credit Memos</code></td><td>Number of posted credit memos; FlowField, not in SQL, calculated from Sales Cr.Memo Header</td><td>Integer</td></tr>
+<tr><td><code>No. of Ship-to Addresses</code></td><td>Number of ship-to addresses; FlowField, not in SQL, calculated from Ship-to Address</td><td>Integer</td></tr>
+<tr><td><code>Bill-To No. of Quotes</code></td><td>Number of quotes as bill-to customer; FlowField, not in SQL, calculated from Sales Header</td><td>Integer</td></tr>
+<tr><td><code>Bill-To No. of Blanket Orders</code></td><td>Number of blanket orders as bill-to customer; FlowField, not in SQL, calculated from Sales Header</td><td>Integer</td></tr>
+<tr><td><code>Bill-To No. of Orders</code></td><td>Number of orders as bill-to customer; FlowField, not in SQL, calculated from Sales Header</td><td>Integer</td></tr>
+<tr><td><code>Bill-To No. of Invoices</code></td><td>Number of invoices as bill-to customer; FlowField, not in SQL, calculated from Sales Header</td><td>Integer</td></tr>
+<tr><td><code>Bill-To No. of Return Orders</code></td><td>Number of return orders as bill-to customer; FlowField, not in SQL, calculated from Sales Header</td><td>Integer</td></tr>
+<tr><td><code>Bill-To No. of Credit Memos</code></td><td>Number of credit memos as bill-to customer; FlowField, not in SQL, calculated from Sales Header</td><td>Integer</td></tr>
+<tr><td><code>Bill-To No. of Pstd. Shipments</code></td><td>Number of posted shipments as bill-to customer; FlowField, not in SQL, calculated from Sales Shipment Header</td><td>Integer</td></tr>
+<tr><td><code>Bill-To No. of Pstd. Invoices</code></td><td>Number of posted invoices as bill-to customer; FlowField, not in SQL, calculated from Sales Invoice Header</td><td>Integer</td></tr>
+<tr><td><code>Bill-To No. of Pstd. Return R.</code></td><td>Number of posted return receipts as bill-to customer; FlowField, not in SQL, calculated from Return Receipt Header</td><td>Integer</td></tr>
+<tr><td><code>Bill-To No. of Pstd. Cr. Memos</code></td><td>Number of posted credit memos as bill-to customer; FlowField, not in SQL, calculated from Sales Cr.Memo Header</td><td>Integer</td></tr>
+<tr><td><code>Base Calendar Code</code></td><td>Calendar that defines working days</td><td>Code (10)</td></tr>
+<tr><td><code>Copy Sell-to Addr. to Qte From</code></td><td>Where the customer address on quotes is copied from (0 Company, 1 Person)</td><td>Enum</td></tr>
+<tr><td><code>Validate EU Vat Reg. No.</code></td><td>Validate the EU VAT registration number</td><td>Boolean</td></tr>
+<tr><td><code>Currency Id</code></td><td>SystemId of the currency</td><td>Guid</td></tr>
+<tr><td><code>Payment Terms Id</code></td><td>SystemId of the payment terms</td><td>Guid</td></tr>
+<tr><td><code>Shipment Method Id</code></td><td>SystemId of the shipment method</td><td>Guid</td></tr>
+<tr><td><code>Payment Method Id</code></td><td>SystemId of the payment method</td><td>Guid</td></tr>
+<tr><td><code>Tax Area ID</code></td><td>SystemId of the tax area</td><td>Guid</td></tr>
+<tr><td><code>Contact ID</code></td><td>SystemId of the contact</td><td>Guid</td></tr>
+<tr><td><code>Contact Graph Id</code></td><td>Microsoft Graph ID of the contact</td><td>Text (250)</td></tr>
+<tr><td><code>Service Zone Code</code></td><td>Geographic service area</td><td>Code (10)</td></tr>
+<tr><td><code>Contract Gain/Loss Amount</code></td><td>Contract gain/loss amount; FlowField, not in SQL, calculated from Contract Gain/Loss Entry</td><td>Decimal</td></tr>
+<tr><td><code>Ship-to Filter</code></td><td>Ship-to address: filter; FlowFilter, not in SQL</td><td>Code (10)</td></tr>
+<tr><td><code>Outstanding Serv. Orders (LCY)</code></td><td>Open service orders, in local currency; FlowField, not in SQL, calculated from Service Line</td><td>Decimal</td></tr>
+<tr><td><code>Serv Shipped Not Invoiced(LCY)</code></td><td>Service shipped but not invoiced, in local currency; FlowField, not in SQL, calculated from Service Line</td><td>Decimal</td></tr>
+<tr><td><code>Outstanding Serv.Invoices(LCY)</code></td><td>Unposted service invoices, in local currency; FlowField, not in SQL, calculated from Service Line</td><td>Decimal</td></tr>
+<tr><td><code>Combine Service Shipments</code></td><td>Combine service shipments in one invoice</td><td>Boolean</td></tr>
+<tr><td><code>Use Reg. No. in E-Document</code></td><td>Use the registration number in e-documents; added by E-Document Core</td><td>Boolean</td></tr>
+<tr><td><code>Cust. Subscription Contracts</code></td><td>Number of customer subscription contracts; FlowField, not in SQL, calculated from Customer Subscription Contract; added by Subscription Billing</td><td>Integer</td></tr>
+<tr><td><code>Default Trans. Type</code></td><td>Default transaction type (Intrastat); added by Intrastat Core</td><td>Code (10)</td></tr>
+<tr><td><code>Default Trans. Type - Return</code></td><td>Default transaction type for returns (Intrastat); added by Intrastat Core</td><td>Code (10)</td></tr>
+<tr><td><code>Def. Transport Method</code></td><td>Default transport method; added by Intrastat Core</td><td>Code (10)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>City</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>Matches City; when Country/Region Code = &#x27;&#x27;</td></tr>
+<tr><td><code>Document Sending Profile</code></td><td><a href="Document_Sending_Profile.html"><code>Document Sending Profile</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Ship-to Code</code></td><td><a href="Ship_to_Address.html"><code>Ship-to Address</code></a></td><td>Matches Code; Customer No. = No.</td></tr>
+<tr><td><code>Territory Code</code></td><td><a href="Territory.html"><code>Territory</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 1</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 2</td></tr>
+<tr><td><code>Customer Posting Group</code></td><td><a href="Customer_Posting_Group.html"><code>Customer Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Customer Price Group</code></td><td><a href="Customer_Price_Group.html"><code>Customer Price Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Language Code</code></td><td><a href="Language.html"><code>Language</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Payment Terms Code</code></td><td><a href="Payment_Terms.html"><code>Payment Terms</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Fin. Charge Terms Code</code></td><td><a href="Finance_Charge_Terms.html"><code>Finance Charge Terms</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Salesperson Code</code></td><td><a href="Salesperson_Purchaser.html"><code>Salesperson/Purchaser</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Shipment Method Code</code></td><td><a href="Shipment_Method.html"><code>Shipment Method</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Shipping Agent Code</code></td><td><a href="Shipping_Agent.html"><code>Shipping Agent</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Invoice Disc. Code</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Customer Disc. Group</code></td><td><a href="Customer_Discount_Group.html"><code>Customer Discount Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Bill-to Customer No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Payment Method Code</code></td><td><a href="Payment_Method.html"><code>Payment Method</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Gen. Bus. Posting Group</code></td><td><a href="Gen_Business_Posting_Group.html"><code>Gen. Business Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Post Code</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>Matches the key; when Country/Region Code = &#x27;&#x27;</td></tr>
+<tr><td><code>Reminder Terms Code</code></td><td><a href="Reminder_Terms.html"><code>Reminder Terms</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Tax Area Code</code></td><td><a href="Tax_Area.html"><code>Tax Area</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>VAT Bus. Posting Group</code></td><td><a href="VAT_Business_Posting_Group.html"><code>VAT Business Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>IC Partner Code</code></td><td><a href="IC_Partner.html"><code>IC Partner</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Preferred Bank Account Code</code></td><td><a href="Customer_Bank_Account.html"><code>Customer Bank Account</code></a></td><td>Matches Code; Customer No. = No.</td></tr>
+<tr><td><code>Cash Flow Payment Terms Code</code></td><td><a href="Payment_Terms.html"><code>Payment Terms</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Primary Contact No.</code></td><td><a href="Contact.html"><code>Contact</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Responsibility Center</code></td><td><a href="Responsibility_Center.html"><code>Responsibility Center</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Shipping Agent Service Code</code></td><td><a href="Shipping_Agent_Services.html"><code>Shipping Agent Services</code></a></td><td>Matches Code; Shipping Agent Code = Shipping Agent Code</td></tr>
+<tr><td><code>Base Calendar Code</code></td><td><a href="Base_Calendar.html"><code>Base Calendar</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Currency Id</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Matches SystemId</td></tr>
+<tr><td><code>Payment Terms Id</code></td><td><a href="Payment_Terms.html"><code>Payment Terms</code></a></td><td>Matches SystemId</td></tr>
+<tr><td><code>Shipment Method Id</code></td><td><a href="Shipment_Method.html"><code>Shipment Method</code></a></td><td>Matches SystemId</td></tr>
+<tr><td><code>Payment Method Id</code></td><td><a href="Payment_Method.html"><code>Payment Method</code></a></td><td>Matches SystemId</td></tr>
+<tr><td><code>Service Zone Code</code></td><td><a href="Service_Zone.html"><code>Service Zone</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Default Trans. Type</code></td><td><a href="Transaction_Type.html"><code>Transaction Type</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Default Trans. Type - Return</code></td><td><a href="Transaction_Type.html"><code>Transaction Type</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Def. Transport Method</code></td><td><a href="Transport_Method.html"><code>Transport Method</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="G_L_Entry.html"><code>G/L Entry</code></a>, <a href="Gen_Journal_Line.html"><code>Gen. Journal Line</code></a>, <a href="Gen_Journal_Batch.html"><code>Gen. Journal Batch</code></a>, <a href="Gen_Journal_Template.html"><code>Gen. Journal Template</code></a>, <a href="Posted_Gen_Journal_Batch.html"><code>Posted Gen. Journal Batch</code></a>, <a href="Posted_Gen_Journal_Line.html"><code>Posted Gen. Journal Line</code></a>, <a href="Standard_General_Journal_Line.html"><code>Standard General Journal Line</code></a>, <a href="Reversal_Entry.html"><code>Reversal Entry</code></a>, <a href="Default_Dimension.html"><code>Default Dimension</code></a>, <a href="Exch_Rate_Adjmt_Ledg_Entry.html"><code>Exch. Rate Adjmt. Ledg. Entry</code></a>, <a href="Cust_Ledger_Entry.html"><code>Cust. Ledger Entry</code></a>, <a href="Detailed_Cust_Ledg_Entry.html"><code>Detailed Cust. Ledg. Entry</code></a>, <a href="Customer_Bank_Account.html"><code>Customer Bank Account</code></a>, <a href="Ship_to_Address.html"><code>Ship-to Address</code></a>, <a href="Customer_Templ_.html"><code>Customer Templ.</code></a>, <a href="Reminder_Header.html"><code>Reminder Header</code></a>, <a href="Issued_Reminder_Header.html"><code>Issued Reminder Header</code></a>, <a href="Reminder_Fin_Charge_Entry.html"><code>Reminder/Fin. Charge Entry</code></a>, <a href="Finance_Charge_Memo_Header.html"><code>Finance Charge Memo Header</code></a>, <a href="Issued_Fin_Charge_Memo_Header.html"><code>Issued Fin. Charge Memo Header</code></a>, <a href="Vendor_Ledger_Entry.html"><code>Vendor Ledger Entry</code></a>, <a href="Bank_Account_Ledger_Entry.html"><code>Bank Account Ledger Entry</code></a>, <a href="Check_Ledger_Entry.html"><code>Check Ledger Entry</code></a>, <a href="Bank_Acc_Reconciliation_Line.html"><code>Bank Acc. Reconciliation Line</code></a>, <a href="Applied_Payment_Entry.html"><code>Applied Payment Entry</code></a>, <a href="Posted_Payment_Recon_Line.html"><code>Posted Payment Recon. Line</code></a>, <a href="Text_to_Account_Mapping.html"><code>Text-to-Account Mapping</code></a>, <a href="Credit_Transfer_Entry.html"><code>Credit Transfer Entry</code></a>, <a href="Direct_Debit_Collection_Entry.html"><code>Direct Debit Collection Entry</code></a>, <a href="SEPA_Direct_Debit_Mandate.html"><code>SEPA Direct Debit Mandate</code></a>, <a href="Sales_Header.html"><code>Sales Header</code></a>, <a href="Sales_Line.html"><code>Sales Line</code></a>, <a href="Sales_Shipment_Header.html"><code>Sales Shipment Header</code></a>, <a href="Sales_Shipment_Line.html"><code>Sales Shipment Line</code></a>, <a href="Sales_Invoice_Header.html"><code>Sales Invoice Header</code></a>, <a href="Sales_Invoice_Line.html"><code>Sales Invoice Line</code></a>, <a href="Sales_Cr_Memo_Header.html"><code>Sales Cr.Memo Header</code></a>, <a href="Sales_Cr_Memo_Line.html"><code>Sales Cr.Memo Line</code></a>, <a href="Return_Receipt_Header.html"><code>Return Receipt Header</code></a>, <a href="Return_Receipt_Line.html"><code>Return Receipt Line</code></a>, <a href="Sales_Header_Archive.html"><code>Sales Header Archive</code></a>, <a href="Sales_Line_Archive.html"><code>Sales Line Archive</code></a>, <a href="Standard_Customer_Sales_Code.html"><code>Standard Customer Sales Code</code></a>, <a href="Sales_Prepayment_.html"><code>Sales Prepayment %</code></a>, <a href="Purchase_Header.html"><code>Purchase Header</code></a>, <a href="Purch_Rcpt_Header.html"><code>Purch. Rcpt. Header</code></a>, <a href="Purch_Inv_Header.html"><code>Purch. Inv. Header</code></a>, <a href="Purch_Cr_Memo_Hdr_.html"><code>Purch. Cr. Memo Hdr.</code></a>, <a href="Return_Shipment_Header.html"><code>Return Shipment Header</code></a>, <a href="Purchase_Header_Archive.html"><code>Purchase Header Archive</code></a>, <a href="Price_List_Header.html"><code>Price List Header</code></a>, <a href="Price_List_Line.html"><code>Price List Line</code></a>, <a href="Price_Worksheet_Line.html"><code>Price Worksheet Line</code></a>, <a href="Dtld_Price_Calculation_Setup.html"><code>Dtld. Price Calculation Setup</code></a>, <a href="Sales_Price.html"><code>Sales Price</code></a>, <a href="Sales_Line_Discount.html"><code>Sales Line Discount</code></a>, <a href="Sales_Price_Worksheet.html"><code>Sales Price Worksheet</code></a>, <a href="Item_Ledger_Entry.html"><code>Item Ledger Entry</code></a>, <a href="Value_Entry.html"><code>Value Entry</code></a>, <a href="Item_Journal_Line.html"><code>Item Journal Line</code></a>, <a href="Item_Reference.html"><code>Item Reference</code></a>, <a href="Item_Budget_Entry.html"><code>Item Budget Entry</code></a>, <a href="Item_Analysis_View_Entry.html"><code>Item Analysis View Entry</code></a>, <a href="Item_Analysis_View_Budg_Entry.html"><code>Item Analysis View Budg. Entry</code></a>, <a href="Analysis_Line.html"><code>Analysis Line</code></a>, <a href="Warehouse_Shipment_Line.html"><code>Warehouse Shipment Line</code></a>, <a href="Posted_Whse_Shipment_Line.html"><code>Posted Whse. Shipment Line</code></a>, <a href="Warehouse_Activity_Header.html"><code>Warehouse Activity Header</code></a>, <a href="Warehouse_Activity_Line.html"><code>Warehouse Activity Line</code></a>, <a href="Registered_Whse_Activity_Line.html"><code>Registered Whse. Activity Line</code></a>, <a href="Warehouse_Request.html"><code>Warehouse Request</code></a>, <a href="Whse_Worksheet_Line.html"><code>Whse. Worksheet Line</code></a>, <a href="Posted_Invt_Pick_Header.html"><code>Posted Invt. Pick Header</code></a>, <a href="Posted_Invt_Pick_Line.html"><code>Posted Invt. Pick Line</code></a>, <a href="Posted_Invt_Put_away_Header.html"><code>Posted Invt. Put-away Header</code></a>, <a href="Posted_Invt_Put_away_Line.html"><code>Posted Invt. Put-away Line</code></a>, <a href="Registered_Invt_Movement_Hdr_.html"><code>Registered Invt. Movement Hdr.</code></a>, <a href="Registered_Invt_Movement_Line.html"><code>Registered Invt. Movement Line</code></a>, <a href="Warehouse_Source_Filter.html"><code>Warehouse Source Filter</code></a>, <a href="Requisition_Line.html"><code>Requisition Line</code></a>, <a href="Reservation_Wksh_Line.html"><code>Reservation Wksh. Line</code></a>, <a href="Job.html"><code>Job</code></a>, <a href="Job_Task.html"><code>Job Task</code></a>, <a href="Job_Archive.html"><code>Job Archive</code></a>, <a href="Job_Task_Archive.html"><code>Job Task Archive</code></a>, <a href="Res_Ledger_Entry.html"><code>Res. Ledger Entry</code></a>, <a href="Res_Journal_Line.html"><code>Res. Journal Line</code></a>, <a href="FA_Ledger_Entry.html"><code>FA Ledger Entry</code></a>, <a href="Maintenance_Ledger_Entry.html"><code>Maintenance Ledger Entry</code></a>, <a href="Employee_Ledger_Entry.html"><code>Employee Ledger Entry</code></a>, <a href="Service_Header.html"><code>Service Header</code></a>, <a href="Service_Item_Line.html"><code>Service Item Line</code></a>, <a href="Service_Line.html"><code>Service Line</code></a>, <a href="Service_Shipment_Header.html"><code>Service Shipment Header</code></a>, <a href="Service_Shipment_Item_Line.html"><code>Service Shipment Item Line</code></a>, <a href="Service_Shipment_Line.html"><code>Service Shipment Line</code></a>, <a href="Service_Invoice_Header.html"><code>Service Invoice Header</code></a>, <a href="Service_Invoice_Line.html"><code>Service Invoice Line</code></a>, <a href="Service_Cr_Memo_Header.html"><code>Service Cr.Memo Header</code></a>, <a href="Service_Cr_Memo_Line.html"><code>Service Cr.Memo Line</code></a>, <a href="Service_Item.html"><code>Service Item</code></a>, <a href="Service_Ledger_Entry.html"><code>Service Ledger Entry</code></a>, <a href="Warranty_Ledger_Entry.html"><code>Warranty Ledger Entry</code></a>, <a href="Service_Contract_Header.html"><code>Service Contract Header</code></a>, <a href="Service_Contract_Line.html"><code>Service Contract Line</code></a>, <a href="Contract_Gain_Loss_Entry.html"><code>Contract Gain/Loss Entry</code></a>, <a href="Loaner_Entry.html"><code>Loaner Entry</code></a>, <a href="Service_Header_Archive.html"><code>Service Header Archive</code></a>, <a href="Service_Item_Line_Archive.html"><code>Service Item Line Archive</code></a>, <a href="Service_Line_Archive.html"><code>Service Line Archive</code></a>, <a href="Filed_Service_Contract_Header.html"><code>Filed Service Contract Header</code></a>, <a href="Filed_Contract_Line.html"><code>Filed Contract Line</code></a>, <a href="Contact_Business_Relation.html"><code>Contact Business Relation</code></a>, <a href="Campaign_Target_Group.html"><code>Campaign Target Group</code></a>, <a href="VAT_Entry.html"><code>VAT Entry</code></a>, <a href="VAT_Report_Line.html"><code>VAT Report Line</code></a>, <a href="VAT_Registration_Log.html"><code>VAT Registration Log</code></a>, <a href="Alt_Cust_VAT_Reg_.html"><code>Alt. Cust. VAT Reg.</code></a>, <a href="IC_Partner.html"><code>IC Partner</code></a>, <a href="IC_Inbox_Jnl_Line.html"><code>IC Inbox Jnl. Line</code></a>, <a href="IC_Outbox_Jnl_Line.html"><code>IC Outbox Jnl. Line</code></a>, <a href="IC_Inbox_Sales_Header.html"><code>IC Inbox Sales Header</code></a>, <a href="IC_Outbox_Sales_Header.html"><code>IC Outbox Sales Header</code></a>, <a href="Handled_IC_Inbox_Jnl_Line.html"><code>Handled IC Inbox Jnl. Line</code></a>, <a href="Handled_IC_Inbox_Sales_Header.html"><code>Handled IC Inbox Sales Header</code></a>, <a href="Handled_IC_Outbox_Jnl_Line.html"><code>Handled IC Outbox Jnl. Line</code></a>, <a href="Handled_IC_Outbox_Sales_Header.html"><code>Handled IC Outbox Sales Header</code></a>, <a href="Comment_Line.html"><code>Comment Line</code></a>, <a href="Custom_Report_Selection.html"><code>Custom Report Selection</code></a>, <a href="E_Document_Sales_Header.html"><code>E-Document Sales Header</code></a>, <a href="Service_Participant.html"><code>Service Participant</code></a>, <a href="Shpfy_Shop.html"><code>Shpfy Shop</code></a>, <a href="Shpfy_Catalog.html"><code>Shpfy Catalog</code></a>, <a href="Shpfy_Company_Location.html"><code>Shpfy Company Location</code></a>, <a href="Shpfy_Customer_Template.html"><code>Shpfy Customer Template</code></a>, <a href="Shpfy_Order_Header.html"><code>Shpfy Order Header</code></a>, <a href="Billing_Line.html"><code>Billing Line</code></a>, <a href="Billing_Line_Archive.html"><code>Billing Line Archive</code></a>, <a href="Sub_Contr_Analysis_Entry.html"><code>Sub. Contr. Analysis Entry</code></a>, <a href="Customer_Subscription_Contract.html"><code>Customer Subscription Contract</code></a>, <a href="Cust_Sub_Contract_Deferral.html"><code>Cust. Sub. Contract Deferral</code></a>, <a href="Imported_Cust_Sub_Contract.html"><code>Imported Cust. Sub. Contract</code></a>, <a href="Imported_Subscription_Header.html"><code>Imported Subscription Header</code></a>, <a href="Subscription_Header.html"><code>Subscription Header</code></a>, <a href="Usage_Data_Supp_Customer.html"><code>Usage Data Supp. Customer</code></a>, <a href="Usage_Data_Supp_Subscription.html"><code>Usage Data Supp. Subscription</code></a>, <a href="Sust_Excise_Jnl_Line.html"><code>Sust. Excise Jnl. Line</code></a>, <a href="Sust_Excise_Taxes_Trans_Log.html"><code>Sust. Excise Taxes Trans. Log</code></a>, <a href="Expense.html"><code>Expense</code></a>, <a href="Expense_Report_Line.html"><code>Expense Report Line</code></a>, <a href="Posted_Expense_Report_Line.html"><code>Posted Expense Report Line</code></a>, <a href="Withholding_Tax_Entry.html"><code>Withholding Tax Entry</code></a>, <a href="Posted_Bank_Deposit_Line.html"><code>Posted Bank Deposit Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/02-musteri.md#customer">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Customer.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Issued Reminder Header table: Issued reminder headers | Business Central</title>
+<meta name="description" content="Business Central table Issued Reminder Header: Issued reminder headers. Descriptions and types of its 60 fields: No., Customer No., Name, Name 2, Address, Address 2.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Issued_Reminder_Header.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Issued_Reminder_Header.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Issued_Reminder_Header.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Issued Reminder Header", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Issued_Reminder_Header.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m1">Customers and Receivables</a></nav>
+<h1><code>Issued Reminder Header</code> table</h1>
+<p>Issued reminder headers. Part of the Customers and Receivables module in the Business Central database.</p>
+<p class="not">Table number 297. SQL name: <code>[COMPANY NAME$Issued Reminder Header$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Issued Reminder Header]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Number that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Customer No.</code></td><td>Number of the customer card</td><td>Code (20)</td></tr>
+<tr><td><code>Name</code></td><td>Name shown for the record</td><td>Text (100)</td></tr>
+<tr><td><code>Name 2</code></td><td>Second name line</td><td>Text (50)</td></tr>
+<tr><td><code>Address</code></td><td>Street address</td><td>Text (100)</td></tr>
+<tr><td><code>Address 2</code></td><td>Second address line</td><td>Text (50)</td></tr>
+<tr><td><code>Post Code</code></td><td>Postal code</td><td>Code (20)</td></tr>
+<tr><td><code>City</code></td><td>City in the address</td><td>Text (30)</td></tr>
+<tr><td><code>County</code></td><td>County or state</td><td>Text (30)</td></tr>
+<tr><td><code>Country/Region Code</code></td><td>Country or region in the address</td><td>Code (10)</td></tr>
+<tr><td><code>Language Code</code></td><td>Language used for texts and documents</td><td>Code (10)</td></tr>
+<tr><td><code>Currency Code</code></td><td>Currency code (blank: local currency)</td><td>Code (10)</td></tr>
+<tr><td><code>Contact</code></td><td>Name of the contact person</td><td>Text (100)</td></tr>
+<tr><td><code>Your Reference</code></td><td>The other party&#x27;s reference</td><td>Text (35)</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td>Value code of shortcut dimension 1</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td>Value code of shortcut dimension 2</td><td>Code (20)</td></tr>
+<tr><td><code>Customer Posting Group</code></td><td>Group that decides the receivables account</td><td>Code (20)</td></tr>
+<tr><td><code>Gen. Bus. Posting Group</code></td><td>General business posting group</td><td>Code (20)</td></tr>
+<tr><td><code>VAT Registration No.</code></td><td>VAT registration number (tax number)</td><td>Text (20)</td></tr>
+<tr><td><code>Reason Code</code></td><td>Code that explains why the entry was made</td><td>Code (10)</td></tr>
+<tr><td><code>Posting Date</code></td><td>Date the entry is posted on</td><td>Date</td></tr>
+<tr><td><code>Document Date</code></td><td>Date on the document itself</td><td>Date</td></tr>
+<tr><td><code>Due Date</code></td><td>Date the payment or delivery is due</td><td>Date</td></tr>
+<tr><td><code>Reminder Terms Code</code></td><td>Terms that decide when reminders are sent</td><td>Code (10)</td></tr>
+<tr><td><code>Fin. Charge Terms Code</code></td><td>Finance charge terms code</td><td>Code (10)</td></tr>
+<tr><td><code>Interest Posted</code></td><td>Interest has been posted</td><td>Boolean</td></tr>
+<tr><td><code>Additional Fee Posted</code></td><td>Additional fee has been posted</td><td>Boolean</td></tr>
+<tr><td><code>Reminder Level</code></td><td>Reminder level</td><td>Integer</td></tr>
+<tr><td><code>Posting Description</code></td><td>Description copied to the posted entries</td><td>Text (100)</td></tr>
+<tr><td><code>Comment</code></td><td>Has comments; FlowField, not in SQL, calculated from Reminder Comment Line</td><td>Boolean</td></tr>
+<tr><td><code>Remaining Amount</code></td><td>Amount that is still open; FlowField, not in SQL, calculated from Issued Reminder Line</td><td>Decimal</td></tr>
+<tr><td><code>Interest Amount</code></td><td>Interest amount; FlowField, not in SQL, calculated from Issued Reminder Line</td><td>Decimal</td></tr>
+<tr><td><code>Additional Fee</code></td><td>Additional fee; FlowField, not in SQL, calculated from Issued Reminder Line</td><td>Decimal</td></tr>
+<tr><td><code>VAT Amount</code></td><td>Amount of VAT; FlowField, not in SQL, calculated from Issued Reminder Line</td><td>Decimal</td></tr>
+<tr><td><code>No. Printed</code></td><td>Number of times printed</td><td>Integer</td></tr>
+<tr><td><code>User ID</code></td><td>User the record belongs to or who created it</td><td>Code (50)</td></tr>
+<tr><td><code>No. Series</code></td><td>Number series the number was taken from</td><td>Code (20)</td></tr>
+<tr><td><code>Pre-Assigned No. Series</code></td><td>Number series of the draft document</td><td>Code (20)</td></tr>
+<tr><td><code>Pre-Assigned No.</code></td><td>Number of the draft document</td><td>Code (20)</td></tr>
+<tr><td><code>Source Code</code></td><td>Code of the process that created the entry</td><td>Code (10)</td></tr>
+<tr><td><code>Tax Area Code</code></td><td>Sales tax area (US and Canada)</td><td>Code (20)</td></tr>
+<tr><td><code>Tax Liable</code></td><td>Whether it is liable for sales tax</td><td>Boolean</td></tr>
+<tr><td><code>VAT Bus. Posting Group</code></td><td>VAT business posting group</td><td>Code (20)</td></tr>
+<tr><td><code>Add. Fee per Line</code></td><td>Additional fee per line; FlowField, not in SQL, calculated from Issued Reminder Line</td><td>Decimal</td></tr>
+<tr><td><code>VAT Reporting Date</code></td><td>Date that decides the VAT period</td><td>Date</td></tr>
+<tr><td><code>Canceled</code></td><td>The document has been canceled</td><td>Boolean</td></tr>
+<tr><td><code>Canceled By</code></td><td>User who canceled it</td><td>Code (50)</td></tr>
+<tr><td><code>Canceled Date</code></td><td>Cancellation date</td><td>Date</td></tr>
+<tr><td><code>Canceled By Document No.</code></td><td>Number of the canceling document</td><td>Code (20)</td></tr>
+<tr><td><code>Format Region</code></td><td>Region for number and date formats</td><td>Text (80)</td></tr>
+<tr><td><code>Email Text</code></td><td>Email text</td><td>Blob</td></tr>
+<tr><td><code>Sent For Current Level</code></td><td>Sent for this level</td><td>Boolean</td></tr>
+<tr><td><code>Last Email Sent Date Time</code></td><td>Time the last email was sent</td><td>DateTime</td></tr>
+<tr><td><code>Total Email Sent Count</code></td><td>Total number of emails sent</td><td>Integer</td></tr>
+<tr><td><code>Last Level Email Sent Count</code></td><td>Number of emails sent at the last level</td><td>Integer</td></tr>
+<tr><td><code>Email Sent Level</code></td><td>Level at which the email was sent</td><td>Integer</td></tr>
+<tr><td><code>Failed Email Outbox Entry No.</code></td><td>Entry number of the email that failed to send</td><td>BigInteger</td></tr>
+<tr><td><code>Company Bank Account Code</code></td><td>Code of the company bank account</td><td>Code (20)</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td>Dimension set number</td><td>Integer</td></tr>
+<tr><td><code>Reminder Automation Code</code></td><td>Reminder automation code</td><td>Code (50)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Customer No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Post Code</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>Matches the key</td></tr>
+<tr><td><code>City</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>Matches City</td></tr>
+<tr><td><code>Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Language Code</code></td><td><a href="Language.html"><code>Language</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 1</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 2</td></tr>
+<tr><td><code>Customer Posting Group</code></td><td><a href="Customer_Posting_Group.html"><code>Customer Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Gen. Bus. Posting Group</code></td><td><a href="Gen_Business_Posting_Group.html"><code>Gen. Business Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Reason Code</code></td><td><a href="Reason_Code.html"><code>Reason Code</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Reminder Terms Code</code></td><td><a href="Reminder_Terms.html"><code>Reminder Terms</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Fin. Charge Terms Code</code></td><td><a href="Finance_Charge_Terms.html"><code>Finance Charge Terms</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Reminder Level</code></td><td><a href="Reminder_Level.html"><code>Reminder Level</code></a></td><td>Matches No.; Reminder Terms Code = Reminder Terms Code</td></tr>
+<tr><td><code>User ID</code></td><td><a href="User.html"><code>User</code></a></td><td>Matches User Name</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Pre-Assigned No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Source Code</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Tax Area Code</code></td><td><a href="Tax_Area.html"><code>Tax Area</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>VAT Bus. Posting Group</code></td><td><a href="VAT_Business_Posting_Group.html"><code>VAT Business Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Canceled By</code></td><td><a href="User.html"><code>User</code></a></td><td>Matches User Name</td></tr>
+<tr><td><code>Company Bank Account Code</code></td><td><a href="Bank_Account.html"><code>Bank Account</code></a></td><td>Matches No.; Currency Code = Currency Code</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Matches Dimension Set ID</td></tr>
+<tr><td><code>Reminder Automation Code</code></td><td><a href="Reminder_Action_Group.html"><code>Reminder Action Group</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Issued_Reminder_Line.html"><code>Issued Reminder Line</code></a>, <a href="Reminder_Fin_Charge_Entry.html"><code>Reminder/Fin. Charge Entry</code></a>, <a href="Reminder_Comment_Line.html"><code>Reminder Comment Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/02-musteri.md#issued-reminder-header">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Issued_Reminder_Header.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

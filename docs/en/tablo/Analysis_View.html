@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Analysis View table: Views for analysis by dimensions | Business Central</title>
+<meta name="description" content="Business Central table Analysis View: Views for analysis by dimensions. Descriptions and types of its 20 fields: Code, Name, Account Source, Last Entry No., Last Budget Entry No., Last Date Updated.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Analysis_View.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Analysis_View.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Analysis_View.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Analysis View", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Analysis_View.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m0">Finance and General Ledger</a></nav>
+<h1><code>Analysis View</code> table</h1>
+<p>Views for analysis by dimensions. Part of the Finance and General Ledger module in the Business Central database.</p>
+<p class="not">Table number 363. SQL name: <code>[COMPANY NAME$Analysis View$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Analysis View]</code> in NAV (if that version has it).</p>
+<p class="not">Fields added by official extensions are at the end of the list; they exist only if the extension is installed. In SQL, the app ID is appended to the column name: Statistical Accounts <code>$ea130081-c669-460f-a5f4-5dde14f03131</code>.</p>
+<p>Primary key: <code>Code</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Code</code></td><td>Short code that identifies the record</td><td>Code (10)</td></tr>
+<tr><td><code>Name</code></td><td>Name shown for the record</td><td>Text (50)</td></tr>
+<tr><td><code>Account Source</code></td><td>Account source (0 G/L Account, 1 Cash Flow Account, 2630 Statistical Account, 6210 Sust. Account)</td><td>Enum</td></tr>
+<tr><td><code>Last Entry No.</code></td><td>Last record processed</td><td>Integer</td></tr>
+<tr><td><code>Last Budget Entry No.</code></td><td>Last budget entry processed</td><td>Integer</td></tr>
+<tr><td><code>Last Date Updated</code></td><td>Date last updated</td><td>Date</td></tr>
+<tr><td><code>Update on Posting</code></td><td>Update when posting</td><td>Boolean</td></tr>
+<tr><td><code>Blocked</code></td><td>Not allowed to be used in new transactions</td><td>Boolean</td></tr>
+<tr><td><code>Account Filter</code></td><td>Filter on accounts</td><td>Code (250)</td></tr>
+<tr><td><code>Business Unit Filter</code></td><td>Filter on business units</td><td>Code (250)</td></tr>
+<tr><td><code>Starting Date</code></td><td>First day it is valid or takes place</td><td>Date</td></tr>
+<tr><td><code>Date Compression</code></td><td>Date compression period (0 None, 1 Day, 2 Week, 3 Month, 4 Quarter, 5 Year, 6 Period)</td><td>Option</td></tr>
+<tr><td><code>Dimension 1 Code</code></td><td>Code of dimension 1</td><td>Code (20)</td></tr>
+<tr><td><code>Dimension 2 Code</code></td><td>Code of dimension 2</td><td>Code (20)</td></tr>
+<tr><td><code>Dimension 3 Code</code></td><td>Code of dimension 3</td><td>Code (20)</td></tr>
+<tr><td><code>Dimension 4 Code</code></td><td>Code of dimension 4</td><td>Code (20)</td></tr>
+<tr><td><code>Include Budgets</code></td><td>Includes budgets</td><td>Boolean</td></tr>
+<tr><td><code>Refresh When Unblocked</code></td><td>Renew when unblocked</td><td>Boolean</td></tr>
+<tr><td><code>Reset Needed</code></td><td>Clearing is required</td><td>Boolean</td></tr>
+<tr><td><code>Statistical Account Filter</code></td><td>Filter on statistical accounts; added by Statistical Accounts</td><td>Code (250)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Account Filter</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.; when Account Source = G/L Account</td></tr>
+<tr><td><code>Account Filter</code></td><td><a href="Cash_Flow_Account.html"><code>Cash Flow Account</code></a></td><td>Matches No.; when Account Source = Cash Flow Account</td></tr>
+<tr><td><code>Business Unit Filter</code></td><td><a href="Business_Unit.html"><code>Business Unit</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Dimension 1 Code</code></td><td><a href="Dimension.html"><code>Dimension</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Dimension 2 Code</code></td><td><a href="Dimension.html"><code>Dimension</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Dimension 3 Code</code></td><td><a href="Dimension.html"><code>Dimension</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Dimension 4 Code</code></td><td><a href="Dimension.html"><code>Dimension</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Statistical Account Filter</code></td><td><a href="Statistical_Account.html"><code>Statistical Account</code></a></td><td>Matches No.</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Analysis_View_Entry.html"><code>Analysis View Entry</code></a>, <a href="Analysis_View_Budget_Entry.html"><code>Analysis View Budget Entry</code></a>, <a href="Analysis_View_Filter.html"><code>Analysis View Filter</code></a>, <a href="Acc_Schedule_Name.html"><code>Acc. Schedule Name</code></a>, <a href="Column_Layout_Name.html"><code>Column Layout Name</code></a>, <a href="Dimension_Perspective_Name.html"><code>Dimension Perspective Name</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/01-finans.md#analysis-view">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Analysis_View.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

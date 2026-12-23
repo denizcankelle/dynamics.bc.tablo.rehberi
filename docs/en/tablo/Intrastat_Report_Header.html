@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Intrastat Report Header table: Intrastat report headers | Business Central</title>
+<meta name="description" content="Business Central table Intrastat Report Header: Intrastat report headers. Descriptions and types of its 17 fields: No., Status, Description, Reported, Statistics Period, Amounts in Add. Currency.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Intrastat_Report_Header.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Intrastat_Report_Header.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Intrastat_Report_Header.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Intrastat Report Header", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Intrastat_Report_Header.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m28">Other Official Extensions</a></nav>
+<h1><code>Intrastat Report Header</code> table</h1>
+<p>Intrastat report headers. Part of the Other Official Extensions module in the Business Central database.</p>
+<p class="not">Table number 4811. SQL name: <code>[COMPANY NAME$Intrastat Report Header$70912191-3c4c-49fc-a1de-bc6ea1ac9da6]</code> (Intrastat Core app).</p>
+<p>Primary key: <code>No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Number that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Status</code></td><td>Stage the record is in (0 Open, 1 Released)</td><td>Enum</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Reported</code></td><td>Reported</td><td>Boolean</td></tr>
+<tr><td><code>Statistics Period</code></td><td>Statistics period (YYMM)</td><td>Code (10)</td></tr>
+<tr><td><code>Amounts in Add. Currency</code></td><td>Amounts are in the additional reporting currency</td><td>Boolean</td></tr>
+<tr><td><code>Currency Identifier</code></td><td>Currency identifier</td><td>Code (10)</td></tr>
+<tr><td><code>No. Series</code></td><td>Number series the number was taken from</td><td>Code (20)</td></tr>
+<tr><td><code>Arrivals Reported</code></td><td>Arrivals have been reported</td><td>Boolean</td></tr>
+<tr><td><code>Dispatches Reported</code></td><td>Dispatches have been reported</td><td>Boolean</td></tr>
+<tr><td><code>Type</code></td><td>Kind of record (0 Purchases, 1 Sales)</td><td>Enum</td></tr>
+<tr><td><code>Periodicity</code></td><td>Reporting frequency (0 Month, 1 Quarter, 2 Year)</td><td>Enum</td></tr>
+<tr><td><code>File Disk No.</code></td><td>Number of the file disk</td><td>Code (20)</td></tr>
+<tr><td><code>Corrective Entry</code></td><td>Corrective entry</td><td>Boolean</td></tr>
+<tr><td><code>EU Service</code></td><td>EU service, not goods</td><td>Boolean</td></tr>
+<tr><td><code>Export Date</code></td><td>Date the file was created</td><td>Date</td></tr>
+<tr><td><code>Export Time</code></td><td>Time the file was created</td><td>Time</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Intrastat_Report_Line.html"><code>Intrastat Report Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/29-diger-eklentiler.md#intrastat-report-header">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Intrastat_Report_Header.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Inventory Setup table: Inventory setup (single row) | Business Central</title>
+<meta name="description" content="Business Central table Inventory Setup: Inventory setup (single row). Descriptions and types of its 56 fields: Primary Key, Automatic Cost Posting, Location Mandatory, Item Nos., Automatic Cost Adjustment, Cost Adjustment Logging.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Inventory_Setup.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Inventory_Setup.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Inventory_Setup.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Inventory Setup", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Inventory_Setup.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m7">Inventory</a></nav>
+<h1><code>Inventory Setup</code> table</h1>
+<p>Inventory setup (single row). Part of the Inventory module in the Business Central database.</p>
+<p class="not">Table number 313. SQL name: <code>[COMPANY NAME$Inventory Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Inventory Setup]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Primary Key</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Primary Key</code></td><td>Primary key (the table has a single row, the value is blank)</td><td>Code (10)</td></tr>
+<tr><td><code>Automatic Cost Posting</code></td><td>Post costs to G/L automatically</td><td>Boolean</td></tr>
+<tr><td><code>Location Mandatory</code></td><td>Location is mandatory</td><td>Boolean</td></tr>
+<tr><td><code>Item Nos.</code></td><td>Number series for items</td><td>Code (20)</td></tr>
+<tr><td><code>Automatic Cost Adjustment</code></td><td>Automatic cost adjustment (0 Never, 1 Day, 2 Week, 3 Month, 4 Quarter, 5 Year, 6 Always)</td><td>Enum</td></tr>
+<tr><td><code>Cost Adjustment Logging</code></td><td>Cost adjustment logging (0 Disabled, 1 Errors Only, 2 All)</td><td>Enum</td></tr>
+<tr><td><code>Earliest Allowed Val. Date</code></td><td>Earliest valuation date allowed</td><td>Date</td></tr>
+<tr><td><code>Current Demand Forecast</code></td><td>Current demand forecast</td><td>Code (10)</td></tr>
+<tr><td><code>Use Forecast on Variants</code></td><td>Use the forecast by variant</td><td>Boolean</td></tr>
+<tr><td><code>Use Forecast on Locations</code></td><td>Use the forecast by location</td><td>Boolean</td></tr>
+<tr><td><code>Combined MPS/MRP Calculation</code></td><td>Calculate MPS and MRP together</td><td>Boolean</td></tr>
+<tr><td><code>Prevent Negative Inventory</code></td><td>Prevent negative inventory</td><td>Boolean</td></tr>
+<tr><td><code>Default Dampener %</code></td><td>Default threshold for small changes (%)</td><td>Decimal</td></tr>
+<tr><td><code>Default Safety Lead Time</code></td><td>Default safety lead time</td><td>DateFormula</td></tr>
+<tr><td><code>Blank Overflow Level</code></td><td>Meaning of a blank overflow level (0 Allow Default Calculation, 1 Use Item/SKU Values Only)</td><td>Option</td></tr>
+<tr><td><code>Default Dampener Period</code></td><td>Default time for small changes</td><td>DateFormula</td></tr>
+<tr><td><code>Variant Mandatory if Exists</code></td><td>Mandatory if variants exist</td><td>Boolean</td></tr>
+<tr><td><code>Skip Prompt to Create Item</code></td><td>Skip the prompt to create an item</td><td>Boolean</td></tr>
+<tr><td><code>Copy Item Descr. to Entries</code></td><td>Copy the item description to entries</td><td>Boolean</td></tr>
+<tr><td><code>Allow Inventory Adjustment</code></td><td>Inventory adjustment allowed</td><td>Boolean</td></tr>
+<tr><td><code>Invt. Cost Jnl. Template Name</code></td><td>Journal template for posting inventory cost</td><td>Code (10)</td></tr>
+<tr><td><code>Invt. Cost Jnl. Batch Name</code></td><td>Journal batch for posting inventory cost</td><td>Code (10)</td></tr>
+<tr><td><code>Transfer Order Nos.</code></td><td>Number series for transfer orders</td><td>Code (20)</td></tr>
+<tr><td><code>Posted Transfer Shpt. Nos.</code></td><td>Number series for posted transfer shipments</td><td>Code (20)</td></tr>
+<tr><td><code>Posted Transfer Rcpt. Nos.</code></td><td>Number series for posted transfer receipts</td><td>Code (20)</td></tr>
+<tr><td><code>Copy Comments Order to Shpt.</code></td><td>Copy comments from the order to the shipment</td><td>Boolean</td></tr>
+<tr><td><code>Copy Comments Order to Rcpt.</code></td><td>Copy comments from the order to the receipt</td><td>Boolean</td></tr>
+<tr><td><code>Nonstock Item Nos.</code></td><td>Number series for catalog items</td><td>Code (20)</td></tr>
+<tr><td><code>Outbound Whse. Handling Time</code></td><td>Handling time for outbound goods</td><td>DateFormula</td></tr>
+<tr><td><code>Inbound Whse. Handling Time</code></td><td>Handling time for inbound goods</td><td>DateFormula</td></tr>
+<tr><td><code>Expected Cost Posting to G/L</code></td><td>Post the expected cost to G/L</td><td>Boolean</td></tr>
+<tr><td><code>Default Costing Method</code></td><td>Default costing method (0 FIFO, 1 LIFO, 2 Specific, 3 Average, 4 Standard)</td><td>Enum</td></tr>
+<tr><td><code>Average Cost Calc. Type</code></td><td>How the average cost is calculated (0 blank, 1 Item, 2 Item &amp; Location &amp; Variant)</td><td>Enum</td></tr>
+<tr><td><code>Average Cost Period</code></td><td>Average cost period (0 blank, 1 Day, 2 Week, 3 Month, 4 Quarter, 5 Year, 6 Accounting Period)</td><td>Enum</td></tr>
+<tr><td><code>Allow Invt. Doc. Reservation</code></td><td>Allow reservations on inventory documents</td><td>Boolean</td></tr>
+<tr><td><code>Invt. Receipt Nos.</code></td><td>Number series for inventory receipts</td><td>Code (20)</td></tr>
+<tr><td><code>Posted Invt. Receipt Nos.</code></td><td>Number series for posted inventory receipts</td><td>Code (20)</td></tr>
+<tr><td><code>Invt. Shipment Nos.</code></td><td>Number series for inventory shipments</td><td>Code (20)</td></tr>
+<tr><td><code>Posted Invt. Shipment Nos.</code></td><td>Number series for posted inventory shipments</td><td>Code (20)</td></tr>
+<tr><td><code>Copy Comments to Invt. Doc.</code></td><td>Copy comments to the inventory document</td><td>Boolean</td></tr>
+<tr><td><code>Direct Transfer Posting</code></td><td>Posting of the direct transfer (0 Receipt and Shipment, 1 Direct Transfer); to be removed</td><td>Option</td></tr>
+<tr><td><code>Posted Direct Trans. Nos.</code></td><td>Number series for posted direct transfers</td><td>Code (20)</td></tr>
+<tr><td><code>Direct Transfer Posting Type</code></td><td>How direct transfers are posted (0 blank, 10 Shipment and Receipt, 20 Direct Transfer)</td><td>Enum</td></tr>
+<tr><td><code>Package Nos.</code></td><td>Number series for package numbers</td><td>Code (20)</td></tr>
+<tr><td><code>Phys. Invt. Order Nos.</code></td><td>Number series for physical inventory orders</td><td>Code (20)</td></tr>
+<tr><td><code>Posted Phys. Invt. Order Nos.</code></td><td>Number series for posted physical inventory orders</td><td>Code (20)</td></tr>
+<tr><td><code>Package Caption</code></td><td>Caption of the package field</td><td>Text (30)</td></tr>
+<tr><td><code>Item Group Dimension Code</code></td><td>Dimension code of the item group</td><td>Code (20)</td></tr>
+<tr><td><code>Inventory Put-away Nos.</code></td><td>Number series for inventory put-aways</td><td>Code (20)</td></tr>
+<tr><td><code>Inventory Pick Nos.</code></td><td>Number series for inventory picks</td><td>Code (20)</td></tr>
+<tr><td><code>Posted Invt. Put-away Nos.</code></td><td>Number series for registered put-aways</td><td>Code (20)</td></tr>
+<tr><td><code>Posted Invt. Pick Nos.</code></td><td>Number series for registered picks</td><td>Code (20)</td></tr>
+<tr><td><code>Inventory Movement Nos.</code></td><td>Number series for inventory movements</td><td>Code (20)</td></tr>
+<tr><td><code>Registered Invt. Movement Nos.</code></td><td>Number series for registered inventory movements</td><td>Code (20)</td></tr>
+<tr><td><code>Internal Movement Nos.</code></td><td>Number series for internal movements</td><td>Code (20)</td></tr>
+<tr><td><code>Disable Cost Adjmt. Signals</code></td><td>Turn off cost adjustment alerts</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Item Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Current Demand Forecast</code></td><td><a href="Production_Forecast_Name.html"><code>Production Forecast Name</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>Invt. Cost Jnl. Template Name</code></td><td><a href="Gen_Journal_Template.html"><code>Gen. Journal Template</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>Invt. Cost Jnl. Batch Name</code></td><td><a href="Gen_Journal_Batch.html"><code>Gen. Journal Batch</code></a></td><td>Matches Name; Journal Template Name = Invt. Cost Jnl. Template Name; when Invt. Cost Jnl. Template Name ≠ &#x27;&#x27;</td></tr>
+<tr><td><code>Transfer Order Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Posted Transfer Shpt. Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Posted Transfer Rcpt. Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Nonstock Item Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Invt. Receipt Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Posted Invt. Receipt Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Invt. Shipment Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Posted Invt. Shipment Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Posted Direct Trans. Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Package Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Phys. Invt. Order Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Posted Phys. Invt. Order Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Item Group Dimension Code</code></td><td><a href="Dimension.html"><code>Dimension</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Inventory Put-away Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Inventory Pick Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Posted Invt. Put-away Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Posted Invt. Pick Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Inventory Movement Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Registered Invt. Movement Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Internal Movement Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/08-stok.md#inventory-setup">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Inventory_Setup.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

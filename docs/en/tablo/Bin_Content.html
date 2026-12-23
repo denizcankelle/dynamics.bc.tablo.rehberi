@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bin Content table: Bin contents: how an item relates to a bin, with minimum and maximum quantity | Business Central</title>
+<meta name="description" content="Business Central table Bin Content: Bin contents: how an item relates to a bin, with minimum and maximum quantity. Descriptions and types of its 33 fields: Location Code, Zone Code, Bin Code, Item No., Bin Type Code, Warehouse Class Code.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Bin_Content.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Bin_Content.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Bin_Content.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Bin Content", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Bin_Content.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m8">Warehouse Management</a></nav>
+<h1><code>Bin Content</code> table</h1>
+<p>Bin contents: how an item relates to a bin, with minimum and maximum quantity. Part of the Warehouse Management module in the Business Central database.</p>
+<p class="not">Table number 7302. SQL name: <code>[COMPANY NAME$Bin Content$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Bin Content]</code> in NAV (if that version has it).</p>
+<p class="not">The quantity in a bin is a FlowField calculated from <code>Warehouse Entry</code>.</p>
+<p>Primary key: <code>Location Code, Bin Code, Item No., Variant Code, Unit of Measure Code</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Location Code</code></td><td>Location (warehouse) code</td><td>Code (10)</td></tr>
+<tr><td><code>Zone Code</code></td><td>Area of the warehouse</td><td>Code (10)</td></tr>
+<tr><td><code>Bin Code</code></td><td>Bin (storage place) in the warehouse</td><td>Code (20)</td></tr>
+<tr><td><code>Item No.</code></td><td>Number of the item card</td><td>Code (20)</td></tr>
+<tr><td><code>Bin Type Code</code></td><td>What the bin can be used for</td><td>Code (10)</td></tr>
+<tr><td><code>Warehouse Class Code</code></td><td>Storage class, such as cold or hazardous</td><td>Code (10)</td></tr>
+<tr><td><code>Block Movement</code></td><td>Blocks movement in or out (0 blank, 1 Inbound, 2 Outbound, 3 All)</td><td>Option</td></tr>
+<tr><td><code>Min. Qty.</code></td><td>Smallest quantity it applies to</td><td>Decimal</td></tr>
+<tr><td><code>Max. Qty.</code></td><td>Maximum quantity</td><td>Decimal</td></tr>
+<tr><td><code>Bin Ranking</code></td><td>Higher-ranked bins are used first</td><td>Integer</td></tr>
+<tr><td><code>Quantity</code></td><td>Number of units; FlowField, not in SQL, calculated from Warehouse Entry</td><td>Decimal</td></tr>
+<tr><td><code>Pick Qty.</code></td><td>Pick quantity; FlowField, not in SQL, calculated from Warehouse Activity Line</td><td>Decimal</td></tr>
+<tr><td><code>Neg. Adjmt. Qty.</code></td><td>Quantity of negative adjustments; FlowField, not in SQL, calculated from Warehouse Journal Line</td><td>Decimal</td></tr>
+<tr><td><code>Put-away Qty.</code></td><td>Put-away quantity; FlowField, not in SQL, calculated from Warehouse Activity Line</td><td>Decimal</td></tr>
+<tr><td><code>Pos. Adjmt. Qty.</code></td><td>Quantity of positive adjustments; FlowField, not in SQL, calculated from Warehouse Journal Line</td><td>Decimal</td></tr>
+<tr><td><code>Fixed</code></td><td>Fixed bin</td><td>Boolean</td></tr>
+<tr><td><code>Cross-Dock Bin</code></td><td>Cross-dock bin</td><td>Boolean</td></tr>
+<tr><td><code>Default</code></td><td>Used when nothing else is chosen</td><td>Boolean</td></tr>
+<tr><td><code>Quantity (Base)</code></td><td>Quantity (in base unit); FlowField, not in SQL, calculated from Warehouse Entry</td><td>Decimal</td></tr>
+<tr><td><code>Pick Quantity (Base)</code></td><td>Pick quantity (in base unit); FlowField, not in SQL, calculated from Warehouse Activity Line</td><td>Decimal</td></tr>
+<tr><td><code>Negative Adjmt. Qty. (Base)</code></td><td>Quantity of negative adjustments (in base unit); FlowField, not in SQL, calculated from Warehouse Journal Line</td><td>Decimal</td></tr>
+<tr><td><code>Put-away Quantity (Base)</code></td><td>Put-away quantity (in base unit); FlowField, not in SQL, calculated from Warehouse Activity Line</td><td>Decimal</td></tr>
+<tr><td><code>Positive Adjmt. Qty. (Base)</code></td><td>Quantity of positive adjustments (in base unit); FlowField, not in SQL, calculated from Warehouse Journal Line</td><td>Decimal</td></tr>
+<tr><td><code>ATO Components Pick Qty.</code></td><td>Pick quantity of assemble-to-order components; FlowField, not in SQL, calculated from Warehouse Activity Line</td><td>Decimal</td></tr>
+<tr><td><code>ATO Components Pick Qty (Base)</code></td><td>Pick quantity of assemble-to-order components (in base unit); FlowField, not in SQL, calculated from Warehouse Activity Line</td><td>Decimal</td></tr>
+<tr><td><code>Variant Code</code></td><td>Code of the item variant (color, size and so on)</td><td>Code (10)</td></tr>
+<tr><td><code>Qty. per Unit of Measure</code></td><td>Base quantity per unit of measure</td><td>Decimal</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td>Code of the unit the quantity is in</td><td>Code (10)</td></tr>
+<tr><td><code>Lot No. Filter</code></td><td>Filter on lot numbers; FlowFilter, not in SQL</td><td>Code (50)</td></tr>
+<tr><td><code>Serial No. Filter</code></td><td>Filter on serial numbers; FlowFilter, not in SQL</td><td>Code (50)</td></tr>
+<tr><td><code>Package No. Filter</code></td><td>Filter on package numbers; FlowFilter, not in SQL</td><td>Code (50)</td></tr>
+<tr><td><code>Dedicated</code></td><td>Dedicated to a specific use</td><td>Boolean</td></tr>
+<tr><td><code>Unit of Measure Filter</code></td><td>Filter on unit of measure; FlowFilter, not in SQL</td><td>Code (10)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Zone Code</code></td><td><a href="Zone.html"><code>Zone</code></a></td><td>Matches Code; Location Code = Location Code</td></tr>
+<tr><td><code>Bin Code</code></td><td><a href="Bin.html"><code>Bin</code></a></td><td>Matches Code; Location Code = Location Code; when Zone Code = &#x27;&#x27;</td></tr>
+<tr><td><code>Item No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Bin Type Code</code></td><td><a href="Bin_Type.html"><code>Bin Type</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Warehouse Class Code</code></td><td><a href="Warehouse_Class.html"><code>Warehouse Class</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Variant Code</code></td><td><a href="Item_Variant.html"><code>Item Variant</code></a></td><td>Matches Code; Item No. = Item No.</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td><a href="Item_Unit_of_Measure.html"><code>Item Unit of Measure</code></a></td><td>Matches Code; Item No. = Item No.</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Sales_Line.html"><code>Sales Line</code></a>, <a href="Purchase_Line.html"><code>Purchase Line</code></a>, <a href="Item_Journal_Line.html"><code>Item Journal Line</code></a>, <a href="Standard_Item_Journal_Line.html"><code>Standard Item Journal Line</code></a>, <a href="Transfer_Line.html"><code>Transfer Line</code></a>, <a href="Registered_Whse_Activity_Line.html"><code>Registered Whse. Activity Line</code></a>, <a href="Warehouse_Journal_Line.html"><code>Warehouse Journal Line</code></a>, <a href="Posted_Invt_Pick_Line.html"><code>Posted Invt. Pick Line</code></a>, <a href="Posted_Invt_Put_away_Line.html"><code>Posted Invt. Put-away Line</code></a>, <a href="Registered_Invt_Movement_Line.html"><code>Registered Invt. Movement Line</code></a>, <a href="Prod_Order_Line.html"><code>Prod. Order Line</code></a>, <a href="Assembly_Header.html"><code>Assembly Header</code></a>, <a href="Service_Line.html"><code>Service Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/09-depo.md#bin-content">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Bin_Content.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

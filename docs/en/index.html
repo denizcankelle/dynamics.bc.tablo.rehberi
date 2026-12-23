@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Business Central Table Guide: search tables, fields and ready-made queries</title>
+<meta name="description" content="Search the 1396 tables of Microsoft Dynamics 365 Business Central and Navision with English descriptions, and copy ready-made SQL queries with your own company name. Unofficial and free.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/">
+<link rel="icon" href="data:,">
+<style>
+:root{--bg:#f4f6f9;--fg:#18212e;--mut:#556274;--line:#d3dae4;--card:#fff;--ac:#0b5c8a;--hl:#ffe9a8}
+@media(prefers-color-scheme:dark){:root{--bg:#11161d;--fg:#e4e9f0;--mut:#9aa7b8;--line:#2b3543;--card:#19202a;--ac:#7cc4ea;--hl:#5c4a10}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif}
+main{max-width:960px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:1.5rem;line-height:1.25;margin:0}
+p{margin:.4rem 0;color:var(--mut)}
+a{color:var(--ac)}
+button,input,select{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:10px 12px;min-width:0;min-height:44px}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--ac);outline-offset:1px}
+.fd{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:16px 0 4px}
+.fd label{display:flex;gap:8px;align-items:center}
+.fd input{font-family:ui-monospace,Consolas,monospace}#f{width:16em;max-width:100%}.fd label{flex-wrap:wrap;max-width:100%}#n{max-width:100%}.sq{overflow-wrap:anywhere}
+.not{border-left:3px solid var(--ac);padding-left:10px;color:var(--fg)}
+.gor{display:flex;gap:20px;border-bottom:1px solid var(--line);margin-top:12px}
+.gor button{background:none;border:0;border-bottom:3px solid transparent;border-radius:0;padding:10px 0;color:var(--mut)}
+.gor button[aria-pressed=true]{color:var(--fg);border-color:var(--ac);font-weight:600}
+form{position:sticky;top:0;background:var(--bg);padding:12px 0;display:flex;gap:8px;flex-wrap:wrap;z-index:1}
+#q{flex:1 1 260px}#m{flex:0 1 240px}
+code,pre{font-family:ui-monospace,Consolas,monospace;font-size:.92em}
+code{overflow-wrap:anywhere}
+mark{background:var(--hl);color:inherit}
+details{background:var(--card);border:1px solid var(--line);border-radius:6px;margin:8px 0}
+summary{cursor:pointer;padding:10px 12px}
+summary code,summary b{font-weight:600}
+summary span{color:var(--mut);display:block;font-size:.92rem}
+.ic{padding:0 12px 12px}
+.ic h2{font-size:1rem;margin:16px 0 4px}
+.ic p code{color:var(--fg)}
+.ust{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:8px}
+.sk{display:block;color:var(--mut);font-size:.82rem}
+.bag{background:none;border:0;padding:0;min-height:0;color:var(--ac);text-decoration:underline;text-align:left}
+pre{overflow-x:auto;background:var(--bg);border-radius:6px;padding:12px;margin:0;line-height:1.45;font-size:.85rem}
+table{border-collapse:collapse;width:100%;font-size:.9rem}
+th,td{text-align:left;padding:6px 10px 6px 0;border-top:1px solid var(--line);vertical-align:top}
+th{color:var(--mut);font-weight:500}
+td:nth-child(3){color:var(--mut);white-space:nowrap}
+@media(min-width:601px){td:first-child code{white-space:nowrap}}
+@media(max-width:600px){#q,#m{flex:1 1 100%}thead{display:none}tr{display:block;border-top:1px solid var(--line);padding:8px 0}td{display:block;border:0;padding:0}td:nth-child(3){font-size:.85rem}}
+</style>
+</head>
+<body>
+<main>
+<p style="float:right;margin:4px 0 0 12px"><a href="../" hreflang="tr" lang="tr">Türkçe</a></p>
+<h1>Business Central Table Guide</h1>
+<p>Type a table name, field name or description. Examples: <code>Sales Line</code>, <code>due date</code>, <code>customer balance</code></p>
+<div class="fd">
+<label>Company name <input id="f" maxlength="60" placeholder="CRONUS" autocomplete="off" spellcheck="false"></label>
+<label>Version <select id="n"><option value="bc">Business Central 15 and later</option><option value="nav">NAV or Business Central 14</option></select></label>
+<p id="fa">Type your company name as it appears in the program; the SQL names and ready-made queries change to match it.</p>
+</div>
+<div class="gor"><button type="button" id="gt" aria-pressed="true">Tables</button><button type="button" id="gr" aria-pressed="false">Ready-made queries</button></div>
+<form role="search" onsubmit="return false">
+<input id="q" type="search" placeholder="Search tables or fields" aria-label="Search" autocomplete="off" autocapitalize="off" spellcheck="false">
+<select id="m" aria-label="Module"><option value="">All modules</option></select>
+</form>
+<p id="d" role="status">Loading…</p>
+<div id="s"></div>
+<p>The structure comes from the Business Central 29.3 source code; the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. The cloud version has no SQL access; use the <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/guide/tables.md#reading-data-in-the-cloud-saas-version">API and OData</a> there. Not official Microsoft documentation; check on your own system.</p>
+<p><a href="tablolar.html">All tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/">search all programs at once</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">matching tables</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/guide/tables.md">code lists</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/guide/nav-differences.md">differences from NAV</a></p>
+<p><a id="sur" href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/CHANGELOG.md">Version and changes</a></p>
+<p>Microsoft, Dynamics 365, Business Central and Dynamics NAV are trademarks of Microsoft.</p>
+</main>
+<script>
+const $=i=>document.getElementById(i),SINIR=50,DEPO='https://github.com/denizcankelle/dynamics.bc.tablo.rehberi';let V,T=[],R=[],gor='t',tekil='';
+const sade=s=>s.toLocaleLowerCase('en').normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+const kac=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const oku=(k)=>{try{return localStorage.getItem(k)||''}catch{return''}},yaz=(k,v)=>{try{localStorage.setItem(k,v)}catch{}};
+const sirket=()=>$('f').value.trim(),nav=()=>$('n').value==='nav';
+// In SQL the characters . " \ / ' % ] [ in a name become _.
+const sad=s=>s.replace(/[."\\/'%\]\[]/g,'_');
+// Without a company name, CRONUS stays in the copied name.
+const tad=t=>`[${t.k[2]===1?sad(sirket()||'CRONUS')+'$':''}${sad(t.t)}${nav()||!t.k[1]?'':'$'+t.k[1]}]`;
+const sorgu=s=>{const a=sad(sirket()||'CRONUS');s=s.replace(/\[CRONUS\$/g,()=>`[${a}$`);return nav()?s.replace(/\$[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}\]/g,']'):s};
+// Main tables come first among equally relevant results.
+const ANA=new Set('Customer|Cust. Ledger Entry|Detailed Cust. Ledg. Entry|Vendor|Vendor Ledger Entry|Detailed Vendor Ledg. Entry|Item|Item Ledger Entry|Value Entry|G/L Account|G/L Entry|Gen. Journal Line|Sales Header|Sales Line|Sales Invoice Header|Sales Invoice Line|Sales Cr.Memo Header|Sales Cr.Memo Line|Sales Shipment Header|Sales Shipment Line|Purchase Header|Purchase Line|Purch. Inv. Header|Purch. Inv. Line|Purch. Rcpt. Header|Purch. Rcpt. Line|Bank Account|Bank Account Ledger Entry|VAT Entry|VAT Posting Setup|Dimension Set Entry|Dimension Value|Location|Bin|Warehouse Entry|Item Reference|Item Variant|Item Unit of Measure|Price List Header|Price List Line|Production Order|Prod. Order Line|Prod. Order Component|Production BOM Header|Production BOM Line|Routing Header|Routing Line|Work Center|Machine Center|Capacity Ledger Entry|Reservation Entry|Requisition Line|Job|Job Task|Job Planning Line|Job Ledger Entry|Resource|Fixed Asset|FA Ledger Entry|FA Depreciation Book|Employee|Employee Ledger Entry|Service Header|Service Item|Service Ledger Entry|Contact|Opportunity|Currency Exchange Rate|Payment Terms|Transfer Header|Transfer Line|Company Information|User Setup|Approval Entry|Change Log Entry|Job Queue Entry|E-Document|General Posting Setup|Salesperson/Purchaser|Unit of Measure|User|Company|Subscription Line|Customer Subscription Contract|Qlty. Inspection Header|Shpfy Order Header|Withholding Tax Entry|Expense Report Header|Sustainability Ledger Entry|Intrastat Report Line'.split('|'));
+// Synonyms: everyday words that do not appear in the guide also give results.
+const ES=[['customer','client','buyer','account receivable'],['vendor','supplier','seller'],['item','product','material','article','sku'],['stock','inventory'],['on hand','in stock','inventory'],['location','warehouse','storage location','depot'],['bin','shelf','rack'],['bom','bill of materials','recipe'],['shipment','delivery','delivery note','dispatch'],['receipt','goods receipt','grn'],['invoice','bill'],['check','cheque'],['fixed asset','asset'],['exchange rate','currency rate','fx'],['vat','sales tax','gst'],['vat registration','tax number','vat number','tax id'],['withholding','wht'],['discount','rebate'],['due date','maturity'],['trial balance','g l account'],['g l account','chart of accounts','general ledger account'],['g l entry','g l entries','general ledger','ledger posting'],['journal','voucher'],['production order','work order','manufacturing order'],['routing','operation'],['work center','machine center','workstation'],['dimension','cost center','department'],['salesperson','sales rep','salesman'],['employee','staff','personnel','worker'],['absence','vacation','leave'],['cancel','void','reversal'],['lot','batch'],['serial no','serial number'],['quote','quotation','offer'],['requisition','purchase request'],['credit memo','credit note'],['return','credit memo'],['bar code','barcode','gtin','ean','upc','item reference'],['unit of measure','uom'],['aging','overdue'],['freight','shipping agent','carrier'],['approval','approver'],['workflow','approval'],['draft','unposted'],['service item','equipment'],['service order','ticket','repair'],['depreciation','amortization'],['change log','history','audit'],['permission','authorization','role'],['permission set','access rights'],['session','login'],['job queue','scheduled task','batch job'],['attachment','file'],['shopify','web shop','e-commerce','ecommerce'],['e-document','e-invoice','einvoice','electronic invoice','electronic document'],['quality','inspection'],['subcontract','outsourc'],['physical inventory','stock count','stocktaking','phys'],['consolidation','business unit'],['subscription','membership','recurring billing'],['expense report','travel expense'],['per diem','daily allowance'],['emission','carbon','co2'],['excise','duty'],['project','job'],['bank account','cash','cash account','petty cash'],['payment terms','payment condition'],['reservation','allocation'],['intercompany','ic'],['budget','forecast'],['user','login']];
+// Two-word synonyms such as "due date" are not split.
+const CIFT=ES.flat().filter(x=>x.includes(' ')),ifade=s=>CIFT.reduce((a,x)=>a.replaceAll(x,x.replace(/ /g,'_')),s);
+// Simple plural rule: invoices, batches, companies.
+const kok=w=>w.length<4||/(ss|us|is)$/.test(w)?w:w.replace(/ies$/,'y').replace(/(ch|sh|x|ss)es$/,'$1').replace(/s$/,'');
+// A/R and A/P are searched as whole words.
+const arap=s=>s.replace(/\ba\/([rp])\b/g,'a$1'),kisa=w=>w==='ar'||w==='ap',bas=w=>kisa(w)?[' '+w+' ']:[' '+w,' '+kok(w)];
+// Synonyms match only at the start of a word.
+const kars=v=>{if(kisa(v))return[' '+v+' ',v==='ar'?' accounts receivable':' accounts payable',v==='ar'?' customer':' vendor'];const w=CIFT.find(x=>v.startsWith(x.replace(/ /g,'_')))?v.replace(/_/g,' '):v;const on=x=>x.length<4?' '+x:x;return [...new Set([on(w),on(kok(w)),...ES.filter(g=>g.includes(w)||g.includes(kok(w))).flat().map(x=>' '+x)])]};
+const ara_=s=>' '+arap(sade(s)).replace(/[(:,;/"\[\]]/g,' ');
+// Brings "G_L Entry", "No_" and "Cust. Ledger Entry" to the same form.
+const duz=s=>sade(s).replace(/[^a-z0-9%&+-]+/g,' ').trim();
+const var_=(k,s)=>k.every(a=>a.some(w=>s.includes(w)));
+function vurgu(s,k){k=k.filter(w=>!kisa(w)).map(w=>w.replace(/_/g,' '));const n=[...s].map(sade);if(n.some(x=>x.length!==1)||!k.length)return kac(s);
+ const d=n.join(''),a=[...s],i=new Set();
+ k.forEach(w=>{let p=-1;while((p=d.indexOf(w,p+1))>-1)for(let j=0;j<w.length;j++)i.add(p+j)});
+ return a.map((c,j)=>i.has(j)?`<mark>${kac(c)}</mark>`:kac(c)).join('').replace(/<\/mark><mark>/g,'')}
+async function kopya(b,m){const e=b.textContent;try{await navigator.clipboard.writeText(m);b.textContent='Copied'}catch{b.textContent='Could not copy, select it manually'}setTimeout(()=>b.textContent=e,1600)}
+function kart(ozet,ic){const e=document.createElement('details');e.innerHTML=`<summary>${ozet}</summary>`;
+ e.ac=()=>{if(e.dataset.y)return;e.dataset.y=1;const c=document.createElement('div');c.className='ic';ic(c);e.append(c)};
+ e.addEventListener('toggle',()=>e.open&&e.ac());return e}
+function git(t){tekil=t;$('q').value=t;$('m').value='';ara();scrollTo(0,0)}
+function tabloKart(t,a,k,p){
+ const ek=a.length&&(p===.5||p>=2)?`<span>Matching fields: ${a.slice(0,6).map(x=>'<code>'+vurgu(x.v[0],k)+'</code>').join(', ')}${a.length>6?` and ${a.length-6} more`:''}</span>`:'';
+ return kart(`<code>${vurgu(t.t,k)}</code><span>${vurgu(t.d,k)} (${kac(V.m[t.m][0])})</span>${ek}`,c=>{
+  c.innerHTML=`<div class="ust"><button type="button" class="kp">Copy ${t.k[2]===2?"name":"SQL name"}</button><a href="${'tablo/'+t.t.replace(/\W+/g,'_')+'.html'}">Table page</a><a href="${DEPO}/blob/main/en/modules/${V.m[t.m][1]}#${encodeURIComponent(t.t.toLowerCase().replace(/ /g,'-').replace(/[^\w-]/g,''))}">Open on GitHub</a></div>`
+  +`<p class="sq">Table ${t.k[0]}, ${t.k[2]===2?'virtual table':'SQL name: <code>'+kac(tad(t))+'</code>'}</p>`+t.n.slice(1).map(x=>`<p class="not">${kac(x).replace(/`(.+?)`/g,'<code>$1</code>')}</p>`).join('')+(t.x?`<p>Key: <code>${kac(t.x)}</code></p>`:'')
+  +`<table><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>${t.a.map(({v})=>`<tr><td><code>${vurgu(v[0],k)}</code>${v[3].includes("not in SQL")||sad(v[0])===v[0]?'':`<span class="sk">SQL: <code>${kac(sad(v[0]))}</code></span>`}</td><td>${vurgu(v[3],k)}</td><td>${kac(v[1])}${v[2]?` (${kac(v[2])})`:''}</td></tr>`).join('')}</tbody></table>`
+  +(t.i.length?`<h2>Related tables</h2><table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>${t.i.map(x=>`<tr><td><code>${kac(x[0])}</code></td><td><button type="button" class="bag" data-t="${kac(x[1])}"><code>${kac(x[1])}</code></button></td><td style="white-space:normal">${kac(x[2])}</td></tr>`).join('')}</tbody></table>`:'');
+  c.querySelector('.kp').onclick=e=>kopya(e.target,tad(t));
+  c.querySelectorAll('.bag').forEach(b=>b.onclick=()=>git(b.dataset.t))})}
+// Removes the words of the table name from the search words.
+function kes(k,ad){const n=ad.split(/[\s-]+/),r=[...k];for(const w of n){const i=r.findIndex(x=>duz(x)===w);if(i>-1)r.splice(i,1)}return r}
+function ara(){
+ const ham=$('q').value.trim(),
+  // The company name and app ID are removed from a pasted SQL name.
+  oz=/\$/.test(ham)?ham.replace(/\$[0-9a-f]{8}-[0-9a-f-]{27}(\$ext)?/i,'').replace(/^.*\$/,''):ham,tamAd=duz(oz),k=ifade(arap(sade(oz)).replace(/_/g,' ')).split(/[\s.~"\[\]/'’(),:;]+/).filter(Boolean).flatMap(w=>w==='-'?[]:[w]),m=$('m').value;
+ $('m').hidden=gor==='r';$('gt').setAttribute('aria-pressed',gor==='t');$('gr').setAttribute('aria-pressed',gor==='r');
+ $('q').placeholder=gor==='t'?'Search tables or fields':'Search queries';
+ const u=new URLSearchParams({...(gor==='r'&&{g:'queries'}),...(ham&&{q:ham}),...(m&&gor==='t'&&{m:V.m[m][0]})}).toString();
+ history.replaceState(null,'',u?'?'+u:location.pathname);
+ if(gor==='r'){
+  const r=R.filter(x=>var_(k.map(kars),x.s));
+  $('d').textContent=r.length?`${r.length} ready-made quer${r.length===1?'y':'ies'}. They only read data; compare the result with the program's own report.`:'No results. Try a shorter word.';
+  $('s').replaceChildren(...r.map(x=>kart(`<b>${vurgu(x.v[0],k)}</b><span>${vurgu(x.v[1],k)}</span>`,c=>{
+   c.innerHTML='<div class="ust"><button type="button">Copy query</button></div><pre tabindex="0"></pre>';
+   c.querySelector('pre').textContent=sorgu(x.v[2]);c.querySelector('button').onclick=e=>kopya(e.target,sorgu(x.v[2]))})));return}
+ let r=[];
+ for(const t of T){
+  if(m!==''&&t.m!=m)continue;
+  if(!k.length){r.push([0,t,[],0]);continue}
+  // "sales line quantity": first the table name, then a field in it.
+  const tam=tamAd.length>t.ad.length&&tamAd.startsWith(t.ad+' '),w1=tam?kes(k,t.ad):k,w2=w1.map(kars);
+  const a=t.a.filter(x=>var_(w2,x.s));
+  const p=tekil===t.t||t.ad===tamAd||t.ad===kok(tamAd)?0:tam?(a.length?.5:1.2):var_(w1.map(bas),' '+t.ad+' ')?1:var_(w1.map(bas),t.s)?1.5:var_(w1.map(w=>bas(w.replace(/_/g,' '))),t.s)?1.7:var_(w2,t.s)?2:a.length?3:var_(w2,t.s+' '+t.h)?(w2.some(x=>x.some(y=>t.s.includes(y)))?3:4):-1;
+  if(p>=0)r.push([tekil===t.t?-1:p,t,a,w2.filter(x=>x.some(y=>t.s.includes(y))).length]);
+ }
+ r.sort((x,y)=>x[0]-y[0]||y[3]-x[3]||(ANA.has(y[1].t)-ANA.has(x[1].t)));
+ $('d').textContent=r.length?`${r.length} table${r.length===1?'':'s'} found${r.length>SINIR?`, showing the first ${SINIR}`:''}.`:'No results. Try a shorter word.';
+ $('s').replaceChildren(...r.slice(0,SINIR).map(([p,t,a],i)=>{const e=tabloKart(t,a,k,p);if(p<1&&k.length&&i===0){e.ac();e.open=true}return e}));
+ tekil='';
+}
+fetch('veri.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(v=>{
+ V=v;if(v.s)$('sur').textContent=`Version ${v.s} and changes`;T=v.t.map(([t,m,d,c,i,x,n,,kn])=>{const a=c.map(x=>({v:x,s:ara_(x[0]+' '+x[3])}));return{t,m,d,a,i,x,n,k:kn,ad:duz(t),s:ara_(t+' '+d),h:a.map(x=>x.s).join(' ')}});
+ R=v.r.map(x=>({v:x,s:ara_(x.join(' '))}));
+ v.m.forEach((x,i)=>$('m').add(new Option(x[0],i)));
+ const u=new URLSearchParams(location.search);$('q').value=u.get('q')||'';const i=v.m.findIndex(x=>x[0]===u.get('m'));if(i>=0)$('m').value=i;if(u.get('g')==='queries')gor='r';
+ $('f').value=oku('bc-sirket');if(oku('bc-surum')==='nav')$('n').value='nav';
+ let z;const gec=()=>{clearTimeout(z);z=setTimeout(ara,120)};
+ $('q').addEventListener('input',gec);$('m').addEventListener('change',ara);
+ $('f').addEventListener('input',()=>{yaz('bc-sirket',$('f').value);gec()});$('n').addEventListener('change',()=>{yaz('bc-surum',$('n').value);ara()});
+ $('gt').onclick=()=>{gor='t';$('q').value='';ara()};$('gr').onclick=()=>{gor='r';$('q').value='';ara()};ara();
+}).catch(()=>{$('d').textContent='The data could not be loaded. Refresh the page.'});
+</script>
+</body>
+</html>

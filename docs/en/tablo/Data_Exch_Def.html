@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Data Exch. Def table: Data exchange definitions (bank files, e-documents) | Business Central</title>
+<meta name="description" content="Business Central table Data Exch. Def: Data exchange definitions (bank files, e-documents). Descriptions and types of its 17 fields: Code, Name, Type, Reading/Writing XMLport, Header Lines, Header Tag.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Data_Exch_Def.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Data_Exch_Def.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Data_Exch_Def.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Data Exch. Def", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Data_Exch_Def.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m22">Data Transfer and Integration</a></nav>
+<h1><code>Data Exch. Def</code> table</h1>
+<p>Data exchange definitions (bank files, e-documents). Part of the Data Transfer and Integration module in the Business Central database.</p>
+<p class="not">Table number 1222. SQL name: <code>[COMPANY NAME$Data Exch_ Def$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Data Exch_ Def]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Code</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Code</code></td><td>Short code that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Name</code></td><td>Name shown for the record</td><td>Text (100)</td></tr>
+<tr><td><code>Type</code></td><td>Kind of record (0 Bank Statement Import, 1 Payment Export, 2 Payroll Import, 3 Generic Import, 4 Positive Pay Export, 5 Generic Export)</td><td>Enum</td></tr>
+<tr><td><code>Reading/Writing XMLport</code></td><td>Number of the XMLport that reads or writes the file</td><td>Integer</td></tr>
+<tr><td><code>Header Lines</code></td><td>Number of header lines</td><td>Integer</td></tr>
+<tr><td><code>Header Tag</code></td><td>Caption for the header</td><td>Text (250)</td></tr>
+<tr><td><code>Footer Tag</code></td><td>Caption for the footer</td><td>Text (250)</td></tr>
+<tr><td><code>Column Separator</code></td><td>Column separator (0 blank, 1 Tab, 2 Semicolon, 3 Comma, 4 Space, 5 Custom)</td><td>Option</td></tr>
+<tr><td><code>File Encoding</code></td><td>File encoding (0 MS-DOS, 1 UTF-8, 2 UTF-16, 3 WINDOWS)</td><td>Option</td></tr>
+<tr><td><code>File Type</code></td><td>File type (0 Xml, 1 Variable Text, 2 Fixed Text, 3 Json)</td><td>Option</td></tr>
+<tr><td><code>Ext. Data Handling Codeunit</code></td><td>Number of the external data codeunit</td><td>Integer</td></tr>
+<tr><td><code>Reading/Writing Codeunit</code></td><td>Number of the codeunit that reads or writes the file</td><td>Integer</td></tr>
+<tr><td><code>Validation Codeunit</code></td><td>Number of the validation codeunit</td><td>Integer</td></tr>
+<tr><td><code>Data Handling Codeunit</code></td><td>Number of the data handling codeunit</td><td>Integer</td></tr>
+<tr><td><code>User Feedback Codeunit</code></td><td>Number of the feedback codeunit</td><td>Integer</td></tr>
+<tr><td><code>Custom Column Separator</code></td><td>Custom column separator</td><td>Text (10)</td></tr>
+<tr><td><code>Line Separator</code></td><td>Line separator (0 CRLF, 1 CR, 2 LF)</td><td>Option</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="General_Ledger_Setup.html"><code>General Ledger Setup</code></a>, <a href="Curr_Exch_Rate_Update_Setup.html"><code>Curr. Exch. Rate Update Setup</code></a>, <a href="Bank_Export_Import_Setup.html"><code>Bank Export/Import Setup</code></a>, <a href="E_Document.html"><code>E-Document</code></a>, <a href="E_Doc_Service_Data_Exch_Def_.html"><code>E-Doc. Service Data Exch. Def.</code></a>, <a href="Data_Exchange_Type.html"><code>Data Exchange Type</code></a>, <a href="Data_Exch_Line_Def.html"><code>Data Exch. Line Def</code></a>, <a href="Data_Exch_Column_Def.html"><code>Data Exch. Column Def</code></a>, <a href="Data_Exch_Mapping.html"><code>Data Exch. Mapping</code></a>, <a href="Data_Exch_Field_Mapping.html"><code>Data Exch. Field Mapping</code></a>, <a href="Data_Exch_Field_Grouping.html"><code>Data Exch. Field Grouping</code></a>, <a href="Data_Exch_.html"><code>Data Exch.</code></a>, <a href="Generic_Import_Settings.html"><code>Generic Import Settings</code></a>, <a href="EA_Corp_Card_Provider.html"><code>EA Corp Card Provider</code></a>, <a href="Intrastat_Report_Setup.html"><code>Intrastat Report Setup</code></a>, <a href="Service_Declaration_Setup.html"><code>Service Declaration Setup</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/23-veri-entegrasyon.md#data-exch-def">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Data_Exch_Def.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

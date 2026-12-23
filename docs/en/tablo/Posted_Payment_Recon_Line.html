@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Posted Payment Recon. Line table: Posted payment reconciliation lines | Business Central</title>
+<meta name="description" content="Business Central table Posted Payment Recon. Line: Posted payment reconciliation lines. Descriptions and types of its 23 fields: Bank Account No., Statement No., Statement Line No., Document No., Transaction Date, Description.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Posted_Payment_Recon_Line.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Posted_Payment_Recon_Line.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Posted_Payment_Recon_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Posted Payment Recon. Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Posted_Payment_Recon_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m3">Banking and Payments</a></nav>
+<h1><code>Posted Payment Recon. Line</code> table</h1>
+<p>Posted payment reconciliation lines. Part of the Banking and Payments module in the Business Central database.</p>
+<p class="not">Table number 1296. SQL name: <code>[COMPANY NAME$Posted Payment Recon_ Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Posted Payment Recon_ Line]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Bank Account No., Statement No., Statement Line No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Bank Account No.</code></td><td>Number of the bank account</td><td>Code (20)</td></tr>
+<tr><td><code>Statement No.</code></td><td>Bank statement it belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Statement Line No.</code></td><td>Line on the bank statement</td><td>Integer</td></tr>
+<tr><td><code>Document No.</code></td><td>Number of the document the record belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Transaction Date</code></td><td>Transaction date</td><td>Date</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Statement Amount</code></td><td>Statement amount</td><td>Decimal</td></tr>
+<tr><td><code>Difference</code></td><td>Difference</td><td>Decimal</td></tr>
+<tr><td><code>Applied Amount</code></td><td>Amount settled against other entries</td><td>Decimal</td></tr>
+<tr><td><code>Type</code></td><td>Kind of record (0 Bank Account Ledger Entry, 1 Check Ledger Entry, 2 Difference)</td><td>Option</td></tr>
+<tr><td><code>Applied Entries</code></td><td>Number of applied entries</td><td>Integer</td></tr>
+<tr><td><code>Value Date</code></td><td>Value date</td><td>Date</td></tr>
+<tr><td><code>Check No.</code></td><td>Number printed on the check</td><td>Code (20)</td></tr>
+<tr><td><code>Related-Party Name</code></td><td>Name of the related party</td><td>Text (250)</td></tr>
+<tr><td><code>Additional Transaction Info</code></td><td>Additional transaction information</td><td>Text (100)</td></tr>
+<tr><td><code>Data Exch. Entry No.</code></td><td>Data exchange entry number</td><td>Integer</td></tr>
+<tr><td><code>Data Exch. Line No.</code></td><td>Data exchange line number</td><td>Integer</td></tr>
+<tr><td><code>Account Type</code></td><td>Account type (0 G/L Account, 1 Customer, 2 Vendor, 3 Bank Account, 4 Fixed Asset, 5 IC Partner, 6 Employee, 10 Allocation Account)</td><td>Enum</td></tr>
+<tr><td><code>Account No.</code></td><td>Number of the account; the account type decides the table</td><td>Code (20)</td></tr>
+<tr><td><code>Applied Document No.</code></td><td>Number of the applied document</td><td>Text (250)</td></tr>
+<tr><td><code>Applied Entry No.</code></td><td>Number of the applied entry</td><td>Text (250)</td></tr>
+<tr><td><code>Transaction ID</code></td><td>Bank transaction number</td><td>Text (250)</td></tr>
+<tr><td><code>Reconciled</code></td><td>Reconciled</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Bank Account No.</code></td><td><a href="Bank_Account.html"><code>Bank Account</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Statement No.</code></td><td><a href="Posted_Payment_Recon_Hdr.html"><code>Posted Payment Recon. Hdr</code></a></td><td>Matches Statement No.; Bank Account No. = Bank Account No.</td></tr>
+<tr><td><code>Data Exch. Entry No.</code></td><td><a href="Data_Exch_.html"><code>Data Exch.</code></a></td><td>Matches Entry No.</td></tr>
+<tr><td><code>Account No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.; when Account Type = G/L Account</td></tr>
+<tr><td><code>Account No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>Matches No.; when Account Type = Customer</td></tr>
+<tr><td><code>Account No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>Matches No.; when Account Type = Vendor</td></tr>
+<tr><td><code>Account No.</code></td><td><a href="Bank_Account.html"><code>Bank Account</code></a></td><td>Matches No.; when Account Type = Bank Account</td></tr>
+<tr><td><code>Account No.</code></td><td><a href="Fixed_Asset.html"><code>Fixed Asset</code></a></td><td>Matches No.; when Account Type = Fixed Asset</td></tr>
+<tr><td><code>Account No.</code></td><td><a href="IC_Partner.html"><code>IC Partner</code></a></td><td>Matches Code; when Account Type = IC Partner</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/04-banka-odeme.md#posted-payment-recon-line">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Posted_Payment_Recon_Line.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

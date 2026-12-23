@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Acc. Sched. Chart Setup Line table: Measures of a financial report chart | Business Central</title>
+<meta name="description" content="Business Central table Acc. Sched. Chart Setup Line: Measures of a financial report chart. Descriptions and types of its 10 fields: User ID, Name, Account Schedule Name, Account Schedule Line No., Column Layout Name, Column Layout Line No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Acc_Sched_Chart_Setup_Line.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Acc_Sched_Chart_Setup_Line.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Acc_Sched_Chart_Setup_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Acc. Sched. Chart Setup Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Acc_Sched_Chart_Setup_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m0">Finance and General Ledger</a></nav>
+<h1><code>Acc. Sched. Chart Setup Line</code> table</h1>
+<p>Measures of a financial report chart. Part of the Finance and General Ledger module in the Business Central database.</p>
+<p class="not">Table number 763. SQL name: <code>[COMPANY NAME$Acc_ Sched_ Chart Setup Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Acc_ Sched_ Chart Setup Line]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>User ID, Name, Account Schedule Line No., Column Layout Line No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>User ID</code></td><td>User the record belongs to or who created it</td><td>Text (132)</td></tr>
+<tr><td><code>Name</code></td><td>Name shown for the record</td><td>Text (30)</td></tr>
+<tr><td><code>Account Schedule Name</code></td><td>Name of the row definition</td><td>Code (10)</td></tr>
+<tr><td><code>Account Schedule Line No.</code></td><td>Line number in the row definition</td><td>Integer</td></tr>
+<tr><td><code>Column Layout Name</code></td><td>Name of the column definition</td><td>Code (10)</td></tr>
+<tr><td><code>Column Layout Line No.</code></td><td>Line number in the column definition</td><td>Integer</td></tr>
+<tr><td><code>Original Measure Name</code></td><td>Original name of the measure</td><td>Text (111)</td></tr>
+<tr><td><code>Measure Name</code></td><td>Name of the measure</td><td>Text (111)</td></tr>
+<tr><td><code>Measure Value</code></td><td>Value of the measure</td><td>Text (30)</td></tr>
+<tr><td><code>Chart Type</code></td><td>Chart type (0 blank, 1 Line, 2 StepLine, 3 Column, 4 StackedColumn)</td><td>Enum</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>User ID</code></td><td><a href="Account_Schedules_Chart_Setup.html"><code>Account Schedules Chart Setup</code></a></td><td>Matches User ID; Name = Name</td></tr>
+<tr><td><code>Name</code></td><td><a href="Account_Schedules_Chart_Setup.html"><code>Account Schedules Chart Setup</code></a></td><td>Matches Name; User ID = User ID</td></tr>
+<tr><td><code>Account Schedule Name</code></td><td><a href="Acc_Schedule_Name.html"><code>Acc. Schedule Name</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>Account Schedule Line No.</code></td><td><a href="Acc_Schedule_Line.html"><code>Acc. Schedule Line</code></a></td><td>Matches Line No.; Schedule Name = Account Schedule Name</td></tr>
+<tr><td><code>Column Layout Name</code></td><td><a href="Column_Layout_Name.html"><code>Column Layout Name</code></a></td><td>Matches Name</td></tr>
+<tr><td><code>Column Layout Line No.</code></td><td><a href="Column_Layout.html"><code>Column Layout</code></a></td><td>Matches Line No.; Column Layout Name = Column Layout Name</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/01-finans.md#acc-sched-chart-setup-line">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Acc_Sched_Chart_Setup_Line.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

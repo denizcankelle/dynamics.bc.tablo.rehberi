@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>E-Document Purchase Line table: Draft purchase document lines read from an incoming e-invoice | Business Central</title>
+<meta name="description" content="Business Central table E-Document Purchase Line: Draft purchase document lines read from an incoming e-invoice. Descriptions and types of its 23 fields: E-Document Entry No., Line No., Date, Product Code, Description, Quantity.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/E_Document_Purchase_Line.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/E_Document_Purchase_Line.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/E_Document_Purchase_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "E-Document Purchase Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/E_Document_Purchase_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m21">Electronic Documents</a></nav>
+<h1><code>E-Document Purchase Line</code> table</h1>
+<p>Draft purchase document lines read from an incoming e-invoice. Part of the Electronic Documents module in the Business Central database.</p>
+<p class="not">Table number 6101. SQL name: <code>[COMPANY NAME$E-Document Purchase Line$e1d97edc-c239-46b4-8d84-6368bdf67c8b]</code> (E-Document Core app).</p>
+<p>Primary key: <code>E-Document Entry No., Line No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>E-Document Entry No.</code></td><td>Entry of the e-document it belongs to</td><td>Integer</td></tr>
+<tr><td><code>Line No.</code></td><td>Line number that keeps the lines in order</td><td>Integer</td></tr>
+<tr><td><code>Date</code></td><td>Date of the record</td><td>Date</td></tr>
+<tr><td><code>Product Code</code></td><td>Product code as written on the document</td><td>Text (100)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (100)</td></tr>
+<tr><td><code>Quantity</code></td><td>Number of units</td><td>Decimal</td></tr>
+<tr><td><code>Unit of Measure</code></td><td>Unit the quantity is in</td><td>Text (50)</td></tr>
+<tr><td><code>Unit Price</code></td><td>Unit sales price</td><td>Decimal</td></tr>
+<tr><td><code>Sub Total</code></td><td>Subtotal</td><td>Decimal</td></tr>
+<tr><td><code>Total Discount</code></td><td>Total discount</td><td>Decimal</td></tr>
+<tr><td><code>VAT Rate</code></td><td>VAT rate</td><td>Decimal</td></tr>
+<tr><td><code>Currency Code</code></td><td>Currency code (blank: local currency)</td><td>Code (10)</td></tr>
+<tr><td><code>[BC] Purchase Line Type</code></td><td>Type of the purchase line to create (0 blank, 1 G/L Account, 2 Item, 3 Resource, 4 Fixed Asset, 5 Charge (Item), 10 Allocation Account)</td><td>Enum</td></tr>
+<tr><td><code>[BC] Purchase Type No.</code></td><td>Item or account number of the purchase line to create</td><td>Code (20)</td></tr>
+<tr><td><code>[BC] Unit of Measure</code></td><td>Unit of measure of the line to create</td><td>Code (20)</td></tr>
+<tr><td><code>[BC] Deferral Code</code></td><td>Deferral template of the line to create</td><td>Code (10)</td></tr>
+<tr><td><code>[BC] Shortcut Dimension 1 Code</code></td><td>Shortcut dimension 1 of the line to create</td><td>Code (20)</td></tr>
+<tr><td><code>[BC] Shortcut Dimension 2 Code</code></td><td>Shortcut dimension 2 of the line to create</td><td>Code (20)</td></tr>
+<tr><td><code>[BC] Item Reference No.</code></td><td>Item reference of the line to create</td><td>Code (50)</td></tr>
+<tr><td><code>[BC] Variant Code</code></td><td>Variant of the line to create</td><td>Code (10)</td></tr>
+<tr><td><code>[BC] Dimension Set ID</code></td><td>Dimension set of the line to create</td><td>Integer</td></tr>
+<tr><td><code>[BC] VAT Prod. Posting Group</code></td><td>VAT product group of the line to create</td><td>Code (20)</td></tr>
+<tr><td><code>E-Doc. Purch. Line History Id</code></td><td>Historical line match that was used</td><td>Integer</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>E-Document Entry No.</code></td><td><a href="E_Document.html"><code>E-Document</code></a></td><td>Matches Entry No</td></tr>
+<tr><td><code>[BC] Purchase Type No.</code></td><td><a href="Standard_Text.html"><code>Standard Text</code></a></td><td>Matches Code; when [BC] Purchase Line Type = blank</td></tr>
+<tr><td><code>[BC] Purchase Type No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>Matches No.; when [BC] Purchase Line Type = G/L Account</td></tr>
+<tr><td><code>[BC] Purchase Type No.</code></td><td><a href="Fixed_Asset.html"><code>Fixed Asset</code></a></td><td>Matches No.; when [BC] Purchase Line Type = Fixed Asset</td></tr>
+<tr><td><code>[BC] Purchase Type No.</code></td><td><a href="Item_Charge.html"><code>Item Charge</code></a></td><td>Matches No.; when [BC] Purchase Line Type = Charge (Item)</td></tr>
+<tr><td><code>[BC] Purchase Type No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>Matches No.; when [BC] Purchase Line Type = Item</td></tr>
+<tr><td><code>[BC] Purchase Type No.</code></td><td><a href="Resource.html"><code>Resource</code></a></td><td>Matches No.; when [BC] Purchase Line Type = Resource</td></tr>
+<tr><td><code>[BC] Unit of Measure</code></td><td><a href="Unit_of_Measure.html"><code>Unit of Measure</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>[BC] Deferral Code</code></td><td><a href="Deferral_Template.html"><code>Deferral Template</code></a></td><td>Matches Deferral Code</td></tr>
+<tr><td><code>[BC] Shortcut Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 1</td></tr>
+<tr><td><code>[BC] Shortcut Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 2</td></tr>
+<tr><td><code>[BC] Item Reference No.</code></td><td><a href="Item_Reference.html"><code>Item Reference</code></a></td><td>Matches Reference No.; Unit of Measure = [BC] Unit of Measure; Variant Code = [BC] Variant Code</td></tr>
+<tr><td><code>[BC] Variant Code</code></td><td><a href="Item_Variant.html"><code>Item Variant</code></a></td><td>Matches Code; Item No. = [BC] Purchase Type No.</td></tr>
+<tr><td><code>[BC] Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Matches the key</td></tr>
+<tr><td><code>[BC] VAT Prod. Posting Group</code></td><td><a href="VAT_Product_Posting_Group.html"><code>VAT Product Posting Group</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>E-Doc. Purch. Line History Id</code></td><td><a href="E_Doc_Purchase_Line_History.html"><code>E-Doc. Purchase Line History</code></a></td><td>Matches Entry No.</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="E_Doc_Purchase_Line_PO_Match.html"><code>E-Doc. Purchase Line PO Match</code></a>, <a href="E_Doc_Finalized_PO_Match.html"><code>E-Doc. Finalized PO Match</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/22-e-belge.md#e-document-purchase-line">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/E_Document_Purchase_Line.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

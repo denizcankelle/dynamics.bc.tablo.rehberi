@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Whse. Pick Request table: Requests for picks | Business Central</title>
+<meta name="description" content="Business Central table Whse. Pick Request: Requests for picks. Descriptions and types of its 11 fields: Document Type, Document Subtype, Document No., Location Code, Zone Code, Bin Code.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Whse_Pick_Request.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Whse_Pick_Request.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Whse_Pick_Request.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Whse. Pick Request", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Whse_Pick_Request.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m8">Warehouse Management</a></nav>
+<h1><code>Whse. Pick Request</code> table</h1>
+<p>Requests for picks. Part of the Warehouse Management module in the Business Central database.</p>
+<p class="not">Table number 7325. SQL name: <code>[COMPANY NAME$Whse_ Pick Request$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Whse_ Pick Request]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Document Type, Document Subtype, Document No., Location Code</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Document Type</code></td><td>Type of document the record belongs to (0 Shipment, 1 Internal Pick, 2 Production, 3 Assembly, 4 Project)</td><td>Enum</td></tr>
+<tr><td><code>Document Subtype</code></td><td>Document subtype</td><td>Option</td></tr>
+<tr><td><code>Document No.</code></td><td>Number of the document the record belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Location Code</code></td><td>Location (warehouse) code</td><td>Code (10)</td></tr>
+<tr><td><code>Zone Code</code></td><td>Area of the warehouse</td><td>Code (10)</td></tr>
+<tr><td><code>Bin Code</code></td><td>Bin (storage place) in the warehouse</td><td>Code (20)</td></tr>
+<tr><td><code>Status</code></td><td>Stage the record is in (0 Open, 1 Released)</td><td>Option</td></tr>
+<tr><td><code>Completely Picked</code></td><td>Everything on the line has been picked</td><td>Boolean</td></tr>
+<tr><td><code>Shipment Method Code</code></td><td>Delivery terms (Incoterms) code; FlowField, not in SQL, calculated from Warehouse Shipment Header</td><td>Code (10)</td></tr>
+<tr><td><code>Shipping Agent Code</code></td><td>Carrier that ships the goods; FlowField, not in SQL, calculated from Warehouse Shipment Header</td><td>Code (10)</td></tr>
+<tr><td><code>Shipping Agent Service Code</code></td><td>Service level of the carrier, such as overnight; FlowField, not in SQL, calculated from Warehouse Shipment Header</td><td>Code (10)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Document No.</code></td><td><a href="Warehouse_Shipment_Header.html"><code>Warehouse Shipment Header</code></a></td><td>Matches No.; when Document Type = Shipment</td></tr>
+<tr><td><code>Document No.</code></td><td><a href="Whse_Internal_Pick_Header.html"><code>Whse. Internal Pick Header</code></a></td><td>Matches No.; when Document Type = Internal Pick</td></tr>
+<tr><td><code>Document No.</code></td><td><a href="Job.html"><code>Job</code></a></td><td>Matches No.; when Document Type = Job</td></tr>
+<tr><td><code>Document No.</code></td><td><a href="Assembly_Header.html"><code>Assembly Header</code></a></td><td>Matches No.; Document Type = Document Subtype; when Document Type = Assembly</td></tr>
+<tr><td><code>Document No.</code></td><td><a href="Production_Order.html"><code>Production Order</code></a></td><td>Matches No.; Status = Document Subtype; when Document Type = Production</td></tr>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Zone Code</code></td><td><a href="Zone.html"><code>Zone</code></a></td><td>Matches Code; Location Code = Location Code</td></tr>
+<tr><td><code>Bin Code</code></td><td><a href="Bin.html"><code>Bin</code></a></td><td>Matches Code; Location Code = Location Code; when Zone Code = &#x27;&#x27;</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/09-depo.md#whse-pick-request">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Whse_Pick_Request.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

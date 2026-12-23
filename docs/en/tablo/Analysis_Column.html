@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Analysis Column table: Column definitions of analysis reports | Business Central</title>
+<meta name="description" content="Business Central table Analysis Column: Column definitions of analysis reports. Descriptions and types of its 19 fields: Analysis Area, Analysis Column Template, Line No., Column No., Column Header, Column Type.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Analysis_Column.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Analysis_Column.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Analysis_Column.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Analysis Column", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Analysis_Column.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m7">Inventory</a></nav>
+<h1><code>Analysis Column</code> table</h1>
+<p>Column definitions of analysis reports. Part of the Inventory module in the Business Central database.</p>
+<p class="not">Table number 7118. SQL name: <code>[COMPANY NAME$Analysis Column$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Analysis Column]</code> in NAV (if that version has it).</p>
+<p>Primary key: <code>Analysis Area, Analysis Column Template, Line No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Analysis Area</code></td><td>Analysis area (0 Sales, 1 Purchase, 2 Inventory)</td><td>Enum</td></tr>
+<tr><td><code>Analysis Column Template</code></td><td>Analysis column template</td><td>Code (10)</td></tr>
+<tr><td><code>Line No.</code></td><td>Line number that keeps the lines in order</td><td>Integer</td></tr>
+<tr><td><code>Column No.</code></td><td>Position of the column</td><td>Code (10)</td></tr>
+<tr><td><code>Column Header</code></td><td>Column heading</td><td>Text (50)</td></tr>
+<tr><td><code>Column Type</code></td><td>Column type (0 Formula, 1 Net Change, 2 Balance at Date, 3 Beginning Balance, 4 Year to Date, 5 Rest of Fiscal Year, 6 Entire Fiscal Year)</td><td>Enum</td></tr>
+<tr><td><code>Ledger Entry Type</code></td><td>Source of the entry (0 Item Entries, 1 Item Budget Entries)</td><td>Option</td></tr>
+<tr><td><code>Formula</code></td><td>Formula</td><td>Code (80)</td></tr>
+<tr><td><code>Comparison Date Formula</code></td><td>Comparison date formula</td><td>DateFormula</td></tr>
+<tr><td><code>Show Opposite Sign</code></td><td>Show with the opposite sign</td><td>Boolean</td></tr>
+<tr><td><code>Show</code></td><td>Condition for showing the line (0 Always, 1 Never, 2 When Positive, 3 When Negative)</td><td>Option</td></tr>
+<tr><td><code>Rounding Factor</code></td><td>Rounding factor</td><td>Enum</td></tr>
+<tr><td><code>Comparison Period Formula</code></td><td>Comparison period formula</td><td>Code (20)</td></tr>
+<tr><td><code>Analysis Type Code</code></td><td>Analysis type code</td><td>Code (10)</td></tr>
+<tr><td><code>Item Ledger Entry Type Filter</code></td><td>Filter on item ledger entry type</td><td>Text (250)</td></tr>
+<tr><td><code>Value Entry Type Filter</code></td><td>Filter on value entry type</td><td>Text (250)</td></tr>
+<tr><td><code>Value Type</code></td><td>Value type (0 blank, 1 Quantity, 2 Sales Amount, 3 Cost Amount, 4 Non-Invntble Amount, 5 Unit Price, 6 Standard Cost, 7 Indirect Cost, 8 Unit Cost)</td><td>Enum</td></tr>
+<tr><td><code>Invoiced</code></td><td>Only invoiced entries</td><td>Boolean</td></tr>
+<tr><td><code>Comparison Period Formula LCID</code></td><td>Language the period formula is written in (LCID)</td><td>Integer</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Analysis Column Template</code></td><td><a href="Analysis_Column_Template.html"><code>Analysis Column Template</code></a></td><td>Matches Name; Analysis Area = Analysis Area</td></tr>
+<tr><td><code>Analysis Type Code</code></td><td><a href="Analysis_Type.html"><code>Analysis Type</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/08-stok.md#analysis-column">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Analysis_Column.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

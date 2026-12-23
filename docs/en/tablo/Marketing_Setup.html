@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marketing Setup table: Marketing setup (single row) | Business Central</title>
+<meta name="description" content="Business Central table Marketing Setup: Marketing setup (single row). Descriptions and types of its 36 fields: Primary Key, Contact Nos., Campaign Nos., Segment Nos., To-do Nos., Opportunity Nos..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Marketing_Setup.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Marketing_Setup.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Marketing_Setup.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Marketing Setup", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Marketing_Setup.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m15">CRM and Relationship Management</a></nav>
+<h1><code>Marketing Setup</code> table</h1>
+<p>Marketing setup (single row). Part of the CRM and Relationship Management module in the Business Central database.</p>
+<p class="not">Table number 5079. SQL name: <code>[COMPANY NAME$Marketing Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Marketing Setup]</code> in NAV (if that version has it).</p>
+<p class="not">Lists the 36 most prominent of the 38 fields in the table.</p>
+<p>Primary key: <code>Primary Key</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Primary Key</code></td><td>Primary key (the table has a single row, the value is blank)</td><td>Code (10)</td></tr>
+<tr><td><code>Contact Nos.</code></td><td>Number series for contacts</td><td>Code (20)</td></tr>
+<tr><td><code>Campaign Nos.</code></td><td>Number series for campaigns</td><td>Code (20)</td></tr>
+<tr><td><code>Segment Nos.</code></td><td>Number series for segments</td><td>Code (20)</td></tr>
+<tr><td><code>To-do Nos.</code></td><td>Number series for to-dos</td><td>Code (20)</td></tr>
+<tr><td><code>Opportunity Nos.</code></td><td>Number series for opportunities</td><td>Code (20)</td></tr>
+<tr><td><code>Bus. Rel. Code for Customers</code></td><td>Business relation code for customers</td><td>Code (10)</td></tr>
+<tr><td><code>Bus. Rel. Code for Vendors</code></td><td>Business relation code for vendors</td><td>Code (10)</td></tr>
+<tr><td><code>Bus. Rel. Code for Bank Accs.</code></td><td>Business relation code for bank accounts</td><td>Code (10)</td></tr>
+<tr><td><code>Bus. Rel. Code for Employees</code></td><td>Business relation code for employees</td><td>Code (10)</td></tr>
+<tr><td><code>Inherit Salesperson Code</code></td><td>Take the salesperson from the company contact</td><td>Boolean</td></tr>
+<tr><td><code>Inherit Territory Code</code></td><td>Take the territory from the company contact</td><td>Boolean</td></tr>
+<tr><td><code>Inherit Country/Region Code</code></td><td>Take the country/region from the company contact</td><td>Boolean</td></tr>
+<tr><td><code>Inherit Language Code</code></td><td>Take the language from the company contact</td><td>Boolean</td></tr>
+<tr><td><code>Inherit Address Details</code></td><td>Take the address from the company contact</td><td>Boolean</td></tr>
+<tr><td><code>Inherit Communication Details</code></td><td>Take the communication details from the company contact</td><td>Boolean</td></tr>
+<tr><td><code>Default Salesperson Code</code></td><td>Default salesperson</td><td>Code (20)</td></tr>
+<tr><td><code>Default Territory Code</code></td><td>Default territory</td><td>Code (10)</td></tr>
+<tr><td><code>Default Country/Region Code</code></td><td>Default country/region</td><td>Code (10)</td></tr>
+<tr><td><code>Default Language Code</code></td><td>Default language</td><td>Code (10)</td></tr>
+<tr><td><code>Default Format Region</code></td><td>Default region for number and date formats</td><td>Text (80)</td></tr>
+<tr><td><code>Default Sales Cycle Code</code></td><td>Default sales cycle</td><td>Code (10)</td></tr>
+<tr><td><code>Attachment Storage Type</code></td><td>How attachments are stored (0 Embedded, 1 Disk File)</td><td>Enum</td></tr>
+<tr><td><code>Attachment Storage Location</code></td><td>Where attachments are stored</td><td>Text (250)</td></tr>
+<tr><td><code>Autosearch for Duplicates</code></td><td>Search for duplicate contacts automatically</td><td>Boolean</td></tr>
+<tr><td><code>Search Hit %</code></td><td>Duplicate threshold (%)</td><td>Integer</td></tr>
+<tr><td><code>Maintain Dupl. Search Strings</code></td><td>Keep duplicate search texts up to date</td><td>Boolean</td></tr>
+<tr><td><code>Mergefield Language ID</code></td><td>Language number of the merge fields</td><td>Integer</td></tr>
+<tr><td><code>Def. Company Salutation Code</code></td><td>Default salutation code for companies</td><td>Code (10)</td></tr>
+<tr><td><code>Default Person Salutation Code</code></td><td>Default salutation code for persons</td><td>Code (10)</td></tr>
+<tr><td><code>Default Correspondence Type</code></td><td>Default correspondence type (0 blank, 1 Hard Copy, 2 Email)</td><td>Enum</td></tr>
+<tr><td><code>Default To-do Date Calculation</code></td><td>Default formula for the to-do date</td><td>DateFormula</td></tr>
+<tr><td><code>WebHook Run Notification As</code></td><td>User who runs the webhook notification</td><td>Guid</td></tr>
+<tr><td><code>Cust. Template Company Code</code></td><td>Template for creating a customer from a company contact</td><td>Code (10)</td></tr>
+<tr><td><code>Cust. Template Person Code</code></td><td>Template for creating a customer from a contact</td><td>Code (10)</td></tr>
+<tr><td><code>Inherit Format Region</code></td><td>Take the format region from the company contact</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Contact Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Campaign Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Segment Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>To-do Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Opportunity Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Bus. Rel. Code for Customers</code></td><td><a href="Business_Relation.html"><code>Business Relation</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Bus. Rel. Code for Vendors</code></td><td><a href="Business_Relation.html"><code>Business Relation</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Bus. Rel. Code for Bank Accs.</code></td><td><a href="Business_Relation.html"><code>Business Relation</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Bus. Rel. Code for Employees</code></td><td><a href="Business_Relation.html"><code>Business Relation</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Default Salesperson Code</code></td><td><a href="Salesperson_Purchaser.html"><code>Salesperson/Purchaser</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Default Territory Code</code></td><td><a href="Territory.html"><code>Territory</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Default Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Default Language Code</code></td><td><a href="Language.html"><code>Language</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Default Sales Cycle Code</code></td><td><a href="Sales_Cycle.html"><code>Sales Cycle</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Def. Company Salutation Code</code></td><td><a href="Salutation.html"><code>Salutation</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Default Person Salutation Code</code></td><td><a href="Salutation.html"><code>Salutation</code></a></td><td>Matches Code</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/16-crm.md#marketing-setup">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Marketing_Setup.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

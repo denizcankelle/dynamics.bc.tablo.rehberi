@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Transfer Header table: Open transfer order headers | Business Central</title>
+<meta name="description" content="Business Central table Transfer Header: Open transfer order headers. Descriptions and types of its 66 fields: No., Transfer-from Code, Transfer-from Name, Transfer-from Name 2, Transfer-from Address, Transfer-from Address 2.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Transfer_Header.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Transfer_Header.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Transfer_Header.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Transfer Header", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Transfer_Header.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m7">Inventory</a></nav>
+<h1><code>Transfer Header</code> table</h1>
+<p>Open transfer order headers. Part of the Inventory module in the Business Central database.</p>
+<p class="not">Table number 5740. SQL name: <code>[COMPANY NAME$Transfer Header$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Transfer Header]</code> in NAV (if that version has it).</p>
+<p class="not">Fields added by official extensions are at the end of the list; they exist only if the extension is installed. In SQL, the app ID is appended to the column name: Quality Management <code>$bc7b3891-f61b-4883-bbb3-384cdef88bec</code>; Sustainability <code>$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af</code>; Subcontracting <code>$1f32a50d-0057-4b95-b5df-cc04d7e89470</code>.</p>
+<p>Primary key: <code>No.</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Transfer order it belongs to</td><td>Code (20)</td></tr>
+<tr><td><code>Transfer-from Code</code></td><td>Location code the goods are taken from</td><td>Code (10)</td></tr>
+<tr><td><code>Transfer-from Name</code></td><td>Transfer-from location: name</td><td>Text (100)</td></tr>
+<tr><td><code>Transfer-from Name 2</code></td><td>Transfer-from location: second name line</td><td>Text (50)</td></tr>
+<tr><td><code>Transfer-from Address</code></td><td>Transfer-from location: street address</td><td>Text (100)</td></tr>
+<tr><td><code>Transfer-from Address 2</code></td><td>Transfer-from location: second address line</td><td>Text (50)</td></tr>
+<tr><td><code>Transfer-from Post Code</code></td><td>Transfer-from location: postal code</td><td>Code (20)</td></tr>
+<tr><td><code>Transfer-from City</code></td><td>Transfer-from location: city</td><td>Text (30)</td></tr>
+<tr><td><code>Transfer-from County</code></td><td>Transfer-from location: county or state</td><td>Text (30)</td></tr>
+<tr><td><code>Trsf.-from Country/Region Code</code></td><td>Country/region code of departure</td><td>Code (10)</td></tr>
+<tr><td><code>Transfer-to Code</code></td><td>Destination location code</td><td>Code (10)</td></tr>
+<tr><td><code>Transfer-to Name</code></td><td>Transfer-to location: name</td><td>Text (100)</td></tr>
+<tr><td><code>Transfer-to Name 2</code></td><td>Transfer-to location: second name line</td><td>Text (50)</td></tr>
+<tr><td><code>Transfer-to Address</code></td><td>Transfer-to location: street address</td><td>Text (100)</td></tr>
+<tr><td><code>Transfer-to Address 2</code></td><td>Transfer-to location: second address line</td><td>Text (50)</td></tr>
+<tr><td><code>Transfer-to Post Code</code></td><td>Transfer-to location: postal code</td><td>Code (20)</td></tr>
+<tr><td><code>Transfer-to City</code></td><td>Transfer-to location: city</td><td>Text (30)</td></tr>
+<tr><td><code>Transfer-to County</code></td><td>Transfer-to location: county or state</td><td>Text (30)</td></tr>
+<tr><td><code>Trsf.-to Country/Region Code</code></td><td>Destination country/region code</td><td>Code (10)</td></tr>
+<tr><td><code>Posting Date</code></td><td>Date the entry is posted on</td><td>Date</td></tr>
+<tr><td><code>Shipment Date</code></td><td>Date the goods leave the warehouse</td><td>Date</td></tr>
+<tr><td><code>Receipt Date</code></td><td>Date the goods are received</td><td>Date</td></tr>
+<tr><td><code>Status</code></td><td>Stage the record is in (0 Open, 1 Released)</td><td>Option</td></tr>
+<tr><td><code>Comment</code></td><td>Has comments; FlowField, not in SQL, calculated from Inventory Comment Line</td><td>Boolean</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td>Value code of shortcut dimension 1</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td>Value code of shortcut dimension 2</td><td>Code (20)</td></tr>
+<tr><td><code>In-Transit Code</code></td><td>In-transit location code</td><td>Code (10)</td></tr>
+<tr><td><code>No. Series</code></td><td>Number series the number was taken from</td><td>Code (20)</td></tr>
+<tr><td><code>Last Shipment No.</code></td><td>Last shipment number</td><td>Code (20)</td></tr>
+<tr><td><code>Last Receipt No.</code></td><td>Last receipt number</td><td>Code (20)</td></tr>
+<tr><td><code>Transfer-from Contact</code></td><td>Transfer-from location: contact</td><td>Text (100)</td></tr>
+<tr><td><code>Transfer-to Contact</code></td><td>Transfer-to location: contact</td><td>Text (100)</td></tr>
+<tr><td><code>External Document No.</code></td><td>Document number used by the other party</td><td>Code (35)</td></tr>
+<tr><td><code>Shipping Agent Code</code></td><td>Carrier that ships the goods</td><td>Code (10)</td></tr>
+<tr><td><code>Shipping Agent Service Code</code></td><td>Service level of the carrier, such as overnight</td><td>Code (10)</td></tr>
+<tr><td><code>Shipping Time</code></td><td>Time from shipment to delivery</td><td>DateFormula</td></tr>
+<tr><td><code>Shipment Method Code</code></td><td>Delivery terms (Incoterms) code</td><td>Code (10)</td></tr>
+<tr><td><code>Transaction Type</code></td><td>Transaction type (Intrastat)</td><td>Code (10)</td></tr>
+<tr><td><code>Transport Method</code></td><td>Transport method (Intrastat)</td><td>Code (10)</td></tr>
+<tr><td><code>Partner VAT ID</code></td><td>VAT registration number of the partner</td><td>Code (20)</td></tr>
+<tr><td><code>Entry/Exit Point</code></td><td>Port or airport the goods pass through</td><td>Code (10)</td></tr>
+<tr><td><code>Area</code></td><td>Area (Intrastat)</td><td>Code (10)</td></tr>
+<tr><td><code>Transaction Specification</code></td><td>Transaction specification (Intrastat)</td><td>Code (10)</td></tr>
+<tr><td><code>Direct Transfer</code></td><td>Moved without an in-transit location</td><td>Boolean</td></tr>
+<tr><td><code>Direct Transfer Posting</code></td><td>Posting of the direct transfer (0 blank, 10 Shipment and Receipt, 20 Direct Transfer)</td><td>Enum</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td>Dimension set number</td><td>Integer</td></tr>
+<tr><td><code>Shipping Advice</code></td><td>Shipping advice (0 Partial, 1 Complete)</td><td>Enum</td></tr>
+<tr><td><code>Posting from Whse. Ref.</code></td><td>Posted from the warehouse</td><td>Integer</td></tr>
+<tr><td><code>Completely Shipped</code></td><td>Everything has been shipped; FlowField, not in SQL, calculated from Transfer Line</td><td>Boolean</td></tr>
+<tr><td><code>Completely Received</code></td><td>Completely received; FlowField, not in SQL, calculated from Transfer Line</td><td>Boolean</td></tr>
+<tr><td><code>Location Filter</code></td><td>Filter on locations; FlowFilter, not in SQL</td><td>Code (10)</td></tr>
+<tr><td><code>Outbound Whse. Handling Time</code></td><td>Handling time for outbound goods</td><td>DateFormula</td></tr>
+<tr><td><code>Inbound Whse. Handling Time</code></td><td>Handling time for inbound goods</td><td>DateFormula</td></tr>
+<tr><td><code>Date Filter</code></td><td>Date filter; FlowFilter, not in SQL</td><td>Date</td></tr>
+<tr><td><code>Has Shipped Lines</code></td><td>Has shipped lines; FlowField, not in SQL, calculated from Transfer Line</td><td>Boolean</td></tr>
+<tr><td><code>Assigned User ID</code></td><td>Assigned user</td><td>Code (50)</td></tr>
+<tr><td><code>Qlty. Inspection No.</code></td><td>Quality inspection number; added by Quality Management</td><td>Code (20)</td></tr>
+<tr><td><code>Qlty. Re-inspection No.</code></td><td>Number of the re-inspection; added by Quality Management</td><td>Integer</td></tr>
+<tr><td><code>Sustainability Lines Exist</code></td><td>Has sustainability lines; FlowField, not in SQL, calculated from Transfer Line; added by Sustainability</td><td>Boolean</td></tr>
+<tr><td><code>Total CO2e</code></td><td>Total CO2 equivalent; FlowField, not in SQL, calculated from Transfer Line; added by Sustainability</td><td>Decimal</td></tr>
+<tr><td><code>Posted Shipped Total CO2e</code></td><td>Total CO2 equivalent of the posted shipment; FlowField, not in SQL, calculated from Transfer Line; added by Sustainability</td><td>Decimal</td></tr>
+<tr><td><code>Subcontr. Purch. Order No.</code></td><td>Number of the subcontracting purchase order; added by Subcontracting</td><td>Code (20)</td></tr>
+<tr><td><code>Subcontr. PO Line No.</code></td><td>Line number of the subcontracting purchase order; added by Subcontracting</td><td>Integer</td></tr>
+<tr><td><code>Source ID</code></td><td>Number of the source document; added by Subcontracting</td><td>Code (20)</td></tr>
+<tr><td><code>Source Ref. No.</code></td><td>Line number in the source; added by Subcontracting</td><td>Integer</td></tr>
+<tr><td><code>Subc. Return Order</code></td><td>Whether it is a subcontracting return order; added by Subcontracting</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Transfer-from Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Transfer-from Post Code</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>Matches the key; when Trsf.-from Country/Region Code = &#x27;&#x27;</td></tr>
+<tr><td><code>Transfer-from City</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>Matches City; when Trsf.-from Country/Region Code = &#x27;&#x27;</td></tr>
+<tr><td><code>Trsf.-from Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Transfer-to Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Transfer-to Post Code</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>Matches the key</td></tr>
+<tr><td><code>Transfer-to City</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>Matches City; when Trsf.-to Country/Region Code = &#x27;&#x27;</td></tr>
+<tr><td><code>Trsf.-to Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 1</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Matches Code; Global Dimension No. = 2</td></tr>
+<tr><td><code>In-Transit Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Last Shipment No.</code></td><td><a href="Transfer_Shipment_Header.html"><code>Transfer Shipment Header</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Last Receipt No.</code></td><td><a href="Transfer_Receipt_Header.html"><code>Transfer Receipt Header</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Shipping Agent Code</code></td><td><a href="Shipping_Agent.html"><code>Shipping Agent</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Shipping Agent Service Code</code></td><td><a href="Shipping_Agent_Services.html"><code>Shipping Agent Services</code></a></td><td>Matches Code; Shipping Agent Code = Shipping Agent Code</td></tr>
+<tr><td><code>Shipment Method Code</code></td><td><a href="Shipment_Method.html"><code>Shipment Method</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Transaction Type</code></td><td><a href="Transaction_Type.html"><code>Transaction Type</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Transport Method</code></td><td><a href="Transport_Method.html"><code>Transport Method</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Entry/Exit Point</code></td><td><a href="Entry_Exit_Point.html"><code>Entry/Exit Point</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Area</code></td><td><a href="Area.html"><code>Area</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Transaction Specification</code></td><td><a href="Transaction_Specification.html"><code>Transaction Specification</code></a></td><td>Matches Code</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Matches Dimension Set ID</td></tr>
+<tr><td><code>Assigned User ID</code></td><td><a href="User_Setup.html"><code>User Setup</code></a></td><td>Matches User ID</td></tr>
+<tr><td><code>Qlty. Inspection No.</code></td><td><a href="Qlty_Inspection_Header.html"><code>Qlty. Inspection Header</code></a></td><td>Matches No.</td></tr>
+<tr><td><code>Qlty. Re-inspection No.</code></td><td><a href="Qlty_Inspection_Header.html"><code>Qlty. Inspection Header</code></a></td><td>Matches Re-inspection No.; No. = Qlty. Inspection No.</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Transfer_Shipment_Header.html"><code>Transfer Shipment Header</code></a>, <a href="Transfer_Shipment_Line.html"><code>Transfer Shipment Line</code></a>, <a href="Transfer_Receipt_Header.html"><code>Transfer Receipt Header</code></a>, <a href="Transfer_Receipt_Line.html"><code>Transfer Receipt Line</code></a>, <a href="Direct_Trans_Header.html"><code>Direct Trans. Header</code></a>, <a href="Direct_Trans_Line.html"><code>Direct Trans. Line</code></a>, <a href="Warehouse_Request.html"><code>Warehouse Request</code></a>, <a href="Requisition_Line.html"><code>Requisition Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/08-stok.md#transfer-header">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Transfer_Header.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

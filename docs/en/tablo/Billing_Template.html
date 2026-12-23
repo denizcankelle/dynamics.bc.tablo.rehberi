@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Billing Template table: Templates for billing proposals | Business Central</title>
+<meta name="description" content="Business Central table Billing Template: Templates for billing proposals. Descriptions and types of its 15 fields: Code, Description, Partner, Billing Date Formula, Billing to Date Formula, My Suggestions Only.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Billing_Template.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Billing_Template.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Billing_Template.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Table Guide", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Billing Template", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/en/tablo/Billing_Template.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m24">Subscription and Contract Billing</a></nav>
+<h1><code>Billing Template</code> table</h1>
+<p>Templates for billing proposals. Part of the Subscription and Contract Billing module in the Business Central database.</p>
+<p class="not">Table number 8060. SQL name: <code>[COMPANY NAME$Billing Template$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c]</code> (Subscription Billing app).</p>
+<p>Primary key: <code>Code</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Code</code></td><td>Short code that identifies the record</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Text that describes the record</td><td>Text (80)</td></tr>
+<tr><td><code>Partner</code></td><td>Partner (0 Customer, 1 Vendor)</td><td>Enum</td></tr>
+<tr><td><code>Billing Date Formula</code></td><td>Billing date formula</td><td>DateFormula</td></tr>
+<tr><td><code>Billing to Date Formula</code></td><td>Formula for the end of billing</td><td>DateFormula</td></tr>
+<tr><td><code>My Suggestions Only</code></td><td>Only my suggestions</td><td>Boolean</td></tr>
+<tr><td><code>Group by</code></td><td>Grouped by (0 None, 1 Contract, 2 Contract Partner)</td><td>Enum</td></tr>
+<tr><td><code>Filter</code></td><td>Filter</td><td>Blob</td></tr>
+<tr><td><code>Posting Date Formula</code></td><td>Posting date formula</td><td>DateFormula</td></tr>
+<tr><td><code>Document Date Formula</code></td><td>Document date formula</td><td>DateFormula</td></tr>
+<tr><td><code>Customer Document per</code></td><td>How customer documents are grouped (0 Contract, 1 Contract Partner (Sell-to Customer), 2 Invoice recipient (Bill-To Customer))</td><td>Enum</td></tr>
+<tr><td><code>Automation</code></td><td>Automatic billing (0 None, 1 Create Billing Proposal and Documents)</td><td>Enum</td></tr>
+<tr><td><code>Minutes between runs</code></td><td>Minutes between runs</td><td>Integer</td></tr>
+<tr><td><code>Batch Recurrent Job Id</code></td><td>ID of the batch sending job</td><td>Guid</td></tr>
+<tr><td><code>Batch Rec. Job Description</code></td><td>Description of the recurring job; FlowField, not in SQL, calculated from Job Queue Entry</td><td>Text (250)</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Billing_Line.html"><code>Billing Line</code></a>, <a href="Billing_Line_Archive.html"><code>Billing Line Archive</code></a>, <a href="Contract_Billing_Err_Log.html"><code>Contract Billing Err. Log</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/25-abonelik.md#billing-template">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields, types and relations come from Microsoft's MIT-licensed source code (version 29); the descriptions were written for this guide. FlowField and FlowFilter fields have no column in SQL. Not official Microsoft documentation. Dynamics 365 and Business Central are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/Billing_Template.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>
