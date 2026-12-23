@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reversal Entry tablosu: Ters kayıt işlemi sırasında hazırlanan satırlar | Business Central</title>
+<meta name="description" content="Business Central Reversal Entry tablosu: Ters kayıt işlemi sırasında hazırlanan satırlar. 31 alanın Türkçe açıklaması ve tipi: Line No., Entry Type, Entry No., G/L Register No., Source Code, Journal Batch Name.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Reversal_Entry.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Reversal Entry", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Reversal_Entry.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m0">Finans ve Genel Muhasebe</a></nav>
+<h1><code>Reversal Entry</code> tablosu</h1>
+<p>Ters kayıt işlemi sırasında hazırlanan satırlar. Business Central veritabanında, Finans ve Genel Muhasebe modülünde yer alır.</p>
+<p class="not">Tablo numarası 179. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Reversal Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Reversal Entry]</code>.</p>
+<p>Birincil anahtar: <code>Line No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Line No.</code></td><td>Satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Entry Type</code></td><td>Hareket türü (0 boş, 1 Ana hesap, 2 Müşteri, 3 Satıcı, 4 Banka hesabı, 5 Duran varlık, 6 Bakım, 7 KDV, 8 Çalışan)</td><td>Enum</td></tr>
+<tr><td><code>Entry No.</code></td><td>Kayıt numarası</td><td>Integer</td></tr>
+<tr><td><code>G/L Register No.</code></td><td>Genel muhasebe kayıt defteri numarası</td><td>Integer</td></tr>
+<tr><td><code>Source Code</code></td><td>Kaynak kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Journal Batch Name</code></td><td>Günlük grubu adı</td><td>Code (10)</td></tr>
+<tr><td><code>Transaction No.</code></td><td>İşlem (fiş) numarası</td><td>Integer</td></tr>
+<tr><td><code>Source Type</code></td><td>Kaynak türü (0 boş, 1 Müşteri, 2 Satıcı, 3 Banka hesabı, 4 Duran varlık, 5 Şirketler arası ortak, 6 Çalışan)</td><td>Enum</td></tr>
+<tr><td><code>Source No.</code></td><td>Kaynak numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Currency Code</code></td><td>Para birimi kodu (boş: yerel para birimi)</td><td>Code (10)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Amount</code></td><td>Tutar</td><td>Decimal</td></tr>
+<tr><td><code>Debit Amount</code></td><td>Borç tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Credit Amount</code></td><td>Alacak tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Amount (LCY)</code></td><td>Tutar, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Debit Amount (LCY)</code></td><td>Borç tutarı, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Credit Amount (LCY)</code></td><td>Alacak tutarı, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>VAT Amount</code></td><td>KDV tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Posting Date</code></td><td>Kayıt (muhasebeleştirme) tarihi</td><td>Date</td></tr>
+<tr><td><code>Document Type</code></td><td>Belge türü (0 boş, 1 Ödeme, 2 Fatura, 3 Alacak dekontu, 4 Gecikme faizi belgesi, 5 İhtar, 6 Geri ödeme)</td><td>Enum</td></tr>
+<tr><td><code>Document No.</code></td><td>Belge numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Account No.</code></td><td>Hesap numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Account Name</code></td><td>Hesap adı</td><td>Text (100)</td></tr>
+<tr><td><code>Bal. Account Type</code></td><td>Karşı hesap türü (0 Ana hesap, 1 Müşteri, 2 Satıcı, 3 Banka hesabı, 4 Duran varlık, 5 Şirketler arası ortak, 6 Çalışan, 10 Dağıtım hesabı)</td><td>Enum</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td>Karşı hesap numarası</td><td>Code (20)</td></tr>
+<tr><td><code>FA Posting Category</code></td><td>Duran varlık kayıt kategorisi (0 boş, 1 Elden çıkarma, 2 Elden çıkarma karşı kaydı)</td><td>Enum</td></tr>
+<tr><td><code>FA Posting Type</code></td><td>Duran varlık kayıt türü (0 boş, 1 Edinme maliyeti, 2 Amortisman, 3 Değer düşüklüğü, 4 Değer artışı, 5 Özel 1, 6 Özel 2, 7 Elden çıkarma geliri, 8 Hurda değeri, 9 Kâr/zarar, 10 Elden çıkarmada defter değeri)</td><td>Enum</td></tr>
+<tr><td><code>Reversal Type</code></td><td>Ters kayıt türü (0 İşlem, 1 Defter)</td><td>Option</td></tr>
+<tr><td><code>Source Currency Amount</code></td><td>Kaynak para biriminde tutar</td><td>Decimal</td></tr>
+<tr><td><code>Source Currency VAT Amount</code></td><td>Kaynak para biriminde KDV tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Source Currency Code</code></td><td>Kaynak para birimi kodu</td><td>Code (10)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Entry No.</code></td><td><a href="G_L_Entry.html"><code>G/L Entry</code></a></td><td>Entry No. ile eşleşir; Entry Type = G/L Account iken</td></tr>
+<tr><td><code>Entry No.</code></td><td><a href="Cust_Ledger_Entry.html"><code>Cust. Ledger Entry</code></a></td><td>Entry No. ile eşleşir; Entry Type = Customer iken</td></tr>
+<tr><td><code>Entry No.</code></td><td><a href="Vendor_Ledger_Entry.html"><code>Vendor Ledger Entry</code></a></td><td>Entry No. ile eşleşir; Entry Type = Vendor iken</td></tr>
+<tr><td><code>Entry No.</code></td><td><a href="Bank_Account_Ledger_Entry.html"><code>Bank Account Ledger Entry</code></a></td><td>Entry No. ile eşleşir; Entry Type = Bank Account iken</td></tr>
+<tr><td><code>Entry No.</code></td><td><a href="FA_Ledger_Entry.html"><code>FA Ledger Entry</code></a></td><td>Entry No. ile eşleşir; Entry Type = Fixed Asset iken</td></tr>
+<tr><td><code>Entry No.</code></td><td><a href="Maintenance_Ledger_Entry.html"><code>Maintenance Ledger Entry</code></a></td><td>Entry No. ile eşleşir; Entry Type = Maintenance iken</td></tr>
+<tr><td><code>Entry No.</code></td><td><a href="VAT_Entry.html"><code>VAT Entry</code></a></td><td>Entry No. ile eşleşir; Entry Type = VAT iken</td></tr>
+<tr><td><code>Entry No.</code></td><td><a href="Employee_Ledger_Entry.html"><code>Employee Ledger Entry</code></a></td><td>Entry No. ile eşleşir; Entry Type = Employee iken</td></tr>
+<tr><td><code>G/L Register No.</code></td><td><a href="G_L_Register.html"><code>G/L Register</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Source Code</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>No. ile eşleşir; Source Type = Customer iken</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>No. ile eşleşir; Source Type = Vendor iken</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="Bank_Account.html"><code>Bank Account</code></a></td><td>No. ile eşleşir; Source Type = Bank Account iken</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="Fixed_Asset.html"><code>Fixed Asset</code></a></td><td>No. ile eşleşir; Source Type = Fixed Asset iken</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="Employee.html"><code>Employee</code></a></td><td>No. ile eşleşir; Source Type = Employee iken</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir; Bal. Account Type = G/L Account iken</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>No. ile eşleşir; Bal. Account Type = Customer iken</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>No. ile eşleşir; Bal. Account Type = Vendor iken</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="Bank_Account.html"><code>Bank Account</code></a></td><td>No. ile eşleşir; Bal. Account Type = Bank Account iken</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="Fixed_Asset.html"><code>Fixed Asset</code></a></td><td>No. ile eşleşir; Bal. Account Type = Fixed Asset iken</td></tr>
+<tr><td><code>Source Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/01-finans.md#reversal-entry">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

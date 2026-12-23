@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cost Allocation Target tablosu: Maliyet dağıtımının hedefleri | Business Central</title>
+<meta name="description" content="Business Central Cost Allocation Target tablosu: Maliyet dağıtımının hedefleri. 22 alanın Türkçe açıklaması ve tipi: ID, Line No., Target Cost Type, Target Cost Center, Target Cost Object, Static Base.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Cost_Allocation_Target.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Cost Allocation Target", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Cost_Allocation_Target.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m17">Maliyet Muhasebesi ve Nakit Akışı</a></nav>
+<h1><code>Cost Allocation Target</code> tablosu</h1>
+<p>Maliyet dağıtımının hedefleri. Business Central veritabanında, Maliyet Muhasebesi ve Nakit Akışı modülünde yer alır.</p>
+<p class="not">Tablo numarası 1107. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Cost Allocation Target$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Cost Allocation Target]</code>.</p>
+<p>Birincil anahtar: <code>ID, Line No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>ID</code></td><td>Kimlik numarası</td><td>Code (10)</td></tr>
+<tr><td><code>Line No.</code></td><td>Satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Target Cost Type</code></td><td>Hedef maliyet türü</td><td>Code (20)</td></tr>
+<tr><td><code>Target Cost Center</code></td><td>Hedef maliyet merkezi</td><td>Code (20)</td></tr>
+<tr><td><code>Target Cost Object</code></td><td>Hedef maliyet nesnesi</td><td>Code (20)</td></tr>
+<tr><td><code>Static Base</code></td><td>Durağan matrah</td><td>Decimal</td></tr>
+<tr><td><code>Static Weighting</code></td><td>Durağan ağırlık</td><td>Decimal</td></tr>
+<tr><td><code>Share</code></td><td>Pay</td><td>Decimal</td></tr>
+<tr><td><code>Percent</code></td><td>Yüzde</td><td>Decimal</td></tr>
+<tr><td><code>Comment</code></td><td>Yorum</td><td>Text (50)</td></tr>
+<tr><td><code>Base</code></td><td>Dağıtım ölçütü</td><td>Enum</td></tr>
+<tr><td><code>No. Filter</code></td><td>Numara süzgeci</td><td>Text (250)</td></tr>
+<tr><td><code>Cost Center Filter</code></td><td>Maliyet merkezi süzgeci</td><td>Text (250)</td></tr>
+<tr><td><code>Cost Object Filter</code></td><td>Maliyet nesnesi süzgeci</td><td>Text (250)</td></tr>
+<tr><td><code>Date Filter Code</code></td><td>Tarih süzgeci kodu (0 boş, 1 Hafta, 2 Geçen hafta, 3 Ay, 4 Geçen ay, 5 Geçen yılın aynı ayı, 6 Yıl, 7 Geçen yıl, 8 Dönem, 9 Geçen dönem, 10 Geçen yılın aynı dönemi, 11 Mali yıl, 12 Geçen mali yıl)</td><td>Enum</td></tr>
+<tr><td><code>Group Filter</code></td><td>Grup süzgeci</td><td>Text (250)</td></tr>
+<tr><td><code>Allocation Target Type</code></td><td>Dağıtım hedefi türü (0 Bütün maliyetler, 1 Pay başına yüzde, 2 Pay başına tutar)</td><td>Enum</td></tr>
+<tr><td><code>Percent per Share</code></td><td>Pay başına yüzde</td><td>Decimal</td></tr>
+<tr><td><code>Amount per Share</code></td><td>Pay başına tutar</td><td>Decimal</td></tr>
+<tr><td><code>Share Updated on</code></td><td>Payın güncellenme tarihi</td><td>Date</td></tr>
+<tr><td><code>Last Date Modified</code></td><td>Son değişiklik tarihi</td><td>Date</td></tr>
+<tr><td><code>User ID</code></td><td>Kullanıcı</td><td>Code (50)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>ID</code></td><td><a href="Cost_Allocation_Source.html"><code>Cost Allocation Source</code></a></td><td>ID ile eşleşir</td></tr>
+<tr><td><code>Target Cost Type</code></td><td><a href="Cost_Type.html"><code>Cost Type</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Target Cost Center</code></td><td><a href="Cost_Center.html"><code>Cost Center</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Target Cost Object</code></td><td><a href="Cost_Object.html"><code>Cost Object</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Cost Center Filter</code></td><td><a href="Cost_Center.html"><code>Cost Center</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Cost Object Filter</code></td><td><a href="Cost_Object.html"><code>Cost Object</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/18-maliyet-nakit.md#cost-allocation-target">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

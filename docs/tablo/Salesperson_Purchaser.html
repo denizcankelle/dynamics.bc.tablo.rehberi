@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Salesperson/Purchaser tablosu: Satış ve satınalma temsilcileri | Business Central</title>
+<meta name="description" content="Business Central Salesperson/Purchaser tablosu: Satış ve satınalma temsilcileri. 42 alanın Türkçe açıklaması ve tipi: Code, Name, Commission %, Image, Privacy Blocked, Coupled to Dataverse.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Salesperson_Purchaser.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Salesperson/Purchaser", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Salesperson_Purchaser.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m15">CRM ve İlişki Yönetimi</a></nav>
+<h1><code>Salesperson/Purchaser</code> tablosu</h1>
+<p>Satış ve satınalma temsilcileri. Business Central veritabanında, CRM ve İlişki Yönetimi modülünde yer alır.</p>
+<p class="not">Tablo numarası 13. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Salesperson_Purchaser$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Salesperson_Purchaser]</code>.</p>
+<p>Birincil anahtar: <code>Code</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Code</code></td><td>Kod</td><td>Code (20)</td></tr>
+<tr><td><code>Name</code></td><td>Ad</td><td>Text (50)</td></tr>
+<tr><td><code>Commission %</code></td><td>Komisyon (%)</td><td>Decimal</td></tr>
+<tr><td><code>Image</code></td><td>Resim (medya)</td><td>Media</td></tr>
+<tr><td><code>Privacy Blocked</code></td><td>Gizlilik nedeniyle bloke</td><td>Boolean</td></tr>
+<tr><td><code>Coupled to Dataverse</code></td><td>Dataverse ile eşlendi; FlowField, SQL&#x27;de yok, kaynağı CRM Integration Record</td><td>Boolean</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td>1. genel boyut değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td>2. genel boyut değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>E-Mail</code></td><td>E-posta</td><td>Text (80)</td></tr>
+<tr><td><code>Phone No.</code></td><td>Telefon</td><td>Text (30)</td></tr>
+<tr><td><code>Next Task Date</code></td><td>Sonraki görev tarihi; FlowField, SQL&#x27;de yok, kaynağı To-do</td><td>Date</td></tr>
+<tr><td><code>No. of Opportunities</code></td><td>Fırsat sayısı; FlowField, SQL&#x27;de yok, kaynağı Opportunity Entry</td><td>Integer</td></tr>
+<tr><td><code>Estimated Value (LCY)</code></td><td>Tahmini değer, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Opportunity Entry</td><td>Decimal</td></tr>
+<tr><td><code>Calcd. Current Value (LCY)</code></td><td>Hesaplanan güncel değer, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Opportunity Entry</td><td>Decimal</td></tr>
+<tr><td><code>Date Filter</code></td><td>Tarih süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Date</td></tr>
+<tr><td><code>No. of Interactions</code></td><td>Etkileşim sayısı; FlowField, SQL&#x27;de yok, kaynağı Interaction Log Entry</td><td>Integer</td></tr>
+<tr><td><code>Cost (LCY)</code></td><td>Maliyet, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Interaction Log Entry</td><td>Decimal</td></tr>
+<tr><td><code>Duration (Min.)</code></td><td>Süre (dakika); FlowField, SQL&#x27;de yok, kaynağı Interaction Log Entry</td><td>Decimal</td></tr>
+<tr><td><code>Job Title</code></td><td>Görev unvanı</td><td>Text (30)</td></tr>
+<tr><td><code>Action Taken Filter</code></td><td>Yapılan işlem süzgeci (0 boş, 1 Sonraki, 2 Önceki, 3 Güncellendi, 4 Atlandı, 5 Kazanıldı, 6 Kaybedildi); FlowFilter, SQL&#x27;de yok</td><td>Enum</td></tr>
+<tr><td><code>Sales Cycle Filter</code></td><td>Satış döngüsü süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (10)</td></tr>
+<tr><td><code>Sales Cycle Stage Filter</code></td><td>Satış döngüsü aşaması süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Integer</td></tr>
+<tr><td><code>Probability % Filter</code></td><td>Olasılık (%) süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Decimal</td></tr>
+<tr><td><code>Completed % Filter</code></td><td>Tamamlanma (%) süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Decimal</td></tr>
+<tr><td><code>Avg. Estimated Value (LCY)</code></td><td>Ortalama tahmini değer, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Opportunity Entry</td><td>Decimal</td></tr>
+<tr><td><code>Avg.Calcd. Current Value (LCY)</code></td><td>Ortalama hesaplanan güncel değer, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Opportunity Entry</td><td>Decimal</td></tr>
+<tr><td><code>Contact Filter</code></td><td>İlgili kişi süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (20)</td></tr>
+<tr><td><code>Contact Company Filter</code></td><td>İlgili kişinin şirketi süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (20)</td></tr>
+<tr><td><code>Campaign Filter</code></td><td>Kampanya süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (20)</td></tr>
+<tr><td><code>Estimated Value Filter</code></td><td>Tahmini değer süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Decimal</td></tr>
+<tr><td><code>Calcd. Current Value Filter</code></td><td>Hesaplanan güncel değer süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Decimal</td></tr>
+<tr><td><code>Chances of Success % Filter</code></td><td>Başarı olasılığı (%) süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Decimal</td></tr>
+<tr><td><code>Task Status Filter</code></td><td>Görev durumu süzgeci (0 Başlamadı, 1 Sürüyor, 2 Tamamlandı, 3 Bekliyor, 4 Ertelendi); FlowFilter, SQL&#x27;de yok</td><td>Enum</td></tr>
+<tr><td><code>Closed Task Filter</code></td><td>Kapanan görev süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Boolean</td></tr>
+<tr><td><code>Priority Filter</code></td><td>Öncelik süzgeci (0 Düşük, 1 Normal, 2 Yüksek); FlowFilter, SQL&#x27;de yok</td><td>Option</td></tr>
+<tr><td><code>Team Filter</code></td><td>Ekip süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (10)</td></tr>
+<tr><td><code>Opportunity Entry Exists</code></td><td>Fırsat kaydı var; FlowField, SQL&#x27;de yok, kaynağı Opportunity Entry</td><td>Boolean</td></tr>
+<tr><td><code>Task Entry Exists</code></td><td>Görev kaydı var; FlowField, SQL&#x27;de yok, kaynağı To-do</td><td>Boolean</td></tr>
+<tr><td><code>Close Opportunity Filter</code></td><td>Fırsat kapatma kodu süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (10)</td></tr>
+<tr><td><code>Search E-Mail</code></td><td>Aramada kullanılan e-posta</td><td>Code (80)</td></tr>
+<tr><td><code>E-Mail 2</code></td><td>İkinci e-posta</td><td>Text (80)</td></tr>
+<tr><td><code>Blocked</code></td><td>Bloke</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Global Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 1</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 2</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Gen_Journal_Line.html"><code>Gen. Journal Line</code></a>, <a href="Posted_Gen_Journal_Line.html"><code>Posted Gen. Journal Line</code></a>, <a href="Standard_General_Journal_Line.html"><code>Standard General Journal Line</code></a>, <a href="Customer.html"><code>Customer</code></a>, <a href="Cust_Ledger_Entry.html"><code>Cust. Ledger Entry</code></a>, <a href="Ship_to_Address.html"><code>Ship-to Address</code></a>, <a href="Customer_Templ_.html"><code>Customer Templ.</code></a>, <a href="Vendor.html"><code>Vendor</code></a>, <a href="Vendor_Ledger_Entry.html"><code>Vendor Ledger Entry</code></a>, <a href="Vendor_Templ_.html"><code>Vendor Templ.</code></a>, <a href="Bank_Account.html"><code>Bank Account</code></a>, <a href="Bank_Account_Ledger_Entry.html"><code>Bank Account Ledger Entry</code></a>, <a href="Sales_Header.html"><code>Sales Header</code></a>, <a href="Sales_Shipment_Header.html"><code>Sales Shipment Header</code></a>, <a href="Sales_Invoice_Header.html"><code>Sales Invoice Header</code></a>, <a href="Sales_Cr_Memo_Header.html"><code>Sales Cr.Memo Header</code></a>, <a href="Return_Receipt_Header.html"><code>Return Receipt Header</code></a>, <a href="Sales_Header_Archive.html"><code>Sales Header Archive</code></a>, <a href="Purchase_Header.html"><code>Purchase Header</code></a>, <a href="Purch_Rcpt_Header.html"><code>Purch. Rcpt. Header</code></a>, <a href="Purch_Inv_Header.html"><code>Purch. Inv. Header</code></a>, <a href="Purch_Cr_Memo_Hdr_.html"><code>Purch. Cr. Memo Hdr.</code></a>, <a href="Return_Shipment_Header.html"><code>Return Shipment Header</code></a>, <a href="Purchase_Header_Archive.html"><code>Purchase Header Archive</code></a>, <a href="Value_Entry.html"><code>Value Entry</code></a>, <a href="Item_Journal_Line.html"><code>Item Journal Line</code></a>, <a href="Standard_Item_Journal_Line.html"><code>Standard Item Journal Line</code></a>, <a href="Invt_Document_Header.html"><code>Invt. Document Header</code></a>, <a href="Invt_Document_Line.html"><code>Invt. Document Line</code></a>, <a href="Invt_Receipt_Header.html"><code>Invt. Receipt Header</code></a>, <a href="Invt_Receipt_Line.html"><code>Invt. Receipt Line</code></a>, <a href="Invt_Shipment_Header.html"><code>Invt. Shipment Header</code></a>, <a href="Invt_Shipment_Line.html"><code>Invt. Shipment Line</code></a>, <a href="Phys_Inventory_Ledger_Entry.html"><code>Phys. Inventory Ledger Entry</code></a>, <a href="Requisition_Line.html"><code>Requisition Line</code></a>, <a href="Employee.html"><code>Employee</code></a>, <a href="Employee_Ledger_Entry.html"><code>Employee Ledger Entry</code></a>, <a href="Service_Header.html"><code>Service Header</code></a>, <a href="Service_Shipment_Header.html"><code>Service Shipment Header</code></a>, <a href="Service_Invoice_Header.html"><code>Service Invoice Header</code></a>, <a href="Service_Cr_Memo_Header.html"><code>Service Cr.Memo Header</code></a>, <a href="Service_Contract_Header.html"><code>Service Contract Header</code></a>, <a href="Contact.html"><code>Contact</code></a>, <a href="Interaction_Log_Entry.html"><code>Interaction Log Entry</code></a>, <a href="Campaign.html"><code>Campaign</code></a>, <a href="Campaign_Entry.html"><code>Campaign Entry</code></a>, <a href="Opportunity.html"><code>Opportunity</code></a>, <a href="Opportunity_Entry.html"><code>Opportunity Entry</code></a>, <a href="Segment_Header.html"><code>Segment Header</code></a>, <a href="Segment_Line.html"><code>Segment Line</code></a>, <a href="To_do.html"><code>To-do</code></a>, <a href="Attendee.html"><code>Attendee</code></a>, <a href="Team_Salesperson.html"><code>Team Salesperson</code></a>, <a href="Marketing_Setup.html"><code>Marketing Setup</code></a>, <a href="User_Setup.html"><code>User Setup</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/16-crm.md#salespersonpurchaser">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

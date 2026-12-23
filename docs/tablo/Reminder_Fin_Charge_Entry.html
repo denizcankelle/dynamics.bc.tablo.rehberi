@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reminder/Fin. Charge Entry tablosu: Müşteri hareketlerine uygulanan ihtar ve gecikme faizi geçmişi | Business Central</title>
+<meta name="description" content="Business Central Reminder/Fin. Charge Entry tablosu: Müşteri hareketlerine uygulanan ihtar ve gecikme faizi geçmişi. 16 alanın Türkçe açıklaması ve tipi: Entry No., Type, No., Reminder Level, Posting Date, Document Date.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Reminder_Fin_Charge_Entry.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Reminder/Fin. Charge Entry", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Reminder_Fin_Charge_Entry.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m1">Müşteri ve Alacaklar</a></nav>
+<h1><code>Reminder/Fin. Charge Entry</code> tablosu</h1>
+<p>Müşteri hareketlerine uygulanan ihtar ve gecikme faizi geçmişi. Business Central veritabanında, Müşteri ve Alacaklar modülünde yer alır.</p>
+<p class="not">Tablo numarası 300. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Reminder_Fin_ Charge Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Reminder_Fin_ Charge Entry]</code>.</p>
+<p>Birincil anahtar: <code>Entry No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Entry No.</code></td><td>Kayıt numarası</td><td>Integer</td></tr>
+<tr><td><code>Type</code></td><td>Tür (0 İhtar, 1 Gecikme faizi belgesi)</td><td>Enum</td></tr>
+<tr><td><code>No.</code></td><td>Numara</td><td>Code (20)</td></tr>
+<tr><td><code>Reminder Level</code></td><td>İhtar düzeyi</td><td>Integer</td></tr>
+<tr><td><code>Posting Date</code></td><td>Kayıt (muhasebeleştirme) tarihi</td><td>Date</td></tr>
+<tr><td><code>Document Date</code></td><td>Belge tarihi</td><td>Date</td></tr>
+<tr><td><code>Interest Posted</code></td><td>Faiz muhasebeleşti</td><td>Boolean</td></tr>
+<tr><td><code>Interest Amount</code></td><td>Faiz tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Customer Entry No.</code></td><td>Müşteri hareketi numarası</td><td>Integer</td></tr>
+<tr><td><code>Document Type</code></td><td>Belge türü (0 boş, 1 Ödeme, 2 Fatura, 3 Alacak dekontu, 4 Gecikme faizi belgesi, 5 İhtar, 6 Geri ödeme)</td><td>Enum</td></tr>
+<tr><td><code>Document No.</code></td><td>Belge numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Remaining Amount</code></td><td>Kalan tutar</td><td>Decimal</td></tr>
+<tr><td><code>Customer No.</code></td><td>Müşteri numarası</td><td>Code (20)</td></tr>
+<tr><td><code>User ID</code></td><td>Kullanıcı</td><td>Code (50)</td></tr>
+<tr><td><code>Due Date</code></td><td>Vade tarihi</td><td>Date</td></tr>
+<tr><td><code>Canceled</code></td><td>İptal edildi</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td><a href="Issued_Reminder_Header.html"><code>Issued Reminder Header</code></a></td><td>No. ile eşleşir; Type = Reminder iken</td></tr>
+<tr><td><code>No.</code></td><td><a href="Issued_Fin_Charge_Memo_Header.html"><code>Issued Fin. Charge Memo Header</code></a></td><td>No. ile eşleşir; Type = Finance Charge Memo iken</td></tr>
+<tr><td><code>Customer Entry No.</code></td><td><a href="Cust_Ledger_Entry.html"><code>Cust. Ledger Entry</code></a></td><td>Entry No. ile eşleşir</td></tr>
+<tr><td><code>Customer No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>No. ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/02-musteri.md#reminderfin-charge-entry">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

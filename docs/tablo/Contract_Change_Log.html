@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contract Change Log tablosu: Servis sözleşmesi değişiklik günlüğü | Business Central</title>
+<meta name="description" content="Business Central Contract Change Log tablosu: Servis sözleşmesi değişiklik günlüğü. 13 alanın Türkçe açıklaması ve tipi: Contract Type, Contract No., Change No., User ID, Date of Change, Time of Change.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Contract_Change_Log.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Contract Change Log", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Contract_Change_Log.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m14">Servis</a></nav>
+<h1><code>Contract Change Log</code> tablosu</h1>
+<p>Servis sözleşmesi değişiklik günlüğü. Business Central veritabanında, Servis modülünde yer alır.</p>
+<p class="not">Tablo numarası 5967. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Contract Change Log$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Contract Change Log]</code>.</p>
+<p>Birincil anahtar: <code>Contract No., Change No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Contract Type</code></td><td>Sözleşme türü (0 Teklif, 1 Sözleşme, 2 Şablon)</td><td>Enum</td></tr>
+<tr><td><code>Contract No.</code></td><td>Sözleşme numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Change No.</code></td><td>Değişiklik numarası</td><td>Integer</td></tr>
+<tr><td><code>User ID</code></td><td>Kullanıcı</td><td>Code (50)</td></tr>
+<tr><td><code>Date of Change</code></td><td>Değişiklik tarihi</td><td>Date</td></tr>
+<tr><td><code>Time of Change</code></td><td>Değişiklik saati</td><td>Time</td></tr>
+<tr><td><code>Contract Part</code></td><td>Sözleşmenin değişen bölümü (0 Başlık, 1 Satır, 2 İskonto)</td><td>Option</td></tr>
+<tr><td><code>Field Description</code></td><td>Alan açıklaması</td><td>Text (100)</td></tr>
+<tr><td><code>Old Value</code></td><td>Eski değer</td><td>Text (100)</td></tr>
+<tr><td><code>New Value</code></td><td>Yeni değer</td><td>Text (100)</td></tr>
+<tr><td><code>Type of Change</code></td><td>Değişiklik türü (0 Değiştirme, 1 Ekleme, 2 Silme, 3 Yeniden adlandırma)</td><td>Option</td></tr>
+<tr><td><code>Service Item No.</code></td><td>Servis ürünü numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Serv. Contract Line No.</code></td><td>Servis sözleşmesi satır numarası</td><td>Integer</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Contract No.</code></td><td><a href="Service_Contract_Header.html"><code>Service Contract Header</code></a></td><td>Contract No. ile eşleşir; Contract Type = Contract Type; Contract Type = Contract iken</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/15-servis.md#contract-change-log">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

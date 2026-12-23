@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Purchase Line Archive tablosu: Arşivlenen satınalma belgesi sürümlerinin satırları | Business Central</title>
+<meta name="description" content="Business Central Purchase Line Archive tablosu: Arşivlenen satınalma belgesi sürümlerinin satırları. 189 alanın Türkçe açıklaması ve tipi: Document Type, Buy-from Vendor No., Document No., Line No., Type, No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Purchase_Line_Archive.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Purchase Line Archive", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Purchase_Line_Archive.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m5">Satınalma</a></nav>
+<h1><code>Purchase Line Archive</code> tablosu</h1>
+<p>Arşivlenen satınalma belgesi sürümlerinin satırları. Business Central veritabanında, Satınalma modülünde yer alır.</p>
+<p class="not">Tablo numarası 5110. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Purchase Line Archive$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Purchase Line Archive]</code>.</p>
+<p>Birincil anahtar: <code>Document Type, Document No., Doc. No. Occurrence, Version No., Line No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Document Type</code></td><td>Belge türü (0 Teklif, 1 Sipariş, 2 Fatura, 3 Alacak dekontu, 4 Çerçeve sipariş, 5 İade siparişi)</td><td>Enum</td></tr>
+<tr><td><code>Buy-from Vendor No.</code></td><td>Siparişin verildiği satıcı numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Document No.</code></td><td>Belge numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Line No.</code></td><td>Satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Type</code></td><td>Tür (0 boş, 1 Ana hesap, 2 Stok, 3 Kaynak, 4 Duran varlık, 5 Ek maliyet, 10 Dağıtım hesabı)</td><td>Enum</td></tr>
+<tr><td><code>No.</code></td><td>Numara</td><td>Code (20)</td></tr>
+<tr><td><code>Location Code</code></td><td>Lokasyon (depo) kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Posting Group</code></td><td>Muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Expected Receipt Date</code></td><td>Beklenen teslim alma tarihi</td><td>Date</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Description 2</code></td><td>Açıklamanın devamı</td><td>Text (50)</td></tr>
+<tr><td><code>Unit of Measure</code></td><td>Ölçü birimi</td><td>Text (50)</td></tr>
+<tr><td><code>Quantity</code></td><td>Miktar</td><td>Decimal</td></tr>
+<tr><td><code>Outstanding Quantity</code></td><td>Açık (bekleyen) miktar</td><td>Decimal</td></tr>
+<tr><td><code>Qty. to Invoice</code></td><td>Faturalanacak miktar</td><td>Decimal</td></tr>
+<tr><td><code>Qty. to Receive</code></td><td>Teslim alınacak miktar</td><td>Decimal</td></tr>
+<tr><td><code>Direct Unit Cost</code></td><td>Doğrudan birim maliyet (alış fiyatı)</td><td>Decimal</td></tr>
+<tr><td><code>Unit Cost (LCY)</code></td><td>Birim maliyet, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>VAT %</code></td><td>KDV oranı (%)</td><td>Decimal</td></tr>
+<tr><td><code>Quantity Disc. %</code></td><td>Miktar iskontosu (%)</td><td>Decimal</td></tr>
+<tr><td><code>Line Discount %</code></td><td>Satır iskontosu (%)</td><td>Decimal</td></tr>
+<tr><td><code>Line Discount Amount</code></td><td>Satır iskontosu tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Amount</code></td><td>Tutar</td><td>Decimal</td></tr>
+<tr><td><code>Amount Including VAT</code></td><td>KDV dahil tutar</td><td>Decimal</td></tr>
+<tr><td><code>Unit Price (LCY)</code></td><td>Birim satış fiyatı, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Allow Invoice Disc.</code></td><td>Fatura iskontosuna izin ver</td><td>Boolean</td></tr>
+<tr><td><code>Gross Weight</code></td><td>Brüt ağırlık</td><td>Decimal</td></tr>
+<tr><td><code>Net Weight</code></td><td>Net ağırlık</td><td>Decimal</td></tr>
+<tr><td><code>Units per Parcel</code></td><td>Koli başına birim</td><td>Decimal</td></tr>
+<tr><td><code>Unit Volume</code></td><td>Birim hacim</td><td>Decimal</td></tr>
+<tr><td><code>Appl.-to Item Entry</code></td><td>Kapatılacak stok hareketi numarası</td><td>Integer</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td>1. kısayol boyutu değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td>2. kısayol boyutu değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Job No.</code></td><td>Proje numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Indirect Cost %</code></td><td>Dolaylı maliyet (%)</td><td>Decimal</td></tr>
+<tr><td><code>Outstanding Amount</code></td><td>Açık (bekleyen) tutar</td><td>Decimal</td></tr>
+<tr><td><code>Qty. Rcd. Not Invoiced</code></td><td>Alınıp faturalanmayan miktar</td><td>Decimal</td></tr>
+<tr><td><code>Amt. Rcd. Not Invoiced</code></td><td>Alınıp faturalanmayan tutar</td><td>Decimal</td></tr>
+<tr><td><code>Quantity Received</code></td><td>Teslim alınan miktar</td><td>Decimal</td></tr>
+<tr><td><code>Quantity Invoiced</code></td><td>Faturalanan miktar</td><td>Decimal</td></tr>
+<tr><td><code>Receipt No.</code></td><td>Mal girişi numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Receipt Line No.</code></td><td>Mal girişi satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Profit %</code></td><td>Kâr oranı (%)</td><td>Decimal</td></tr>
+<tr><td><code>Pay-to Vendor No.</code></td><td>Ödeme yapılacak satıcı numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Inv. Discount Amount</code></td><td>Fatura iskontosu tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Vendor Item No.</code></td><td>Satıcının ürün numarası</td><td>Text (50)</td></tr>
+<tr><td><code>Sales Order No.</code></td><td>Satış siparişi numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Sales Order Line No.</code></td><td>Satış siparişi satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Drop Shipment</code></td><td>Doğrudan sevkiyat (satıcıdan müşteriye)</td><td>Boolean</td></tr>
+<tr><td><code>Gen. Bus. Posting Group</code></td><td>Genel iş muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Gen. Prod. Posting Group</code></td><td>Genel ürün muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>VAT Calculation Type</code></td><td>KDV hesaplama türü (0 Normal KDV, 1 Sorumlu sıfatıyla KDV, 2 Tamamı KDV, 3 Satış vergisi, 4 KDV&#x27;ye tabi değil)</td><td>Enum</td></tr>
+<tr><td><code>Transaction Type</code></td><td>İşlem türü (Intrastat)</td><td>Code (10)</td></tr>
+<tr><td><code>Transport Method</code></td><td>Taşıma yöntemi (Intrastat)</td><td>Code (10)</td></tr>
+<tr><td><code>Attached to Line No.</code></td><td>Bağlı olduğu satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Entry Point</code></td><td>Giriş noktası</td><td>Code (10)</td></tr>
+<tr><td><code>Area</code></td><td>Alan (Intrastat)</td><td>Code (10)</td></tr>
+<tr><td><code>Transaction Specification</code></td><td>İşlem ayrıntısı (Intrastat)</td><td>Code (10)</td></tr>
+<tr><td><code>Tax Area Code</code></td><td>Satış vergisi bölgesi kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Tax Liable</code></td><td>Satış vergisine tabi mi</td><td>Boolean</td></tr>
+<tr><td><code>Tax Group Code</code></td><td>Satış vergisi grubu kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Use Tax</code></td><td>Kullanım vergisi</td><td>Boolean</td></tr>
+<tr><td><code>VAT Bus. Posting Group</code></td><td>KDV iş muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>VAT Prod. Posting Group</code></td><td>KDV ürün muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Currency Code</code></td><td>Para birimi kodu (boş: yerel para birimi)</td><td>Code (10)</td></tr>
+<tr><td><code>Outstanding Amount (LCY)</code></td><td>Açık (bekleyen) tutar, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Amt. Rcd. Not Invoiced (LCY)</code></td><td>Alınıp faturalanmayan tutar, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Blanket Order No.</code></td><td>Çerçeve sipariş numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Blanket Order Line No.</code></td><td>Çerçeve sipariş satır numarası</td><td>Integer</td></tr>
+<tr><td><code>VAT Base Amount</code></td><td>KDV matrahı</td><td>Decimal</td></tr>
+<tr><td><code>Unit Cost</code></td><td>Birim maliyet</td><td>Decimal</td></tr>
+<tr><td><code>System-Created Entry</code></td><td>Sistem tarafından oluşturuldu</td><td>Boolean</td></tr>
+<tr><td><code>Line Amount</code></td><td>Satır tutarı</td><td>Decimal</td></tr>
+<tr><td><code>VAT Difference</code></td><td>KDV farkı</td><td>Decimal</td></tr>
+<tr><td><code>Inv. Disc. Amount to Invoice</code></td><td>Faturalanacak fatura iskontosu tutarı</td><td>Decimal</td></tr>
+<tr><td><code>VAT Identifier</code></td><td>KDV tanımlayıcısı</td><td>Code (20)</td></tr>
+<tr><td><code>IC Partner Ref. Type</code></td><td>Şirketler arası ortağın referans türü (0 boş, 1 Ana hesap, 2 Stok, 5 Ek maliyet, 6 Çapraz referans, 7 Ortak stok numarası, 8 Satıcının ürün numarası)</td><td>Enum</td></tr>
+<tr><td><code>IC Partner Reference</code></td><td>Şirketler arası ortağın referansı</td><td>Code (20)</td></tr>
+<tr><td><code>Prepayment %</code></td><td>Ön ödeme (avans) oranı (%)</td><td>Decimal</td></tr>
+<tr><td><code>Prepmt. Line Amount</code></td><td>Ön ödeme satır tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Prepmt. Amt. Inv.</code></td><td>Faturalanan ön ödeme satır tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Prepmt. Amt. Incl. VAT</code></td><td>KDV dahil ön ödeme tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Prepayment Amount</code></td><td>Ön ödeme tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Prepmt. VAT Base Amt.</code></td><td>Ön ödeme KDV matrahı</td><td>Decimal</td></tr>
+<tr><td><code>Prepayment VAT %</code></td><td>Ön ödeme KDV oranı (%)</td><td>Decimal</td></tr>
+<tr><td><code>Prepmt. VAT Calc. Type</code></td><td>Ön ödeme KDV hesaplama türü (0 Normal KDV, 1 Sorumlu sıfatıyla KDV, 2 Tamamı KDV, 3 Satış vergisi, 4 KDV&#x27;ye tabi değil)</td><td>Enum</td></tr>
+<tr><td><code>Prepayment VAT Identifier</code></td><td>Ön ödeme KDV tanımlayıcısı</td><td>Code (20)</td></tr>
+<tr><td><code>Prepayment Tax Area Code</code></td><td>Ön ödeme satış vergisi bölgesi kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Prepayment Tax Liable</code></td><td>Ön ödeme satış vergisine tabi</td><td>Boolean</td></tr>
+<tr><td><code>Prepayment Tax Group Code</code></td><td>Ön ödeme satış vergisi grubu kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Prepmt Amt to Deduct</code></td><td>Düşülecek ön ödeme tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Prepmt Amt Deducted</code></td><td>Düşülen ön ödeme tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Prepayment Line</code></td><td>Ön ödeme satırı</td><td>Boolean</td></tr>
+<tr><td><code>Prepmt. Amount Inv. Incl. VAT</code></td><td>KDV dahil faturalanan ön ödeme tutarı</td><td>Decimal</td></tr>
+<tr><td><code>IC Partner Code</code></td><td>Şirketler arası ortak kodu</td><td>Code (20)</td></tr>
+<tr><td><code>IC Item Reference No.</code></td><td>Şirketler arası ürün referans numarası</td><td>Code (50)</td></tr>
+<tr><td><code>Pmt. Discount Amount</code></td><td>Peşin iskontosu tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td>Boyut kümesi numarası</td><td>Integer</td></tr>
+<tr><td><code>Job Task No.</code></td><td>Proje görevi numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Job Line Type</code></td><td>Proje satır türü (0 boş, 1 Bütçe, 2 Faturalanabilir, 3 Bütçe ve faturalanabilir)</td><td>Enum</td></tr>
+<tr><td><code>Job Unit Price</code></td><td>Proje birim fiyatı</td><td>Decimal</td></tr>
+<tr><td><code>Job Total Price</code></td><td>Proje toplam fiyatı</td><td>Decimal</td></tr>
+<tr><td><code>Job Line Amount</code></td><td>Proje satır tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Job Line Discount Amount</code></td><td>Proje satır iskontosu tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Job Line Discount %</code></td><td>Proje satır iskontosu (%)</td><td>Decimal</td></tr>
+<tr><td><code>Job Unit Price (LCY)</code></td><td>Proje birim fiyatı, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Job Total Price (LCY)</code></td><td>Proje toplam fiyatı, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Job Line Amount (LCY)</code></td><td>Proje satır tutarı, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Job Line Disc. Amount (LCY)</code></td><td>Proje satır iskontosu tutarı, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Job Currency Factor</code></td><td>Proje kur çarpanı</td><td>Decimal</td></tr>
+<tr><td><code>Job Currency Code</code></td><td>Proje para birimi kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Job Planning Line No.</code></td><td>Proje planlama satırı numarası</td><td>Integer</td></tr>
+<tr><td><code>Job Remaining Qty.</code></td><td>Projede kalan miktar</td><td>Decimal</td></tr>
+<tr><td><code>Job Remaining Qty. (Base)</code></td><td>Projede kalan miktar (temel birimde)</td><td>Decimal</td></tr>
+<tr><td><code>Deferral Code</code></td><td>Erteleme şablonu kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Returns Deferral Start Date</code></td><td>İadede erteleme başlangıç tarihi</td><td>Date</td></tr>
+<tr><td><code>Version No.</code></td><td>Sürüm numarası</td><td>Integer</td></tr>
+<tr><td><code>Doc. No. Occurrence</code></td><td>Belge numarasının kaçıncı kullanımı</td><td>Integer</td></tr>
+<tr><td><code>Variant Code</code></td><td>Varyant kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Bin Code</code></td><td>Raf (bin) kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Qty. per Unit of Measure</code></td><td>Ölçü birimindeki temel miktar</td><td>Decimal</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td>Ölçü birimi kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Quantity (Base)</code></td><td>Miktar (temel birimde)</td><td>Decimal</td></tr>
+<tr><td><code>Outstanding Qty. (Base)</code></td><td>Açık (bekleyen) miktar (temel birimde)</td><td>Decimal</td></tr>
+<tr><td><code>Qty. to Invoice (Base)</code></td><td>Faturalanacak miktar (temel birimde)</td><td>Decimal</td></tr>
+<tr><td><code>Qty. to Receive (Base)</code></td><td>Teslim alınacak miktar (temel birimde)</td><td>Decimal</td></tr>
+<tr><td><code>Qty. Rcd. Not Invoiced (Base)</code></td><td>Alınıp faturalanmayan miktar (temel birimde)</td><td>Decimal</td></tr>
+<tr><td><code>Qty. Received (Base)</code></td><td>Teslim alınan miktar (temel birimde)</td><td>Decimal</td></tr>
+<tr><td><code>Qty. Invoiced (Base)</code></td><td>Faturalanan miktar (temel birimde)</td><td>Decimal</td></tr>
+<tr><td><code>FA Posting Date</code></td><td>Duran varlık kayıt tarihi</td><td>Date</td></tr>
+<tr><td><code>FA Posting Type</code></td><td>Duran varlık kayıt türü (0 boş, 1 Edinme maliyeti, 2 Bakım, 4 Değer artışı)</td><td>Enum</td></tr>
+<tr><td><code>Depreciation Book Code</code></td><td>Amortisman defteri kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Salvage Value</code></td><td>Hurda değeri</td><td>Decimal</td></tr>
+<tr><td><code>Depr. until FA Posting Date</code></td><td>Kayıt tarihine kadar amortisman ayır</td><td>Boolean</td></tr>
+<tr><td><code>Depr. Acquisition Cost</code></td><td>Edinme maliyetine amortisman ayır</td><td>Boolean</td></tr>
+<tr><td><code>Maintenance Code</code></td><td>Bakım kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Insurance No.</code></td><td>Sigorta poliçesi numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Budgeted FA No.</code></td><td>Bütçelenen duran varlık numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Duplicate in Depreciation Book</code></td><td>Kopyalanacak amortisman defteri</td><td>Code (10)</td></tr>
+<tr><td><code>Use Duplication List</code></td><td>Kopyalama listesini kullan</td><td>Boolean</td></tr>
+<tr><td><code>Responsibility Center</code></td><td>Sorumluluk merkezi</td><td>Code (10)</td></tr>
+<tr><td><code>Item Category Code</code></td><td>Stok kategorisi kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Nonstock</code></td><td>Katalog ürünü</td><td>Boolean</td></tr>
+<tr><td><code>Purchasing Code</code></td><td>Satınalma kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Special Order</code></td><td>Özel sipariş</td><td>Boolean</td></tr>
+<tr><td><code>Special Order Sales No.</code></td><td>Özel siparişin satış numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Special Order Sales Line No.</code></td><td>Özel siparişin satış satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Item Reference No.</code></td><td>Ürün referans numarası</td><td>Code (50)</td></tr>
+<tr><td><code>Item Reference Unit of Measure</code></td><td>Ürün referansının ölçü birimi</td><td>Code (10)</td></tr>
+<tr><td><code>Item Reference Type</code></td><td>Ürün referansı türü (0 boş, 1 Müşteri, 2 Satıcı, 3 Barkod)</td><td>Enum</td></tr>
+<tr><td><code>Item Reference Type No.</code></td><td>Ürün referansı türünün numarası</td><td>Code (30)</td></tr>
+<tr><td><code>Completely Received</code></td><td>Tamamı teslim alındı</td><td>Boolean</td></tr>
+<tr><td><code>Requested Receipt Date</code></td><td>İstenen teslim alma tarihi</td><td>Date</td></tr>
+<tr><td><code>Promised Receipt Date</code></td><td>Söz verilen teslim alma tarihi</td><td>Date</td></tr>
+<tr><td><code>Lead Time Calculation</code></td><td>Tedarik süresi formülü</td><td>DateFormula</td></tr>
+<tr><td><code>Inbound Whse. Handling Time</code></td><td>Depo giriş hazırlık süresi</td><td>DateFormula</td></tr>
+<tr><td><code>Planned Receipt Date</code></td><td>Planlanan teslim alma tarihi</td><td>Date</td></tr>
+<tr><td><code>Order Date</code></td><td>Sipariş tarihi</td><td>Date</td></tr>
+<tr><td><code>Allow Item Charge Assignment</code></td><td>Ek maliyet atamasına izin ver</td><td>Boolean</td></tr>
+<tr><td><code>Return Qty. to Ship</code></td><td>Sevk edilecek iade miktarı</td><td>Decimal</td></tr>
+<tr><td><code>Return Qty. to Ship (Base)</code></td><td>Sevk edilecek iade miktarı (temel birimde)</td><td>Decimal</td></tr>
+<tr><td><code>Return Qty. Shipped Not Invd.</code></td><td>Sevk edilip faturalanmayan iade miktarı</td><td>Decimal</td></tr>
+<tr><td><code>Ret. Qty. Shpd Not Invd.(Base)</code></td><td>Sevk edilip faturalanmayan iade miktarı (temel birimde)</td><td>Decimal</td></tr>
+<tr><td><code>Return Shpd. Not Invd.</code></td><td>Sevk edilip faturalanmayan iade tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Return Shpd. Not Invd. (LCY)</code></td><td>Sevk edilip faturalanmayan iade tutarı, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Return Qty. Shipped</code></td><td>Sevk edilen iade miktarı</td><td>Decimal</td></tr>
+<tr><td><code>Return Qty. Shipped (Base)</code></td><td>Sevk edilen iade miktarı (temel birimde)</td><td>Decimal</td></tr>
+<tr><td><code>Non-Deductible VAT %</code></td><td>İndirilemeyen KDV oranı (%)</td><td>Decimal</td></tr>
+<tr><td><code>Non-Deductible VAT Base</code></td><td>İndirilemeyen KDV matrahı</td><td>Decimal</td></tr>
+<tr><td><code>Non-Deductible VAT Amount</code></td><td>İndirilemeyen KDV tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Non-Deductible VAT Diff.</code></td><td>İndirilemeyen KDV farkı</td><td>Decimal</td></tr>
+<tr><td><code>Return Shipment No.</code></td><td>İade sevkiyatı numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Return Shipment Line No.</code></td><td>İade sevkiyatı satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Return Reason Code</code></td><td>İade nedeni kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Price Calculation Method</code></td><td>Fiyat hesaplama yöntemi (0 boş, 1 En düşük fiyat)</td><td>Enum</td></tr>
+<tr><td><code>No. of Fixed Asset Cards</code></td><td>Oluşturulacak duran varlık kartı sayısı</td><td>Integer</td></tr>
+<tr><td><code>Overhead Rate</code></td><td>Genel gider oranı</td><td>Decimal</td></tr>
+<tr><td><code>MPS Order</code></td><td>Ana üretim planı siparişi</td><td>Boolean</td></tr>
+<tr><td><code>Planning Flexibility</code></td><td>Planlama esnekliği (0 Sınırsız, 1 Yok)</td><td>Enum</td></tr>
+<tr><td><code>Safety Lead Time</code></td><td>Güvenlik süresi</td><td>DateFormula</td></tr>
+<tr><td><code>Spend Request No.</code></td><td>Harcama talebi numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Spend Request Close</code></td><td>Harcama talebini kapat</td><td>Boolean</td></tr>
+<tr><td><code>Prod. Order No.</code></td><td>Üretim emri numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Routing No.</code></td><td>Rota numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Operation No.</code></td><td>Operasyon numarası</td><td>Code (10)</td></tr>
+<tr><td><code>Work Center No.</code></td><td>İş merkezi numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Finished</code></td><td>Bitti</td><td>Boolean</td></tr>
+<tr><td><code>Prod. Order Line No.</code></td><td>Üretim emri satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Routing Reference No.</code></td><td>Rota referans numarası</td><td>Integer</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Buy-from Vendor No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Document No.</code></td><td><a href="Purchase_Header_Archive.html"><code>Purchase Header Archive</code></a></td><td>No. ile eşleşir; Document Type = Document Type; Version No. = Version No.</td></tr>
+<tr><td><code>No.</code></td><td><a href="Standard_Text.html"><code>Standard Text</code></a></td><td>Code ile eşleşir; Type = boş iken</td></tr>
+<tr><td><code>No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir; Type = G/L Account iken</td></tr>
+<tr><td><code>No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>No. ile eşleşir; Type = Item iken</td></tr>
+<tr><td><code>No.</code></td><td><a href="Fixed_Asset.html"><code>Fixed Asset</code></a></td><td>No. ile eşleşir; Type = Fixed Asset iken</td></tr>
+<tr><td><code>No.</code></td><td><a href="Item_Charge.html"><code>Item Charge</code></a></td><td>No. ile eşleşir; Type = Charge (Item) iken</td></tr>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Posting Group</code></td><td><a href="Inventory_Posting_Group.html"><code>Inventory Posting Group</code></a></td><td>Code ile eşleşir; Type = Item iken</td></tr>
+<tr><td><code>Posting Group</code></td><td><a href="FA_Posting_Group.html"><code>FA Posting Group</code></a></td><td>Code ile eşleşir; Type = Fixed Asset iken</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 1</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 2</td></tr>
+<tr><td><code>Job No.</code></td><td><a href="Job.html"><code>Job</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Pay-to Vendor No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Sales Order No.</code></td><td><a href="Sales_Header.html"><code>Sales Header</code></a></td><td>No. ile eşleşir; Drop Shipment = true iken</td></tr>
+<tr><td><code>Sales Order Line No.</code></td><td><a href="Sales_Line.html"><code>Sales Line</code></a></td><td>Line No. ile eşleşir; Document No. = Sales Order No.; Drop Shipment = true iken</td></tr>
+<tr><td><code>Gen. Bus. Posting Group</code></td><td><a href="Gen_Business_Posting_Group.html"><code>Gen. Business Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Gen. Prod. Posting Group</code></td><td><a href="Gen_Product_Posting_Group.html"><code>Gen. Product Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Transaction Type</code></td><td><a href="Transaction_Type.html"><code>Transaction Type</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Transport Method</code></td><td><a href="Transport_Method.html"><code>Transport Method</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Attached to Line No.</code></td><td><a href="Purchase_Line_Archive.html"><code>Purchase Line Archive</code></a></td><td>Line No. ile eşleşir; Document Type = Document Type; Document No. = Document No.; Doc. No. Occurrence = Doc. No. Occurrence; Version No. = Version No.</td></tr>
+<tr><td><code>Entry Point</code></td><td><a href="Entry_Exit_Point.html"><code>Entry/Exit Point</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Area</code></td><td><a href="Area.html"><code>Area</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Transaction Specification</code></td><td><a href="Transaction_Specification.html"><code>Transaction Specification</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Tax Area Code</code></td><td><a href="Tax_Area.html"><code>Tax Area</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Tax Group Code</code></td><td><a href="Tax_Group.html"><code>Tax Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>VAT Bus. Posting Group</code></td><td><a href="VAT_Business_Posting_Group.html"><code>VAT Business Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>VAT Prod. Posting Group</code></td><td><a href="VAT_Product_Posting_Group.html"><code>VAT Product Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Blanket Order No.</code></td><td><a href="Purchase_Header.html"><code>Purchase Header</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Blanket Order Line No.</code></td><td><a href="Purchase_Line.html"><code>Purchase Line</code></a></td><td>Line No. ile eşleşir; Document No. = Blanket Order No.</td></tr>
+<tr><td><code>Prepayment Tax Area Code</code></td><td><a href="Tax_Area.html"><code>Tax Area</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Prepayment Tax Group Code</code></td><td><a href="Tax_Group.html"><code>Tax Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>IC Partner Code</code></td><td><a href="IC_Partner.html"><code>IC Partner</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Dimension Set ID ile eşleşir</td></tr>
+<tr><td><code>Job Task No.</code></td><td><a href="Job_Task.html"><code>Job Task</code></a></td><td>Job Task No. ile eşleşir; Job No. = Job No.</td></tr>
+<tr><td><code>Deferral Code</code></td><td><a href="Deferral_Template.html"><code>Deferral Template</code></a></td><td>Deferral Code ile eşleşir</td></tr>
+<tr><td><code>Variant Code</code></td><td><a href="Item_Variant.html"><code>Item Variant</code></a></td><td>Code ile eşleşir; Item No. = No.; Type = Item iken</td></tr>
+<tr><td><code>Bin Code</code></td><td><a href="Bin.html"><code>Bin</code></a></td><td>Code ile eşleşir; Location Code = Location Code</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td><a href="Item_Unit_of_Measure.html"><code>Item Unit of Measure</code></a></td><td>Code ile eşleşir; Item No. = No.; Type = Item iken</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td><a href="Unit_of_Measure.html"><code>Unit of Measure</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Depreciation Book Code</code></td><td><a href="Depreciation_Book.html"><code>Depreciation Book</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Maintenance Code</code></td><td><a href="Maintenance.html"><code>Maintenance</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Insurance No.</code></td><td><a href="Insurance.html"><code>Insurance</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Budgeted FA No.</code></td><td><a href="Fixed_Asset.html"><code>Fixed Asset</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Duplicate in Depreciation Book</code></td><td><a href="Depreciation_Book.html"><code>Depreciation Book</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Responsibility Center</code></td><td><a href="Responsibility_Center.html"><code>Responsibility Center</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Item Category Code</code></td><td><a href="Item_Category.html"><code>Item Category</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Purchasing Code</code></td><td><a href="Purchasing.html"><code>Purchasing</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Special Order Sales No.</code></td><td><a href="Sales_Header.html"><code>Sales Header</code></a></td><td>No. ile eşleşir; Special Order = true iken</td></tr>
+<tr><td><code>Special Order Sales Line No.</code></td><td><a href="Sales_Line.html"><code>Sales Line</code></a></td><td>Line No. ile eşleşir; Document No. = Special Order Sales No.; Special Order = true iken</td></tr>
+<tr><td><code>Item Reference Unit of Measure</code></td><td><a href="Item_Unit_of_Measure.html"><code>Item Unit of Measure</code></a></td><td>Code ile eşleşir; Item No. = No.; Type = Item iken</td></tr>
+<tr><td><code>Return Reason Code</code></td><td><a href="Return_Reason.html"><code>Return Reason</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Prod. Order No.</code></td><td><a href="Production_Order.html"><code>Production Order</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Routing No.</code></td><td><a href="Routing_Header.html"><code>Routing Header</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Operation No.</code></td><td><a href="Prod_Order_Routing_Line.html"><code>Prod. Order Routing Line</code></a></td><td>Operation No. ile eşleşir; Prod. Order No. = Prod. Order No.; Routing No. = Routing No.</td></tr>
+<tr><td><code>Work Center No.</code></td><td><a href="Work_Center.html"><code>Work Center</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Prod. Order Line No.</code></td><td><a href="Prod_Order_Line.html"><code>Prod. Order Line</code></a></td><td>Line No. ile eşleşir; Prod. Order No. = Prod. Order No.</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/06-satinalma.md#purchase-line-archive">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

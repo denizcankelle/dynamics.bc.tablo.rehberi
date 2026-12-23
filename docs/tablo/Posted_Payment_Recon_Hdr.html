@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Posted Payment Recon. Hdr tablosu: Kaydedilmiş ödeme mutabakatı başlıkları | Business Central</title>
+<meta name="description" content="Business Central Posted Payment Recon. Hdr tablosu: Kaydedilmiş ödeme mutabakatı başlıkları. 9 alanın Türkçe açıklaması ve tipi: Bank Account No., Statement No., Statement Ending Balance, Statement Date, Bank Statement, Is Reconciled.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Posted_Payment_Recon_Hdr.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Posted Payment Recon. Hdr", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Posted_Payment_Recon_Hdr.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m3">Banka ve Ödeme</a></nav>
+<h1><code>Posted Payment Recon. Hdr</code> tablosu</h1>
+<p>Kaydedilmiş ödeme mutabakatı başlıkları. Business Central veritabanında, Banka ve Ödeme modülünde yer alır.</p>
+<p class="not">Tablo numarası 1295. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Posted Payment Recon_ Hdr$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Posted Payment Recon_ Hdr]</code>.</p>
+<p>Birincil anahtar: <code>Bank Account No., Statement No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Bank Account No.</code></td><td>Banka hesap numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Statement No.</code></td><td>Ekstre numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Statement Ending Balance</code></td><td>Ekstre kapanış bakiyesi</td><td>Decimal</td></tr>
+<tr><td><code>Statement Date</code></td><td>Ekstre tarihi</td><td>Date</td></tr>
+<tr><td><code>Bank Statement</code></td><td>Banka ekstresi dosyası</td><td>Blob</td></tr>
+<tr><td><code>Is Reconciled</code></td><td>Mutabakatı tamam; FlowField, SQL&#x27;de yok, kaynağı Posted Payment Recon. Line</td><td>Boolean</td></tr>
+<tr><td><code>Is Reversed</code></td><td>Ters kaydı yapıldı</td><td>Boolean</td></tr>
+<tr><td><code>G/L Register No.</code></td><td>Genel muhasebe kayıt defteri numarası</td><td>Integer</td></tr>
+<tr><td><code>Entries found with G/L Reg.</code></td><td>Muhasebe defterinde bulunan kayıt</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Bank Account No.</code></td><td><a href="Bank_Account.html"><code>Bank Account</code></a></td><td>No. ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Posted_Payment_Recon_Line.html"><code>Posted Payment Recon. Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/04-banka-odeme.md#posted-payment-recon-hdr">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

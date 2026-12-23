@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Posted Assembly Line tablosu: Kaydedilmiş montaj emri satırları | Business Central</title>
+<meta name="description" content="Business Central Posted Assembly Line tablosu: Kaydedilmiş montaj emri satırları. 31 alanın Türkçe açıklaması ve tipi: Document No., Line No., Order No., Order Line No., Type, No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Posted_Assembly_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Posted Assembly Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Posted_Assembly_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m9">Üretim ve Montaj</a></nav>
+<h1><code>Posted Assembly Line</code> tablosu</h1>
+<p>Kaydedilmiş montaj emri satırları. Business Central veritabanında, Üretim ve Montaj modülünde yer alır.</p>
+<p class="not">Tablo numarası 911. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Posted Assembly Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Posted Assembly Line]</code>.</p>
+<p>Birincil anahtar: <code>Document No., Line No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Document No.</code></td><td>Belge numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Line No.</code></td><td>Satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Order No.</code></td><td>Sipariş numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Order Line No.</code></td><td>Sipariş satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Type</code></td><td>Tür (0 boş, 1 Stok, 2 Kaynak)</td><td>Enum</td></tr>
+<tr><td><code>No.</code></td><td>Numara</td><td>Code (20)</td></tr>
+<tr><td><code>Variant Code</code></td><td>Varyant kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Description 2</code></td><td>Açıklamanın devamı</td><td>Text (50)</td></tr>
+<tr><td><code>Lead-Time Offset</code></td><td>Tedarik süresi kaydırması</td><td>DateFormula</td></tr>
+<tr><td><code>Resource Usage Type</code></td><td>Kaynak kullanım türü (0 boş, 1 Doğrudan, 2 Sabit)</td><td>Option</td></tr>
+<tr><td><code>Location Code</code></td><td>Lokasyon (depo) kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td>1. kısayol boyutu değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td>2. kısayol boyutu değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Bin Code</code></td><td>Raf (bin) kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Position</code></td><td>Montajdaki konumu</td><td>Code (10)</td></tr>
+<tr><td><code>Position 2</code></td><td>İkinci konum</td><td>Code (10)</td></tr>
+<tr><td><code>Position 3</code></td><td>Üçüncü konum</td><td>Code (10)</td></tr>
+<tr><td><code>Item Shpt. Entry No.</code></td><td>Sevkiyatın stok hareketi numarası</td><td>Integer</td></tr>
+<tr><td><code>Quantity</code></td><td>Miktar</td><td>Decimal</td></tr>
+<tr><td><code>Quantity (Base)</code></td><td>Miktar (temel birimde)</td><td>Decimal</td></tr>
+<tr><td><code>Due Date</code></td><td>Vade tarihi</td><td>Date</td></tr>
+<tr><td><code>Quantity per</code></td><td>Birim başına miktar</td><td>Decimal</td></tr>
+<tr><td><code>Qty. per Unit of Measure</code></td><td>Ölçü birimindeki temel miktar</td><td>Decimal</td></tr>
+<tr><td><code>Inventory Posting Group</code></td><td>Stok muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Gen. Prod. Posting Group</code></td><td>Genel ürün muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Gen. Bus. Posting Group</code></td><td>Genel iş muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Unit Cost</code></td><td>Birim maliyet</td><td>Decimal</td></tr>
+<tr><td><code>Cost Amount</code></td><td>Maliyet tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td>Ölçü birimi kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td>Boyut kümesi numarası</td><td>Integer</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>No. ile eşleşir; Type = Item iken</td></tr>
+<tr><td><code>No.</code></td><td><a href="Resource.html"><code>Resource</code></a></td><td>No. ile eşleşir; Type = Resource iken</td></tr>
+<tr><td><code>Variant Code</code></td><td><a href="Item_Variant.html"><code>Item Variant</code></a></td><td>Code ile eşleşir; Item No. = No.; Code = Variant Code; Type = Item iken</td></tr>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 1</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 2</td></tr>
+<tr><td><code>Inventory Posting Group</code></td><td><a href="Inventory_Posting_Group.html"><code>Inventory Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Gen. Prod. Posting Group</code></td><td><a href="Gen_Product_Posting_Group.html"><code>Gen. Product Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Gen. Bus. Posting Group</code></td><td><a href="Gen_Business_Posting_Group.html"><code>Gen. Business Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td><a href="Item_Unit_of_Measure.html"><code>Item Unit of Measure</code></a></td><td>Code ile eşleşir; Item No. = No.; Type = Item iken</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td><a href="Resource_Unit_of_Measure.html"><code>Resource Unit of Measure</code></a></td><td>Code ile eşleşir; Resource No. = No.; Type = Resource iken</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Dimension Set ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/10-uretim.md#posted-assembly-line">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

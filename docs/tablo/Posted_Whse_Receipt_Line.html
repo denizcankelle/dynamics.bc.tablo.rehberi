@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Posted Whse. Receipt Line tablosu: Kaydedilmiş depo mal girişi satırları | Business Central</title>
+<meta name="description" content="Business Central Posted Whse. Receipt Line tablosu: Kaydedilmiş depo mal girişi satırları. 43 alanın Türkçe açıklaması ve tipi: No., Line No., Source Type, Source Subtype, Source No., Source Line No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Posted_Whse_Receipt_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Posted Whse. Receipt Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Posted_Whse_Receipt_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m8">Depo Yönetimi</a></nav>
+<h1><code>Posted Whse. Receipt Line</code> tablosu</h1>
+<p>Kaydedilmiş depo mal girişi satırları. Business Central veritabanında, Depo Yönetimi modülünde yer alır.</p>
+<p class="not">Tablo numarası 7319. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Posted Whse_ Receipt Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Posted Whse_ Receipt Line]</code>.</p>
+<p>Birincil anahtar: <code>No., Line No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Numara</td><td>Code (20)</td></tr>
+<tr><td><code>Line No.</code></td><td>Satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Source Type</code></td><td>Kaynak türü</td><td>Integer</td></tr>
+<tr><td><code>Source Subtype</code></td><td>Kaynak alt türü (belge türü)</td><td>Option</td></tr>
+<tr><td><code>Source No.</code></td><td>Kaynak numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Source Line No.</code></td><td>Kaynak satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Source Document</code></td><td>Kaynak belge (0 boş, 1 Satış siparişi, 4 Satış iade siparişi, 5 Satınalma siparişi, 8 Satınalma iade siparişi, 9 Giriş transferi, 10 Çıkış transferi, 11 Üretim sarfı, 12 Üretim çıktısı, 18 Servis siparişi, 20 Montaj sarfı, 21 Montaj emri, 22 Proje kullanımı)</td><td>Enum</td></tr>
+<tr><td><code>Location Code</code></td><td>Lokasyon (depo) kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Shelf No.</code></td><td>Raf numarası</td><td>Code (10)</td></tr>
+<tr><td><code>Bin Code</code></td><td>Raf (bin) kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Zone Code</code></td><td>Bölge (zone) kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Item No.</code></td><td>Stok numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Quantity</code></td><td>Miktar</td><td>Decimal</td></tr>
+<tr><td><code>Qty. (Base)</code></td><td>Miktar (temel birimde)</td><td>Decimal</td></tr>
+<tr><td><code>Qty. Put Away</code></td><td>Yerleştirilen miktar</td><td>Decimal</td></tr>
+<tr><td><code>Qty. Put Away (Base)</code></td><td>Yerleştirilen miktar (temel birimde)</td><td>Decimal</td></tr>
+<tr><td><code>Put-away Qty.</code></td><td>Yerleştirme miktarı; FlowField, SQL&#x27;de yok, kaynağı Warehouse Activity Line</td><td>Decimal</td></tr>
+<tr><td><code>Put-away Qty. (Base)</code></td><td>Yerleştirme miktarı (temel birimde); FlowField, SQL&#x27;de yok, kaynağı Warehouse Activity Line</td><td>Decimal</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td>Ölçü birimi kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Qty. per Unit of Measure</code></td><td>Ölçü birimindeki temel miktar</td><td>Decimal</td></tr>
+<tr><td><code>Variant Code</code></td><td>Varyant kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Description 2</code></td><td>Açıklamanın devamı</td><td>Text (50)</td></tr>
+<tr><td><code>Due Date</code></td><td>Vade tarihi</td><td>Date</td></tr>
+<tr><td><code>Starting Date</code></td><td>Başlangıç tarihi</td><td>Date</td></tr>
+<tr><td><code>Qty. Cross-Docked</code></td><td>Çapraz sevk edilen miktar</td><td>Decimal</td></tr>
+<tr><td><code>Qty. Cross-Docked (Base)</code></td><td>Çapraz sevk edilen miktar (temel birimde)</td><td>Decimal</td></tr>
+<tr><td><code>Cross-Dock Zone Code</code></td><td>Çapraz sevkiyat bölgesi kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Cross-Dock Bin Code</code></td><td>Çapraz sevkiyat rafı kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Qty. Rounding Precision</code></td><td>Miktar yuvarlama hassasiyeti</td><td>Decimal</td></tr>
+<tr><td><code>Qty. Rounding Precision (Base)</code></td><td>Miktar yuvarlama hassasiyeti (temel birimde)</td><td>Decimal</td></tr>
+<tr><td><code>Posted Source Document</code></td><td>Kaydedilmiş kaynak belge (0 boş, 1 Kaydedilmiş giriş, 3 Kaydedilmiş iade girişi, 5 Kaydedilmiş sevkiyat, 7 Kaydedilmiş iade sevkiyatı, 9 Kaydedilmiş transfer girişi, 10 Kaydedilmiş transfer sevkiyatı)</td><td>Enum</td></tr>
+<tr><td><code>Posted Source No.</code></td><td>Kaydedilmiş kaynak numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Posting Date</code></td><td>Kayıt (muhasebeleştirme) tarihi</td><td>Date</td></tr>
+<tr><td><code>Vendor Shipment No.</code></td><td>Satıcının sevkiyat (irsaliye) numarası</td><td>Code (35)</td></tr>
+<tr><td><code>Whse. Receipt No.</code></td><td>Depo mal girişi numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Whse Receipt Line No.</code></td><td>Depo mal girişi satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Status</code></td><td>Durum (0 boş, 1 Kısmen yerleştirildi, 2 Tamamen yerleştirildi)</td><td>Option</td></tr>
+<tr><td><code>Serial No.</code></td><td>Seri numarası</td><td>Code (50)</td></tr>
+<tr><td><code>Lot No.</code></td><td>Lot numarası</td><td>Code (50)</td></tr>
+<tr><td><code>Warranty Date</code></td><td>Garanti bitiş tarihi</td><td>Date</td></tr>
+<tr><td><code>Expiration Date</code></td><td>Bitiş veya son kullanma tarihi</td><td>Date</td></tr>
+<tr><td><code>Package No.</code></td><td>Paket numarası</td><td>Code (50)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Bin Code</code></td><td><a href="Bin.html"><code>Bin</code></a></td><td>Code ile eşleşir; Location Code = Location Code; Zone Code = &#x27;&#x27; iken</td></tr>
+<tr><td><code>Zone Code</code></td><td><a href="Zone.html"><code>Zone</code></a></td><td>Code ile eşleşir; Location Code = Location Code</td></tr>
+<tr><td><code>Item No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td><a href="Item_Unit_of_Measure.html"><code>Item Unit of Measure</code></a></td><td>Code ile eşleşir; Item No. = Item No.</td></tr>
+<tr><td><code>Variant Code</code></td><td><a href="Item_Variant.html"><code>Item Variant</code></a></td><td>Code ile eşleşir; Item No. = Item No.</td></tr>
+<tr><td><code>Cross-Dock Zone Code</code></td><td><a href="Zone.html"><code>Zone</code></a></td><td>Code ile eşleşir; Location Code = Location Code</td></tr>
+<tr><td><code>Cross-Dock Bin Code</code></td><td><a href="Bin.html"><code>Bin</code></a></td><td>Code ile eşleşir; Location Code = Location Code</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Warehouse_Activity_Line.html"><code>Warehouse Activity Line</code></a>, <a href="Registered_Whse_Activity_Line.html"><code>Registered Whse. Activity Line</code></a>, <a href="Whse_Worksheet_Line.html"><code>Whse. Worksheet Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/09-depo.md#posted-whse-receipt-line">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

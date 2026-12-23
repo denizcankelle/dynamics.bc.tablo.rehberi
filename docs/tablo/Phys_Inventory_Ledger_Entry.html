@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Phys. Inventory Ledger Entry tablosu: Sayım hareketleri | Business Central</title>
+<meta name="description" content="Business Central Phys. Inventory Ledger Entry tablosu: Sayım hareketleri. 38 alanın Türkçe açıklaması ve tipi: Entry No., Item No., Posting Date, Entry Type, Document No., Description.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Phys_Inventory_Ledger_Entry.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Phys. Inventory Ledger Entry", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Phys_Inventory_Ledger_Entry.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m7">Stok</a></nav>
+<h1><code>Phys. Inventory Ledger Entry</code> tablosu</h1>
+<p>Sayım hareketleri. Business Central veritabanında, Stok modülünde yer alır.</p>
+<p class="not">Tablo numarası 281. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Phys_ Inventory Ledger Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Phys_ Inventory Ledger Entry]</code>.</p>
+<p>Birincil anahtar: <code>Entry No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Entry No.</code></td><td>Kayıt numarası</td><td>Integer</td></tr>
+<tr><td><code>Item No.</code></td><td>Stok numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Posting Date</code></td><td>Kayıt (muhasebeleştirme) tarihi</td><td>Date</td></tr>
+<tr><td><code>Entry Type</code></td><td>Hareket türü (0 Alış, 1 Satış, 2 Artı düzeltme, 3 Eksi düzeltme, 4 Transfer, 5 Sarf, 6 Çıktı, 7 boş, 8 Montaj sarfı, 9 Montaj çıktısı)</td><td>Enum</td></tr>
+<tr><td><code>Document No.</code></td><td>Belge numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Location Code</code></td><td>Lokasyon (depo) kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Inventory Posting Group</code></td><td>Stok muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Quantity</code></td><td>Miktar</td><td>Decimal</td></tr>
+<tr><td><code>Unit Amount</code></td><td>Birim tutar</td><td>Decimal</td></tr>
+<tr><td><code>Unit Cost</code></td><td>Birim maliyet</td><td>Decimal</td></tr>
+<tr><td><code>Amount</code></td><td>Tutar</td><td>Decimal</td></tr>
+<tr><td><code>Item Register No.</code></td><td>Stok kayıt defteri numarası</td><td>Integer</td></tr>
+<tr><td><code>SIFT Bucket No.</code></td><td>Toplam (SIFT) kovası numarası</td><td>Integer</td></tr>
+<tr><td><code>Salespers./Purch. Code</code></td><td>Satış veya satınalma temsilcisi kodu</td><td>Code (20)</td></tr>
+<tr><td><code>User ID</code></td><td>Kullanıcı</td><td>Code (50)</td></tr>
+<tr><td><code>Source Code</code></td><td>Kaynak kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td>1. genel boyut değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td>2. genel boyut değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Journal Batch Name</code></td><td>Günlük grubu adı</td><td>Code (10)</td></tr>
+<tr><td><code>Reason Code</code></td><td>Neden kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Qty. (Calculated)</code></td><td>Hesaplanan miktar</td><td>Decimal</td></tr>
+<tr><td><code>Qty. (Phys. Inventory)</code></td><td>Sayılan miktar</td><td>Decimal</td></tr>
+<tr><td><code>Last Item Ledger Entry No.</code></td><td>Son stok hareketi numarası</td><td>Integer</td></tr>
+<tr><td><code>Document Date</code></td><td>Belge tarihi</td><td>Date</td></tr>
+<tr><td><code>External Document No.</code></td><td>Dış belge numarası</td><td>Code (35)</td></tr>
+<tr><td><code>No. Series</code></td><td>Numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td>Boyut kümesi numarası</td><td>Integer</td></tr>
+<tr><td><code>Shortcut Dimension 3 Code</code></td><td>3. kısayol boyutu değeri kodu; FlowField, SQL&#x27;de yok, kaynağı Dimension Set Entry</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 4 Code</code></td><td>4. kısayol boyutu değeri kodu; FlowField, SQL&#x27;de yok, kaynağı Dimension Set Entry</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 5 Code</code></td><td>5. kısayol boyutu değeri kodu; FlowField, SQL&#x27;de yok, kaynağı Dimension Set Entry</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 6 Code</code></td><td>6. kısayol boyutu değeri kodu; FlowField, SQL&#x27;de yok, kaynağı Dimension Set Entry</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 7 Code</code></td><td>7. kısayol boyutu değeri kodu; FlowField, SQL&#x27;de yok, kaynağı Dimension Set Entry</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 8 Code</code></td><td>8. kısayol boyutu değeri kodu; FlowField, SQL&#x27;de yok, kaynağı Dimension Set Entry</td><td>Code (20)</td></tr>
+<tr><td><code>Variant Code</code></td><td>Varyant kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td>Ölçü birimi kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Phys Invt Counting Period Code</code></td><td>Dönemsel sayım kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Phys Invt Counting Period Type</code></td><td>Sayım döneminin türü (0 boş, 1 Stok, 2 Stok tutma birimi)</td><td>Option</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Item No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Inventory Posting Group</code></td><td><a href="Inventory_Posting_Group.html"><code>Inventory Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Item Register No.</code></td><td><a href="Item_Register.html"><code>Item Register</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Salespers./Purch. Code</code></td><td><a href="Salesperson_Purchaser.html"><code>Salesperson/Purchaser</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Source Code</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 1</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 2</td></tr>
+<tr><td><code>Reason Code</code></td><td><a href="Reason_Code.html"><code>Reason Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Last Item Ledger Entry No.</code></td><td><a href="Item_Ledger_Entry.html"><code>Item Ledger Entry</code></a></td><td>Entry No. ile eşleşir</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Dimension Set ID ile eşleşir</td></tr>
+<tr><td><code>Variant Code</code></td><td><a href="Item_Variant.html"><code>Item Variant</code></a></td><td>Code ile eşleşir; Item No. = Item No.</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td><a href="Item_Unit_of_Measure.html"><code>Item Unit of Measure</code></a></td><td>Code ile eşleşir; Item No. = Item No.</td></tr>
+<tr><td><code>Phys Invt Counting Period Code</code></td><td><a href="Phys_Invt_Counting_Period.html"><code>Phys. Invt. Counting Period</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Item_Register.html"><code>Item Register</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/08-stok.md#phys-inventory-ledger-entry">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

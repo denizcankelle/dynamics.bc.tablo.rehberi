@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reservation Entry tablosu: Rezervasyonlar, izleme kayıtları ve belge satırlarındaki seri/lot bilgisi | Business Central</title>
+<meta name="description" content="Business Central Reservation Entry tablosu: Rezervasyonlar, izleme kayıtları ve belge satırlarındaki seri/lot bilgisi. 45 alanın Türkçe açıklaması ve tipi: Entry No., Item No., Location Code, Quantity (Base), Reservation Status, Description.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Reservation_Entry.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Reservation Entry", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Reservation_Entry.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m10">Planlama ve Rezervasyon</a></nav>
+<h1><code>Reservation Entry</code> tablosu</h1>
+<p>Rezervasyonlar, izleme kayıtları ve belge satırlarındaki seri/lot bilgisi. Business Central veritabanında, Planlama ve Rezervasyon modülünde yer alır.</p>
+<p class="not">Tablo numarası 337. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Reservation Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Reservation Entry]</code>.</p>
+<p class="not">Kaydedilmemiş belgelerin seri ve lot numaraları da burada tutulur. Kaynak belge <code>Source Type</code> (tablo numarası), <code>Source Subtype</code> ve <code>Source ID</code> ile bulunur.</p>
+<p>Birincil anahtar: <code>Entry No., Positive</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Entry No.</code></td><td>Kayıt numarası</td><td>Integer</td></tr>
+<tr><td><code>Item No.</code></td><td>Stok numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Location Code</code></td><td>Lokasyon (depo) kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Quantity (Base)</code></td><td>Miktar (temel birimde)</td><td>Decimal</td></tr>
+<tr><td><code>Reservation Status</code></td><td>Rezervasyon durumu (0 Rezervasyon, 1 İzleme, 2 Fazlalık, 3 Olası)</td><td>Enum</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Creation Date</code></td><td>Oluşturma tarihi</td><td>Date</td></tr>
+<tr><td><code>Transferred from Entry No.</code></td><td>Aktarıldığı kayıt numarası</td><td>Integer</td></tr>
+<tr><td><code>Source Type</code></td><td>Kaynak türü</td><td>Integer</td></tr>
+<tr><td><code>Source Subtype</code></td><td>Kaynak alt türü (belge türü)</td><td>Option</td></tr>
+<tr><td><code>Source ID</code></td><td>Kaynak belge numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Source Batch Name</code></td><td>Kaynak grup adı</td><td>Code (10)</td></tr>
+<tr><td><code>Source Prod. Order Line</code></td><td>Kaynak üretim emri satırı</td><td>Integer</td></tr>
+<tr><td><code>Source Ref. No.</code></td><td>Kaynak satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Item Ledger Entry No.</code></td><td>Stok hareketi numarası</td><td>Integer</td></tr>
+<tr><td><code>Expected Receipt Date</code></td><td>Beklenen teslim alma tarihi</td><td>Date</td></tr>
+<tr><td><code>Shipment Date</code></td><td>Sevk tarihi</td><td>Date</td></tr>
+<tr><td><code>Serial No.</code></td><td>Seri numarası</td><td>Code (50)</td></tr>
+<tr><td><code>Created By</code></td><td>Oluşturan kullanıcı</td><td>Code (50)</td></tr>
+<tr><td><code>Changed By</code></td><td>Değiştiren kullanıcı</td><td>Code (50)</td></tr>
+<tr><td><code>Positive</code></td><td>Artı tutarlı mı</td><td>Boolean</td></tr>
+<tr><td><code>Qty. per Unit of Measure</code></td><td>Ölçü birimindeki temel miktar</td><td>Decimal</td></tr>
+<tr><td><code>Quantity</code></td><td>Miktar</td><td>Decimal</td></tr>
+<tr><td><code>Action Message Adjustment</code></td><td>Eylem mesajı düzeltmesi; FlowField, SQL&#x27;de yok, kaynağı Action Message Entry</td><td>Decimal</td></tr>
+<tr><td><code>Binding</code></td><td>Bağlayıcılık türü (0 boş, 1 Siparişe sipariş)</td><td>Enum</td></tr>
+<tr><td><code>Suppressed Action Msg.</code></td><td>Gösterilmeyen eylem mesajı</td><td>Boolean</td></tr>
+<tr><td><code>Planning Flexibility</code></td><td>Planlama esnekliği (0 Sınırsız, 1 Yok)</td><td>Enum</td></tr>
+<tr><td><code>Appl.-to Item Entry</code></td><td>Kapatılacak stok hareketi numarası</td><td>Integer</td></tr>
+<tr><td><code>Warranty Date</code></td><td>Garanti bitiş tarihi</td><td>Date</td></tr>
+<tr><td><code>Expiration Date</code></td><td>Bitiş veya son kullanma tarihi</td><td>Date</td></tr>
+<tr><td><code>Qty. to Handle (Base)</code></td><td>İşlenecek miktar (temel birimde)</td><td>Decimal</td></tr>
+<tr><td><code>Qty. to Invoice (Base)</code></td><td>Faturalanacak miktar (temel birimde)</td><td>Decimal</td></tr>
+<tr><td><code>Quantity Invoiced (Base)</code></td><td>Faturalanan miktar (temel birimde)</td><td>Decimal</td></tr>
+<tr><td><code>New Serial No.</code></td><td>Yeni seri numarası</td><td>Code (50)</td></tr>
+<tr><td><code>New Lot No.</code></td><td>Yeni lot numarası</td><td>Code (50)</td></tr>
+<tr><td><code>Disallow Cancellation</code></td><td>İptale izin verme</td><td>Boolean</td></tr>
+<tr><td><code>Lot No.</code></td><td>Lot numarası</td><td>Code (50)</td></tr>
+<tr><td><code>Variant Code</code></td><td>Varyant kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Appl.-from Item Entry</code></td><td>Kaynak stok hareketi numarası (iadede maliyet için)</td><td>Integer</td></tr>
+<tr><td><code>Correction</code></td><td>Düzeltme kaydı (borç/alacak eksi tutarla)</td><td>Boolean</td></tr>
+<tr><td><code>New Expiration Date</code></td><td>Yeni son kullanma tarihi</td><td>Date</td></tr>
+<tr><td><code>Item Tracking</code></td><td>İzleme türü (0 Yok, 1 Lot numarası, 2 Lot ve seri numarası, 3 Seri numarası, 4 Paket numarası, 5 Lot ve paket numarası, 6 Seri ve paket numarası, 7 Lot, seri ve paket numarası)</td><td>Enum</td></tr>
+<tr><td><code>Untracked Surplus</code></td><td>İzlenmeyen fazlalık</td><td>Boolean</td></tr>
+<tr><td><code>Package No.</code></td><td>Paket numarası</td><td>Code (50)</td></tr>
+<tr><td><code>New Package No.</code></td><td>Yeni paket numarası</td><td>Code (50)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Item No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Transferred from Entry No.</code></td><td><a href="Reservation_Entry.html"><code>Reservation Entry</code></a></td><td>anahtarla eşleşir</td></tr>
+<tr><td><code>Item Ledger Entry No.</code></td><td><a href="Item_Ledger_Entry.html"><code>Item Ledger Entry</code></a></td><td>Entry No. ile eşleşir</td></tr>
+<tr><td><code>Variant Code</code></td><td><a href="Item_Variant.html"><code>Item Variant</code></a></td><td>Code ile eşleşir; Item No. = Item No.</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Action_Message_Entry.html"><code>Action Message Entry</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/11-planlama.md#reservation-entry">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

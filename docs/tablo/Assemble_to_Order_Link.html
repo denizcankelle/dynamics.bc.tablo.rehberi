@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Assemble-to-Order Link tablosu: Satış satırı ile montaj emrinin bağı | Business Central</title>
+<meta name="description" content="Business Central Assemble-to-Order Link tablosu: Satış satırı ile montaj emrinin bağı. 9 alanın Türkçe açıklaması ve tipi: Assembly Document Type, Assembly Document No., Type, Document Type, Document No., Document Line No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Assemble_to_Order_Link.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Assemble-to-Order Link", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Assemble_to_Order_Link.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m9">Üretim ve Montaj</a></nav>
+<h1><code>Assemble-to-Order Link</code> tablosu</h1>
+<p>Satış satırı ile montaj emrinin bağı. Business Central veritabanında, Üretim ve Montaj modülünde yer alır.</p>
+<p class="not">Tablo numarası 904. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Assemble-to-Order Link$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Assemble-to-Order Link]</code>.</p>
+<p>Birincil anahtar: <code>Assembly Document Type, Assembly Document No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Assembly Document Type</code></td><td>Montaj belgesi türü (0 Teklif, 1 Sipariş, 4 Çerçeve sipariş)</td><td>Enum</td></tr>
+<tr><td><code>Assembly Document No.</code></td><td>Montaj belgesi numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Type</code></td><td>Tür (0 boş, 1 Satış, 2 Proje)</td><td>Enum</td></tr>
+<tr><td><code>Document Type</code></td><td>Belge türü (0 Teklif, 1 Sipariş, 2 Fatura, 3 Alacak dekontu, 4 Çerçeve sipariş, 5 İade siparişi)</td><td>Enum</td></tr>
+<tr><td><code>Document No.</code></td><td>Belge numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Document Line No.</code></td><td>Belge satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Assembled Quantity</code></td><td>Montajı yapılan miktar</td><td>Decimal</td></tr>
+<tr><td><code>Job No.</code></td><td>Proje numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Job Task No.</code></td><td>Proje görevi numarası</td><td>Code (20)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Assembly Document No.</code></td><td><a href="Assembly_Header.html"><code>Assembly Header</code></a></td><td>anahtarla eşleşir; Document Type = Assembly Document Type; No. = Assembly Document No.</td></tr>
+<tr><td><code>Document No.</code></td><td><a href="Sales_Line.html"><code>Sales Line</code></a></td><td>Document No. ile eşleşir; Document Type = Document Type; Document No. = Document No.; Line No. = Document Line No.; Type = Sale iken</td></tr>
+<tr><td><code>Document No.</code></td><td><a href="Job_Planning_Line.html"><code>Job Planning Line</code></a></td><td>Document No. ile eşleşir; Job No. = Job No.; Job Task No. = Job Task No.; Line No. = Document Line No.; Type = Job iken</td></tr>
+<tr><td><code>Job No.</code></td><td><a href="Job.html"><code>Job</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Job Task No.</code></td><td><a href="Job_Task.html"><code>Job Task</code></a></td><td>Job Task No. ile eşleşir; Job No. = Job No.</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/10-uretim.md#assemble-to-order-link">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

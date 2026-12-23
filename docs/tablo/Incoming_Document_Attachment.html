@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Incoming Document Attachment tablosu: Gelen belgelerin dosyaları | Business Central</title>
+<meta name="description" content="Business Central Incoming Document Attachment tablosu: Gelen belgelerin dosyaları. 22 alanın Türkçe açıklaması ve tipi: Incoming Document Entry No., Line No., Created Date-Time, Created By User Name, Name, Type.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Incoming_Document_Attachment.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Incoming Document Attachment", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Incoming_Document_Attachment.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m20">Sistem, Onay ve Entegrasyon</a></nav>
+<h1><code>Incoming Document Attachment</code> tablosu</h1>
+<p>Gelen belgelerin dosyaları. Business Central veritabanında, Sistem, Onay ve Entegrasyon modülünde yer alır.</p>
+<p class="not">Tablo numarası 133. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Incoming Document Attachment$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Incoming Document Attachment]</code>.</p>
+<p>Birincil anahtar: <code>Incoming Document Entry No., Line No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Incoming Document Entry No.</code></td><td>Gelen belge kayıt numarası</td><td>Integer</td></tr>
+<tr><td><code>Line No.</code></td><td>Satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Created Date-Time</code></td><td>Oluşturma zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Created By User Name</code></td><td>Oluşturan kullanıcının adı</td><td>Code (50)</td></tr>
+<tr><td><code>Name</code></td><td>Ad</td><td>Text (250)</td></tr>
+<tr><td><code>Type</code></td><td>Tür (0 boş, 1 Resim, 2 PDF, 3 Word, 4 Excel, 5 PowerPoint, 6 E-posta, 7 XML, 8 Diğer)</td><td>Option</td></tr>
+<tr><td><code>File Extension</code></td><td>Dosya uzantısı</td><td>Text (30)</td></tr>
+<tr><td><code>Content</code></td><td>İçerik</td><td>Blob</td></tr>
+<tr><td><code>Document No.</code></td><td>Belge numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Posting Date</code></td><td>Kayıt (muhasebeleştirme) tarihi</td><td>Date</td></tr>
+<tr><td><code>Document Table No. Filter</code></td><td>Belge tablosu numarası süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Integer</td></tr>
+<tr><td><code>Document Type Filter</code></td><td>Belge türü süzgeci (0 Teklif, 1 Sipariş, 2 Fatura, 3 Alacak dekontu, 4 Çerçeve sipariş, 5 İade siparişi); FlowFilter, SQL&#x27;de yok</td><td>Enum</td></tr>
+<tr><td><code>Document No. Filter</code></td><td>Belge numarası süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (20)</td></tr>
+<tr><td><code>Journal Template Name Filter</code></td><td>Günlük şablonu adı süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (20)</td></tr>
+<tr><td><code>Journal Batch Name Filter</code></td><td>Günlük grubu adı süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (20)</td></tr>
+<tr><td><code>Journal Line No. Filter</code></td><td>Günlük satırı numarası süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Integer</td></tr>
+<tr><td><code>Default</code></td><td>Varsayılan</td><td>Boolean</td></tr>
+<tr><td><code>Use for OCR</code></td><td>OCR için kullan</td><td>Boolean</td></tr>
+<tr><td><code>External Document Reference</code></td><td>Dış belge bağlantısı</td><td>Text (50)</td></tr>
+<tr><td><code>OCR Service Document Reference</code></td><td>OCR hizmeti belge referansı</td><td>Text (50)</td></tr>
+<tr><td><code>Generated from OCR</code></td><td>OCR ile üretildi</td><td>Boolean</td></tr>
+<tr><td><code>Main Attachment</code></td><td>Ana ek</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Incoming Document Entry No.</code></td><td><a href="Incoming_Document.html"><code>Incoming Document</code></a></td><td>Entry No. ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/21-sistem.md#incoming-document-attachment">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Requisition Line tablosu: Talep ve planlama çalışma sayfası satırları | Business Central</title>
+<meta name="description" content="Business Central Requisition Line tablosu: Talep ve planlama çalışma sayfası satırları. 118 alanın Türkçe açıklaması ve tipi: Worksheet Template Name, Journal Batch Name, Line No., Type, No., Description.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Requisition_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Requisition Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Requisition_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m10">Planlama ve Rezervasyon</a></nav>
+<h1><code>Requisition Line</code> tablosu</h1>
+<p>Talep ve planlama çalışma sayfası satırları. Business Central veritabanında, Planlama ve Rezervasyon modülünde yer alır.</p>
+<p class="not">Tablo numarası 246. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Requisition Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Requisition Line]</code>.</p>
+<p>Birincil anahtar: <code>Worksheet Template Name, Journal Batch Name, Line No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Worksheet Template Name</code></td><td>Çalışma sayfası şablonu adı</td><td>Code (10)</td></tr>
+<tr><td><code>Journal Batch Name</code></td><td>Günlük grubu adı</td><td>Code (10)</td></tr>
+<tr><td><code>Line No.</code></td><td>Satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Type</code></td><td>Tür (0 boş, 1 Ana hesap, 2 Stok)</td><td>Enum</td></tr>
+<tr><td><code>No.</code></td><td>Numara</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Description 2</code></td><td>Açıklamanın devamı</td><td>Text (50)</td></tr>
+<tr><td><code>Quantity</code></td><td>Miktar</td><td>Decimal</td></tr>
+<tr><td><code>Vendor No.</code></td><td>Satıcı numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Direct Unit Cost</code></td><td>Doğrudan birim maliyet (alış fiyatı)</td><td>Decimal</td></tr>
+<tr><td><code>Due Date</code></td><td>Vade tarihi</td><td>Date</td></tr>
+<tr><td><code>Requester ID</code></td><td>Talep eden</td><td>Code (50)</td></tr>
+<tr><td><code>Confirmed</code></td><td>Onaylandı</td><td>Boolean</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td>1. kısayol boyutu değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td>2. kısayol boyutu değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Location Code</code></td><td>Lokasyon (depo) kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Recurring Method</code></td><td>Yineleme yöntemi (0 boş, 1 Sabit, 2 Değişken)</td><td>Option</td></tr>
+<tr><td><code>Expiration Date</code></td><td>Bitiş veya son kullanma tarihi</td><td>Date</td></tr>
+<tr><td><code>Recurring Frequency</code></td><td>Yineleme sıklığı</td><td>DateFormula</td></tr>
+<tr><td><code>Order Date</code></td><td>Sipariş tarihi</td><td>Date</td></tr>
+<tr><td><code>Vendor Item No.</code></td><td>Satıcının ürün numarası</td><td>Text (50)</td></tr>
+<tr><td><code>Sales Order No.</code></td><td>Satış siparişi numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Sales Order Line No.</code></td><td>Satış siparişi satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Sell-to Customer No.</code></td><td>Siparişi veren müşteri numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Ship-to Code</code></td><td>Sevk adresi kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Order Address Code</code></td><td>Sipariş adresi kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Currency Code</code></td><td>Para birimi kodu (boş: yerel para birimi)</td><td>Code (10)</td></tr>
+<tr><td><code>Currency Factor</code></td><td>Kur çarpanı (döviz tutarı / yerel tutar)</td><td>Decimal</td></tr>
+<tr><td><code>Reserved Quantity</code></td><td>Rezerve miktar; FlowField, SQL&#x27;de yok, kaynağı Reservation Entry</td><td>Decimal</td></tr>
+<tr><td><code>Purchaser Code</code></td><td>Satınalma temsilcisi kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Drop Shipment</code></td><td>Doğrudan sevkiyat (satıcıdan müşteriye)</td><td>Boolean</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td>Boyut kümesi numarası</td><td>Integer</td></tr>
+<tr><td><code>Variant Code</code></td><td>Varyant kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Bin Code</code></td><td>Raf (bin) kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Qty. per Unit of Measure</code></td><td>Ölçü birimindeki temel miktar</td><td>Decimal</td></tr>
+<tr><td><code>Qty. Rounding Precision</code></td><td>Miktar yuvarlama hassasiyeti</td><td>Decimal</td></tr>
+<tr><td><code>Qty. Rounding Precision (Base)</code></td><td>Miktar yuvarlama hassasiyeti (temel birimde)</td><td>Decimal</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td>Ölçü birimi kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Quantity (Base)</code></td><td>Miktar (temel birimde)</td><td>Decimal</td></tr>
+<tr><td><code>Reserved Qty. (Base)</code></td><td>Rezerve miktar (temel birimde); FlowField, SQL&#x27;de yok, kaynağı Reservation Entry</td><td>Decimal</td></tr>
+<tr><td><code>Demand Type</code></td><td>İhtiyacın kaynak türü</td><td>Integer</td></tr>
+<tr><td><code>Demand Subtype</code></td><td>İhtiyacın alt türü</td><td>Option</td></tr>
+<tr><td><code>Demand Order No.</code></td><td>İhtiyacın sipariş numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Demand Line No.</code></td><td>İhtiyacın satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Demand Ref. No.</code></td><td>İhtiyacın referans numarası</td><td>Integer</td></tr>
+<tr><td><code>Status</code></td><td>Durum</td><td>Option</td></tr>
+<tr><td><code>Demand Date</code></td><td>İhtiyaç tarihi</td><td>Date</td></tr>
+<tr><td><code>Demand Quantity</code></td><td>İhtiyaç miktarı</td><td>Decimal</td></tr>
+<tr><td><code>Demand Quantity (Base)</code></td><td>İhtiyaç miktarı (temel birimde)</td><td>Decimal</td></tr>
+<tr><td><code>Needed Quantity</code></td><td>Gereken miktar</td><td>Decimal</td></tr>
+<tr><td><code>Needed Quantity (Base)</code></td><td>Gereken miktar (temel birimde)</td><td>Decimal</td></tr>
+<tr><td><code>Reserve</code></td><td>Rezerve et</td><td>Boolean</td></tr>
+<tr><td><code>Qty. per UOM (Demand)</code></td><td>İhtiyaç ölçü birimindeki temel miktar</td><td>Decimal</td></tr>
+<tr><td><code>Unit Of Measure Code (Demand)</code></td><td>İhtiyacın ölçü birimi kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Supply From</code></td><td>Tedarik edileceği yer</td><td>Code (20)</td></tr>
+<tr><td><code>Original Item No.</code></td><td>İlk stok numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Original Variant Code</code></td><td>İlk varyant kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Level</code></td><td>Düzey</td><td>Integer</td></tr>
+<tr><td><code>Demand Qty. Available</code></td><td>İhtiyaç için kullanılabilir miktar</td><td>Decimal</td></tr>
+<tr><td><code>User ID</code></td><td>Kullanıcı</td><td>Code (50)</td></tr>
+<tr><td><code>Item Category Code</code></td><td>Stok kategorisi kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Nonstock</code></td><td>Katalog ürünü</td><td>Boolean</td></tr>
+<tr><td><code>Purchasing Code</code></td><td>Satınalma kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Transfer-from Code</code></td><td>Çıkış lokasyonu kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Transfer Shipment Date</code></td><td>Transfer sevk tarihi</td><td>Date</td></tr>
+<tr><td><code>Price Calculation Method</code></td><td>Fiyat hesaplama yöntemi (0 boş, 1 En düşük fiyat)</td><td>Enum</td></tr>
+<tr><td><code>Line Discount %</code></td><td>Satır iskontosu (%)</td><td>Decimal</td></tr>
+<tr><td><code>Blanket Purch. Order Exists</code></td><td>Çerçeve satınalma siparişi var; FlowField, SQL&#x27;de yok, kaynağı Purchase Line</td><td>Boolean</td></tr>
+<tr><td><code>Custom Sorting Order</code></td><td>Özel sıralama</td><td>Code (50)</td></tr>
+<tr><td><code>MPS Order</code></td><td>Ana üretim planı siparişi</td><td>Boolean</td></tr>
+<tr><td><code>Planning Flexibility</code></td><td>Planlama esnekliği (0 Sınırsız, 1 Yok)</td><td>Enum</td></tr>
+<tr><td><code>Routing Reference No.</code></td><td>Rota referans numarası</td><td>Integer</td></tr>
+<tr><td><code>Gen. Prod. Posting Group</code></td><td>Genel ürün muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Gen. Business Posting Group</code></td><td>Genel iş muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Low-Level Code</code></td><td>Ürün ağacı en alt düzeyi</td><td>Integer</td></tr>
+<tr><td><code>Original Quantity</code></td><td>İlk miktar</td><td>Decimal</td></tr>
+<tr><td><code>Finished Quantity</code></td><td>Üretilen miktar</td><td>Decimal</td></tr>
+<tr><td><code>Remaining Quantity</code></td><td>Kalan miktar</td><td>Decimal</td></tr>
+<tr><td><code>Original Due Date</code></td><td>İlk vade tarihi</td><td>Date</td></tr>
+<tr><td><code>Starting Date</code></td><td>Başlangıç tarihi</td><td>Date</td></tr>
+<tr><td><code>Starting Time</code></td><td>Başlangıç saati</td><td>Time</td></tr>
+<tr><td><code>Ending Date</code></td><td>Bitiş tarihi</td><td>Date</td></tr>
+<tr><td><code>Ending Time</code></td><td>Bitiş saati</td><td>Time</td></tr>
+<tr><td><code>Indirect Cost %</code></td><td>Dolaylı maliyet (%)</td><td>Decimal</td></tr>
+<tr><td><code>Overhead Rate</code></td><td>Genel gider oranı</td><td>Decimal</td></tr>
+<tr><td><code>Unit Cost</code></td><td>Birim maliyet</td><td>Decimal</td></tr>
+<tr><td><code>Cost Amount</code></td><td>Maliyet tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Replenishment System</code></td><td>Tedarik sistemi (0 Alış, 1 Üretim emri, 2 Transfer, 3 Montaj, 4 boş)</td><td>Enum</td></tr>
+<tr><td><code>Ref. Order No.</code></td><td>Referans sipariş numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Ref. Order Type</code></td><td>Referans sipariş türü (0 boş, 1 Alış, 2 Üretim emri, 3 Transfer, 4 Montaj)</td><td>Enum</td></tr>
+<tr><td><code>Ref. Order Status</code></td><td>Referans sipariş durumu (0 Benzetim, 1 Planlandı, 2 Kesin planlandı, 3 Serbest bırakıldı, 4 Bitti)</td><td>Enum</td></tr>
+<tr><td><code>Ref. Line No.</code></td><td>Referans satır numarası</td><td>Integer</td></tr>
+<tr><td><code>No. Series</code></td><td>Numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Expected Component Cost Amt.</code></td><td>Beklenen bileşen maliyeti; FlowField, SQL&#x27;de yok, kaynağı Planning Component</td><td>Decimal</td></tr>
+<tr><td><code>Finished Qty. (Base)</code></td><td>Üretilen miktar (temel birimde)</td><td>Decimal</td></tr>
+<tr><td><code>Remaining Qty. (Base)</code></td><td>Kalan miktar (temel birimde)</td><td>Decimal</td></tr>
+<tr><td><code>Related to Planning Line</code></td><td>Bağlı planlama satırı</td><td>Integer</td></tr>
+<tr><td><code>Planning Level</code></td><td>Planlama düzeyi</td><td>Integer</td></tr>
+<tr><td><code>Planning Line Origin</code></td><td>Planlama satırının kaynağı (0 boş, 1 Eylem mesajı, 2 Planlama, 3 Sipariş planlama)</td><td>Enum</td></tr>
+<tr><td><code>Action Message</code></td><td>Eylem mesajı (0 boş, 1 Yeni, 2 Miktarı değiştir, 3 Yeniden zamanla, 4 Yeniden zamanla ve miktarı değiştir, 5 İptal)</td><td>Enum</td></tr>
+<tr><td><code>Accept Action Message</code></td><td>Eylem mesajını kabul et</td><td>Boolean</td></tr>
+<tr><td><code>Net Quantity (Base)</code></td><td>Net miktar (temel birimde)</td><td>Decimal</td></tr>
+<tr><td><code>Starting Date-Time</code></td><td>Başlangıç zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Ending Date-Time</code></td><td>Bitiş zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Order Promising ID</code></td><td>Teslim sözü çalışmasının numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Order Promising Line No.</code></td><td>Teslim sözü satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Order Promising Line ID</code></td><td>Teslim sözü satır tanımlayıcısı</td><td>Integer</td></tr>
+<tr><td><code>Prod. Order No.</code></td><td>Üretim emri numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Routing No.</code></td><td>Rota numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Operation No.</code></td><td>Operasyon numarası</td><td>Code (10)</td></tr>
+<tr><td><code>Work Center No.</code></td><td>İş merkezi numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Prod. Order Line No.</code></td><td>Üretim emri satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Production BOM Version Code</code></td><td>Üretim ürün ağacı sürüm kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Routing Version Code</code></td><td>Rota sürüm kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Routing Type</code></td><td>Rota türü (0 Seri, 1 Paralel)</td><td>Option</td></tr>
+<tr><td><code>Scrap %</code></td><td>Fire (%)</td><td>Decimal</td></tr>
+<tr><td><code>Production BOM No.</code></td><td>Üretim ürün ağacı numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Expected Operation Cost Amt.</code></td><td>Beklenen operasyon maliyeti; FlowField, SQL&#x27;de yok, kaynağı Planning Routing Line</td><td>Decimal</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Worksheet Template Name</code></td><td><a href="Req_Wksh_Template.html"><code>Req. Wksh. Template</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>Journal Batch Name</code></td><td><a href="Requisition_Wksh_Name.html"><code>Requisition Wksh. Name</code></a></td><td>Name ile eşleşir; Worksheet Template Name = Worksheet Template Name</td></tr>
+<tr><td><code>No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir; Type = G/L Account iken</td></tr>
+<tr><td><code>No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>No. ile eşleşir; Type = Item iken</td></tr>
+<tr><td><code>Vendor No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 1</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 2</td></tr>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Sales Order No.</code></td><td><a href="Sales_Header.html"><code>Sales Header</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Sell-to Customer No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Ship-to Code</code></td><td><a href="Ship_to_Address.html"><code>Ship-to Address</code></a></td><td>Code ile eşleşir; Customer No. = Sell-to Customer No.</td></tr>
+<tr><td><code>Order Address Code</code></td><td><a href="Order_Address.html"><code>Order Address</code></a></td><td>Code ile eşleşir; Vendor No. = Vendor No.</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Purchaser Code</code></td><td><a href="Salesperson_Purchaser.html"><code>Salesperson/Purchaser</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Dimension Set ID ile eşleşir</td></tr>
+<tr><td><code>Variant Code</code></td><td><a href="Item_Variant.html"><code>Item Variant</code></a></td><td>Code ile eşleşir; Item No. = No.; Type = Item iken</td></tr>
+<tr><td><code>Bin Code</code></td><td><a href="Bin.html"><code>Bin</code></a></td><td>Code ile eşleşir; Location Code = Location Code; Item Filter = No.; Variant Filter = Variant Code</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td><a href="Item_Unit_of_Measure.html"><code>Item Unit of Measure</code></a></td><td>Code ile eşleşir; Item No. = No.; Type = Item iken</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td><a href="Unit_of_Measure.html"><code>Unit of Measure</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Unit Of Measure Code (Demand)</code></td><td><a href="Item_Unit_of_Measure.html"><code>Item Unit of Measure</code></a></td><td>Code ile eşleşir; Item No. = No.; Type = Item iken</td></tr>
+<tr><td><code>Supply From</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>No. ile eşleşir; Replenishment System = Purchase iken</td></tr>
+<tr><td><code>Supply From</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Code ile eşleşir; Replenishment System = Transfer iken</td></tr>
+<tr><td><code>Original Item No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Original Variant Code</code></td><td><a href="Item_Variant.html"><code>Item Variant</code></a></td><td>Code ile eşleşir; Item No. = Original Item No.</td></tr>
+<tr><td><code>Item Category Code</code></td><td><a href="Item_Category.html"><code>Item Category</code></a></td><td>Code ile eşleşir; Type = Item iken</td></tr>
+<tr><td><code>Purchasing Code</code></td><td><a href="Purchasing.html"><code>Purchasing</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Transfer-from Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Gen. Prod. Posting Group</code></td><td><a href="Gen_Product_Posting_Group.html"><code>Gen. Product Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Gen. Business Posting Group</code></td><td><a href="Gen_Business_Posting_Group.html"><code>Gen. Business Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Ref. Order No.</code></td><td><a href="Purchase_Header.html"><code>Purchase Header</code></a></td><td>No. ile eşleşir; Ref. Order Type = Purchase iken</td></tr>
+<tr><td><code>Ref. Order No.</code></td><td><a href="Transfer_Header.html"><code>Transfer Header</code></a></td><td>No. ile eşleşir; No. = Ref. Order No.; Ref. Order Type = Transfer iken</td></tr>
+<tr><td><code>Ref. Order No.</code></td><td><a href="Assembly_Header.html"><code>Assembly Header</code></a></td><td>No. ile eşleşir; Ref. Order Type = Assembly iken</td></tr>
+<tr><td><code>Ref. Order No.</code></td><td><a href="Production_Order.html"><code>Production Order</code></a></td><td>No. ile eşleşir; Status = Ref. Order Status; Ref. Order Type = Prod. Order iken</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Prod. Order No.</code></td><td><a href="Production_Order.html"><code>Production Order</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Routing No.</code></td><td><a href="Routing_Header.html"><code>Routing Header</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Operation No.</code></td><td><a href="Prod_Order_Routing_Line.html"><code>Prod. Order Routing Line</code></a></td><td>Operation No. ile eşleşir; Prod. Order No. = Prod. Order No.; Routing No. = Routing No.</td></tr>
+<tr><td><code>Work Center No.</code></td><td><a href="Work_Center.html"><code>Work Center</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Prod. Order Line No.</code></td><td><a href="Prod_Order_Line.html"><code>Prod. Order Line</code></a></td><td>Line No. ile eşleşir; Prod. Order No. = Prod. Order No.</td></tr>
+<tr><td><code>Production BOM Version Code</code></td><td><a href="Production_BOM_Version.html"><code>Production BOM Version</code></a></td><td>Version Code ile eşleşir; Production BOM No. = Production BOM No.</td></tr>
+<tr><td><code>Routing Version Code</code></td><td><a href="Routing_Version.html"><code>Routing Version</code></a></td><td>Version Code ile eşleşir; Routing No. = Routing No.</td></tr>
+<tr><td><code>Production BOM No.</code></td><td><a href="Production_BOM_Header.html"><code>Production BOM Header</code></a></td><td>No. ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Prod_Order_Capacity_Need.html"><code>Prod. Order Capacity Need</code></a>, <a href="Planning_Component.html"><code>Planning Component</code></a>, <a href="Planning_Routing_Line.html"><code>Planning Routing Line</code></a>, <a href="Untracked_Planning_Element.html"><code>Untracked Planning Element</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/11-planlama.md#requisition-line">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

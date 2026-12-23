@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Change Log Entry tablosu: Değişiklik günlüğü: kim, ne zaman, neyi değiştirdi | Business Central</title>
+<meta name="description" content="Business Central Change Log Entry tablosu: Değişiklik günlüğü: kim, ne zaman, neyi değiştirdi. 27 alanın Türkçe açıklaması ve tipi: Entry No., Date and Time, Time, User ID, Table No., Table Caption.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Change_Log_Entry.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Change Log Entry", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Change_Log_Entry.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m20">Sistem, Onay ve Entegrasyon</a></nav>
+<h1><code>Change Log Entry</code> tablosu</h1>
+<p>Değişiklik günlüğü: kim, ne zaman, neyi değiştirdi. Business Central veritabanında, Sistem, Onay ve Entegrasyon modülünde yer alır.</p>
+<p class="not">Tablo numarası 405. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Change Log Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Change Log Entry]</code>.</p>
+<p class="not">Yalnızca değişiklik günlüğü açıksa ve tablo <code>Change Log Setup (Table)</code> içinde tanımlıysa dolar.</p>
+<p>Birincil anahtar: <code>Entry No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Entry No.</code></td><td>Kayıt numarası</td><td>BigInteger</td></tr>
+<tr><td><code>Date and Time</code></td><td>Tarih ve saat</td><td>DateTime</td></tr>
+<tr><td><code>Time</code></td><td>Saat</td><td>Time</td></tr>
+<tr><td><code>User ID</code></td><td>Kullanıcı</td><td>Code (50)</td></tr>
+<tr><td><code>Table No.</code></td><td>Tablo numarası</td><td>Integer</td></tr>
+<tr><td><code>Table Caption</code></td><td>Tablo adı; FlowField, SQL&#x27;de yok, kaynağı AllObjWithCaption</td><td>Text (250)</td></tr>
+<tr><td><code>Field No.</code></td><td>Alan numarası</td><td>Integer</td></tr>
+<tr><td><code>Field Caption</code></td><td>Alan adı; FlowField, SQL&#x27;de yok, kaynağı Field</td><td>Text (80)</td></tr>
+<tr><td><code>Type of Change</code></td><td>Değişiklik türü (0 Ekleme, 1 Değiştirme, 2 Silme)</td><td>Enum</td></tr>
+<tr><td><code>Old Value</code></td><td>Eski değer</td><td>Text (2048)</td></tr>
+<tr><td><code>New Value</code></td><td>Yeni değer</td><td>Text (2048)</td></tr>
+<tr><td><code>Primary Key</code></td><td>Birincil anahtar (tabloda tek satır vardır, değeri boştur)</td><td>Text (250)</td></tr>
+<tr><td><code>Primary Key Field 1 No.</code></td><td>Anahtar 1. alan numarası</td><td>Integer</td></tr>
+<tr><td><code>Primary Key Field 1 Caption</code></td><td>Anahtar 1. alan adı; FlowField, SQL&#x27;de yok, kaynağı Field</td><td>Text (80)</td></tr>
+<tr><td><code>Primary Key Field 1 Value</code></td><td>Anahtar 1. alan değeri</td><td>Text (50)</td></tr>
+<tr><td><code>Primary Key Field 2 No.</code></td><td>Anahtar 2. alan numarası</td><td>Integer</td></tr>
+<tr><td><code>Primary Key Field 2 Caption</code></td><td>Anahtar 2. alan adı; FlowField, SQL&#x27;de yok, kaynağı Field</td><td>Text (80)</td></tr>
+<tr><td><code>Primary Key Field 2 Value</code></td><td>Anahtar 2. alan değeri</td><td>Text (50)</td></tr>
+<tr><td><code>Primary Key Field 3 No.</code></td><td>Anahtar 3. alan numarası</td><td>Integer</td></tr>
+<tr><td><code>Primary Key Field 3 Caption</code></td><td>Anahtar 3. alan adı; FlowField, SQL&#x27;de yok, kaynağı Field</td><td>Text (80)</td></tr>
+<tr><td><code>Primary Key Field 3 Value</code></td><td>Anahtar 3. alan değeri</td><td>Text (50)</td></tr>
+<tr><td><code>Record ID</code></td><td>Kaydın RecordID değeri</td><td>RecordId</td></tr>
+<tr><td><code>Protected</code></td><td>Korumalı</td><td>Boolean</td></tr>
+<tr><td><code>Changed Record SystemId</code></td><td>Değişen kaydın SystemId değeri</td><td>Guid</td></tr>
+<tr><td><code>Notification Status</code></td><td>Bildirim durumu</td><td>Enum</td></tr>
+<tr><td><code>Field Log Entry Feature</code></td><td>Günlük kaydının kaynağı</td><td>Enum</td></tr>
+<tr><td><code>Notification Message Id</code></td><td>Bildirim iletisi numarası</td><td>Guid</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/21-sistem.md#change-log-entry">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

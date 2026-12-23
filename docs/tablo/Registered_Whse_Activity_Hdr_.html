@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Registered Whse. Activity Hdr. tablosu: Kaydedilmiş yerleştirme, toplama ve taşıma başlıkları | Business Central</title>
+<meta name="description" content="Business Central Registered Whse. Activity Hdr. tablosu: Kaydedilmiş yerleştirme, toplama ve taşıma başlıkları. 12 alanın Türkçe açıklaması ve tipi: Type, No., Location Code, Assigned User ID, Assignment Date, Assignment Time.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Registered_Whse_Activity_Hdr_.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Registered Whse. Activity Hdr.", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Registered_Whse_Activity_Hdr_.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m8">Depo Yönetimi</a></nav>
+<h1><code>Registered Whse. Activity Hdr.</code> tablosu</h1>
+<p>Kaydedilmiş yerleştirme, toplama ve taşıma başlıkları. Business Central veritabanında, Depo Yönetimi modülünde yer alır.</p>
+<p class="not">Tablo numarası 5772. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Registered Whse_ Activity Hdr_$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Registered Whse_ Activity Hdr_]</code>.</p>
+<p>Birincil anahtar: <code>Type, No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Type</code></td><td>Tür (0 boş, 1 Yerleştirme, 2 Toplama, 3 Taşıma, 4 Stok yerleştirme, 5 Stok toplama, 6 Stok taşıma)</td><td>Enum</td></tr>
+<tr><td><code>No.</code></td><td>Numara</td><td>Code (20)</td></tr>
+<tr><td><code>Location Code</code></td><td>Lokasyon (depo) kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Assigned User ID</code></td><td>Atanan kullanıcı</td><td>Code (50)</td></tr>
+<tr><td><code>Assignment Date</code></td><td>Atama tarihi</td><td>Date</td></tr>
+<tr><td><code>Assignment Time</code></td><td>Atama saati</td><td>Time</td></tr>
+<tr><td><code>Sorting Method</code></td><td>Sıralama yöntemi (0 Yok, 1 Stok, 2 Belge, 3 Raf, 4 Vade tarihi, 5 Sevk adresi, 6 Raf sıralaması, 7 İşlem türü)</td><td>Enum</td></tr>
+<tr><td><code>Registering Date</code></td><td>Depo kayıt tarihi</td><td>Date</td></tr>
+<tr><td><code>No. Series</code></td><td>Numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Comment</code></td><td>Yorum var mı; FlowField, SQL&#x27;de yok, kaynağı Warehouse Comment Line</td><td>Boolean</td></tr>
+<tr><td><code>Whse. Activity No.</code></td><td>Depo faaliyeti numarası</td><td>Code (20)</td></tr>
+<tr><td><code>No. Printed</code></td><td>Yazdırılma sayısı</td><td>Integer</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Assigned User ID</code></td><td><a href="Warehouse_Employee.html"><code>Warehouse Employee</code></a></td><td>anahtarla eşleşir; Location Code = Location Code</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Warehouse_Activity_Header.html"><code>Warehouse Activity Header</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/09-depo.md#registered-whse-activity-hdr">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

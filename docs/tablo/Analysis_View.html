@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Analysis View tablosu: Boyut analizi görünümleri | Business Central</title>
+<meta name="description" content="Business Central Analysis View tablosu: Boyut analizi görünümleri. 19 alanın Türkçe açıklaması ve tipi: Code, Name, Account Source, Last Entry No., Last Budget Entry No., Last Date Updated.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Analysis_View.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Analysis View", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Analysis_View.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m0">Finans ve Genel Muhasebe</a></nav>
+<h1><code>Analysis View</code> tablosu</h1>
+<p>Boyut analizi görünümleri. Business Central veritabanında, Finans ve Genel Muhasebe modülünde yer alır.</p>
+<p class="not">Tablo numarası 363. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Analysis View$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Analysis View]</code>.</p>
+<p>Birincil anahtar: <code>Code</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Code</code></td><td>Kod</td><td>Code (10)</td></tr>
+<tr><td><code>Name</code></td><td>Ad</td><td>Text (50)</td></tr>
+<tr><td><code>Account Source</code></td><td>Hesap kaynağı (0 Ana hesap, 1 Nakit akışı hesabı)</td><td>Enum</td></tr>
+<tr><td><code>Last Entry No.</code></td><td>Son işlenen kayıt numarası</td><td>Integer</td></tr>
+<tr><td><code>Last Budget Entry No.</code></td><td>Son işlenen bütçe kaydı numarası</td><td>Integer</td></tr>
+<tr><td><code>Last Date Updated</code></td><td>Son güncelleme tarihi</td><td>Date</td></tr>
+<tr><td><code>Update on Posting</code></td><td>Kayıt sırasında güncelle</td><td>Boolean</td></tr>
+<tr><td><code>Blocked</code></td><td>Bloke</td><td>Boolean</td></tr>
+<tr><td><code>Account Filter</code></td><td>Hesap süzgeci</td><td>Code (250)</td></tr>
+<tr><td><code>Business Unit Filter</code></td><td>İş birimi süzgeci</td><td>Code (250)</td></tr>
+<tr><td><code>Starting Date</code></td><td>Başlangıç tarihi</td><td>Date</td></tr>
+<tr><td><code>Date Compression</code></td><td>Tarih sıkıştırma dönemi (0 Yok, 1 Gün, 2 Hafta, 3 Ay, 4 Çeyrek, 5 Yıl, 6 Dönem)</td><td>Option</td></tr>
+<tr><td><code>Dimension 1 Code</code></td><td>1. boyut kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Dimension 2 Code</code></td><td>2. boyut kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Dimension 3 Code</code></td><td>3. boyut kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Dimension 4 Code</code></td><td>4. boyut kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Include Budgets</code></td><td>Bütçeleri içer</td><td>Boolean</td></tr>
+<tr><td><code>Refresh When Unblocked</code></td><td>Bloke kalkınca yenile</td><td>Boolean</td></tr>
+<tr><td><code>Reset Needed</code></td><td>Sıfırlama gerekli</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Account Filter</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir; Account Source = G/L Account iken</td></tr>
+<tr><td><code>Account Filter</code></td><td><a href="Cash_Flow_Account.html"><code>Cash Flow Account</code></a></td><td>No. ile eşleşir; Account Source = Cash Flow Account iken</td></tr>
+<tr><td><code>Business Unit Filter</code></td><td><a href="Business_Unit.html"><code>Business Unit</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Dimension 1 Code</code></td><td><a href="Dimension.html"><code>Dimension</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Dimension 2 Code</code></td><td><a href="Dimension.html"><code>Dimension</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Dimension 3 Code</code></td><td><a href="Dimension.html"><code>Dimension</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Dimension 4 Code</code></td><td><a href="Dimension.html"><code>Dimension</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Analysis_View_Entry.html"><code>Analysis View Entry</code></a>, <a href="Analysis_View_Budget_Entry.html"><code>Analysis View Budget Entry</code></a>, <a href="Analysis_View_Filter.html"><code>Analysis View Filter</code></a>, <a href="Acc_Schedule_Name.html"><code>Acc. Schedule Name</code></a>, <a href="Column_Layout_Name.html"><code>Column Layout Name</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/01-finans.md#analysis-view">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Text-to-Account Mapping tablosu: Ekstre metnini hesaba bağlayan eşlemeler | Business Central</title>
+<meta name="description" content="Business Central Text-to-Account Mapping tablosu: Ekstre metnini hesaba bağlayan eşlemeler. 7 alanın Türkçe açıklaması ve tipi: Line No., Mapping Text, Debit Acc. No., Credit Acc. No., Bal. Source Type, Bal. Source No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Text_to_Account_Mapping.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Text-to-Account Mapping", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Text_to_Account_Mapping.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m3">Banka ve Ödeme</a></nav>
+<h1><code>Text-to-Account Mapping</code> tablosu</h1>
+<p>Ekstre metnini hesaba bağlayan eşlemeler. Business Central veritabanında, Banka ve Ödeme modülünde yer alır.</p>
+<p class="not">Tablo numarası 1251. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Text-to-Account Mapping$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Text-to-Account Mapping]</code>.</p>
+<p>Birincil anahtar: <code>Line No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Line No.</code></td><td>Satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Mapping Text</code></td><td>Aranan metin</td><td>Text (250)</td></tr>
+<tr><td><code>Debit Acc. No.</code></td><td>Borç hesabı numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Credit Acc. No.</code></td><td>Alacak hesabı numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Bal. Source Type</code></td><td>Karşı kaynak türü (0 Ana hesap, 1 Müşteri, 2 Satıcı, 3 Banka hesabı)</td><td>Option</td></tr>
+<tr><td><code>Bal. Source No.</code></td><td>Karşı kaynak numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Vendor No.</code></td><td>Satıcı numarası</td><td>Code (20)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Debit Acc. No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Credit Acc. No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Bal. Source No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir; Bal. Source Type = G/L Account iken</td></tr>
+<tr><td><code>Bal. Source No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>No. ile eşleşir; Bal. Source Type = Customer iken</td></tr>
+<tr><td><code>Bal. Source No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>No. ile eşleşir; Bal. Source Type = Vendor iken</td></tr>
+<tr><td><code>Bal. Source No.</code></td><td><a href="Bank_Account.html"><code>Bank Account</code></a></td><td>No. ile eşleşir; Bal. Source Type = Bank Account iken</td></tr>
+<tr><td><code>Vendor No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>No. ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/04-banka-odeme.md#text-to-account-mapping">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

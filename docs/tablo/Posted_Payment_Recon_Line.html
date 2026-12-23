@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Posted Payment Recon. Line tablosu: Kaydedilmiş ödeme mutabakatı satırları | Business Central</title>
+<meta name="description" content="Business Central Posted Payment Recon. Line tablosu: Kaydedilmiş ödeme mutabakatı satırları. 23 alanın Türkçe açıklaması ve tipi: Bank Account No., Statement No., Statement Line No., Document No., Transaction Date, Description.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Posted_Payment_Recon_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Posted Payment Recon. Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Posted_Payment_Recon_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m3">Banka ve Ödeme</a></nav>
+<h1><code>Posted Payment Recon. Line</code> tablosu</h1>
+<p>Kaydedilmiş ödeme mutabakatı satırları. Business Central veritabanında, Banka ve Ödeme modülünde yer alır.</p>
+<p class="not">Tablo numarası 1296. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Posted Payment Recon_ Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Posted Payment Recon_ Line]</code>.</p>
+<p>Birincil anahtar: <code>Bank Account No., Statement No., Statement Line No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Bank Account No.</code></td><td>Banka hesap numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Statement No.</code></td><td>Ekstre numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Statement Line No.</code></td><td>Ekstre satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Document No.</code></td><td>Belge numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Transaction Date</code></td><td>İşlem tarihi</td><td>Date</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Statement Amount</code></td><td>Ekstre tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Difference</code></td><td>Fark</td><td>Decimal</td></tr>
+<tr><td><code>Applied Amount</code></td><td>Eşleştirilen tutar</td><td>Decimal</td></tr>
+<tr><td><code>Type</code></td><td>Tür (0 Banka hareketi, 1 Çek hareketi, 2 Fark)</td><td>Option</td></tr>
+<tr><td><code>Applied Entries</code></td><td>Eşleştirilen hareket sayısı</td><td>Integer</td></tr>
+<tr><td><code>Value Date</code></td><td>Valör tarihi</td><td>Date</td></tr>
+<tr><td><code>Check No.</code></td><td>Çek numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Related-Party Name</code></td><td>Karşı tarafın adı</td><td>Text (250)</td></tr>
+<tr><td><code>Additional Transaction Info</code></td><td>Ek işlem bilgisi</td><td>Text (100)</td></tr>
+<tr><td><code>Data Exch. Entry No.</code></td><td>Veri alışverişi kayıt numarası</td><td>Integer</td></tr>
+<tr><td><code>Data Exch. Line No.</code></td><td>Veri alışverişi satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Account Type</code></td><td>Hesap türü (0 Ana hesap, 1 Müşteri, 2 Satıcı, 3 Banka hesabı, 4 Duran varlık, 5 Şirketler arası ortak, 6 Çalışan, 10 Dağıtım hesabı)</td><td>Enum</td></tr>
+<tr><td><code>Account No.</code></td><td>Hesap numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Applied Document No.</code></td><td>Kapatılan belge numarası</td><td>Text (250)</td></tr>
+<tr><td><code>Applied Entry No.</code></td><td>Kapatılan hareket numarası</td><td>Text (250)</td></tr>
+<tr><td><code>Transaction ID</code></td><td>Banka işlem numarası</td><td>Text (250)</td></tr>
+<tr><td><code>Reconciled</code></td><td>Mutabık</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Bank Account No.</code></td><td><a href="Bank_Account.html"><code>Bank Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Statement No.</code></td><td><a href="Posted_Payment_Recon_Hdr.html"><code>Posted Payment Recon. Hdr</code></a></td><td>Statement No. ile eşleşir; Bank Account No. = Bank Account No.</td></tr>
+<tr><td><code>Data Exch. Entry No.</code></td><td><a href="Data_Exch_.html"><code>Data Exch.</code></a></td><td>Entry No. ile eşleşir</td></tr>
+<tr><td><code>Account No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir; Account Type = G/L Account iken</td></tr>
+<tr><td><code>Account No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>No. ile eşleşir; Account Type = Customer iken</td></tr>
+<tr><td><code>Account No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>No. ile eşleşir; Account Type = Vendor iken</td></tr>
+<tr><td><code>Account No.</code></td><td><a href="Bank_Account.html"><code>Bank Account</code></a></td><td>No. ile eşleşir; Account Type = Bank Account iken</td></tr>
+<tr><td><code>Account No.</code></td><td><a href="Fixed_Asset.html"><code>Fixed Asset</code></a></td><td>No. ile eşleşir; Account Type = Fixed Asset iken</td></tr>
+<tr><td><code>Account No.</code></td><td><a href="IC_Partner.html"><code>IC Partner</code></a></td><td>Code ile eşleşir; Account Type = IC Partner iken</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/04-banka-odeme.md#posted-payment-recon-line">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

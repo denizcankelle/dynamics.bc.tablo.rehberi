@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cost Allocation Source tablosu: Maliyet dağıtımının kaynağı | Business Central</title>
+<meta name="description" content="Business Central Cost Allocation Source tablosu: Maliyet dağıtımının kaynağı. 15 alanın Türkçe açıklaması ve tipi: ID, Level, Valid From, Valid To, Cost Type Range, Cost Center Code.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Cost_Allocation_Source.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Cost Allocation Source", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Cost_Allocation_Source.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m17">Maliyet Muhasebesi ve Nakit Akışı</a></nav>
+<h1><code>Cost Allocation Source</code> tablosu</h1>
+<p>Maliyet dağıtımının kaynağı. Business Central veritabanında, Maliyet Muhasebesi ve Nakit Akışı modülünde yer alır.</p>
+<p class="not">Tablo numarası 1106. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Cost Allocation Source$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Cost Allocation Source]</code>.</p>
+<p>Birincil anahtar: <code>ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>ID</code></td><td>Kimlik numarası</td><td>Code (10)</td></tr>
+<tr><td><code>Level</code></td><td>Düzey</td><td>Integer</td></tr>
+<tr><td><code>Valid From</code></td><td>Geçerlilik başlangıcı</td><td>Date</td></tr>
+<tr><td><code>Valid To</code></td><td>Geçerlilik bitişi</td><td>Date</td></tr>
+<tr><td><code>Cost Type Range</code></td><td>Maliyet türü aralığı</td><td>Code (30)</td></tr>
+<tr><td><code>Cost Center Code</code></td><td>Maliyet merkezi kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Cost Object Code</code></td><td>Maliyet nesnesi kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Variant</code></td><td>Varyant</td><td>Code (10)</td></tr>
+<tr><td><code>Credit to Cost Type</code></td><td>Alacaklandırılacak maliyet türü</td><td>Code (20)</td></tr>
+<tr><td><code>Comment</code></td><td>Yorum</td><td>Text (50)</td></tr>
+<tr><td><code>Total Share</code></td><td>Toplam pay; FlowField, SQL&#x27;de yok, kaynağı Cost Allocation Target</td><td>Decimal</td></tr>
+<tr><td><code>Blocked</code></td><td>Bloke</td><td>Boolean</td></tr>
+<tr><td><code>Last Date Modified</code></td><td>Son değişiklik tarihi</td><td>Date</td></tr>
+<tr><td><code>User ID</code></td><td>Kullanıcı</td><td>Code (50)</td></tr>
+<tr><td><code>Allocation Source Type</code></td><td>Dağıtım kaynağının geçerliliği (0 İkisi, 1 Gerçekleşen, 2 Bütçe)</td><td>Option</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Cost Type Range</code></td><td><a href="Cost_Type.html"><code>Cost Type</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Cost Center Code</code></td><td><a href="Cost_Center.html"><code>Cost Center</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Cost Object Code</code></td><td><a href="Cost_Object.html"><code>Cost Object</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Credit to Cost Type</code></td><td><a href="Cost_Type.html"><code>Cost Type</code></a></td><td>No. ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Cost_Entry.html"><code>Cost Entry</code></a>, <a href="Cost_Allocation_Target.html"><code>Cost Allocation Target</code></a>, <a href="Cost_Budget_Entry.html"><code>Cost Budget Entry</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/18-maliyet-nakit.md#cost-allocation-source">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

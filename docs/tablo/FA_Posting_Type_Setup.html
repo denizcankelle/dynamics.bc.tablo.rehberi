@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FA Posting Type Setup tablosu: Kayıt türlerinin amortisman ayarları | Business Central</title>
+<meta name="description" content="Business Central FA Posting Type Setup tablosu: Kayıt türlerinin amortisman ayarları. 10 alanın Türkçe açıklaması ve tipi: FA Posting Type, Depreciation Book Code, Part of Book Value, Part of Depreciable Basis, Include in Depr. Calculation, Include in Gain/Loss Calc..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/FA_Posting_Type_Setup.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "FA Posting Type Setup", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/FA_Posting_Type_Setup.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m12">Duran Varlık</a></nav>
+<h1><code>FA Posting Type Setup</code> tablosu</h1>
+<p>Kayıt türlerinin amortisman ayarları. Business Central veritabanında, Duran Varlık modülünde yer alır.</p>
+<p class="not">Tablo numarası 5604. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$FA Posting Type Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$FA Posting Type Setup]</code>.</p>
+<p>Birincil anahtar: <code>Depreciation Book Code, FA Posting Type</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>FA Posting Type</code></td><td>Duran varlık kayıt türü (0 Değer düşüklüğü, 1 Değer artışı, 2 Özel 1, 3 Özel 2)</td><td>Enum</td></tr>
+<tr><td><code>Depreciation Book Code</code></td><td>Amortisman defteri kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Part of Book Value</code></td><td>Defter değerine dahil</td><td>Boolean</td></tr>
+<tr><td><code>Part of Depreciable Basis</code></td><td>Amortisman matrahına dahil</td><td>Boolean</td></tr>
+<tr><td><code>Include in Depr. Calculation</code></td><td>Amortisman hesabına dahil</td><td>Boolean</td></tr>
+<tr><td><code>Include in Gain/Loss Calc.</code></td><td>Kâr/zarar hesabına dahil</td><td>Boolean</td></tr>
+<tr><td><code>Reverse before Disposal</code></td><td>Elden çıkarmadan önce ters çevir</td><td>Boolean</td></tr>
+<tr><td><code>Sign</code></td><td>İşaret (0 boş, 1 Borç, 2 Alacak)</td><td>Option</td></tr>
+<tr><td><code>Depreciation Type</code></td><td>Amortisman türü</td><td>Boolean</td></tr>
+<tr><td><code>Acquisition Type</code></td><td>Edinme türü</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Depreciation Book Code</code></td><td><a href="Depreciation_Book.html"><code>Depreciation Book</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/13-duran-varlik.md#fa-posting-type-setup">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

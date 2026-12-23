@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Item Tracking Code tablosu: Seri, lot ve paket izleme kuralları | Business Central</title>
+<meta name="description" content="Business Central Item Tracking Code tablosu: Seri, lot ve paket izleme kuralları. 60 alanın Türkçe açıklaması ve tipi: Code, Description, Warranty Date Formula, Man. Warranty Date Entry Reqd., Man. Expir. Date Entry Reqd., Strict Expiration Posting.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Item_Tracking_Code.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Item Tracking Code", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Item_Tracking_Code.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m7">Stok</a></nav>
+<h1><code>Item Tracking Code</code> tablosu</h1>
+<p>Seri, lot ve paket izleme kuralları. Business Central veritabanında, Stok modülünde yer alır.</p>
+<p class="not">Tablo numarası 6502. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Item Tracking Code$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Item Tracking Code]</code>.</p>
+<p>Birincil anahtar: <code>Code</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Code</code></td><td>Kod</td><td>Code (10)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Warranty Date Formula</code></td><td>Garanti tarihi formülü</td><td>DateFormula</td></tr>
+<tr><td><code>Man. Warranty Date Entry Reqd.</code></td><td>Garanti tarihi elle girilmeli</td><td>Boolean</td></tr>
+<tr><td><code>Man. Expir. Date Entry Reqd.</code></td><td>Son kullanma tarihi elle girilmeli</td><td>Boolean</td></tr>
+<tr><td><code>Strict Expiration Posting</code></td><td>Son kullanma tarihini kayıtta sıkı denetle</td><td>Boolean</td></tr>
+<tr><td><code>Use Expiration Dates</code></td><td>Son kullanma tarihi kullan</td><td>Boolean</td></tr>
+<tr><td><code>SN Specific Tracking</code></td><td>Seri numarasıyla tam izleme</td><td>Boolean</td></tr>
+<tr><td><code>SN Info. Inbound Must Exist</code></td><td>Girişte seri numarası kartı zorunlu</td><td>Boolean</td></tr>
+<tr><td><code>SN Info. Outbound Must Exist</code></td><td>Çıkışta seri numarası kartı zorunlu</td><td>Boolean</td></tr>
+<tr><td><code>SN Warehouse Tracking</code></td><td>Depoda seri numarası izleme</td><td>Boolean</td></tr>
+<tr><td><code>SN Purchase Inbound Tracking</code></td><td>Seri numarası izleme: alış girişi</td><td>Boolean</td></tr>
+<tr><td><code>SN Purchase Outbound Tracking</code></td><td>Seri numarası izleme: alış çıkışı</td><td>Boolean</td></tr>
+<tr><td><code>SN Sales Inbound Tracking</code></td><td>Seri numarası izleme: satış girişi</td><td>Boolean</td></tr>
+<tr><td><code>SN Sales Outbound Tracking</code></td><td>Seri numarası izleme: satış çıkışı</td><td>Boolean</td></tr>
+<tr><td><code>SN Pos. Adjmt. Inb. Tracking</code></td><td>Seri numarası izleme: artı düzeltme girişi</td><td>Boolean</td></tr>
+<tr><td><code>SN Pos. Adjmt. Outb. Tracking</code></td><td>Seri numarası izleme: artı düzeltme çıkışı</td><td>Boolean</td></tr>
+<tr><td><code>SN Neg. Adjmt. Inb. Tracking</code></td><td>Seri numarası izleme: eksi düzeltme girişi</td><td>Boolean</td></tr>
+<tr><td><code>SN Neg. Adjmt. Outb. Tracking</code></td><td>Seri numarası izleme: eksi düzeltme çıkışı</td><td>Boolean</td></tr>
+<tr><td><code>SN Transfer Tracking</code></td><td>Seri numarası izleme: transfer</td><td>Boolean</td></tr>
+<tr><td><code>Create SN Info on Posting</code></td><td>Kayıtta seri numarası kartı oluştur</td><td>Boolean</td></tr>
+<tr><td><code>Lot Specific Tracking</code></td><td>Lot numarasıyla tam izleme</td><td>Boolean</td></tr>
+<tr><td><code>Lot Info. Inbound Must Exist</code></td><td>Girişte lot kartı zorunlu</td><td>Boolean</td></tr>
+<tr><td><code>Lot Info. Outbound Must Exist</code></td><td>Çıkışta lot kartı zorunlu</td><td>Boolean</td></tr>
+<tr><td><code>Lot Warehouse Tracking</code></td><td>Depoda lot izleme</td><td>Boolean</td></tr>
+<tr><td><code>Lot Purchase Inbound Tracking</code></td><td>Lot izleme: alış girişi</td><td>Boolean</td></tr>
+<tr><td><code>Lot Purchase Outbound Tracking</code></td><td>Lot izleme: alış çıkışı</td><td>Boolean</td></tr>
+<tr><td><code>Lot Sales Inbound Tracking</code></td><td>Lot izleme: satış girişi</td><td>Boolean</td></tr>
+<tr><td><code>Lot Sales Outbound Tracking</code></td><td>Lot izleme: satış çıkışı</td><td>Boolean</td></tr>
+<tr><td><code>Lot Pos. Adjmt. Inb. Tracking</code></td><td>Lot izleme: artı düzeltme girişi</td><td>Boolean</td></tr>
+<tr><td><code>Lot Pos. Adjmt. Outb. Tracking</code></td><td>Lot izleme: artı düzeltme çıkışı</td><td>Boolean</td></tr>
+<tr><td><code>Lot Neg. Adjmt. Inb. Tracking</code></td><td>Lot izleme: eksi düzeltme girişi</td><td>Boolean</td></tr>
+<tr><td><code>Lot Neg. Adjmt. Outb. Tracking</code></td><td>Lot izleme: eksi düzeltme çıkışı</td><td>Boolean</td></tr>
+<tr><td><code>Lot Transfer Tracking</code></td><td>Lot izleme: transfer</td><td>Boolean</td></tr>
+<tr><td><code>Create Lot No. Info on posting</code></td><td>Kayıtta lot kartı oluştur</td><td>Boolean</td></tr>
+<tr><td><code>Package Specific Tracking</code></td><td>Paket numarasıyla tam izleme</td><td>Boolean</td></tr>
+<tr><td><code>Package Warehouse Tracking</code></td><td>Depoda paket izleme</td><td>Boolean</td></tr>
+<tr><td><code>Package Info. Inb. Must Exist</code></td><td>Girişte paket kartı zorunlu</td><td>Boolean</td></tr>
+<tr><td><code>Package Info. Outb. Must Exist</code></td><td>Çıkışta paket kartı zorunlu</td><td>Boolean</td></tr>
+<tr><td><code>Package Purchase Inb. Tracking</code></td><td>Paket izleme: alış girişi</td><td>Boolean</td></tr>
+<tr><td><code>Package Purch. Outb. Tracking</code></td><td>Paket izleme: alış çıkışı</td><td>Boolean</td></tr>
+<tr><td><code>Package Sales Inbound Tracking</code></td><td>Paket izleme: satış girişi</td><td>Boolean</td></tr>
+<tr><td><code>Package Sales Outb. Tracking</code></td><td>Paket izleme: satış çıkışı</td><td>Boolean</td></tr>
+<tr><td><code>Package Pos. Inb. Tracking</code></td><td>Paket izleme: artı düzeltme girişi</td><td>Boolean</td></tr>
+<tr><td><code>Package Pos. Outb. Tracking</code></td><td>Paket izleme: artı düzeltme çıkışı</td><td>Boolean</td></tr>
+<tr><td><code>Package Neg. Inb. Tracking</code></td><td>Paket izleme: eksi düzeltme girişi</td><td>Boolean</td></tr>
+<tr><td><code>Package Neg. Outb. Tracking</code></td><td>Paket izleme: eksi düzeltme çıkışı</td><td>Boolean</td></tr>
+<tr><td><code>Package Transfer Tracking</code></td><td>Paket izleme: transfer</td><td>Boolean</td></tr>
+<tr><td><code>SN Assembly Inbound Tracking</code></td><td>Seri numarası izleme: montaj girişi</td><td>Boolean</td></tr>
+<tr><td><code>SN Assembly Outbound Tracking</code></td><td>Seri numarası izleme: montaj çıkışı</td><td>Boolean</td></tr>
+<tr><td><code>Lot Assembly Inbound Tracking</code></td><td>Lot izleme: montaj girişi</td><td>Boolean</td></tr>
+<tr><td><code>Lot Assembly Outbound Tracking</code></td><td>Lot izleme: montaj çıkışı</td><td>Boolean</td></tr>
+<tr><td><code>Package Assembly Inb. Tracking</code></td><td>Paket izleme: montaj girişi</td><td>Boolean</td></tr>
+<tr><td><code>Package Assembly Out. Tracking</code></td><td>Paket izleme: montaj çıkışı</td><td>Boolean</td></tr>
+<tr><td><code>SN Manuf. Inbound Tracking</code></td><td>Seri numarası izleme: üretim girişi</td><td>Boolean</td></tr>
+<tr><td><code>SN Manuf. Outbound Tracking</code></td><td>Seri numarası izleme: üretim çıkışı</td><td>Boolean</td></tr>
+<tr><td><code>Lot Manuf. Inbound Tracking</code></td><td>Lot izleme: üretim girişi</td><td>Boolean</td></tr>
+<tr><td><code>Lot Manuf. Outbound Tracking</code></td><td>Lot izleme: üretim çıkışı</td><td>Boolean</td></tr>
+<tr><td><code>Package Manuf. Inb. Tracking</code></td><td>Paket izleme: üretim girişi</td><td>Boolean</td></tr>
+<tr><td><code>Package Manuf. Outb. Tracking</code></td><td>Paket izleme: üretim çıkışı</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Item.html"><code>Item</code></a>, <a href="Item_Templ_.html"><code>Item Templ.</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/08-stok.md#item-tracking-code">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Direct Debit Collection Entry tablosu: Otomatik tahsilat dosyası satırları | Business Central</title>
+<meta name="description" content="Business Central Direct Debit Collection Entry tablosu: Otomatik tahsilat dosyası satırları. 23 alanın Türkçe açıklaması ve tipi: Direct Debit Collection No., Entry No., Customer No., Applies-to Entry No., Transfer Date, Currency Code.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Direct_Debit_Collection_Entry.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Direct Debit Collection Entry", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Direct_Debit_Collection_Entry.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m3">Banka ve Ödeme</a></nav>
+<h1><code>Direct Debit Collection Entry</code> tablosu</h1>
+<p>Otomatik tahsilat dosyası satırları. Business Central veritabanında, Banka ve Ödeme modülünde yer alır.</p>
+<p class="not">Tablo numarası 1208. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Direct Debit Collection Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Direct Debit Collection Entry]</code>.</p>
+<p>Birincil anahtar: <code>Direct Debit Collection No., Entry No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Direct Debit Collection No.</code></td><td>Otomatik tahsilat numarası</td><td>Integer</td></tr>
+<tr><td><code>Entry No.</code></td><td>Kayıt numarası</td><td>Integer</td></tr>
+<tr><td><code>Customer No.</code></td><td>Müşteri numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Applies-to Entry No.</code></td><td>Kapatılacak hareket numarası</td><td>Integer</td></tr>
+<tr><td><code>Transfer Date</code></td><td>Havale tarihi</td><td>Date</td></tr>
+<tr><td><code>Currency Code</code></td><td>Para birimi kodu (boş: yerel para birimi)</td><td>Code (10)</td></tr>
+<tr><td><code>Transfer Amount</code></td><td>Havale tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Transaction ID</code></td><td>Banka işlem numarası</td><td>Text (35)</td></tr>
+<tr><td><code>Sequence Type</code></td><td>Sıra türü (0 Tek seferlik, 1 İlk, 2 Yinelenen, 3 Son)</td><td>Option</td></tr>
+<tr><td><code>Status</code></td><td>Durum (0 Yeni, 1 Dosya oluşturuldu, 2 Reddedildi, 3 Kaydedildi)</td><td>Option</td></tr>
+<tr><td><code>Mandate ID</code></td><td>Talimat numarası</td><td>Code (35)</td></tr>
+<tr><td><code>Mandate Type of Payment</code></td><td>Talimatın ödeme türü (0 Tek seferlik, 1 Yinelenen); FlowField, SQL&#x27;de yok, kaynağı SEPA Direct Debit Mandate</td><td>Option</td></tr>
+<tr><td><code>Customer Name</code></td><td>Müşteri adı; FlowField, SQL&#x27;de yok, kaynağı Customer</td><td>Text (100)</td></tr>
+<tr><td><code>Applies-to Entry Document No.</code></td><td>Kapatılacak hareketin belge numarası; FlowField, SQL&#x27;de yok, kaynağı Cust. Ledger Entry</td><td>Code (20)</td></tr>
+<tr><td><code>Applies-to Entry Description</code></td><td>Kapatılacak hareketin açıklaması; FlowField, SQL&#x27;de yok, kaynağı Cust. Ledger Entry</td><td>Text (100)</td></tr>
+<tr><td><code>Applies-to Entry Posting Date</code></td><td>Kapatılacak hareketin kayıt tarihi; FlowField, SQL&#x27;de yok, kaynağı Cust. Ledger Entry</td><td>Date</td></tr>
+<tr><td><code>Applies-to Entry Currency Code</code></td><td>Kapatılacak hareketin para birimi; FlowField, SQL&#x27;de yok, kaynağı Cust. Ledger Entry</td><td>Code (10)</td></tr>
+<tr><td><code>Applies-to Entry Amount</code></td><td>Kapatılacak hareketin tutarı; FlowField, SQL&#x27;de yok, kaynağı Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Applies-to Entry Rem. Amount</code></td><td>Kapatılacak hareketin kalan tutarı; FlowField, SQL&#x27;de yok, kaynağı Detailed Cust. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Applies-to Entry Open</code></td><td>Kapatılacak hareket açık mı; FlowField, SQL&#x27;de yok, kaynağı Cust. Ledger Entry</td><td>Boolean</td></tr>
+<tr><td><code>Direct Debit Collection Status</code></td><td>Otomatik tahsilat durumu (0 Yeni, 1 İptal edildi, 2 Dosya oluşturuldu, 3 Kaydedildi, 4 Kapandı); FlowField, SQL&#x27;de yok, kaynağı Direct Debit Collection</td><td>Option</td></tr>
+<tr><td><code>Payment Reference</code></td><td>Ödeme referansı; FlowField, SQL&#x27;de yok, kaynağı Cust. Ledger Entry</td><td>Code (50)</td></tr>
+<tr><td><code>Message to Recipient</code></td><td>Alıcıya mesaj</td><td>Text (140)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Direct Debit Collection No.</code></td><td><a href="Direct_Debit_Collection.html"><code>Direct Debit Collection</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Customer No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Applies-to Entry No.</code></td><td><a href="Cust_Ledger_Entry.html"><code>Cust. Ledger Entry</code></a></td><td>Entry No. ile eşleşir; Customer No. = Customer No.</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Mandate ID</code></td><td><a href="SEPA_Direct_Debit_Mandate.html"><code>SEPA Direct Debit Mandate</code></a></td><td>ID ile eşleşir; Customer No. = Customer No.</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/04-banka-odeme.md#direct-debit-collection-entry">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

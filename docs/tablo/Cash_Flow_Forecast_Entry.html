@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cash Flow Forecast Entry tablosu: Nakit akışı tahmini kayıtları | Business Central</title>
+<meta name="description" content="Business Central Cash Flow Forecast Entry tablosu: Nakit akışı tahmini kayıtları. 28 alanın Türkçe açıklaması ve tipi: Entry No., User ID, Cash Flow Forecast No., Cash Flow Date, Document No., Cash Flow Account No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Cash_Flow_Forecast_Entry.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Cash Flow Forecast Entry", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Cash_Flow_Forecast_Entry.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m17">Maliyet Muhasebesi ve Nakit Akışı</a></nav>
+<h1><code>Cash Flow Forecast Entry</code> tablosu</h1>
+<p>Nakit akışı tahmini kayıtları. Business Central veritabanında, Maliyet Muhasebesi ve Nakit Akışı modülünde yer alır.</p>
+<p class="not">Tablo numarası 847. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Cash Flow Forecast Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Cash Flow Forecast Entry]</code>.</p>
+<p>Birincil anahtar: <code>Entry No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Entry No.</code></td><td>Kayıt numarası</td><td>Integer</td></tr>
+<tr><td><code>User ID</code></td><td>Kullanıcı</td><td>Code (50)</td></tr>
+<tr><td><code>Cash Flow Forecast No.</code></td><td>Nakit akışı tahmini numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Cash Flow Date</code></td><td>Nakit akışı tarihi</td><td>Date</td></tr>
+<tr><td><code>Document No.</code></td><td>Belge numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Cash Flow Account No.</code></td><td>Nakit akışı hesabı numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Source Type</code></td><td>Kaynak türü (0 boş, 1 Alacaklar, 2 Borçlar, 3 Hazır değerler, 4 Elle girilen çıkış, 5 Elle girilen giriş, 6 Satış siparişleri, 7 Satınalma siparişleri, 8 Duran varlık bütçesi, 9 Duran varlık çıkışı, 10 Servis siparişleri, 11 Muhasebe bütçesi, 14 Proje, 15 Vergi, 16 Azure AI)</td><td>Enum</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (250)</td></tr>
+<tr><td><code>Overdue</code></td><td>Vadesi geçti</td><td>Boolean</td></tr>
+<tr><td><code>Document Date</code></td><td>Belge tarihi</td><td>Date</td></tr>
+<tr><td><code>Payment Discount</code></td><td>Peşin iskontosu</td><td>Decimal</td></tr>
+<tr><td><code>Associated Entry No.</code></td><td>Bağlı hareket numarası</td><td>Integer</td></tr>
+<tr><td><code>Associated Document No.</code></td><td>Bağlı belge numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td>2. genel boyut değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td>1. genel boyut değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Recurring Method</code></td><td>Yineleme yöntemi (0 boş, 1 Sabit, 2 Değişken)</td><td>Option</td></tr>
+<tr><td><code>Amount (LCY)</code></td><td>Tutar, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Positive</code></td><td>Artı tutarlı mı</td><td>Boolean</td></tr>
+<tr><td><code>Source No.</code></td><td>Kaynak numarası</td><td>Code (20)</td></tr>
+<tr><td><code>G/L Budget Name</code></td><td>Muhasebe bütçesi adı</td><td>Code (10)</td></tr>
+<tr><td><code>Source Line No.</code></td><td>Kaynak satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td>Boyut kümesi numarası</td><td>Integer</td></tr>
+<tr><td><code>Shortcut Dimension 3 Code</code></td><td>3. kısayol boyutu değeri kodu; FlowField, SQL&#x27;de yok, kaynağı Dimension Set Entry</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 4 Code</code></td><td>4. kısayol boyutu değeri kodu; FlowField, SQL&#x27;de yok, kaynağı Dimension Set Entry</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 5 Code</code></td><td>5. kısayol boyutu değeri kodu; FlowField, SQL&#x27;de yok, kaynağı Dimension Set Entry</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 6 Code</code></td><td>6. kısayol boyutu değeri kodu; FlowField, SQL&#x27;de yok, kaynağı Dimension Set Entry</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 7 Code</code></td><td>7. kısayol boyutu değeri kodu; FlowField, SQL&#x27;de yok, kaynağı Dimension Set Entry</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 8 Code</code></td><td>8. kısayol boyutu değeri kodu; FlowField, SQL&#x27;de yok, kaynağı Dimension Set Entry</td><td>Code (20)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Cash Flow Forecast No.</code></td><td><a href="Cash_Flow_Forecast.html"><code>Cash Flow Forecast</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Cash Flow Account No.</code></td><td><a href="Cash_Flow_Account.html"><code>Cash Flow Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 2</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 1</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir; Source Type = Liquid Funds iken</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="Cust_Ledger_Entry.html"><code>Cust. Ledger Entry</code></a></td><td>Document No. ile eşleşir; Source Type = Receivables iken</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="Vendor_Ledger_Entry.html"><code>Vendor Ledger Entry</code></a></td><td>Document No. ile eşleşir; Source Type = Payables iken</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="Fixed_Asset.html"><code>Fixed Asset</code></a></td><td>No. ile eşleşir; Source Type = Fixed Assets Budget iken</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="Sales_Header.html"><code>Sales Header</code></a></td><td>No. ile eşleşir; Source Type = Sales Orders iken</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="Purchase_Header.html"><code>Purchase Header</code></a></td><td>No. ile eşleşir; Source Type = Purchase Orders iken</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="Cash_Flow_Manual_Expense.html"><code>Cash Flow Manual Expense</code></a></td><td>Code ile eşleşir; Source Type = Cash Flow Manual Expense iken</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="Cash_Flow_Manual_Revenue.html"><code>Cash Flow Manual Revenue</code></a></td><td>Code ile eşleşir; Source Type = Cash Flow Manual Revenue iken</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="Job.html"><code>Job</code></a></td><td>No. ile eşleşir; Source Type = Job iken</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="Service_Header.html"><code>Service Header</code></a></td><td>No. ile eşleşir; Source Type = Service Orders iken</td></tr>
+<tr><td><code>G/L Budget Name</code></td><td><a href="G_L_Budget_Name.html"><code>G/L Budget Name</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Dimension Set ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/18-maliyet-nakit.md#cash-flow-forecast-entry">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

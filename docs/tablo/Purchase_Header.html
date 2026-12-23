@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Purchase Header tablosu: Açık satınalma belgesi başlıkları: teklif, sipariş, fatura, iade, alacak dekontu | Business Central</title>
+<meta name="description" content="Business Central Purchase Header tablosu: Açık satınalma belgesi başlıkları: teklif, sipariş, fatura, iade, alacak dekontu. 168 alanın Türkçe açıklaması ve tipi: Document Type, Buy-from Vendor No., No., Pay-to Vendor No., Pay-to Name, Pay-to Name 2.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Purchase_Header.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Purchase Header", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Purchase_Header.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m5">Satınalma</a></nav>
+<h1><code>Purchase Header</code> tablosu</h1>
+<p>Açık satınalma belgesi başlıkları: teklif, sipariş, fatura, iade, alacak dekontu. Business Central veritabanında, Satınalma modülünde yer alır.</p>
+<p class="not">Tablo numarası 38. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Purchase Header$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Purchase Header]</code>.</p>
+<p class="not">Yalnızca açık belgeler buradadır. Kaydedilen fatura <code>Purch. Inv. Header</code>, mal girişi <code>Purch. Rcpt. Header</code> tablosundadır.</p>
+<p class="not">Base Application uygulamasının eklediği alanlar: <code>E-Document Link</code>, <code>Amount Incl. VAT To Inv.</code>. SQL&#x27;de sütun adının sonuna <code>$437dbf0e-84ff-417a-965d-ed2bb9650972</code> eklenir.</p>
+<p>Birincil anahtar: <code>Document Type, No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Document Type</code></td><td>Belge türü (0 Teklif, 1 Sipariş, 2 Fatura, 3 Alacak dekontu, 4 Çerçeve sipariş, 5 İade siparişi)</td><td>Enum</td></tr>
+<tr><td><code>Buy-from Vendor No.</code></td><td>Siparişin verildiği satıcı numarası</td><td>Code (20)</td></tr>
+<tr><td><code>No.</code></td><td>Belge numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Pay-to Vendor No.</code></td><td>Ödeme yapılacak satıcı numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Pay-to Name</code></td><td>Ödeme yapılacak satıcı: ad</td><td>Text (100)</td></tr>
+<tr><td><code>Pay-to Name 2</code></td><td>Ödeme yapılacak satıcı: adın devamı</td><td>Text (50)</td></tr>
+<tr><td><code>Pay-to Address</code></td><td>Ödeme yapılacak satıcı: adres</td><td>Text (100)</td></tr>
+<tr><td><code>Pay-to Address 2</code></td><td>Ödeme yapılacak satıcı: adresin devamı</td><td>Text (50)</td></tr>
+<tr><td><code>Pay-to City</code></td><td>Ödeme yapılacak satıcı: il/ilçe</td><td>Text (30)</td></tr>
+<tr><td><code>Pay-to Contact</code></td><td>Ödeme yapılacak satıcı: ilgili kişi</td><td>Text (100)</td></tr>
+<tr><td><code>Your Reference</code></td><td>Karşı tarafın referansı</td><td>Text (35)</td></tr>
+<tr><td><code>Ship-to Code</code></td><td>Sevk adresi kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Ship-to Name</code></td><td>Sevk adresi: ad</td><td>Text (100)</td></tr>
+<tr><td><code>Ship-to Name 2</code></td><td>Sevk adresi: adın devamı</td><td>Text (50)</td></tr>
+<tr><td><code>Ship-to Address</code></td><td>Sevk adresi: adres</td><td>Text (100)</td></tr>
+<tr><td><code>Ship-to Address 2</code></td><td>Sevk adresi: adresin devamı</td><td>Text (50)</td></tr>
+<tr><td><code>Ship-to City</code></td><td>Sevk adresi: il/ilçe</td><td>Text (30)</td></tr>
+<tr><td><code>Ship-to Contact</code></td><td>Sevk adresi: ilgili kişi</td><td>Text (100)</td></tr>
+<tr><td><code>Order Date</code></td><td>Sipariş tarihi</td><td>Date</td></tr>
+<tr><td><code>Posting Date</code></td><td>Kayıt (muhasebeleştirme) tarihi</td><td>Date</td></tr>
+<tr><td><code>Expected Receipt Date</code></td><td>Beklenen teslim alma tarihi</td><td>Date</td></tr>
+<tr><td><code>Posting Description</code></td><td>Kayıt açıklaması</td><td>Text (100)</td></tr>
+<tr><td><code>Payment Terms Code</code></td><td>Ödeme koşulu kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Due Date</code></td><td>Vade tarihi</td><td>Date</td></tr>
+<tr><td><code>Payment Discount %</code></td><td>Peşin ödeme iskontosu (%)</td><td>Decimal</td></tr>
+<tr><td><code>Pmt. Discount Date</code></td><td>Peşin ödeme iskontosu tarihi</td><td>Date</td></tr>
+<tr><td><code>Shipment Method Code</code></td><td>Teslim şekli kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Location Code</code></td><td>Lokasyon (depo) kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td>1. kısayol boyutu değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td>2. kısayol boyutu değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Vendor Posting Group</code></td><td>Satıcı muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Currency Code</code></td><td>Para birimi kodu (boş: yerel para birimi)</td><td>Code (10)</td></tr>
+<tr><td><code>Currency Factor</code></td><td>Kur çarpanı (döviz tutarı / yerel tutar)</td><td>Decimal</td></tr>
+<tr><td><code>Prices Including VAT</code></td><td>Fiyatlar KDV dahil</td><td>Boolean</td></tr>
+<tr><td><code>Invoice Disc. Code</code></td><td>Fatura iskontosu kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Language Code</code></td><td>Dil kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Format Region</code></td><td>Sayı ve tarih biçimi bölgesi</td><td>Text (80)</td></tr>
+<tr><td><code>Purchaser Code</code></td><td>Satınalma temsilcisi kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Order Class</code></td><td>Sipariş sınıfı</td><td>Code (10)</td></tr>
+<tr><td><code>Comment</code></td><td>Yorum var mı; FlowField, SQL&#x27;de yok, kaynağı Purch. Comment Line</td><td>Boolean</td></tr>
+<tr><td><code>No. Printed</code></td><td>Yazdırılma sayısı</td><td>Integer</td></tr>
+<tr><td><code>On Hold</code></td><td>Beklemede işareti</td><td>Code (3)</td></tr>
+<tr><td><code>Applies-to Doc. Type</code></td><td>Kapatılacak belge türü (0 boş, 1 Ödeme, 2 Fatura, 3 Alacak dekontu, 4 Gecikme faizi belgesi, 5 İhtar, 6 Geri ödeme)</td><td>Enum</td></tr>
+<tr><td><code>Applies-to Doc. No.</code></td><td>Kapatılacak belge numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td>Karşı hesap numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Recalculate Invoice Disc.</code></td><td>Fatura iskontosu yeniden hesaplanmalı; FlowField, SQL&#x27;de yok, kaynağı Purchase Line</td><td>Boolean</td></tr>
+<tr><td><code>Receive</code></td><td>Teslim alınacak (kayıt seçeneği)</td><td>Boolean</td></tr>
+<tr><td><code>Invoice</code></td><td>Faturalanacak (kayıt seçeneği)</td><td>Boolean</td></tr>
+<tr><td><code>Print Posted Documents</code></td><td>Kaydedilen belgeleri yazdır</td><td>Boolean</td></tr>
+<tr><td><code>Amount</code></td><td>Tutar; FlowField, SQL&#x27;de yok, kaynağı Purchase Line</td><td>Decimal</td></tr>
+<tr><td><code>Amount Including VAT</code></td><td>KDV dahil tutar; FlowField, SQL&#x27;de yok, kaynağı Purchase Line</td><td>Decimal</td></tr>
+<tr><td><code>Receiving No.</code></td><td>Oluşacak mal girişi numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Posting No.</code></td><td>Oluşacak kayıtlı belge numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Last Receiving No.</code></td><td>Son mal girişi numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Last Posting No.</code></td><td>Son kayıtlı belge numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Vendor Order No.</code></td><td>Satıcının sipariş numarası</td><td>Code (35)</td></tr>
+<tr><td><code>Vendor Shipment No.</code></td><td>Satıcının sevkiyat (irsaliye) numarası</td><td>Code (35)</td></tr>
+<tr><td><code>Vendor Invoice No.</code></td><td>Satıcının fatura numarası</td><td>Code (35)</td></tr>
+<tr><td><code>Vendor Cr. Memo No.</code></td><td>Satıcının alacak dekontu numarası</td><td>Code (35)</td></tr>
+<tr><td><code>VAT Registration No.</code></td><td>Vergi kimlik numarası (KDV sicil no)</td><td>Text (20)</td></tr>
+<tr><td><code>Sell-to Customer No.</code></td><td>Siparişi veren müşteri numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Reason Code</code></td><td>Neden kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Gen. Bus. Posting Group</code></td><td>Genel iş muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Transaction Type</code></td><td>İşlem türü (Intrastat)</td><td>Code (10)</td></tr>
+<tr><td><code>Transport Method</code></td><td>Taşıma yöntemi (Intrastat)</td><td>Code (10)</td></tr>
+<tr><td><code>VAT Country/Region Code</code></td><td>KDV ülke/bölge kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Buy-from Vendor Name</code></td><td>Sipariş verilen satıcı: satıcı adı</td><td>Text (100)</td></tr>
+<tr><td><code>Buy-from Vendor Name 2</code></td><td>Sipariş verilen satıcı: satıcı adının devamı</td><td>Text (50)</td></tr>
+<tr><td><code>Buy-from Address</code></td><td>Sipariş verilen satıcı: adres</td><td>Text (100)</td></tr>
+<tr><td><code>Buy-from Address 2</code></td><td>Sipariş verilen satıcı: adresin devamı</td><td>Text (50)</td></tr>
+<tr><td><code>Buy-from City</code></td><td>Sipariş verilen satıcı: il/ilçe</td><td>Text (30)</td></tr>
+<tr><td><code>Buy-from Contact</code></td><td>Sipariş verilen satıcı: ilgili kişi</td><td>Text (100)</td></tr>
+<tr><td><code>Pay-to Post Code</code></td><td>Ödeme yapılacak satıcı: posta kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Pay-to County</code></td><td>Ödeme yapılacak satıcı: bölge/eyalet</td><td>Text (30)</td></tr>
+<tr><td><code>Pay-to Country/Region Code</code></td><td>Ödeme yapılacak satıcı: ülke/bölge kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Buy-from Post Code</code></td><td>Sipariş verilen satıcı: posta kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Buy-from County</code></td><td>Sipariş verilen satıcı: bölge/eyalet</td><td>Text (30)</td></tr>
+<tr><td><code>Buy-from Country/Region Code</code></td><td>Sipariş verilen satıcı: ülke/bölge kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Ship-to Post Code</code></td><td>Sevk adresi: posta kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Ship-to County</code></td><td>Sevk adresi: bölge/eyalet</td><td>Text (30)</td></tr>
+<tr><td><code>Ship-to Country/Region Code</code></td><td>Sevk adresi: ülke/bölge kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Bal. Account Type</code></td><td>Karşı hesap türü (0 Ana hesap, 1 Banka hesabı)</td><td>Enum</td></tr>
+<tr><td><code>Order Address Code</code></td><td>Sipariş adresi kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Entry Point</code></td><td>Giriş noktası</td><td>Code (10)</td></tr>
+<tr><td><code>Correction</code></td><td>Düzeltme kaydı (borç/alacak eksi tutarla)</td><td>Boolean</td></tr>
+<tr><td><code>Document Date</code></td><td>Belge tarihi</td><td>Date</td></tr>
+<tr><td><code>Area</code></td><td>Alan (Intrastat)</td><td>Code (10)</td></tr>
+<tr><td><code>Transaction Specification</code></td><td>İşlem ayrıntısı (Intrastat)</td><td>Code (10)</td></tr>
+<tr><td><code>Payment Method Code</code></td><td>Ödeme yöntemi kodu</td><td>Code (10)</td></tr>
+<tr><td><code>No. Series</code></td><td>Numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Posting No. Series</code></td><td>Kayıt numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Receiving No. Series</code></td><td>Mal girişi numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Tax Area Code</code></td><td>Satış vergisi bölgesi kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Tax Liable</code></td><td>Satış vergisine tabi mi</td><td>Boolean</td></tr>
+<tr><td><code>VAT Bus. Posting Group</code></td><td>KDV iş muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Applies-to ID</code></td><td>Kapama işareti (aynı değeri taşıyan kayıtlar birlikte kapatılır)</td><td>Code (50)</td></tr>
+<tr><td><code>VAT Base Discount %</code></td><td>KDV matrahı iskontosu (%)</td><td>Decimal</td></tr>
+<tr><td><code>Status</code></td><td>Durum (0 Açık, 1 Serbest bırakıldı, 2 Onay bekliyor, 3 Ön ödeme bekliyor)</td><td>Enum</td></tr>
+<tr><td><code>Invoice Discount Calculation</code></td><td>Fatura iskontosu hesaplama türü (0 Yok, 1 Yüzde, 2 Tutar)</td><td>Option</td></tr>
+<tr><td><code>Invoice Discount Value</code></td><td>Fatura iskontosu değeri</td><td>Decimal</td></tr>
+<tr><td><code>Send IC Document</code></td><td>Şirketler arası belge gönder</td><td>Boolean</td></tr>
+<tr><td><code>IC Status</code></td><td>Şirketler arası durum (0 Yeni, 1 Bekliyor, 2 Gönderildi)</td><td>Enum</td></tr>
+<tr><td><code>Buy-from IC Partner Code</code></td><td>Sipariş verilen satıcı: şirketler arası ortak kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Pay-to IC Partner Code</code></td><td>Ödeme yapılacak satıcı: şirketler arası ortak kodu</td><td>Code (20)</td></tr>
+<tr><td><code>IC Reference Document No.</code></td><td>Şirketler arası referans belge numarası</td><td>Code (20)</td></tr>
+<tr><td><code>IC Direction</code></td><td>Şirketler arası yön (0 Giden, 1 Gelen)</td><td>Enum</td></tr>
+<tr><td><code>Prepayment No.</code></td><td>Ön ödeme faturası numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Last Prepayment No.</code></td><td>Son ön ödeme faturası numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Prepmt. Cr. Memo No.</code></td><td>Ön ödeme alacak dekontu numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Last Prepmt. Cr. Memo No.</code></td><td>Son ön ödeme alacak dekontu numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Prepayment %</code></td><td>Ön ödeme (avans) oranı (%)</td><td>Decimal</td></tr>
+<tr><td><code>Prepayment No. Series</code></td><td>Ön ödeme numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Compress Prepayment</code></td><td>Ön ödeme satırlarını birleştir</td><td>Boolean</td></tr>
+<tr><td><code>Prepayment Due Date</code></td><td>Ön ödeme vade tarihi</td><td>Date</td></tr>
+<tr><td><code>Prepmt. Cr. Memo No. Series</code></td><td>Ön ödeme alacak dekontu numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Prepmt. Posting Description</code></td><td>Ön ödeme kayıt açıklaması</td><td>Text (100)</td></tr>
+<tr><td><code>Prepmt. Pmt. Discount Date</code></td><td>Ön ödeme peşin iskontosu tarihi</td><td>Date</td></tr>
+<tr><td><code>Prepmt. Payment Terms Code</code></td><td>Ön ödeme ödeme koşulu kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Prepmt. Payment Discount %</code></td><td>Ön ödeme peşin iskontosu (%)</td><td>Decimal</td></tr>
+<tr><td><code>Spend Request No.</code></td><td>Harcama talebi numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Spend Request Close</code></td><td>Harcama talebini kapat</td><td>Boolean</td></tr>
+<tr><td><code>Quote No.</code></td><td>Teklif numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Job Queue Status</code></td><td>İş kuyruğu durumu (0 boş, 1 Kayıt için sırada, 2 Hata, 3 Kayıt)</td><td>Enum</td></tr>
+<tr><td><code>Job Queue Entry ID</code></td><td>İş kuyruğu kaydı</td><td>Guid</td></tr>
+<tr><td><code>Incoming Document Entry No.</code></td><td>Gelen belge kayıt numarası</td><td>Integer</td></tr>
+<tr><td><code>Creditor No.</code></td><td>Alacaklı numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Payment Reference</code></td><td>Ödeme referansı</td><td>Code (50)</td></tr>
+<tr><td><code>Invoice Received Date</code></td><td>Faturanın alındığı tarih</td><td>Date</td></tr>
+<tr><td><code>Journal Templ. Name</code></td><td>Günlük şablonu adı</td><td>Code (10)</td></tr>
+<tr><td><code>VAT Reporting Date</code></td><td>KDV raporlama tarihi</td><td>Date</td></tr>
+<tr><td><code>Self-Billing Invoice</code></td><td>Kendi kendine faturalama</td><td>Boolean</td></tr>
+<tr><td><code>Ship-to Phone No.</code></td><td>Sevk adresi: telefon</td><td>Text (30)</td></tr>
+<tr><td><code>A. Rcd. Not Inv. Ex. VAT (LCY)</code></td><td>Alınıp faturalanmayan tutar (KDV hariç), yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Purchase Line</td><td>Decimal</td></tr>
+<tr><td><code>Amt. Rcd. Not Invoiced (LCY)</code></td><td>Alınıp faturalanmayan tutar, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Purchase Line</td><td>Decimal</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td>Boyut kümesi numarası</td><td>Integer</td></tr>
+<tr><td><code>Remit-to Code</code></td><td>Ödeme adresi: kod</td><td>Code (20)</td></tr>
+<tr><td><code>Invoice Discount Amount</code></td><td>Fatura iskontosu tutarı; FlowField, SQL&#x27;de yok, kaynağı Purchase Line</td><td>Decimal</td></tr>
+<tr><td><code>No. of Archived Versions</code></td><td>Arşivlenen sürüm sayısı; FlowField, SQL&#x27;de yok, kaynağı Purchase Header Archive</td><td>Integer</td></tr>
+<tr><td><code>Doc. No. Occurrence</code></td><td>Belge numarasının kaçıncı kullanımı</td><td>Integer</td></tr>
+<tr><td><code>Campaign No.</code></td><td>Kampanya numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Buy-from Contact No.</code></td><td>Sipariş verilen satıcı: ilgili kişi numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Pay-to Contact No.</code></td><td>Ödeme yapılacak satıcı: ilgili kişi numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Buy-from Vendor Templ. Code</code></td><td>Sipariş verilen satıcı: satıcı şablonu kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Pay-to Vendor Templ. Code</code></td><td>Ödeme yapılacak satıcı: satıcı şablonu kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Responsibility Center</code></td><td>Sorumluluk merkezi</td><td>Code (10)</td></tr>
+<tr><td><code>Partially Invoiced</code></td><td>Kısmen faturalandı; FlowField, SQL&#x27;de yok, kaynağı Purchase Line</td><td>Boolean</td></tr>
+<tr><td><code>Completely Received</code></td><td>Tamamı teslim alındı; FlowField, SQL&#x27;de yok, kaynağı Purchase Line</td><td>Boolean</td></tr>
+<tr><td><code>Posting from Whse. Ref.</code></td><td>Kayıt depodan yapılıyor</td><td>Integer</td></tr>
+<tr><td><code>Location Filter</code></td><td>Lokasyon süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (10)</td></tr>
+<tr><td><code>Received Not Invoiced</code></td><td>Alınıp faturalanmayan; FlowField, SQL&#x27;de yok, kaynağı Purchase Line</td><td>Boolean</td></tr>
+<tr><td><code>Requested Receipt Date</code></td><td>İstenen teslim alma tarihi</td><td>Date</td></tr>
+<tr><td><code>Promised Receipt Date</code></td><td>Söz verilen teslim alma tarihi</td><td>Date</td></tr>
+<tr><td><code>Lead Time Calculation</code></td><td>Tedarik süresi formülü</td><td>DateFormula</td></tr>
+<tr><td><code>Inbound Whse. Handling Time</code></td><td>Depo giriş hazırlık süresi</td><td>DateFormula</td></tr>
+<tr><td><code>Date Filter</code></td><td>Tarih süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Date</td></tr>
+<tr><td><code>Vendor Authorization No.</code></td><td>Satıcının iade onay numarası</td><td>Code (35)</td></tr>
+<tr><td><code>Return Shipment No.</code></td><td>İade sevkiyatı numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Return Shipment No. Series</code></td><td>İade sevkiyatı numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Ship</code></td><td>Sevk edilecek (kayıt seçeneği)</td><td>Boolean</td></tr>
+<tr><td><code>Last Return Shipment No.</code></td><td>Son iade sevkiyatı numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Receipt on Invoice</code></td><td>Faturayla mal girişi yap</td><td>Boolean</td></tr>
+<tr><td><code>Price Calculation Method</code></td><td>Fiyat hesaplama yöntemi (0 boş, 1 En düşük fiyat)</td><td>Enum</td></tr>
+<tr><td><code>Assigned User ID</code></td><td>Atanan kullanıcı</td><td>Code (50)</td></tr>
+<tr><td><code>Pending Approvals</code></td><td>Bekleyen onay sayısı; FlowField, SQL&#x27;de yok, kaynağı Approval Entry</td><td>Integer</td></tr>
+<tr><td><code>Doc. Amount Incl. VAT</code></td><td>Belgenin KDV dahil tutarı (denetim için)</td><td>Decimal</td></tr>
+<tr><td><code>Doc. Amount VAT</code></td><td>Belgenin KDV tutarı (denetim için)</td><td>Decimal</td></tr>
+<tr><td><code>E-Document Link</code></td><td>Bağlı e-belgenin SystemId değeri</td><td>Guid</td></tr>
+<tr><td><code>Amount Incl. VAT To Inv.</code></td><td>Faturalanacak KDV dahil tutar; FlowField, SQL&#x27;de yok, kaynağı Purchase Line</td><td>Decimal</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Buy-from Vendor No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Pay-to Vendor No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Pay-to Name</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>Pay-to City</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>City ile eşleşir; Pay-to Country/Region Code = &#x27;&#x27; iken</td></tr>
+<tr><td><code>Ship-to Code</code></td><td><a href="Ship_to_Address.html"><code>Ship-to Address</code></a></td><td>Code ile eşleşir; Customer No. = Sell-to Customer No.</td></tr>
+<tr><td><code>Ship-to City</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>City ile eşleşir; Ship-to Country/Region Code = &#x27;&#x27; iken</td></tr>
+<tr><td><code>Payment Terms Code</code></td><td><a href="Payment_Terms.html"><code>Payment Terms</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Shipment Method Code</code></td><td><a href="Shipment_Method.html"><code>Shipment Method</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 1</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 2</td></tr>
+<tr><td><code>Vendor Posting Group</code></td><td><a href="Vendor_Posting_Group.html"><code>Vendor Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Language Code</code></td><td><a href="Language.html"><code>Language</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Purchaser Code</code></td><td><a href="Salesperson_Purchaser.html"><code>Salesperson/Purchaser</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir; Bal. Account Type = G/L Account iken</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="Bank_Account.html"><code>Bank Account</code></a></td><td>No. ile eşleşir; Bal. Account Type = Bank Account iken</td></tr>
+<tr><td><code>Last Receiving No.</code></td><td><a href="Purch_Rcpt_Header.html"><code>Purch. Rcpt. Header</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Last Posting No.</code></td><td><a href="Purch_Inv_Header.html"><code>Purch. Inv. Header</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Sell-to Customer No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Reason Code</code></td><td><a href="Reason_Code.html"><code>Reason Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Gen. Bus. Posting Group</code></td><td><a href="Gen_Business_Posting_Group.html"><code>Gen. Business Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Transaction Type</code></td><td><a href="Transaction_Type.html"><code>Transaction Type</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Transport Method</code></td><td><a href="Transport_Method.html"><code>Transport Method</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>VAT Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Buy-from Vendor Name</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>Buy-from City</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>City ile eşleşir; Buy-from Country/Region Code = &#x27;&#x27; iken</td></tr>
+<tr><td><code>Pay-to Post Code</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>anahtarla eşleşir; Pay-to Country/Region Code = &#x27;&#x27; iken</td></tr>
+<tr><td><code>Pay-to Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Buy-from Post Code</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>anahtarla eşleşir; Buy-from Country/Region Code = &#x27;&#x27; iken</td></tr>
+<tr><td><code>Buy-from Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Ship-to Post Code</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>anahtarla eşleşir; Ship-to Country/Region Code = &#x27;&#x27; iken</td></tr>
+<tr><td><code>Ship-to Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Order Address Code</code></td><td><a href="Order_Address.html"><code>Order Address</code></a></td><td>Code ile eşleşir; Vendor No. = Buy-from Vendor No.</td></tr>
+<tr><td><code>Entry Point</code></td><td><a href="Entry_Exit_Point.html"><code>Entry/Exit Point</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Area</code></td><td><a href="Area.html"><code>Area</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Transaction Specification</code></td><td><a href="Transaction_Specification.html"><code>Transaction Specification</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Payment Method Code</code></td><td><a href="Payment_Method.html"><code>Payment Method</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Posting No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Receiving No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Tax Area Code</code></td><td><a href="Tax_Area.html"><code>Tax Area</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>VAT Bus. Posting Group</code></td><td><a href="VAT_Business_Posting_Group.html"><code>VAT Business Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Buy-from IC Partner Code</code></td><td><a href="IC_Partner.html"><code>IC Partner</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Pay-to IC Partner Code</code></td><td><a href="IC_Partner.html"><code>IC Partner</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Last Prepayment No.</code></td><td><a href="Purch_Inv_Header.html"><code>Purch. Inv. Header</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Last Prepmt. Cr. Memo No.</code></td><td><a href="Purch_Cr_Memo_Hdr_.html"><code>Purch. Cr. Memo Hdr.</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Prepayment No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Prepmt. Cr. Memo No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Prepmt. Payment Terms Code</code></td><td><a href="Payment_Terms.html"><code>Payment Terms</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Incoming Document Entry No.</code></td><td><a href="Incoming_Document.html"><code>Incoming Document</code></a></td><td>Entry No. ile eşleşir</td></tr>
+<tr><td><code>Journal Templ. Name</code></td><td><a href="Gen_Journal_Template.html"><code>Gen. Journal Template</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Dimension Set ID ile eşleşir</td></tr>
+<tr><td><code>Remit-to Code</code></td><td><a href="Remit_Address.html"><code>Remit Address</code></a></td><td>Code ile eşleşir; Vendor No. = Buy-from Vendor No.</td></tr>
+<tr><td><code>Campaign No.</code></td><td><a href="Campaign.html"><code>Campaign</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Buy-from Contact No.</code></td><td><a href="Contact.html"><code>Contact</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Pay-to Contact No.</code></td><td><a href="Contact.html"><code>Contact</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Buy-from Vendor Templ. Code</code></td><td><a href="Vendor_Templ_.html"><code>Vendor Templ.</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Pay-to Vendor Templ. Code</code></td><td><a href="Vendor_Templ_.html"><code>Vendor Templ.</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Responsibility Center</code></td><td><a href="Responsibility_Center.html"><code>Responsibility Center</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Return Shipment No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Last Return Shipment No.</code></td><td><a href="Return_Shipment_Header.html"><code>Return Shipment Header</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Assigned User ID</code></td><td><a href="User_Setup.html"><code>User Setup</code></a></td><td>User ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Sales_Line.html"><code>Sales Line</code></a>, <a href="Sales_Line_Archive.html"><code>Sales Line Archive</code></a>, <a href="Purchase_Line.html"><code>Purchase Line</code></a>, <a href="Purch_Rcpt_Line.html"><code>Purch. Rcpt. Line</code></a>, <a href="Purch_Inv_Line.html"><code>Purch. Inv. Line</code></a>, <a href="Purch_Cr_Memo_Line.html"><code>Purch. Cr. Memo Line</code></a>, <a href="Purchase_Header_Archive.html"><code>Purchase Header Archive</code></a>, <a href="Purchase_Line_Archive.html"><code>Purchase Line Archive</code></a>, <a href="Item_Charge_Assignment_Purch_.html"><code>Item Charge Assignment (Purch)</code></a>, <a href="Warehouse_Request.html"><code>Warehouse Request</code></a>, <a href="Requisition_Line.html"><code>Requisition Line</code></a>, <a href="Cash_Flow_Forecast_Entry.html"><code>Cash Flow Forecast Entry</code></a>, <a href="Cash_Flow_Worksheet_Line.html"><code>Cash Flow Worksheet Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/06-satinalma.md#purchase-header">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

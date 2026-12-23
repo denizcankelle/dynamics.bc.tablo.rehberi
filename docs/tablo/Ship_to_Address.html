@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ship-to Address tablosu: Müşterilerin sevk adresleri | Business Central</title>
+<meta name="description" content="Business Central Ship-to Address tablosu: Müşterilerin sevk adresleri. 28 alanın Türkçe açıklaması ve tipi: Customer No., Code, Name, Name 2, Address, Address 2.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Ship_to_Address.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Ship-to Address", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Ship_to_Address.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m1">Müşteri ve Alacaklar</a></nav>
+<h1><code>Ship-to Address</code> tablosu</h1>
+<p>Müşterilerin sevk adresleri. Business Central veritabanında, Müşteri ve Alacaklar modülünde yer alır.</p>
+<p class="not">Tablo numarası 222. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Ship-to Address$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Ship-to Address]</code>.</p>
+<p>Birincil anahtar: <code>Customer No., Code</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Customer No.</code></td><td>Müşteri numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Code</code></td><td>Kod</td><td>Code (10)</td></tr>
+<tr><td><code>Name</code></td><td>Ad</td><td>Text (100)</td></tr>
+<tr><td><code>Name 2</code></td><td>Adın devamı</td><td>Text (50)</td></tr>
+<tr><td><code>Address</code></td><td>Adres</td><td>Text (100)</td></tr>
+<tr><td><code>Address 2</code></td><td>Adresin devamı</td><td>Text (50)</td></tr>
+<tr><td><code>City</code></td><td>İl/ilçe</td><td>Text (30)</td></tr>
+<tr><td><code>Contact</code></td><td>İlgili kişi</td><td>Text (100)</td></tr>
+<tr><td><code>Phone No.</code></td><td>Telefon</td><td>Text (30)</td></tr>
+<tr><td><code>Telex No.</code></td><td>Teleks</td><td>Text (30)</td></tr>
+<tr><td><code>Salesperson Code</code></td><td>Satış temsilcisi kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Shipment Method Code</code></td><td>Teslim şekli kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Shipping Agent Code</code></td><td>Nakliyeci kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Place of Export</code></td><td>İhracat yeri</td><td>Code (20)</td></tr>
+<tr><td><code>Country/Region Code</code></td><td>Ülke/bölge kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Last Date Modified</code></td><td>Son değişiklik tarihi</td><td>Date</td></tr>
+<tr><td><code>Location Code</code></td><td>Lokasyon (depo) kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Fax No.</code></td><td>Faks</td><td>Text (30)</td></tr>
+<tr><td><code>Telex Answer Back</code></td><td>Teleks yanıt kodu</td><td>Text (20)</td></tr>
+<tr><td><code>GLN</code></td><td>Küresel konum numarası (GLN)</td><td>Code (13)</td></tr>
+<tr><td><code>Post Code</code></td><td>Posta kodu</td><td>Code (20)</td></tr>
+<tr><td><code>County</code></td><td>Bölge/eyalet</td><td>Text (30)</td></tr>
+<tr><td><code>E-Mail</code></td><td>E-posta</td><td>Text (80)</td></tr>
+<tr><td><code>Home Page</code></td><td>Web sitesi</td><td>Text (255)</td></tr>
+<tr><td><code>Tax Area Code</code></td><td>Satış vergisi bölgesi kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Tax Liable</code></td><td>Satış vergisine tabi mi</td><td>Boolean</td></tr>
+<tr><td><code>Shipping Agent Service Code</code></td><td>Nakliyeci hizmet kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Service Zone Code</code></td><td>Servis bölgesi kodu</td><td>Code (10)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Customer No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>City</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>City ile eşleşir; Country/Region Code = &#x27;&#x27; iken</td></tr>
+<tr><td><code>Salesperson Code</code></td><td><a href="Salesperson_Purchaser.html"><code>Salesperson/Purchaser</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Shipment Method Code</code></td><td><a href="Shipment_Method.html"><code>Shipment Method</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Shipping Agent Code</code></td><td><a href="Shipping_Agent.html"><code>Shipping Agent</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Post Code</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>anahtarla eşleşir; Country/Region Code = &#x27;&#x27; iken</td></tr>
+<tr><td><code>Tax Area Code</code></td><td><a href="Tax_Area.html"><code>Tax Area</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Shipping Agent Service Code</code></td><td><a href="Shipping_Agent_Services.html"><code>Shipping Agent Services</code></a></td><td>Code ile eşleşir; Shipping Agent Code = Shipping Agent Code</td></tr>
+<tr><td><code>Service Zone Code</code></td><td><a href="Service_Zone.html"><code>Service Zone</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Gen_Journal_Line.html"><code>Gen. Journal Line</code></a>, <a href="Posted_Gen_Journal_Line.html"><code>Posted Gen. Journal Line</code></a>, <a href="Standard_General_Journal_Line.html"><code>Standard General Journal Line</code></a>, <a href="Customer.html"><code>Customer</code></a>, <a href="Sales_Header.html"><code>Sales Header</code></a>, <a href="Sales_Shipment_Header.html"><code>Sales Shipment Header</code></a>, <a href="Sales_Invoice_Header.html"><code>Sales Invoice Header</code></a>, <a href="Sales_Cr_Memo_Header.html"><code>Sales Cr.Memo Header</code></a>, <a href="Return_Receipt_Header.html"><code>Return Receipt Header</code></a>, <a href="Sales_Header_Archive.html"><code>Sales Header Archive</code></a>, <a href="Purchase_Header.html"><code>Purchase Header</code></a>, <a href="Purch_Rcpt_Header.html"><code>Purch. Rcpt. Header</code></a>, <a href="Purch_Inv_Header.html"><code>Purch. Inv. Header</code></a>, <a href="Purch_Cr_Memo_Hdr_.html"><code>Purch. Cr. Memo Hdr.</code></a>, <a href="Return_Shipment_Header.html"><code>Return Shipment Header</code></a>, <a href="Requisition_Line.html"><code>Requisition Line</code></a>, <a href="Job.html"><code>Job</code></a>, <a href="Job_Task.html"><code>Job Task</code></a>, <a href="Job_Archive.html"><code>Job Archive</code></a>, <a href="Job_Task_Archive.html"><code>Job Task Archive</code></a>, <a href="Service_Header.html"><code>Service Header</code></a>, <a href="Service_Item_Line.html"><code>Service Item Line</code></a>, <a href="Service_Line.html"><code>Service Line</code></a>, <a href="Service_Shipment_Header.html"><code>Service Shipment Header</code></a>, <a href="Service_Shipment_Item_Line.html"><code>Service Shipment Item Line</code></a>, <a href="Service_Shipment_Line.html"><code>Service Shipment Line</code></a>, <a href="Service_Invoice_Header.html"><code>Service Invoice Header</code></a>, <a href="Service_Invoice_Line.html"><code>Service Invoice Line</code></a>, <a href="Service_Cr_Memo_Header.html"><code>Service Cr.Memo Header</code></a>, <a href="Service_Cr_Memo_Line.html"><code>Service Cr.Memo Line</code></a>, <a href="Service_Item.html"><code>Service Item</code></a>, <a href="Service_Ledger_Entry.html"><code>Service Ledger Entry</code></a>, <a href="Warranty_Ledger_Entry.html"><code>Warranty Ledger Entry</code></a>, <a href="Service_Contract_Header.html"><code>Service Contract Header</code></a>, <a href="Service_Contract_Line.html"><code>Service Contract Line</code></a>, <a href="Contract_Gain_Loss_Entry.html"><code>Contract Gain/Loss Entry</code></a>, <a href="VAT_Entry.html"><code>VAT Entry</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/02-musteri.md#ship-to-address">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

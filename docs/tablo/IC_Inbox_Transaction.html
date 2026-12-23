@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IC Inbox Transaction tablosu: Şirketler arası gelen kutusu işlemleri | Business Central</title>
+<meta name="description" content="Business Central IC Inbox Transaction tablosu: Şirketler arası gelen kutusu işlemleri. 14 alanın Türkçe açıklaması ve tipi: Transaction No., IC Partner Code, Source Type, IC Source Type, Document Type, Document No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/IC_Inbox_Transaction.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "IC Inbox Transaction", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/IC_Inbox_Transaction.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m18">Şirketler Arası İşlemler ve Konsolidasyon</a></nav>
+<h1><code>IC Inbox Transaction</code> tablosu</h1>
+<p>Şirketler arası gelen kutusu işlemleri. Business Central veritabanında, Şirketler Arası İşlemler ve Konsolidasyon modülünde yer alır.</p>
+<p class="not">Tablo numarası 418. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$IC Inbox Transaction$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$IC Inbox Transaction]</code>.</p>
+<p>Birincil anahtar: <code>Transaction No., IC Partner Code, Transaction Source, Document Type</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Transaction No.</code></td><td>İşlem (fiş) numarası</td><td>Integer</td></tr>
+<tr><td><code>IC Partner Code</code></td><td>Şirketler arası ortak kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Source Type</code></td><td>Kaynak türü (0 Günlük, 1 Satış belgesi, 2 Satınalma belgesi); kaldırılacak</td><td>Enum</td></tr>
+<tr><td><code>IC Source Type</code></td><td>Şirketler arası kaynak türü (0 Günlük, 1 Satış belgesi, 2 Satınalma belgesi)</td><td>Enum</td></tr>
+<tr><td><code>Document Type</code></td><td>Belge türü (0 boş, 1 Ödeme, 2 Fatura, 3 Alacak dekontu, 4 Geri ödeme, 5 Sipariş, 6 İade siparişi)</td><td>Enum</td></tr>
+<tr><td><code>Document No.</code></td><td>Belge numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Posting Date</code></td><td>Kayıt (muhasebeleştirme) tarihi</td><td>Date</td></tr>
+<tr><td><code>Transaction Source</code></td><td>İşlemin kaynağı (0 Ortak geri gönderdi, 1 Ortak oluşturdu)</td><td>Option</td></tr>
+<tr><td><code>Document Date</code></td><td>Belge tarihi</td><td>Date</td></tr>
+<tr><td><code>Line Action</code></td><td>Satır işlemi (0 İşlem yok, 1 Kabul, 2 Ortağa geri gönder, 3 İptal)</td><td>Option</td></tr>
+<tr><td><code>Original Document No.</code></td><td>İlk belge numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Source Line No.</code></td><td>Kaynak satır numarası</td><td>Integer</td></tr>
+<tr><td><code>IC Account Type</code></td><td>Şirketler arası hesap türü (0 Ana hesap, 1 Banka hesabı)</td><td>Enum</td></tr>
+<tr><td><code>IC Account No.</code></td><td>Şirketler arası hesap numarası</td><td>Code (20)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>IC Partner Code</code></td><td><a href="IC_Partner.html"><code>IC Partner</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/19-sirketler-arasi.md#ic-inbox-transaction">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Exch. Rate Adjmt. Reg. tablosu: Kur değerleme çalıştırmalarının özeti | Business Central</title>
+<meta name="description" content="Business Central Exch. Rate Adjmt. Reg. tablosu: Kur değerleme çalıştırmalarının özeti. 17 alanın Türkçe açıklaması ve tipi: No., Creation Date, Account Type, Posting Group, Currency Code, Currency Factor.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Exch_Rate_Adjmt_Reg_.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Exch. Rate Adjmt. Reg.", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Exch_Rate_Adjmt_Reg_.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m0">Finans ve Genel Muhasebe</a></nav>
+<h1><code>Exch. Rate Adjmt. Reg.</code> tablosu</h1>
+<p>Kur değerleme çalıştırmalarının özeti. Business Central veritabanında, Finans ve Genel Muhasebe modülünde yer alır.</p>
+<p class="not">Tablo numarası 86. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Exch_ Rate Adjmt_ Reg_$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Exch_ Rate Adjmt_ Reg_]</code>.</p>
+<p>Birincil anahtar: <code>No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Numara</td><td>Integer</td></tr>
+<tr><td><code>Creation Date</code></td><td>Oluşturma tarihi</td><td>Date</td></tr>
+<tr><td><code>Account Type</code></td><td>Hesap türü (0 Ana hesap, 1 Müşteri, 2 Satıcı, 3 Banka hesabı, 4 Çalışan)</td><td>Enum</td></tr>
+<tr><td><code>Posting Group</code></td><td>Muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Currency Code</code></td><td>Para birimi kodu (boş: yerel para birimi)</td><td>Code (10)</td></tr>
+<tr><td><code>Currency Factor</code></td><td>Kur çarpanı (döviz tutarı / yerel tutar)</td><td>Decimal</td></tr>
+<tr><td><code>Adjusted Base</code></td><td>Düzeltilen matrah</td><td>Decimal</td></tr>
+<tr><td><code>Adjusted Base (LCY)</code></td><td>Düzeltilen matrah, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Adjusted Amt. (LCY)</code></td><td>Düzeltme tutarı, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Adjusted Base (Add.-Curr.)</code></td><td>Düzeltilen matrah, ek raporlama para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Adjusted Amt. (Add.-Curr.)</code></td><td>Düzeltme tutarı, ek raporlama para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Journal Template Name</code></td><td>Günlük şablonu adı</td><td>Code (10)</td></tr>
+<tr><td><code>Journal Batch Name</code></td><td>Günlük grubu adı</td><td>Code (10)</td></tr>
+<tr><td><code>Adjusted Customers</code></td><td>Düzeltilen müşteri sayısı; FlowField, SQL&#x27;de yok, kaynağı Detailed Cust. Ledg. Entry</td><td>Integer</td></tr>
+<tr><td><code>Adjusted Vendors</code></td><td>Düzeltilen satıcı sayısı; FlowField, SQL&#x27;de yok, kaynağı Detailed Vendor Ledg. Entry</td><td>Integer</td></tr>
+<tr><td><code>Adjustment Amount</code></td><td>Kur farkı tutarı; FlowField, SQL&#x27;de yok, kaynağı Exch. Rate Adjmt. Ledg. Entry</td><td>Decimal</td></tr>
+<tr><td><code>Adjusted Employees</code></td><td>Düzeltilen çalışan sayısı; FlowField, SQL&#x27;de yok, kaynağı Detailed Employee Ledger Entry</td><td>Integer</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Posting Group</code></td><td><a href="Customer_Posting_Group.html"><code>Customer Posting Group</code></a></td><td>Code ile eşleşir; Account Type = Customer iken</td></tr>
+<tr><td><code>Posting Group</code></td><td><a href="Vendor_Posting_Group.html"><code>Vendor Posting Group</code></a></td><td>Code ile eşleşir; Account Type = Vendor iken</td></tr>
+<tr><td><code>Posting Group</code></td><td><a href="Bank_Account_Posting_Group.html"><code>Bank Account Posting Group</code></a></td><td>Code ile eşleşir; Account Type = Bank Account iken</td></tr>
+<tr><td><code>Posting Group</code></td><td><a href="Employee_Posting_Group.html"><code>Employee Posting Group</code></a></td><td>Code ile eşleşir; Account Type = Employee iken</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Detailed_Cust_Ledg_Entry.html"><code>Detailed Cust. Ledg. Entry</code></a>, <a href="Detailed_Vendor_Ledg_Entry.html"><code>Detailed Vendor Ledg. Entry</code></a>, <a href="Detailed_Employee_Ledger_Entry.html"><code>Detailed Employee Ledger Entry</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/01-finans.md#exch-rate-adjmt-reg">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

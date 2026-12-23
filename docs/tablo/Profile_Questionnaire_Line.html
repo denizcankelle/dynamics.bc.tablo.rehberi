@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Profile Questionnaire Line tablosu: Profil anketi soru ve yanıtları | Business Central</title>
+<meta name="description" content="Business Central Profile Questionnaire Line tablosu: Profil anketi soru ve yanıtları. 26 alanın Türkçe açıklaması ve tipi: Profile Questionnaire Code, Line No., Type, Description, Multiple Answers, Auto Contact Classification.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Profile_Questionnaire_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Profile Questionnaire Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Profile_Questionnaire_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m15">CRM ve İlişki Yönetimi</a></nav>
+<h1><code>Profile Questionnaire Line</code> tablosu</h1>
+<p>Profil anketi soru ve yanıtları. Business Central veritabanında, CRM ve İlişki Yönetimi modülünde yer alır.</p>
+<p class="not">Tablo numarası 5088. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Profile Questionnaire Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Profile Questionnaire Line]</code>.</p>
+<p>Birincil anahtar: <code>Profile Questionnaire Code, Line No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Profile Questionnaire Code</code></td><td>Profil anketi kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Line No.</code></td><td>Satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Type</code></td><td>Tür (0 Soru, 1 Yanıt)</td><td>Enum</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (250)</td></tr>
+<tr><td><code>Multiple Answers</code></td><td>Birden çok yanıt</td><td>Boolean</td></tr>
+<tr><td><code>Auto Contact Classification</code></td><td>Kendiliğinden sınıflama</td><td>Boolean</td></tr>
+<tr><td><code>Customer Class. Field</code></td><td>Müşteri sınıflama alanı</td><td>Enum</td></tr>
+<tr><td><code>Vendor Class. Field</code></td><td>Satıcı sınıflama alanı</td><td>Enum</td></tr>
+<tr><td><code>Contact Class. Field</code></td><td>İlgili kişi sınıflama alanı</td><td>Enum</td></tr>
+<tr><td><code>Starting Date Formula</code></td><td>Başlangıç tarihi formülü</td><td>DateFormula</td></tr>
+<tr><td><code>Ending Date Formula</code></td><td>Bitiş tarihi formülü</td><td>DateFormula</td></tr>
+<tr><td><code>Classification Method</code></td><td>Sınıflama yöntemi</td><td>Option</td></tr>
+<tr><td><code>Sorting Method</code></td><td>Sıralama yöntemi (0 boş, 1 Azalan, 2 Artan)</td><td>Option</td></tr>
+<tr><td><code>From Value</code></td><td>Alt değer</td><td>Decimal</td></tr>
+<tr><td><code>To Value</code></td><td>Üst değer</td><td>Decimal</td></tr>
+<tr><td><code>No. of Contacts</code></td><td>İlgili kişi sayısı; FlowField, SQL&#x27;de yok, kaynağı Contact Profile Answer</td><td>Integer</td></tr>
+<tr><td><code>Priority</code></td><td>Öncelik (0 Çok düşük (gizli), 1 Düşük, 2 Normal, 3 Yüksek, 4 Çok yüksek)</td><td>Enum</td></tr>
+<tr><td><code>No. of Decimals</code></td><td>Ondalık basamak sayısı</td><td>Integer</td></tr>
+<tr><td><code>Min. % Questions Answered</code></td><td>Yanıtlanması gereken en az oran (%)</td><td>Decimal</td></tr>
+<tr><td><code>Wizard Step</code></td><td>Sihirbaz adımı</td><td>Option</td></tr>
+<tr><td><code>Interval Option</code></td><td>Aralık seçeneği (0 En az, 1 En çok, 2 Aralık)</td><td>Option</td></tr>
+<tr><td><code>Answer Option</code></td><td>Yanıt seçeneği</td><td>Option</td></tr>
+<tr><td><code>Answer Description</code></td><td>Yanıt açıklaması</td><td>Text (250)</td></tr>
+<tr><td><code>Wizard From Value</code></td><td>Sihirbaz: alt değer</td><td>Decimal</td></tr>
+<tr><td><code>Wizard To Value</code></td><td>Sihirbaz: üst değer</td><td>Decimal</td></tr>
+<tr><td><code>Wizard From Line No.</code></td><td>Sihirbaz: başlangıç satır numarası</td><td>Integer</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Profile Questionnaire Code</code></td><td><a href="Profile_Questionnaire_Header.html"><code>Profile Questionnaire Header</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Contact_Profile_Answer.html"><code>Contact Profile Answer</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/16-crm.md#profile-questionnaire-line">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

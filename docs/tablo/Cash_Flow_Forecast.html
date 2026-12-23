@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cash Flow Forecast tablosu: Nakit akışı tahmini başlıkları | Business Central</title>
+<meta name="description" content="Business Central Cash Flow Forecast tablosu: Nakit akışı tahmini başlıkları. 23 alanın Türkçe açıklaması ve tipi: No., Search Name, Description, Description 2, Consider Discount, Creation Date.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Cash_Flow_Forecast.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Cash Flow Forecast", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Cash_Flow_Forecast.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m17">Maliyet Muhasebesi ve Nakit Akışı</a></nav>
+<h1><code>Cash Flow Forecast</code> tablosu</h1>
+<p>Nakit akışı tahmini başlıkları. Business Central veritabanında, Maliyet Muhasebesi ve Nakit Akışı modülünde yer alır.</p>
+<p class="not">Tablo numarası 840. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Cash Flow Forecast$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Cash Flow Forecast]</code>.</p>
+<p>Birincil anahtar: <code>No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Numara</td><td>Code (20)</td></tr>
+<tr><td><code>Search Name</code></td><td>Arama adı</td><td>Code (100)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Description 2</code></td><td>Açıklamanın devamı</td><td>Text (50)</td></tr>
+<tr><td><code>Consider Discount</code></td><td>Peşin iskontosunu hesaba kat</td><td>Boolean</td></tr>
+<tr><td><code>Creation Date</code></td><td>Oluşturma tarihi</td><td>Date</td></tr>
+<tr><td><code>Created By</code></td><td>Oluşturan kullanıcı</td><td>Code (50)</td></tr>
+<tr><td><code>Manual Payments To</code></td><td>Elle girilen ödemelerin bitişi</td><td>Date</td></tr>
+<tr><td><code>Comment</code></td><td>Yorum var mı; FlowField, SQL&#x27;de yok, kaynağı Cash Flow Account Comment</td><td>Boolean</td></tr>
+<tr><td><code>No. Series</code></td><td>Numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Manual Payments From</code></td><td>Elle girilen ödemelerin başlangıcı</td><td>Date</td></tr>
+<tr><td><code>G/L Budget From</code></td><td>Bütçe başlangıcı</td><td>Date</td></tr>
+<tr><td><code>G/L Budget To</code></td><td>Bütçe bitişi</td><td>Date</td></tr>
+<tr><td><code>Consider CF Payment Terms</code></td><td>Nakit akışı ödeme koşullarını hesaba kat</td><td>Boolean</td></tr>
+<tr><td><code>Consider Pmt. Disc. Tol. Date</code></td><td>Peşin iskontosu tolerans tarihini hesaba kat</td><td>Boolean</td></tr>
+<tr><td><code>Consider Pmt. Tol. Amount</code></td><td>Ödeme toleransını hesaba kat</td><td>Boolean</td></tr>
+<tr><td><code>Account No. Filter</code></td><td>Hesap numarası süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (20)</td></tr>
+<tr><td><code>Source Type Filter</code></td><td>Kaynak türü süzgeci (0 boş, 1 Alacaklar, 2 Borçlar, 3 Hazır değerler, 4 Elle girilen çıkış, 5 Elle girilen giriş, 6 Satış siparişleri, 7 Satınalma siparişleri, 8 Duran varlık bütçesi, 9 Duran varlık çıkışı, 10 Servis siparişleri, 11 Muhasebe bütçesi, 14 Proje, 15 Vergi, 16 Azure AI); FlowFilter, SQL&#x27;de yok</td><td>Enum</td></tr>
+<tr><td><code>Cash Flow Date Filter</code></td><td>Nakit akışı tarihi süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Date</td></tr>
+<tr><td><code>Amount (LCY)</code></td><td>Tutar, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Cash Flow Forecast Entry</td><td>Decimal</td></tr>
+<tr><td><code>Positive Filter</code></td><td>Artı tutarlı mı süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Boolean</td></tr>
+<tr><td><code>Overdue CF Dates to Work Date</code></td><td>Vadesi geçenleri çalışma tarihine taşı</td><td>Boolean</td></tr>
+<tr><td><code>Default G/L Budget Name</code></td><td>Varsayılan bütçe adı</td><td>Code (10)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Default G/L Budget Name</code></td><td><a href="G_L_Budget_Name.html"><code>G/L Budget Name</code></a></td><td>Name ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Analysis_View_Entry.html"><code>Analysis View Entry</code></a>, <a href="Cash_Flow_Forecast_Entry.html"><code>Cash Flow Forecast Entry</code></a>, <a href="Cash_Flow_Worksheet_Line.html"><code>Cash Flow Worksheet Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/18-maliyet-nakit.md#cash-flow-forecast">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

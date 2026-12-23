@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fixed Asset tablosu: Duran varlık (demirbaş) kartı | Business Central</title>
+<meta name="description" content="Business Central Fixed Asset tablosu: Duran varlık (demirbaş) kartı. 32 alanın Türkçe açıklaması ve tipi: No., Description, Search Description, Description 2, FA Class Code, FA Subclass Code.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Fixed_Asset.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Fixed Asset", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Fixed_Asset.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m12">Duran Varlık</a></nav>
+<h1><code>Fixed Asset</code> tablosu</h1>
+<p>Duran varlık (demirbaş) kartı. Business Central veritabanında, Duran Varlık modülünde yer alır.</p>
+<p class="not">Tablo numarası 5600. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Fixed Asset$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Fixed Asset]</code>.</p>
+<p>Birincil anahtar: <code>No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Duran varlık numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Search Description</code></td><td>Arama açıklaması</td><td>Code (100)</td></tr>
+<tr><td><code>Description 2</code></td><td>Açıklamanın devamı</td><td>Text (50)</td></tr>
+<tr><td><code>FA Class Code</code></td><td>Duran varlık sınıfı kodu</td><td>Code (10)</td></tr>
+<tr><td><code>FA Subclass Code</code></td><td>Duran varlık alt sınıfı kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td>1. genel boyut değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td>2. genel boyut değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Location Code</code></td><td>Lokasyon (depo) kodu</td><td>Code (10)</td></tr>
+<tr><td><code>FA Location Code</code></td><td>Duran varlık konumu kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Vendor No.</code></td><td>Satıcı numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Main Asset/Component</code></td><td>Ana varlık mı, bileşen mi (0 boş, 1 Ana varlık, 2 Bileşen)</td><td>Enum</td></tr>
+<tr><td><code>Component of Main Asset</code></td><td>Bağlı olduğu ana varlık</td><td>Code (20)</td></tr>
+<tr><td><code>Budgeted Asset</code></td><td>Bütçelenen varlık</td><td>Boolean</td></tr>
+<tr><td><code>Warranty Date</code></td><td>Garanti bitiş tarihi</td><td>Date</td></tr>
+<tr><td><code>Responsible Employee</code></td><td>Sorumlu çalışan</td><td>Code (20)</td></tr>
+<tr><td><code>Serial No.</code></td><td>Seri numarası</td><td>Text (50)</td></tr>
+<tr><td><code>Last Date Modified</code></td><td>Son değişiklik tarihi</td><td>Date</td></tr>
+<tr><td><code>Insured</code></td><td>Sigortalı; FlowField, SQL&#x27;de yok, kaynağı Ins. Coverage Ledger Entry</td><td>Boolean</td></tr>
+<tr><td><code>Comment</code></td><td>Yorum var mı; FlowField, SQL&#x27;de yok, kaynağı Comment Line</td><td>Boolean</td></tr>
+<tr><td><code>Blocked</code></td><td>Bloke</td><td>Boolean</td></tr>
+<tr><td><code>Maintenance Vendor No.</code></td><td>Bakımı yapan satıcı numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Under Maintenance</code></td><td>Bakımda</td><td>Boolean</td></tr>
+<tr><td><code>Next Service Date</code></td><td>Sonraki bakım tarihi</td><td>Date</td></tr>
+<tr><td><code>Inactive</code></td><td>Etkin değil</td><td>Boolean</td></tr>
+<tr><td><code>FA Posting Date Filter</code></td><td>Duran varlık kayıt tarihi süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Date</td></tr>
+<tr><td><code>No. Series</code></td><td>Numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>FA Posting Group</code></td><td>Duran varlık muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Acquired</code></td><td>Edinildi; FlowField, SQL&#x27;de yok, kaynağı FA Depreciation Book</td><td>Boolean</td></tr>
+<tr><td><code>Image</code></td><td>Resim (medya)</td><td>Media</td></tr>
+<tr><td><code>FA Location Id</code></td><td>Duran varlık konumu kaydının SystemId değeri</td><td>Guid</td></tr>
+<tr><td><code>Responsible Employee Id</code></td><td>Sorumlu çalışan kaydının SystemId değeri</td><td>Guid</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>FA Class Code</code></td><td><a href="FA_Class.html"><code>FA Class</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>FA Subclass Code</code></td><td><a href="FA_Subclass.html"><code>FA Subclass</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 1</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 2</td></tr>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>FA Location Code</code></td><td><a href="FA_Location.html"><code>FA Location</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Vendor No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Component of Main Asset</code></td><td><a href="Fixed_Asset.html"><code>Fixed Asset</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Responsible Employee</code></td><td><a href="Employee.html"><code>Employee</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Maintenance Vendor No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>FA Posting Group</code></td><td><a href="FA_Posting_Group.html"><code>FA Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>FA Location Id</code></td><td><a href="FA_Location.html"><code>FA Location</code></a></td><td>SystemId ile eşleşir</td></tr>
+<tr><td><code>Responsible Employee Id</code></td><td><a href="Employee.html"><code>Employee</code></a></td><td>SystemId ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="G_L_Entry.html"><code>G/L Entry</code></a>, <a href="Gen_Journal_Line.html"><code>Gen. Journal Line</code></a>, <a href="Gen_Journal_Batch.html"><code>Gen. Journal Batch</code></a>, <a href="Gen_Journal_Template.html"><code>Gen. Journal Template</code></a>, <a href="Posted_Gen_Journal_Batch.html"><code>Posted Gen. Journal Batch</code></a>, <a href="Posted_Gen_Journal_Line.html"><code>Posted Gen. Journal Line</code></a>, <a href="Standard_General_Journal_Line.html"><code>Standard General Journal Line</code></a>, <a href="Reversal_Entry.html"><code>Reversal Entry</code></a>, <a href="Cust_Ledger_Entry.html"><code>Cust. Ledger Entry</code></a>, <a href="Vendor_Ledger_Entry.html"><code>Vendor Ledger Entry</code></a>, <a href="Bank_Account_Ledger_Entry.html"><code>Bank Account Ledger Entry</code></a>, <a href="Check_Ledger_Entry.html"><code>Check Ledger Entry</code></a>, <a href="Bank_Acc_Reconciliation_Line.html"><code>Bank Acc. Reconciliation Line</code></a>, <a href="Applied_Payment_Entry.html"><code>Applied Payment Entry</code></a>, <a href="Posted_Payment_Recon_Line.html"><code>Posted Payment Recon. Line</code></a>, <a href="Sales_Line.html"><code>Sales Line</code></a>, <a href="Sales_Shipment_Line.html"><code>Sales Shipment Line</code></a>, <a href="Sales_Invoice_Line.html"><code>Sales Invoice Line</code></a>, <a href="Sales_Cr_Memo_Line.html"><code>Sales Cr.Memo Line</code></a>, <a href="Return_Receipt_Line.html"><code>Return Receipt Line</code></a>, <a href="Sales_Line_Archive.html"><code>Sales Line Archive</code></a>, <a href="Standard_Sales_Line.html"><code>Standard Sales Line</code></a>, <a href="Purchase_Line.html"><code>Purchase Line</code></a>, <a href="Purch_Rcpt_Line.html"><code>Purch. Rcpt. Line</code></a>, <a href="Purch_Inv_Line.html"><code>Purch. Inv. Line</code></a>, <a href="Purch_Cr_Memo_Line.html"><code>Purch. Cr. Memo Line</code></a>, <a href="Return_Shipment_Line.html"><code>Return Shipment Line</code></a>, <a href="Purchase_Line_Archive.html"><code>Purchase Line Archive</code></a>, <a href="Standard_Purchase_Line.html"><code>Standard Purchase Line</code></a>, <a href="Invt_Document_Line.html"><code>Invt. Document Line</code></a>, <a href="Invt_Shipment_Line.html"><code>Invt. Shipment Line</code></a>, <a href="FA_Ledger_Entry.html"><code>FA Ledger Entry</code></a>, <a href="FA_Depreciation_Book.html"><code>FA Depreciation Book</code></a>, <a href="FA_Journal_Line.html"><code>FA Journal Line</code></a>, <a href="FA_Reclass_Journal_Line.html"><code>FA Reclass. Journal Line</code></a>, <a href="Main_Asset_Component.html"><code>Main Asset Component</code></a>, <a href="Maintenance_Ledger_Entry.html"><code>Maintenance Ledger Entry</code></a>, <a href="Maintenance_Registration.html"><code>Maintenance Registration</code></a>, <a href="Ins_Coverage_Ledger_Entry.html"><code>Ins. Coverage Ledger Entry</code></a>, <a href="Insurance_Journal_Line.html"><code>Insurance Journal Line</code></a>, <a href="Employee_Ledger_Entry.html"><code>Employee Ledger Entry</code></a>, <a href="Cash_Flow_Forecast_Entry.html"><code>Cash Flow Forecast Entry</code></a>, <a href="Cash_Flow_Worksheet_Line.html"><code>Cash Flow Worksheet Line</code></a>, <a href="Comment_Line.html"><code>Comment Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/13-duran-varlik.md#fixed-asset">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gen. Journal Line tablosu: Henüz kaydedilmemiş genel günlük satırları (fiş, tahsilat, ödeme, virman) | Business Central</title>
+<meta name="description" content="Business Central Gen. Journal Line tablosu: Henüz kaydedilmemiş genel günlük satırları (fiş, tahsilat, ödeme, virman). 215 alanın Türkçe açıklaması ve tipi: Journal Template Name, Line No., Account Type, Account No., Posting Date, Document Type.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Gen_Journal_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Gen. Journal Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Gen_Journal_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m0">Finans ve Genel Muhasebe</a></nav>
+<h1><code>Gen. Journal Line</code> tablosu</h1>
+<p>Henüz kaydedilmemiş genel günlük satırları (fiş, tahsilat, ödeme, virman). Business Central veritabanında, Finans ve Genel Muhasebe modülünde yer alır.</p>
+<p class="not">Tablo numarası 81. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Gen_ Journal Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Gen_ Journal Line]</code>.</p>
+<p class="not">Bu tablodaki satırlar henüz kaydedilmemiştir; muhasebe kaydı <code>G/L Entry</code> tablosundadır.</p>
+<p class="not">Base Application uygulamasının eklediği alanlar: <code>Remit. Advice E-Doc. Created</code>. SQL&#x27;de sütun adının sonuna <code>$437dbf0e-84ff-417a-965d-ed2bb9650972</code> eklenir.</p>
+<p>Birincil anahtar: <code>Journal Template Name, Journal Batch Name, Line No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Journal Template Name</code></td><td>Günlük şablonu adı</td><td>Code (10)</td></tr>
+<tr><td><code>Line No.</code></td><td>Satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Account Type</code></td><td>Hesap türü (0 Ana hesap, 1 Müşteri, 2 Satıcı, 3 Banka hesabı, 4 Duran varlık, 5 Şirketler arası ortak, 6 Çalışan, 10 Dağıtım hesabı)</td><td>Enum</td></tr>
+<tr><td><code>Account No.</code></td><td>Hesap numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Posting Date</code></td><td>Kayıt (muhasebeleştirme) tarihi</td><td>Date</td></tr>
+<tr><td><code>Document Type</code></td><td>Belge türü (0 boş, 1 Ödeme, 2 Fatura, 3 Alacak dekontu, 4 Gecikme faizi belgesi, 5 İhtar, 6 Geri ödeme)</td><td>Enum</td></tr>
+<tr><td><code>Document No.</code></td><td>Belge numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>VAT %</code></td><td>KDV oranı (%)</td><td>Decimal</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td>Karşı hesap numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Currency Code</code></td><td>Para birimi kodu (boş: yerel para birimi)</td><td>Code (10)</td></tr>
+<tr><td><code>Amount</code></td><td>Tutar</td><td>Decimal</td></tr>
+<tr><td><code>Debit Amount</code></td><td>Borç tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Credit Amount</code></td><td>Alacak tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Amount (LCY)</code></td><td>Tutar, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Balance (LCY)</code></td><td>Bakiye, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Currency Factor</code></td><td>Kur çarpanı (döviz tutarı / yerel tutar)</td><td>Decimal</td></tr>
+<tr><td><code>Sales/Purch. (LCY)</code></td><td>KDV hariç satış veya alış tutarı, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Profit (LCY)</code></td><td>Kâr, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Inv. Discount (LCY)</code></td><td>Fatura iskontosu, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Bill-to/Pay-to No.</code></td><td>Fatura kesilen müşteri veya ödeme yapılacak satıcı numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Posting Group</code></td><td>Muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td>1. kısayol boyutu değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td>2. kısayol boyutu değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Salespers./Purch. Code</code></td><td>Satış veya satınalma temsilcisi kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Pending Approval</code></td><td>Onay bekliyor</td><td>Boolean</td></tr>
+<tr><td><code>Source Code</code></td><td>Kaynak kodu</td><td>Code (10)</td></tr>
+<tr><td><code>System-Created Entry</code></td><td>Sistem tarafından oluşturuldu</td><td>Boolean</td></tr>
+<tr><td><code>Your Reference</code></td><td>Karşı tarafın referansı</td><td>Text (35)</td></tr>
+<tr><td><code>On Hold</code></td><td>Beklemede işareti</td><td>Code (3)</td></tr>
+<tr><td><code>Applies-to Doc. Type</code></td><td>Kapatılacak belge türü (0 boş, 1 Ödeme, 2 Fatura, 3 Alacak dekontu, 4 Gecikme faizi belgesi, 5 İhtar, 6 Geri ödeme)</td><td>Enum</td></tr>
+<tr><td><code>Applies-to Doc. No.</code></td><td>Kapatılacak belge numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Due Date</code></td><td>Vade tarihi</td><td>Date</td></tr>
+<tr><td><code>Pmt. Discount Date</code></td><td>Peşin ödeme iskontosu tarihi</td><td>Date</td></tr>
+<tr><td><code>Payment Discount %</code></td><td>Peşin ödeme iskontosu (%)</td><td>Decimal</td></tr>
+<tr><td><code>Job No.</code></td><td>Proje numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Quantity</code></td><td>Miktar</td><td>Decimal</td></tr>
+<tr><td><code>VAT Amount</code></td><td>KDV tutarı</td><td>Decimal</td></tr>
+<tr><td><code>VAT Posting</code></td><td>KDV kaydı elle mi, otomatik mi (0 Otomatik KDV kaydı, 1 Elle KDV kaydı)</td><td>Option</td></tr>
+<tr><td><code>Payment Terms Code</code></td><td>Ödeme koşulu kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Applies-to ID</code></td><td>Kapama işareti (aynı değeri taşıyan kayıtlar birlikte kapatılır)</td><td>Code (50)</td></tr>
+<tr><td><code>Business Unit Code</code></td><td>İş birimi kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Journal Batch Name</code></td><td>Günlük grubu adı</td><td>Code (10)</td></tr>
+<tr><td><code>Reason Code</code></td><td>Neden kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Recurring Method</code></td><td>Yineleme yöntemi (0 boş, 1 F Sabit, 2 V Değişken, 3 B Bakiye, 4 RF Ters kayıtlı sabit, 5 RV Ters kayıtlı değişken, 6 RB Ters kayıtlı bakiye, 7 BD Boyuta göre bakiye, 8 RBD Boyuta göre ters kayıtlı bakiye)</td><td>Enum</td></tr>
+<tr><td><code>Expiration Date</code></td><td>Bitiş veya son kullanma tarihi</td><td>Date</td></tr>
+<tr><td><code>Recurring Frequency</code></td><td>Yineleme sıklığı</td><td>DateFormula</td></tr>
+<tr><td><code>Allocated Amt. (LCY)</code></td><td>Dağıtılan tutar, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Gen. Jnl. Allocation</td><td>Decimal</td></tr>
+<tr><td><code>Gen. Posting Type</code></td><td>Genel kayıt türü (0 boş, 1 Alış, 2 Satış, 3 Mutabakat)</td><td>Enum</td></tr>
+<tr><td><code>Gen. Bus. Posting Group</code></td><td>Genel iş muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Gen. Prod. Posting Group</code></td><td>Genel ürün muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>VAT Calculation Type</code></td><td>KDV hesaplama türü (0 Normal KDV, 1 Sorumlu sıfatıyla KDV, 2 Tamamı KDV, 3 Satış vergisi, 4 KDV&#x27;ye tabi değil)</td><td>Enum</td></tr>
+<tr><td><code>EU 3-Party Trade</code></td><td>AB üçlü ticareti</td><td>Boolean</td></tr>
+<tr><td><code>Allow Application</code></td><td>Kapamaya izin ver</td><td>Boolean</td></tr>
+<tr><td><code>Bal. Account Type</code></td><td>Karşı hesap türü (0 Ana hesap, 1 Müşteri, 2 Satıcı, 3 Banka hesabı, 4 Duran varlık, 5 Şirketler arası ortak, 6 Çalışan, 10 Dağıtım hesabı)</td><td>Enum</td></tr>
+<tr><td><code>Bal. Gen. Posting Type</code></td><td>Karşı hesap: genel kayıt türü (0 boş, 1 Alış, 2 Satış, 3 Mutabakat)</td><td>Enum</td></tr>
+<tr><td><code>Bal. Gen. Bus. Posting Group</code></td><td>Karşı hesap: genel iş muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Bal. Gen. Prod. Posting Group</code></td><td>Karşı hesap: genel ürün muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Bal. VAT Calculation Type</code></td><td>Karşı hesap: KDV hesaplama türü (0 Normal KDV, 1 Sorumlu sıfatıyla KDV, 2 Tamamı KDV, 3 Satış vergisi, 4 KDV&#x27;ye tabi değil)</td><td>Enum</td></tr>
+<tr><td><code>Bal. VAT %</code></td><td>Karşı hesap: KDV oranı (%)</td><td>Decimal</td></tr>
+<tr><td><code>Bal. VAT Amount</code></td><td>Karşı hesap: KDV tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Bank Payment Type</code></td><td>Banka ödeme türü (0 boş, 1 Bilgisayar çeki, 2 El çeki, 3 Elektronik ödeme, 4 Elektronik ödeme (IAT))</td><td>Enum</td></tr>
+<tr><td><code>VAT Base Amount</code></td><td>KDV matrahı</td><td>Decimal</td></tr>
+<tr><td><code>Bal. VAT Base Amount</code></td><td>Karşı hesap: KDV matrahı</td><td>Decimal</td></tr>
+<tr><td><code>Correction</code></td><td>Düzeltme kaydı (borç/alacak eksi tutarla)</td><td>Boolean</td></tr>
+<tr><td><code>Print Posted Documents</code></td><td>Kaydedilen belgeleri yazdır</td><td>Boolean</td></tr>
+<tr><td><code>Check Printed</code></td><td>Çek yazdırıldı</td><td>Boolean</td></tr>
+<tr><td><code>Document Date</code></td><td>Belge tarihi</td><td>Date</td></tr>
+<tr><td><code>External Document No.</code></td><td>Dış belge numarası</td><td>Code (35)</td></tr>
+<tr><td><code>Source Type</code></td><td>Kaynak türü (0 boş, 1 Müşteri, 2 Satıcı, 3 Banka hesabı, 4 Duran varlık, 5 Şirketler arası ortak, 6 Çalışan)</td><td>Enum</td></tr>
+<tr><td><code>Source No.</code></td><td>Kaynak numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Posting No. Series</code></td><td>Kayıt numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Tax Area Code</code></td><td>Satış vergisi bölgesi kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Tax Liable</code></td><td>Satış vergisine tabi mi</td><td>Boolean</td></tr>
+<tr><td><code>Tax Group Code</code></td><td>Satış vergisi grubu kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Use Tax</code></td><td>Kullanım vergisi</td><td>Boolean</td></tr>
+<tr><td><code>Bal. Tax Area Code</code></td><td>Karşı hesap: satış vergisi bölgesi kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Bal. Tax Liable</code></td><td>Karşı hesap: satış vergisine tabi mi</td><td>Boolean</td></tr>
+<tr><td><code>Bal. Tax Group Code</code></td><td>Karşı hesap: satış vergisi grubu kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Bal. Use Tax</code></td><td>Karşı hesap: kullanım vergisi</td><td>Boolean</td></tr>
+<tr><td><code>VAT Bus. Posting Group</code></td><td>KDV iş muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>VAT Prod. Posting Group</code></td><td>KDV ürün muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Bal. VAT Bus. Posting Group</code></td><td>Karşı hesap: KDV iş muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Bal. VAT Prod. Posting Group</code></td><td>Karşı hesap: KDV ürün muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Additional-Currency Posting</code></td><td>Ek raporlama para birimi kaydı (0 Yok, 1 Yalnızca tutar, 2 Yalnızca ek para birimi tutarı)</td><td>Option</td></tr>
+<tr><td><code>FA Add.-Currency Factor</code></td><td>Duran varlık için ek para birimi çarpanı</td><td>Decimal</td></tr>
+<tr><td><code>Source Currency Code</code></td><td>Kaynak para birimi kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Source Currency Amount</code></td><td>Kaynak para biriminde tutar</td><td>Decimal</td></tr>
+<tr><td><code>Source Curr. VAT Base Amount</code></td><td>KDV matrahı, kaynak para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Source Curr. VAT Amount</code></td><td>KDV tutarı, kaynak para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>VAT Base Discount %</code></td><td>KDV matrahı iskontosu (%)</td><td>Decimal</td></tr>
+<tr><td><code>VAT Amount (LCY)</code></td><td>KDV tutarı, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>VAT Base Amount (LCY)</code></td><td>KDV matrahı, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Bal. VAT Amount (LCY)</code></td><td>Karşı hesap: KDV tutarı, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Bal. VAT Base Amount (LCY)</code></td><td>Karşı hesap: KDV matrahı, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Reversing Entry</code></td><td>Ters kayıt satırı</td><td>Boolean</td></tr>
+<tr><td><code>Allow Zero-Amount Posting</code></td><td>Sıfır tutarlı kayda izin ver</td><td>Boolean</td></tr>
+<tr><td><code>Ship-to/Order Address Code</code></td><td>Sevk veya sipariş adresi kodu</td><td>Code (10)</td></tr>
+<tr><td><code>VAT Difference</code></td><td>KDV farkı</td><td>Decimal</td></tr>
+<tr><td><code>Bal. VAT Difference</code></td><td>Karşı hesap: KDV farkı</td><td>Decimal</td></tr>
+<tr><td><code>IC Partner Code</code></td><td>Şirketler arası ortak kodu</td><td>Code (20)</td></tr>
+<tr><td><code>IC Direction</code></td><td>Şirketler arası yön (0 Giden, 1 Gelen)</td><td>Enum</td></tr>
+<tr><td><code>IC Partner Transaction No.</code></td><td>Şirketler arası ortağın işlem numarası</td><td>Integer</td></tr>
+<tr><td><code>Sell-to/Buy-from No.</code></td><td>Müşteri veya satıcı numarası</td><td>Code (20)</td></tr>
+<tr><td><code>VAT Registration No.</code></td><td>Vergi kimlik numarası (KDV sicil no)</td><td>Text (20)</td></tr>
+<tr><td><code>Country/Region Code</code></td><td>Ülke/bölge kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Prepayment</code></td><td>Ön ödeme (avans)</td><td>Boolean</td></tr>
+<tr><td><code>Financial Void</code></td><td>Çekin mali iptali</td><td>Boolean</td></tr>
+<tr><td><code>Copy VAT Setup to Jnl. Lines</code></td><td>KDV ayarı günlük satırlarına kopyalansın</td><td>Boolean</td></tr>
+<tr><td><code>VAT Base Before Pmt. Disc.</code></td><td>Peşin iskontosundan önceki KDV matrahı</td><td>Decimal</td></tr>
+<tr><td><code>Orig. Pmt. Disc. Possible</code></td><td>İlk kullanılabilir peşin iskontosu</td><td>Decimal</td></tr>
+<tr><td><code>Orig. Pmt. Disc. Possible(LCY)</code></td><td>İlk kullanılabilir peşin iskontosu, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>VAT Reporting Date</code></td><td>KDV raporlama tarihi</td><td>Date</td></tr>
+<tr><td><code>Zero Src. Curr. Amount</code></td><td>Kaynak para birimi tutarı sıfır</td><td>Boolean</td></tr>
+<tr><td><code>IC Account Type</code></td><td>Şirketler arası hesap türü (0 Ana hesap, 1 Banka hesabı)</td><td>Enum</td></tr>
+<tr><td><code>IC Account No.</code></td><td>Şirketler arası hesap numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Spend Request No.</code></td><td>Harcama talebi numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Spend Request Close</code></td><td>Harcama talebini kapat</td><td>Boolean</td></tr>
+<tr><td><code>Job Queue Status</code></td><td>İş kuyruğu durumu (0 boş, 1 Kayıt için sırada, 2 Hata, 3 Kayıt)</td><td>Enum</td></tr>
+<tr><td><code>Job Queue Entry ID</code></td><td>İş kuyruğu kaydı</td><td>Guid</td></tr>
+<tr><td><code>Incoming Document Entry No.</code></td><td>Gelen belge kayıt numarası</td><td>Integer</td></tr>
+<tr><td><code>Creditor No.</code></td><td>Alacaklı numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Payment Reference</code></td><td>Ödeme referansı</td><td>Code (50)</td></tr>
+<tr><td><code>Payment Method Code</code></td><td>Ödeme yöntemi kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Applies-to Ext. Doc. No.</code></td><td>Kapatılacak dış belge numarası</td><td>Code (35)</td></tr>
+<tr><td><code>Invoice Received Date</code></td><td>Faturanın alındığı tarih</td><td>Date</td></tr>
+<tr><td><code>Keep Description</code></td><td>Açıklamayı koru</td><td>Boolean</td></tr>
+<tr><td><code>Recipient Bank Account</code></td><td>Alıcının banka hesabı</td><td>Code (20)</td></tr>
+<tr><td><code>Message to Recipient</code></td><td>Alıcıya mesaj</td><td>Text (140)</td></tr>
+<tr><td><code>Exported to Payment File</code></td><td>Ödeme dosyasına aktarıldı</td><td>Boolean</td></tr>
+<tr><td><code>Has Payment Export Error</code></td><td>Ödeme dosyası hatası var; FlowField, SQL&#x27;de yok, kaynağı Payment Jnl. Export Error Text</td><td>Boolean</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td>Boyut kümesi numarası</td><td>Integer</td></tr>
+<tr><td><code>Remit-to Code</code></td><td>Ödeme adresi: kod</td><td>Code (20)</td></tr>
+<tr><td><code>Job Task No.</code></td><td>Proje görevi numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Job Unit Price (LCY)</code></td><td>Proje birim fiyatı, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Job Total Price (LCY)</code></td><td>Proje toplam fiyatı, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Job Quantity</code></td><td>Proje miktarı</td><td>Decimal</td></tr>
+<tr><td><code>Job Unit Cost (LCY)</code></td><td>Proje birim maliyeti, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Job Line Discount %</code></td><td>Proje satır iskontosu (%)</td><td>Decimal</td></tr>
+<tr><td><code>Job Line Disc. Amount (LCY)</code></td><td>Proje satır iskontosu tutarı, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Job Unit Of Measure Code</code></td><td>Proje ölçü birimi kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Job Line Type</code></td><td>Proje satır türü (0 boş, 1 Bütçe, 2 Faturalanabilir, 3 Bütçe ve faturalanabilir)</td><td>Enum</td></tr>
+<tr><td><code>Job Unit Price</code></td><td>Proje birim fiyatı</td><td>Decimal</td></tr>
+<tr><td><code>Job Total Price</code></td><td>Proje toplam fiyatı</td><td>Decimal</td></tr>
+<tr><td><code>Job Unit Cost</code></td><td>Proje birim maliyeti</td><td>Decimal</td></tr>
+<tr><td><code>Job Total Cost</code></td><td>Proje toplam maliyeti</td><td>Decimal</td></tr>
+<tr><td><code>Job Line Discount Amount</code></td><td>Proje satır iskontosu tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Job Line Amount</code></td><td>Proje satır tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Job Total Cost (LCY)</code></td><td>Proje toplam maliyeti, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Job Line Amount (LCY)</code></td><td>Proje satır tutarı, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Job Currency Factor</code></td><td>Proje kur çarpanı</td><td>Decimal</td></tr>
+<tr><td><code>Job Currency Code</code></td><td>Proje para birimi kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Job Planning Line No.</code></td><td>Proje planlama satırı numarası</td><td>Integer</td></tr>
+<tr><td><code>Job Remaining Qty.</code></td><td>Projede kalan miktar</td><td>Decimal</td></tr>
+<tr><td><code>Direct Debit Mandate ID</code></td><td>Otomatik tahsilat talimatı numarası</td><td>Code (35)</td></tr>
+<tr><td><code>Data Exch. Entry No.</code></td><td>Veri alışverişi kayıt numarası</td><td>Integer</td></tr>
+<tr><td><code>Payer Information</code></td><td>Ödeyen bilgisi</td><td>Text (50)</td></tr>
+<tr><td><code>Transaction Information</code></td><td>İşlem bilgisi</td><td>Text (100)</td></tr>
+<tr><td><code>Data Exch. Line No.</code></td><td>Veri alışverişi satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Applied Automatically</code></td><td>Kendiliğinden kapatıldı</td><td>Boolean</td></tr>
+<tr><td><code>Linked Table ID</code></td><td>Bağlı tablo numarası</td><td>Integer</td></tr>
+<tr><td><code>Linked System ID</code></td><td>Bağlı kaydın SystemId değeri</td><td>Guid</td></tr>
+<tr><td><code>Deferral Code</code></td><td>Erteleme şablonu kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Deferral Line No.</code></td><td>Erteleme satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Selected Alloc. Account No.</code></td><td>Seçilen dağıtım hesabı</td><td>Code (20)</td></tr>
+<tr><td><code>Alloc. Acc. Modified by User</code></td><td>Dağıtım kullanıcı tarafından değiştirildi; FlowField, SQL&#x27;de yok, kaynağı Microsoft</td><td>Boolean</td></tr>
+<tr><td><code>Allocation Account No.</code></td><td>Dağıtım hesabı numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Alloc. Journal Line SystemId</code></td><td>Dağıtılan günlük satırının SystemId değeri</td><td>Guid</td></tr>
+<tr><td><code>Campaign No.</code></td><td>Kampanya numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Prod. Order No.</code></td><td>Üretim emri numarası</td><td>Code (20)</td></tr>
+<tr><td><code>FA Posting Date</code></td><td>Duran varlık kayıt tarihi</td><td>Date</td></tr>
+<tr><td><code>FA Posting Type</code></td><td>Duran varlık kayıt türü (0 boş, 1 Edinme maliyeti, 2 Amortisman, 3 Değer düşüklüğü, 4 Değer artışı, 5 Özel 1, 6 Özel 2, 7 Elden çıkarma, 8 Bakım, 11 Ek amortisman, 13 İstisnai amortisman)</td><td>Enum</td></tr>
+<tr><td><code>Depreciation Book Code</code></td><td>Amortisman defteri kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Salvage Value</code></td><td>Hurda değeri</td><td>Decimal</td></tr>
+<tr><td><code>No. of Depreciation Days</code></td><td>Amortisman gün sayısı</td><td>Integer</td></tr>
+<tr><td><code>Depr. until FA Posting Date</code></td><td>Kayıt tarihine kadar amortisman ayır</td><td>Boolean</td></tr>
+<tr><td><code>Depr. Acquisition Cost</code></td><td>Edinme maliyetine amortisman ayır</td><td>Boolean</td></tr>
+<tr><td><code>Maintenance Code</code></td><td>Bakım kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Insurance No.</code></td><td>Sigorta poliçesi numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Budgeted FA No.</code></td><td>Bütçelenen duran varlık numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Duplicate in Depreciation Book</code></td><td>Kopyalanacak amortisman defteri</td><td>Code (10)</td></tr>
+<tr><td><code>Use Duplication List</code></td><td>Kopyalama listesini kullan</td><td>Boolean</td></tr>
+<tr><td><code>FA Reclassification Entry</code></td><td>Yeniden sınıflama kaydı</td><td>Boolean</td></tr>
+<tr><td><code>FA Error Entry No.</code></td><td>Hatalı duran varlık kaydının numarası</td><td>Integer</td></tr>
+<tr><td><code>Index Entry</code></td><td>Endeksleme kaydı</td><td>Boolean</td></tr>
+<tr><td><code>Source Line No.</code></td><td>Kaynak satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Comment</code></td><td>Yorum</td><td>Text (250)</td></tr>
+<tr><td><code>Check Exported</code></td><td>Çek dışa aktarıldı</td><td>Boolean</td></tr>
+<tr><td><code>Check Transmitted</code></td><td>Çek iletildi</td><td>Boolean</td></tr>
+<tr><td><code>Reverse Date Calculation</code></td><td>Tarihi ters hesapla</td><td>DateFormula</td></tr>
+<tr><td><code>Non-Deductible VAT %</code></td><td>İndirilemeyen KDV oranı (%)</td><td>Decimal</td></tr>
+<tr><td><code>Non-Deductible VAT Base</code></td><td>İndirilemeyen KDV matrahı</td><td>Decimal</td></tr>
+<tr><td><code>Non-Deductible VAT Amount</code></td><td>İndirilemeyen KDV tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Non-Deductible VAT Base LCY</code></td><td>İndirilemeyen KDV matrahı, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Non-Deductible VAT Amount LCY</code></td><td>İndirilemeyen KDV tutarı, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Non-Deductible VAT Base ACY</code></td><td>İndirilemeyen KDV matrahı, ek raporlama para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Non-Deductible VAT Amount ACY</code></td><td>İndirilemeyen KDV tutarı, ek raporlama para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>FA G/L Account No.</code></td><td>Duran varlığın ana hesap numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Non-Deductible VAT Diff.</code></td><td>İndirilemeyen KDV farkı</td><td>Decimal</td></tr>
+<tr><td><code>Bal. Non-Ded. VAT %</code></td><td>Karşı hesap: indirilemeyen KDV oranı (%)</td><td>Decimal</td></tr>
+<tr><td><code>Bal. Non-Ded. VAT Base</code></td><td>Karşı hesap: indirilemeyen KDV matrahı</td><td>Decimal</td></tr>
+<tr><td><code>Bal. Non-Ded. VAT Amount</code></td><td>Karşı hesap: indirilemeyen KDV tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Bal. Non-Ded. VAT Base LCY</code></td><td>Karşı hesap: indirilemeyen KDV matrahı, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Bal. Non-Ded. VAT Amount LCY</code></td><td>Karşı hesap: indirilemeyen KDV tutarı, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Non-Ded. VAT FA Cost</code></td><td>Duran varlık maliyetine eklenen indirilemeyen KDV</td><td>Boolean</td></tr>
+<tr><td><code>Account Id</code></td><td>Hesap kaydının SystemId değeri</td><td>Guid</td></tr>
+<tr><td><code>Customer Id</code></td><td>Müşteri kaydının SystemId değeri</td><td>Guid</td></tr>
+<tr><td><code>Applies-to Invoice Id</code></td><td>Kapatılacak faturanın SystemId değeri</td><td>Guid</td></tr>
+<tr><td><code>Contact Graph Id</code></td><td>İlgili kişinin Microsoft Graph kimliği</td><td>Text (250)</td></tr>
+<tr><td><code>Last Modified DateTime</code></td><td>Son değişiklik tarihi ve saati</td><td>DateTime</td></tr>
+<tr><td><code>Journal Batch Id</code></td><td>Günlük grubu kaydının SystemId değeri</td><td>Guid</td></tr>
+<tr><td><code>Payment Method Id</code></td><td>Ödeme yöntemi kaydının SystemId değeri</td><td>Guid</td></tr>
+<tr><td><code>Balance Account Id</code></td><td>Karşı hesap kaydının SystemId değeri</td><td>Guid</td></tr>
+<tr><td><code>Vendor Id</code></td><td>Satıcı kaydının SystemId değeri</td><td>Guid</td></tr>
+<tr><td><code>Remit. Advice E-Doc. Created</code></td><td>Ödeme bildirimi e-belgesi oluşturuldu</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Journal Template Name</code></td><td><a href="Gen_Journal_Template.html"><code>Gen. Journal Template</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>Account No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir; Account Type = G/L Account iken</td></tr>
+<tr><td><code>Account No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>No. ile eşleşir; Account Type = Customer iken</td></tr>
+<tr><td><code>Account No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>No. ile eşleşir; Account Type = Vendor iken</td></tr>
+<tr><td><code>Account No.</code></td><td><a href="Bank_Account.html"><code>Bank Account</code></a></td><td>No. ile eşleşir; Account Type = Bank Account iken</td></tr>
+<tr><td><code>Account No.</code></td><td><a href="Fixed_Asset.html"><code>Fixed Asset</code></a></td><td>No. ile eşleşir; Account Type = Fixed Asset iken</td></tr>
+<tr><td><code>Account No.</code></td><td><a href="IC_Partner.html"><code>IC Partner</code></a></td><td>Code ile eşleşir; Account Type = IC Partner iken</td></tr>
+<tr><td><code>Account No.</code></td><td><a href="Employee.html"><code>Employee</code></a></td><td>No. ile eşleşir; Account Type = Employee iken</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir; Bal. Account Type = G/L Account iken</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>No. ile eşleşir; Bal. Account Type = Customer iken</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>No. ile eşleşir; Bal. Account Type = Vendor iken</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="Bank_Account.html"><code>Bank Account</code></a></td><td>No. ile eşleşir; Bal. Account Type = Bank Account iken</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="Fixed_Asset.html"><code>Fixed Asset</code></a></td><td>No. ile eşleşir; Bal. Account Type = Fixed Asset iken</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="IC_Partner.html"><code>IC Partner</code></a></td><td>Code ile eşleşir; Bal. Account Type = IC Partner iken</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="Employee.html"><code>Employee</code></a></td><td>No. ile eşleşir; Bal. Account Type = Employee iken</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Bill-to/Pay-to No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>No. ile eşleşir; Account Type = Customer iken</td></tr>
+<tr><td><code>Bill-to/Pay-to No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>No. ile eşleşir; Account Type = Vendor iken</td></tr>
+<tr><td><code>Posting Group</code></td><td><a href="Customer_Posting_Group.html"><code>Customer Posting Group</code></a></td><td>Code ile eşleşir; Account Type = Customer iken</td></tr>
+<tr><td><code>Posting Group</code></td><td><a href="Vendor_Posting_Group.html"><code>Vendor Posting Group</code></a></td><td>Code ile eşleşir; Account Type = Vendor iken</td></tr>
+<tr><td><code>Posting Group</code></td><td><a href="FA_Posting_Group.html"><code>FA Posting Group</code></a></td><td>Code ile eşleşir; Account Type = Fixed Asset iken</td></tr>
+<tr><td><code>Posting Group</code></td><td><a href="Employee_Posting_Group.html"><code>Employee Posting Group</code></a></td><td>Code ile eşleşir; Account Type = Employee iken</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 1</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 2</td></tr>
+<tr><td><code>Salespers./Purch. Code</code></td><td><a href="Salesperson_Purchaser.html"><code>Salesperson/Purchaser</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Source Code</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Job No.</code></td><td><a href="Job.html"><code>Job</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Payment Terms Code</code></td><td><a href="Payment_Terms.html"><code>Payment Terms</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Business Unit Code</code></td><td><a href="Business_Unit.html"><code>Business Unit</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Journal Batch Name</code></td><td><a href="Gen_Journal_Batch.html"><code>Gen. Journal Batch</code></a></td><td>Name ile eşleşir; Journal Template Name = Journal Template Name</td></tr>
+<tr><td><code>Reason Code</code></td><td><a href="Reason_Code.html"><code>Reason Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Gen. Bus. Posting Group</code></td><td><a href="Gen_Business_Posting_Group.html"><code>Gen. Business Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Gen. Prod. Posting Group</code></td><td><a href="Gen_Product_Posting_Group.html"><code>Gen. Product Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Bal. Gen. Bus. Posting Group</code></td><td><a href="Gen_Business_Posting_Group.html"><code>Gen. Business Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Bal. Gen. Prod. Posting Group</code></td><td><a href="Gen_Product_Posting_Group.html"><code>Gen. Product Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>No. ile eşleşir; Source Type = Customer iken</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>No. ile eşleşir; Source Type = Vendor iken</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="Bank_Account.html"><code>Bank Account</code></a></td><td>No. ile eşleşir; Source Type = Bank Account iken</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="Fixed_Asset.html"><code>Fixed Asset</code></a></td><td>No. ile eşleşir; Source Type = Fixed Asset iken</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="Employee.html"><code>Employee</code></a></td><td>No. ile eşleşir; Source Type = Employee iken</td></tr>
+<tr><td><code>Posting No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Tax Area Code</code></td><td><a href="Tax_Area.html"><code>Tax Area</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Tax Group Code</code></td><td><a href="Tax_Group.html"><code>Tax Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Bal. Tax Area Code</code></td><td><a href="Tax_Area.html"><code>Tax Area</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Bal. Tax Group Code</code></td><td><a href="Tax_Group.html"><code>Tax Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>VAT Bus. Posting Group</code></td><td><a href="VAT_Business_Posting_Group.html"><code>VAT Business Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>VAT Prod. Posting Group</code></td><td><a href="VAT_Product_Posting_Group.html"><code>VAT Product Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Bal. VAT Bus. Posting Group</code></td><td><a href="VAT_Business_Posting_Group.html"><code>VAT Business Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Bal. VAT Prod. Posting Group</code></td><td><a href="VAT_Product_Posting_Group.html"><code>VAT Product Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Source Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Ship-to/Order Address Code</code></td><td><a href="Ship_to_Address.html"><code>Ship-to Address</code></a></td><td>Code ile eşleşir; Customer No. = Bill-to/Pay-to No.; Account Type = Customer iken</td></tr>
+<tr><td><code>Ship-to/Order Address Code</code></td><td><a href="Order_Address.html"><code>Order Address</code></a></td><td>Code ile eşleşir; Vendor No. = Bill-to/Pay-to No.; Account Type = Vendor iken</td></tr>
+<tr><td><code>IC Partner Code</code></td><td><a href="IC_Partner.html"><code>IC Partner</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Sell-to/Buy-from No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>No. ile eşleşir; Account Type = Customer iken</td></tr>
+<tr><td><code>Sell-to/Buy-from No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>No. ile eşleşir; Account Type = Vendor iken</td></tr>
+<tr><td><code>Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>IC Account No.</code></td><td><a href="IC_G_L_Account.html"><code>IC G/L Account</code></a></td><td>No. ile eşleşir; IC Account Type = G/L Account iken</td></tr>
+<tr><td><code>IC Account No.</code></td><td><a href="IC_Bank_Account.html"><code>IC Bank Account</code></a></td><td>anahtarla eşleşir; IC Partner Code = IC Partner Code; Account Type = Customer iken; IC Account Type = Bank Account iken</td></tr>
+<tr><td><code>Incoming Document Entry No.</code></td><td><a href="Incoming_Document.html"><code>Incoming Document</code></a></td><td>Entry No. ile eşleşir</td></tr>
+<tr><td><code>Payment Method Code</code></td><td><a href="Payment_Method.html"><code>Payment Method</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Recipient Bank Account</code></td><td><a href="Customer_Bank_Account.html"><code>Customer Bank Account</code></a></td><td>Code ile eşleşir; Customer No. = Account No.; Account Type = Customer iken</td></tr>
+<tr><td><code>Recipient Bank Account</code></td><td><a href="Vendor_Bank_Account.html"><code>Vendor Bank Account</code></a></td><td>Code ile eşleşir; Vendor No. = Account No.; Account Type = Vendor iken</td></tr>
+<tr><td><code>Recipient Bank Account</code></td><td><a href="Employee.html"><code>Employee</code></a></td><td>No. ile eşleşir; Employee No. Filter = Account No.; Account Type = Employee iken</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Dimension Set ID ile eşleşir</td></tr>
+<tr><td><code>Remit-to Code</code></td><td><a href="Remit_Address.html"><code>Remit Address</code></a></td><td>Code ile eşleşir; Vendor No. = Sell-to/Buy-from No.</td></tr>
+<tr><td><code>Job Task No.</code></td><td><a href="Job_Task.html"><code>Job Task</code></a></td><td>Job Task No. ile eşleşir; Job No. = Job No.</td></tr>
+<tr><td><code>Job Unit Of Measure Code</code></td><td><a href="Unit_of_Measure.html"><code>Unit of Measure</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Direct Debit Mandate ID</code></td><td><a href="SEPA_Direct_Debit_Mandate.html"><code>SEPA Direct Debit Mandate</code></a></td><td>ID ile eşleşir; Customer No. = Account No.; Account Type = Customer iken</td></tr>
+<tr><td><code>Data Exch. Entry No.</code></td><td><a href="Data_Exch_.html"><code>Data Exch.</code></a></td><td>Entry No. ile eşleşir</td></tr>
+<tr><td><code>Deferral Code</code></td><td><a href="Deferral_Template.html"><code>Deferral Template</code></a></td><td>Deferral Code ile eşleşir</td></tr>
+<tr><td><code>Campaign No.</code></td><td><a href="Campaign.html"><code>Campaign</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Depreciation Book Code</code></td><td><a href="Depreciation_Book.html"><code>Depreciation Book</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Maintenance Code</code></td><td><a href="Maintenance.html"><code>Maintenance</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Insurance No.</code></td><td><a href="Insurance.html"><code>Insurance</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Budgeted FA No.</code></td><td><a href="Fixed_Asset.html"><code>Fixed Asset</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Duplicate in Depreciation Book</code></td><td><a href="Depreciation_Book.html"><code>Depreciation Book</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>FA Error Entry No.</code></td><td><a href="FA_Ledger_Entry.html"><code>FA Ledger Entry</code></a></td><td>Entry No. ile eşleşir</td></tr>
+<tr><td><code>Account Id</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>SystemId ile eşleşir</td></tr>
+<tr><td><code>Customer Id</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>SystemId ile eşleşir</td></tr>
+<tr><td><code>Journal Batch Id</code></td><td><a href="Gen_Journal_Batch.html"><code>Gen. Journal Batch</code></a></td><td>SystemId ile eşleşir</td></tr>
+<tr><td><code>Payment Method Id</code></td><td><a href="Payment_Method.html"><code>Payment Method</code></a></td><td>SystemId ile eşleşir</td></tr>
+<tr><td><code>Balance Account Id</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>SystemId ile eşleşir</td></tr>
+<tr><td><code>Vendor Id</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>SystemId ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Gen_Jnl_Allocation.html"><code>Gen. Jnl. Allocation</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/01-finans.md#gen-journal-line">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Time Sheet Line tablosu: Zaman çizelgesi satırları | Business Central</title>
+<meta name="description" content="Business Central Time Sheet Line tablosu: Zaman çizelgesi satırları. 23 alanın Türkçe açıklaması ve tipi: Time Sheet No., Line No., Time Sheet Starting Date, Type, Job No., Job Task No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Time_Sheet_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Time Sheet Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Time_Sheet_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m11">Proje ve Kaynak</a></nav>
+<h1><code>Time Sheet Line</code> tablosu</h1>
+<p>Zaman çizelgesi satırları. Business Central veritabanında, Proje ve Kaynak modülünde yer alır.</p>
+<p class="not">Tablo numarası 951. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Time Sheet Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Time Sheet Line]</code>.</p>
+<p>Birincil anahtar: <code>Time Sheet No., Line No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Time Sheet No.</code></td><td>Zaman çizelgesi numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Line No.</code></td><td>Satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Time Sheet Starting Date</code></td><td>Zaman çizelgesi başlangıç tarihi</td><td>Date</td></tr>
+<tr><td><code>Type</code></td><td>Tür (0 boş, 1 Kaynak, 2 Proje, 3 Servis, 4 Devamsızlık, 5 Montaj emri)</td><td>Enum</td></tr>
+<tr><td><code>Job No.</code></td><td>Proje numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Job Task No.</code></td><td>Proje görevi numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Cause of Absence Code</code></td><td>Devamsızlık nedeni kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Work Type Code</code></td><td>İş türü kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Approver ID</code></td><td>Onaylayacak kullanıcı</td><td>Code (50)</td></tr>
+<tr><td><code>Service Order No.</code></td><td>Servis siparişi numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Service Order Line No.</code></td><td>Servis siparişi satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Total Quantity</code></td><td>Toplam miktar; FlowField, SQL&#x27;de yok, kaynağı Time Sheet Detail</td><td>Decimal</td></tr>
+<tr><td><code>Chargeable</code></td><td>Ücretlendirilir</td><td>Boolean</td></tr>
+<tr><td><code>Assembly Order No.</code></td><td>Montaj emri numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Assembly Order Line No.</code></td><td>Montaj emri satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Status</code></td><td>Durum (0 Açık, 1 Gönderildi, 2 Reddedildi, 3 Onaylandı)</td><td>Enum</td></tr>
+<tr><td><code>Approved By</code></td><td>Onaylayan kullanıcı</td><td>Code (50)</td></tr>
+<tr><td><code>Approval Date</code></td><td>Onay tarihi</td><td>Date</td></tr>
+<tr><td><code>Posted</code></td><td>Kaydedildi</td><td>Boolean</td></tr>
+<tr><td><code>Comment</code></td><td>Yorum var mı; FlowField, SQL&#x27;de yok, kaynağı Time Sheet Comment Line</td><td>Boolean</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td>Boyut kümesi numarası</td><td>Integer</td></tr>
+<tr><td><code>Job Id</code></td><td>Projede kaydının SystemId değeri</td><td>Guid</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Time Sheet No.</code></td><td><a href="Time_Sheet_Header.html"><code>Time Sheet Header</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Job No.</code></td><td><a href="Job.html"><code>Job</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Job Task No.</code></td><td><a href="Job_Task.html"><code>Job Task</code></a></td><td>Job Task No. ile eşleşir; Job No. = Job No.</td></tr>
+<tr><td><code>Cause of Absence Code</code></td><td><a href="Cause_of_Absence.html"><code>Cause of Absence</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Work Type Code</code></td><td><a href="Work_Type.html"><code>Work Type</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Approver ID</code></td><td><a href="User_Setup.html"><code>User Setup</code></a></td><td>User ID ile eşleşir</td></tr>
+<tr><td><code>Service Order No.</code></td><td><a href="Service_Header.html"><code>Service Header</code></a></td><td>No. ile eşleşir; Posted = false iken</td></tr>
+<tr><td><code>Assembly Order No.</code></td><td><a href="Assembly_Header.html"><code>Assembly Header</code></a></td><td>No. ile eşleşir; Posted = false iken</td></tr>
+<tr><td><code>Approved By</code></td><td><a href="User_Setup.html"><code>User Setup</code></a></td><td>User ID ile eşleşir</td></tr>
+<tr><td><code>Job Id</code></td><td><a href="Job.html"><code>Job</code></a></td><td>SystemId ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Job_Journal_Line.html"><code>Job Journal Line</code></a>, <a href="Res_Journal_Line.html"><code>Res. Journal Line</code></a>, <a href="Service_Line.html"><code>Service Line</code></a>, <a href="Service_Shipment_Line.html"><code>Service Shipment Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/12-proje-kaynak.md#time-sheet-line">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

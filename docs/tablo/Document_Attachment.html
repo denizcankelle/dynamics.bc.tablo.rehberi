@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Document Attachment tablosu: Kart ve belgelere eklenen dosyalar | Business Central</title>
+<meta name="description" content="Business Central Document Attachment tablosu: Kart ve belgelere eklenen dosyalar. 19 alanın Türkçe açıklaması ve tipi: ID, Table ID, No., Attached Date, File Name, File Type.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Document_Attachment.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Document Attachment", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Document_Attachment.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m20">Sistem, Onay ve Entegrasyon</a></nav>
+<h1><code>Document Attachment</code> tablosu</h1>
+<p>Kart ve belgelere eklenen dosyalar. Business Central veritabanında, Sistem, Onay ve Entegrasyon modülünde yer alır.</p>
+<p class="not">Tablo numarası 1173. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Document Attachment$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Document Attachment]</code>.</p>
+<p class="not">Base Application uygulamasının eklediği alanlar: <code>E-Document Attachment</code>, <code>E-Document Entry No.</code>. SQL&#x27;de sütun adının sonuna <code>$437dbf0e-84ff-417a-965d-ed2bb9650972</code> eklenir.</p>
+<p>Birincil anahtar: <code>Table ID, No., Document Type, Line No., ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>ID</code></td><td>Kimlik numarası</td><td>Integer</td></tr>
+<tr><td><code>Table ID</code></td><td>Tablo numarası</td><td>Integer</td></tr>
+<tr><td><code>No.</code></td><td>Numara</td><td>Code (20)</td></tr>
+<tr><td><code>Attached Date</code></td><td>Eklenme zamanı</td><td>DateTime</td></tr>
+<tr><td><code>File Name</code></td><td>Dosya adı</td><td>Text (250)</td></tr>
+<tr><td><code>File Type</code></td><td>Dosya türü (0 boş, 1 Resim, 2 PDF, 3 Word, 4 Excel, 5 PowerPoint, 6 E-posta, 7 XML, 8 Diğer)</td><td>Enum</td></tr>
+<tr><td><code>File Extension</code></td><td>Dosya uzantısı</td><td>Text (30)</td></tr>
+<tr><td><code>Document Reference ID</code></td><td>Belge içeriği (medya)</td><td>Media</td></tr>
+<tr><td><code>Attached By</code></td><td>Ekleyen kullanıcı</td><td>Guid</td></tr>
+<tr><td><code>User</code></td><td>Kullanıcı; FlowField, SQL&#x27;de yok, kaynağı User</td><td>Code (50)</td></tr>
+<tr><td><code>Document Flow Purchase</code></td><td>Satınalma belgelerine taşınsın</td><td>Boolean</td></tr>
+<tr><td><code>Document Flow Sales</code></td><td>Satış belgelerine taşınsın</td><td>Boolean</td></tr>
+<tr><td><code>Document Type</code></td><td>Belge türü</td><td>Enum</td></tr>
+<tr><td><code>Line No.</code></td><td>Satır numarası</td><td>Integer</td></tr>
+<tr><td><code>VAT Report Config. Code</code></td><td>KDV raporu yapılandırma kodu (0 AB satış listesi, 1 KDV beyannamesi, 2 Intrastat raporu)</td><td>Enum</td></tr>
+<tr><td><code>Document Flow Service</code></td><td>Servis belgelerine taşınsın</td><td>Boolean</td></tr>
+<tr><td><code>Document Flow Production</code></td><td>Üretim belgelerine taşınsın</td><td>Boolean</td></tr>
+<tr><td><code>E-Document Attachment</code></td><td>E-belge eki</td><td>Boolean</td></tr>
+<tr><td><code>E-Document Entry No.</code></td><td>E-belge kayıt numarası</td><td>Integer</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>E-Document Entry No.</code></td><td><a href="E_Document.html"><code>E-Document</code></a></td><td>Entry No ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/21-sistem.md#document-attachment">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

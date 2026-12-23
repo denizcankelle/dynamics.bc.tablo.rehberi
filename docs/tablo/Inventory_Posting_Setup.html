@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Inventory Posting Setup tablosu: Stok muhasebe kurulumu: lokasyon ve gruba göre stok hesapları | Business Central</title>
+<meta name="description" content="Business Central Inventory Posting Setup tablosu: Stok muhasebe kurulumu: lokasyon ve gruba göre stok hesapları. 13 alanın Türkçe açıklaması ve tipi: Location Code, Invt. Posting Group Code, Inventory Account, Description, View All Accounts on Lookup, Inventory Account (Interim).">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Inventory_Posting_Setup.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Inventory Posting Setup", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Inventory_Posting_Setup.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m7">Stok</a></nav>
+<h1><code>Inventory Posting Setup</code> tablosu</h1>
+<p>Stok muhasebe kurulumu: lokasyon ve gruba göre stok hesapları. Business Central veritabanında, Stok modülünde yer alır.</p>
+<p class="not">Tablo numarası 5813. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Inventory Posting Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Inventory Posting Setup]</code>.</p>
+<p>Birincil anahtar: <code>Location Code, Invt. Posting Group Code</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Location Code</code></td><td>Lokasyon (depo) kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Invt. Posting Group Code</code></td><td>Stok muhasebe grubu kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Inventory Account</code></td><td>Stok hesabı</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>View All Accounts on Lookup</code></td><td>Aramada bütün hesapları göster</td><td>Boolean</td></tr>
+<tr><td><code>Inventory Account (Interim)</code></td><td>Stok ara hesabı (beklenen maliyet)</td><td>Code (20)</td></tr>
+<tr><td><code>WIP Account</code></td><td>Yarı mamul hesabı</td><td>Code (20)</td></tr>
+<tr><td><code>Material Variance Account</code></td><td>Malzeme sapması hesabı</td><td>Code (20)</td></tr>
+<tr><td><code>Capacity Variance Account</code></td><td>Kapasite sapması hesabı</td><td>Code (20)</td></tr>
+<tr><td><code>Mfg. Overhead Variance Account</code></td><td>Üretim genel gideri sapması hesabı</td><td>Code (20)</td></tr>
+<tr><td><code>Cap. Overhead Variance Account</code></td><td>Kapasite genel gideri sapması hesabı</td><td>Code (20)</td></tr>
+<tr><td><code>Subcontracted Variance Account</code></td><td>Fason sapması hesabı</td><td>Code (20)</td></tr>
+<tr><td><code>Mat. Non-Inv. Variance Acc.</code></td><td>Stok dışı malzeme sapması hesabı</td><td>Code (20)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Invt. Posting Group Code</code></td><td><a href="Inventory_Posting_Group.html"><code>Inventory Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Inventory Account</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Inventory Account (Interim)</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>WIP Account</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Material Variance Account</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Capacity Variance Account</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Mfg. Overhead Variance Account</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Cap. Overhead Variance Account</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Subcontracted Variance Account</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Mat. Non-Inv. Variance Acc.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/08-stok.md#inventory-posting-setup">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

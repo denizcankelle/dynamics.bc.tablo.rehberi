@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FA Depreciation Book tablosu: Duran varlığın amortisman defteri ayarları ve değerleri | Business Central</title>
+<meta name="description" content="Business Central FA Depreciation Book tablosu: Duran varlığın amortisman defteri ayarları ve değerleri. 68 alanın Türkçe açıklaması ve tipi: FA No., Depreciation Book Code, Depreciation Method, Depreciation Starting Date, Straight-Line %, No. of Depreciation Years.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/FA_Depreciation_Book.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "FA Depreciation Book", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/FA_Depreciation_Book.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m12">Duran Varlık</a></nav>
+<h1><code>FA Depreciation Book</code> tablosu</h1>
+<p>Duran varlığın amortisman defteri ayarları ve değerleri. Business Central veritabanında, Duran Varlık modülünde yer alır.</p>
+<p class="not">Tablo numarası 5612. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$FA Depreciation Book$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$FA Depreciation Book]</code>.</p>
+<p class="not">Edinme maliyeti, amortisman ve defter değeri FlowField&#x27;dır, <code>FA Ledger Entry</code> tablosundan hesaplanır.</p>
+<p>Birincil anahtar: <code>FA No., Depreciation Book Code</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>FA No.</code></td><td>Duran varlık numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Depreciation Book Code</code></td><td>Amortisman defteri kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Depreciation Method</code></td><td>Amortisman yöntemi (0 Doğrusal, 1 Azalan bakiyeler 1, 2 Azalan bakiyeler 2, 3 Azalan 1/doğrusal, 4 Azalan 2/doğrusal, 5 Kullanıcı tanımlı, 6 Elle)</td><td>Enum</td></tr>
+<tr><td><code>Depreciation Starting Date</code></td><td>Amortisman başlangıç tarihi</td><td>Date</td></tr>
+<tr><td><code>Straight-Line %</code></td><td>Doğrusal amortisman oranı (%)</td><td>Decimal</td></tr>
+<tr><td><code>No. of Depreciation Years</code></td><td>Amortisman süresi (yıl)</td><td>Decimal</td></tr>
+<tr><td><code>No. of Depreciation Months</code></td><td>Amortisman süresi (ay)</td><td>Decimal</td></tr>
+<tr><td><code>Fixed Depr. Amount</code></td><td>Sabit amortisman tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Declining-Balance %</code></td><td>Azalan bakiyeler oranı (%)</td><td>Decimal</td></tr>
+<tr><td><code>Depreciation Table Code</code></td><td>Amortisman tablosu kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Final Rounding Amount</code></td><td>Son yuvarlama tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Ending Book Value</code></td><td>Dönem sonu defter değeri</td><td>Decimal</td></tr>
+<tr><td><code>FA Posting Group</code></td><td>Duran varlık muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Depreciation Ending Date</code></td><td>Amortisman bitiş tarihi</td><td>Date</td></tr>
+<tr><td><code>Acquisition Cost</code></td><td>Edinme maliyeti; FlowField, SQL&#x27;de yok, kaynağı FA Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Depreciation</code></td><td>Amortisman; FlowField, SQL&#x27;de yok, kaynağı FA Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Book Value</code></td><td>Net defter değeri; FlowField, SQL&#x27;de yok, kaynağı FA Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Proceeds on Disposal</code></td><td>Elden çıkarma geliri; FlowField, SQL&#x27;de yok, kaynağı FA Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Gain/Loss</code></td><td>Kâr/zarar; FlowField, SQL&#x27;de yok, kaynağı FA Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Write-Down</code></td><td>Değer düşüklüğü; FlowField, SQL&#x27;de yok, kaynağı FA Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Appreciation</code></td><td>Değer artışı; FlowField, SQL&#x27;de yok, kaynağı FA Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Custom 1</code></td><td>Özel tutar 1; FlowField, SQL&#x27;de yok, kaynağı FA Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Custom 2</code></td><td>Özel tutar 2; FlowField, SQL&#x27;de yok, kaynağı FA Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Depreciable Basis</code></td><td>Amortisman matrahı; FlowField, SQL&#x27;de yok, kaynağı FA Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Salvage Value</code></td><td>Hurda değeri; FlowField, SQL&#x27;de yok, kaynağı FA Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Book Value on Disposal</code></td><td>Elden çıkarmada defter değeri; FlowField, SQL&#x27;de yok, kaynağı FA Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Maintenance</code></td><td>Bakım; FlowField, SQL&#x27;de yok, kaynağı Maintenance Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Maintenance Code Filter</code></td><td>Bakım kodu süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (10)</td></tr>
+<tr><td><code>FA Posting Date Filter</code></td><td>Duran varlık kayıt tarihi süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Date</td></tr>
+<tr><td><code>Acquisition Date</code></td><td>Edinme tarihi</td><td>Date</td></tr>
+<tr><td><code>G/L Acquisition Date</code></td><td>Muhasebedeki edinme tarihi</td><td>Date</td></tr>
+<tr><td><code>Disposal Date</code></td><td>Elden çıkarma tarihi</td><td>Date</td></tr>
+<tr><td><code>Last Acquisition Cost Date</code></td><td>Son edinme maliyeti tarihi</td><td>Date</td></tr>
+<tr><td><code>Last Depreciation Date</code></td><td>Son amortisman tarihi</td><td>Date</td></tr>
+<tr><td><code>Last Write-Down Date</code></td><td>Son değer düşüklüğü tarihi</td><td>Date</td></tr>
+<tr><td><code>Last Appreciation Date</code></td><td>Son değer artışı tarihi</td><td>Date</td></tr>
+<tr><td><code>Last Custom 1 Date</code></td><td>Son özel 1 tarihi</td><td>Date</td></tr>
+<tr><td><code>Last Custom 2 Date</code></td><td>Son özel 2 tarihi</td><td>Date</td></tr>
+<tr><td><code>Last Salvage Value Date</code></td><td>Son hurda değeri tarihi</td><td>Date</td></tr>
+<tr><td><code>FA Exchange Rate</code></td><td>Duran varlık kuru</td><td>Decimal</td></tr>
+<tr><td><code>Fixed Depr. Amount below Zero</code></td><td>Defter değeri sıfırın altındayken sabit amortisman</td><td>Decimal</td></tr>
+<tr><td><code>Last Date Modified</code></td><td>Son değişiklik tarihi</td><td>Date</td></tr>
+<tr><td><code>First User-Defined Depr. Date</code></td><td>Kullanıcı tanımlı ilk amortisman tarihi</td><td>Date</td></tr>
+<tr><td><code>Use FA Ledger Check</code></td><td>Duran varlık hareket denetimini kullan</td><td>Boolean</td></tr>
+<tr><td><code>Last Maintenance Date</code></td><td>Son bakım tarihi</td><td>Date</td></tr>
+<tr><td><code>Depr. below Zero %</code></td><td>Sıfırın altında amortisman oranı (%)</td><td>Decimal</td></tr>
+<tr><td><code>Projected Disposal Date</code></td><td>Öngörülen elden çıkarma tarihi</td><td>Date</td></tr>
+<tr><td><code>Projected Proceeds on Disposal</code></td><td>Öngörülen elden çıkarma geliri</td><td>Decimal</td></tr>
+<tr><td><code>Depr. Starting Date (Custom 1)</code></td><td>Amortisman başlangıcı (özel 1)</td><td>Date</td></tr>
+<tr><td><code>Depr. Ending Date (Custom 1)</code></td><td>Amortisman bitişi (özel 1)</td><td>Date</td></tr>
+<tr><td><code>Accum. Depr. % (Custom 1)</code></td><td>Birikmiş amortisman oranı (özel 1)</td><td>Decimal</td></tr>
+<tr><td><code>Depr. This Year % (Custom 1)</code></td><td>Bu yılın amortisman oranı (özel 1)</td><td>Decimal</td></tr>
+<tr><td><code>Property Class (Custom 1)</code></td><td>Varlık sınıfı (0 boş, 1 Taşınır, 2 Taşınmaz)</td><td>Option</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Main Asset/Component</code></td><td>Ana varlık mı, bileşen mi (0 boş, 1 Ana varlık, 2 Bileşen)</td><td>Enum</td></tr>
+<tr><td><code>Component of Main Asset</code></td><td>Bağlı olduğu ana varlık</td><td>Code (20)</td></tr>
+<tr><td><code>FA Add.-Currency Factor</code></td><td>Duran varlık için ek para birimi çarpanı</td><td>Decimal</td></tr>
+<tr><td><code>Use Half-Year Convention</code></td><td>Yarım yıl kuralını kullan</td><td>Boolean</td></tr>
+<tr><td><code>Use DB% First Fiscal Year</code></td><td>İlk mali yılda azalan bakiyeler oranını kullan</td><td>Boolean</td></tr>
+<tr><td><code>Temp. Ending Date</code></td><td>Geçici bitiş tarihi</td><td>Date</td></tr>
+<tr><td><code>Temp. Fixed Depr. Amount</code></td><td>Geçici sabit amortisman tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Ignore Def. Ending Book Value</code></td><td>Varsayılan dönem sonu değerini yok say</td><td>Boolean</td></tr>
+<tr><td><code>Use Bonus Depreciation</code></td><td>Ek (bonus) amortisman kullan</td><td>Boolean</td></tr>
+<tr><td><code>Bonus Depr. Applied Amount</code></td><td>Uygulanan ek amortisman tutarı; FlowField, SQL&#x27;de yok, kaynağı FA Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Bonus Depreciation %</code></td><td>Ek amortisman oranı (%)</td><td>Decimal</td></tr>
+<tr><td><code>Default FA Depreciation Book</code></td><td>Varsayılan amortisman defteri</td><td>Boolean</td></tr>
+<tr><td><code>Derogatory Amount</code></td><td>İstisnai amortisman tutarı; FlowField, SQL&#x27;de yok, kaynağı FA Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Last Derogatory</code></td><td>Son istisnai amortisman tarihi</td><td>Date</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>FA No.</code></td><td><a href="Fixed_Asset.html"><code>Fixed Asset</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Depreciation Book Code</code></td><td><a href="Depreciation_Book.html"><code>Depreciation Book</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Depreciation Table Code</code></td><td><a href="Depreciation_Table_Header.html"><code>Depreciation Table Header</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>FA Posting Group</code></td><td><a href="FA_Posting_Group.html"><code>FA Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Component of Main Asset</code></td><td><a href="Fixed_Asset.html"><code>Fixed Asset</code></a></td><td>No. ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Invt_Document_Line.html"><code>Invt. Document Line</code></a>, <a href="Invt_Shipment_Line.html"><code>Invt. Shipment Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/13-duran-varlik.md#fa-depreciation-book">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

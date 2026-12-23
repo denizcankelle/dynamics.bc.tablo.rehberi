@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VAT Entry tablosu: KDV hareketleri | Business Central</title>
+<meta name="description" content="Business Central VAT Entry tablosu: KDV hareketleri. 75 alanın Türkçe açıklaması ve tipi: Entry No., Gen. Bus. Posting Group, Gen. Prod. Posting Group, Posting Date, Document No., Document Type.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/VAT_Entry.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "VAT Entry", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/VAT_Entry.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m16">KDV ve Vergi</a></nav>
+<h1><code>VAT Entry</code> tablosu</h1>
+<p>KDV hareketleri. Business Central veritabanında, KDV ve Vergi modülünde yer alır.</p>
+<p class="not">Tablo numarası 254. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$VAT Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$VAT Entry]</code>.</p>
+<p class="not">Satışta matrah ve KDV eksi, alışta artı işaretlidir.</p>
+<p>Birincil anahtar: <code>Entry No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Entry No.</code></td><td>Kayıt numarası</td><td>Integer</td></tr>
+<tr><td><code>Gen. Bus. Posting Group</code></td><td>Genel iş muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Gen. Prod. Posting Group</code></td><td>Genel ürün muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Posting Date</code></td><td>Kayıt (muhasebeleştirme) tarihi</td><td>Date</td></tr>
+<tr><td><code>Document No.</code></td><td>Belge numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Document Type</code></td><td>Belge türü (0 boş, 1 Ödeme, 2 Fatura, 3 Alacak dekontu, 4 Gecikme faizi belgesi, 5 İhtar, 6 Geri ödeme)</td><td>Enum</td></tr>
+<tr><td><code>Type</code></td><td>Tür (0 boş, 1 Alış, 2 Satış, 3 Mutabakat)</td><td>Enum</td></tr>
+<tr><td><code>Base</code></td><td>Matrah</td><td>Decimal</td></tr>
+<tr><td><code>Amount</code></td><td>Tutar</td><td>Decimal</td></tr>
+<tr><td><code>VAT Calculation Type</code></td><td>KDV hesaplama türü (0 Normal KDV, 1 Sorumlu sıfatıyla KDV, 2 Tamamı KDV, 3 Satış vergisi, 4 KDV&#x27;ye tabi değil)</td><td>Enum</td></tr>
+<tr><td><code>Bill-to/Pay-to No.</code></td><td>Fatura kesilen müşteri veya ödeme yapılacak satıcı numarası</td><td>Code (20)</td></tr>
+<tr><td><code>EU 3-Party Trade</code></td><td>AB üçlü ticareti</td><td>Boolean</td></tr>
+<tr><td><code>User ID</code></td><td>Kullanıcı</td><td>Code (50)</td></tr>
+<tr><td><code>Source Code</code></td><td>Kaynak kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Reason Code</code></td><td>Neden kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Closed by Entry No.</code></td><td>Kapatan kaydın numarası</td><td>Integer</td></tr>
+<tr><td><code>Closed</code></td><td>Kapandı</td><td>Boolean</td></tr>
+<tr><td><code>Country/Region Code</code></td><td>Ülke/bölge kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Internal Ref. No.</code></td><td>İç referans numarası</td><td>Text (30)</td></tr>
+<tr><td><code>Transaction No.</code></td><td>İşlem (fiş) numarası</td><td>Integer</td></tr>
+<tr><td><code>Unrealized Amount</code></td><td>Gerçekleşmemiş KDV tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Unrealized Base</code></td><td>Gerçekleşmemiş KDV matrahı</td><td>Decimal</td></tr>
+<tr><td><code>Remaining Unrealized Amount</code></td><td>Kalan gerçekleşmemiş KDV tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Remaining Unrealized Base</code></td><td>Kalan gerçekleşmemiş KDV matrahı</td><td>Decimal</td></tr>
+<tr><td><code>External Document No.</code></td><td>Dış belge numarası</td><td>Code (35)</td></tr>
+<tr><td><code>No. Series</code></td><td>Numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Tax Area Code</code></td><td>Satış vergisi bölgesi kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Tax Liable</code></td><td>Satış vergisine tabi mi</td><td>Boolean</td></tr>
+<tr><td><code>Tax Group Code</code></td><td>Satış vergisi grubu kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Use Tax</code></td><td>Kullanım vergisi</td><td>Boolean</td></tr>
+<tr><td><code>Tax Jurisdiction Code</code></td><td>Vergi idaresi kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Tax Group Used</code></td><td>Kullanılan vergi grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Tax Type</code></td><td>Vergi türü (0 Satış vergisi, 1 Özel tüketim vergisi)</td><td>Option</td></tr>
+<tr><td><code>Tax on Tax</code></td><td>Vergi üzerinden vergi</td><td>Boolean</td></tr>
+<tr><td><code>Sales Tax Connection No.</code></td><td>Satış vergisi bağlantı numarası</td><td>Integer</td></tr>
+<tr><td><code>Unrealized VAT Entry No.</code></td><td>Gerçekleşmemiş KDV hareketi numarası</td><td>Integer</td></tr>
+<tr><td><code>VAT Bus. Posting Group</code></td><td>KDV iş muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>VAT Prod. Posting Group</code></td><td>KDV ürün muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Additional-Currency Amount</code></td><td>Tutar, ek raporlama para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Additional-Currency Base</code></td><td>Matrah, ek raporlama para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Add.-Currency Unrealized Amt.</code></td><td>Gerçekleşmemiş KDV tutarı, ek raporlama para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Add.-Currency Unrealized Base</code></td><td>Gerçekleşmemiş KDV matrahı, ek raporlama para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>VAT Base Discount %</code></td><td>KDV matrahı iskontosu (%)</td><td>Decimal</td></tr>
+<tr><td><code>Add.-Curr. Rem. Unreal. Amount</code></td><td>Kalan gerçekleşmemiş KDV tutarı, ek raporlama para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Add.-Curr. Rem. Unreal. Base</code></td><td>Kalan gerçekleşmemiş KDV matrahı, ek raporlama para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>VAT Difference</code></td><td>KDV farkı</td><td>Decimal</td></tr>
+<tr><td><code>Add.-Curr. VAT Difference</code></td><td>KDV farkı, ek raporlama para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Ship-to/Order Address Code</code></td><td>Sevk veya sipariş adresi kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Document Date</code></td><td>Belge tarihi</td><td>Date</td></tr>
+<tr><td><code>VAT Registration No.</code></td><td>Vergi kimlik numarası (KDV sicil no)</td><td>Text (20)</td></tr>
+<tr><td><code>Reversed</code></td><td>Ters kaydı yapıldı</td><td>Boolean</td></tr>
+<tr><td><code>Reversed by Entry No.</code></td><td>Bu kaydı ters çeviren kayıt numarası</td><td>Integer</td></tr>
+<tr><td><code>Reversed Entry No.</code></td><td>Ters çevrilen kayıt numarası</td><td>Integer</td></tr>
+<tr><td><code>EU Service</code></td><td>AB hizmeti</td><td>Boolean</td></tr>
+<tr><td><code>Base Before Pmt. Disc.</code></td><td>Peşin iskontosundan önceki matrah</td><td>Decimal</td></tr>
+<tr><td><code>Source Currency VAT Amount</code></td><td>Kaynak para biriminde KDV tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Source Currency VAT Base</code></td><td>KDV matrahı, kaynak para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Source Currency Code</code></td><td>Kaynak para birimi kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Source Currency Factor</code></td><td>Kaynak para birimi çarpanı</td><td>Decimal</td></tr>
+<tr><td><code>Journal Templ. Name</code></td><td>Günlük şablonu adı</td><td>Code (10)</td></tr>
+<tr><td><code>Journal Batch Name</code></td><td>Günlük grubu adı</td><td>Code (10)</td></tr>
+<tr><td><code>Realized Amount</code></td><td>Gerçekleşen KDV tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Realized Base</code></td><td>Gerçekleşen KDV matrahı</td><td>Decimal</td></tr>
+<tr><td><code>Add.-Curr. Realized Amount</code></td><td>Gerçekleşen KDV tutarı, ek raporlama para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Add.-Curr. Realized Base</code></td><td>Gerçekleşen KDV matrahı, ek raporlama para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>G/L Acc. No.</code></td><td>Ana hesap numarası</td><td>Code (20)</td></tr>
+<tr><td><code>VAT Reporting Date</code></td><td>KDV raporlama tarihi</td><td>Date</td></tr>
+<tr><td><code>G/L Register No.</code></td><td>Genel muhasebe kayıt defteri numarası</td><td>Integer</td></tr>
+<tr><td><code>Non-Deductible VAT %</code></td><td>İndirilemeyen KDV oranı (%)</td><td>Decimal</td></tr>
+<tr><td><code>Non-Deductible VAT Base</code></td><td>İndirilemeyen KDV matrahı</td><td>Decimal</td></tr>
+<tr><td><code>Non-Deductible VAT Amount</code></td><td>İndirilemeyen KDV tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Non-Deductible VAT Base ACY</code></td><td>İndirilemeyen KDV matrahı, ek raporlama para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Non-Deductible VAT Amount ACY</code></td><td>İndirilemeyen KDV tutarı, ek raporlama para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Non-Deductible VAT Diff.</code></td><td>İndirilemeyen KDV farkı</td><td>Decimal</td></tr>
+<tr><td><code>Non-Deductible VAT Diff. ACY</code></td><td>İndirilemeyen KDV farkı, ek raporlama para biriminde</td><td>Decimal</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Gen. Bus. Posting Group</code></td><td><a href="Gen_Business_Posting_Group.html"><code>Gen. Business Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Gen. Prod. Posting Group</code></td><td><a href="Gen_Product_Posting_Group.html"><code>Gen. Product Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Bill-to/Pay-to No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>No. ile eşleşir; Type = Purchase iken</td></tr>
+<tr><td><code>Bill-to/Pay-to No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>No. ile eşleşir; Type = Sale iken</td></tr>
+<tr><td><code>Source Code</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Reason Code</code></td><td><a href="Reason_Code.html"><code>Reason Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Closed by Entry No.</code></td><td><a href="VAT_Entry.html"><code>VAT Entry</code></a></td><td>Entry No. ile eşleşir</td></tr>
+<tr><td><code>Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Tax Area Code</code></td><td><a href="Tax_Area.html"><code>Tax Area</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Tax Group Code</code></td><td><a href="Tax_Group.html"><code>Tax Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Tax Jurisdiction Code</code></td><td><a href="Tax_Jurisdiction.html"><code>Tax Jurisdiction</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Tax Group Used</code></td><td><a href="Tax_Group.html"><code>Tax Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Unrealized VAT Entry No.</code></td><td><a href="VAT_Entry.html"><code>VAT Entry</code></a></td><td>Entry No. ile eşleşir</td></tr>
+<tr><td><code>VAT Bus. Posting Group</code></td><td><a href="VAT_Business_Posting_Group.html"><code>VAT Business Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>VAT Prod. Posting Group</code></td><td><a href="VAT_Product_Posting_Group.html"><code>VAT Product Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Ship-to/Order Address Code</code></td><td><a href="Order_Address.html"><code>Order Address</code></a></td><td>Code ile eşleşir; Vendor No. = Bill-to/Pay-to No.; Type = Purchase iken</td></tr>
+<tr><td><code>Ship-to/Order Address Code</code></td><td><a href="Ship_to_Address.html"><code>Ship-to Address</code></a></td><td>Code ile eşleşir; Customer No. = Bill-to/Pay-to No.; Type = Sale iken</td></tr>
+<tr><td><code>Reversed by Entry No.</code></td><td><a href="VAT_Entry.html"><code>VAT Entry</code></a></td><td>Entry No. ile eşleşir</td></tr>
+<tr><td><code>Reversed Entry No.</code></td><td><a href="VAT_Entry.html"><code>VAT Entry</code></a></td><td>Entry No. ile eşleşir</td></tr>
+<tr><td><code>Source Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>G/L Acc. No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>G/L Register No.</code></td><td><a href="G_L_Register.html"><code>G/L Register</code></a></td><td>No. ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="G_L_Register.html"><code>G/L Register</code></a>, <a href="Reversal_Entry.html"><code>Reversal Entry</code></a>, <a href="G_L_Entry_VAT_Entry_Link.html"><code>G/L Entry - VAT Entry Link</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/17-kdv-vergi.md#vat-entry">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Check Ledger Entry tablosu: Düzenlenen çeklerin hareketleri | Business Central</title>
+<meta name="description" content="Business Central Check Ledger Entry tablosu: Düzenlenen çeklerin hareketleri. 26 alanın Türkçe açıklaması ve tipi: Entry No., Bank Account No., Bank Account Ledger Entry No., Posting Date, Document Type, Document No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Check_Ledger_Entry.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Check Ledger Entry", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Check_Ledger_Entry.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m3">Banka ve Ödeme</a></nav>
+<h1><code>Check Ledger Entry</code> tablosu</h1>
+<p>Düzenlenen çeklerin hareketleri. Business Central veritabanında, Banka ve Ödeme modülünde yer alır.</p>
+<p class="not">Tablo numarası 272. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Check Ledger Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Check Ledger Entry]</code>.</p>
+<p>Birincil anahtar: <code>Entry No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Entry No.</code></td><td>Kayıt numarası</td><td>Integer</td></tr>
+<tr><td><code>Bank Account No.</code></td><td>Banka hesap numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Bank Account Ledger Entry No.</code></td><td>Banka hareketi numarası</td><td>Integer</td></tr>
+<tr><td><code>Posting Date</code></td><td>Kayıt (muhasebeleştirme) tarihi</td><td>Date</td></tr>
+<tr><td><code>Document Type</code></td><td>Belge türü (0 boş, 1 Ödeme, 2 Fatura, 3 Alacak dekontu, 4 Gecikme faizi belgesi, 5 İhtar, 6 Geri ödeme)</td><td>Enum</td></tr>
+<tr><td><code>Document No.</code></td><td>Belge numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Amount</code></td><td>Tutar</td><td>Decimal</td></tr>
+<tr><td><code>Check Date</code></td><td>Çek tarihi</td><td>Date</td></tr>
+<tr><td><code>Check No.</code></td><td>Çek numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Check Type</code></td><td>Çek türü (0 Toplam çek, 1 Kısmi çek)</td><td>Option</td></tr>
+<tr><td><code>Bank Payment Type</code></td><td>Banka ödeme türü (0 boş, 1 Bilgisayar çeki, 2 El çeki, 3 Elektronik ödeme, 4 Elektronik ödeme (IAT))</td><td>Enum</td></tr>
+<tr><td><code>Entry Status</code></td><td>Çekin durumu (0 boş, 1 Yazdırıldı, 2 İptal edildi, 3 Kaydedildi, 4 Mali iptali yapıldı, 5 Deneme baskısı, 6 Dışa aktarıldı, 7 İletildi)</td><td>Option</td></tr>
+<tr><td><code>Original Entry Status</code></td><td>Çekin önceki durumu (0 boş, 1 Yazdırıldı, 2 İptal edildi, 3 Kaydedildi, 4 Mali iptali yapıldı)</td><td>Option</td></tr>
+<tr><td><code>Bal. Account Type</code></td><td>Karşı hesap türü (0 Ana hesap, 1 Müşteri, 2 Satıcı, 3 Banka hesabı, 4 Duran varlık, 5 Şirketler arası ortak, 6 Çalışan, 10 Dağıtım hesabı)</td><td>Enum</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td>Karşı hesap numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Open</code></td><td>Açık mı</td><td>Boolean</td></tr>
+<tr><td><code>Statement Status</code></td><td>Ekstre mutabakat durumu (0 Açık, 1 Banka hareketi eşleşti, 2 Çek hareketi eşleşti, 3 Kapandı)</td><td>Option</td></tr>
+<tr><td><code>Statement No.</code></td><td>Ekstre numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Statement Line No.</code></td><td>Ekstre satır numarası</td><td>Integer</td></tr>
+<tr><td><code>User ID</code></td><td>Kullanıcı</td><td>Code (50)</td></tr>
+<tr><td><code>External Document No.</code></td><td>Dış belge numarası</td><td>Code (35)</td></tr>
+<tr><td><code>Data Exch. Entry No.</code></td><td>Veri alışverişi kayıt numarası</td><td>Integer</td></tr>
+<tr><td><code>Data Exch. Voided Entry No.</code></td><td>İptal edilen veri alışverişi kaydı</td><td>Integer</td></tr>
+<tr><td><code>Positive Pay Exported</code></td><td>Çek bildirimi dosyasına aktarıldı</td><td>Boolean</td></tr>
+<tr><td><code>Print Gen Jnl Line SystemId</code></td><td>Yazdırılan günlük satırının SystemId değeri</td><td>Guid</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Bank Account No.</code></td><td><a href="Bank_Account.html"><code>Bank Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Bank Account Ledger Entry No.</code></td><td><a href="Bank_Account_Ledger_Entry.html"><code>Bank Account Ledger Entry</code></a></td><td>Entry No. ile eşleşir</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir; Bal. Account Type = G/L Account iken</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>No. ile eşleşir; Bal. Account Type = Customer iken</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>No. ile eşleşir; Bal. Account Type = Vendor iken</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="Bank_Account.html"><code>Bank Account</code></a></td><td>No. ile eşleşir; Bal. Account Type = Bank Account iken</td></tr>
+<tr><td><code>Bal. Account No.</code></td><td><a href="Fixed_Asset.html"><code>Fixed Asset</code></a></td><td>No. ile eşleşir; Bal. Account Type = Fixed Asset iken</td></tr>
+<tr><td><code>Statement No.</code></td><td><a href="Bank_Acc_Reconciliation_Line.html"><code>Bank Acc. Reconciliation Line</code></a></td><td>Statement No. ile eşleşir; Bank Account No. = Bank Account No.</td></tr>
+<tr><td><code>Statement Line No.</code></td><td><a href="Bank_Acc_Reconciliation_Line.html"><code>Bank Acc. Reconciliation Line</code></a></td><td>Statement Line No. ile eşleşir; Bank Account No. = Bank Account No.; Statement No. = Statement No.</td></tr>
+<tr><td><code>Data Exch. Entry No.</code></td><td><a href="Data_Exch_.html"><code>Data Exch.</code></a></td><td>Entry No. ile eşleşir</td></tr>
+<tr><td><code>Data Exch. Voided Entry No.</code></td><td><a href="Data_Exch_.html"><code>Data Exch.</code></a></td><td>Entry No. ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/04-banka-odeme.md#check-ledger-entry">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

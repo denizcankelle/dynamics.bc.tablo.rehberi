@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>G/L Account Source Currency tablosu: Ana hesapların kaynak para birimi ayarları ve bakiyeleri | Business Central</title>
+<meta name="description" content="Business Central G/L Account Source Currency tablosu: Ana hesapların kaynak para birimi ayarları ve bakiyeleri. 9 alanın Türkçe açıklaması ve tipi: G/L Account No., Currency Code, Date Filter, Global Dimension 1 Filter, Global Dimension 2 Filter, Balance at Date.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/G_L_Account_Source_Currency.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "G/L Account Source Currency", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/G_L_Account_Source_Currency.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m0">Finans ve Genel Muhasebe</a></nav>
+<h1><code>G/L Account Source Currency</code> tablosu</h1>
+<p>Ana hesapların kaynak para birimi ayarları ve bakiyeleri. Business Central veritabanında, Finans ve Genel Muhasebe modülünde yer alır.</p>
+<p class="not">Tablo numarası 589. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$G_L Account Source Currency$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$G_L Account Source Currency]</code>.</p>
+<p>Birincil anahtar: <code>G/L Account No., Currency Code</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>G/L Account No.</code></td><td>Ana hesap numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Currency Code</code></td><td>Para birimi kodu (boş: yerel para birimi)</td><td>Code (10)</td></tr>
+<tr><td><code>Date Filter</code></td><td>Tarih süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Date</td></tr>
+<tr><td><code>Global Dimension 1 Filter</code></td><td>1. genel boyut süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 2 Filter</code></td><td>2. genel boyut süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (20)</td></tr>
+<tr><td><code>Balance at Date</code></td><td>Tarih itibarıyla bakiye; FlowField, SQL&#x27;de yok, kaynağı G/L Entry</td><td>Decimal</td></tr>
+<tr><td><code>Source Currency Net Change</code></td><td>Dönem net değişimi, kaynak para biriminde; FlowField, SQL&#x27;de yok, kaynağı G/L Entry</td><td>Decimal</td></tr>
+<tr><td><code>Source Curr. Balance at Date</code></td><td>Tarih itibarıyla bakiye, kaynak para biriminde; FlowField, SQL&#x27;de yok, kaynağı G/L Entry</td><td>Decimal</td></tr>
+<tr><td><code>Entries Exists</code></td><td>Hareketi var mı; FlowField, SQL&#x27;de yok, kaynağı G/L Entry</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>G/L Account No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/01-finans.md#gl-account-source-currency">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

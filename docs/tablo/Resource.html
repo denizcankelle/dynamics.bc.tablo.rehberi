@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Resource tablosu: Kaynak kartı (kişi veya makine) | Business Central</title>
+<meta name="description" content="Business Central Resource tablosu: Kaynak kartı (kişi veya makine). 60 alanın Türkçe açıklaması ve tipi: No., Type, Name, Search Name, Name 2, Address.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Resource.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Resource", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Resource.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m11">Proje ve Kaynak</a></nav>
+<h1><code>Resource</code> tablosu</h1>
+<p>Kaynak kartı (kişi veya makine). Business Central veritabanında, Proje ve Kaynak modülünde yer alır.</p>
+<p class="not">Tablo numarası 156. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Resource$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Resource]</code>.</p>
+<p>Birincil anahtar: <code>No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Kaynak numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Type</code></td><td>Tür (0 Kişi, 1 Makine)</td><td>Enum</td></tr>
+<tr><td><code>Name</code></td><td>Ad</td><td>Text (100)</td></tr>
+<tr><td><code>Search Name</code></td><td>Arama adı</td><td>Code (100)</td></tr>
+<tr><td><code>Name 2</code></td><td>Adın devamı</td><td>Text (50)</td></tr>
+<tr><td><code>Address</code></td><td>Adres</td><td>Text (100)</td></tr>
+<tr><td><code>Address 2</code></td><td>Adresin devamı</td><td>Text (50)</td></tr>
+<tr><td><code>City</code></td><td>İl/ilçe</td><td>Text (30)</td></tr>
+<tr><td><code>Social Security No.</code></td><td>Sosyal güvenlik numarası</td><td>Text (30)</td></tr>
+<tr><td><code>Job Title</code></td><td>Görev unvanı</td><td>Text (30)</td></tr>
+<tr><td><code>Education</code></td><td>Eğitim</td><td>Text (30)</td></tr>
+<tr><td><code>Contract Class</code></td><td>Sözleşme sınıfı</td><td>Text (30)</td></tr>
+<tr><td><code>Employment Date</code></td><td>İşe giriş tarihi</td><td>Date</td></tr>
+<tr><td><code>Resource Group No.</code></td><td>Kaynak grubu numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td>1. genel boyut değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td>2. genel boyut değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Base Unit of Measure</code></td><td>Temel ölçü birimi</td><td>Code (10)</td></tr>
+<tr><td><code>Direct Unit Cost</code></td><td>Doğrudan birim maliyet (alış fiyatı)</td><td>Decimal</td></tr>
+<tr><td><code>Indirect Cost %</code></td><td>Dolaylı maliyet (%)</td><td>Decimal</td></tr>
+<tr><td><code>Unit Cost</code></td><td>Birim maliyet</td><td>Decimal</td></tr>
+<tr><td><code>Profit %</code></td><td>Kâr oranı (%)</td><td>Decimal</td></tr>
+<tr><td><code>Price/Profit Calculation</code></td><td>Fiyat/kâr hesaplama ilişkisi (0 Kâr = fiyat - maliyet, 1 Fiyat = maliyet + kâr, 2 İlişki yok)</td><td>Option</td></tr>
+<tr><td><code>Unit Price</code></td><td>Birim satış fiyatı</td><td>Decimal</td></tr>
+<tr><td><code>Vendor No.</code></td><td>Satıcı numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Last Date Modified</code></td><td>Son değişiklik tarihi</td><td>Date</td></tr>
+<tr><td><code>Comment</code></td><td>Yorum var mı; FlowField, SQL&#x27;de yok, kaynağı Comment Line</td><td>Boolean</td></tr>
+<tr><td><code>Blocked</code></td><td>Bloke</td><td>Boolean</td></tr>
+<tr><td><code>Date Filter</code></td><td>Tarih süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Date</td></tr>
+<tr><td><code>Unit of Measure Filter</code></td><td>Ölçü birimi süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (10)</td></tr>
+<tr><td><code>Capacity</code></td><td>Kapasite; FlowField, SQL&#x27;de yok, kaynağı Res. Capacity Entry</td><td>Decimal</td></tr>
+<tr><td><code>Qty. on Order (Job)</code></td><td>Projelerde siparişteki miktar; FlowField, SQL&#x27;de yok, kaynağı Job Planning Line</td><td>Decimal</td></tr>
+<tr><td><code>Qty. Quoted (Job)</code></td><td>Projelerde teklif edilen miktar; FlowField, SQL&#x27;de yok, kaynağı Job Planning Line</td><td>Decimal</td></tr>
+<tr><td><code>Usage (Qty.)</code></td><td>Kullanılan miktar; FlowField, SQL&#x27;de yok, kaynağı Res. Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Usage (Cost)</code></td><td>Kullanım maliyeti; FlowField, SQL&#x27;de yok, kaynağı Res. Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Usage (Price)</code></td><td>Kullanım fiyatı; FlowField, SQL&#x27;de yok, kaynağı Res. Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Sales (Qty.)</code></td><td>Satış miktarı; FlowField, SQL&#x27;de yok, kaynağı Res. Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Sales (Cost)</code></td><td>Satışın maliyeti; FlowField, SQL&#x27;de yok, kaynağı Res. Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Sales (Price)</code></td><td>Satış fiyatı; FlowField, SQL&#x27;de yok, kaynağı Res. Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Chargeable Filter</code></td><td>Ücretlendirilir süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Boolean</td></tr>
+<tr><td><code>Gen. Prod. Posting Group</code></td><td>Genel ürün muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Post Code</code></td><td>Posta kodu</td><td>Code (20)</td></tr>
+<tr><td><code>County</code></td><td>Bölge/eyalet</td><td>Text (30)</td></tr>
+<tr><td><code>Automatic Ext. Texts</code></td><td>Ek metinler kendiliğinden eklensin mi</td><td>Boolean</td></tr>
+<tr><td><code>No. Series</code></td><td>Numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Tax Group Code</code></td><td>Satış vergisi grubu kodu</td><td>Code (20)</td></tr>
+<tr><td><code>VAT Prod. Posting Group</code></td><td>KDV ürün muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Country/Region Code</code></td><td>Ülke/bölge kodu</td><td>Code (10)</td></tr>
+<tr><td><code>IC Partner Purch. G/L Acc. No.</code></td><td>Şirketler arası ortağın alış hesabı</td><td>Code (20)</td></tr>
+<tr><td><code>Unit Group Exists</code></td><td>Birim grubu var; FlowField, SQL&#x27;de yok, kaynağı Unit Group</td><td>Boolean</td></tr>
+<tr><td><code>Image</code></td><td>Resim (medya)</td><td>Media</td></tr>
+<tr><td><code>Privacy Blocked</code></td><td>Gizlilik nedeniyle bloke</td><td>Boolean</td></tr>
+<tr><td><code>Coupled to Dataverse</code></td><td>Dataverse ile eşlendi; FlowField, SQL&#x27;de yok, kaynağı CRM Integration Record</td><td>Boolean</td></tr>
+<tr><td><code>Qty. on Assembly Order</code></td><td>Montaj emirlerindeki miktar; FlowField, SQL&#x27;de yok, kaynağı Assembly Line</td><td>Decimal</td></tr>
+<tr><td><code>Use Time Sheet</code></td><td>Zaman çizelgesi kullan</td><td>Boolean</td></tr>
+<tr><td><code>Time Sheet Owner User ID</code></td><td>Zaman çizelgesinin sahibi</td><td>Code (50)</td></tr>
+<tr><td><code>Time Sheet Approver User ID</code></td><td>Zaman çizelgesini onaylayan</td><td>Code (50)</td></tr>
+<tr><td><code>Default Deferral Template Code</code></td><td>Varsayılan erteleme şablonu kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Qty. on Service Order</code></td><td>Servis siparişlerindeki miktar; FlowField, SQL&#x27;de yok, kaynağı Service Order Allocation</td><td>Decimal</td></tr>
+<tr><td><code>Service Zone Filter</code></td><td>Servis bölgesi süzgeci</td><td>Code (10)</td></tr>
+<tr><td><code>In Customer Zone</code></td><td>Müşterinin servis bölgesinde; FlowField, SQL&#x27;de yok, kaynağı Resource Service Zone</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>City</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>City ile eşleşir; Country/Region Code = &#x27;&#x27; iken</td></tr>
+<tr><td><code>Resource Group No.</code></td><td><a href="Resource_Group.html"><code>Resource Group</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 1</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 2</td></tr>
+<tr><td><code>Base Unit of Measure</code></td><td><a href="Unit_of_Measure.html"><code>Unit of Measure</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Vendor No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Gen. Prod. Posting Group</code></td><td><a href="Gen_Product_Posting_Group.html"><code>Gen. Product Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Post Code</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>anahtarla eşleşir; Country/Region Code = &#x27;&#x27; iken</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Tax Group Code</code></td><td><a href="Tax_Group.html"><code>Tax Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>VAT Prod. Posting Group</code></td><td><a href="VAT_Product_Posting_Group.html"><code>VAT Product Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>IC Partner Purch. G/L Acc. No.</code></td><td><a href="IC_G_L_Account.html"><code>IC G/L Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Time Sheet Owner User ID</code></td><td><a href="User_Setup.html"><code>User Setup</code></a></td><td>User ID ile eşleşir</td></tr>
+<tr><td><code>Time Sheet Approver User ID</code></td><td><a href="User_Setup.html"><code>User Setup</code></a></td><td>User ID ile eşleşir</td></tr>
+<tr><td><code>Default Deferral Template Code</code></td><td><a href="Deferral_Template.html"><code>Deferral Template</code></a></td><td>Deferral Code ile eşleşir</td></tr>
+<tr><td><code>Service Zone Filter</code></td><td><a href="Service_Zone.html"><code>Service Zone</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Sales_Line.html"><code>Sales Line</code></a>, <a href="Sales_Shipment_Line.html"><code>Sales Shipment Line</code></a>, <a href="Sales_Invoice_Line.html"><code>Sales Invoice Line</code></a>, <a href="Sales_Cr_Memo_Line.html"><code>Sales Cr.Memo Line</code></a>, <a href="Return_Receipt_Line.html"><code>Return Receipt Line</code></a>, <a href="Sales_Line_Archive.html"><code>Sales Line Archive</code></a>, <a href="Standard_Sales_Line.html"><code>Standard Sales Line</code></a>, <a href="Purchase_Line.html"><code>Purchase Line</code></a>, <a href="Purch_Rcpt_Line.html"><code>Purch. Rcpt. Line</code></a>, <a href="Purch_Inv_Line.html"><code>Purch. Inv. Line</code></a>, <a href="Purch_Cr_Memo_Line.html"><code>Purch. Cr. Memo Line</code></a>, <a href="Return_Shipment_Line.html"><code>Return Shipment Line</code></a>, <a href="Standard_Purchase_Line.html"><code>Standard Purchase Line</code></a>, <a href="Price_List_Line.html"><code>Price List Line</code></a>, <a href="Price_Worksheet_Line.html"><code>Price Worksheet Line</code></a>, <a href="Dtld_Price_Calculation_Setup.html"><code>Dtld. Price Calculation Setup</code></a>, <a href="Value_Entry.html"><code>Value Entry</code></a>, <a href="Item_Journal_Line.html"><code>Item Journal Line</code></a>, <a href="Capacity_Ledger_Entry.html"><code>Capacity Ledger Entry</code></a>, <a href="BOM_Component.html"><code>BOM Component</code></a>, <a href="Assembly_Line.html"><code>Assembly Line</code></a>, <a href="Posted_Assembly_Line.html"><code>Posted Assembly Line</code></a>, <a href="Job.html"><code>Job</code></a>, <a href="Job_Planning_Line.html"><code>Job Planning Line</code></a>, <a href="Job_Ledger_Entry.html"><code>Job Ledger Entry</code></a>, <a href="Job_Journal_Line.html"><code>Job Journal Line</code></a>, <a href="Job_Archive.html"><code>Job Archive</code></a>, <a href="Job_Planning_Line_Archive.html"><code>Job Planning Line Archive</code></a>, <a href="Res_Ledger_Entry.html"><code>Res. Ledger Entry</code></a>, <a href="Res_Journal_Line.html"><code>Res. Journal Line</code></a>, <a href="Res_Capacity_Entry.html"><code>Res. Capacity Entry</code></a>, <a href="Resource_Unit_of_Measure.html"><code>Resource Unit of Measure</code></a>, <a href="Time_Sheet_Header.html"><code>Time Sheet Header</code></a>, <a href="Time_Sheet_Detail.html"><code>Time Sheet Detail</code></a>, <a href="Time_Sheet_Header_Archive.html"><code>Time Sheet Header Archive</code></a>, <a href="Employee.html"><code>Employee</code></a>, <a href="Service_Line.html"><code>Service Line</code></a>, <a href="Service_Shipment_Line.html"><code>Service Shipment Line</code></a>, <a href="Service_Invoice_Line.html"><code>Service Invoice Line</code></a>, <a href="Service_Cr_Memo_Line.html"><code>Service Cr.Memo Line</code></a>, <a href="Service_Item.html"><code>Service Item</code></a>, <a href="Service_Ledger_Entry.html"><code>Service Ledger Entry</code></a>, <a href="Warranty_Ledger_Entry.html"><code>Warranty Ledger Entry</code></a>, <a href="Service_Order_Allocation.html"><code>Service Order Allocation</code></a>, <a href="Resource_Skill.html"><code>Resource Skill</code></a>, <a href="Extended_Text_Header.html"><code>Extended Text Header</code></a>, <a href="Extended_Text_Line.html"><code>Extended Text Line</code></a>, <a href="Comment_Line.html"><code>Comment Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/12-proje-kaynak.md#resource">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

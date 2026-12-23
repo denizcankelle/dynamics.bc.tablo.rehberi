@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Repair Status tablosu: Onarım durumları | Business Central</title>
+<meta name="description" content="Business Central Repair Status tablosu: Onarım durumları. 18 alanın Türkçe açıklaması ve tipi: Code, Description, Service Order Status, Priority, Initial, Partly Serviced.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Repair_Status.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Repair Status", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Repair_Status.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m14">Servis</a></nav>
+<h1><code>Repair Status</code> tablosu</h1>
+<p>Onarım durumları. Business Central veritabanında, Servis modülünde yer alır.</p>
+<p class="not">Tablo numarası 5927. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Repair Status$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Repair Status]</code>.</p>
+<p>Birincil anahtar: <code>Code</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Code</code></td><td>Kod</td><td>Code (10)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Service Order Status</code></td><td>Servis siparişi durumu (0 Bekliyor, 1 İşlemde, 2 Bitti, 3 Beklemede)</td><td>Enum</td></tr>
+<tr><td><code>Priority</code></td><td>Öncelik (0 Yüksek, 1 Orta-yüksek, 2 Orta-düşük, 3 Düşük)</td><td>Option</td></tr>
+<tr><td><code>Initial</code></td><td>Başlangıç durumu</td><td>Boolean</td></tr>
+<tr><td><code>Partly Serviced</code></td><td>Kısmen servis verildi</td><td>Boolean</td></tr>
+<tr><td><code>In Process</code></td><td>İşlemde</td><td>Boolean</td></tr>
+<tr><td><code>Finished</code></td><td>Bitti</td><td>Boolean</td></tr>
+<tr><td><code>Referred</code></td><td>Yönlendirildi</td><td>Boolean</td></tr>
+<tr><td><code>Spare Part Ordered</code></td><td>Yedek parça sipariş edildi</td><td>Boolean</td></tr>
+<tr><td><code>Spare Part Received</code></td><td>Yedek parça geldi</td><td>Boolean</td></tr>
+<tr><td><code>Waiting for Customer</code></td><td>Müşteri bekleniyor</td><td>Boolean</td></tr>
+<tr><td><code>Quote Finished</code></td><td>Teklif hazır</td><td>Boolean</td></tr>
+<tr><td><code>Posting Allowed</code></td><td>Kayda izin ver</td><td>Boolean</td></tr>
+<tr><td><code>Pending Status Allowed</code></td><td>Bekliyor durumuna izin ver</td><td>Boolean</td></tr>
+<tr><td><code>In Process Status Allowed</code></td><td>İşlemde durumuna izin ver</td><td>Boolean</td></tr>
+<tr><td><code>Finished Status Allowed</code></td><td>Bitti durumuna izin ver</td><td>Boolean</td></tr>
+<tr><td><code>On Hold Status Allowed</code></td><td>Beklemede durumuna izin ver</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Service_Item_Line.html"><code>Service Item Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/15-servis.md#repair-status">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

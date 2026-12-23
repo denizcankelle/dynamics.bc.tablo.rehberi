@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Service Shipment Item Line tablosu: Kaydedilmiş servis sevkiyatındaki servis ürünleri | Business Central</title>
+<meta name="description" content="Business Central Service Shipment Item Line tablosu: Kaydedilmiş servis sevkiyatındaki servis ürünleri. 52 alanın Türkçe açıklaması ve tipi: No., Line No., Service Item No., Service Item Group Code, Item No., Serial No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Service_Shipment_Item_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Service Shipment Item Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Service_Shipment_Item_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m14">Servis</a></nav>
+<h1><code>Service Shipment Item Line</code> tablosu</h1>
+<p>Kaydedilmiş servis sevkiyatındaki servis ürünleri. Business Central veritabanında, Servis modülünde yer alır.</p>
+<p class="not">Tablo numarası 5989. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Service Shipment Item Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Service Shipment Item Line]</code>.</p>
+<p>Birincil anahtar: <code>No., Line No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Numara</td><td>Code (20)</td></tr>
+<tr><td><code>Line No.</code></td><td>Satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Service Item No.</code></td><td>Servis ürünü numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Service Item Group Code</code></td><td>Servis ürünü grubu kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Item No.</code></td><td>Stok numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Serial No.</code></td><td>Seri numarası</td><td>Code (50)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Description 2</code></td><td>Açıklamanın devamı</td><td>Text (50)</td></tr>
+<tr><td><code>Priority</code></td><td>Öncelik (0 Düşük, 1 Orta, 2 Yüksek)</td><td>Option</td></tr>
+<tr><td><code>Response Time (Hours)</code></td><td>Yanıt süresi (saat)</td><td>Decimal</td></tr>
+<tr><td><code>Response Date</code></td><td>Yanıt tarihi</td><td>Date</td></tr>
+<tr><td><code>Response Time</code></td><td>Yanıt saati</td><td>Time</td></tr>
+<tr><td><code>Starting Date</code></td><td>Başlangıç tarihi</td><td>Date</td></tr>
+<tr><td><code>Starting Time</code></td><td>Başlangıç saati</td><td>Time</td></tr>
+<tr><td><code>Finishing Date</code></td><td>Bitiş tarihi</td><td>Date</td></tr>
+<tr><td><code>Finishing Time</code></td><td>Bitiş saati</td><td>Time</td></tr>
+<tr><td><code>Service Shelf No.</code></td><td>Servis rafı numarası</td><td>Code (10)</td></tr>
+<tr><td><code>Warranty Starting Date (Parts)</code></td><td>Parça garantisi başlangıcı</td><td>Date</td></tr>
+<tr><td><code>Warranty Ending Date (Parts)</code></td><td>Parça garantisi bitişi</td><td>Date</td></tr>
+<tr><td><code>Warranty</code></td><td>Garanti</td><td>Boolean</td></tr>
+<tr><td><code>Warranty % (Parts)</code></td><td>Parça garantisi oranı (%)</td><td>Decimal</td></tr>
+<tr><td><code>Warranty % (Labor)</code></td><td>İşçilik garantisi oranı (%)</td><td>Decimal</td></tr>
+<tr><td><code>Warranty Starting Date (Labor)</code></td><td>İşçilik garantisi başlangıcı</td><td>Date</td></tr>
+<tr><td><code>Warranty Ending Date (Labor)</code></td><td>İşçilik garantisi bitişi</td><td>Date</td></tr>
+<tr><td><code>Contract No.</code></td><td>Sözleşme numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Location of Service Item</code></td><td>Servis ürününün bulunduğu yer; FlowField, SQL&#x27;de yok, kaynağı Service Item</td><td>Text (30)</td></tr>
+<tr><td><code>Loaner No.</code></td><td>Ödünç ürün numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Vendor No.</code></td><td>Satıcı numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Vendor Item No.</code></td><td>Satıcının ürün numarası</td><td>Text (50)</td></tr>
+<tr><td><code>Fault Reason Code</code></td><td>Arıza nedeni kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Service Price Group Code</code></td><td>Servis fiyat grubu kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Fault Area Code</code></td><td>Arıza bölgesi kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Symptom Code</code></td><td>Belirti kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Fault Code</code></td><td>Arıza kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Resolution Code</code></td><td>Çözüm kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Fault Comment</code></td><td>Arıza yorumu var; FlowField, SQL&#x27;de yok, kaynağı Service Comment Line</td><td>Boolean</td></tr>
+<tr><td><code>Resolution Comment</code></td><td>Çözüm yorumu var; FlowField, SQL&#x27;de yok, kaynağı Service Comment Line</td><td>Boolean</td></tr>
+<tr><td><code>Accessory Comment</code></td><td>Aksesuar yorumu var; FlowField, SQL&#x27;de yok, kaynağı Service Comment Line</td><td>Boolean</td></tr>
+<tr><td><code>Variant Code</code></td><td>Varyant kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Actual Response Time (Hours)</code></td><td>Gerçekleşen yanıt süresi (saat)</td><td>Decimal</td></tr>
+<tr><td><code>Service Price Adjmt. Gr. Code</code></td><td>Servis fiyat düzeltme grubu kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Adjustment Type</code></td><td>Fiyat düzeltme türü (0 Sabit, 1 En çok, 2 En az)</td><td>Option</td></tr>
+<tr><td><code>Base Amount to Adjust</code></td><td>Düzeltilecek matrah</td><td>Decimal</td></tr>
+<tr><td><code>No. of Active/Finished Allocs</code></td><td>Etkin veya biten atama sayısı; FlowField, SQL&#x27;de yok, kaynağı Service Order Allocation</td><td>Integer</td></tr>
+<tr><td><code>Ship-to Code</code></td><td>Sevk adresi kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Customer No.</code></td><td>Müşteri numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Date Filter</code></td><td>Tarih süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Date</td></tr>
+<tr><td><code>Resource Filter</code></td><td>Kaynak süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (20)</td></tr>
+<tr><td><code>Allocation Date Filter</code></td><td>Atama tarihi süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Date</td></tr>
+<tr><td><code>Resource Group Filter</code></td><td>Kaynak grubu süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (20)</td></tr>
+<tr><td><code>Responsibility Center</code></td><td>Sorumluluk merkezi</td><td>Code (10)</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td>Boyut kümesi numarası</td><td>Integer</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td><a href="Service_Shipment_Header.html"><code>Service Shipment Header</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Service Item No.</code></td><td><a href="Service_Item.html"><code>Service Item</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Service Item Group Code</code></td><td><a href="Service_Item_Group.html"><code>Service Item Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Item No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Service Shelf No.</code></td><td><a href="Service_Shelf.html"><code>Service Shelf</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Contract No.</code></td><td><a href="Service_Contract_Header.html"><code>Service Contract Header</code></a></td><td>Contract No. ile eşleşir</td></tr>
+<tr><td><code>Loaner No.</code></td><td><a href="Loaner.html"><code>Loaner</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Vendor No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Fault Reason Code</code></td><td><a href="Fault_Reason_Code.html"><code>Fault Reason Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Service Price Group Code</code></td><td><a href="Service_Price_Group.html"><code>Service Price Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Fault Area Code</code></td><td><a href="Fault_Area.html"><code>Fault Area</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Symptom Code</code></td><td><a href="Symptom_Code.html"><code>Symptom Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Fault Code</code></td><td><a href="Fault_Code.html"><code>Fault Code</code></a></td><td>Code ile eşleşir; Fault Area Code = Fault Area Code; Symptom Code = Symptom Code</td></tr>
+<tr><td><code>Resolution Code</code></td><td><a href="Resolution_Code.html"><code>Resolution Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Variant Code</code></td><td><a href="Item_Variant.html"><code>Item Variant</code></a></td><td>Code ile eşleşir; Item No. = Item No.</td></tr>
+<tr><td><code>Service Price Adjmt. Gr. Code</code></td><td><a href="Service_Price_Adjustment_Group.html"><code>Service Price Adjustment Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Ship-to Code</code></td><td><a href="Ship_to_Address.html"><code>Ship-to Address</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Customer No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Responsibility Center</code></td><td><a href="Responsibility_Center.html"><code>Responsibility Center</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Dimension Set ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/15-servis.md#service-shipment-item-line">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

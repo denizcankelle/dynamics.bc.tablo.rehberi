@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Manufacturing Setup tablosu: Üretim kurulumu (tek satır) | Business Central</title>
+<meta name="description" content="Business Central Manufacturing Setup tablosu: Üretim kurulumu (tek satır). 27 alanın Türkçe açıklaması ve tipi: Primary Key, Normal Starting Time, Normal Ending Time, Doc. No. Is Prod. Order No., Cost Incl. Setup, Dynamic Low-Level Code.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Manufacturing_Setup.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Manufacturing Setup", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Manufacturing_Setup.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m9">Üretim ve Montaj</a></nav>
+<h1><code>Manufacturing Setup</code> tablosu</h1>
+<p>Üretim kurulumu (tek satır). Business Central veritabanında, Üretim ve Montaj modülünde yer alır.</p>
+<p class="not">Tablo numarası 99000765. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Manufacturing Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Manufacturing Setup]</code>.</p>
+<p class="not">Tablodaki 36 alandan öne çıkan 27 alan listelenir.</p>
+<p>Birincil anahtar: <code>Primary Key</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Primary Key</code></td><td>Birincil anahtar (tabloda tek satır vardır, değeri boştur)</td><td>Code (10)</td></tr>
+<tr><td><code>Normal Starting Time</code></td><td>Olağan başlangıç saati</td><td>Time</td></tr>
+<tr><td><code>Normal Ending Time</code></td><td>Olağan bitiş saati</td><td>Time</td></tr>
+<tr><td><code>Doc. No. Is Prod. Order No.</code></td><td>Belge numarası üretim emri numarasıdır</td><td>Boolean</td></tr>
+<tr><td><code>Cost Incl. Setup</code></td><td>Maliyete hazırlık dahil</td><td>Boolean</td></tr>
+<tr><td><code>Dynamic Low-Level Code</code></td><td>Ürün ağacı düzeyini anında hesapla</td><td>Boolean</td></tr>
+<tr><td><code>Planning Warning</code></td><td>Planlama uyarısı</td><td>Boolean</td></tr>
+<tr><td><code>Simulated Order Nos.</code></td><td>Benzetim emri numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Planned Order Nos.</code></td><td>Planlanan emir numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Firm Planned Order Nos.</code></td><td>Kesin planlanan emir numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Released Order Nos.</code></td><td>Serbest emir numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Work Center Nos.</code></td><td>İş merkezi numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Machine Center Nos.</code></td><td>Makine numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Production BOM Nos.</code></td><td>Üretim ürün ağacı numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Routing Nos.</code></td><td>Rota numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Current Production Forecast</code></td><td>Geçerli üretim tahmini; kaldırılacak</td><td>Code (10)</td></tr>
+<tr><td><code>Use Forecast on Variants</code></td><td>Tahmini varyant bazında kullan; kaldırılacak</td><td>Boolean</td></tr>
+<tr><td><code>Use Forecast on Locations</code></td><td>Tahmini lokasyon bazında kullan; kaldırılacak</td><td>Boolean</td></tr>
+<tr><td><code>Combined MPS/MRP Calculation</code></td><td>Ana plan ve malzeme planını birlikte hesapla; kaldırılacak</td><td>Boolean</td></tr>
+<tr><td><code>Components at Location</code></td><td>Bileşenlerin bulunduğu lokasyon</td><td>Code (10)</td></tr>
+<tr><td><code>Default Dampener Period</code></td><td>Varsayılan küçük değişiklik süresi; kaldırılacak</td><td>DateFormula</td></tr>
+<tr><td><code>Default Dampener %</code></td><td>Varsayılan küçük değişiklik eşiği (%); kaldırılacak</td><td>Decimal</td></tr>
+<tr><td><code>Default Safety Lead Time</code></td><td>Varsayılan güvenlik süresi; kaldırılacak</td><td>DateFormula</td></tr>
+<tr><td><code>Blank Overflow Level</code></td><td>Boş taşma düzeyinin anlamı (0 Varsayılan hesaba izin ver, 1 Yalnızca stok değerleri); kaldırılacak</td><td>Option</td></tr>
+<tr><td><code>Show Capacity In</code></td><td>Kapasite gösterim birimi</td><td>Code (10)</td></tr>
+<tr><td><code>Manual Scheduling</code></td><td>Elle çizelgeleme</td><td>Boolean</td></tr>
+<tr><td><code>Default Flushing Method</code></td><td>Varsayılan otomatik sarf yöntemi (0 Elle, 1 İleri, 2 Geri, 3 Toplama ve ileri, 4 Toplama ve geri, 6 Toplama ve elle)</td><td>Enum</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Simulated Order Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Planned Order Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Firm Planned Order Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Released Order Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Work Center Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Machine Center Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Production BOM Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Routing Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Current Production Forecast</code></td><td><a href="Production_Forecast_Name.html"><code>Production Forecast Name</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>Components at Location</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Show Capacity In</code></td><td><a href="Capacity_Unit_of_Measure.html"><code>Capacity Unit of Measure</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/10-uretim.md#manufacturing-setup">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

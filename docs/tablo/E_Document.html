@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>E-Document tablosu: E-belgeler: gönderilen ve alınan elektronik faturalar | Business Central</title>
+<meta name="description" content="Business Central E-Document tablosu: E-belgeler: gönderilen ve alınan elektronik faturalar. 42 alanın Türkçe açıklaması ve tipi: Entry No, Document Record ID, Bill-to/Pay-to No., Bill-to/Pay-to Name, Document No., Document Type.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/E_Document.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "E-Document", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/E_Document.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m21">Elektronik Belge</a></nav>
+<h1><code>E-Document</code> tablosu</h1>
+<p>E-belgeler: gönderilen ve alınan elektronik faturalar. Business Central veritabanında, Elektronik Belge modülünde yer alır.</p>
+<p class="not">Tablo numarası 6121. SQL adı: <code>[ŞİRKET ADI$E-Document$e1d97edc-c239-46b4-8d84-6368bdf67c8b]</code> (E-Document Core uygulaması).</p>
+<p class="not">E-Document Core uygulamasının tablosudur. Türkiye&#x27;deki e-Fatura çözümleri çoğunlukla iş ortağı eklentisidir ve kendi tablolarını kullanır.</p>
+<p class="not">Tablodaki 45 alandan öne çıkan 42 alan listelenir.</p>
+<p>Birincil anahtar: <code>Entry No</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Entry No</code></td><td>Kayıt numarası</td><td>Integer</td></tr>
+<tr><td><code>Document Record ID</code></td><td>Belgenin RecordID değeri</td><td>RecordId</td></tr>
+<tr><td><code>Bill-to/Pay-to No.</code></td><td>Fatura kesilen müşteri veya ödeme yapılacak satıcı numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Bill-to/Pay-to Name</code></td><td>Fatura kesilen müşteri veya ödeme yapılacak satıcı adı</td><td>Text (100)</td></tr>
+<tr><td><code>Document No.</code></td><td>Belge numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Document Type</code></td><td>Belge türü</td><td>Enum</td></tr>
+<tr><td><code>Document Date</code></td><td>Belge tarihi</td><td>Date</td></tr>
+<tr><td><code>Due Date</code></td><td>Vade tarihi</td><td>Date</td></tr>
+<tr><td><code>Amount Incl. VAT</code></td><td>KDV dahil tutar</td><td>Decimal</td></tr>
+<tr><td><code>Amount Excl. VAT</code></td><td>KDV hariç tutar</td><td>Decimal</td></tr>
+<tr><td><code>Index In Batch</code></td><td>Toplu gönderimdeki sıra</td><td>Integer</td></tr>
+<tr><td><code>Order No.</code></td><td>Sipariş numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Posting Date</code></td><td>Kayıt (muhasebeleştirme) tarihi</td><td>Date</td></tr>
+<tr><td><code>Direction</code></td><td>Yön (0 Giden, 1 Gelen)</td><td>Enum</td></tr>
+<tr><td><code>Incoming E-Document No.</code></td><td>Gelen e-belge numarası</td><td>Text (50)</td></tr>
+<tr><td><code>Table ID</code></td><td>Tablo numarası</td><td>Integer</td></tr>
+<tr><td><code>Table Name</code></td><td>Tablo adı; FlowField, SQL&#x27;de yok, kaynağı AllObjWithCaption</td><td>Text (250)</td></tr>
+<tr><td><code>Status</code></td><td>Durum (0 Sürüyor, 1 İşlendi, 2 Hata, 3 İptal edildi)</td><td>Enum</td></tr>
+<tr><td><code>Document Sending Profile</code></td><td>Belge gönderme profili</td><td>Code (20)</td></tr>
+<tr><td><code>Source Type</code></td><td>Kaynak türü (0 Müşteri, 1 Satıcı, 2 Lokasyon, 3 Şirket)</td><td>Enum</td></tr>
+<tr><td><code>Data Exch. Def. Code</code></td><td>Veri alışverişi tanımı kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Receiving Company VAT Reg. No.</code></td><td>Alıcı şirketin vergi numarası</td><td>Text (20)</td></tr>
+<tr><td><code>Receiving Company GLN</code></td><td>Alıcı şirketin GLN&#x27;i</td><td>Code (13)</td></tr>
+<tr><td><code>Receiving Company Name</code></td><td>Alıcı şirketin adı</td><td>Text (150)</td></tr>
+<tr><td><code>Receiving Company Address</code></td><td>Alıcı şirketin adresi</td><td>Text (200)</td></tr>
+<tr><td><code>Currency Code</code></td><td>Para birimi kodu (boş: yerel para birimi)</td><td>Code (10)</td></tr>
+<tr><td><code>Workflow Code</code></td><td>İş akışı kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Workflow Step Instance ID</code></td><td>İş akışı adımı örneği (GUID)</td><td>Guid</td></tr>
+<tr><td><code>Job Queue Entry ID</code></td><td>İş kuyruğu kaydı</td><td>Guid</td></tr>
+<tr><td><code>Journal Line System ID</code></td><td>Oluşan günlük satırının SystemId değeri</td><td>Guid</td></tr>
+<tr><td><code>Receiving Company Id</code></td><td>Alıcı şirketin hizmetteki kimliği</td><td>Text (250)</td></tr>
+<tr><td><code>Unstructured Data Entry No.</code></td><td>Özgün dosyanın (PDF) veri kaydı numarası</td><td>Integer</td></tr>
+<tr><td><code>Structured Data Entry No.</code></td><td>Yapısal verinin (XML) veri kaydı numarası</td><td>Integer</td></tr>
+<tr><td><code>Service</code></td><td>E-belge hizmeti kodu</td><td>Code (20)</td></tr>
+<tr><td><code>File Name</code></td><td>Dosya adı</td><td>Text (256)</td></tr>
+<tr><td><code>Service Integration</code></td><td>Hizmet bağlantısı</td><td>Enum</td></tr>
+<tr><td><code>Source Details</code></td><td>Kaynak ayrıntısı</td><td>Text (2048)</td></tr>
+<tr><td><code>Additional Source Details</code></td><td>Ek kaynak ayrıntısı</td><td>Text (2048)</td></tr>
+<tr><td><code>Import Processing Status</code></td><td>İçe alma aşaması (0 İşlenmedi, 1 Okunabilir, 2 Taslağa hazır, 3 Taslak hazır, 4 İşlendi); FlowField, SQL&#x27;de yok, kaynağı E-Document Service Status</td><td>Enum</td></tr>
+<tr><td><code>Receiving Company Reg. No.</code></td><td>Alıcı şirketin sicil numarası</td><td>Text (20)</td></tr>
+<tr><td><code>Clearance Date</code></td><td>Vergi idaresi onay zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Last Clearance Request Time</code></td><td>Son onay isteği zamanı</td><td>DateTime</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Document Sending Profile</code></td><td><a href="Document_Sending_Profile.html"><code>Document Sending Profile</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Data Exch. Def. Code</code></td><td><a href="Data_Exch_Def.html"><code>Data Exch. Def</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Workflow Code</code></td><td><a href="Workflow.html"><code>Workflow</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Job Queue Entry ID</code></td><td><a href="Job_Queue_Entry.html"><code>Job Queue Entry</code></a></td><td>ID ile eşleşir</td></tr>
+<tr><td><code>Unstructured Data Entry No.</code></td><td><a href="E_Doc_Data_Storage.html"><code>E-Doc. Data Storage</code></a></td><td>Entry No. ile eşleşir</td></tr>
+<tr><td><code>Structured Data Entry No.</code></td><td><a href="E_Doc_Data_Storage.html"><code>E-Doc. Data Storage</code></a></td><td>Entry No. ile eşleşir</td></tr>
+<tr><td><code>Service</code></td><td><a href="E_Document_Service.html"><code>E-Document Service</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Document_Attachment.html"><code>Document Attachment</code></a>, <a href="E_Document_Service_Status.html"><code>E-Document Service Status</code></a>, <a href="E_Document_Log.html"><code>E-Document Log</code></a>, <a href="E_Document_Integration_Log.html"><code>E-Document Integration Log</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/22-e-belge.md#e-document">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

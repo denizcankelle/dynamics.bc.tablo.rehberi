@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Employee tablosu: Çalışan kartı | Business Central</title>
+<meta name="description" content="Business Central Employee tablosu: Çalışan kartı. 78 alanın Türkçe açıklaması ve tipi: No., First Name, Middle Name, Last Name, Initials, Job Title.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Employee.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Employee", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Employee.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m13">İnsan Kaynakları</a></nav>
+<h1><code>Employee</code> tablosu</h1>
+<p>Çalışan kartı. Business Central veritabanında, İnsan Kaynakları modülünde yer alır.</p>
+<p class="not">Tablo numarası 5200. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Employee$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Employee]</code>.</p>
+<p>Birincil anahtar: <code>No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Çalışan numarası</td><td>Code (20)</td></tr>
+<tr><td><code>First Name</code></td><td>Ad</td><td>Text (30)</td></tr>
+<tr><td><code>Middle Name</code></td><td>İkinci ad</td><td>Text (30)</td></tr>
+<tr><td><code>Last Name</code></td><td>Soyadı</td><td>Text (30)</td></tr>
+<tr><td><code>Initials</code></td><td>Baş harfler</td><td>Text (30)</td></tr>
+<tr><td><code>Job Title</code></td><td>Görev unvanı</td><td>Text (30)</td></tr>
+<tr><td><code>Search Name</code></td><td>Arama adı</td><td>Code (250)</td></tr>
+<tr><td><code>Address</code></td><td>Adres</td><td>Text (100)</td></tr>
+<tr><td><code>Address 2</code></td><td>Adresin devamı</td><td>Text (50)</td></tr>
+<tr><td><code>City</code></td><td>İl/ilçe</td><td>Text (30)</td></tr>
+<tr><td><code>Post Code</code></td><td>Posta kodu</td><td>Code (20)</td></tr>
+<tr><td><code>County</code></td><td>Bölge/eyalet</td><td>Text (30)</td></tr>
+<tr><td><code>Phone No.</code></td><td>Telefon</td><td>Text (30)</td></tr>
+<tr><td><code>Mobile Phone No.</code></td><td>Cep telefonu</td><td>Text (30)</td></tr>
+<tr><td><code>E-Mail</code></td><td>E-posta</td><td>Text (80)</td></tr>
+<tr><td><code>Alt. Address Code</code></td><td>Alternatif adres kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Alt. Address Start Date</code></td><td>Alternatif adres başlangıcı</td><td>Date</td></tr>
+<tr><td><code>Alt. Address End Date</code></td><td>Alternatif adres bitişi</td><td>Date</td></tr>
+<tr><td><code>Birth Date</code></td><td>Doğum tarihi</td><td>Date</td></tr>
+<tr><td><code>Social Security No.</code></td><td>Sosyal güvenlik numarası</td><td>Text (30)</td></tr>
+<tr><td><code>Union Code</code></td><td>Sendika kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Union Membership No.</code></td><td>Sendika üyelik numarası</td><td>Text (30)</td></tr>
+<tr><td><code>Gender</code></td><td>Cinsiyet (0 boş, 1 Kadın, 2 Erkek, 3 İkili olmayan, 4 Kendi tanımladığı, 5 Belirtmek istemiyor)</td><td>Enum</td></tr>
+<tr><td><code>Country/Region Code</code></td><td>Ülke/bölge kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Manager No.</code></td><td>Yöneticinin çalışan numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Emplymt. Contract Code</code></td><td>İş sözleşmesi kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Statistics Group Code</code></td><td>İstatistik grubu kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Employment Date</code></td><td>İşe giriş tarihi</td><td>Date</td></tr>
+<tr><td><code>Status</code></td><td>Durum (0 Etkin, 1 Etkin değil, 2 İşten çıktı)</td><td>Enum</td></tr>
+<tr><td><code>Inactive Date</code></td><td>Pasif olduğu tarih</td><td>Date</td></tr>
+<tr><td><code>Cause of Inactivity Code</code></td><td>Pasiflik nedeni kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Termination Date</code></td><td>İşten çıkış tarihi</td><td>Date</td></tr>
+<tr><td><code>Grounds for Term. Code</code></td><td>İşten çıkış nedeni kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td>1. genel boyut değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td>2. genel boyut değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Resource No.</code></td><td>Kaynak numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Comment</code></td><td>Yorum var mı; FlowField, SQL&#x27;de yok, kaynağı Human Resource Comment Line</td><td>Boolean</td></tr>
+<tr><td><code>Last Date Modified</code></td><td>Son değişiklik tarihi</td><td>Date</td></tr>
+<tr><td><code>Date Filter</code></td><td>Tarih süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Date</td></tr>
+<tr><td><code>Global Dimension 1 Filter</code></td><td>1. genel boyut süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 2 Filter</code></td><td>2. genel boyut süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (20)</td></tr>
+<tr><td><code>Cause of Absence Filter</code></td><td>Devamsızlık nedeni süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (10)</td></tr>
+<tr><td><code>Total Absence (Base)</code></td><td>Toplam devamsızlık (temel birimde); FlowField, SQL&#x27;de yok, kaynağı Employee Absence</td><td>Decimal</td></tr>
+<tr><td><code>Extension</code></td><td>Dahili telefon</td><td>Text (30)</td></tr>
+<tr><td><code>Employee No. Filter</code></td><td>Çalışan numarası süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (20)</td></tr>
+<tr><td><code>Pager</code></td><td>Çağrı cihazı</td><td>Text (30)</td></tr>
+<tr><td><code>Fax No.</code></td><td>Faks</td><td>Text (30)</td></tr>
+<tr><td><code>Company E-Mail</code></td><td>Şirket e-postası</td><td>Text (80)</td></tr>
+<tr><td><code>Title</code></td><td>Unvan</td><td>Text (30)</td></tr>
+<tr><td><code>Salespers./Purch. Code</code></td><td>Satış veya satınalma temsilcisi kodu</td><td>Code (20)</td></tr>
+<tr><td><code>No. Series</code></td><td>Numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Last Modified Date Time</code></td><td>Son değişiklik tarihi ve saati</td><td>DateTime</td></tr>
+<tr><td><code>Employee Posting Group</code></td><td>Çalışan muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Bank Branch No.</code></td><td>Banka şube kodu</td><td>Text (20)</td></tr>
+<tr><td><code>Bank Account No.</code></td><td>Banka hesap numarası</td><td>Text (30)</td></tr>
+<tr><td><code>IBAN</code></td><td>IBAN</td><td>Code (50)</td></tr>
+<tr><td><code>Balance</code></td><td>Bakiye; FlowField, SQL&#x27;de yok, kaynağı Detailed Employee Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>SWIFT Code</code></td><td>SWIFT kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Balance (LCY)</code></td><td>Bakiye, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Detailed Employee Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Currency Code</code></td><td>Para birimi kodu (boş: yerel para birimi)</td><td>Code (10)</td></tr>
+<tr><td><code>Application Method</code></td><td>Kapama yöntemi (0 Elle, 1 En eskiyi kapat)</td><td>Enum</td></tr>
+<tr><td><code>Currency Filter</code></td><td>Para birimi süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (10)</td></tr>
+<tr><td><code>Engagement Type</code></td><td>Çalışma ilişkisi türü (0 Tam zamanlı, 1 Yarı zamanlı, 2 Geçici)</td><td>Enum</td></tr>
+<tr><td><code>Collective Bargain. Agmt. Info</code></td><td>Toplu iş sözleşmesi bilgisi</td><td>Boolean</td></tr>
+<tr><td><code>Board Member</code></td><td>Yönetim kurulu üyesi</td><td>Boolean</td></tr>
+<tr><td><code>Manager Role</code></td><td>Yöneticilik görevi</td><td>Boolean</td></tr>
+<tr><td><code>Payroll</code></td><td>Bordro ücreti</td><td>Decimal</td></tr>
+<tr><td><code>Payroll Currency Code</code></td><td>Bordro para birimi kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Payroll (LCY)</code></td><td>Bordro ücreti, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Payroll Currency Factor</code></td><td>Bordro kur çarpanı</td><td>Decimal</td></tr>
+<tr><td><code>Nationality</code></td><td>Uyruk</td><td>Code (20)</td></tr>
+<tr><td><code>Working Type</code></td><td>Çalışma biçimi (0 Hafta, 1 Ay, 2 Yıl)</td><td>Enum</td></tr>
+<tr><td><code>Working Hours</code></td><td>Çalışma saati</td><td>Decimal</td></tr>
+<tr><td><code>Image</code></td><td>Resim (medya)</td><td>Media</td></tr>
+<tr><td><code>Privacy Blocked</code></td><td>Gizlilik nedeniyle bloke</td><td>Boolean</td></tr>
+<tr><td><code>Allow Multiple Posting Groups</code></td><td>Birden çok muhasebe grubuna izin ver</td><td>Boolean</td></tr>
+<tr><td><code>Cost Center Code</code></td><td>Maliyet merkezi kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Cost Object Code</code></td><td>Maliyet nesnesi kodu</td><td>Code (20)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>City</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>City ile eşleşir; Country/Region Code = &#x27;&#x27; iken</td></tr>
+<tr><td><code>Post Code</code></td><td><a href="Post_Code.html"><code>Post Code</code></a></td><td>anahtarla eşleşir; Country/Region Code = &#x27;&#x27; iken</td></tr>
+<tr><td><code>Alt. Address Code</code></td><td><a href="Alternative_Address.html"><code>Alternative Address</code></a></td><td>Code ile eşleşir; Employee No. = No.</td></tr>
+<tr><td><code>Union Code</code></td><td><a href="Union.html"><code>Union</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Manager No.</code></td><td><a href="Employee.html"><code>Employee</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Emplymt. Contract Code</code></td><td><a href="Employment_Contract.html"><code>Employment Contract</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Statistics Group Code</code></td><td><a href="Employee_Statistics_Group.html"><code>Employee Statistics Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Cause of Inactivity Code</code></td><td><a href="Cause_of_Inactivity.html"><code>Cause of Inactivity</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Grounds for Term. Code</code></td><td><a href="Grounds_for_Termination.html"><code>Grounds for Termination</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 1</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 2</td></tr>
+<tr><td><code>Resource No.</code></td><td><a href="Resource.html"><code>Resource</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Salespers./Purch. Code</code></td><td><a href="Salesperson_Purchaser.html"><code>Salesperson/Purchaser</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Employee Posting Group</code></td><td><a href="Employee_Posting_Group.html"><code>Employee Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>SWIFT Code</code></td><td><a href="SWIFT_Code.html"><code>SWIFT Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Payroll Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Cost Center Code</code></td><td><a href="Cost_Center.html"><code>Cost Center</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Cost Object Code</code></td><td><a href="Cost_Object.html"><code>Cost Object</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="G_L_Entry.html"><code>G/L Entry</code></a>, <a href="Gen_Journal_Line.html"><code>Gen. Journal Line</code></a>, <a href="Posted_Gen_Journal_Line.html"><code>Posted Gen. Journal Line</code></a>, <a href="Reversal_Entry.html"><code>Reversal Entry</code></a>, <a href="Default_Dimension.html"><code>Default Dimension</code></a>, <a href="Bank_Account_Ledger_Entry.html"><code>Bank Account Ledger Entry</code></a>, <a href="Bank_Acc_Reconciliation_Line.html"><code>Bank Acc. Reconciliation Line</code></a>, <a href="Phys_Invt_Order_Header.html"><code>Phys. Invt. Order Header</code></a>, <a href="Phys_Invt_Record_Header.html"><code>Phys. Invt. Record Header</code></a>, <a href="Phys_Invt_Record_Line.html"><code>Phys. Invt. Record Line</code></a>, <a href="Fixed_Asset.html"><code>Fixed Asset</code></a>, <a href="Employee_Ledger_Entry.html"><code>Employee Ledger Entry</code></a>, <a href="Detailed_Employee_Ledger_Entry.html"><code>Detailed Employee Ledger Entry</code></a>, <a href="Alternative_Address.html"><code>Alternative Address</code></a>, <a href="Employee_Absence.html"><code>Employee Absence</code></a>, <a href="Employee_Qualification.html"><code>Employee Qualification</code></a>, <a href="Employee_Relative.html"><code>Employee Relative</code></a>, <a href="Misc_Article_Information.html"><code>Misc. Article Information</code></a>, <a href="Confidential_Information.html"><code>Confidential Information</code></a>, <a href="Human_Resource_Comment_Line.html"><code>Human Resource Comment Line</code></a>, <a href="Employee_Templ_.html"><code>Employee Templ.</code></a>, <a href="Contact_Business_Relation.html"><code>Contact Business Relation</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/14-insan-kaynaklari.md#employee">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

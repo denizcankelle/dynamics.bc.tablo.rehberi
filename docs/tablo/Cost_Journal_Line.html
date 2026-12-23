@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cost Journal Line tablosu: Kaydedilmemiş maliyet günlüğü satırları | Business Central</title>
+<meta name="description" content="Business Central Cost Journal Line tablosu: Kaydedilmemiş maliyet günlüğü satırları. 28 alanın Türkçe açıklaması ve tipi: Journal Template Name, Line No., Cost Type No., Posting Date, Document No., Description.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Cost_Journal_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Cost Journal Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Cost_Journal_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m17">Maliyet Muhasebesi ve Nakit Akışı</a></nav>
+<h1><code>Cost Journal Line</code> tablosu</h1>
+<p>Kaydedilmemiş maliyet günlüğü satırları. Business Central veritabanında, Maliyet Muhasebesi ve Nakit Akışı modülünde yer alır.</p>
+<p class="not">Tablo numarası 1101. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Cost Journal Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Cost Journal Line]</code>.</p>
+<p>Birincil anahtar: <code>Journal Template Name, Journal Batch Name, Line No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Journal Template Name</code></td><td>Günlük şablonu adı</td><td>Code (10)</td></tr>
+<tr><td><code>Line No.</code></td><td>Satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Cost Type No.</code></td><td>Maliyet türü numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Posting Date</code></td><td>Kayıt (muhasebeleştirme) tarihi</td><td>Date</td></tr>
+<tr><td><code>Document No.</code></td><td>Belge numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Journal Batch Name</code></td><td>Günlük grubu adı</td><td>Code (10)</td></tr>
+<tr><td><code>Bal. Cost Type No.</code></td><td>Karşı maliyet türü numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Amount</code></td><td>Tutar</td><td>Decimal</td></tr>
+<tr><td><code>Balance</code></td><td>Bakiye</td><td>Decimal</td></tr>
+<tr><td><code>Debit Amount</code></td><td>Borç tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Credit Amount</code></td><td>Alacak tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Cost Center Code</code></td><td>Maliyet merkezi kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Cost Object Code</code></td><td>Maliyet nesnesi kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Bal. Cost Center Code</code></td><td>Karşı maliyet merkezi kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Bal. Cost Object Code</code></td><td>Karşı maliyet nesnesi kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Reason Code</code></td><td>Neden kodu</td><td>Code (10)</td></tr>
+<tr><td><code>G/L Entry No.</code></td><td>Muhasebe kaydı numarası</td><td>Integer</td></tr>
+<tr><td><code>Source Code</code></td><td>Kaynak kodu</td><td>Code (10)</td></tr>
+<tr><td><code>System-Created Entry</code></td><td>Sistem tarafından oluşturuldu</td><td>Boolean</td></tr>
+<tr><td><code>Cost Entry No.</code></td><td>Maliyet hareketi numarası</td><td>Integer</td></tr>
+<tr><td><code>Allocated</code></td><td>Dağıtıldı</td><td>Boolean</td></tr>
+<tr><td><code>Allocation Description</code></td><td>Dağıtım açıklaması</td><td>Text (80)</td></tr>
+<tr><td><code>Allocation ID</code></td><td>Dağıtım kaynağı numarası</td><td>Code (10)</td></tr>
+<tr><td><code>Additional-Currency Amount</code></td><td>Tutar, ek raporlama para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Add.-Currency Debit Amount</code></td><td>Borç tutarı, ek raporlama para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Add.-Currency Credit Amount</code></td><td>Alacak tutarı, ek raporlama para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Budget Name</code></td><td>Bütçe adı</td><td>Code (10)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Journal Template Name</code></td><td><a href="Cost_Journal_Template.html"><code>Cost Journal Template</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>Cost Type No.</code></td><td><a href="Cost_Type.html"><code>Cost Type</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Journal Batch Name</code></td><td><a href="Cost_Journal_Batch.html"><code>Cost Journal Batch</code></a></td><td>Name ile eşleşir; Journal Template Name = Journal Template Name</td></tr>
+<tr><td><code>Bal. Cost Type No.</code></td><td><a href="Cost_Type.html"><code>Cost Type</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Cost Center Code</code></td><td><a href="Cost_Center.html"><code>Cost Center</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Cost Object Code</code></td><td><a href="Cost_Object.html"><code>Cost Object</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Bal. Cost Center Code</code></td><td><a href="Cost_Center.html"><code>Cost Center</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Bal. Cost Object Code</code></td><td><a href="Cost_Object.html"><code>Cost Object</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Reason Code</code></td><td><a href="Reason_Code.html"><code>Reason Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>G/L Entry No.</code></td><td><a href="G_L_Entry.html"><code>G/L Entry</code></a></td><td>Entry No. ile eşleşir</td></tr>
+<tr><td><code>Source Code</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/18-maliyet-nakit.md#cost-journal-line">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

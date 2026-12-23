@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Data Exch. Column Def tablosu: Dosya sütunlarının tanımı | Business Central</title>
+<meta name="description" content="Business Central Data Exch. Column Def tablosu: Dosya sütunlarının tanımı. 19 alanın Türkçe açıklaması ve tipi: Data Exch. Def Code, Column No., Name, Show, Data Type, Data Format.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Data_Exch_Column_Def.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Data Exch. Column Def", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Data_Exch_Column_Def.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m20">Sistem, Onay ve Entegrasyon</a></nav>
+<h1><code>Data Exch. Column Def</code> tablosu</h1>
+<p>Dosya sütunlarının tanımı. Business Central veritabanında, Sistem, Onay ve Entegrasyon modülünde yer alır.</p>
+<p class="not">Tablo numarası 1223. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Data Exch_ Column Def$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Data Exch_ Column Def]</code>.</p>
+<p>Birincil anahtar: <code>Data Exch. Def Code, Data Exch. Line Def Code, Column No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Data Exch. Def Code</code></td><td>Veri alışverişi tanımı kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Column No.</code></td><td>Sütun numarası</td><td>Integer</td></tr>
+<tr><td><code>Name</code></td><td>Ad</td><td>Text (250)</td></tr>
+<tr><td><code>Show</code></td><td>Göster</td><td>Boolean</td></tr>
+<tr><td><code>Data Type</code></td><td>Veri türü (0 Metin, 1 Tarih, 2 Ondalık sayı, 3 Tarih ve saat, 4 Evet/hayır)</td><td>Option</td></tr>
+<tr><td><code>Data Format</code></td><td>Veri biçimi</td><td>Text (100)</td></tr>
+<tr><td><code>Data Formatting Culture</code></td><td>Verinin kültür kodu</td><td>Text (10)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Data Exch. Line Def Code</code></td><td>Veri alışverişi satır tanımı kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Length</code></td><td>Uzunluk</td><td>Integer</td></tr>
+<tr><td><code>Constant</code></td><td>Sabit değer</td><td>Text (30)</td></tr>
+<tr><td><code>Path</code></td><td>Dosyadaki yol</td><td>Text (250)</td></tr>
+<tr><td><code>Negative-Sign Identifier</code></td><td>Eksi işareti</td><td>Text (30)</td></tr>
+<tr><td><code>Text Padding Required</code></td><td>Metin doldurma gerekli</td><td>Boolean</td></tr>
+<tr><td><code>Pad Character</code></td><td>Doldurma karakteri</td><td>Text (1)</td></tr>
+<tr><td><code>Justification</code></td><td>Hizalama (0 Sağ, 1 Sol)</td><td>Option</td></tr>
+<tr><td><code>Use Node Name as Value</code></td><td>Düğüm adını değer olarak kullan</td><td>Boolean</td></tr>
+<tr><td><code>Blank Zero</code></td><td>Sıfırı boş yaz</td><td>Boolean</td></tr>
+<tr><td><code>Export If Not Blank</code></td><td>Boş değilse aktar</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Data Exch. Def Code</code></td><td><a href="Data_Exch_Def.html"><code>Data Exch. Def</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Data_Exch_Field_Mapping.html"><code>Data Exch. Field Mapping</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/21-sistem.md#data-exch-column-def">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

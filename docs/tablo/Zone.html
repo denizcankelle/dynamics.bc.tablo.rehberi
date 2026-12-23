@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zone tablosu: Depo bölgeleri | Business Central</title>
+<meta name="description" content="Business Central Zone tablosu: Depo bölgeleri. 8 alanın Türkçe açıklaması ve tipi: Location Code, Code, Description, Bin Type Code, Warehouse Class Code, Special Equipment Code.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Zone.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Zone", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Zone.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m8">Depo Yönetimi</a></nav>
+<h1><code>Zone</code> tablosu</h1>
+<p>Depo bölgeleri. Business Central veritabanında, Depo Yönetimi modülünde yer alır.</p>
+<p class="not">Tablo numarası 7300. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Zone$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Zone]</code>.</p>
+<p>Birincil anahtar: <code>Location Code, Code</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Location Code</code></td><td>Lokasyon (depo) kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Code</code></td><td>Kod</td><td>Code (10)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Bin Type Code</code></td><td>Raf türü kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Warehouse Class Code</code></td><td>Depo sınıfı kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Special Equipment Code</code></td><td>Özel ekipman kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Zone Ranking</code></td><td>Bölge sıralaması</td><td>Integer</td></tr>
+<tr><td><code>Cross-Dock Bin Zone</code></td><td>Çapraz sevkiyat bölgesi</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Bin Type Code</code></td><td><a href="Bin_Type.html"><code>Bin Type</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Warehouse Class Code</code></td><td><a href="Warehouse_Class.html"><code>Warehouse Class</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Special Equipment Code</code></td><td><a href="Special_Equipment.html"><code>Special Equipment</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Warehouse_Entry.html"><code>Warehouse Entry</code></a>, <a href="Bin.html"><code>Bin</code></a>, <a href="Bin_Content.html"><code>Bin Content</code></a>, <a href="Bin_Template.html"><code>Bin Template</code></a>, <a href="Warehouse_Receipt_Header.html"><code>Warehouse Receipt Header</code></a>, <a href="Warehouse_Receipt_Line.html"><code>Warehouse Receipt Line</code></a>, <a href="Posted_Whse_Receipt_Header.html"><code>Posted Whse. Receipt Header</code></a>, <a href="Posted_Whse_Receipt_Line.html"><code>Posted Whse. Receipt Line</code></a>, <a href="Warehouse_Shipment_Header.html"><code>Warehouse Shipment Header</code></a>, <a href="Warehouse_Shipment_Line.html"><code>Warehouse Shipment Line</code></a>, <a href="Posted_Whse_Shipment_Header.html"><code>Posted Whse. Shipment Header</code></a>, <a href="Posted_Whse_Shipment_Line.html"><code>Posted Whse. Shipment Line</code></a>, <a href="Warehouse_Activity_Line.html"><code>Warehouse Activity Line</code></a>, <a href="Registered_Whse_Activity_Line.html"><code>Registered Whse. Activity Line</code></a>, <a href="Whse_Pick_Request.html"><code>Whse. Pick Request</code></a>, <a href="Whse_Put_away_Request.html"><code>Whse. Put-away Request</code></a>, <a href="Warehouse_Journal_Line.html"><code>Warehouse Journal Line</code></a>, <a href="Whse_Worksheet_Line.html"><code>Whse. Worksheet Line</code></a>, <a href="Whse_Internal_Pick_Header.html"><code>Whse. Internal Pick Header</code></a>, <a href="Whse_Internal_Pick_Line.html"><code>Whse. Internal Pick Line</code></a>, <a href="Whse_Internal_Put_away_Header.html"><code>Whse. Internal Put-away Header</code></a>, <a href="Posted_Invt_Pick_Line.html"><code>Posted Invt. Pick Line</code></a>, <a href="Posted_Invt_Put_away_Line.html"><code>Posted Invt. Put-away Line</code></a>, <a href="Registered_Invt_Movement_Line.html"><code>Registered Invt. Movement Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/09-depo.md#zone">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

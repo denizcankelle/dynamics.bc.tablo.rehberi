@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stockkeeping Unit tablosu: Stok tutma birimi: stokun lokasyon ve varyant bazındaki ayarları | Business Central</title>
+<meta name="description" content="Business Central Stockkeeping Unit tablosu: Stok tutma birimi: stokun lokasyon ve varyant bazındaki ayarları. 91 alanın Türkçe açıklaması ve tipi: Item No., Variant Code, Location Code, Description, Description 2, Assembly BOM.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Stockkeeping_Unit.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Stockkeeping Unit", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Stockkeeping_Unit.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m7">Stok</a></nav>
+<h1><code>Stockkeeping Unit</code> tablosu</h1>
+<p>Stok tutma birimi: stokun lokasyon ve varyant bazındaki ayarları. Business Central veritabanında, Stok modülünde yer alır.</p>
+<p class="not">Tablo numarası 5700. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Stockkeeping Unit$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Stockkeeping Unit]</code>.</p>
+<p>Birincil anahtar: <code>Location Code, Item No., Variant Code</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Item No.</code></td><td>Stok numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Variant Code</code></td><td>Varyant kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Location Code</code></td><td>Lokasyon (depo) kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama; FlowField, SQL&#x27;de yok, kaynağı Item</td><td>Text (100)</td></tr>
+<tr><td><code>Description 2</code></td><td>Açıklamanın devamı; FlowField, SQL&#x27;de yok, kaynağı Item</td><td>Text (50)</td></tr>
+<tr><td><code>Assembly BOM</code></td><td>Montaj ürün ağacı var; FlowField, SQL&#x27;de yok, kaynağı BOM Component</td><td>Boolean</td></tr>
+<tr><td><code>Shelf No.</code></td><td>Raf numarası</td><td>Code (10)</td></tr>
+<tr><td><code>Unit Cost</code></td><td>Birim maliyet</td><td>Decimal</td></tr>
+<tr><td><code>Standard Cost</code></td><td>Standart maliyet</td><td>Decimal</td></tr>
+<tr><td><code>Last Direct Cost</code></td><td>Son doğrudan maliyet</td><td>Decimal</td></tr>
+<tr><td><code>Vendor No.</code></td><td>Satıcı numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Vendor Item No.</code></td><td>Satıcının ürün numarası</td><td>Text (50)</td></tr>
+<tr><td><code>Lead Time Calculation</code></td><td>Tedarik süresi formülü</td><td>DateFormula</td></tr>
+<tr><td><code>Reorder Point</code></td><td>Yeniden sipariş noktası</td><td>Decimal</td></tr>
+<tr><td><code>Maximum Inventory</code></td><td>En çok stok</td><td>Decimal</td></tr>
+<tr><td><code>Reorder Quantity</code></td><td>Yeniden sipariş miktarı</td><td>Decimal</td></tr>
+<tr><td><code>Comment</code></td><td>Yorum var mı; FlowField, SQL&#x27;de yok, kaynağı Stockkeeping Unit Comment Line</td><td>Boolean</td></tr>
+<tr><td><code>Last Date Modified</code></td><td>Son değişiklik tarihi</td><td>Date</td></tr>
+<tr><td><code>Date Filter</code></td><td>Tarih süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Date</td></tr>
+<tr><td><code>Global Dimension 1 Filter</code></td><td>1. genel boyut süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 2 Filter</code></td><td>2. genel boyut süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (20)</td></tr>
+<tr><td><code>Inventory</code></td><td>Eldeki stok; FlowField, SQL&#x27;de yok, kaynağı Item Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Qty. on Purch. Order</code></td><td>Satınalma siparişlerindeki miktar; FlowField, SQL&#x27;de yok, kaynağı Purchase Line</td><td>Decimal</td></tr>
+<tr><td><code>Qty. on Sales Order</code></td><td>Satış siparişlerindeki miktar; FlowField, SQL&#x27;de yok, kaynağı Sales Line</td><td>Decimal</td></tr>
+<tr><td><code>Drop Shipment Filter</code></td><td>Doğrudan sevkiyat (satıcıdan müşteriye) süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Boolean</td></tr>
+<tr><td><code>Assembly Policy</code></td><td>Montaj politikası (0 Stoka montaj, 1 Siparişe montaj)</td><td>Enum</td></tr>
+<tr><td><code>Qty. on Assembly Order</code></td><td>Montaj emirlerindeki miktar; FlowField, SQL&#x27;de yok, kaynağı Assembly Header</td><td>Decimal</td></tr>
+<tr><td><code>Qty. on Asm. Component</code></td><td>Montaj bileşenlerindeki miktar; FlowField, SQL&#x27;de yok, kaynağı Assembly Line</td><td>Decimal</td></tr>
+<tr><td><code>Qty. on Job Order</code></td><td>Projelerdeki miktar; FlowField, SQL&#x27;de yok, kaynağı Job Planning Line</td><td>Decimal</td></tr>
+<tr><td><code>Transfer-Level Code</code></td><td>Transfer düzeyi kodu</td><td>Integer</td></tr>
+<tr><td><code>Lot Size</code></td><td>Parti büyüklüğü</td><td>Decimal</td></tr>
+<tr><td><code>Discrete Order Quantity</code></td><td>Ayrık sipariş miktarı</td><td>Integer</td></tr>
+<tr><td><code>Minimum Order Quantity</code></td><td>En az sipariş miktarı</td><td>Decimal</td></tr>
+<tr><td><code>Maximum Order Quantity</code></td><td>En çok sipariş miktarı</td><td>Decimal</td></tr>
+<tr><td><code>Safety Stock Quantity</code></td><td>Güvenlik stoku miktarı</td><td>Decimal</td></tr>
+<tr><td><code>Order Multiple</code></td><td>Sipariş katı</td><td>Decimal</td></tr>
+<tr><td><code>Safety Lead Time</code></td><td>Güvenlik süresi</td><td>DateFormula</td></tr>
+<tr><td><code>Components at Location</code></td><td>Bileşenlerin bulunduğu lokasyon</td><td>Code (10)</td></tr>
+<tr><td><code>Flushing Method</code></td><td>Otomatik sarf yöntemi (0 Elle, 1 İleri, 2 Geri, 3 Toplama ve ileri, 4 Toplama ve geri, 6 Toplama ve elle)</td><td>Enum</td></tr>
+<tr><td><code>Replenishment System</code></td><td>Tedarik sistemi (0 Alış, 1 Üretim emri, 2 Transfer, 3 Montaj, 4 boş)</td><td>Enum</td></tr>
+<tr><td><code>Bin Filter</code></td><td>Raf (bin) süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (20)</td></tr>
+<tr><td><code>Time Bucket</code></td><td>Zaman dilimi</td><td>DateFormula</td></tr>
+<tr><td><code>Reordering Policy</code></td><td>Yeniden sipariş politikası (0 boş, 1 Sabit sipariş miktarı, 2 En çok miktar, 3 Sipariş, 4 İhtiyaç kadar)</td><td>Enum</td></tr>
+<tr><td><code>Include Inventory</code></td><td>Planlamada eldeki stoku hesaba kat</td><td>Boolean</td></tr>
+<tr><td><code>Manufacturing Policy</code></td><td>Üretim politikası (0 Stoka üretim, 1 Siparişe üretim)</td><td>Enum</td></tr>
+<tr><td><code>Rescheduling Period</code></td><td>Yeniden zamanlama dönemi</td><td>DateFormula</td></tr>
+<tr><td><code>Lot Accumulation Period</code></td><td>Lot biriktirme dönemi</td><td>DateFormula</td></tr>
+<tr><td><code>Dampener Period</code></td><td>Küçük değişiklik eşiği (süre)</td><td>DateFormula</td></tr>
+<tr><td><code>Dampener Quantity</code></td><td>Küçük değişiklik eşiği (miktar)</td><td>Decimal</td></tr>
+<tr><td><code>Overflow Level</code></td><td>Taşma düzeyi</td><td>Decimal</td></tr>
+<tr><td><code>Plan Minimal Supply</code></td><td>En az tedariği planla</td><td>Boolean</td></tr>
+<tr><td><code>Transfer-from Code</code></td><td>Çıkış lokasyonu kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Qty. in Transit</code></td><td>Yoldaki miktar; FlowField, SQL&#x27;de yok, kaynağı Transfer Line</td><td>Decimal</td></tr>
+<tr><td><code>Trans. Ord. Receipt (Qty.)</code></td><td>Transfer siparişi giriş miktarı; FlowField, SQL&#x27;de yok, kaynağı Transfer Line</td><td>Decimal</td></tr>
+<tr><td><code>Trans. Ord. Shipment (Qty.)</code></td><td>Transfer siparişi çıkış miktarı; FlowField, SQL&#x27;de yok, kaynağı Transfer Line</td><td>Decimal</td></tr>
+<tr><td><code>Special Equipment Code</code></td><td>Özel ekipman kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Put-away Template Code</code></td><td>Yerleştirme şablonu kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Put-away Unit of Measure Code</code></td><td>Yerleştirme ölçü birimi kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Phys Invt Counting Period Code</code></td><td>Dönemsel sayım kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Last Counting Period Update</code></td><td>Son sayım dönemi güncellemesi</td><td>Date</td></tr>
+<tr><td><code>Last Phys. Invt. Date</code></td><td>Son sayım tarihi; FlowField, SQL&#x27;de yok, kaynağı Phys. Inventory Ledger Entry</td><td>Date</td></tr>
+<tr><td><code>Use Cross-Docking</code></td><td>Çapraz sevkiyat kullan</td><td>Boolean</td></tr>
+<tr><td><code>Next Counting Start Date</code></td><td>Sonraki sayım başlangıcı</td><td>Date</td></tr>
+<tr><td><code>Next Counting End Date</code></td><td>Sonraki sayım bitişi</td><td>Date</td></tr>
+<tr><td><code>Qty. on Blanket Sales Order</code></td><td>Çerçeve satış siparişindeki miktar; FlowField, SQL&#x27;de yok, kaynağı Sales Line</td><td>Decimal</td></tr>
+<tr><td><code>Qty. on Blanket Purch. Order</code></td><td>Çerçeve satınalma siparişindeki miktar; FlowField, SQL&#x27;de yok, kaynağı Purchase Line</td><td>Decimal</td></tr>
+<tr><td><code>Purch. Req. Receipt (Qty.)</code></td><td>Satınalma talebi giriş miktarı; FlowField, SQL&#x27;de yok, kaynağı Requisition Line</td><td>Decimal</td></tr>
+<tr><td><code>Purch. Req. Release (Qty.)</code></td><td>Satınalma talebi serbest bırakma miktarı; FlowField, SQL&#x27;de yok, kaynağı Requisition Line</td><td>Decimal</td></tr>
+<tr><td><code>Rolled-up Material Cost</code></td><td>Alt düzeylerle malzeme maliyeti</td><td>Decimal</td></tr>
+<tr><td><code>Rolled-up Capacity Cost</code></td><td>Alt düzeylerle kapasite maliyeti</td><td>Decimal</td></tr>
+<tr><td><code>Scrap %</code></td><td>Fire (%)</td><td>Decimal</td></tr>
+<tr><td><code>Rolled-up Mat. Non-Invt. Cost</code></td><td>Alt düzeylerle stok dışı malzeme maliyeti</td><td>Decimal</td></tr>
+<tr><td><code>Single-Level Material Cost</code></td><td>Tek düzey malzeme maliyeti</td><td>Decimal</td></tr>
+<tr><td><code>Single-Level Capacity Cost</code></td><td>Tek düzey kapasite maliyeti</td><td>Decimal</td></tr>
+<tr><td><code>Single-Level Subcontrd. Cost</code></td><td>Tek düzey fason maliyeti</td><td>Decimal</td></tr>
+<tr><td><code>Single-Level Cap. Ovhd Cost</code></td><td>Tek düzey kapasite genel gideri</td><td>Decimal</td></tr>
+<tr><td><code>Single-Level Mfg. Ovhd Cost</code></td><td>Tek düzey üretim genel gideri</td><td>Decimal</td></tr>
+<tr><td><code>Rolled-up Subcontracted Cost</code></td><td>Alt düzeylerle fason maliyeti</td><td>Decimal</td></tr>
+<tr><td><code>Rolled-up Mfg. Ovhd Cost</code></td><td>Alt düzeylerle üretim genel gideri</td><td>Decimal</td></tr>
+<tr><td><code>Rolled-up Cap. Overhead Cost</code></td><td>Alt düzeylerle kapasite genel gideri</td><td>Decimal</td></tr>
+<tr><td><code>Single-Lvl Mat. Non-Invt. Cost</code></td><td>Tek düzey stok dışı malzeme maliyeti</td><td>Decimal</td></tr>
+<tr><td><code>Scheduled Receipt (Qty.)</code></td><td>Üretimden beklenen giriş miktarı; FlowField, SQL&#x27;de yok, kaynağı Prod. Order Line</td><td>Decimal</td></tr>
+<tr><td><code>Routing No.</code></td><td>Rota numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Production BOM No.</code></td><td>Üretim ürün ağacı numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Planned Order Receipt (Qty.)</code></td><td>Planlanan sipariş girişi; FlowField, SQL&#x27;de yok, kaynağı Prod. Order Line</td><td>Decimal</td></tr>
+<tr><td><code>FP Order Receipt (Qty.)</code></td><td>Kesin planlanan emirlerden giriş miktarı; FlowField, SQL&#x27;de yok, kaynağı Prod. Order Line</td><td>Decimal</td></tr>
+<tr><td><code>Rel. Order Receipt (Qty.)</code></td><td>Serbest bırakılmış emirlerden giriş miktarı; FlowField, SQL&#x27;de yok, kaynağı Prod. Order Line</td><td>Decimal</td></tr>
+<tr><td><code>Planned Order Release (Qty.)</code></td><td>Planlanan emirlerin serbest bırakma miktarı; FlowField, SQL&#x27;de yok, kaynağı Prod. Order Line</td><td>Decimal</td></tr>
+<tr><td><code>Qty. on Prod. Order</code></td><td>Üretim emirlerindeki miktar; FlowField, SQL&#x27;de yok, kaynağı Prod. Order Line</td><td>Decimal</td></tr>
+<tr><td><code>Qty. on Component Lines</code></td><td>Üretim bileşen satırlarındaki miktar; FlowField, SQL&#x27;de yok, kaynağı Prod. Order Component</td><td>Decimal</td></tr>
+<tr><td><code>Qty. on Service Order</code></td><td>Servis siparişlerindeki miktar; FlowField, SQL&#x27;de yok, kaynağı Service Line</td><td>Decimal</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Item No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Variant Code</code></td><td><a href="Item_Variant.html"><code>Item Variant</code></a></td><td>Code ile eşleşir; Item No. = Item No.</td></tr>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Vendor No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Components at Location</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Transfer-from Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Special Equipment Code</code></td><td><a href="Special_Equipment.html"><code>Special Equipment</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Put-away Template Code</code></td><td><a href="Put_away_Template_Header.html"><code>Put-away Template Header</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Put-away Unit of Measure Code</code></td><td><a href="Item_Unit_of_Measure.html"><code>Item Unit of Measure</code></a></td><td>Code ile eşleşir; Item No. = Item No.</td></tr>
+<tr><td><code>Phys Invt Counting Period Code</code></td><td><a href="Phys_Invt_Counting_Period.html"><code>Phys. Invt. Counting Period</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Routing No.</code></td><td><a href="Routing_Header.html"><code>Routing Header</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Production BOM No.</code></td><td><a href="Production_BOM_Header.html"><code>Production BOM Header</code></a></td><td>No. ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/08-stok.md#stockkeeping-unit">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>
