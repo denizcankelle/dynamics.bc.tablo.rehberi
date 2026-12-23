@@ -24,6 +24,10 @@
 | [Quality inspections](18-kalite-muayeneleri.sql) | Number of inspections and rejection rate by item (Quality Management) |
 | [Subscriptions to bill](19-faturalanacak-abonelikler.sql) | Subscription lines whose billing date has come (Subscription Billing) |
 | [Unprocessed Shopify orders](20-islenmeyen-shopify-siparisleri.sql) | Orders not yet turned into a sales document (Shopify Connector) |
+| [Customer profitability](21-musteri-karliligi.sql) | Net sales, cost, profit and margin by customer |
+| [Inventory turnover](22-stok-devir-hizi.sql) | Issues divided by average stock, and days on hand |
+| [Purchasing performance](23-satinalma-performansi.sql) | On-time delivery and average delay by vendor |
+| [VAT check](24-kdv-kontrolu.sql) | Differences between recorded VAT and VAT calculated from the rate |
 
 ## Before you run them
 
