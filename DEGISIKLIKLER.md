@@ -2,6 +2,10 @@
 
 Sürüm numarası: ilk sayı yapı değişince, ikinci sayı içerik eklenince, üçüncü sayı küçük düzeltmelerde artar.
 
+## 1.3.0 (2026-12-23)
+
+- 4 yeni rapor: müşteri kârlılığı, stok devir hızı, satınalma performansı, KDV kontrolü
+
 ## 1.2.0 (2026-12-23)
 
 - İngilizce sürüm eklendi: tablo ve alan açıklamaları, rehber sayfaları, 20 rapor ve arama sayfası

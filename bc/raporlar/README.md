@@ -24,6 +24,10 @@
 | [Kalite muayeneleri](18-kalite-muayeneleri.sql) | Stok bazında muayene sayısı ve ret oranı (Quality Management) |
 | [Faturalanacak abonelikler](19-faturalanacak-abonelikler.sql) | Faturalama tarihi gelmiş abonelik satırları (Subscription Billing) |
 | [İşlenmeyen Shopify siparişleri](20-islenmeyen-shopify-siparisleri.sql) | Satış belgesine dönüşmemiş siparişler (Shopify Connector) |
+| [Müşteri kârlılığı](21-musteri-karliligi.sql) | Müşteri bazında net satış, maliyet, kâr ve kâr yüzdesi |
+| [Stok devir hızı](22-stok-devir-hizi.sql) | Dönem çıkışının ortalama stoka oranı ve stokta kalma günü |
+| [Satınalma performansı](23-satinalma-performansi.sql) | Satıcı bazında zamanında teslim oranı ve ortalama gecikme |
+| [KDV kontrolü](24-kdv-kontrolu.sql) | Kayıtlı KDV ile orandan hesaplanan KDV arasındaki farklar |
 
 ## Çalıştırmadan önce
 
