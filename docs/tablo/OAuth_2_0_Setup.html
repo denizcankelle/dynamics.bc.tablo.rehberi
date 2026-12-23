@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OAuth 2.0 Setup tablosu: OAuth 2.0 bağlantı ayarları | Business Central</title>
+<meta name="description" content="Business Central OAuth 2.0 Setup tablosu: OAuth 2.0 bağlantı ayarları. 25 alanın Türkçe açıklaması ve tipi: Code, Description, Service URL, Redirect URL, Client ID, Client Secret.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/OAuth_2_0_Setup.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "OAuth 2.0 Setup", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/OAuth_2_0_Setup.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m20">Sistem ve Onay</a></nav>
+<h1><code>OAuth 2.0 Setup</code> tablosu</h1>
+<p>OAuth 2.0 bağlantı ayarları. Business Central veritabanında, Sistem ve Onay modülünde yer alır.</p>
+<p class="not">Tablo numarası 1140. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$OAuth 2_0 Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$OAuth 2_0 Setup]</code>.</p>
+<p>Birincil anahtar: <code>Code</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Code</code></td><td>Kod</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (250)</td></tr>
+<tr><td><code>Service URL</code></td><td>Hizmet adresi</td><td>Text (250)</td></tr>
+<tr><td><code>Redirect URL</code></td><td>Yönlendirme adresi</td><td>Text (250)</td></tr>
+<tr><td><code>Client ID</code></td><td>İstemci kimliğinin saklama anahtarı</td><td>Guid</td></tr>
+<tr><td><code>Client Secret</code></td><td>İstemci gizli bilgisinin saklama anahtarı</td><td>Guid</td></tr>
+<tr><td><code>Access Token</code></td><td>Erişim belirtecinin saklama anahtarı</td><td>Guid</td></tr>
+<tr><td><code>Refresh Token</code></td><td>Yenileme belirtecinin saklama anahtarı</td><td>Guid</td></tr>
+<tr><td><code>Authorization URL Path</code></td><td>Yetkilendirme adresinin yolu</td><td>Text (250)</td></tr>
+<tr><td><code>Access Token URL Path</code></td><td>Erişim belirteci adresinin yolu</td><td>Text (250)</td></tr>
+<tr><td><code>Refresh Token URL Path</code></td><td>Yenileme belirteci adresinin yolu</td><td>Text (250)</td></tr>
+<tr><td><code>Scope</code></td><td>İstenen erişim kapsamı</td><td>Text (250)</td></tr>
+<tr><td><code>Authorization Response Type</code></td><td>Yetkilendirme yanıt türü</td><td>Text (250)</td></tr>
+<tr><td><code>Status</code></td><td>Durum (0 boş, 1 Açık, 2 Kapalı, 3 Bağlı, 4 Hata)</td><td>Option</td></tr>
+<tr><td><code>Token DataScope</code></td><td>Belirtecin kapsamı (0 Uygulama, 1 Kullanıcı, 2 Şirket, 3 Kullanıcı ve şirket)</td><td>Option</td></tr>
+<tr><td><code>Activity Log ID</code></td><td>İşlem günlüğü numarası</td><td>Integer</td></tr>
+<tr><td><code>Daily Limit</code></td><td>Günlük istek sınırı</td><td>Integer</td></tr>
+<tr><td><code>Daily Count</code></td><td>Günlük istek sayısı</td><td>Integer</td></tr>
+<tr><td><code>Latest Datetime</code></td><td>Son istek zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Access Token Due DateTime</code></td><td>Erişim belirtecinin bitiş zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Feature GUID</code></td><td>Özelliğin GUID değeri</td><td>Guid</td></tr>
+<tr><td><code>User ID</code></td><td>Kullanıcı</td><td>Code (50)</td></tr>
+<tr><td><code>Code Challenge Method</code></td><td>Kod sınama yöntemi (0 boş, 1 S256)</td><td>Enum</td></tr>
+<tr><td><code>Code Verifier</code></td><td>Kod doğrulayıcının saklama kimliği</td><td>Guid</td></tr>
+<tr><td><code>Use Nonce</code></td><td>Tek kullanımlık değer (nonce) kullan</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>User ID</code></td><td><a href="User.html"><code>User</code></a></td><td>User Name ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/21-sistem.md#oauth-20-setup">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -11,7 +11,7 @@ KOK = Path(__file__).resolve().parent.parent
 
 
 def hucreler(satir):
-    return [html.unescape(h.strip()) for h in satir.strip().strip("|").split("|")]
+    return [html.unescape(h.strip()) for h in satir.strip()[1:-1].split("|")]
 
 
 def tablo_oku(blok):
@@ -31,12 +31,15 @@ def tablo_oku(blok):
         elif s.startswith("> "):
             notlar.append(html.unescape(s[2:].strip()))
             m = re.match(r"Tablo numarası (\d+)\. SQL adı: .*?`\[(ŞİRKET ADI\$)?.+?\$([0-9a-f-]{36})\]`", notlar[-1])
+            p = re.match(r"Tablo numarası (\d+)\. (Sanal|SQL adı: `\[)", notlar[-1])
             if m:
                 kimlik = [int(m.group(1)), m.group(3), 1 if m.group(2) else 0]
+            elif p:  # platform tablosu: şirket ve uygulama numarası yok; son öğe 2 ise sanal, SQL'de yok
+                kimlik = [int(p.group(1)), "", 2 if p.group(2) == "Sanal" else 0]
         elif s.startswith("| `"):
             h = hucreler(s)
             if bolum == "alan":
-                alanlar.append([h[0].replace("`", ""), h[1], h[2], h[3], int(h[4])])
+                alanlar.append([h[0].replace("`", ""), h[1], h[2], h[3], int(h[4]) if h[4] else ""])
             elif bolum == "iliski":
                 hedef = re.search(r"`([^`]+)`", h[1]).group(1)
                 iliskiler.append([h[0].replace("`", ""), hedef, h[2].replace("`", "")])

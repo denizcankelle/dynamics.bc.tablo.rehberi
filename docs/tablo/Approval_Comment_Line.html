@@ -12,22 +12,26 @@
 </head>
 <body>
 <main>
-<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m20">Sistem, Onay ve Entegrasyon</a></nav>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m20">Sistem ve Onay</a></nav>
 <h1><code>Approval Comment Line</code> tablosu</h1>
-<p>Onay yorumları. Business Central veritabanında, Sistem, Onay ve Entegrasyon modülünde yer alır.</p>
+<p>Onay yorumları. Business Central veritabanında, Sistem ve Onay modülünde yer alır.</p>
 <p class="not">Tablo numarası 455. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Approval Comment Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Approval Comment Line]</code>.</p>
 <p>Birincil anahtar: <code>Entry No.</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>Entry No.</code></td><td>Kayıt numarası</td><td>Integer</td></tr>
 <tr><td><code>Table ID</code></td><td>Tablo numarası</td><td>Integer</td></tr>
-<tr><td><code>Document Type</code></td><td>Belge türü (0 Teklif, 1 Sipariş, 2 Fatura, 3 Alacak dekontu, 4 Çerçeve sipariş, 5 İade siparişi, 6 boş, 7 Ödeme)</td><td>Enum</td></tr>
+<tr><td><code>Document Type</code></td><td>Belge türü (0 Teklif, 1 Sipariş, 2 Fatura, 3 Alacak dekontu, 4 Çerçeve sipariş, 5 İade siparişi, 6 boş, 7 Ödeme, 20400 Kalite muayenesi)</td><td>Enum</td></tr>
 <tr><td><code>Document No.</code></td><td>Belge numarası</td><td>Code (20)</td></tr>
 <tr><td><code>User ID</code></td><td>Kullanıcı</td><td>Code (50)</td></tr>
 <tr><td><code>Date and Time</code></td><td>Tarih ve saat</td><td>DateTime</td></tr>
 <tr><td><code>Comment</code></td><td>Yorum</td><td>Text (80)</td></tr>
 <tr><td><code>Record ID to Approve</code></td><td>Onaylanacak kaydın RecordID değeri</td><td>RecordId</td></tr>
 <tr><td><code>Workflow Step Instance ID</code></td><td>İş akışı adımı örneği (GUID)</td><td>Guid</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>User ID</code></td><td><a href="User.html"><code>User</code></a></td><td>User Name ile eşleşir</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/21-sistem.md#approval-comment-line">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Statistical Acc. Journal Line tablosu: Kaydedilmemiş istatistik günlüğü satırları | Business Central</title>
+<meta name="description" content="Business Central Statistical Acc. Journal Line tablosu: Kaydedilmemiş istatistik günlüğü satırları. 13 alanın Türkçe açıklaması ve tipi: Journal Template Name, Journal Batch Name, Line No., Document No., Statistical Account No., Posting Date.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Statistical_Acc_Journal_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Statistical Acc. Journal Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Statistical_Acc_Journal_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m28">Diğer Resmî Eklentiler</a></nav>
+<h1><code>Statistical Acc. Journal Line</code> tablosu</h1>
+<p>Kaydedilmemiş istatistik günlüğü satırları. Business Central veritabanında, Diğer Resmî Eklentiler modülünde yer alır.</p>
+<p class="not">Tablo numarası 2631. SQL adı: <code>[ŞİRKET ADI$Statistical Acc_ Journal Line$ea130081-c669-460f-a5f4-5dde14f03131]</code> (Statistical Accounts uygulaması).</p>
+<p>Birincil anahtar: <code>Journal Template Name, Journal Batch Name, Line No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Journal Template Name</code></td><td>Günlük şablonu adı</td><td>Code (10)</td></tr>
+<tr><td><code>Journal Batch Name</code></td><td>Günlük grubu adı</td><td>Code (10)</td></tr>
+<tr><td><code>Line No.</code></td><td>Satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Document No.</code></td><td>Belge numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Statistical Account No.</code></td><td>İstatistik hesabı numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Posting Date</code></td><td>Kayıt (muhasebeleştirme) tarihi</td><td>Date</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Amount</code></td><td>Tutar</td><td>Decimal</td></tr>
+<tr><td><code>Amount Change</code></td><td>Tutardaki değişiklik; FlowField, SQL&#x27;de yok, kaynağı Statistical Acc. Journal Line</td><td>Decimal</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td>1. kısayol boyutu değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td>2. kısayol boyutu değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Statistical Account Name</code></td><td>İstatistik hesabı adı; FlowField, SQL&#x27;de yok, kaynağı Statistical Account</td><td>Text (100)</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td>Boyut kümesi numarası</td><td>Integer</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Statistical Account No.</code></td><td><a href="Statistical_Account.html"><code>Statistical Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 1</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 2</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Dimension Set ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/29-diger-eklentiler.md#statistical-acc-journal-line">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

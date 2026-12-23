@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shpfy Product tablosu: Shopify ürünleri | Business Central</title>
+<meta name="description" content="Business Central Shpfy Product tablosu: Shopify ürünleri. 24 alanın Türkçe açıklaması ve tipi: Id, Created At, Updated At, Has Variants, Description, Description as HTML.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Shpfy_Product.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Shpfy Product", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Shpfy_Product.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m23">Shopify Bağlantısı</a></nav>
+<h1><code>Shpfy Product</code> tablosu</h1>
+<p>Shopify ürünleri. Business Central veritabanında, Shopify Bağlantısı modülünde yer alır.</p>
+<p class="not">Tablo numarası 30127. SQL adı: <code>[ŞİRKET ADI$Shpfy Product$ec255f57-31d0-4ca2-b751-f2fa7c745abb]</code> (Shopify Connector uygulaması).</p>
+<p>Birincil anahtar: <code>Id</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Id</code></td><td>Shopify kimliği</td><td>BigInteger</td></tr>
+<tr><td><code>Created At</code></td><td>Oluşturma zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Updated At</code></td><td>Shopify&#x27;daki son güncelleme zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Has Variants</code></td><td>Birden çok varyantı var</td><td>Boolean</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (250)</td></tr>
+<tr><td><code>Description as HTML</code></td><td>HTML açıklama</td><td>Blob</td></tr>
+<tr><td><code>Preview URL</code></td><td>Önizleme bağlantısı</td><td>Text (250)</td></tr>
+<tr><td><code>URL</code></td><td>Web adresi</td><td>Text (250)</td></tr>
+<tr><td><code>Product Type</code></td><td>Ürün türü</td><td>Text (50)</td></tr>
+<tr><td><code>SEO Description</code></td><td>Arama motoru açıklaması</td><td>Text (250)</td></tr>
+<tr><td><code>SEO Title</code></td><td>Arama motoru başlığı</td><td>Text (100)</td></tr>
+<tr><td><code>Title</code></td><td>Ürün adı</td><td>Text (100)</td></tr>
+<tr><td><code>Vendor</code></td><td>Ürünün satıcısı (marka)</td><td>Text (100)</td></tr>
+<tr><td><code>Image Id</code></td><td>Shopify resim (medya) kimliği</td><td>BigInteger</td></tr>
+<tr><td><code>Status</code></td><td>Durum (0 Etkin, 1 Arşivlenmiş, 2 Taslak, 3 Listelenmeyen)</td><td>Enum</td></tr>
+<tr><td><code>Shop Code</code></td><td>Mağaza kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Item SystemId</code></td><td>Stok kartının SystemId değeri</td><td>Guid</td></tr>
+<tr><td><code>Last Updated by BC</code></td><td>Business Central&#x27;ın son güncelleme zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Item No.</code></td><td>Stok numarası; FlowField, SQL&#x27;de yok, kaynağı Item</td><td>Code (20)</td></tr>
+<tr><td><code>Image Hash</code></td><td>Resmin özet değeri</td><td>Integer</td></tr>
+<tr><td><code>Tags Hash</code></td><td>Etiketlerin özet değeri</td><td>Integer</td></tr>
+<tr><td><code>Description Html Hash</code></td><td>Açıklamanın özet değeri</td><td>Integer</td></tr>
+<tr><td><code>Has Error</code></td><td>Hata var</td><td>Boolean</td></tr>
+<tr><td><code>Error Message</code></td><td>Hata iletisi</td><td>Text (2048)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Shop Code</code></td><td><a href="Shpfy_Shop.html"><code>Shpfy Shop</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/24-shopify.md#shpfy-product">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

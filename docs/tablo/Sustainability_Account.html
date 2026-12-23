@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sustainability Account tablosu: Sürdürülebilirlik hesap planı | Business Central</title>
+<meta name="description" content="Business Central Sustainability Account tablosu: Sürdürülebilirlik hesap planı. 39 alanın Türkçe açıklaması ve tipi: No., No. 2, Name, Name 2, Search Name, Category.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Sustainability_Account.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Sustainability Account", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Sustainability_Account.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m26">Sürdürülebilirlik</a></nav>
+<h1><code>Sustainability Account</code> tablosu</h1>
+<p>Sürdürülebilirlik hesap planı. Business Central veritabanında, Sürdürülebilirlik modülünde yer alır.</p>
+<p class="not">Tablo numarası 6210. SQL adı: <code>[ŞİRKET ADI$Sustainability Account$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af]</code> (Sustainability uygulaması).</p>
+<p>Birincil anahtar: <code>No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Numara</td><td>Code (20)</td></tr>
+<tr><td><code>No. 2</code></td><td>İkinci numara</td><td>Code (20)</td></tr>
+<tr><td><code>Name</code></td><td>Ad</td><td>Text (100)</td></tr>
+<tr><td><code>Name 2</code></td><td>Adın devamı</td><td>Text (100)</td></tr>
+<tr><td><code>Search Name</code></td><td>Arama adı</td><td>Code (100)</td></tr>
+<tr><td><code>Category</code></td><td>Kategori</td><td>Code (20)</td></tr>
+<tr><td><code>Subcategory</code></td><td>Alt kategori</td><td>Code (20)</td></tr>
+<tr><td><code>Emission Scope</code></td><td>Emisyon kapsamı (0 boş, 1 Kapsam 1, 2 Kapsam 2, 3 Kapsam 3, 4 Su/atık, 5 Kapsam dışı); FlowField, SQL&#x27;de yok, kaynağı Sustain. Account Category</td><td>Enum</td></tr>
+<tr><td><code>Account Type</code></td><td>Hesap türü (0 Kayıt, 1 Başlık, 2 Toplam, 3 Toplam başı, 4 Toplam sonu)</td><td>Enum</td></tr>
+<tr><td><code>Totaling</code></td><td>Toplanacak hesap aralığı</td><td>Text (250)</td></tr>
+<tr><td><code>Blocked</code></td><td>Bloke</td><td>Boolean</td></tr>
+<tr><td><code>Direct Posting</code></td><td>Doğrudan kayda açık mı</td><td>Boolean</td></tr>
+<tr><td><code>Indentation</code></td><td>Girinti düzeyi</td><td>Integer</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td>1. genel boyut değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td>2. genel boyut değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Comment</code></td><td>Yorum var mı; FlowField, SQL&#x27;de yok, kaynağı Comment Line</td><td>Boolean</td></tr>
+<tr><td><code>Net Change (CO2)</code></td><td>Dönem net değişimi (CO2); FlowField, SQL&#x27;de yok, kaynağı Sustainability Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Balance at Date (CO2)</code></td><td>Tarih itibarıyla bakiye (CO2); FlowField, SQL&#x27;de yok, kaynağı Sustainability Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Balance (CO2)</code></td><td>Bakiye (CO2); FlowField, SQL&#x27;de yok, kaynağı Sustainability Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Net Change (CH4)</code></td><td>Dönem net değişimi (CH4); FlowField, SQL&#x27;de yok, kaynağı Sustainability Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Balance at Date (CH4)</code></td><td>Tarih itibarıyla bakiye (CH4); FlowField, SQL&#x27;de yok, kaynağı Sustainability Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Balance (CH4)</code></td><td>Bakiye (CH4); FlowField, SQL&#x27;de yok, kaynağı Sustainability Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Net Change (N2O)</code></td><td>Dönem net değişimi (N2O); FlowField, SQL&#x27;de yok, kaynağı Sustainability Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Balance at Date (N2O)</code></td><td>Tarih itibarıyla bakiye (N2O); FlowField, SQL&#x27;de yok, kaynağı Sustainability Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Balance (N2O)</code></td><td>Bakiye (N2O); FlowField, SQL&#x27;de yok, kaynağı Sustainability Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Net Change (Water)</code></td><td>Dönem net değişimi (su); FlowField, SQL&#x27;de yok, kaynağı Sustainability Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Balance at Date (Water)</code></td><td>Tarih itibarıyla bakiye (su); FlowField, SQL&#x27;de yok, kaynağı Sustainability Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Balance (Water)</code></td><td>Bakiye (su); FlowField, SQL&#x27;de yok, kaynağı Sustainability Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Net Change (Disch. Water)</code></td><td>Dönem net değişimi (suya deşarj); FlowField, SQL&#x27;de yok, kaynağı Sustainability Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Balance at Date (Disch. Water)</code></td><td>Tarih itibarıyla bakiye (suya deşarj); FlowField, SQL&#x27;de yok, kaynağı Sustainability Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Balance (Disch. Water)</code></td><td>Bakiye (suya deşarj); FlowField, SQL&#x27;de yok, kaynağı Sustainability Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Net Change (Waste)</code></td><td>Dönem net değişimi (atık); FlowField, SQL&#x27;de yok, kaynağı Sustainability Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Balance at Date (Waste)</code></td><td>Tarih itibarıyla bakiye (atık); FlowField, SQL&#x27;de yok, kaynağı Sustainability Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Balance (Waste)</code></td><td>Bakiye (atık); FlowField, SQL&#x27;de yok, kaynağı Sustainability Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Responsibility Center Filter</code></td><td>Sorumluluk merkezi süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (20)</td></tr>
+<tr><td><code>Date Filter</code></td><td>Tarih süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Date</td></tr>
+<tr><td><code>Global Dimension 1 Filter</code></td><td>1. genel boyut süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 2 Filter</code></td><td>2. genel boyut süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (20)</td></tr>
+<tr><td><code>Dimension Set ID Filter</code></td><td>Boyut kümesi numarası süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Integer</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Category</code></td><td><a href="Sustain_Account_Category.html"><code>Sustain. Account Category</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Subcategory</code></td><td><a href="Sustain_Account_Subcategory.html"><code>Sustain. Account Subcategory</code></a></td><td>Code ile eşleşir; Category Code = Category</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 1</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 2</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="G_L_Account.html"><code>G/L Account</code></a>, <a href="Gen_Journal_Line.html"><code>Gen. Journal Line</code></a>, <a href="Posted_Gen_Journal_Line.html"><code>Posted Gen. Journal Line</code></a>, <a href="Sales_Line.html"><code>Sales Line</code></a>, <a href="Sales_Shipment_Line.html"><code>Sales Shipment Line</code></a>, <a href="Sales_Invoice_Line.html"><code>Sales Invoice Line</code></a>, <a href="Sales_Cr_Memo_Line.html"><code>Sales Cr.Memo Line</code></a>, <a href="Return_Receipt_Line.html"><code>Return Receipt Line</code></a>, <a href="Purchase_Line.html"><code>Purchase Line</code></a>, <a href="Purch_Rcpt_Line.html"><code>Purch. Rcpt. Line</code></a>, <a href="Purch_Inv_Line.html"><code>Purch. Inv. Line</code></a>, <a href="Purch_Cr_Memo_Line.html"><code>Purch. Cr. Memo Line</code></a>, <a href="Return_Shipment_Line.html"><code>Return Shipment Line</code></a>, <a href="Item.html"><code>Item</code></a>, <a href="Item_Ledger_Entry.html"><code>Item Ledger Entry</code></a>, <a href="Item_Journal_Line.html"><code>Item Journal Line</code></a>, <a href="Item_Category.html"><code>Item Category</code></a>, <a href="Item_Charge.html"><code>Item Charge</code></a>, <a href="Transfer_Line.html"><code>Transfer Line</code></a>, <a href="Transfer_Shipment_Line.html"><code>Transfer Shipment Line</code></a>, <a href="Prod_Order_Line.html"><code>Prod. Order Line</code></a>, <a href="Prod_Order_Component.html"><code>Prod. Order Component</code></a>, <a href="Prod_Order_Routing_Line.html"><code>Prod. Order Routing Line</code></a>, <a href="Work_Center.html"><code>Work Center</code></a>, <a href="Machine_Center.html"><code>Machine Center</code></a>, <a href="Capacity_Ledger_Entry.html"><code>Capacity Ledger Entry</code></a>, <a href="Assembly_Header.html"><code>Assembly Header</code></a>, <a href="Assembly_Line.html"><code>Assembly Line</code></a>, <a href="Posted_Assembly_Header.html"><code>Posted Assembly Header</code></a>, <a href="Posted_Assembly_Line.html"><code>Posted Assembly Line</code></a>, <a href="Job_Journal_Line.html"><code>Job Journal Line</code></a>, <a href="Resource.html"><code>Resource</code></a>, <a href="Res_Journal_Line.html"><code>Res. Journal Line</code></a>, <a href="Fixed_Asset.html"><code>Fixed Asset</code></a>, <a href="FA_Ledger_Entry.html"><code>FA Ledger Entry</code></a>, <a href="FA_Journal_Line.html"><code>FA Journal Line</code></a>, <a href="FA_Reclass_Journal_Line.html"><code>FA Reclass. Journal Line</code></a>, <a href="Service_Line.html"><code>Service Line</code></a>, <a href="Service_Shipment_Line.html"><code>Service Shipment Line</code></a>, <a href="Service_Invoice_Line.html"><code>Service Invoice Line</code></a>, <a href="Service_Cr_Memo_Line.html"><code>Service Cr.Memo Line</code></a>, <a href="Sust_Excise_Jnl_Line.html"><code>Sust. Excise Jnl. Line</code></a>, <a href="Sust_Excise_Taxes_Trans_Log.html"><code>Sust. Excise Taxes Trans. Log</code></a>, <a href="Sustainability_Jnl_Line.html"><code>Sustainability Jnl. Line</code></a>, <a href="Sustainability_Ledger_Entry.html"><code>Sustainability Ledger Entry</code></a>, <a href="Sustainability_Value_Entry.html"><code>Sustainability Value Entry</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/27-surdurulebilirlik.md#sustainability-account">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

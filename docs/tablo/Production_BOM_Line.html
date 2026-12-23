@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Production BOM Line tablosu: Üretim ürün ağacı satırları (reçete bileşenleri) | Business Central</title>
-<meta name="description" content="Business Central Production BOM Line tablosu: Üretim ürün ağacı satırları (reçete bileşenleri). 25 alanın Türkçe açıklaması ve tipi: Production BOM No., Line No., Version Code, Type, No., Description.">
+<meta name="description" content="Business Central Production BOM Line tablosu: Üretim ürün ağacı satırları (reçete bileşenleri). 28 alanın Türkçe açıklaması ve tipi: Production BOM No., Line No., Version Code, Type, No., Description.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Production_BOM_Line.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,6 +16,7 @@
 <h1><code>Production BOM Line</code> tablosu</h1>
 <p>Üretim ürün ağacı satırları (reçete bileşenleri). Business Central veritabanında, Üretim ve Montaj modülünde yer alır.</p>
 <p class="not">Tablo numarası 99000772. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Production BOM Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Production BOM Line]</code>.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Sustainability <code>$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af</code>; Subcontracting <code>$1f32a50d-0057-4b95-b5df-cc04d7e89470</code>.</p>
 <p>Birincil anahtar: <code>Production BOM No., Version Code, Line No.</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -44,6 +45,9 @@
 <tr><td><code>Depth</code></td><td>Derinlik</td><td>Decimal</td></tr>
 <tr><td><code>Calculation Formula</code></td><td>Miktar hesaplama formülü (0 boş, 1 Uzunluk, 2 Uzunluk x genişlik, 3 Uzunluk x genişlik x derinlik, 4 Ağırlık, 5 Sabit miktar)</td><td>Enum</td></tr>
 <tr><td><code>Quantity per</code></td><td>Birim başına miktar</td><td>Decimal</td></tr>
+<tr><td><code>CO2e per Unit</code></td><td>Birim başına CO2 eşdeğeri; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>CO2e Last Date Modified</code></td><td>CO2 eşdeğerinin son değiştiği tarih; Sustainability eklentisi</td><td>Date</td></tr>
+<tr><td><code>Component Supply Method</code></td><td>Fasoncuya bileşen verme yöntemi; Subcontracting eklentisi</td><td>Enum</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -56,6 +60,8 @@
 <tr><td><code>Routing Link Code</code></td><td><a href="Routing_Link.html"><code>Routing Link</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Variant Code</code></td><td><a href="Item_Variant.html"><code>Item Variant</code></a></td><td>Code ile eşleşir; Item No. = No.; Type = Item iken</td></tr>
 </tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Production_BOM_Comment_Line.html"><code>Production BOM Comment Line</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/10-uretim.md#production-bom-line">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>

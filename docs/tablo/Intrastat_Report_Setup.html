@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Intrastat Report Setup tablosu: Intrastat kurulumu (tek satır) | Business Central</title>
+<meta name="description" content="Business Central Intrastat Report Setup tablosu: Intrastat kurulumu (tek satır). 40 alanın Türkçe açıklaması ve tipi: Code, Report Receipts, Report Shipments, Default Trans. - Purchase, Default Trans. - Return, Intrastat Contact Type.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Intrastat_Report_Setup.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Intrastat Report Setup", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Intrastat_Report_Setup.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m28">Diğer Resmî Eklentiler</a></nav>
+<h1><code>Intrastat Report Setup</code> tablosu</h1>
+<p>Intrastat kurulumu (tek satır). Business Central veritabanında, Diğer Resmî Eklentiler modülünde yer alır.</p>
+<p class="not">Tablo numarası 4810. SQL adı: <code>[ŞİRKET ADI$Intrastat Report Setup$70912191-3c4c-49fc-a1de-bc6ea1ac9da6]</code> (Intrastat Core uygulaması).</p>
+<p>Birincil anahtar: <code>Code</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Code</code></td><td>Kod</td><td>Code (10)</td></tr>
+<tr><td><code>Report Receipts</code></td><td>Girişleri raporla</td><td>Boolean</td></tr>
+<tr><td><code>Report Shipments</code></td><td>Sevkiyatları raporla</td><td>Boolean</td></tr>
+<tr><td><code>Default Trans. - Purchase</code></td><td>Alışta varsayılan işlem türü</td><td>Code (10)</td></tr>
+<tr><td><code>Default Trans. - Return</code></td><td>İadede varsayılan işlem türü</td><td>Code (10)</td></tr>
+<tr><td><code>Intrastat Contact Type</code></td><td>Bildirim sorumlusunun türü (0 boş, 1 İlgili kişi, 2 Satıcı)</td><td>Enum</td></tr>
+<tr><td><code>Intrastat Contact No.</code></td><td>Bildirim sorumlusunun numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Cust. VAT No. on File</code></td><td>Dosyada müşteri vergi numarasının biçimi (0 Vergi numarası, 1 AB ülke kodu + vergi numarası, 2 AB ülke kodu olmadan vergi numarası)</td><td>Enum</td></tr>
+<tr><td><code>Vend. VAT No. on File</code></td><td>Dosyada satıcı vergi numarasının biçimi (0 Vergi numarası, 1 AB ülke kodu + vergi numarası, 2 AB ülke kodu olmadan vergi numarası)</td><td>Enum</td></tr>
+<tr><td><code>Company VAT No. on File</code></td><td>Dosyada şirket vergi numarasının biçimi (0 Vergi numarası, 1 AB ülke kodu + vergi numarası, 2 AB ülke kodu olmadan vergi numarası)</td><td>Enum</td></tr>
+<tr><td><code>Default Trans. Spec. Code</code></td><td>Varsayılan işlem ayrıntısı kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Default Trans. Spec. Ret. Code</code></td><td>İadede varsayılan işlem ayrıntısı kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Intrastat Nos.</code></td><td>Intrastat numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Split Files</code></td><td>Geliş ve gidişi ayrı dosyaya yaz</td><td>Boolean</td></tr>
+<tr><td><code>Zip Files</code></td><td>Dosyaları sıkıştır (zip)</td><td>Boolean</td></tr>
+<tr><td><code>Data Exch. Def. Code</code></td><td>Veri alışverişi tanımı kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Data Exch. Def. Name</code></td><td>Veri alışverişi tanımı adı; FlowField, SQL&#x27;de yok, kaynağı Data Exch. Def</td><td>Text (100)</td></tr>
+<tr><td><code>Data Exch. Def. Code - Receipt</code></td><td>Giriş dosyasının veri tanımı kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Data Exch. Def. Name - Receipt</code></td><td>Giriş dosyasının veri tanımı adı; FlowField, SQL&#x27;de yok, kaynağı Data Exch. Def</td><td>Text (100)</td></tr>
+<tr><td><code>Data Exch. Def. Code - Shpt.</code></td><td>Sevkiyat dosyasının veri tanımı kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Data Exch. Def. Name - Shpt.</code></td><td>Sevkiyat dosyasının veri tanımı adı; FlowField, SQL&#x27;de yok, kaynağı Data Exch. Def</td><td>Text (100)</td></tr>
+<tr><td><code>Shipments Based On</code></td><td>Sevkiyat ülkesinin alındığı adres (0 Sipariş müşterisinin ülkesi, 1 Fatura müşterisinin ülkesi, 2 Sevk ülkesi)</td><td>Enum</td></tr>
+<tr><td><code>Def. Private Person VAT No.</code></td><td>Gerçek kişi için varsayılan vergi numarası</td><td>Text (50)</td></tr>
+<tr><td><code>Def. 3-Party Trade VAT No.</code></td><td>Üçlü ticaret için varsayılan vergi numarası</td><td>Text (50)</td></tr>
+<tr><td><code>Def. VAT for Unknown State</code></td><td>Bilinmeyen durumda varsayılan vergi numarası</td><td>Text (50)</td></tr>
+<tr><td><code>Def. Country/Region Code</code></td><td>Varsayılan ülke/bölge kodu; FlowField, SQL&#x27;de yok, kaynağı Company Information</td><td>Code (10)</td></tr>
+<tr><td><code>Suppl. Units Weight</code></td><td>Ek birimli üründe ağırlık raporu (0 boş, 1 Ağırlık)</td><td>Enum</td></tr>
+<tr><td><code>Get Partner VAT For</code></td><td>Karşı tarafın vergi numarası hangi yönde istenir (0 Sevkiyat, 1 Mal girişi, 2 İkisi)</td><td>Enum</td></tr>
+<tr><td><code>Include Drop Shipment</code></td><td>Doğrudan sevkiyatı dahil et</td><td>Boolean</td></tr>
+<tr><td><code>Def. Country Code for Item Tr.</code></td><td>İzlemeli stokta varsayılan ülke kodu (0 boş, 1 Satınalma belgesi)</td><td>Enum</td></tr>
+<tr><td><code>Sales VAT No. Based On</code></td><td>Satışta vergi numarasının kaynağı (0 Sipariş müşterisi, 1 Fatura müşterisi, 2 Belge)</td><td>Enum</td></tr>
+<tr><td><code>Purchase VAT No. Based On</code></td><td>Alışta vergi numarasının kaynağı (0 Sipariş verilen satıcı, 1 Ödeme yapılacak satıcı, 2 Belge)</td><td>Enum</td></tr>
+<tr><td><code>Project VAT No. Based On</code></td><td>Projede vergi numarasının kaynağı (0 Sipariş müşterisi, 1 Fatura müşterisi)</td><td>Enum</td></tr>
+<tr><td><code>Sales Intrastat Info Based On</code></td><td>Satışta Intrastat bilgisinin kaynağı (0 Sipariş müşterisi, 1 Fatura müşterisi)</td><td>Enum</td></tr>
+<tr><td><code>Purch. Intrastat Info Based On</code></td><td>Alışta Intrastat bilgisinin kaynağı (0 Sipariş verilen satıcı, 1 Ödeme yapılacak satıcı)</td><td>Enum</td></tr>
+<tr><td><code>Transaction Type Mandatory</code></td><td>İşlem türü zorunlu</td><td>Boolean</td></tr>
+<tr><td><code>Transaction Spec. Mandatory</code></td><td>İşlem ayrıntısı zorunlu</td><td>Boolean</td></tr>
+<tr><td><code>Transport Method Mandatory</code></td><td>Taşıma yöntemi zorunlu</td><td>Boolean</td></tr>
+<tr><td><code>Shipment Method Mandatory</code></td><td>Teslim şekli zorunlu</td><td>Boolean</td></tr>
+<tr><td><code>Max. No. of Lines in File</code></td><td>Dosyadaki en çok satır sayısı</td><td>Integer</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Default Trans. - Purchase</code></td><td><a href="Transaction_Type.html"><code>Transaction Type</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Default Trans. - Return</code></td><td><a href="Transaction_Type.html"><code>Transaction Type</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Intrastat Contact No.</code></td><td><a href="Contact.html"><code>Contact</code></a></td><td>No. ile eşleşir; Intrastat Contact Type = Contact iken</td></tr>
+<tr><td><code>Intrastat Contact No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>No. ile eşleşir; Intrastat Contact Type = Vendor iken</td></tr>
+<tr><td><code>Default Trans. Spec. Code</code></td><td><a href="Transaction_Specification.html"><code>Transaction Specification</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Default Trans. Spec. Ret. Code</code></td><td><a href="Transaction_Specification.html"><code>Transaction Specification</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Intrastat Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Data Exch. Def. Code</code></td><td><a href="Data_Exch_Def.html"><code>Data Exch. Def</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Data Exch. Def. Code - Receipt</code></td><td><a href="Data_Exch_Def.html"><code>Data Exch. Def</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Data Exch. Def. Code - Shpt.</code></td><td><a href="Data_Exch_Def.html"><code>Data Exch. Def</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/29-diger-eklentiler.md#intrastat-report-setup">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

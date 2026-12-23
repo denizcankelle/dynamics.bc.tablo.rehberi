@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Item Ledger Entry tablosu: Stok hareketleri (miktar) | Business Central</title>
-<meta name="description" content="Business Central Item Ledger Entry tablosu: Stok hareketleri (miktar). 85 alanın Türkçe açıklaması ve tipi: Entry No., Item No., Posting Date, Entry Type, Source No., Document No..">
+<meta name="description" content="Business Central Item Ledger Entry tablosu: Stok hareketleri (miktar). 100 alanın Türkçe açıklaması ve tipi: Entry No., Item No., Posting Date, Entry Type, Source No., Document No..">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Item_Ledger_Entry.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -18,6 +18,7 @@
 <p class="not">Tablo numarası 32. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Item Ledger Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Item Ledger Entry]</code>.</p>
 <p class="not">Yalnızca miktarı tutar. Maliyet ve satış tutarları <code>Value Entry</code> tablosundadır; buradaki tutar alanları FlowField&#x27;dır.</p>
 <p class="not">Giriş artı, çıkış eksi miktardır. Satışta miktar eksi gelir.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Sustainability <code>$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af</code>; Subcontracting <code>$1f32a50d-0057-4b95-b5df-cc04d7e89470</code>; Service Declaration <code>$e2ae191d-8829-44c3-a373-3749a2742d4d</code>; Excise Taxes <code>$a7bd3b4e-5469-4185-88b5-06745dd4c153</code>.</p>
 <p>Birincil anahtar: <code>Entry No.</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -106,6 +107,21 @@
 <tr><td><code>Package No.</code></td><td>Paket numarası</td><td>Code (50)</td></tr>
 <tr><td><code>Return Reason Code</code></td><td>İade nedeni kodu</td><td>Code (10)</td></tr>
 <tr><td><code>Item Description</code></td><td>Stok açıklaması; FlowField, SQL&#x27;de yok, kaynağı Item</td><td>Text (100)</td></tr>
+<tr><td><code>Sust. Account No.</code></td><td>Sürdürülebilirlik hesabı numarası; Sustainability eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Sust. Account Name</code></td><td>Sürdürülebilirlik hesabı adı; Sustainability eklentisi</td><td>Text (100)</td></tr>
+<tr><td><code>Sust. Account Category</code></td><td>Sürdürülebilirlik hesabı kategorisi; Sustainability eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Sust. Account Subcategory</code></td><td>Sürdürülebilirlik hesabı alt kategorisi; Sustainability eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>EPR Fee per Unit</code></td><td>Birim başına üretici sorumluluğu ücreti; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Total EPR Fee</code></td><td>Toplam üretici sorumluluğu ücreti; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>EPR Reported</code></td><td>Üretici sorumluluğu bildirimine girdi; Sustainability eklentisi</td><td>Boolean</td></tr>
+<tr><td><code>Subc. Prod. Order No.</code></td><td>Üretim emri numarası (fason); Subcontracting eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Subc. Prod. Order Line No.</code></td><td>Üretim emri satır numarası (fason); Subcontracting eklentisi</td><td>Integer</td></tr>
+<tr><td><code>Subc. Purch. Order No.</code></td><td>Fason satınalma siparişi numarası; Subcontracting eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Subc. Purch. Order Line No.</code></td><td>Fason satınalma siparişi satır numarası; Subcontracting eklentisi</td><td>Integer</td></tr>
+<tr><td><code>Subc. Operation No.</code></td><td>Fason operasyon numarası; Subcontracting eklentisi</td><td>Code (10)</td></tr>
+<tr><td><code>Service Transaction Type Code</code></td><td>Hizmet işlem türü kodu; Service Declaration eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Applicable For Serv. Decl.</code></td><td>Hizmet beyanına girer; Service Declaration eklentisi</td><td>Boolean</td></tr>
+<tr><td><code>Excise Tax Posted</code></td><td>Özel tüketim vergisi kaydedildi; Excise Taxes eklentisi</td><td>Boolean</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -135,9 +151,15 @@
 <tr><td><code>Item Category Code</code></td><td><a href="Item_Category.html"><code>Item Category</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Purchasing Code</code></td><td><a href="Purchasing.html"><code>Purchasing</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Return Reason Code</code></td><td><a href="Return_Reason.html"><code>Return Reason</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Sust. Account No.</code></td><td><a href="Sustainability_Account.html"><code>Sustainability Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Sust. Account Category</code></td><td><a href="Sustain_Account_Category.html"><code>Sustain. Account Category</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Sust. Account Subcategory</code></td><td><a href="Sustain_Account_Subcategory.html"><code>Sustain. Account Subcategory</code></a></td><td>Code ile eşleşir; Category Code = Sust. Account Category</td></tr>
+<tr><td><code>Subc. Purch. Order No.</code></td><td><a href="Purchase_Header.html"><code>Purchase Header</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Subc. Purch. Order Line No.</code></td><td><a href="Purchase_Line.html"><code>Purchase Line</code></a></td><td>Line No. ile eşleşir; Document No. = Subc. Purch. Order No.</td></tr>
+<tr><td><code>Service Transaction Type Code</code></td><td><a href="Service_Transaction_Type.html"><code>Service Transaction Type</code></a></td><td>Code ile eşleşir</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="Value_Entry.html"><code>Value Entry</code></a>, <a href="Item_Application_Entry.html"><code>Item Application Entry</code></a>, <a href="Item_Journal_Line.html"><code>Item Journal Line</code></a>, <a href="Item_Register.html"><code>Item Register</code></a>, <a href="Invt_Document_Line.html"><code>Invt. Document Line</code></a>, <a href="Invt_Receipt_Line.html"><code>Invt. Receipt Line</code></a>, <a href="Invt_Shipment_Line.html"><code>Invt. Shipment Line</code></a>, <a href="Phys_Inventory_Ledger_Entry.html"><code>Phys. Inventory Ledger Entry</code></a>, <a href="Phys_Invt_Order_Line.html"><code>Phys. Invt. Order Line</code></a>, <a href="Tracking_Specification.html"><code>Tracking Specification</code></a>, <a href="Item_Entry_Relation.html"><code>Item Entry Relation</code></a>, <a href="Whse_Item_Entry_Relation.html"><code>Whse. Item Entry Relation</code></a>, <a href="Reservation_Entry.html"><code>Reservation Entry</code></a>, <a href="Job_Planning_Line.html"><code>Job Planning Line</code></a>, <a href="Job_Ledger_Entry.html"><code>Job Ledger Entry</code></a>, <a href="Job_Journal_Line.html"><code>Job Journal Line</code></a>, <a href="Job_Planning_Line_Archive.html"><code>Job Planning Line Archive</code></a></p>
+<p><a href="Value_Entry.html"><code>Value Entry</code></a>, <a href="Item_Application_Entry.html"><code>Item Application Entry</code></a>, <a href="Item_Journal_Line.html"><code>Item Journal Line</code></a>, <a href="Item_Register.html"><code>Item Register</code></a>, <a href="Invt_Document_Line.html"><code>Invt. Document Line</code></a>, <a href="Invt_Receipt_Line.html"><code>Invt. Receipt Line</code></a>, <a href="Invt_Shipment_Line.html"><code>Invt. Shipment Line</code></a>, <a href="Phys_Inventory_Ledger_Entry.html"><code>Phys. Inventory Ledger Entry</code></a>, <a href="Phys_Invt_Order_Line.html"><code>Phys. Invt. Order Line</code></a>, <a href="Tracking_Specification.html"><code>Tracking Specification</code></a>, <a href="Item_Entry_Relation.html"><code>Item Entry Relation</code></a>, <a href="Item_Application_Entry_History.html"><code>Item Application Entry History</code></a>, <a href="Pstd_Phys_Invt_Order_Line.html"><code>Pstd. Phys. Invt. Order Line</code></a>, <a href="Whse_Item_Entry_Relation.html"><code>Whse. Item Entry Relation</code></a>, <a href="Reservation_Entry.html"><code>Reservation Entry</code></a>, <a href="Job_Planning_Line.html"><code>Job Planning Line</code></a>, <a href="Job_Ledger_Entry.html"><code>Job Ledger Entry</code></a>, <a href="Job_Journal_Line.html"><code>Job Journal Line</code></a>, <a href="Job_Planning_Line_Archive.html"><code>Job Planning Line Archive</code></a>, <a href="Subscription_Header.html"><code>Subscription Header</code></a>, <a href="Sust_Excise_Jnl_Line.html"><code>Sust. Excise Jnl. Line</code></a>, <a href="Sust_Excise_Taxes_Trans_Log.html"><code>Sust. Excise Taxes Trans. Log</code></a>, <a href="Sustainability_Value_Entry.html"><code>Sustainability Value Entry</code></a>, <a href="Intrastat_Report_Line.html"><code>Intrastat Report Line</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/08-stok.md#item-ledger-entry">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>

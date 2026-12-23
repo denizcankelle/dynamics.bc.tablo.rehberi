@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cost Adjmt. Action Message tablosu: Maliyet düzeltmesiyle ilgili uyarılar ve öneriler | Business Central</title>
+<meta name="description" content="Business Central Cost Adjmt. Action Message tablosu: Maliyet düzeltmesiyle ilgili uyarılar ve öneriler. 9 alanın Türkçe açıklaması ve tipi: Entry No., Type, Message, Next Check Date/Time, Importance, Table Id.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Cost_Adjmt_Action_Message.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Cost Adjmt. Action Message", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Cost_Adjmt_Action_Message.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m7">Stok</a></nav>
+<h1><code>Cost Adjmt. Action Message</code> tablosu</h1>
+<p>Maliyet düzeltmesiyle ilgili uyarılar ve öneriler. Business Central veritabanında, Stok modülünde yer alır.</p>
+<p class="not">Tablo numarası 5842. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Cost Adjmt_ Action Message$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Cost Adjmt_ Action Message]</code>.</p>
+<p>Birincil anahtar: <code>Entry No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Entry No.</code></td><td>Kayıt numarası</td><td>Integer</td></tr>
+<tr><td><code>Type</code></td><td>Tür (0 boş, 10 Maliyet düzeltmesi çalışmıyor, 20 Maliyet düzeltmesi uzun sürüyor, 30 Ortalama maliyet ayarı uygun değil, 40 Stok dönemleri kullanılmıyor, 50 Düzeltilmemiş çok kayıt var, 60 Düzeltilmemiş çok emir var, 70 Stok maliyet düzeltmesi dışında, 100 Veri tutarsızlığı)</td><td>Enum</td></tr>
+<tr><td><code>Message</code></td><td>İleti</td><td>Text (250)</td></tr>
+<tr><td><code>Next Check Date/Time</code></td><td>Sonraki denetim zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Importance</code></td><td>Önem derecesi</td><td>Integer</td></tr>
+<tr><td><code>Table Id</code></td><td>Tablo numarası</td><td>Integer</td></tr>
+<tr><td><code>System ID</code></td><td>İlgili kaydın SystemId değeri</td><td>Guid</td></tr>
+<tr><td><code>Active</code></td><td>Etkin</td><td>Boolean</td></tr>
+<tr><td><code>Custom Dimensions</code></td><td>Ek bilgi (JSON)</td><td>Text (2048)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/08-stok.md#cost-adjmt-action-message">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

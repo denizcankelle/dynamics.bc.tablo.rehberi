@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Power BI Report Uploads tablosu: Hazır Power BI raporlarının yüklenme durumu | Business Central</title>
+<meta name="description" content="Business Central Power BI Report Uploads tablosu: Hazır Power BI raporlarının yüklenme durumu. 9 alanın Türkçe açıklaması ve tipi: PBIX BLOB ID, Uploaded Report ID, User ID, Import ID, Deployed Version, Retry After.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Power_BI_Report_Uploads.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Power BI Report Uploads", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Power_BI_Report_Uploads.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m22">Veri Aktarımı ve Entegrasyon</a></nav>
+<h1><code>Power BI Report Uploads</code> tablosu</h1>
+<p>Hazır Power BI raporlarının yüklenme durumu. Business Central veritabanında, Veri Aktarımı ve Entegrasyon modülünde yer alır.</p>
+<p class="not">Tablo numarası 6307. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Power BI Report Uploads$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Power BI Report Uploads]</code>.</p>
+<p>Birincil anahtar: <code>PBIX BLOB ID, User ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>PBIX BLOB ID</code></td><td>PBIX dosyasının kimliği</td><td>Guid</td></tr>
+<tr><td><code>Uploaded Report ID</code></td><td>Yüklenen raporun kimliği</td><td>Guid</td></tr>
+<tr><td><code>User ID</code></td><td>Kullanıcı</td><td>Guid</td></tr>
+<tr><td><code>Import ID</code></td><td>Yükleme işleminin kimliği</td><td>Guid</td></tr>
+<tr><td><code>Deployed Version</code></td><td>Yüklenen sürüm</td><td>Integer</td></tr>
+<tr><td><code>Retry After</code></td><td>Yeniden deneme zamanı</td><td>DateTime</td></tr>
+<tr><td><code>IsGP</code></td><td>GP raporu mu</td><td>Boolean</td></tr>
+<tr><td><code>Report Embed Url</code></td><td>Raporun gömme adresi</td><td>Text (2048)</td></tr>
+<tr><td><code>Report Upload Status</code></td><td>Rapor yükleme durumu (0 Başlamadı, 5 Aktarım başladı, 10 Aktarım bitti, 15 Parametreler güncellendi, 20 Veri yenilendi, 50 Tamamlandı, 100 Başarısız, 200 Atlandı, 300 Silinecek)</td><td>Enum</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>User ID</code></td><td><a href="User.html"><code>User</code></a></td><td>User Security ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/23-veri-entegrasyon.md#power-bi-report-uploads">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

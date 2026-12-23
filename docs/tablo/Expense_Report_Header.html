@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Expense Report Header tablosu: Açık masraf raporu başlıkları | Business Central</title>
+<meta name="description" content="Business Central Expense Report Header tablosu: Açık masraf raporu başlıkları. 62 alanın Türkçe açıklaması ve tipi: No., Expense User No., Expense User Name, Expense Report Date, Posting Date, Description.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Expense_Report_Header.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Expense Report Header", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Expense_Report_Header.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m27">Çalışan Masrafları</a></nav>
+<h1><code>Expense Report Header</code> tablosu</h1>
+<p>Açık masraf raporu başlıkları. Business Central veritabanında, Çalışan Masrafları modülünde yer alır.</p>
+<p class="not">Tablo numarası 6906. SQL adı: <code>[ŞİRKET ADI$Expense Report Header$66efe10c-8033-403b-a86d-77c0887178ba]</code> (Expense Agent uygulaması).</p>
+<p>Birincil anahtar: <code>No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Numara</td><td>Code (20)</td></tr>
+<tr><td><code>Expense User No.</code></td><td>Masrafı yapan kullanıcı numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Expense User Name</code></td><td>Masraf kullanıcısının adı</td><td>Text (100)</td></tr>
+<tr><td><code>Expense Report Date</code></td><td>Masraf raporu tarihi</td><td>Date</td></tr>
+<tr><td><code>Posting Date</code></td><td>Kayıt (muhasebeleştirme) tarihi</td><td>Date</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Amount (LCY)</code></td><td>Tutar, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Expense Report Line</td><td>Decimal</td></tr>
+<tr><td><code>Non-Refundable Amount (LCY)</code></td><td>Geri ödenmeyecek tutar, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Expense Report Line</td><td>Decimal</td></tr>
+<tr><td><code>Reimbursable Amount</code></td><td>Geri ödenecek tutar; FlowField, SQL&#x27;de yok, kaynağı Expense Report Line</td><td>Decimal</td></tr>
+<tr><td><code>Reimbursable Amount (LCY)</code></td><td>Geri ödenecek tutar, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Expense Report Line</td><td>Decimal</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td>1. kısayol boyutu değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td>2. kısayol boyutu değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Employee Posting Group</code></td><td>Çalışan muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Language Code</code></td><td>Dil kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Comment</code></td><td>Yorum var mı</td><td>Boolean</td></tr>
+<tr><td><code>Reason Code</code></td><td>Neden kodu</td><td>Code (10)</td></tr>
+<tr><td><code>No. Series</code></td><td>Numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Posting No. Series</code></td><td>Kayıt numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Status</code></td><td>Durum (0 Açık, 1 Onay bekliyor, 2 Serbest bırakıldı, 3 Onaylandı, 4 Reddedildi, 5 Ödemeye işlendi, 6 Tamamlandı, 7 Ara onaylı)</td><td>Enum</td></tr>
+<tr><td><code>Anti-Corruption Attestation</code></td><td>Yolsuzlukla mücadele beyanı</td><td>Boolean</td></tr>
+<tr><td><code>Anti-Corruption Description</code></td><td>Yolsuzlukla mücadele açıklaması</td><td>Text (100)</td></tr>
+<tr><td><code>Corrected</code></td><td>Düzeltildi</td><td>Boolean</td></tr>
+<tr><td><code>Responsibility Center</code></td><td>Sorumluluk merkezi</td><td>Code (20)</td></tr>
+<tr><td><code>Reimbursement Currency Code</code></td><td>Geri ödeme para birimi kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Corrected Document No.</code></td><td>Düzeltilen belge numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td>Boyut kümesi numarası</td><td>Integer</td></tr>
+<tr><td><code>VAT Amount (LCY)</code></td><td>KDV tutarı, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Expense Report Line</td><td>Decimal</td></tr>
+<tr><td><code>Amount without VAT (LCY)</code></td><td>KDV hariç tutar, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Expense Report Line</td><td>Decimal</td></tr>
+<tr><td><code>Refundable Amount (LCY)</code></td><td>Geri ödenebilir tutar, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Expense Report Line</td><td>Decimal</td></tr>
+<tr><td><code>Refundable Amount</code></td><td>Geri ödenebilir tutar; FlowField, SQL&#x27;de yok, kaynağı Expense Report Line</td><td>Decimal</td></tr>
+<tr><td><code>VAT Bus. Posting Group</code></td><td>KDV iş muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Submission DateTime</code></td><td>Onaya gönderme zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Approved/Rejected DateTime</code></td><td>Onay veya ret zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Approved/Rejected By</code></td><td>Onaylayan veya reddeden</td><td>Code (50)</td></tr>
+<tr><td><code>Approved/Rejected Exp.User No.</code></td><td>Onaylayan veya reddeden kullanıcı numarası</td><td>Code (50)</td></tr>
+<tr><td><code>Approved/Rejected Exp.UserName</code></td><td>Onaylayan veya reddeden kullanıcı adı; FlowField, SQL&#x27;de yok, kaynağı Expense User</td><td>Text (100)</td></tr>
+<tr><td><code>Approver Expense User No.</code></td><td>Onaylayacak masraf kullanıcısı numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Approver Expense User ID</code></td><td>Onaylayacak masraf kullanıcısı</td><td>Code (50)</td></tr>
+<tr><td><code>Created By</code></td><td>Oluşturan kullanıcı</td><td>Code (50)</td></tr>
+<tr><td><code>Approver Comment</code></td><td>Onaylayanın yorumu</td><td>Blob</td></tr>
+<tr><td><code>Submitter Comment</code></td><td>Gönderenin yorumu</td><td>Blob</td></tr>
+<tr><td><code>Reimbursement Currency Factor</code></td><td>Geri ödeme kur çarpanı</td><td>Decimal</td></tr>
+<tr><td><code>Pending Approval By</code></td><td>Onayı beklenen kişi; FlowFilter, SQL&#x27;de yok; kaldırılacak</td><td>Code (20)</td></tr>
+<tr><td><code>Submitter Expense User No.</code></td><td>Gönderen masraf kullanıcısı numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Submitter Expense User ID</code></td><td>Gönderen masraf kullanıcısı</td><td>Code (50)</td></tr>
+<tr><td><code>Created By Exp. User Id</code></td><td>Oluşturan masraf kullanıcısı</td><td>Guid</td></tr>
+<tr><td><code>Modified By Exp. User Id</code></td><td>Değiştiren masraf kullanıcısı</td><td>Guid</td></tr>
+<tr><td><code>Posting No.</code></td><td>Oluşacak kayıtlı belge numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Last Posting No.</code></td><td>Son kayıtlı belge numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Has VAT Specification</code></td><td>KDV dökümü var; FlowField, SQL&#x27;de yok, kaynağı Expense Report Line VAT Spec.</td><td>Boolean</td></tr>
+<tr><td><code>Approved Reclaim VAT (LCY)</code></td><td>Geri alınması onaylanan KDV, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Expense Report Line VAT Spec.</td><td>Decimal</td></tr>
+<tr><td><code>Final Approver No.</code></td><td>Son onaylayan numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Final Approver Name</code></td><td>Son onaylayanın adı; FlowField, SQL&#x27;de yok, kaynağı Expense User</td><td>Text (100)</td></tr>
+<tr><td><code>Interim Approver No.</code></td><td>Ara onaylayan numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Interim Approver Name</code></td><td>Ara onaylayanın adı; FlowField, SQL&#x27;de yok, kaynağı Expense User</td><td>Text (100)</td></tr>
+<tr><td><code>Alternate Approver No.</code></td><td>Yedek onaylayan numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Alternate Approver Name</code></td><td>Yedek onaylayanın adı; FlowField, SQL&#x27;de yok, kaynağı Expense User</td><td>Text (100)</td></tr>
+<tr><td><code>Primary Final Approver No.</code></td><td>Asıl son onaylayan numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Primary Interim Approver No.</code></td><td>Asıl ara onaylayan numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Spend Request No.</code></td><td>Harcama talebi numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Spend Request Close</code></td><td>Harcama talebini kapat</td><td>Boolean</td></tr>
+<tr><td><code>Travel Request SystemId</code></td><td>Seyahat talebinin SystemId değeri; FlowField, SQL&#x27;de yok, kaynağı Spend Request</td><td>Guid</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Expense User No.</code></td><td><a href="Expense_User.html"><code>Expense User</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 1</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 2</td></tr>
+<tr><td><code>Employee Posting Group</code></td><td><a href="Employee_Posting_Group.html"><code>Employee Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Language Code</code></td><td><a href="Language.html"><code>Language</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Reason Code</code></td><td><a href="Reason_Code.html"><code>Reason Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Responsibility Center</code></td><td><a href="Responsibility_Center.html"><code>Responsibility Center</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Reimbursement Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Dimension Set ID ile eşleşir</td></tr>
+<tr><td><code>VAT Bus. Posting Group</code></td><td><a href="VAT_Business_Posting_Group.html"><code>VAT Business Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Approved/Rejected By</code></td><td><a href="User.html"><code>User</code></a></td><td>User Name ile eşleşir</td></tr>
+<tr><td><code>Approved/Rejected Exp.User No.</code></td><td><a href="Expense_User.html"><code>Expense User</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Approver Expense User No.</code></td><td><a href="Expense_User.html"><code>Expense User</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Approver Expense User ID</code></td><td><a href="User.html"><code>User</code></a></td><td>User Name ile eşleşir</td></tr>
+<tr><td><code>Created By</code></td><td><a href="User.html"><code>User</code></a></td><td>User Name ile eşleşir</td></tr>
+<tr><td><code>Submitter Expense User No.</code></td><td><a href="Expense_User.html"><code>Expense User</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Submitter Expense User ID</code></td><td><a href="User.html"><code>User</code></a></td><td>User Name ile eşleşir</td></tr>
+<tr><td><code>Last Posting No.</code></td><td><a href="Expense_Report_Header.html"><code>Expense Report Header</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Final Approver No.</code></td><td><a href="Expense_User.html"><code>Expense User</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Interim Approver No.</code></td><td><a href="Expense_User.html"><code>Expense User</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Alternate Approver No.</code></td><td><a href="Expense_User.html"><code>Expense User</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Primary Final Approver No.</code></td><td><a href="Expense_User.html"><code>Expense User</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Primary Interim Approver No.</code></td><td><a href="Expense_User.html"><code>Expense User</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Spend Request No.</code></td><td><a href="Spend_Request.html"><code>Spend Request</code></a></td><td>No. ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Sales_Shipment_Line.html"><code>Sales Shipment Line</code></a>, <a href="Sales_Invoice_Line.html"><code>Sales Invoice Line</code></a>, <a href="Expense.html"><code>Expense</code></a>, <a href="Expense_Report_Line.html"><code>Expense Report Line</code></a>, <a href="Expense_Report_Line_Item.html"><code>Expense Report Line Item</code></a>, <a href="Expense_Report_Line_VAT_Spec_.html"><code>Expense Report Line VAT Spec.</code></a>, <a href="Expense_Report_Line_Particip_.html"><code>Expense Report Line Particip.</code></a>, <a href="Expense_Report_Line_Per_Diem.html"><code>Expense Report Line Per Diem</code></a>, <a href="Expense_Report_Rule_Violation.html"><code>Expense Report Rule Violation</code></a>, <a href="Exp_Report_Change_Log_Entry.html"><code>Exp. Report Change Log Entry</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/28-masraf.md#expense-report-header">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

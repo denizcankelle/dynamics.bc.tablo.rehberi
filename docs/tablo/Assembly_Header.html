@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Assembly Header tablosu: Açık montaj emri başlıkları | Business Central</title>
-<meta name="description" content="Business Central Assembly Header tablosu: Açık montaj emri başlıkları. 49 alanın Türkçe açıklaması ve tipi: Document Type, No., Description, Search Description, Description 2, Creation Date.">
+<meta name="description" content="Business Central Assembly Header tablosu: Açık montaj emri başlıkları. 56 alanın Türkçe açıklaması ve tipi: Document Type, No., Description, Search Description, Description 2, Creation Date.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Assembly_Header.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,6 +16,7 @@
 <h1><code>Assembly Header</code> tablosu</h1>
 <p>Açık montaj emri başlıkları. Business Central veritabanında, Üretim ve Montaj modülünde yer alır.</p>
 <p class="not">Tablo numarası 900. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Assembly Header$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Assembly Header]</code>.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Sustainability <code>$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af</code>.</p>
 <p>Birincil anahtar: <code>Document Type, No.</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -68,6 +69,13 @@
 <tr><td><code>Status</code></td><td>Durum (0 Açık, 1 Serbest bırakıldı)</td><td>Option</td></tr>
 <tr><td><code>Dimension Set ID</code></td><td>Boyut kümesi numarası</td><td>Integer</td></tr>
 <tr><td><code>Assigned User ID</code></td><td>Atanan kullanıcı</td><td>Code (50)</td></tr>
+<tr><td><code>Sust. Account No.</code></td><td>Sürdürülebilirlik hesabı numarası; Sustainability eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Sust. Account Name</code></td><td>Sürdürülebilirlik hesabı adı; Sustainability eklentisi</td><td>Text (100)</td></tr>
+<tr><td><code>Sust. Account Category</code></td><td>Sürdürülebilirlik hesabı kategorisi; Sustainability eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Sust. Account Subcategory</code></td><td>Sürdürülebilirlik hesabı alt kategorisi; Sustainability eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>CO2e per Unit</code></td><td>Birim başına CO2 eşdeğeri; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Total CO2e</code></td><td>Toplam CO2 eşdeğeri; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Posted Total CO2e</code></td><td>Kaydedilmiş toplam CO2 eşdeğeri; Sustainability eklentisi</td><td>Decimal</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -86,9 +94,12 @@
 <tr><td><code>Posting No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Dimension Set ID ile eşleşir</td></tr>
 <tr><td><code>Assigned User ID</code></td><td><a href="User_Setup.html"><code>User Setup</code></a></td><td>User ID ile eşleşir</td></tr>
+<tr><td><code>Sust. Account No.</code></td><td><a href="Sustainability_Account.html"><code>Sustainability Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Sust. Account Category</code></td><td><a href="Sustain_Account_Category.html"><code>Sustain. Account Category</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Sust. Account Subcategory</code></td><td><a href="Sustain_Account_Subcategory.html"><code>Sustain. Account Subcategory</code></a></td><td>Code ile eşleşir; Category Code = Sust. Account Category</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="Warehouse_Activity_Line.html"><code>Warehouse Activity Line</code></a>, <a href="Registered_Whse_Activity_Line.html"><code>Registered Whse. Activity Line</code></a>, <a href="Warehouse_Request.html"><code>Warehouse Request</code></a>, <a href="Whse_Pick_Request.html"><code>Whse. Pick Request</code></a>, <a href="Whse_Worksheet_Line.html"><code>Whse. Worksheet Line</code></a>, <a href="Registered_Invt_Movement_Hdr_.html"><code>Registered Invt. Movement Hdr.</code></a>, <a href="Assembly_Line.html"><code>Assembly Line</code></a>, <a href="Assemble_to_Order_Link.html"><code>Assemble-to-Order Link</code></a>, <a href="Requisition_Line.html"><code>Requisition Line</code></a>, <a href="Time_Sheet_Line.html"><code>Time Sheet Line</code></a>, <a href="Time_Sheet_Detail.html"><code>Time Sheet Detail</code></a>, <a href="Time_Sheet_Line_Archive.html"><code>Time Sheet Line Archive</code></a></p>
+<p><a href="Warehouse_Activity_Line.html"><code>Warehouse Activity Line</code></a>, <a href="Registered_Whse_Activity_Line.html"><code>Registered Whse. Activity Line</code></a>, <a href="Warehouse_Request.html"><code>Warehouse Request</code></a>, <a href="Whse_Pick_Request.html"><code>Whse. Pick Request</code></a>, <a href="Whse_Worksheet_Line.html"><code>Whse. Worksheet Line</code></a>, <a href="Registered_Invt_Movement_Hdr_.html"><code>Registered Invt. Movement Hdr.</code></a>, <a href="Assembly_Line.html"><code>Assembly Line</code></a>, <a href="Assemble_to_Order_Link.html"><code>Assemble-to-Order Link</code></a>, <a href="Assembly_Comment_Line.html"><code>Assembly Comment Line</code></a>, <a href="Requisition_Line.html"><code>Requisition Line</code></a>, <a href="Time_Sheet_Line.html"><code>Time Sheet Line</code></a>, <a href="Time_Sheet_Detail.html"><code>Time Sheet Detail</code></a>, <a href="Time_Sheet_Line_Archive.html"><code>Time Sheet Line Archive</code></a>, <a href="Time_Sheet_Detail_Archive.html"><code>Time Sheet Detail Archive</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/10-uretim.md#assembly-header">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>

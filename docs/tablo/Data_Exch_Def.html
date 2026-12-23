@@ -12,34 +12,34 @@
 </head>
 <body>
 <main>
-<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m20">Sistem, Onay ve Entegrasyon</a></nav>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m22">Veri Aktarımı ve Entegrasyon</a></nav>
 <h1><code>Data Exch. Def</code> tablosu</h1>
-<p>Veri alışverişi tanımları (banka dosyası, e-belge). Business Central veritabanında, Sistem, Onay ve Entegrasyon modülünde yer alır.</p>
+<p>Veri alışverişi tanımları (banka dosyası, e-belge). Business Central veritabanında, Veri Aktarımı ve Entegrasyon modülünde yer alır.</p>
 <p class="not">Tablo numarası 1222. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Data Exch_ Def$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Data Exch_ Def]</code>.</p>
 <p>Birincil anahtar: <code>Code</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>Code</code></td><td>Kod</td><td>Code (20)</td></tr>
 <tr><td><code>Name</code></td><td>Ad</td><td>Text (100)</td></tr>
-<tr><td><code>Type</code></td><td>Tür (0 Banka ekstresi alma, 1 Ödeme dosyası verme, 2 Bordro alma, 3 Genel içe aktarma, 4 Positive Pay Export, 5 Genel dışa aktarma)</td><td>Enum</td></tr>
+<tr><td><code>Type</code></td><td>Tür (0 Banka ekstresi alma, 1 Ödeme dosyası verme, 2 Bordro alma, 3 Genel içe aktarma, 4 Çek bildirimi verme, 5 Genel dışa aktarma)</td><td>Enum</td></tr>
 <tr><td><code>Reading/Writing XMLport</code></td><td>Okuma/yazma XMLport numarası</td><td>Integer</td></tr>
 <tr><td><code>Header Lines</code></td><td>Başlık satırı sayısı</td><td>Integer</td></tr>
 <tr><td><code>Header Tag</code></td><td>Başlık etiketi</td><td>Text (250)</td></tr>
 <tr><td><code>Footer Tag</code></td><td>Alt bilgi etiketi</td><td>Text (250)</td></tr>
 <tr><td><code>Column Separator</code></td><td>Sütun ayırıcısı (0 boş, 1 Sekme, 2 Noktalı virgül, 3 Virgül, 4 Boşluk, 5 Özel)</td><td>Option</td></tr>
-<tr><td><code>File Encoding</code></td><td>Dosya kodlaması</td><td>Option</td></tr>
-<tr><td><code>File Type</code></td><td>Dosya türü</td><td>Option</td></tr>
+<tr><td><code>File Encoding</code></td><td>Dosya kodlaması (0 MS-DOS, 1 UTF-8, 2 UTF-16, 3 Windows)</td><td>Option</td></tr>
+<tr><td><code>File Type</code></td><td>Dosya türü (0 XML, 1 Değişken uzunluklu metin, 2 Sabit uzunluklu metin, 3 JSON)</td><td>Option</td></tr>
 <tr><td><code>Ext. Data Handling Codeunit</code></td><td>Dış veri codeunit numarası</td><td>Integer</td></tr>
 <tr><td><code>Reading/Writing Codeunit</code></td><td>Okuma/yazma codeunit numarası</td><td>Integer</td></tr>
 <tr><td><code>Validation Codeunit</code></td><td>Doğrulama codeunit numarası</td><td>Integer</td></tr>
 <tr><td><code>Data Handling Codeunit</code></td><td>Veri işleme codeunit numarası</td><td>Integer</td></tr>
 <tr><td><code>User Feedback Codeunit</code></td><td>Geri bildirim codeunit numarası</td><td>Integer</td></tr>
 <tr><td><code>Custom Column Separator</code></td><td>Özel sütun ayırıcısı</td><td>Text (10)</td></tr>
-<tr><td><code>Line Separator</code></td><td>Satır ayırıcısı</td><td>Option</td></tr>
+<tr><td><code>Line Separator</code></td><td>Satır ayırıcısı (0 CRLF, 1 CR, 2 LF)</td><td>Option</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="Bank_Export_Import_Setup.html"><code>Bank Export/Import Setup</code></a>, <a href="Data_Exch_.html"><code>Data Exch.</code></a>, <a href="Data_Exch_Column_Def.html"><code>Data Exch. Column Def</code></a>, <a href="Data_Exch_Field_Mapping.html"><code>Data Exch. Field Mapping</code></a>, <a href="E_Document.html"><code>E-Document</code></a></p>
-<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/21-sistem.md#data-exch-def">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<p><a href="General_Ledger_Setup.html"><code>General Ledger Setup</code></a>, <a href="Curr_Exch_Rate_Update_Setup.html"><code>Curr. Exch. Rate Update Setup</code></a>, <a href="Bank_Export_Import_Setup.html"><code>Bank Export/Import Setup</code></a>, <a href="E_Document.html"><code>E-Document</code></a>, <a href="E_Doc_Service_Data_Exch_Def_.html"><code>E-Doc. Service Data Exch. Def.</code></a>, <a href="Data_Exchange_Type.html"><code>Data Exchange Type</code></a>, <a href="Data_Exch_Line_Def.html"><code>Data Exch. Line Def</code></a>, <a href="Data_Exch_Column_Def.html"><code>Data Exch. Column Def</code></a>, <a href="Data_Exch_Mapping.html"><code>Data Exch. Mapping</code></a>, <a href="Data_Exch_Field_Mapping.html"><code>Data Exch. Field Mapping</code></a>, <a href="Data_Exch_Field_Grouping.html"><code>Data Exch. Field Grouping</code></a>, <a href="Data_Exch_.html"><code>Data Exch.</code></a>, <a href="Generic_Import_Settings.html"><code>Generic Import Settings</code></a>, <a href="EA_Corp_Card_Provider.html"><code>EA Corp Card Provider</code></a>, <a href="Intrastat_Report_Setup.html"><code>Intrastat Report Setup</code></a>, <a href="Service_Declaration_Setup.html"><code>Service Declaration Setup</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/23-veri-entegrasyon.md#data-exch-def">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>

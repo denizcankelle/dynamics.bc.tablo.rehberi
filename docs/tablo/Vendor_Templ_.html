@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Vendor Templ. tablosu: Yeni satıcı açarken kullanılan şablonlar | Business Central</title>
-<meta name="description" content="Business Central Vendor Templ. tablosu: Yeni satıcı açarken kullanılan şablonlar. 63 alanın Türkçe açıklaması ve tipi: Code, Description, Address, Address 2, City, Phone No..">
+<meta name="description" content="Business Central Vendor Templ. tablosu: Yeni satıcı açarken kullanılan şablonlar. 67 alanın Türkçe açıklaması ve tipi: Code, Description, Address, Address 2, City, Phone No..">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Vendor_Templ_.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,7 +16,7 @@
 <h1><code>Vendor Templ.</code> tablosu</h1>
 <p>Yeni satıcı açarken kullanılan şablonlar. Business Central veritabanında, Satıcı ve Borçlar modülünde yer alır.</p>
 <p class="not">Tablo numarası 1383. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Vendor Templ_$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Vendor Templ_]</code>.</p>
-<p class="not">Base Application uygulamasının eklediği alanlar: <code>Receive E-Document To</code>. SQL&#x27;de sütun adının sonuna <code>$437dbf0e-84ff-417a-965d-ed2bb9650972</code> eklenir.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: E-Document Core <code>$e1d97edc-c239-46b4-8d84-6368bdf67c8b</code>; Intrastat Core <code>$70912191-3c4c-49fc-a1de-bc6ea1ac9da6</code>; Withholding Tax <code>$c31ee575-3fc7-4388-98ee-d75aa2fc5f87</code>.</p>
 <p>Birincil anahtar: <code>Code</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -82,7 +82,11 @@
 <tr><td><code>Validate EU Vat Reg. No.</code></td><td>AB vergi numarasını doğrula</td><td>Boolean</td></tr>
 <tr><td><code>Copy Buy-from Add. to Qte From</code></td><td>Tekliflerde satıcı adresi nereden kopyalansın (0 Şirket, 1 Kişi)</td><td>Enum</td></tr>
 <tr><td><code>Over-Receipt Code</code></td><td>Fazla teslim alma kodu</td><td>Code (20)</td></tr>
-<tr><td><code>Receive E-Document To</code></td><td>Gelen e-belge neye dönüşsün</td><td>Enum</td></tr>
+<tr><td><code>Receive E-Document To</code></td><td>Gelen e-belge neye dönüşsün; E-Document Core eklentisi</td><td>Enum</td></tr>
+<tr><td><code>Default Trans. Type</code></td><td>Varsayılan işlem türü (Intrastat); Intrastat Core eklentisi</td><td>Code (10)</td></tr>
+<tr><td><code>Default Trans. Type - Return</code></td><td>İadede varsayılan işlem türü (Intrastat); Intrastat Core eklentisi</td><td>Code (10)</td></tr>
+<tr><td><code>Def. Transport Method</code></td><td>Varsayılan taşıma yöntemi; Intrastat Core eklentisi</td><td>Code (10)</td></tr>
+<tr><td><code>Wthldg. Tax Bus. Post. Group</code></td><td>Stopaj iş muhasebe grubu; Withholding Tax eklentisi</td><td>Code (20)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -111,6 +115,10 @@
 <tr><td><code>Base Calendar Code</code></td><td><a href="Base_Calendar.html"><code>Base Calendar</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Document Sending Profile</code></td><td><a href="Document_Sending_Profile.html"><code>Document Sending Profile</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Over-Receipt Code</code></td><td><a href="Over_Receipt_Code.html"><code>Over-Receipt Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Default Trans. Type</code></td><td><a href="Transaction_Type.html"><code>Transaction Type</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Default Trans. Type - Return</code></td><td><a href="Transaction_Type.html"><code>Transaction Type</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Def. Transport Method</code></td><td><a href="Transport_Method.html"><code>Transport Method</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Wthldg. Tax Bus. Post. Group</code></td><td><a href="Wthldg_Tax_Bus_Post_Group.html"><code>Wthldg. Tax Bus. Post. Group</code></a></td><td>Code ile eşleşir</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
 <p><a href="Purchase_Header.html"><code>Purchase Header</code></a></p>

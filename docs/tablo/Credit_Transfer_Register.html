@@ -23,7 +23,7 @@
 <tr><td><code>Identifier</code></td><td>Tanımlayıcı</td><td>Code (20)</td></tr>
 <tr><td><code>Created Date-Time</code></td><td>Oluşturma zamanı</td><td>DateTime</td></tr>
 <tr><td><code>Created by User</code></td><td>Oluşturan kullanıcı</td><td>Code (50)</td></tr>
-<tr><td><code>Status</code></td><td>Durum</td><td>Option</td></tr>
+<tr><td><code>Status</code></td><td>Durum (0 İptal edildi, 1 Dosya oluşturuldu, 2 Dosya yeniden oluşturuldu)</td><td>Option</td></tr>
 <tr><td><code>No. of Transfers</code></td><td>Havale sayısı; FlowField, SQL&#x27;de yok, kaynağı Credit Transfer Entry</td><td>Integer</td></tr>
 <tr><td><code>From Bank Account No.</code></td><td>Gönderen banka hesabı numarası</td><td>Code (20)</td></tr>
 <tr><td><code>From Bank Account Name</code></td><td>Gönderen banka hesabı adı; FlowField, SQL&#x27;de yok, kaynağı Bank Account</td><td>Text (100)</td></tr>
@@ -31,10 +31,11 @@
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Created by User</code></td><td><a href="User.html"><code>User</code></a></td><td>User Name ile eşleşir</td></tr>
 <tr><td><code>From Bank Account No.</code></td><td><a href="Bank_Account.html"><code>Bank Account</code></a></td><td>No. ile eşleşir</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="Credit_Transfer_Entry.html"><code>Credit Transfer Entry</code></a></p>
+<p><a href="Credit_Transfer_Entry.html"><code>Credit Transfer Entry</code></a>, <a href="Credit_Trans_Re_export_History.html"><code>Credit Trans Re-export History</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/04-banka-odeme.md#credit-transfer-register">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>E-Doc. PO Matching Setup tablosu: E-belgeyi siparişle eşleştirme ayarları | Business Central</title>
+<meta name="description" content="Business Central E-Doc. PO Matching Setup tablosu: E-belgeyi siparişle eşleştirme ayarları. 4 alanın Türkçe açıklaması ve tipi: Id, PO Matching Config. Receipt, Vendor No., Receive G/L Account Lines.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/E_Doc_PO_Matching_Setup.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "E-Doc. PO Matching Setup", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/E_Doc_PO_Matching_Setup.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m21">Elektronik Belge</a></nav>
+<h1><code>E-Doc. PO Matching Setup</code> tablosu</h1>
+<p>E-belgeyi siparişle eşleştirme ayarları. Business Central veritabanında, Elektronik Belge modülünde yer alır.</p>
+<p class="not">Tablo numarası 6116. SQL adı: <code>[ŞİRKET ADI$E-Doc_ PO Matching Setup$e1d97edc-c239-46b4-8d84-6368bdf67c8b]</code> (E-Document Core uygulaması).</p>
+<p>Birincil anahtar: <code>Id</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Id</code></td><td>Kayıt numarası</td><td>Integer</td></tr>
+<tr><td><code>PO Matching Config. Receipt</code></td><td>Siparişle eşleşmede mal girişi kuralı (0 Her zaman sor, 1 Kayıtta her zaman teslim al, 2 Kayıtta hiç teslim alma)</td><td>Enum</td></tr>
+<tr><td><code>Vendor No.</code></td><td>Satıcı numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Receive G/L Account Lines</code></td><td>Ana hesap satırlarını teslim al</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Vendor No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>No. ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/22-e-belge.md#e-doc-po-matching-setup">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

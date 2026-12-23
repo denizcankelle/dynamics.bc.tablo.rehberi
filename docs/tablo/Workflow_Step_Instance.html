@@ -12,9 +12,9 @@
 </head>
 <body>
 <main>
-<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m20">Sistem, Onay ve Entegrasyon</a></nav>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m20">Sistem ve Onay</a></nav>
 <h1><code>Workflow Step Instance</code> tablosu</h1>
-<p>Çalışan iş akışlarının adımları. Business Central veritabanında, Sistem, Onay ve Entegrasyon modülünde yer alır.</p>
+<p>Çalışan iş akışlarının adımları. Business Central veritabanında, Sistem ve Onay modülünde yer alır.</p>
 <p class="not">Tablo numarası 1504. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Workflow Step Instance$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Workflow Step Instance]</code>.</p>
 <p>Birincil anahtar: <code>ID, Workflow Code, Workflow Step ID</code></p>
 <h2>Alanlar</h2>
@@ -43,8 +43,11 @@
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>Workflow Code</code></td><td><a href="Workflow_Step.html"><code>Workflow Step</code></a></td><td>Workflow Code ile eşleşir</td></tr>
 <tr><td><code>Workflow Step ID</code></td><td><a href="Workflow_Step.html"><code>Workflow Step</code></a></td><td>ID ile eşleşir; Workflow Code = Workflow Code</td></tr>
+<tr><td><code>Created By User ID</code></td><td><a href="User.html"><code>User</code></a></td><td>User Name ile eşleşir</td></tr>
+<tr><td><code>Last Modified By User ID</code></td><td><a href="User.html"><code>User</code></a></td><td>User Name ile eşleşir</td></tr>
 <tr><td><code>Function Name</code></td><td><a href="Workflow_Event.html"><code>Workflow Event</code></a></td><td>Function Name ile eşleşir; Type = Event iken</td></tr>
 <tr><td><code>Function Name</code></td><td><a href="Workflow_Response.html"><code>Workflow Response</code></a></td><td>Function Name ile eşleşir; Type = Response iken</td></tr>
+<tr><td><code>Argument</code></td><td><a href="Workflow_Step_Argument.html"><code>Workflow Step Argument</code></a></td><td>ID ile eşleşir; Type = Type</td></tr>
 <tr><td><code>Original Workflow Code</code></td><td><a href="Workflow_Step.html"><code>Workflow Step</code></a></td><td>Workflow Code ile eşleşir</td></tr>
 <tr><td><code>Original Workflow Step ID</code></td><td><a href="Workflow_Step.html"><code>Workflow Step</code></a></td><td>ID ile eşleşir; Workflow Code = Original Workflow Code</td></tr>
 </tbody></table>

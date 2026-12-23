@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Expense tablosu: Çalışanların tek tek masrafları | Business Central</title>
+<meta name="description" content="Business Central Expense tablosu: Çalışanların tek tek masrafları. 70 alanın Türkçe açıklaması ve tipi: No., Expense User No., Expense Report No., Expense Category, Expense Ext. Doc. No., Expense Subcategory.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Expense.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Expense", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Expense.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m27">Çalışan Masrafları</a></nav>
+<h1><code>Expense</code> tablosu</h1>
+<p>Çalışanların tek tek masrafları. Business Central veritabanında, Çalışan Masrafları modülünde yer alır.</p>
+<p class="not">Tablo numarası 6900. SQL adı: <code>[ŞİRKET ADI$Expense$66efe10c-8033-403b-a86d-77c0887178ba]</code> (Expense Agent uygulaması).</p>
+<p>Birincil anahtar: <code>No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Numara</td><td>Code (20)</td></tr>
+<tr><td><code>Expense User No.</code></td><td>Masrafı yapan kullanıcı numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Expense Report No.</code></td><td>Masraf raporu numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Expense Category</code></td><td>Masraf kategorisi</td><td>Code (20)</td></tr>
+<tr><td><code>Expense Ext. Doc. No.</code></td><td>Fiş veya fatura numarası</td><td>Code (30)</td></tr>
+<tr><td><code>Expense Subcategory</code></td><td>Masraf alt kategorisi</td><td>Code (20)</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td>Ölçü birimi kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Status</code></td><td>Durum (0 Açık, 1 Serbest bırakıldı, 2 Onay bekliyor, 3 Gönderildi)</td><td>Enum</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Justification</code></td><td>Gerekçe</td><td>Text (100)</td></tr>
+<tr><td><code>Expense Date</code></td><td>Masraf tarihi</td><td>Date</td></tr>
+<tr><td><code>Expense Time</code></td><td>Masraf saati</td><td>Time</td></tr>
+<tr><td><code>Currency Code</code></td><td>Para birimi kodu (boş: yerel para birimi)</td><td>Code (10)</td></tr>
+<tr><td><code>Amount</code></td><td>Tutar</td><td>Decimal</td></tr>
+<tr><td><code>Amount (LCY)</code></td><td>Tutar, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Merchant Name</code></td><td>İşletme (satıcı) adı</td><td>Text (100)</td></tr>
+<tr><td><code>Receipt Attached</code></td><td>Fişi ekli</td><td>Boolean</td></tr>
+<tr><td><code>Receipt Entry</code></td><td>Fişin kayıt numarası</td><td>Integer</td></tr>
+<tr><td><code>Extraction Confidence</code></td><td>Fişten okuma güveni</td><td>Integer</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td>1. kısayol boyutu değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td>2. kısayol boyutu değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Payment Method Code</code></td><td>Ödeme yöntemi kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Refundable</code></td><td>Geri ödenebilir</td><td>Boolean</td></tr>
+<tr><td><code>Billable</code></td><td>Müşteriye yansıtılabilir</td><td>Boolean</td></tr>
+<tr><td><code>Billable to Customer</code></td><td>Yansıtılacak müşteri</td><td>Code (20)</td></tr>
+<tr><td><code>Expense Location</code></td><td>Masraf yeri</td><td>Code (30)</td></tr>
+<tr><td><code>Starting Date and Time</code></td><td>Başlangıç zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Ending Date and Time</code></td><td>Bitiş zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Non-Refundable Amount</code></td><td>Geri ödenmeyecek tutar</td><td>Decimal</td></tr>
+<tr><td><code>Mileage</code></td><td>Kat edilen yol</td><td>Decimal</td></tr>
+<tr><td><code>Starting Point</code></td><td>Başlangıç noktası</td><td>Text (2048)</td></tr>
+<tr><td><code>Ending Point</code></td><td>Bitiş noktası</td><td>Text (2048)</td></tr>
+<tr><td><code>Round Trip</code></td><td>Gidiş dönüş</td><td>Boolean</td></tr>
+<tr><td><code>Reimbursable Amount</code></td><td>Geri ödenecek tutar</td><td>Decimal</td></tr>
+<tr><td><code>Reimbursable Amount (LCY)</code></td><td>Geri ödenecek tutar, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>No. Series</code></td><td>Numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Credit Card Feed No.</code></td><td>Kredi kartı hareketi numarası</td><td>Integer</td></tr>
+<tr><td><code>Corporate Card Id</code></td><td>Şirket kartı kimliği</td><td>Code (50)</td></tr>
+<tr><td><code>Card Expense Awaiting Report</code></td><td>Kart masrafı rapor bekliyor; FlowField, SQL&#x27;de yok, kaynağı Expense</td><td>Boolean</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td>Boyut kümesi numarası</td><td>Integer</td></tr>
+<tr><td><code>VAT Bus. Posting Group</code></td><td>KDV iş muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>VAT Prod. Posting Group</code></td><td>KDV ürün muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Currency Factor</code></td><td>Kur çarpanı (döviz tutarı / yerel tutar)</td><td>Decimal</td></tr>
+<tr><td><code>Applied Rule Id</code></td><td>Uygulanan kural</td><td>Guid</td></tr>
+<tr><td><code>Created By</code></td><td>Oluşturan kullanıcı; kaldırılacak</td><td>Code (50)</td></tr>
+<tr><td><code>Reimbursement Type</code></td><td>Geri ödeme türü (0 boş, 1 Şirket ödedi, 2 Çalışan ödedi, 3 Şirket kartı)</td><td>Enum</td></tr>
+<tr><td><code>Rule Violations</code></td><td>Kural ihlali sayısı; FlowField, SQL&#x27;de yok, kaynağı Expense Rule Violation</td><td>Boolean</td></tr>
+<tr><td><code>Expense Detail Required</code></td><td>Ayrıntı zorunlu (0 Yok, 1 Döküm, 2 Katılımcılar, 3 Harcırah, 4 Yol)</td><td>Enum</td></tr>
+<tr><td><code>Job No.</code></td><td>Proje numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Job Task No.</code></td><td>Proje görevi numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Refundable Amount</code></td><td>Geri ödenebilir tutar</td><td>Decimal</td></tr>
+<tr><td><code>Refundable Amount (LCY)</code></td><td>Geri ödenebilir tutar, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Posted Expense Report No.</code></td><td>Kaydedilmiş masraf raporu numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Non-Refundable Amount (LCY)</code></td><td>Geri ödenmeyecek tutar, yerel para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Created Date-Time</code></td><td>Oluşturma zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Created By Exp. User Id</code></td><td>Oluşturan masraf kullanıcısı</td><td>Guid</td></tr>
+<tr><td><code>Modified By Exp. User Id</code></td><td>Değiştiren masraf kullanıcısı</td><td>Guid</td></tr>
+<tr><td><code>Merchant Registration No.</code></td><td>İşletmenin sicil numarası</td><td>Text (50)</td></tr>
+<tr><td><code>Merchant VAT Registration No.</code></td><td>İşletmenin vergi numarası</td><td>Text (20)</td></tr>
+<tr><td><code>Expense Vendor No.</code></td><td>Masraf satıcısı numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Vehicle Type</code></td><td>Araç türü</td><td>Code (20)</td></tr>
+<tr><td><code>Source</code></td><td>Kaynak (0 Elle, 1 Şirket kartı)</td><td>Enum</td></tr>
+<tr><td><code>No Receipt Type</code></td><td>Fişsiz masrafın türü (0 boş, 1 Fiş kayıp, 2 Fiş gerekmiyor)</td><td>Enum</td></tr>
+<tr><td><code>No Receipt Reason</code></td><td>Fiş olmama nedeni</td><td>Text (250)</td></tr>
+<tr><td><code>No Receipt Declaration ID</code></td><td>Fişsiz masraf beyanı numarası</td><td>Guid</td></tr>
+<tr><td><code>Compliance Status</code></td><td>Kurallara uygunluk durumu (0 Denetlenmedi, 1 Uygun, 2 Uygun değil)</td><td>Enum</td></tr>
+<tr><td><code>No Receipt Generated At</code></td><td>Beyanın oluşturulma zamanı</td><td>DateTime</td></tr>
+<tr><td><code>No Receipt Generated By</code></td><td>Beyanı oluşturan</td><td>Code (50)</td></tr>
+<tr><td><code>Start Time Zone</code></td><td>Başlangıç saat dilimi</td><td>Text (180)</td></tr>
+<tr><td><code>End Time Zone</code></td><td>Bitiş saat dilimi</td><td>Text (180)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Expense User No.</code></td><td><a href="Expense_User.html"><code>Expense User</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Expense Report No.</code></td><td><a href="Expense_Report_Header.html"><code>Expense Report Header</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Expense Category</code></td><td><a href="Expense_Category.html"><code>Expense Category</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Expense Subcategory</code></td><td><a href="Expense_Subcategory.html"><code>Expense Subcategory</code></a></td><td>Code ile eşleşir; Expense Category Code = Expense Category</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td><a href="Unit_of_Measure.html"><code>Unit of Measure</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 1</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 2</td></tr>
+<tr><td><code>Payment Method Code</code></td><td><a href="Expense_Payment_Method.html"><code>Expense Payment Method</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Billable to Customer</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Expense Location</code></td><td><a href="Expense_Location.html"><code>Expense Location</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Corporate Card Id</code></td><td><a href="EA_Corp_Card.html"><code>EA Corp Card</code></a></td><td>Card Id ile eşleşir</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Dimension Set ID ile eşleşir</td></tr>
+<tr><td><code>VAT Bus. Posting Group</code></td><td><a href="VAT_Business_Posting_Group.html"><code>VAT Business Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>VAT Prod. Posting Group</code></td><td><a href="VAT_Product_Posting_Group.html"><code>VAT Product Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Created By</code></td><td><a href="User.html"><code>User</code></a></td><td>User Name ile eşleşir</td></tr>
+<tr><td><code>Job No.</code></td><td><a href="Job.html"><code>Job</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Job Task No.</code></td><td><a href="Job_Task.html"><code>Job Task</code></a></td><td>Job Task No. ile eşleşir; Job No. = Job No.</td></tr>
+<tr><td><code>Posted Expense Report No.</code></td><td><a href="Posted_Expense_Report_Header.html"><code>Posted Expense Report Header</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Expense Vendor No.</code></td><td><a href="Expense_Vendor.html"><code>Expense Vendor</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Vehicle Type</code></td><td><a href="Expense_Vehicle_Type.html"><code>Expense Vehicle Type</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Expense_Itemization.html"><code>Expense Itemization</code></a>, <a href="Expense_VAT_Specification.html"><code>Expense VAT Specification</code></a>, <a href="Expense_Participant.html"><code>Expense Participant</code></a>, <a href="Expense_Per_Diem.html"><code>Expense Per Diem</code></a>, <a href="Expense_Rule_Violation.html"><code>Expense Rule Violation</code></a>, <a href="Expense_Report_Line.html"><code>Expense Report Line</code></a>, <a href="Expense_Report_Line_Item.html"><code>Expense Report Line Item</code></a>, <a href="Expense_Report_Line_Particip_.html"><code>Expense Report Line Particip.</code></a>, <a href="Expense_Report_Line_Per_Diem.html"><code>Expense Report Line Per Diem</code></a>, <a href="Posted_Expense_Report_Line.html"><code>Posted Expense Report Line</code></a>, <a href="Posted_Exp_Rep_Line_Item.html"><code>Posted Exp. Rep. Line Item</code></a>, <a href="Posted_Exp_Rep_Line_Particip.html"><code>Posted Exp. Rep. Line Particip</code></a>, <a href="Posted_Exp_Rep_Line_Per_Diem.html"><code>Posted Exp. Rep. Line Per Diem</code></a>, <a href="EA_Corp_Card_Trans.html"><code>EA Corp Card Trans</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/28-masraf.md#expense">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

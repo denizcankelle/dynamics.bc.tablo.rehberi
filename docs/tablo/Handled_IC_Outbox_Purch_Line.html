@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Handled IC Outbox Purch. Line tablosu: İşlenmiş giden kutusundaki satınalma belgesi satırları | Business Central</title>
+<meta name="description" content="Business Central Handled IC Outbox Purch. Line tablosu: İşlenmiş giden kutusundaki satınalma belgesi satırları. 29 alanın Türkçe açıklaması ve tipi: Document Type, Document No., Line No., Description, Description 2, Quantity.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Handled_IC_Outbox_Purch_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Handled IC Outbox Purch. Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Handled_IC_Outbox_Purch_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m18">Şirketler Arası İşlemler ve Konsolidasyon</a></nav>
+<h1><code>Handled IC Outbox Purch. Line</code> tablosu</h1>
+<p>İşlenmiş giden kutusundaki satınalma belgesi satırları. Business Central veritabanında, Şirketler Arası İşlemler ve Konsolidasyon modülünde yer alır.</p>
+<p class="not">Tablo numarası 433. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Handled IC Outbox Purch_ Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Handled IC Outbox Purch_ Line]</code>.</p>
+<p>Birincil anahtar: <code>IC Transaction No., IC Partner Code, Transaction Source, Line No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Document Type</code></td><td>Belge türü (0 Sipariş, 1 Fatura, 2 Alacak dekontu, 3 İade siparişi)</td><td>Enum</td></tr>
+<tr><td><code>Document No.</code></td><td>Belge numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Line No.</code></td><td>Satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Description 2</code></td><td>Açıklamanın devamı</td><td>Text (50)</td></tr>
+<tr><td><code>Quantity</code></td><td>Miktar</td><td>Decimal</td></tr>
+<tr><td><code>Direct Unit Cost</code></td><td>Doğrudan birim maliyet (alış fiyatı)</td><td>Decimal</td></tr>
+<tr><td><code>Line Discount %</code></td><td>Satır iskontosu (%)</td><td>Decimal</td></tr>
+<tr><td><code>Line Discount Amount</code></td><td>Satır iskontosu tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Amount</code></td><td>Tutar</td><td>Decimal</td></tr>
+<tr><td><code>Amount Including VAT</code></td><td>KDV dahil tutar</td><td>Decimal</td></tr>
+<tr><td><code>Job No.</code></td><td>Proje numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Indirect Cost %</code></td><td>Dolaylı maliyet (%)</td><td>Decimal</td></tr>
+<tr><td><code>Inv. Discount Amount</code></td><td>Fatura iskontosu tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Drop Shipment</code></td><td>Doğrudan sevkiyat (satıcıdan müşteriye)</td><td>Boolean</td></tr>
+<tr><td><code>Currency Code</code></td><td>Para birimi kodu (boş: yerel para birimi)</td><td>Code (10)</td></tr>
+<tr><td><code>VAT Base Amount</code></td><td>KDV matrahı</td><td>Decimal</td></tr>
+<tr><td><code>Unit Cost</code></td><td>Birim maliyet</td><td>Decimal</td></tr>
+<tr><td><code>Line Amount</code></td><td>Satır tutarı</td><td>Decimal</td></tr>
+<tr><td><code>VAT Difference</code></td><td>KDV farkı</td><td>Decimal</td></tr>
+<tr><td><code>IC Partner Ref. Type</code></td><td>Şirketler arası ortağın referans türü (0 boş, 1 Ana hesap, 2 Stok, 5 Ek maliyet, 6 Çapraz referans, 7 Ortak stok numarası, 8 Satıcının ürün numarası)</td><td>Enum</td></tr>
+<tr><td><code>IC Partner Reference</code></td><td>Şirketler arası ortağın referansı</td><td>Code (20)</td></tr>
+<tr><td><code>IC Partner Code</code></td><td>Şirketler arası ortak kodu</td><td>Code (20)</td></tr>
+<tr><td><code>IC Transaction No.</code></td><td>Şirketler arası işlem numarası</td><td>Integer</td></tr>
+<tr><td><code>Transaction Source</code></td><td>İşlemin kaynağı (0 Bu şirket reddetti, 1 Bu şirket oluşturdu)</td><td>Option</td></tr>
+<tr><td><code>IC Item Reference No.</code></td><td>Şirketler arası ürün referans numarası</td><td>Code (50)</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td>Ölçü birimi kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Requested Receipt Date</code></td><td>İstenen teslim alma tarihi</td><td>Date</td></tr>
+<tr><td><code>Promised Receipt Date</code></td><td>Söz verilen teslim alma tarihi</td><td>Date</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>IC Partner Reference</code></td><td><a href="Standard_Text.html"><code>Standard Text</code></a></td><td>Code ile eşleşir; IC Partner Ref. Type = boş iken</td></tr>
+<tr><td><code>IC Partner Reference</code></td><td><a href="IC_G_L_Account.html"><code>IC G/L Account</code></a></td><td>No. ile eşleşir; IC Partner Ref. Type = G/L Account iken</td></tr>
+<tr><td><code>IC Partner Reference</code></td><td><a href="Item.html"><code>Item</code></a></td><td>No. ile eşleşir; IC Partner Ref. Type = Item iken</td></tr>
+<tr><td><code>IC Partner Reference</code></td><td><a href="Item_Charge.html"><code>Item Charge</code></a></td><td>No. ile eşleşir; IC Partner Ref. Type = Charge (Item) iken</td></tr>
+<tr><td><code>IC Partner Code</code></td><td><a href="IC_Partner.html"><code>IC Partner</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/19-sirketler-arasi.md#handled-ic-outbox-purch-line">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

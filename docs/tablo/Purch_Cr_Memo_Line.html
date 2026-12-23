@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Purch. Cr. Memo Line tablosu: Kaydedilmiş satınalma alacak dekontu satırları | Business Central</title>
-<meta name="description" content="Business Central Purch. Cr. Memo Line tablosu: Kaydedilmiş satınalma alacak dekontu satırları. 115 alanın Türkçe açıklaması ve tipi: Buy-from Vendor No., Document No., Line No., Type, No., Location Code.">
+<meta name="description" content="Business Central Purch. Cr. Memo Line tablosu: Kaydedilmiş satınalma alacak dekontu satırları. 157 alanın Türkçe açıklaması ve tipi: Buy-from Vendor No., Document No., Line No., Type, No., Location Code.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Purch_Cr_Memo_Line.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,6 +16,7 @@
 <h1><code>Purch. Cr. Memo Line</code> tablosu</h1>
 <p>Kaydedilmiş satınalma alacak dekontu satırları. Business Central veritabanında, Satınalma modülünde yer alır.</p>
 <p class="not">Tablo numarası 125. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Purch_ Cr_ Memo Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Purch_ Cr_ Memo Line]</code>.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Subscription Billing <code>$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c</code>; Sustainability <code>$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af</code>; Subcontracting <code>$1f32a50d-0057-4b95-b5df-cc04d7e89470</code>; Service Declaration <code>$e2ae191d-8829-44c3-a373-3749a2742d4d</code>; Withholding Tax <code>$c31ee575-3fc7-4388-98ee-d75aa2fc5f87</code>; Automatic Account Codes <code>$639580c8-7356-11ed-a1eb-0242ac120002</code>.</p>
 <p>Birincil anahtar: <code>Document No., Line No.</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -134,6 +135,48 @@
 <tr><td><code>Price Calculation Method</code></td><td>Fiyat hesaplama yöntemi (0 boş, 1 En düşük fiyat)</td><td>Enum</td></tr>
 <tr><td><code>Buy-from Vendor Name</code></td><td>Sipariş verilen satıcı: satıcı adı; FlowField, SQL&#x27;de yok, kaynağı Vendor</td><td>Text (100)</td></tr>
 <tr><td><code>Prod. Order No.</code></td><td>Üretim emri numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Subscription Contract No.</code></td><td>Abonelik sözleşmesi numarası; Subscription Billing eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Subscription Contract Line No.</code></td><td>Abonelik sözleşmesi satır numarası; Subscription Billing eklentisi</td><td>Integer</td></tr>
+<tr><td><code>Recurring Billing from</code></td><td>Faturalanan dönemin başı; Subscription Billing eklentisi</td><td>Date</td></tr>
+<tr><td><code>Recurring Billing to</code></td><td>Faturalanan dönemin sonu; Subscription Billing eklentisi</td><td>Date</td></tr>
+<tr><td><code>Sust. Account No.</code></td><td>Sürdürülebilirlik hesabı numarası; Sustainability eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Sust. Account Name</code></td><td>Sürdürülebilirlik hesabı adı; Sustainability eklentisi</td><td>Text (100)</td></tr>
+<tr><td><code>Sust. Account Category</code></td><td>Sürdürülebilirlik hesabı kategorisi; Sustainability eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Sust. Account Subcategory</code></td><td>Sürdürülebilirlik hesabı alt kategorisi; Sustainability eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Emission CO2 Per Unit</code></td><td>Birim başına CO2 emisyonu; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Emission CH4 Per Unit</code></td><td>Birim başına CH4 emisyonu; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Emission N2O Per Unit</code></td><td>Birim başına N2O emisyonu; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Emission CO2</code></td><td>CO2 emisyonu; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Emission CH4</code></td><td>CH4 emisyonu; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Emission N2O</code></td><td>N2O emisyonu; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Energy Source Code</code></td><td>Enerji kaynağı kodu; Sustainability eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Renewable Energy</code></td><td>Yenilenebilir enerji; Sustainability eklentisi</td><td>Boolean</td></tr>
+<tr><td><code>Energy Consumption Per Unit</code></td><td>Birim başına enerji tüketimi; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Energy Consumption</code></td><td>Enerji tüketimi; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Source of Emission Data</code></td><td>Emisyon verisinin kaynağı (0 boş, 1 Satıcı, 2 Hesaplama, 3 Diğer); Sustainability eklentisi</td><td>Enum</td></tr>
+<tr><td><code>Emission Verified</code></td><td>Emisyon doğrulandı; Sustainability eklentisi</td><td>Boolean</td></tr>
+<tr><td><code>CBAM Compliance</code></td><td>Sınırda karbon düzenlemesine (CBAM) uygun; Sustainability eklentisi</td><td>Boolean</td></tr>
+<tr><td><code>Emission Cost per Unit</code></td><td>Birim başına emisyon maliyeti; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Total Emission Cost</code></td><td>Toplam emisyon maliyeti; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Fuel/Electricity</code></td><td>Yakıt/elektrik miktarı; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Distance</code></td><td>Uzaklık; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Custom Amount</code></td><td>Özel miktar; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Installation Multiplier</code></td><td>Kurulum çarpanı; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Time Factor</code></td><td>Süre katsayısı; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Subc. Prod. Order No.</code></td><td>Üretim emri numarası (fason); Subcontracting eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Subc. Prod. Order Line No.</code></td><td>Üretim emri satır numarası (fason); Subcontracting eklentisi</td><td>Integer</td></tr>
+<tr><td><code>Subc. Routing No.</code></td><td>Rota numarası (fason); Subcontracting eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Subc. Rtng Reference No.</code></td><td>Rota referans numarası (fason); Subcontracting eklentisi</td><td>Integer</td></tr>
+<tr><td><code>Subc. Operation No.</code></td><td>Fason operasyon numarası; Subcontracting eklentisi</td><td>Code (10)</td></tr>
+<tr><td><code>Subc. Work Center No.</code></td><td>Fason iş merkezi numarası; Subcontracting eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Service Transaction Type Code</code></td><td>Hizmet işlem türü kodu; Service Declaration eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Applicable For Serv. Decl.</code></td><td>Hizmet beyanına girer; Service Declaration eklentisi</td><td>Boolean</td></tr>
+<tr><td><code>Wthldg. Tax Bus. Post. Group</code></td><td>Stopaj iş muhasebe grubu; Withholding Tax eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Wthldg. Tax Prod. Post. Group</code></td><td>Stopaj ürün muhasebe grubu; Withholding Tax eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>WHT Paid Amount Incl. VAT</code></td><td>KDV dahil ödenen tutar (stopaj hesabı için); Withholding Tax eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>WHT Paid VAT</code></td><td>Ödenen KDV (stopaj hesabı için); Withholding Tax eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>WHT External Document No.</code></td><td>Stopajın dış belge numarası; Withholding Tax eklentisi</td><td>Code (35)</td></tr>
+<tr><td><code>Automatic Account Group</code></td><td>Otomatik hesap dağıtımı grubu; Automatic Account Codes eklentisi</td><td>Code (10)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -183,7 +226,24 @@
 <tr><td><code>Purchasing Code</code></td><td><a href="Purchasing.html"><code>Purchasing</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Item Reference Unit of Measure</code></td><td><a href="Item_Unit_of_Measure.html"><code>Item Unit of Measure</code></a></td><td>Code ile eşleşir; Item No. = No.; Type = Item iken</td></tr>
 <tr><td><code>Return Reason Code</code></td><td><a href="Return_Reason.html"><code>Return Reason</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Subscription Contract No.</code></td><td><a href="Vendor_Subscription_Contract.html"><code>Vendor Subscription Contract</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Subscription Contract Line No.</code></td><td><a href="Vend_Sub_Contract_Line.html"><code>Vend. Sub. Contract Line</code></a></td><td>Line No. ile eşleşir; Subscription Contract No. = Subscription Contract No.</td></tr>
+<tr><td><code>Sust. Account No.</code></td><td><a href="Sustainability_Account.html"><code>Sustainability Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Sust. Account Category</code></td><td><a href="Sustain_Account_Category.html"><code>Sustain. Account Category</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Sust. Account Subcategory</code></td><td><a href="Sustain_Account_Subcategory.html"><code>Sustain. Account Subcategory</code></a></td><td>Code ile eşleşir; Category Code = Sust. Account Category</td></tr>
+<tr><td><code>Energy Source Code</code></td><td><a href="Sustainability_Energy_Source.html"><code>Sustainability Energy Source</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Subc. Prod. Order No.</code></td><td><a href="Production_Order.html"><code>Production Order</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Subc. Prod. Order Line No.</code></td><td><a href="Prod_Order_Line.html"><code>Prod. Order Line</code></a></td><td>Line No. ile eşleşir; Prod. Order No. = Subc. Prod. Order No.</td></tr>
+<tr><td><code>Subc. Routing No.</code></td><td><a href="Routing_Header.html"><code>Routing Header</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Subc. Operation No.</code></td><td><a href="Prod_Order_Routing_Line.html"><code>Prod. Order Routing Line</code></a></td><td>Operation No. ile eşleşir; Prod. Order No. = Prod. Order No.; Routing No. = Subc. Routing No.; Routing Reference No. = Subc. Rtng Reference No.</td></tr>
+<tr><td><code>Subc. Work Center No.</code></td><td><a href="Work_Center.html"><code>Work Center</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Service Transaction Type Code</code></td><td><a href="Service_Transaction_Type.html"><code>Service Transaction Type</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Wthldg. Tax Bus. Post. Group</code></td><td><a href="Wthldg_Tax_Bus_Post_Group.html"><code>Wthldg. Tax Bus. Post. Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Wthldg. Tax Prod. Post. Group</code></td><td><a href="Wthldg_Tax_Prod_Post_Group.html"><code>Wthldg. Tax Prod. Post. Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Automatic Account Group</code></td><td><a href="Automatic_Account_Header.html"><code>Automatic Account Header</code></a></td><td>No. ile eşleşir</td></tr>
 </tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Usage_Data_Billing.html"><code>Usage Data Billing</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/06-satinalma.md#purch-cr-memo-line">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>

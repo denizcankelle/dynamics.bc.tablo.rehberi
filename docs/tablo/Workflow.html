@@ -12,9 +12,9 @@
 </head>
 <body>
 <main>
-<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m20">Sistem, Onay ve Entegrasyon</a></nav>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m20">Sistem ve Onay</a></nav>
 <h1><code>Workflow</code> tablosu</h1>
-<p>İş akışları. Business Central veritabanında, Sistem, Onay ve Entegrasyon modülünde yer alır.</p>
+<p>İş akışları. Business Central veritabanında, Sistem ve Onay modülünde yer alır.</p>
 <p class="not">Tablo numarası 1501. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Workflow$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Workflow]</code>.</p>
 <p>Birincil anahtar: <code>Code</code></p>
 <h2>Alanlar</h2>
@@ -25,8 +25,12 @@
 <tr><td><code>Template</code></td><td>Şablon mu</td><td>Boolean</td></tr>
 <tr><td><code>Category</code></td><td>Kategori</td><td>Code (20)</td></tr>
 </tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Category</code></td><td><a href="Workflow_Category.html"><code>Workflow Category</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="Document_Sending_Profile.html"><code>Document Sending Profile</code></a>, <a href="Workflow_Step.html"><code>Workflow Step</code></a>, <a href="E_Document.html"><code>E-Document</code></a></p>
+<p><a href="Document_Sending_Profile.html"><code>Document Sending Profile</code></a>, <a href="Workflow_Step.html"><code>Workflow Step</code></a>, <a href="Workflow_Rule.html"><code>Workflow Rule</code></a>, <a href="E_Document.html"><code>E-Document</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/21-sistem.md#workflow">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>

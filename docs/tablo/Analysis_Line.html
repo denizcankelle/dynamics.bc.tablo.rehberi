@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Analysis Line tablosu: Analiz raporu satır tanımları | Business Central</title>
+<meta name="description" content="Business Central Analysis Line tablosu: Analiz raporu satır tanımları. 26 alanın Türkçe açıklaması ve tipi: Analysis Area, Analysis Line Template Name, Line No., Row Ref. No., Description, Type.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Analysis_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Analysis Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Analysis_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m7">Stok</a></nav>
+<h1><code>Analysis Line</code> tablosu</h1>
+<p>Analiz raporu satır tanımları. Business Central veritabanında, Stok modülünde yer alır.</p>
+<p class="not">Tablo numarası 7114. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Analysis Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Analysis Line]</code>.</p>
+<p>Birincil anahtar: <code>Analysis Area, Analysis Line Template Name, Line No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Analysis Area</code></td><td>Analiz alanı (0 Satış, 1 Alış, 2 Stok)</td><td>Enum</td></tr>
+<tr><td><code>Analysis Line Template Name</code></td><td>Analiz satır şablonu adı</td><td>Code (10)</td></tr>
+<tr><td><code>Line No.</code></td><td>Satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Row Ref. No.</code></td><td>Satır referans numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Type</code></td><td>Tür (0 Stok, 1 Stok grubu, 2 Müşteri, 3 Müşteri grubu, 4 Satıcı, 5 Satış temsilcisi/satınalmacı, 6 Formül)</td><td>Enum</td></tr>
+<tr><td><code>Range</code></td><td>Kapsanan aralık</td><td>Text (250)</td></tr>
+<tr><td><code>New Page</code></td><td>Raporda yeni sayfadan başla</td><td>Boolean</td></tr>
+<tr><td><code>Show</code></td><td>Gösterim koşulu (0 Evet, 1 Hayır, 2 Sıfırdan farklı sütun varsa)</td><td>Option</td></tr>
+<tr><td><code>Bold</code></td><td>Kalın</td><td>Boolean</td></tr>
+<tr><td><code>Italic</code></td><td>İtalik</td><td>Boolean</td></tr>
+<tr><td><code>Underline</code></td><td>Altı çizili</td><td>Boolean</td></tr>
+<tr><td><code>Show Opposite Sign</code></td><td>Ters işaretle göster</td><td>Boolean</td></tr>
+<tr><td><code>Source Type Filter</code></td><td>Kaynak türü süzgeci (0 boş, 1 Müşteri, 2 Satıcı, 3 Stok); FlowFilter, SQL&#x27;de yok</td><td>Enum</td></tr>
+<tr><td><code>Date Filter</code></td><td>Tarih süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Date</td></tr>
+<tr><td><code>Item Budget Filter</code></td><td>Stok bütçesi süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (10)</td></tr>
+<tr><td><code>Location Filter</code></td><td>Lokasyon süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (10)</td></tr>
+<tr><td><code>Dimension 1 Filter</code></td><td>1. boyut süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (20)</td></tr>
+<tr><td><code>Dimension 2 Filter</code></td><td>2. boyut süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (20)</td></tr>
+<tr><td><code>Dimension 3 Filter</code></td><td>3. boyut süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (20)</td></tr>
+<tr><td><code>Dimension 1 Totaling</code></td><td>1. boyut toplamı</td><td>Text (80)</td></tr>
+<tr><td><code>Dimension 2 Totaling</code></td><td>2. boyut toplamı</td><td>Text (80)</td></tr>
+<tr><td><code>Dimension 3 Totaling</code></td><td>3. boyut toplamı</td><td>Text (80)</td></tr>
+<tr><td><code>Source No. Filter</code></td><td>Kaynak numarası süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Code (20)</td></tr>
+<tr><td><code>Group Dimension Code</code></td><td>Grup boyutu kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Indentation</code></td><td>Girinti düzeyi</td><td>Integer</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Analysis Line Template Name</code></td><td><a href="Analysis_Line_Template.html"><code>Analysis Line Template</code></a></td><td>Name ile eşleşir; Analysis Area = Analysis Area</td></tr>
+<tr><td><code>Range</code></td><td><a href="Item.html"><code>Item</code></a></td><td>No. ile eşleşir; Type = Item iken</td></tr>
+<tr><td><code>Range</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>No. ile eşleşir; Type = Customer iken</td></tr>
+<tr><td><code>Range</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>No. ile eşleşir; Type = Vendor iken</td></tr>
+<tr><td><code>Range</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Dimension Code = Group Dimension Code; Type = Item Group iken</td></tr>
+<tr><td><code>Group Dimension Code</code></td><td><a href="Dimension.html"><code>Dimension</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/08-stok.md#analysis-line">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

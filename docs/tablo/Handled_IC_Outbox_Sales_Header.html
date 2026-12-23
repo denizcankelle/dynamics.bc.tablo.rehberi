@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Handled IC Outbox Sales Header tablosu: İşlenmiş giden kutusundaki satış belgesi başlıkları | Business Central</title>
+<meta name="description" content="Business Central Handled IC Outbox Sales Header tablosu: İşlenmiş giden kutusundaki satış belgesi başlıkları. 26 alanın Türkçe açıklaması ve tipi: Document Type, Sell-to Customer No., No., Bill-to Customer No., Ship-to Name, Ship-to Address.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Handled_IC_Outbox_Sales_Header.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Handled IC Outbox Sales Header", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Handled_IC_Outbox_Sales_Header.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m18">Şirketler Arası İşlemler ve Konsolidasyon</a></nav>
+<h1><code>Handled IC Outbox Sales Header</code> tablosu</h1>
+<p>İşlenmiş giden kutusundaki satış belgesi başlıkları. Business Central veritabanında, Şirketler Arası İşlemler ve Konsolidasyon modülünde yer alır.</p>
+<p class="not">Tablo numarası 430. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Handled IC Outbox Sales Header$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Handled IC Outbox Sales Header]</code>.</p>
+<p>Birincil anahtar: <code>IC Transaction No., IC Partner Code, Transaction Source</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Document Type</code></td><td>Belge türü (0 boş, 1 Sipariş, 2 Fatura, 3 Alacak dekontu, 5 İade siparişi)</td><td>Enum</td></tr>
+<tr><td><code>Sell-to Customer No.</code></td><td>Siparişi veren müşteri numarası</td><td>Code (20)</td></tr>
+<tr><td><code>No.</code></td><td>Numara</td><td>Code (20)</td></tr>
+<tr><td><code>Bill-to Customer No.</code></td><td>Fatura kesilen müşteri numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Ship-to Name</code></td><td>Sevk adresi: ad</td><td>Text (100)</td></tr>
+<tr><td><code>Ship-to Address</code></td><td>Sevk adresi: adres</td><td>Text (100)</td></tr>
+<tr><td><code>Ship-to Address 2</code></td><td>Sevk adresi: adresin devamı</td><td>Text (50)</td></tr>
+<tr><td><code>Ship-to City</code></td><td>Sevk adresi: il/ilçe</td><td>Text (30)</td></tr>
+<tr><td><code>Posting Date</code></td><td>Kayıt (muhasebeleştirme) tarihi</td><td>Date</td></tr>
+<tr><td><code>Due Date</code></td><td>Vade tarihi</td><td>Date</td></tr>
+<tr><td><code>Payment Discount %</code></td><td>Peşin ödeme iskontosu (%)</td><td>Decimal</td></tr>
+<tr><td><code>Pmt. Discount Date</code></td><td>Peşin ödeme iskontosu tarihi</td><td>Date</td></tr>
+<tr><td><code>Currency Code</code></td><td>Para birimi kodu (boş: yerel para birimi)</td><td>Code (10)</td></tr>
+<tr><td><code>Prices Including VAT</code></td><td>Fiyatlar KDV dahil</td><td>Boolean</td></tr>
+<tr><td><code>Order No.</code></td><td>Sipariş numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Ship-to Post Code</code></td><td>Sevk adresi: posta kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Ship-to County</code></td><td>Sevk adresi: bölge/eyalet</td><td>Text (30)</td></tr>
+<tr><td><code>Ship-to Country/Region Code</code></td><td>Sevk adresi: ülke/bölge kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Document Date</code></td><td>Belge tarihi</td><td>Date</td></tr>
+<tr><td><code>External Document No.</code></td><td>Dış belge numarası</td><td>Code (35)</td></tr>
+<tr><td><code>IC Partner Code</code></td><td>Şirketler arası ortak kodu</td><td>Code (20)</td></tr>
+<tr><td><code>IC Transaction No.</code></td><td>Şirketler arası işlem numarası</td><td>Integer</td></tr>
+<tr><td><code>Transaction Source</code></td><td>İşlemin kaynağı (0 Bu şirket reddetti, 1 Bu şirket oluşturdu)</td><td>Option</td></tr>
+<tr><td><code>Ship-to Phone No.</code></td><td>Sevk adresi: telefon</td><td>Text (30)</td></tr>
+<tr><td><code>Requested Delivery Date</code></td><td>İstenen teslim tarihi</td><td>Date</td></tr>
+<tr><td><code>Promised Delivery Date</code></td><td>Söz verilen teslim tarihi</td><td>Date</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Sell-to Customer No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Bill-to Customer No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Ship-to Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>IC Partner Code</code></td><td><a href="IC_Partner.html"><code>IC Partner</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/19-sirketler-arasi.md#handled-ic-outbox-sales-header">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

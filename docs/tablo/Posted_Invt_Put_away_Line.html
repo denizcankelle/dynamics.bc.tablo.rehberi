@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Posted Invt. Put-away Line tablosu: Kaydedilmiş stok yerleştirme satırları | Business Central</title>
-<meta name="description" content="Business Central Posted Invt. Put-away Line tablosu: Kaydedilmiş stok yerleştirme satırları. 36 alanın Türkçe açıklaması ve tipi: No., Line No., Source Type, Source Subtype, Source No., Source Line No..">
+<meta name="description" content="Business Central Posted Invt. Put-away Line tablosu: Kaydedilmiş stok yerleştirme satırları. 38 alanın Türkçe açıklaması ve tipi: No., Line No., Source Type, Source Subtype, Source No., Source Line No..">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Posted_Invt_Put_away_Line.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,6 +16,7 @@
 <h1><code>Posted Invt. Put-away Line</code> tablosu</h1>
 <p>Kaydedilmiş stok yerleştirme satırları. Business Central veritabanında, Depo Yönetimi modülünde yer alır.</p>
 <p class="not">Tablo numarası 7341. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Posted Invt_ Put-away Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Posted Invt_ Put-away Line]</code>.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Subcontracting <code>$1f32a50d-0057-4b95-b5df-cc04d7e89470</code>.</p>
 <p>Birincil anahtar: <code>No., Line No.</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -55,6 +56,8 @@
 <tr><td><code>Zone Code</code></td><td>Bölge (zone) kodu</td><td>Code (10)</td></tr>
 <tr><td><code>Action Type</code></td><td>İşlem türü (0 boş, 1 Al, 2 Koy)</td><td>Enum</td></tr>
 <tr><td><code>Special Equipment Code</code></td><td>Özel ekipman kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Subc. Purchase Line Type</code></td><td>Satınalma satırının fason türü; Subcontracting eklentisi</td><td>Enum</td></tr>
+<tr><td><code>Transfer WIP Item</code></td><td>Yarı mamul transferi; Subcontracting eklentisi</td><td>Boolean</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>

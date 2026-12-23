@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>FA Ledger Entry tablosu: Duran varlık hareketleri | Business Central</title>
-<meta name="description" content="Business Central FA Ledger Entry tablosu: Duran varlık hareketleri. 84 alanın Türkçe açıklaması ve tipi: Entry No., G/L Entry No., FA No., FA Posting Date, Posting Date, Document Type.">
+<meta name="description" content="Business Central FA Ledger Entry tablosu: Duran varlık hareketleri. 90 alanın Türkçe açıklaması ve tipi: Entry No., G/L Entry No., FA No., FA Posting Date, Posting Date, Document Type.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/FA_Ledger_Entry.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,6 +16,7 @@
 <h1><code>FA Ledger Entry</code> tablosu</h1>
 <p>Duran varlık hareketleri. Business Central veritabanında, Duran Varlık modülünde yer alır.</p>
 <p class="not">Tablo numarası 5601. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$FA Ledger Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$FA Ledger Entry]</code>.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Sustainability <code>$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af</code>; Excise Taxes <code>$a7bd3b4e-5469-4185-88b5-06745dd4c153</code>.</p>
 <p>Birincil anahtar: <code>Entry No.</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -103,6 +104,12 @@
 <tr><td><code>Derogatory Source Entry No.</code></td><td>İstisnai amortismanın kaynak kaydı</td><td>Integer</td></tr>
 <tr><td><code>Legacy Derogatory Ambiguous</code></td><td>Eski istisnai kayıt belirsiz</td><td>Boolean</td></tr>
 <tr><td><code>Non-Ded. VAT FA Cost</code></td><td>Duran varlık maliyetine eklenen indirilemeyen KDV</td><td>Boolean</td></tr>
+<tr><td><code>Sust. Account No.</code></td><td>Sürdürülebilirlik hesabı numarası; Sustainability eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Sust. Account Name</code></td><td>Sürdürülebilirlik hesabı adı; Sustainability eklentisi</td><td>Text (100)</td></tr>
+<tr><td><code>Sust. Account Category</code></td><td>Sürdürülebilirlik hesabı kategorisi; Sustainability eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Sust. Account Subcategory</code></td><td>Sürdürülebilirlik hesabı alt kategorisi; Sustainability eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Total CO2e</code></td><td>Toplam CO2 eşdeğeri; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Excise Tax Posted</code></td><td>Özel tüketim vergisi kaydedildi; Excise Taxes eklentisi</td><td>Boolean</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -116,6 +123,7 @@
 <tr><td><code>Global Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 1</td></tr>
 <tr><td><code>Global Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 2</td></tr>
 <tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>User ID</code></td><td><a href="User.html"><code>User</code></a></td><td>User Name ile eşleşir</td></tr>
 <tr><td><code>Depreciation Table Code</code></td><td><a href="Depreciation_Table_Header.html"><code>Depreciation Table Header</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Source Code</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Reason Code</code></td><td><a href="Reason_Code.html"><code>Reason Code</code></a></td><td>Code ile eşleşir</td></tr>
@@ -137,9 +145,12 @@
 <tr><td><code>Reversed Entry No.</code></td><td><a href="FA_Ledger_Entry.html"><code>FA Ledger Entry</code></a></td><td>Entry No. ile eşleşir</td></tr>
 <tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Dimension Set ID ile eşleşir</td></tr>
 <tr><td><code>Derogatory Source Entry No.</code></td><td><a href="FA_Ledger_Entry.html"><code>FA Ledger Entry</code></a></td><td>Entry No. ile eşleşir</td></tr>
+<tr><td><code>Sust. Account No.</code></td><td><a href="Sustainability_Account.html"><code>Sustainability Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Sust. Account Category</code></td><td><a href="Sustain_Account_Category.html"><code>Sustain. Account Category</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Sust. Account Subcategory</code></td><td><a href="Sustain_Account_Subcategory.html"><code>Sustain. Account Subcategory</code></a></td><td>Code ile eşleşir; Category Code = Sust. Account Category</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="G_L_Entry.html"><code>G/L Entry</code></a>, <a href="Gen_Journal_Line.html"><code>Gen. Journal Line</code></a>, <a href="Posted_Gen_Journal_Line.html"><code>Posted Gen. Journal Line</code></a>, <a href="Reversal_Entry.html"><code>Reversal Entry</code></a>, <a href="Invt_Document_Line.html"><code>Invt. Document Line</code></a>, <a href="Invt_Shipment_Line.html"><code>Invt. Shipment Line</code></a>, <a href="FA_Journal_Line.html"><code>FA Journal Line</code></a>, <a href="FA_Register.html"><code>FA Register</code></a></p>
+<p><a href="G_L_Entry.html"><code>G/L Entry</code></a>, <a href="Gen_Journal_Line.html"><code>Gen. Journal Line</code></a>, <a href="Posted_Gen_Journal_Line.html"><code>Posted Gen. Journal Line</code></a>, <a href="Reversal_Entry.html"><code>Reversal Entry</code></a>, <a href="Invt_Document_Line.html"><code>Invt. Document Line</code></a>, <a href="Invt_Shipment_Line.html"><code>Invt. Shipment Line</code></a>, <a href="FA_Journal_Line.html"><code>FA Journal Line</code></a>, <a href="FA_Register.html"><code>FA Register</code></a>, <a href="Sust_Excise_Jnl_Line.html"><code>Sust. Excise Jnl. Line</code></a>, <a href="Sust_Excise_Taxes_Trans_Log.html"><code>Sust. Excise Taxes Trans. Log</code></a>, <a href="Intrastat_Report_Line.html"><code>Intrastat Report Line</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/13-duran-varlik.md#fa-ledger-entry">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>

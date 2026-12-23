@@ -1,23 +1,23 @@
 # Finans ve Genel Muhasebe Modülü
 
-[← Ana sayfa](../README.md) · 51 tablo
+[← Ana sayfa](../README.md) · 87 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`G/L Account`](#gl-account) | Ana hesap kartı (hesap planı) | 72 |
-| [`G/L Entry`](#gl-entry) | Muhasebe kayıtları (yevmiye satırları, defter-i kebir hareketleri) | 74 |
-| [`G/L Register`](#gl-register) | Muhasebe kayıt defteri: her kayıt işleminin ilk ve son numaraları | 14 |
-| [`Gen. Journal Line`](#gen-journal-line) | Henüz kaydedilmemiş genel günlük satırları (fiş, tahsilat, ödeme, virman) | 215 |
+| [`G/L Account`](#gl-account) | Ana hesap kartı (hesap planı) | 77 |
+| [`G/L Entry`](#gl-entry) | Muhasebe kayıtları (yevmiye satırları, defter-i kebir hareketleri) | 82 |
+| [`G/L Register`](#gl-register) | Muhasebe kayıt defteri: her kayıt işleminin ilk ve son numaraları | 16 |
+| [`Gen. Journal Line`](#gen-journal-line) | Henüz kaydedilmemiş genel günlük satırları (fiş, tahsilat, ödeme, virman) | 243 |
 | [`Gen. Journal Batch`](#gen-journal-batch) | Genel günlük grupları | 20 |
 | [`Gen. Journal Template`](#gen-journal-template) | Genel günlük şablonları | 31 |
 | [`Gen. Jnl. Allocation`](#gen-jnl-allocation) | Yinelenen günlük satırlarının hesaplara dağıtımı | 25 |
 | [`Posted Gen. Journal Batch`](#posted-gen-journal-batch) | Kaydedilmiş genel günlük gruplarının kopyası | 14 |
-| [`Posted Gen. Journal Line`](#posted-gen-journal-line) | Kaydedilmiş genel günlük satırlarının kopyası | 192 |
+| [`Posted Gen. Journal Line`](#posted-gen-journal-line) | Kaydedilmiş genel günlük satırlarının kopyası | 202 |
 | [`Standard General Journal`](#standard-general-journal) | Tekrar kullanılan standart günlük başlıkları | 3 |
 | [`Standard General Journal Line`](#standard-general-journal-line) | Tekrar kullanılan standart günlük satırları | 75 |
 | [`Reversal Entry`](#reversal-entry) | Ters kayıt işlemi sırasında hazırlanan satırlar | 31 |
-| [`General Ledger Setup`](#general-ledger-setup) | Genel muhasebe kurulumu (tek satır) | 83 |
-| [`General Posting Setup`](#general-posting-setup) | Genel muhasebe kayıt kurulumu: iş ve ürün grubuna göre satış, alış ve maliyet hesapları | 32 |
+| [`General Ledger Setup`](#general-ledger-setup) | Genel muhasebe kurulumu (tek satır) | 116 |
+| [`General Posting Setup`](#general-posting-setup) | Genel muhasebe kayıt kurulumu: iş ve ürün grubuna göre satış, alış ve maliyet hesapları | 36 |
 | [`Gen. Business Posting Group`](#gen-business-posting-group) | Genel iş muhasebe grupları (kiminle: yurt içi, ihracat vb.) | 4 |
 | [`Gen. Product Posting Group`](#gen-product-posting-group) | Genel ürün muhasebe grupları (ne: mal, hizmet vb.) | 4 |
 | [`G/L Account Category`](#gl-account-category) | Ana hesap kategorileri ve alt kategorileri | 11 |
@@ -46,15 +46,51 @@
 | [`Posted Deferral Line`](#posted-deferral-line) | Kaydedilmiş belgelerin erteleme planı satırları | 12 |
 | [`Alloc. Account Distribution`](#alloc-account-distribution) | Dağıtım hesabının pay satırları | 23 |
 | [`Alloc. Acc. Manual Override`](#alloc-acc-manual-override) | Belgede elle değiştirilen dağıtım payları | 12 |
-| [`Analysis View`](#analysis-view) | Boyut analizi görünümleri | 19 |
-| [`Analysis View Entry`](#analysis-view-entry) | Boyut analizi için özetlenen muhasebe kayıtları | 17 |
+| [`Analysis View`](#analysis-view) | Boyut analizi görünümleri | 20 |
+| [`Analysis View Entry`](#analysis-view-entry) | Boyut analizi için özetlenen muhasebe kayıtları | 22 |
 | [`Analysis View Budget Entry`](#analysis-view-budget-entry) | Boyut analizi için özetlenen bütçe kayıtları | 11 |
 | [`Analysis View Filter`](#analysis-view-filter) | Analiz görünümünün boyut süzgeçleri | 3 |
 | [`Acc. Schedule Name`](#acc-schedule-name) | Mali rapor satır tanımı başlığı (eski adı: hesap planlaması) | 6 |
 | [`Acc. Schedule Line`](#acc-schedule-line) | Mali rapor satır tanımının satırları | 39 |
 | [`Column Layout Name`](#column-layout-name) | Mali rapor sütun tanımı başlığı | 6 |
-| [`Column Layout`](#column-layout) | Mali rapor sütun tanımının sütunları | 27 |
-| [`Financial Report`](#financial-report) | Mali rapor tanımları (satır ve sütun tanımlarını birleştirir) | 11 |
+| [`Column Layout`](#column-layout) | Mali rapor sütun tanımının sütunları | 28 |
+| [`Financial Report`](#financial-report) | Mali rapor tanımları (satır ve sütun tanımlarını birleştirir) | 36 |
+| [`G/L Transaction`](#gl-transaction) | Muhasebe işlemlerinin (fişlerin) özeti ve oluşan hareket sayıları | 7 |
+| [`Gen. Jnl. Dim. Filter`](#gen-jnl-dim-filter) | Yinelenen günlükte boyuta göre bakiye kaydının süzgeçleri | 5 |
+| [`Deferral Header Archive`](#deferral-header-archive) | Arşivlenen belgelerin erteleme planı başlığı | 15 |
+| [`Deferral Line Archive`](#deferral-line-archive) | Arşivlenen belgelerin erteleme planı satırları | 11 |
+| [`Curr. Exch. Rate Update Setup`](#curr-exch-rate-update-setup) | Kurları web hizmetinden alma ayarları | 8 |
+| [`Dimension Correction`](#dimension-correction) | Kaydedilmiş muhasebe kayıtlarında boyut düzeltme işlemleri | 24 |
+| [`Dim Correction Change`](#dim-correction-change) | Boyut düzeltmesinde değişecek boyut değerleri | 8 |
+| [`Dim Correct Selection Criteria`](#dim-correct-selection-criteria) | Boyut düzeltmesinde kayıtları seçen ölçütler | 8 |
+| [`Dim Correction Entry Log`](#dim-correction-entry-log) | Boyut düzeltmesinin işlediği kayıt aralıkları | 3 |
+| [`Invalidated Dim Correction`](#invalidated-dim-correction) | Sonraki düzeltmenin geçersiz kıldığı boyut düzeltmeleri | 4 |
+| [`Dim. Value per Account`](#dim-value-per-account) | Hesap bazında izin verilen boyut değerleri | 8 |
+| [`Dimensions Template`](#dimensions-template) | Kart şablonlarına bağlı varsayılan boyutlar | 7 |
+| [`Change Global Dim. Header`](#change-global-dim-header) | Genel boyut değiştirme işinin ayarları | 8 |
+| [`Change Global Dim. Log Entry`](#change-global-dim-log-entry) | Genel boyut değiştirme işinin tablo bazında ilerlemesi | 19 |
+| [`Date Compr. Register`](#date-compr-register) | Tarih sıkıştırma çalıştırmaları | 15 |
+| [`Dimension Perspective Name`](#dimension-perspective-name) | Mali raporlar için boyut perspektifleri | 5 |
+| [`Dimension Perspective Line`](#dimension-perspective-line) | Boyut perspektifinin satırları | 12 |
+| [`Financial Report Category`](#financial-report-category) | Mali rapor kategorileri | 3 |
+| [`Financial Report Status`](#financial-report-status) | Mali rapor durumları | 4 |
+| [`Financial Report Schedule`](#financial-report-schedule) | Mali raporların zamanlanmış gönderimi | 20 |
+| [`Financial Report Recipient`](#financial-report-recipient) | Zamanlanmış mali raporun alıcıları | 4 |
+| [`Financial Report Export Log`](#financial-report-export-log) | Gönderilen mali raporların günlüğü | 4 |
+| [`Financial Report Audit Log`](#financial-report-audit-log) | Mali raporların kim tarafından ne zaman çalıştırıldığı | 9 |
+| [`Fin. Report Excel Template`](#fin-report-excel-template) | Mali raporların Excel şablonları | 5 |
+| [`Financial Report Package`](#financial-report-package) | Birlikte gönderilen mali rapor paketleri | 4 |
+| [`Fin. Report Package Report`](#fin-report-package-report) | Paketteki mali raporlar | 10 |
+| [`Fin. Report Package Schedule`](#fin-report-package-schedule) | Mali rapor paketinin gönderim zamanlaması | 8 |
+| [`Fin. Report Package Recipient`](#fin-report-package-recipient) | Mali rapor paketinin alıcıları | 5 |
+| [`Acc. Sched. KPI Web Srv. Setup`](#acc-sched-kpi-web-srv-setup) | Mali göstergeleri web servisiyle yayımlama ayarları | 10 |
+| [`Acc. Sched. KPI Web Srv. Line`](#acc-sched-kpi-web-srv-line) | Web servisiyle yayımlanan satır tanımları | 2 |
+| [`Account Schedules Chart Setup`](#account-schedules-chart-setup) | Mali rapor grafiklerinin kullanıcı ayarları | 12 |
+| [`Acc. Sched. Chart Setup Line`](#acc-sched-chart-setup-line) | Mali rapor grafiğinin ölçüleri | 10 |
+| [`Spend Request`](#spend-request) | Harcama talepleri (kayıttan önce onaylanan harcamalar) | 44 |
+| [`Spend Request Detail`](#spend-request-detail) | Harcama talebinin satırları | 10 |
+| [`Spend Request To G/L Link`](#spend-request-to-gl-link) | Harcama talebi ile muhasebe kaydının bağı | 9 |
+| [`Payroll Setup`](#payroll-setup) | Bordro içe aktarma kurulumu (tek satır) | 4 |
 
 ## G/L Account
 
@@ -65,6 +101,8 @@ Ana hesap kartı (hesap planı)
 > Bakiye ve dönem hareketi FlowField'dır, `G/L Entry` tablosundan hesaplanır.
 
 > Toplam hesaplarında (`Account Type` 2 ve 4) toplanan aralık `Totaling` alanındadır, bu hesaplarda hareket yoktur.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`; Withholding Tax `$c31ee575-3fc7-4388-98ee-d75aa2fc5f87`; Automatic Account Codes `$639580c8-7356-11ed-a1eb-0242ac120002`; Review General Ledger Entries `$87990153-0e35-4e5d-ba61-2e93077d1699`.
 
 **Birincil anahtar:** `No.`
 
@@ -144,6 +182,11 @@ Ana hesap kartı (hesap planı)
 | `Cost Type No.` | Code | 20 | Maliyet türü numarası | 1100 |
 | `Default Deferral Template Code` | Code | 10 | Varsayılan erteleme şablonu kodu | 1700 |
 | `API Account Type` | Enum |  | API'de görünen hesap türü (0 Kayıt, 1 Başlık, 2 Toplam, 3 Toplam başı, 4 Toplam sonu) | 9000 |
+| `Default Sust. Account` | Code | 20 | Varsayılan sürdürülebilirlik hesabı; Sustainability eklentisi | 6210 |
+| `Wthldg. Tax Bus. Post. Group` | Code | 20 | Stopaj iş muhasebe grubu; Withholding Tax eklentisi | 6784 |
+| `Wthldg. Tax Prod. Post. Group` | Code | 20 | Stopaj ürün muhasebe grubu; Withholding Tax eklentisi | 6785 |
+| `Automatic Account Group` | Code | 10 | Otomatik hesap dağıtımı grubu; Automatic Account Codes eklentisi | 4850 |
+| `Review Policy` | Enum |  | Kayıt inceleme kuralı; Review General Ledger Entries eklentisi | 22200 |
 
 **İlişkiler**
 
@@ -162,6 +205,10 @@ Ana hesap kartı (hesap planı)
 | `Account Subcategory Entry No.` | [`G/L Account Category`](#gl-account-category) | Entry No. ile eşleşir |
 | `Cost Type No.` | [`Cost Type`](18-maliyet-nakit.md#cost-type) | No. ile eşleşir |
 | `Default Deferral Template Code` | [`Deferral Template`](#deferral-template) | Deferral Code ile eşleşir |
+| `Default Sust. Account` | [`Sustainability Account`](27-surdurulebilirlik.md#sustainability-account) | No. ile eşleşir |
+| `Wthldg. Tax Bus. Post. Group` | [`Wthldg. Tax Bus. Post. Group`](29-diger-eklentiler.md#wthldg-tax-bus-post-group) | Code ile eşleşir |
+| `Wthldg. Tax Prod. Post. Group` | [`Wthldg. Tax Prod. Post. Group`](29-diger-eklentiler.md#wthldg-tax-prod-post-group) | Code ile eşleşir |
+| `Automatic Account Group` | [`Automatic Account Header`](29-diger-eklentiler.md#automatic-account-header) | No. ile eşleşir |
 
 ## G/L Entry
 
@@ -172,6 +219,8 @@ Muhasebe kayıtları (yevmiye satırları, defter-i kebir hareketleri)
 > `Amount` yerel para birimindedir; borç artı, alacak eksidir. `Debit Amount` ve `Credit Amount` de saklanır.
 
 > Yıl sonu kapanış kayıtları kapanış tarihiyle durur: SQL'de tarihin saat kısmı 23:59:59'dur.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Subscription Billing `$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c`; Review General Ledger Entries `$87990153-0e35-4e5d-ba61-2e93077d1699`.
 
 **Birincil anahtar:** `Entry No.`
 
@@ -253,6 +302,14 @@ Muhasebe kayıtları (yevmiye satırları, defter-i kebir hareketleri)
 | `Src. Curr. Non-Ded. VAT Amount` | Decimal |  | İndirilemeyen KDV tutarı, kaynak para biriminde | 6202 |
 | `Account Id` | Guid |  | Hesap kaydının SystemId değeri; FlowField, SQL'de yok, kaynağı G/L Account | 8001 |
 | `Last Modified DateTime` | DateTime |  | Son değişiklik tarihi ve saati | 8005 |
+| `Subscription Contract No.` | Code | 20 | Abonelik sözleşmesi numarası; Subscription Billing eklentisi | 8000 |
+| `Reviewed` | Boolean |  | İncelendi; FlowField, SQL'de yok, kaynağı G/L Entry Review Log; Review General Ledger Entries eklentisi | 22212 |
+| `Reviewed By` | Code | 50 | İnceleyen kullanıcı; FlowField, SQL'de yok, kaynağı G/L Entry Review Log; Review General Ledger Entries eklentisi | 22213 |
+| `Reviewed Date` | DateTime |  | İnceleme tarihi; FlowField, SQL'de yok, kaynağı G/L Entry Review Log; Review General Ledger Entries eklentisi | 22214 |
+| `Reviewed Identifier` | Integer |  | İnceleme numarası; FlowField, SQL'de yok, kaynağı G/L Entry Review Log; Review General Ledger Entries eklentisi | 22215 |
+| `Reviewed Amount` | Decimal |  | İncelenen tutar; FlowField, SQL'de yok, kaynağı G/L Entry Review Log; Review General Ledger Entries eklentisi | 22217 |
+| `Amount to Review` | Decimal |  | İncelenecek tutar; Review General Ledger Entries eklentisi | 22218 |
+| `Review Policy` | Enum |  | Kayıt inceleme kuralı; FlowField, SQL'de yok, kaynağı G/L Account; Review General Ledger Entries eklentisi | 22219 |
 
 **İlişkiler**
 
@@ -269,12 +326,14 @@ Muhasebe kayıtları (yevmiye satırları, defter-i kebir hareketleri)
 | `Source Currency Code` | [`Currency`](#currency) | Code ile eşleşir |
 | `Global Dimension 1 Code` | [`Dimension Value`](#dimension-value) | Code ile eşleşir; Global Dimension No. = 1 |
 | `Global Dimension 2 Code` | [`Dimension Value`](#dimension-value) | Code ile eşleşir; Global Dimension No. = 2 |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Source Code` | [`Source Code`](20-genel.md#source-code) | Code ile eşleşir |
 | `Job No.` | [`Job`](12-proje-kaynak.md#job) | No. ile eşleşir |
 | `Business Unit Code` | [`Business Unit`](19-sirketler-arasi.md#business-unit) | Code ile eşleşir |
 | `Reason Code` | [`Reason Code`](20-genel.md#reason-code) | Code ile eşleşir |
 | `Gen. Bus. Posting Group` | [`Gen. Business Posting Group`](#gen-business-posting-group) | Code ile eşleşir |
 | `Gen. Prod. Posting Group` | [`Gen. Product Posting Group`](#gen-product-posting-group) | Code ile eşleşir |
+| `Transaction No.` | [`G/L Transaction`](#gl-transaction) | No. ile eşleşir |
 | `Source No.` | [`Customer`](02-musteri.md#customer) | No. ile eşleşir; Source Type = Customer iken |
 | `Source No.` | [`Vendor`](03-satici.md#vendor) | No. ile eşleşir; Source Type = Vendor iken |
 | `Source No.` | [`Bank Account`](04-banka-odeme.md#bank-account) | No. ile eşleşir; Source Type = Bank Account iken |
@@ -292,12 +351,16 @@ Muhasebe kayıtları (yevmiye satırları, defter-i kebir hareketleri)
 | `Dimension Set ID` | [`Dimension Set Entry`](#dimension-set-entry) | Dimension Set ID ile eşleşir |
 | `FA Entry No.` | [`FA Ledger Entry`](13-duran-varlik.md#fa-ledger-entry) | Entry No. ile eşleşir; FA Entry Type = Fixed Asset iken |
 | `FA Entry No.` | [`Maintenance Ledger Entry`](13-duran-varlik.md#maintenance-ledger-entry) | Entry No. ile eşleşir; FA Entry Type = Maintenance iken |
+| `Subscription Contract No.` | [`Customer Subscription Contract`](25-abonelik.md#customer-subscription-contract) | No. ile eşleşir; Source Type = Customer iken |
+| `Subscription Contract No.` | [`Vendor Subscription Contract`](25-abonelik.md#vendor-subscription-contract) | No. ile eşleşir; Source Type = Vendor iken |
 
 ## G/L Register
 
 Muhasebe kayıt defteri: her kayıt işleminin ilk ve son numaraları
 
 > Tablo numarası 45. SQL adı: Business Central'da `[ŞİRKET ADI$G_L Register$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$G_L Register]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Withholding Tax `$c31ee575-3fc7-4388-98ee-d75aa2fc5f87`.
 
 **Birincil anahtar:** `No.`
 
@@ -319,6 +382,8 @@ Muhasebe kayıt defteri: her kayıt işleminin ilk ve son numaraları
 | `Journal Templ. Name` | Code | 10 | Günlük şablonu adı | 12 |
 | `No. of Transactions` | Integer |  | İşlem sayısı; FlowField, SQL'de yok, kaynağı G/L Transaction | 13 |
 | `Posting Date` | Date |  | Kayıt (muhasebeleştirme) tarihi | 10700 |
+| `From Withholding Tax Entry No.` | Integer |  | İlk stopaj hareketi numarası; Withholding Tax eklentisi | 6784 |
+| `To Withholding Tax Entry No.` | Integer |  | Son stopaj hareketi numarası; Withholding Tax eklentisi | 6785 |
 
 **İlişkiler**
 
@@ -327,8 +392,11 @@ Muhasebe kayıt defteri: her kayıt işleminin ilk ve son numaraları
 | `From Entry No.` | [`G/L Entry`](#gl-entry) | Entry No. ile eşleşir |
 | `To Entry No.` | [`G/L Entry`](#gl-entry) | Entry No. ile eşleşir |
 | `Source Code` | [`Source Code`](20-genel.md#source-code) | Code ile eşleşir |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `From VAT Entry No.` | [`VAT Entry`](17-kdv-vergi.md#vat-entry) | Entry No. ile eşleşir |
 | `To VAT Entry No.` | [`VAT Entry`](17-kdv-vergi.md#vat-entry) | Entry No. ile eşleşir |
+| `From Withholding Tax Entry No.` | [`Withholding Tax Entry`](29-diger-eklentiler.md#withholding-tax-entry) | Entry No. ile eşleşir |
+| `To Withholding Tax Entry No.` | [`Withholding Tax Entry`](29-diger-eklentiler.md#withholding-tax-entry) | Entry No. ile eşleşir |
 
 ## Gen. Journal Line
 
@@ -338,7 +406,7 @@ Henüz kaydedilmemiş genel günlük satırları (fiş, tahsilat, ödeme, virman
 
 > Bu tablodaki satırlar henüz kaydedilmemiştir; muhasebe kaydı `G/L Entry` tablosundadır.
 
-> Base Application uygulamasının eklediği alanlar: `Remit. Advice E-Doc. Created`. SQL'de sütun adının sonuna `$437dbf0e-84ff-417a-965d-ed2bb9650972` eklenir.
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: E-Document Core `$e1d97edc-c239-46b4-8d84-6368bdf67c8b`; Shopify Connector `$ec255f57-31d0-4ca2-b751-f2fa7c745abb`; Subscription Billing `$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c`; Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`; Expense Agent `$66efe10c-8033-403b-a86d-77c0887178ba`; Withholding Tax `$c31ee575-3fc7-4388-98ee-d75aa2fc5f87`; Automatic Account Codes `$639580c8-7356-11ed-a1eb-0242ac120002`.
 
 **Birincil anahtar:** `Journal Template Name`, `Journal Batch Name`, `Line No.`
 
@@ -560,7 +628,35 @@ Henüz kaydedilmemiş genel günlük satırları (fiş, tahsilat, ödeme, virman
 | `Payment Method Id` | Guid |  | Ödeme yöntemi kaydının SystemId değeri | 8007 |
 | `Balance Account Id` | Guid |  | Karşı hesap kaydının SystemId değeri | 8008 |
 | `Vendor Id` | Guid |  | Satıcı kaydının SystemId değeri | 8009 |
-| `Remit. Advice E-Doc. Created` | Boolean |  | Ödeme bildirimi e-belgesi oluşturuldu | 6100 |
+| `Remit. Advice E-Doc. Created` | Boolean |  | Ödeme bildirimi e-belgesi oluşturuldu; E-Document Core eklentisi | 6100 |
+| `Shpfy Transaction Id` | BigInteger |  | Shopify ödeme işlemi kimliği; Shopify Connector eklentisi | 30100 |
+| `Subscription Contract No.` | Code | 20 | Abonelik sözleşmesi numarası; Subscription Billing eklentisi | 8051 |
+| `Sust. Account No.` | Code | 20 | Sürdürülebilirlik hesabı numarası; Sustainability eklentisi | 6214 |
+| `Sust. Account Name` | Text | 100 | Sürdürülebilirlik hesabı adı; Sustainability eklentisi | 6215 |
+| `Sust. Account Category` | Code | 20 | Sürdürülebilirlik hesabı kategorisi; Sustainability eklentisi | 6216 |
+| `Sust. Account Subcategory` | Code | 20 | Sürdürülebilirlik hesabı alt kategorisi; Sustainability eklentisi | 6217 |
+| `Total Emission CO2` | Decimal |  | Toplam CO2 emisyonu; Sustainability eklentisi | 6218 |
+| `Total Emission CH4` | Decimal |  | Toplam CH4 emisyonu; Sustainability eklentisi | 6219 |
+| `Total Emission N2O` | Decimal |  | Toplam N2O emisyonu; Sustainability eklentisi | 6220 |
+| `CO2e per Unit` | Decimal |  | Birim başına CO2 eşdeğeri; Sustainability eklentisi | 6221 |
+| `Total CO2e` | Decimal |  | Toplam CO2 eşdeğeri; Sustainability eklentisi | 6222 |
+| `Expense User No.` | Code | 20 | Masrafı yapan kullanıcı numarası; Expense Agent eklentisi | 6500 |
+| `Expense Category` | Code | 20 | Masraf kategorisi; Expense Agent eklentisi | 6501 |
+| `Expense Subcategory Code` | Code | 20 | Masraf alt kategorisi kodu; Expense Agent eklentisi | 6502 |
+| `EA Corp Card Trans Entry No.` | Integer |  | Kart işleminin kayıt numarası; Expense Agent eklentisi | 7420 |
+| `EA Corp Card Settle Entry No.` | Integer |  | Kart borcu ödemesinin kayıt numarası; Expense Agent eklentisi | 7421 |
+| `Wthldg. Tax Bus. Post. Group` | Code | 20 | Stopaj iş muhasebe grubu; Withholding Tax eklentisi | 6784 |
+| `Wthldg. Tax Prod. Post. Group` | Code | 20 | Stopaj ürün muhasebe grubu; Withholding Tax eklentisi | 6785 |
+| `Withholding Tax Entry No.` | Integer |  | Stopaj hareketi numarası; Withholding Tax eklentisi | 6787 |
+| `Wthldg. Tax Report Line No.` | Code | 20 | Stopaj raporu satır numarası; Withholding Tax eklentisi | 6788 |
+| `Skip Withholding Tax` | Boolean |  | Stopaj hesaplama; Withholding Tax eklentisi | 6789 |
+| `WHT Certificate Printed` | Boolean |  | Stopaj belgesi yazdırıldı; Withholding Tax eklentisi | 6790 |
+| `Withholding Tax Payment` | Boolean |  | Stopaj ödemesi; Withholding Tax eklentisi | 6791 |
+| `Is Withholding Tax` | Boolean |  | Stopaj satırı mı; Withholding Tax eklentisi | 6792 |
+| `WHT Interest Amount` | Decimal |  | Faiz tutarı (stopajlı ödeme); Withholding Tax eklentisi | 6793 |
+| `WHT Interest Amount (LCY)` | Decimal |  | Faiz tutarı (stopajlı ödeme), yerel para biriminde; Withholding Tax eklentisi | 6794 |
+| `WHT Actual Vendor No.` | Code | 20 | Stopajın gerçek satıcı numarası; Withholding Tax eklentisi | 6803 |
+| `Automatic Account Group` | Code | 10 | Otomatik hesap dağıtımı grubu; Automatic Account Codes eklentisi | 4852 |
 
 **İlişkiler**
 
@@ -624,6 +720,7 @@ Henüz kaydedilmemiş genel günlük satırları (fiş, tahsilat, ödeme, virman
 | `Country/Region Code` | [`Country/Region`](20-genel.md#countryregion) | Code ile eşleşir |
 | `IC Account No.` | [`IC G/L Account`](19-sirketler-arasi.md#ic-gl-account) | No. ile eşleşir; IC Account Type = G/L Account iken |
 | `IC Account No.` | [`IC Bank Account`](19-sirketler-arasi.md#ic-bank-account) | anahtarla eşleşir; IC Partner Code = IC Partner Code; Account Type = Customer iken; IC Account Type = Bank Account iken |
+| `Spend Request No.` | [`Spend Request`](#spend-request) | No. ile eşleşir |
 | `Incoming Document Entry No.` | [`Incoming Document`](21-sistem.md#incoming-document) | Entry No. ile eşleşir |
 | `Payment Method Code` | [`Payment Method`](04-banka-odeme.md#payment-method) | Code ile eşleşir |
 | `Recipient Bank Account` | [`Customer Bank Account`](02-musteri.md#customer-bank-account) | Code ile eşleşir; Customer No. = Account No.; Account Type = Customer iken |
@@ -634,7 +731,7 @@ Henüz kaydedilmemiş genel günlük satırları (fiş, tahsilat, ödeme, virman
 | `Job Task No.` | [`Job Task`](12-proje-kaynak.md#job-task) | Job Task No. ile eşleşir; Job No. = Job No. |
 | `Job Unit Of Measure Code` | [`Unit of Measure`](08-stok.md#unit-of-measure) | Code ile eşleşir |
 | `Direct Debit Mandate ID` | [`SEPA Direct Debit Mandate`](04-banka-odeme.md#sepa-direct-debit-mandate) | ID ile eşleşir; Customer No. = Account No.; Account Type = Customer iken |
-| `Data Exch. Entry No.` | [`Data Exch.`](21-sistem.md#data-exch) | Entry No. ile eşleşir |
+| `Data Exch. Entry No.` | [`Data Exch.`](23-veri-entegrasyon.md#data-exch) | Entry No. ile eşleşir |
 | `Deferral Code` | [`Deferral Template`](#deferral-template) | Deferral Code ile eşleşir |
 | `Campaign No.` | [`Campaign`](16-crm.md#campaign) | No. ile eşleşir |
 | `Depreciation Book Code` | [`Depreciation Book`](13-duran-varlik.md#depreciation-book) | Code ile eşleşir |
@@ -649,6 +746,17 @@ Henüz kaydedilmemiş genel günlük satırları (fiş, tahsilat, ödeme, virman
 | `Payment Method Id` | [`Payment Method`](04-banka-odeme.md#payment-method) | SystemId ile eşleşir |
 | `Balance Account Id` | [`G/L Account`](#gl-account) | SystemId ile eşleşir |
 | `Vendor Id` | [`Vendor`](03-satici.md#vendor) | SystemId ile eşleşir |
+| `Sust. Account No.` | [`Sustainability Account`](27-surdurulebilirlik.md#sustainability-account) | No. ile eşleşir |
+| `Sust. Account Category` | [`Sustain. Account Category`](27-surdurulebilirlik.md#sustain-account-category) | Code ile eşleşir |
+| `Sust. Account Subcategory` | [`Sustain. Account Subcategory`](27-surdurulebilirlik.md#sustain-account-subcategory) | Code ile eşleşir; Category Code = Sust. Account Category |
+| `Expense User No.` | [`Expense User`](28-masraf.md#expense-user) | No. ile eşleşir |
+| `Expense Category` | [`Expense Category`](28-masraf.md#expense-category) | Code ile eşleşir |
+| `EA Corp Card Trans Entry No.` | [`EA Corp Card Trans`](28-masraf.md#ea-corp-card-trans) | Entry No. ile eşleşir |
+| `EA Corp Card Settle Entry No.` | [`EA Corp Card Settlement`](28-masraf.md#ea-corp-card-settlement) | Settlement Entry No. ile eşleşir |
+| `Wthldg. Tax Bus. Post. Group` | [`Wthldg. Tax Bus. Post. Group`](29-diger-eklentiler.md#wthldg-tax-bus-post-group) | Code ile eşleşir |
+| `Wthldg. Tax Prod. Post. Group` | [`Wthldg. Tax Prod. Post. Group`](29-diger-eklentiler.md#wthldg-tax-prod-post-group) | Code ile eşleşir |
+| `WHT Actual Vendor No.` | [`Vendor`](03-satici.md#vendor) | No. ile eşleşir |
+| `Automatic Account Group` | [`Automatic Account Header`](29-diger-eklentiler.md#automatic-account-header) | No. ile eşleşir |
 
 ## Gen. Journal Batch
 
@@ -674,7 +782,7 @@ Genel günlük grupları
 | `Allow VAT Difference` | Boolean |  | KDV farkına izin ver | 10 |
 | `Allow Payment Export` | Boolean |  | Ödeme dosyası üretimine izin ver | 11 |
 | `Bank Statement Import Format` | Code | 20 | Banka ekstresi içe aktarma biçimi | 12 |
-| `Template Type` | Enum |  | Şablon türü (0 Genel, 1 Satış, 2 Alış, 3 Tahsilat, 4 Ödeme, 5 Varlıklar, 6 Şirketler arası, 7 Projeler); FlowField, SQL'de yok, kaynağı Gen. Journal Template | 21 |
+| `Template Type` | Enum |  | Şablon türü (0 Genel, 1 Satış, 2 Alış, 3 Tahsilat, 4 Ödeme, 5 Varlıklar, 6 Şirketler arası, 7 Projeler, 15 Banka yatırma); FlowField, SQL'de yok, kaynağı Gen. Journal Template | 21 |
 | `Recurring` | Boolean |  | Yinelenen; FlowField, SQL'de yok, kaynağı Gen. Journal Template | 22 |
 | `Suggest Balancing Amount` | Boolean |  | Karşı tutarı öner | 23 |
 | `Pending Approval` | Boolean |  | Onay bekliyor | 28 |
@@ -717,7 +825,7 @@ Genel günlük şablonları
 | `Page ID` | Integer |  | Sayfa numarası | 6 |
 | `Posting Report ID` | Integer |  | Kayıt raporu numarası | 7 |
 | `Force Posting Report` | Boolean |  | Kayıt raporunu zorunlu yazdır | 8 |
-| `Type` | Enum |  | Tür (0 Genel, 1 Satış, 2 Alış, 3 Tahsilat, 4 Ödeme, 5 Varlıklar, 6 Şirketler arası, 7 Projeler) | 9 |
+| `Type` | Enum |  | Tür (0 Genel, 1 Satış, 2 Alış, 3 Tahsilat, 4 Ödeme, 5 Varlıklar, 6 Şirketler arası, 7 Projeler, 15 Banka yatırma) | 9 |
 | `Source Code` | Code | 10 | Kaynak kodu | 10 |
 | `Reason Code` | Code | 10 | Neden kodu | 11 |
 | `Recurring` | Boolean |  | Yinelenen | 12 |
@@ -861,6 +969,8 @@ Kaydedilmiş genel günlük gruplarının kopyası
 Kaydedilmiş genel günlük satırlarının kopyası
 
 > Tablo numarası 181. SQL adı: Business Central'da `[ŞİRKET ADI$Posted Gen_ Journal Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Posted Gen_ Journal Line]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`; Automatic Account Codes `$639580c8-7356-11ed-a1eb-0242ac120002`.
 
 **Birincil anahtar:** `Line No.`
 
@@ -1060,6 +1170,16 @@ Kaydedilmiş genel günlük satırlarının kopyası
 | `Payment Method Id` | Guid |  | Ödeme yöntemi kaydının SystemId değeri | 8007 |
 | `G/L Register No.` | Integer |  | Genel muhasebe kayıt defteri numarası | 8010 |
 | `Indentation` | Integer |  | Girinti düzeyi | 8011 |
+| `Sust. Account No.` | Code | 20 | Sürdürülebilirlik hesabı numarası; Sustainability eklentisi | 6214 |
+| `Sust. Account Name` | Text | 100 | Sürdürülebilirlik hesabı adı; Sustainability eklentisi | 6215 |
+| `Sust. Account Category` | Code | 20 | Sürdürülebilirlik hesabı kategorisi; Sustainability eklentisi | 6216 |
+| `Sust. Account Subcategory` | Code | 20 | Sürdürülebilirlik hesabı alt kategorisi; Sustainability eklentisi | 6217 |
+| `Total Emission CO2` | Decimal |  | Toplam CO2 emisyonu; Sustainability eklentisi | 6218 |
+| `Total Emission CH4` | Decimal |  | Toplam CH4 emisyonu; Sustainability eklentisi | 6219 |
+| `Total Emission N2O` | Decimal |  | Toplam N2O emisyonu; Sustainability eklentisi | 6220 |
+| `CO2e per Unit` | Decimal |  | Birim başına CO2 eşdeğeri; Sustainability eklentisi | 6221 |
+| `Total CO2e` | Decimal |  | Toplam CO2 eşdeğeri; Sustainability eklentisi | 6222 |
+| `Automatic Account Group` | Code | 10 | Otomatik hesap dağıtımı grubu; Automatic Account Codes eklentisi | 4851 |
 
 **İlişkiler**
 
@@ -1121,6 +1241,7 @@ Kaydedilmiş genel günlük satırlarının kopyası
 | `Country/Region Code` | [`Country/Region`](20-genel.md#countryregion) | Code ile eşleşir |
 | `IC Account No.` | [`IC G/L Account`](19-sirketler-arasi.md#ic-gl-account) | No. ile eşleşir; IC Account Type = G/L Account iken |
 | `IC Account No.` | [`IC Bank Account`](19-sirketler-arasi.md#ic-bank-account) | anahtarla eşleşir; IC Partner Code = IC Partner Code; Account Type = Customer iken; IC Account Type = Bank Account iken |
+| `Spend Request No.` | [`Spend Request`](#spend-request) | No. ile eşleşir |
 | `Incoming Document Entry No.` | [`Incoming Document`](21-sistem.md#incoming-document) | Entry No. ile eşleşir |
 | `Payment Method Code` | [`Payment Method`](04-banka-odeme.md#payment-method) | Code ile eşleşir |
 | `Recipient Bank Account` | [`Customer Bank Account`](02-musteri.md#customer-bank-account) | Code ile eşleşir; Customer No. = Account No.; Account Type = Customer iken |
@@ -1130,7 +1251,7 @@ Kaydedilmiş genel günlük satırlarının kopyası
 | `Job Task No.` | [`Job Task`](12-proje-kaynak.md#job-task) | Job Task No. ile eşleşir; Job No. = Job No. |
 | `Job Unit Of Measure Code` | [`Unit of Measure`](08-stok.md#unit-of-measure) | Code ile eşleşir |
 | `Direct Debit Mandate ID` | [`SEPA Direct Debit Mandate`](04-banka-odeme.md#sepa-direct-debit-mandate) | ID ile eşleşir; Customer No. = Account No.; Account Type = Customer iken |
-| `Data Exch. Entry No.` | [`Data Exch.`](21-sistem.md#data-exch) | Entry No. ile eşleşir |
+| `Data Exch. Entry No.` | [`Data Exch.`](23-veri-entegrasyon.md#data-exch) | Entry No. ile eşleşir |
 | `Deferral Code` | [`Deferral Template`](#deferral-template) | Deferral Code ile eşleşir |
 | `Campaign No.` | [`Campaign`](16-crm.md#campaign) | No. ile eşleşir |
 | `Depreciation Book Code` | [`Depreciation Book`](13-duran-varlik.md#depreciation-book) | Code ile eşleşir |
@@ -1145,6 +1266,10 @@ Kaydedilmiş genel günlük satırlarının kopyası
 | `Journal Batch Id` | [`Gen. Journal Batch`](#gen-journal-batch) | SystemId ile eşleşir |
 | `Payment Method Id` | [`Payment Method`](04-banka-odeme.md#payment-method) | SystemId ile eşleşir |
 | `G/L Register No.` | [`G/L Register`](#gl-register) | No. ile eşleşir |
+| `Sust. Account No.` | [`Sustainability Account`](27-surdurulebilirlik.md#sustainability-account) | No. ile eşleşir |
+| `Sust. Account Category` | [`Sustain. Account Category`](27-surdurulebilirlik.md#sustain-account-category) | Code ile eşleşir |
+| `Sust. Account Subcategory` | [`Sustain. Account Subcategory`](27-surdurulebilirlik.md#sustain-account-subcategory) | Code ile eşleşir; Category Code = Sust. Account Category |
+| `Automatic Account Group` | [`Automatic Account Header`](29-diger-eklentiler.md#automatic-account-header) | No. ile eşleşir |
 
 ## Standard General Journal
 
@@ -1328,7 +1453,7 @@ Ters kayıt işlemi sırasında hazırlanan satırlar
 | Alan | Tip | Uzunluk | Açıklama | No |
 |---|---|---|---|---|
 | `Line No.` | Integer |  | Satır numarası | 1 |
-| `Entry Type` | Enum |  | Hareket türü (0 boş, 1 Ana hesap, 2 Müşteri, 3 Satıcı, 4 Banka hesabı, 5 Duran varlık, 6 Bakım, 7 KDV, 8 Çalışan) | 2 |
+| `Entry Type` | Enum |  | Hareket türü (0 boş, 1 Ana hesap, 2 Müşteri, 3 Satıcı, 4 Banka hesabı, 5 Duran varlık, 6 Bakım, 7 KDV, 8 Çalışan, 2625 İstatistik hesabı) | 2 |
 | `Entry No.` | Integer |  | Kayıt numarası | 3 |
 | `G/L Register No.` | Integer |  | Genel muhasebe kayıt defteri numarası | 4 |
 | `Source Code` | Code | 10 | Kaynak kodu | 5 |
@@ -1392,7 +1517,7 @@ Genel muhasebe kurulumu (tek satır)
 
 > Tablo numarası 98. SQL adı: Business Central'da `[ŞİRKET ADI$General Ledger Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$General Ledger Setup]`.
 
-> Tablodaki 114 alandan öne çıkan 83 alan listelenir.
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Subscription Billing `$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c`; Withholding Tax `$c31ee575-3fc7-4388-98ee-d75aa2fc5f87`.
 
 **Birincil anahtar:** `Primary Key`
 
@@ -1469,20 +1594,53 @@ Genel muhasebe kurulumu (tek satır)
 | `Fin. Rep. for Income Stmt.` | Code | 10 | Gelir tablosu için mali rapor | 115 |
 | `Fin. Rep. for Cash Flow Stmt` | Code | 10 | Nakit akışı için mali rapor | 116 |
 | `Fin. Rep. for Retained Earn.` | Code | 10 | Geçmiş yıl kârları için mali rapor | 117 |
+| `Tax Invoice Renaming Threshold` | Decimal |  | Vergi faturası yeniden adlandırma eşiği | 120 |
+| `Req.Country/Reg. Code in Addr.` | Boolean |  | Adreste ülke/bölge kodu zorunlu | 130 |
 | `Print VAT specification in LCY` | Boolean |  | KDV dökümünü yerel para biriminde yazdır | 150 |
 | `Prepayment Unrealized VAT` | Boolean |  | Ön ödemede gerçekleşmemiş KDV | 151 |
+| `Payroll Trans. Import Format` | Code | 20 | Bordro işlemi içe aktarma biçimi | 160 |
 | `Local Currency Symbol` | Text | 10 | Yerel para birimi simgesi | 162 |
 | `Local Currency Description` | Text | 60 | Yerel para birimi açıklaması | 163 |
 | `Show Amounts` | Option |  | Gösterilecek tutarlar (0 Yalnızca tutar, 1 Yalnızca borç/alacak, 2 Bütün tutarlar) | 164 |
+| `Posting Preview Type` | Enum |  | Kayıt önizleme türü (0 Standart, 1 Genişletilmiş) | 169 |
+| `SEPA Non-Euro Export` | Boolean |  | Avro dışı SEPA dosyasına izin ver | 170 |
+| `SEPA Export w/o Bank Acc. Data` | Boolean |  | Banka hesabı verisi olmadan SEPA dosyasına izin ver | 171 |
 | `Journal Templ. Name Mandatory` | Boolean |  | Günlük şablonu adı zorunlu | 175 |
 | `Hide Payment Method Code` | Boolean |  | Ödeme yöntemi kodunu gizle | 176 |
 | `Enable Data Check` | Boolean |  | Veri denetimi açık | 177 |
+| `Document Retention Period` | Enum |  | Belge saklama süresi | 178 |
+| `Apply Jnl. Template Name` | Code | 10 | Kapama kayıtlarının günlük şablonu | 180 |
+| `Apply Jnl. Batch Name` | Code | 10 | Kapama kayıtlarının günlük grubu | 181 |
+| `Job WIP Jnl. Template Name` | Code | 10 | Proje devam eden iş kayıtlarının günlük şablonu | 182 |
+| `Job WIP Jnl. Batch Name` | Code | 10 | Proje devam eden iş kayıtlarının günlük grubu | 183 |
+| `Adjust ARC Jnl. Template Name` | Code | 10 | Ek para birimi düzeltmesinin günlük şablonu | 184 |
+| `Adjust ARC Jnl. Batch Name` | Code | 10 | Ek para birimi düzeltmesinin günlük grubu | 185 |
+| `Bank Acc. Recon. Template Name` | Code | 10 | Banka mutabakatının günlük şablonu | 186 |
+| `Bank Acc. Recon. Batch Name` | Code | 10 | Banka mutabakatının günlük grubu | 187 |
 | `Control VAT Period` | Enum |  | KDV dönemi denetimi (0 Kapalıda engelle, gönderilende uyar, 1 Kapalı dönemde engelle, 2 Kapalı dönemde uyar, 3 Kapalı) | 188 |
+| `Allow Query From Consolid.` | Boolean |  | Konsolidasyon için dışarıdan sorguya izin ver | 189 |
 | `Acc. Receivables Category` | Integer |  | Ticari alacaklar kategorisi | 190 |
+| `App. Dimension Posting` | Enum |  | Kapama kaydında kullanılacak boyutlar (0 Kaynak kaydın boyutları, 1 Boyut yok, 2 Ana hesabın boyutları) | 191 |
+| `Hide Company Bank Account` | Boolean |  | Şirketin banka hesabını belgede gizle | 192 |
+| `Check Source Curr. Consistency` | Boolean |  | Kaynak para birimi tutarlılığını denetle | 193 |
 | `Acc. Payables Category` | Integer |  | Ticari borçlar kategorisi | 194 |
+| `Fin. Rep. Period Type` | Enum |  | Mali raporların varsayılan dönem türü (0 Gün, 1 Hafta, 2 Ay, 3 Çeyrek, 4 Yıl, 5 Muhasebe dönemi) | 195 |
+| `Fin. Rep. Neg. Amount Format` | Enum |  | Mali raporlarda eksi tutar gösterimi (0 Eksi işareti, 1 Parantez) | 196 |
+| `Fin. Rep. Company Logo Pos.` | Enum |  | Mali raporlarda logo yeri (0 Logo yok, 1 Sol, 2 Orta, 3 Sağ) | 197 |
+| `Fin. Rep. Bal. Sheet Row` | Code | 10 | Varsayılan bilanço satır tanımı | 198 |
+| `Fin. Rep. Income Stmt. Row` | Code | 10 | Varsayılan gelir tablosu satır tanımı | 199 |
+| `Fin. Rep. Cash Flow Stmt. Row` | Code | 10 | Varsayılan nakit akış satır tanımı | 200 |
+| `Fin. Rep. Retained Earn. Row` | Code | 10 | Varsayılan geçmiş yıl kârları satır tanımı | 201 |
+| `Fin. Rep. Bal. Sheet Column` | Code | 10 | Varsayılan bilanço sütun tanımı | 202 |
+| `Fin. Rep. Net Change Column` | Code | 10 | Varsayılan net değişim sütun tanımı | 203 |
+| `DefaultFinancialReportStatus` | Code | 10 | Mali raporun varsayılan durumu | 204 |
 | `Allow Posting From DateFormula` | DateFormula |  | İzin verilen ilk tarih formülü | 205 |
 | `Allow Posting To DateFormula` | DateFormula |  | İzin verilen son tarih formülü | 206 |
+| `Use Concurrent Posting` | Boolean |  | Eşzamanlı kayda izin ver | 210 |
+| `Show Currency` | Enum |  | Para birimi gösterimi (0 Hiçbir zaman, 1 Yalnızca yabancı para simgesi, 2 Yalnızca yabancı para kodu, 3 Yerel ve yabancı para simgesi, 4 Yerel ve yabancı para kodu) | 165 |
 | `Currency Symbol Position` | Enum |  | Para birimi simgesinin yeri (0 Tutardan önce, 1 Tutardan sonra) | 166 |
+| `Dimension Code Cust. Contr.` | Code | 20 | Müşteri sözleşmesi boyutunun kodu; Subscription Billing eklentisi | 8051 |
+| `Enable Withholding Tax` | Boolean |  | Stopaj kullanılıyor; Withholding Tax eklentisi | 6784 |
 
 **İlişkiler**
 
@@ -1506,14 +1664,33 @@ Genel muhasebe kurulumu (tek satır)
 | `Fin. Rep. for Income Stmt.` | [`Financial Report`](#financial-report) | Name ile eşleşir |
 | `Fin. Rep. for Cash Flow Stmt` | [`Financial Report`](#financial-report) | Name ile eşleşir |
 | `Fin. Rep. for Retained Earn.` | [`Financial Report`](#financial-report) | Name ile eşleşir |
+| `Payroll Trans. Import Format` | [`Data Exch. Def`](23-veri-entegrasyon.md#data-exch-def) | Code ile eşleşir |
+| `Apply Jnl. Template Name` | [`Gen. Journal Template`](#gen-journal-template) | Name ile eşleşir |
+| `Apply Jnl. Batch Name` | [`Gen. Journal Batch`](#gen-journal-batch) | Name ile eşleşir; Journal Template Name = Apply Jnl. Template Name; Apply Jnl. Template Name ≠ '' iken |
+| `Job WIP Jnl. Template Name` | [`Gen. Journal Template`](#gen-journal-template) | Name ile eşleşir |
+| `Job WIP Jnl. Batch Name` | [`Gen. Journal Batch`](#gen-journal-batch) | Name ile eşleşir; Journal Template Name = Job WIP Jnl. Template Name; Job WIP Jnl. Template Name ≠ '' iken |
+| `Adjust ARC Jnl. Template Name` | [`Gen. Journal Template`](#gen-journal-template) | Name ile eşleşir |
+| `Adjust ARC Jnl. Batch Name` | [`Gen. Journal Batch`](#gen-journal-batch) | Name ile eşleşir; Journal Template Name = Adjust ARC Jnl. Template Name; Adjust ARC Jnl. Template Name ≠ '' iken |
+| `Bank Acc. Recon. Template Name` | [`Gen. Journal Template`](#gen-journal-template) | Name ile eşleşir |
+| `Bank Acc. Recon. Batch Name` | [`Gen. Journal Batch`](#gen-journal-batch) | Name ile eşleşir; Journal Template Name = Bank Acc. Recon. Template Name; Bank Acc. Recon. Template Name ≠ '' iken |
 | `Acc. Receivables Category` | [`G/L Account Category`](#gl-account-category) | Entry No. ile eşleşir |
 | `Acc. Payables Category` | [`G/L Account Category`](#gl-account-category) | Entry No. ile eşleşir |
+| `Fin. Rep. Bal. Sheet Row` | [`Acc. Schedule Name`](#acc-schedule-name) | Name ile eşleşir |
+| `Fin. Rep. Income Stmt. Row` | [`Acc. Schedule Name`](#acc-schedule-name) | Name ile eşleşir |
+| `Fin. Rep. Cash Flow Stmt. Row` | [`Acc. Schedule Name`](#acc-schedule-name) | Name ile eşleşir |
+| `Fin. Rep. Retained Earn. Row` | [`Acc. Schedule Name`](#acc-schedule-name) | Name ile eşleşir |
+| `Fin. Rep. Bal. Sheet Column` | [`Column Layout Name`](#column-layout-name) | Name ile eşleşir |
+| `Fin. Rep. Net Change Column` | [`Column Layout Name`](#column-layout-name) | Name ile eşleşir |
+| `DefaultFinancialReportStatus` | [`Financial Report Status`](#financial-report-status) | Code ile eşleşir |
+| `Dimension Code Cust. Contr.` | [`Dimension`](#dimension) | Code ile eşleşir |
 
 ## General Posting Setup
 
 Genel muhasebe kayıt kurulumu: iş ve ürün grubuna göre satış, alış ve maliyet hesapları
 
 > Tablo numarası 252. SQL adı: Business Central'da `[ŞİRKET ADI$General Posting Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$General Posting Setup]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Subscription Billing `$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c`.
 
 **Birincil anahtar:** `Gen. Bus. Posting Group`, `Gen. Prod. Posting Group`
 
@@ -1553,6 +1730,10 @@ Genel muhasebe kayıt kurulumu: iş ve ürün grubuna göre satış, alış ve m
 | `Direct Cost Applied Account` | Code | 20 | Yüklenen doğrudan maliyet hesabı | 99000752 |
 | `Overhead Applied Account` | Code | 20 | Yüklenen genel gider hesabı | 99000753 |
 | `Purchase Variance Account` | Code | 20 | Alış fiyat farkı hesabı | 99000754 |
+| `Cust. Sub. Contract Account` | Code | 20 | Müşteri abonelik sözleşmesi gelir hesabı; Subscription Billing eklentisi | 8051 |
+| `Cust. Sub. Contr. Def Account` | Code | 20 | Müşteri abonelik sözleşmesi erteleme hesabı; Subscription Billing eklentisi | 8052 |
+| `Vend. Sub. Contract Account` | Code | 20 | Satıcı abonelik sözleşmesi gider hesabı; Subscription Billing eklentisi | 8053 |
+| `Vend. Sub. Contr. Def. Account` | Code | 20 | Satıcı abonelik sözleşmesi erteleme hesabı; Subscription Billing eklentisi | 8054 |
 
 **İlişkiler**
 
@@ -1587,6 +1768,10 @@ Genel muhasebe kayıt kurulumu: iş ve ürün grubuna göre satış, alış ve m
 | `Direct Cost Applied Account` | [`G/L Account`](#gl-account) | No. ile eşleşir |
 | `Overhead Applied Account` | [`G/L Account`](#gl-account) | No. ile eşleşir |
 | `Purchase Variance Account` | [`G/L Account`](#gl-account) | No. ile eşleşir |
+| `Cust. Sub. Contract Account` | [`G/L Account`](#gl-account) | No. ile eşleşir |
+| `Cust. Sub. Contr. Def Account` | [`G/L Account`](#gl-account) | No. ile eşleşir |
+| `Vend. Sub. Contract Account` | [`G/L Account`](#gl-account) | No. ile eşleşir |
+| `Vend. Sub. Contr. Def. Account` | [`G/L Account`](#gl-account) | No. ile eşleşir |
 
 ## Gen. Business Posting Group
 
@@ -1754,6 +1939,7 @@ Muhasebe bütçesi kayıtları
 | `Global Dimension 1 Code` | [`Dimension Value`](#dimension-value) | Code ile eşleşir; Global Dimension No. = 1 |
 | `Global Dimension 2 Code` | [`Dimension Value`](#dimension-value) | Code ile eşleşir; Global Dimension No. = 2 |
 | `Business Unit Code` | [`Business Unit`](19-sirketler-arasi.md#business-unit) | Code ile eşleşir |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Dimension Set ID` | [`Dimension Set Entry`](#dimension-set-entry) | Dimension Set ID ile eşleşir |
 
 ## Accounting Period
@@ -2424,7 +2610,7 @@ Dağıtım hesabının pay satırları
 | `Share Updated at` | DateTime |  | Payın güncellenme zamanı | 8 |
 | `Destination Account Type` | Enum |  | Hedef hesap türü (0 Ana hesap, 1 Banka hesabı, 2 Üst kayıttan) | 9 |
 | `Destination Account Number` | Code | 20 | Hedef hesap numarası | 10 |
-| `Breakdown Account Type` | Enum |  | Dağıtım ölçütü hesap türü (0 Ana hesap, 1 Banka hesabı) | 19 |
+| `Breakdown Account Type` | Enum |  | Dağıtım ölçütü hesap türü (0 Ana hesap, 1 Banka hesabı, 2632 İstatistik hesabı) | 19 |
 | `Breakdown Account Number` | Code | 20 | Dağıtım ölçütü hesap numarası | 20 |
 | `Calculation Period` | Enum |  | Hesaplama dönemi (0 Tarih itibarıyla bakiye, 1 Mali yıl, 2 Hafta, 3 Geçen hafta, 4 Ay, 5 Geçen ay, 6 Çeyrek, 7 Geçen çeyrek, 8 Yıl, 9 Geçen yıl, 10 Geçen yılın aynı ayı, 11 Dönem, 12 Geçen dönem, 13 Geçen yılın aynı dönemi, 14 Geçen mali yıl) | 21 |
 | `Dimension 1 Filter` | Text | 1024 | 1. boyut süzgeci | 23 |
@@ -2489,6 +2675,8 @@ Boyut analizi görünümleri
 
 > Tablo numarası 363. SQL adı: Business Central'da `[ŞİRKET ADI$Analysis View$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Analysis View]`.
 
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Statistical Accounts `$ea130081-c669-460f-a5f4-5dde14f03131`.
+
 **Birincil anahtar:** `Code`
 
 **Alanlar**
@@ -2497,7 +2685,7 @@ Boyut analizi görünümleri
 |---|---|---|---|---|
 | `Code` | Code | 10 | Kod | 1 |
 | `Name` | Text | 50 | Ad | 2 |
-| `Account Source` | Enum |  | Hesap kaynağı (0 Ana hesap, 1 Nakit akışı hesabı) | 3 |
+| `Account Source` | Enum |  | Hesap kaynağı (0 Ana hesap, 1 Nakit akışı hesabı, 2630 İstatistik hesabı, 6210 Sürdürülebilirlik hesabı) | 3 |
 | `Last Entry No.` | Integer |  | Son işlenen kayıt numarası | 4 |
 | `Last Budget Entry No.` | Integer |  | Son işlenen bütçe kaydı numarası | 5 |
 | `Last Date Updated` | Date |  | Son güncelleme tarihi | 6 |
@@ -2514,6 +2702,7 @@ Boyut analizi görünümleri
 | `Include Budgets` | Boolean |  | Bütçeleri içer | 17 |
 | `Refresh When Unblocked` | Boolean |  | Bloke kalkınca yenile | 18 |
 | `Reset Needed` | Boolean |  | Sıfırlama gerekli | 19 |
+| `Statistical Account Filter` | Code | 250 | İstatistik hesabı süzgeci; Statistical Accounts eklentisi | 2625 |
 
 **İlişkiler**
 
@@ -2526,12 +2715,15 @@ Boyut analizi görünümleri
 | `Dimension 2 Code` | [`Dimension`](#dimension) | Code ile eşleşir |
 | `Dimension 3 Code` | [`Dimension`](#dimension) | Code ile eşleşir |
 | `Dimension 4 Code` | [`Dimension`](#dimension) | Code ile eşleşir |
+| `Statistical Account Filter` | [`Statistical Account`](29-diger-eklentiler.md#statistical-account) | No. ile eşleşir |
 
 ## Analysis View Entry
 
 Boyut analizi için özetlenen muhasebe kayıtları
 
 > Tablo numarası 365. SQL adı: Business Central'da `[ŞİRKET ADI$Analysis View Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Analysis View Entry]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`.
 
 **Birincil anahtar:** `Analysis View Code`, `Account No.`, `Account Source`, `Dimension 1 Value Code`, `Dimension 2 Value Code`, `Dimension 3 Value Code`, `Dimension 4 Value Code`, `Business Unit Code`, `Posting Date`, `Entry No.`, `Cash Flow Forecast No.`
 
@@ -2554,8 +2746,13 @@ Boyut analizi için özetlenen muhasebe kayıtları
 | `Add.-Curr. Amount` | Decimal |  | Tutar, ek raporlama para biriminde | 13 |
 | `Add.-Curr. Debit Amount` | Decimal |  | Borç tutarı, ek raporlama para biriminde | 14 |
 | `Add.-Curr. Credit Amount` | Decimal |  | Alacak tutarı, ek raporlama para biriminde | 15 |
-| `Account Source` | Enum |  | Hesap kaynağı (0 Ana hesap, 1 Nakit akışı hesabı) | 16 |
+| `Account Source` | Enum |  | Hesap kaynağı (0 Ana hesap, 1 Nakit akışı hesabı, 2630 İstatistik hesabı, 6210 Sürdürülebilirlik hesabı) | 16 |
 | `Cash Flow Forecast No.` | Code | 20 | Nakit akışı tahmini numarası | 17 |
+| `Emission CO2` | Decimal |  | CO2 emisyonu; Sustainability eklentisi | 6210 |
+| `Emission CH4` | Decimal |  | CH4 emisyonu; Sustainability eklentisi | 6211 |
+| `Emission N2O` | Decimal |  | N2O emisyonu; Sustainability eklentisi | 6212 |
+| `CO2e Emission` | Decimal |  | CO2 eşdeğeri emisyon; Sustainability eklentisi | 6213 |
+| `Carbon Fee` | Decimal |  | Karbon ücreti; Sustainability eklentisi | 6214 |
 
 **İlişkiler**
 
@@ -2648,6 +2845,7 @@ Mali rapor satır tanımı başlığı (eski adı: hesap planlaması)
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `Analysis View Name` | [`Analysis View`](#analysis-view) | Code ile eşleşir |
+| `Status` | [`Financial Report Status`](#financial-report-status) | Code ile eşleşir |
 
 ## Acc. Schedule Line
 
@@ -2666,7 +2864,7 @@ Mali rapor satır tanımının satırları
 | `Row No.` | Code | 10 | Satırın raporda görünen numarası | 3 |
 | `Description` | Text | 100 | Açıklama | 4 |
 | `Totaling` | Text | 250 | Toplanacak hesap aralığı | 5 |
-| `Totaling Type` | Enum |  | Toplama türü (0 Kayıt hesapları, 1 Toplam hesapları, 2 Formül, 5 Yüzde matrahını belirle, 6 Maliyet türü, 7 Maliyet türü toplamı, 8 Nakit akışı kayıt hesapları, 9 Nakit akışı toplam hesapları, 10 Hesap kategorisi) | 6 |
+| `Totaling Type` | Enum |  | Toplama türü (0 Kayıt hesapları, 1 Toplam hesapları, 2 Formül, 5 Yüzde matrahını belirle, 6 Maliyet türü, 7 Maliyet türü toplamı, 8 Nakit akışı kayıt hesapları, 9 Nakit akışı toplam hesapları, 10 Hesap kategorisi, 2620 İstatistik hesabı, 6210 Sürdürülebilirlik hesapları) | 6 |
 | `New Page` | Boolean |  | Raporda yeni sayfadan başla | 7 |
 | `Indentation` | Integer |  | Girinti düzeyi | 8 |
 | `Date Filter` | Date |  | Tarih süzgeci; FlowFilter, SQL'de yok | 11 |
@@ -2686,7 +2884,7 @@ Mali rapor satır tanımının satırları
 | `Underline` | Boolean |  | Altı çizili | 25 |
 | `Show Opposite Sign` | Boolean |  | Ters işaretle göster | 26 |
 | `Row Type` | Option |  | Satır türü (0 Net değişim, 1 Tarih itibarıyla bakiye, 2 Açılış bakiyesi) | 27 |
-| `Amount Type` | Enum |  | Tutar türü (0 Net tutar, 1 Borç tutarı, 2 Alacak tutarı) | 28 |
+| `Amount Type` | Enum |  | Tutar türü (0 Net tutar, 1 Borç tutarı, 2 Alacak tutarı, 6210 Karbon ücreti, 6211 CO2 eşdeğeri) | 28 |
 | `Double Underline` | Boolean |  | Çift altı çizili | 30 |
 | `Hide Currency Symbol` | Boolean |  | Para birimi simgesini gizle | 40 |
 | `Dimension 5 Filter` | Text | 250 | 5. boyut süzgeci; FlowFilter, SQL'de yok | 41 |
@@ -2735,14 +2933,13 @@ Mali rapor sütun tanımı başlığı
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `Analysis View Name` | [`Analysis View`](#analysis-view) | Code ile eşleşir |
+| `Status` | [`Financial Report Status`](#financial-report-status) | Code ile eşleşir |
 
 ## Column Layout
 
 Mali rapor sütun tanımının sütunları
 
 > Tablo numarası 334. SQL adı: Business Central'da `[ŞİRKET ADI$Column Layout$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Column Layout]`.
-
-> Tablodaki 28 alandan öne çıkan 27 alan listelenir.
 
 **Birincil anahtar:** `Column Layout Name`, `Line No.`
 
@@ -2756,13 +2953,13 @@ Mali rapor sütun tanımının sütunları
 | `Column Header` | Text | 30 | Sütun başlığı | 4 |
 | `Column Type` | Enum |  | Sütun türü (0 Formül, 1 Net değişim, 2 Tarih itibarıyla bakiye, 3 Açılış bakiyesi, 4 Yıl başından bugüne, 5 Mali yılın kalanı, 6 Bütün mali yıl, 7 Ay başından bugüne) | 5 |
 | `Ledger Entry Type` | Enum |  | Hareket kaynağı (0 Hareketler, 1 Bütçe kayıtları) | 6 |
-| `Amount Type` | Enum |  | Tutar türü (0 Net tutar, 1 Borç tutarı, 2 Alacak tutarı) | 7 |
+| `Amount Type` | Enum |  | Tutar türü (0 Net tutar, 1 Borç tutarı, 2 Alacak tutarı, 6210 Karbon ücreti, 6211 CO2 eşdeğeri) | 7 |
 | `Formula` | Code | 80 | Formül | 8 |
 | `Comparison Date Formula` | DateFormula |  | Karşılaştırma tarihi formülü | 9 |
 | `Show Opposite Sign` | Boolean |  | Ters işaretle göster | 10 |
 | `Show` | Enum |  | Gösterim koşulu (0 Her zaman, 1 Hiçbir zaman, 2 Artıysa, 3 Eksiyse) | 11 |
 | `Rounding Factor` | Enum |  | Yuvarlama katsayısı | 12 |
-| `Show Indented Lines` | Option |  | Girintili satırları göster | 13 |
+| `Show Indented Lines` | Option |  | Girintili satırları göster (0 Hepsi, 1 Yalnızca girintili, 2 Yalnızca girintisiz) | 13 |
 | `Comparison Period Formula` | Code | 20 | Karşılaştırma dönemi formülü | 14 |
 | `Business Unit Totaling` | Text | 80 | İş birimi toplamı | 15 |
 | `Dimension 1 Totaling` | Text | 80 | 1. boyut toplamı | 16 |
@@ -2771,9 +2968,10 @@ Mali rapor sütun tanımının sütunları
 | `Dimension 4 Totaling` | Text | 80 | 4. boyut toplamı | 19 |
 | `Cost Center Totaling` | Text | 80 | Maliyet merkezi toplamı | 20 |
 | `Cost Object Totaling` | Text | 80 | Maliyet nesnesi toplamı | 21 |
+| `Comparison Period Formula LCID` | Integer |  | Dönem formülünün yazıldığı dil (LCID) | 30 |
 | `Budget Name` | Code | 10 | Bütçe adı | 35 |
 | `Hide Currency Symbol` | Boolean |  | Para birimi simgesini gizle | 40 |
-| `Include Date In Header` | Enum |  | Sütun başlığına tarihi ekle | 41 |
+| `Include Date In Header` | Enum |  | Sütun başlığına tarihi ekle (0 Boş, 1 Haftanın günü, 2 Hafta, 3 Ay, 4 Ay ve yıl, 5 Çeyrek, 6 Çeyrek ve yıl, 7 Yıl, 10 Tam tarih) | 41 |
 | `G/L Account Totaling` | Text | 250 | Ana hesap toplamı | 42 |
 | `Show in ACY` | Boolean |  | Ek raporlama para biriminde göster | 43 |
 | `Internal Description` | Text | 500 | İç açıklama | 44 |
@@ -2792,8 +2990,6 @@ Mali rapor tanımları (satır ve sütun tanımlarını birleştirir)
 
 > Tablo numarası 88. SQL adı: Business Central'da `[ŞİRKET ADI$Financial Report$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Financial Report]`.
 
-> Tablodaki 36 alandan öne çıkan 11 alan listelenir.
-
 **Birincil anahtar:** `Name`
 
 **Alanlar**
@@ -2801,20 +2997,1088 @@ Mali rapor tanımları (satır ve sütun tanımlarını birleştirir)
 | Alan | Tip | Uzunluk | Açıklama | No |
 |---|---|---|---|---|
 | `Name` | Code | 10 | Ad | 2 |
+| `UseAmountsInAddCurrency` | Boolean |  | Tutarları ek raporlama para biriminde göster | 3 |
+| `PeriodType` | Enum |  | Dönem türü (0 Gün, 1 Hafta, 2 Ay, 3 Çeyrek, 4 Yıl, 5 Muhasebe dönemi); kaldırılacak | 4 |
+| `ShowLinesWithShowNo` | Boolean |  | Gösterme seçeneği Hayır olan satırları da göster | 5 |
+| `Dim1Filter` | Text | 2048 | 1. boyut süzgeci | 6 |
+| `Dim2Filter` | Text | 2048 | 2. boyut süzgeci | 7 |
+| `Dim3Filter` | Text | 2048 | 3. boyut süzgeci | 8 |
+| `Dim4Filter` | Text | 2048 | 4. boyut süzgeci | 9 |
+| `CostCenterFilter` | Text | 2048 | Maliyet merkezi süzgeci | 10 |
+| `CostObjectFilter` | Text | 2048 | Maliyet nesnesi süzgeci | 11 |
+| `CashFlowFilter` | Text | 2048 | Nakit akışı süzgeci | 12 |
+| `GLBudgetFilter` | Text | 2048 | Muhasebe bütçesi süzgeci | 13 |
+| `CostBudgetFilter` | Text | 2048 | Maliyet bütçesi süzgeci | 14 |
+| `DateFilter` | Text | 2048 | Tarih süzgeci (saklanır) | 15 |
 | `Excel Template Code` | Code | 50 | Excel şablonu kodu | 16 |
+| `NegativeAmountFormat` | Enum |  | Eksi tutar gösterimi (0 Eksi işareti, 1 Parantez); kaldırılacak | 17 |
+| `PeriodTypeDefault` | Enum |  | Varsayılan dönem türünü kullan (0 Gün, 1 Hafta, 2 Ay, 3 Çeyrek, 4 Yıl, 5 Muhasebe dönemi, 99 Varsayılan) | 18 |
+| `NegativeAmountFormatDefault` | Enum |  | Varsayılan eksi tutar gösterimini kullan (0 Eksi işareti, 1 Parantez, 100 Varsayılan) | 19 |
 | `Description` | Text | 80 | Açıklama | 50 |
 | `Financial Report Row Group` | Code | 10 | Mali raporun satır grubu | 51 |
 | `Financial Report Column Group` | Code | 10 | Mali raporun sütun grubu | 52 |
 | `Internal Description` | Text | 500 | İç açıklama | 53 |
 | `Introductory Paragraph` | Blob |  | Giriş metni | 54 |
 | `Closing Paragraph` | Blob |  | Kapanış metni | 55 |
+| `StartDateFilterFormula` | DateFormula |  | Başlangıç tarihi formülü | 56 |
+| `EndDateFilterFormula` | DateFormula |  | Bitiş tarihi formülü | 57 |
+| `DateFilterPeriodFormula` | Code | 20 | Dönem formülü | 58 |
+| `DateFilterPeriodFormulaLID` | Integer |  | Dönem formülünün yazıldığı dil (LCID) | 59 |
+| `LogoPositionDefault` | Enum |  | Varsayılan logo yerini kullan (0 Logo yok, 1 Sol, 2 Orta, 3 Sağ, 100 Varsayılan) | 60 |
+| `DimPerspective` | Code | 10 | Boyut perspektifi | 61 |
+| `Last Run by User` | DateTime |  | Son çalıştırma zamanı (bütün kullanıcılar); FlowField, SQL'de yok, kaynağı Financial Report Audit Log; kaldırılacak | 62 |
+| `CategoryCode` | Code | 20 | Rapor kategorisi kodu | 63 |
 | `Status` | Code | 10 | Durum | 64 |
 | `Status Blocked` | Boolean |  | Durum nedeniyle bloke; FlowField, SQL'de yok, kaynağı Financial Report Status | 65 |
+| `Last Run by Current User` | DateTime |  | Geçerli kullanıcının son çalıştırması; FlowField, SQL'de yok, kaynağı Financial Report Audit Log | 66 |
 | `User Security ID Filter` | Guid |  | Kullanıcının güvenlik numarası (GUID) süzgeci; FlowFilter, SQL'de yok | 100 |
 
 **İlişkiler**
 
 | Alan | Tablo | Koşul |
 |---|---|---|
+| `Excel Template Code` | [`Fin. Report Excel Template`](#fin-report-excel-template) | Code ile eşleşir; Financial Report Name = Name |
 | `Financial Report Row Group` | [`Acc. Schedule Name`](#acc-schedule-name) | Name ile eşleşir |
 | `Financial Report Column Group` | [`Column Layout Name`](#column-layout-name) | Name ile eşleşir |
+| `DimPerspective` | [`Dimension Perspective Name`](#dimension-perspective-name) | Name ile eşleşir |
+| `CategoryCode` | [`Financial Report Category`](#financial-report-category) | Code ile eşleşir |
+| `Status` | [`Financial Report Status`](#financial-report-status) | Code ile eşleşir |
+
+## G/L Transaction
+
+Muhasebe işlemlerinin (fişlerin) özeti ve oluşan hareket sayıları
+
+> Tablo numarası 57. SQL adı: Business Central'da `[ŞİRKET ADI$G_L Transaction$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$G_L Transaction]`.
+
+**Birincil anahtar:** `No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `No.` | Integer |  | Numara | 1 |
+| `G/L Register No.` | Integer |  | Genel muhasebe kayıt defteri numarası | 2 |
+| `No. of G/L Entries` | Integer |  | Muhasebe kaydı sayısı; FlowField, SQL'de yok, kaynağı G/L Entry | 5 |
+| `No. of VAT Entries` | Integer |  | KDV hareketi sayısı; FlowField, SQL'de yok, kaynağı VAT Entry | 6 |
+| `No. of Customer Ledger Entries` | Integer |  | Müşteri hareketi sayısı; FlowField, SQL'de yok, kaynağı Cust. Ledger Entry | 7 |
+| `No. of Vendor Ledger Entries` | Integer |  | Satıcı hareketi sayısı; FlowField, SQL'de yok, kaynağı Vendor Ledger Entry | 8 |
+| `No. of Employee Ledger Entries` | Integer |  | Çalışan hareketi sayısı; FlowField, SQL'de yok, kaynağı Employee Ledger Entry | 9 |
+
+## Gen. Jnl. Dim. Filter
+
+Yinelenen günlükte boyuta göre bakiye kaydının süzgeçleri
+
+> Tablo numarası 357. SQL adı: Business Central'da `[ŞİRKET ADI$Gen_ Jnl_ Dim_ Filter$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Gen_ Jnl_ Dim_ Filter]`.
+
+**Birincil anahtar:** `Journal Template Name`, `Journal Batch Name`, `Journal Line No.`, `Dimension Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Journal Template Name` | Code | 10 | Günlük şablonu adı | 1 |
+| `Journal Batch Name` | Code | 10 | Günlük grubu adı | 2 |
+| `Journal Line No.` | Integer |  | Günlük satırı numarası | 3 |
+| `Dimension Code` | Code | 20 | Boyut kodu | 4 |
+| `Dimension Value Filter` | Text | 250 | Boyut değeri süzgeci (alan, saklanır) | 5 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Journal Template Name` | [`Gen. Journal Template`](#gen-journal-template) | Name ile eşleşir |
+| `Journal Batch Name` | [`Gen. Journal Batch`](#gen-journal-batch) | Name ile eşleşir; Journal Template Name = Journal Template Name |
+| `Journal Line No.` | [`Gen. Journal Line`](#gen-journal-line) | Line No. ile eşleşir; Journal Template Name = Journal Template Name; Journal Batch Name = Journal Batch Name |
+| `Dimension Code` | [`Dimension`](#dimension) | Code ile eşleşir |
+
+## Deferral Header Archive
+
+Arşivlenen belgelerin erteleme planı başlığı
+
+> Tablo numarası 5127. SQL adı: Business Central'da `[ŞİRKET ADI$Deferral Header Archive$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Deferral Header Archive]`.
+
+**Birincil anahtar:** `Deferral Doc. Type`, `Document Type`, `Document No.`, `Doc. No. Occurrence`, `Version No.`, `Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Deferral Doc. Type` | Enum |  | Ertelemenin belge türü (0 Alış, 1 Satış, 2 Genel muhasebe) | 1 |
+| `Document Type` | Integer |  | Belge türü | 4 |
+| `Document No.` | Code | 20 | Belge numarası | 5 |
+| `Line No.` | Integer |  | Satır numarası | 6 |
+| `Deferral Code` | Code | 10 | Erteleme şablonu kodu | 7 |
+| `Amount to Defer` | Decimal |  | Ertelenecek tutar | 8 |
+| `Amount to Defer (LCY)` | Decimal |  | Ertelenecek tutar, yerel para biriminde | 9 |
+| `Calc. Method` | Enum |  | Hesaplama yöntemi (0 Doğrusal, 1 Dönemlere eşit, 2 Dönemdeki güne göre, 3 Kullanıcı tanımlı) | 10 |
+| `Start Date` | Date |  | Başlangıç tarihi | 11 |
+| `No. of Periods` | Integer |  | Dönem sayısı | 12 |
+| `Schedule Description` | Text | 100 | Plan açıklaması | 13 |
+| `Initial Amount to Defer` | Decimal |  | İlk ertelenecek tutar | 14 |
+| `Currency Code` | Code | 10 | Para birimi kodu (boş: yerel para birimi) | 15 |
+| `Version No.` | Integer |  | Sürüm numarası | 5047 |
+| `Doc. No. Occurrence` | Integer |  | Belge numarasının kaçıncı kullanımı | 5048 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Deferral Code` | [`Deferral Template`](#deferral-template) | Deferral Code ile eşleşir |
+| `Currency Code` | [`Currency`](#currency) | Code ile eşleşir |
+
+## Deferral Line Archive
+
+Arşivlenen belgelerin erteleme planı satırları
+
+> Tablo numarası 5128. SQL adı: Business Central'da `[ŞİRKET ADI$Deferral Line Archive$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Deferral Line Archive]`.
+
+**Birincil anahtar:** `Deferral Doc. Type`, `Document Type`, `Document No.`, `Doc. No. Occurrence`, `Version No.`, `Line No.`, `Posting Date`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Deferral Doc. Type` | Enum |  | Ertelemenin belge türü (0 Alış, 1 Satış, 2 Genel muhasebe) | 1 |
+| `Document Type` | Integer |  | Belge türü | 4 |
+| `Document No.` | Code | 20 | Belge numarası | 5 |
+| `Line No.` | Integer |  | Satır numarası | 6 |
+| `Posting Date` | Date |  | Kayıt (muhasebeleştirme) tarihi | 7 |
+| `Description` | Text | 100 | Açıklama | 8 |
+| `Amount` | Decimal |  | Tutar | 9 |
+| `Amount (LCY)` | Decimal |  | Tutar, yerel para biriminde | 10 |
+| `Currency Code` | Code | 10 | Para birimi kodu (boş: yerel para birimi) | 11 |
+| `Version No.` | Integer |  | Sürüm numarası | 5047 |
+| `Doc. No. Occurrence` | Integer |  | Belge numarasının kaçıncı kullanımı | 5048 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Deferral Doc. Type` | [`Deferral Header Archive`](#deferral-header-archive) | Deferral Doc. Type ile eşleşir |
+| `Document Type` | [`Deferral Header Archive`](#deferral-header-archive) | Document Type ile eşleşir |
+| `Document No.` | [`Deferral Header Archive`](#deferral-header-archive) | Document No. ile eşleşir |
+| `Line No.` | [`Deferral Header Archive`](#deferral-header-archive) | Line No. ile eşleşir |
+
+## Curr. Exch. Rate Update Setup
+
+Kurları web hizmetinden alma ayarları
+
+> Tablo numarası 1650. SQL adı: Business Central'da `[ŞİRKET ADI$Curr_ Exch_ Rate Update Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Curr_ Exch_ Rate Update Setup]`.
+
+**Birincil anahtar:** `Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Code` | Code | 20 | Kod | 1 |
+| `Description` | Text | 250 | Açıklama | 2 |
+| `Web Service URL` | Blob |  | Kur hizmetinin web adresi | 3 |
+| `Enabled` | Boolean |  | Etkin | 5 |
+| `Service Provider` | Text | 30 | Hizmet sağlayıcı | 10 |
+| `Terms of Service` | Text | 250 | Hizmet koşulları bağlantısı | 11 |
+| `Data Exch. Def Code` | Code | 20 | Veri alışverişi tanımı kodu | 20 |
+| `Log Web Requests` | Boolean |  | Web isteklerini günlüğe yaz | 21 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Data Exch. Def Code` | [`Data Exch. Def`](23-veri-entegrasyon.md#data-exch-def) | Code ile eşleşir |
+
+## Dimension Correction
+
+Kaydedilmiş muhasebe kayıtlarında boyut düzeltme işlemleri
+
+> Tablo numarası 2582. SQL adı: Business Central'da `[ŞİRKET ADI$Dimension Correction$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Dimension Correction]`.
+
+**Birincil anahtar:** `Entry No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Entry No.` | Integer |  | Kayıt numarası | 1 |
+| `Status` | Option |  | Durum (0 Taslak, 1 İşlemde, 2 Doğrulama sürüyor, 3 Başarısız, 4 Tamamlandı, 5 Geri alma sürüyor, 6 Geri alındı) | 2 |
+| `Description` | Text | 250 | Açıklama | 3 |
+| `Generated Set IDs` | Boolean |  | Boyut kümeleri üretildi | 6 |
+| `Total Updated Ledger Entries` | Integer |  | Güncellenen toplam hareket sayısı | 7 |
+| `Invalidated` | Boolean |  | Geçersiz kılındı; FlowField, SQL'de yok, kaynağı Invalidated Dim Correction | 8 |
+| `Total Selected Ledger Entries` | Integer |  | Seçilen toplam hareket sayısı | 9 |
+| `Undo Last Ledger Entry No.` | Integer |  | Geri almanın ulaştığı son hareket | 10 |
+| `Error Message` | Text | 2048 | Hata iletisi | 11 |
+| `Completed` | Boolean |  | Tamamlandı | 12 |
+| `Last Job Queue Entry ID` | Guid |  | Son iş kuyruğu kaydı | 13 |
+| `Generated Selected Entries` | Boolean |  | Seçilen hareketler hazırlandı | 14 |
+| `Validated Selected Entries` | Boolean |  | Seçilen hareketler doğrulandı | 15 |
+| `Last Updated Entry No.` | Integer |  | Güncellenen son hareket numarası | 16 |
+| `Last Validated Entry No.` | Integer |  | Doğrulanan son hareket numarası | 17 |
+| `Started Correction` | Boolean |  | Düzeltme başladı | 18 |
+| `Validation Errors Register ID` | Guid |  | Doğrulama hatalarının defter numarası | 19 |
+| `Validated At` | DateTime |  | Doğrulama zamanı | 20 |
+| `Validation Message` | Blob |  | Doğrulama iletisi | 21 |
+| `Update Analysis Views` | Boolean |  | Analiz görünümlerini de güncelle | 30 |
+| `Update Analysis Views Status` | Option |  | Analiz görünümü güncelleme durumu (0 boş, 1 İşlemde, 2 Başarısız, 3 Tamamlandı) | 31 |
+| `Update Analysis Views Error` | Blob |  | Analiz görünümü güncelleme hatası | 32 |
+| `Analysis View Update Type` | Option |  | Analiz görünümü güncelleme türü (0 boş, 1 Hepsi) | 33 |
+| `Update Analysis View Job ID` | Guid |  | Analiz görünümünü güncelleyen iş | 34 |
+
+## Dim Correction Change
+
+Boyut düzeltmesinde değişecek boyut değerleri
+
+> Tablo numarası 2581. SQL adı: Business Central'da `[ŞİRKET ADI$Dim Correction Change$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Dim Correction Change]`.
+
+**Birincil anahtar:** `Dimension Correction Entry No.`, `Dimension Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Dimension Correction Entry No.` | Integer |  | Boyut düzeltmesinin kayıt numarası | 1 |
+| `Dimension Code` | Code | 20 | Boyut kodu | 2 |
+| `Dimension Value` | Text | 100 | Eski boyut değeri | 3 |
+| `New Value` | Text | 100 | Yeni değer | 4 |
+| `New Value ID` | Integer |  | Yeni boyut değerinin numarası | 5 |
+| `Change Type` | Option |  | Değişiklik türü (0 boş, 1 Değiştir, 2 Toplama, 3 Çıkar) | 6 |
+| `Dimension Values` | Blob |  | Etkilenen boyut değerleri | 10 |
+| `Dimension Value Count` | Integer |  | Boyut değeri sayısı | 11 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Dimension Correction Entry No.` | [`Dimension Correction`](#dimension-correction) | Entry No. ile eşleşir |
+| `Dimension Code` | [`Dimension`](#dimension) | Code ile eşleşir |
+| `Dimension Value` | [`Dimension Value`](#dimension-value) | Name ile eşleşir; Dimension Code = Dimension Code |
+
+## Dim Correct Selection Criteria
+
+Boyut düzeltmesinde kayıtları seçen ölçütler
+
+> Tablo numarası 2585. SQL adı: Business Central'da `[ŞİRKET ADI$Dim Correct Selection Criteria$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Dim Correct Selection Criteria]`.
+
+**Birincil anahtar:** `Entry No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Entry No.` | Integer |  | Kayıt numarası | 1 |
+| `Dimension Correction Entry No.` | Integer |  | Boyut düzeltmesinin kayıt numarası | 2 |
+| `Selection Filter` | Blob |  | Seçim süzgeci | 3 |
+| `Filter Type` | Option |  | Seçim yöntemi (0 boş, 1 Hariç, 2 İlişkili kayıtlar, 3 Özel süzgeç, 4 Boyuta göre) | 4 |
+| `Dimension Set IDs` | Blob |  | Boyut kümesi numaraları | 5 |
+| `Last Entry No.` | Integer |  | Son işlenen kayıt numarası | 6 |
+| `Language Id` | Integer |  | Dil numarası | 7 |
+| `UTF16 Encoding` | Boolean |  | Metin UTF-16 ile saklandı | 8 |
+
+## Dim Correction Entry Log
+
+Boyut düzeltmesinin işlediği kayıt aralıkları
+
+> Tablo numarası 2583. SQL adı: Business Central'da `[ŞİRKET ADI$Dim Correction Entry Log$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Dim Correction Entry Log]`.
+
+**Birincil anahtar:** `Dimension Correction Entry No.`, `Start Entry No.`, `End Entry No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Dimension Correction Entry No.` | Integer |  | Boyut düzeltmesinin kayıt numarası | 1 |
+| `Start Entry No.` | Integer |  | İlk hareket numarası | 2 |
+| `End Entry No.` | Integer |  | Son hareket numarası | 3 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Dimension Correction Entry No.` | [`Dimension Correction`](#dimension-correction) | Entry No. ile eşleşir |
+| `Start Entry No.` | [`Dimension Correction`](#dimension-correction) | Entry No. ile eşleşir |
+| `End Entry No.` | [`Dimension Correction`](#dimension-correction) | Entry No. ile eşleşir |
+
+## Invalidated Dim Correction
+
+Sonraki düzeltmenin geçersiz kıldığı boyut düzeltmeleri
+
+> Tablo numarası 2587. SQL adı: Business Central'da `[ŞİRKET ADI$Invalidated Dim Correction$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Invalidated Dim Correction]`.
+
+**Birincil anahtar:** `Node Id`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Node Id` | Integer |  | Düğüm numarası | 1 |
+| `Parent Node Id` | Integer |  | Üst düğüm numarası | 2 |
+| `Invalidated Entry No.` | Integer |  | Geçersiz kalan düzeltme numarası | 3 |
+| `Invalidated By Entry No.` | Integer |  | Geçersiz kılan düzeltme numarası | 4 |
+
+## Dim. Value per Account
+
+Hesap bazında izin verilen boyut değerleri
+
+> Tablo numarası 356. SQL adı: Business Central'da `[ŞİRKET ADI$Dim_ Value per Account$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Dim_ Value per Account]`.
+
+**Birincil anahtar:** `Table ID`, `No.`, `Dimension Code`, `Dimension Value Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Table ID` | Integer |  | Tablo numarası | 1 |
+| `No.` | Code | 20 | Numara | 2 |
+| `Dimension Code` | Code | 20 | Boyut kodu | 3 |
+| `Dimension Value Code` | Code | 20 | Boyut değeri kodu | 4 |
+| `Dimension Value Name` | Text | 50 | Boyut değeri adı; FlowField, SQL'de yok, kaynağı Dimension Value | 6 |
+| `Dimension Value Type` | Option |  | Boyut değeri türü (0 Standart, 1 Başlık, 2 Toplam, 3 Toplam başı, 4 Toplam sonu); FlowField, SQL'de yok, kaynağı Dimension Value | 7 |
+| `Indentation` | Integer |  | Girinti düzeyi; FlowField, SQL'de yok, kaynağı Dimension Value | 8 |
+| `Allowed` | Boolean |  | Bu hesapta kullanılabilir | 10 |
+
+## Dimensions Template
+
+Kart şablonlarına bağlı varsayılan boyutlar
+
+> Tablo numarası 1302. SQL adı: Business Central'da `[ŞİRKET ADI$Dimensions Template$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Dimensions Template]`.
+
+**Birincil anahtar:** `Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Code` | Code | 10 | Kod | 1 |
+| `Dimension Code` | Code | 20 | Boyut kodu | 3 |
+| `Dimension Value Code` | Code | 20 | Boyut değeri kodu | 4 |
+| `Value Posting` | Enum |  | Boyut değeri zorunluluk kuralı (0 boş, 1 Kod zorunlu, 2 Aynı kod, 3 Kod girilemez) | 5 |
+| `Description` | Text | 100 | Açıklama | 50 |
+| `Table Id` | Integer |  | Tablo numarası | 51 |
+| `Master Record Template Code` | Code | 10 | Ana kayıt şablonu kodu | 52 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Dimension Code` | [`Dimension`](#dimension) | Code ile eşleşir |
+| `Dimension Value Code` | [`Dimension Value`](#dimension-value) | Code ile eşleşir; Dimension Code = Dimension Code |
+
+## Change Global Dim. Header
+
+Genel boyut değiştirme işinin ayarları
+
+> Tablo numarası 484. SQL adı: Business Central'da `[ŞİRKET ADI$Change Global Dim_ Header$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Change Global Dim_ Header]`.
+
+**Birincil anahtar:** `Primary Key`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Primary Key` | Code | 10 | Birincil anahtar (tabloda tek satır vardır, değeri boştur) | 1 |
+| `Old Global Dimension 1 Code` | Code | 20 | Eski 1. genel boyut kodu | 2 |
+| `Old Global Dimension 2 Code` | Code | 20 | Eski 2. genel boyut kodu | 3 |
+| `Global Dimension 1 Code` | Code | 20 | 1. genel boyut değeri kodu | 4 |
+| `Global Dimension 2 Code` | Code | 20 | 2. genel boyut değeri kodu | 5 |
+| `Parallel Processing` | Boolean |  | Paralel çalıştır | 6 |
+| `Change Type 1` | Option |  | 1. boyutta yapılacak değişiklik (0 Yok, 1 Boş, 2 Değiştir, 3 Yeni) | 7 |
+| `Change Type 2` | Option |  | 2. boyutta yapılacak değişiklik (0 Yok, 1 Boş, 2 Değiştir, 3 Yeni) | 8 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Old Global Dimension 1 Code` | [`Dimension`](#dimension) | Code ile eşleşir |
+| `Old Global Dimension 2 Code` | [`Dimension`](#dimension) | Code ile eşleşir |
+| `Global Dimension 1 Code` | [`Dimension`](#dimension) | Code ile eşleşir |
+| `Global Dimension 2 Code` | [`Dimension`](#dimension) | Code ile eşleşir |
+
+## Change Global Dim. Log Entry
+
+Genel boyut değiştirme işinin tablo bazında ilerlemesi
+
+> Tablo numarası 483. SQL adı: Business Central'da `[ŞİRKET ADI$Change Global Dim_ Log Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Change Global Dim_ Log Entry]`.
+
+**Birincil anahtar:** `Table ID`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Table ID` | Integer |  | Tablo numarası | 1 |
+| `Table Name` | Text | 50 | Tablo adı | 2 |
+| `Total Records` | Integer |  | Toplam kayıt sayısı | 3 |
+| `Completed Records` | Integer |  | İşlenen kayıt sayısı | 4 |
+| `Progress` | Decimal |  | İlerleme (%) | 5 |
+| `Status` | Option |  | Durum (0 boş, 1 Zamanlandı, 2 Sürüyor, 3 Tamamlandı, 4 Eksik) | 6 |
+| `Task ID` | Guid |  | Zamanlanmış görev kimliği | 7 |
+| `Session ID` | Integer |  | Oturum numarası | 8 |
+| `Change Type 1` | Option |  | 1. boyutta yapılacak değişiklik (0 Yok, 1 Boş, 2 Değiştir, 3 Yeni) | 9 |
+| `Change Type 2` | Option |  | 2. boyutta yapılacak değişiklik (0 Yok, 1 Boş, 2 Değiştir, 3 Yeni) | 10 |
+| `Global Dim.1 Field No.` | Integer |  | Tabloda 1. genel boyutun alan numarası | 11 |
+| `Global Dim.2 Field No.` | Integer |  | Tabloda 2. genel boyutun alan numarası | 12 |
+| `Dim. Set ID Field No.` | Integer |  | Tabloda boyut kümesinin alan numarası | 13 |
+| `Primary Key Field No.` | Integer |  | Birincil anahtarın alan numarası | 14 |
+| `Parent Table ID` | Integer |  | Üst tablo numarası | 15 |
+| `Is Parent Table` | Boolean |  | Üst tablo mu | 16 |
+| `Earliest Start Date/Time` | DateTime |  | En erken başlama zamanı | 17 |
+| `Remaining Duration` | Duration |  | Kalan süre | 18 |
+| `Server Instance ID` | Integer |  | Sunucu örneği numarası | 19 |
+
+## Date Compr. Register
+
+Tarih sıkıştırma çalıştırmaları
+
+> Tablo numarası 87. SQL adı: Business Central'da `[ŞİRKET ADI$Date Compr_ Register$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Date Compr_ Register]`.
+
+**Birincil anahtar:** `No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `No.` | Integer |  | Numara | 1 |
+| `Creation Date` | Date |  | Oluşturma tarihi | 2 |
+| `Table Caption` | Text | 250 | Tablo adı; FlowField, SQL'de yok, kaynağı AllObjWithCaption | 3 |
+| `Period Length` | Option |  | Dönem uzunluğu (0 Gün, 1 Hafta, 2 Ay, 3 Çeyrek, 4 Yıl, 5 Dönem) | 4 |
+| `Ending Date` | Date |  | Bitiş tarihi | 5 |
+| `No. of New Records` | Integer |  | Oluşan yeni kayıt sayısı | 6 |
+| `No. Records Deleted` | Integer |  | Silinen kayıt sayısı | 7 |
+| `User ID` | Code | 50 | Kullanıcı | 8 |
+| `Filter` | Text | 250 | Süzgeç | 9 |
+| `Starting Date` | Date |  | Başlangıç tarihi | 10 |
+| `Table ID` | Integer |  | Tablo numarası | 11 |
+| `Register No.` | Integer |  | Kayıt defteri numarası | 12 |
+| `Source Code` | Code | 10 | Kaynak kodu | 13 |
+| `Retain Field Contents` | Text | 80 | Korunan alan içerikleri | 14 |
+| `Retain Totals` | Text | 80 | Korunan toplamlar | 15 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
+| `Register No.` | [`G/L Register`](#gl-register) | No. ile eşleşir; Table ID = 17 iken |
+| `Register No.` | [`Item Register`](08-stok.md#item-register) | No. ile eşleşir; Table ID = 32 iken |
+| `Register No.` | [`Resource Register`](12-proje-kaynak.md#resource-register) | No. ile eşleşir; Table ID = 203 iken |
+| `Register No.` | [`Job Register`](12-proje-kaynak.md#job-register) | No. ile eşleşir; Table ID = 169 iken |
+| `Register No.` | [`FA Register`](13-duran-varlik.md#fa-register) | No. ile eşleşir; Table ID = 5601 iken |
+| `Register No.` | [`Insurance Register`](13-duran-varlik.md#insurance-register) | No. ile eşleşir; Table ID = 5629 iken |
+| `Register No.` | [`Warehouse Register`](09-depo.md#warehouse-register) | No. ile eşleşir; Table ID = 7312 iken |
+| `Source Code` | [`Source Code`](20-genel.md#source-code) | Code ile eşleşir |
+
+## Dimension Perspective Name
+
+Mali raporlar için boyut perspektifleri
+
+> Tablo numarası 8363. SQL adı: Business Central'da `[ŞİRKET ADI$Dimension Perspective Name$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Dimension Perspective Name]`.
+
+**Birincil anahtar:** `Name`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Name` | Code | 10 | Ad | 1 |
+| `Description` | Text | 100 | Açıklama | 2 |
+| `Internal Description` | Text | 250 | İç açıklama | 3 |
+| `Perspective Type` | Enum |  | Perspektif türü (0 Özel, 1 1. boyut, 2 2. boyut, 3 3. boyut, 4 4. boyut, 5 5. boyut, 6 6. boyut, 7 7. boyut, 8 8. boyut, 9 İş birimi) | 4 |
+| `Analysis View Name` | Code | 10 | Analiz görünümü adı | 5 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Analysis View Name` | [`Analysis View`](#analysis-view) | Code ile eşleşir |
+
+## Dimension Perspective Line
+
+Boyut perspektifinin satırları
+
+> Tablo numarası 8364. SQL adı: Business Central'da `[ŞİRKET ADI$Dimension Perspective Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Dimension Perspective Line]`.
+
+**Birincil anahtar:** `Name`, `Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Name` | Code | 10 | Ad | 1 |
+| `Line No.` | Integer |  | Satır numarası | 2 |
+| `Perspective Header` | Text | 30 | Perspektif başlığı | 4 |
+| `Business Unit Totaling` | Text | 80 | İş birimi toplamı | 7 |
+| `Dimension 1 Totaling` | Text | 80 | 1. boyut toplamı | 8 |
+| `Dimension 2 Totaling` | Text | 80 | 2. boyut toplamı | 9 |
+| `Dimension 3 Totaling` | Text | 80 | 3. boyut toplamı | 10 |
+| `Dimension 4 Totaling` | Text | 80 | 4. boyut toplamı | 11 |
+| `Dimension 5 Totaling` | Text | 80 | 5. boyut toplamı | 12 |
+| `Dimension 6 Totaling` | Text | 80 | 6. boyut toplamı | 13 |
+| `Dimension 7 Totaling` | Text | 80 | 7. boyut toplamı | 14 |
+| `Dimension 8 Totaling` | Text | 80 | 8. boyut toplamı | 15 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Name` | [`Dimension Perspective Name`](#dimension-perspective-name) | Name ile eşleşir |
+| `Business Unit Totaling` | [`Business Unit`](19-sirketler-arasi.md#business-unit) | Code ile eşleşir |
+
+## Financial Report Category
+
+Mali rapor kategorileri
+
+> Tablo numarası 8391. SQL adı: Business Central'da `[ŞİRKET ADI$Financial Report Category$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Financial Report Category]`.
+
+**Birincil anahtar:** `Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Code` | Code | 20 | Kod | 1 |
+| `Name` | Text | 100 | Ad | 2 |
+| `Description` | Text | 250 | Açıklama | 3 |
+
+## Financial Report Status
+
+Mali rapor durumları
+
+> Tablo numarası 8395. SQL adı: Business Central'da `[ŞİRKET ADI$Financial Report Status$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Financial Report Status]`.
+
+**Birincil anahtar:** `Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Code` | Code | 10 | Kod | 1 |
+| `Name` | Text | 50 | Ad | 2 |
+| `Description` | Text | 100 | Açıklama | 3 |
+| `Blocked` | Boolean |  | Bloke | 4 |
+
+## Financial Report Schedule
+
+Mali raporların zamanlanmış gönderimi
+
+> Tablo numarası 8360. SQL adı: Business Central'da `[ŞİRKET ADI$Financial Report Schedule$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Financial Report Schedule]`.
+
+**Birincil anahtar:** `Financial Report Name`, `Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Financial Report Name` | Code | 10 | Mali rapor adı | 1 |
+| `Code` | Code | 20 | Kod | 2 |
+| `Description` | Text | 100 | Açıklama | 3 |
+| `Export to Excel` | Boolean |  | Excel'e aktar | 4 |
+| `Export to PDF` | Boolean |  | PDF'e aktar | 5 |
+| `Excel Template Code` | Code | 20 | Excel şablonu kodu | 6 |
+| `Send Email` | Boolean |  | E-posta gönder | 7 |
+| `Next Run Date/Time` | DateTime |  | Sonraki çalışma zamanı | 8 |
+| `Recurrence Run Date Formula` | DateFormula |  | Yineleme tarihi formülü | 9 |
+| `Expiration Date/Time` | DateTime |  | Bitiş zamanı sınırı | 10 |
+| `Report Filters` | Blob |  | Rapor süzgeçleri | 11 |
+| `Report Parameters` | Blob |  | Rapor parametreleri | 12 |
+| `Financial Report Row Group` | Code | 10 | Mali raporun satır grubu | 13 |
+| `Financial Report Column Group` | Code | 10 | Mali raporun sütun grubu | 14 |
+| `Start Date Filter Formula` | DateFormula |  | Başlangıç tarihi formülü | 15 |
+| `End Date Filter Formula` | DateFormula |  | Bitiş tarihi formülü | 16 |
+| `Date Filter Period Formula` | Code | 20 | Dönem formülü | 17 |
+| `Date Filter Period Formula LID` | Integer |  | Dönem formülünün yazıldığı dil (LCID) | 18 |
+| `No. of Recipients` | Integer |  | Alıcı sayısı; FlowField, SQL'de yok, kaynağı Financial Report Recipient | 19 |
+| `Custom Filters` | Boolean |  | Özel süzgeç var | 20 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Financial Report Name` | [`Financial Report`](#financial-report) | Name ile eşleşir |
+| `Excel Template Code` | [`Fin. Report Excel Template`](#fin-report-excel-template) | Code ile eşleşir; Financial Report Name = Financial Report Name |
+| `Financial Report Row Group` | [`Acc. Schedule Name`](#acc-schedule-name) | Name ile eşleşir |
+| `Financial Report Column Group` | [`Column Layout Name`](#column-layout-name) | Name ile eşleşir |
+
+## Financial Report Recipient
+
+Zamanlanmış mali raporun alıcıları
+
+> Tablo numarası 8362. SQL adı: Business Central'da `[ŞİRKET ADI$Financial Report Recipient$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Financial Report Recipient]`.
+
+**Birincil anahtar:** `Financial Report Name`, `Financial Report Schedule Code`, `User ID`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Financial Report Name` | Code | 10 | Mali rapor adı | 1 |
+| `Financial Report Schedule Code` | Code | 20 | Mali rapor zamanlama kodu | 2 |
+| `User ID` | Text | 65 | Kullanıcı | 3 |
+| `User Full Name` | Text | 100 | Kullanıcının tam adı; FlowField, SQL'de yok, kaynağı User | 4 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Financial Report Name` | [`Financial Report`](#financial-report) | Name ile eşleşir |
+| `Financial Report Schedule Code` | [`Financial Report Schedule`](#financial-report-schedule) | Code ile eşleşir; Financial Report Name = Financial Report Name |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
+
+## Financial Report Export Log
+
+Gönderilen mali raporların günlüğü
+
+> Tablo numarası 8361. SQL adı: Business Central'da `[ŞİRKET ADI$Financial Report Export Log$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Financial Report Export Log]`.
+
+**Birincil anahtar:** `Entry No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Entry No.` | Integer |  | Kayıt numarası | 1 |
+| `Financial Report Name` | Code | 10 | Mali rapor adı | 2 |
+| `Financial Report Schedule Code` | Code | 20 | Mali rapor zamanlama kodu | 3 |
+| `Start Date/Time` | DateTime |  | Başlangıç zamanı | 4 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Financial Report Name` | [`Financial Report`](#financial-report) | Name ile eşleşir |
+| `Financial Report Schedule Code` | [`Financial Report Schedule`](#financial-report-schedule) | Code ile eşleşir; Financial Report Name = Financial Report Name |
+
+## Financial Report Audit Log
+
+Mali raporların kim tarafından ne zaman çalıştırıldığı
+
+> Tablo numarası 8390. SQL adı: Business Central'da `[ŞİRKET ADI$Financial Report Audit Log$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Financial Report Audit Log]`.
+
+**Birincil anahtar:** `Entry No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Entry No.` | Integer |  | Kayıt numarası | 1 |
+| `Report Name` | Code | 10 | Raporun adı | 2 |
+| `Report Description` | Text | 80 | Raporun açıklaması; FlowField, SQL'de yok, kaynağı Financial Report | 3 |
+| `User` | Code | 50 | Kullanıcı | 4 |
+| `Format` | Enum |  | Biçim (0 Görüntüleme, 1 PDF, 2 Excel) | 5 |
+| `Scheduled` | Boolean |  | Zamanlandı | 6 |
+| `Run at Date (UTC)` | Date |  | Çalıştırma tarihi (UTC) | 7 |
+| `Run at Time (UTC)` | Time |  | Çalıştırma saati (UTC) | 8 |
+| `Date Filter Type` | Enum |  | Tarih süzgeci türü (0 Boş, 1 Son 30 gün, 2 Yıl başından bugüne); FlowFilter, SQL'de yok | 100 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Report Name` | [`Financial Report`](#financial-report) | Name ile eşleşir |
+| `User` | [`User`](30-platform.md#user) | User Name ile eşleşir |
+
+## Fin. Report Excel Template
+
+Mali raporların Excel şablonları
+
+> Tablo numarası 764. SQL adı: Business Central'da `[ŞİRKET ADI$Fin_ Report Excel Template$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Fin_ Report Excel Template]`.
+
+**Birincil anahtar:** `Financial Report Name`, `Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Financial Report Name` | Code | 10 | Mali rapor adı | 1 |
+| `Code` | Code | 50 | Kod | 2 |
+| `Description` | Text | 100 | Açıklama | 3 |
+| `Template` | Blob |  | Şablon | 4 |
+| `File Name` | Text | 250 | Dosya adı | 5 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Financial Report Name` | [`Financial Report`](#financial-report) | Name ile eşleşir |
+
+## Financial Report Package
+
+Birlikte gönderilen mali rapor paketleri
+
+> Tablo numarası 8371. SQL adı: Business Central'da `[ŞİRKET ADI$Financial Report Package$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Financial Report Package]`.
+
+**Birincil anahtar:** `Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Code` | Code | 20 | Kod | 1 |
+| `Description` | Text | 100 | Açıklama | 2 |
+| `InternalDescription` | Text | 500 | İç açıklama | 3 |
+| `No. of Schedules` | Integer |  | Zamanlama sayısı; FlowField, SQL'de yok, kaynağı Fin. Report Package Schedule | 4 |
+
+## Fin. Report Package Report
+
+Paketteki mali raporlar
+
+> Tablo numarası 8372. SQL adı: Business Central'da `[ŞİRKET ADI$Fin_ Report Package Report$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Fin_ Report Package Report]`.
+
+**Birincil anahtar:** `Package Code`, `Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Package Code` | Code | 20 | Paket kodu | 1 |
+| `Line No.` | Integer |  | Satır numarası | 2 |
+| `Financial Report Name` | Code | 10 | Mali rapor adı | 3 |
+| `Start Date Filter Formula` | DateFormula |  | Başlangıç tarihi formülü | 4 |
+| `End Date Filter Formula` | DateFormula |  | Bitiş tarihi formülü | 5 |
+| `Report Parameters` | Blob |  | Rapor parametreleri | 6 |
+| `Date Filter Period Formula` | Code | 20 | Dönem formülü | 7 |
+| `Date Filter Period Formula LID` | Integer |  | Dönem formülünün yazıldığı dil (LCID) | 8 |
+| `Custom Filters` | Boolean |  | Özel süzgeç var | 9 |
+| `Report Filters` | Blob |  | Rapor süzgeçleri | 10 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Package Code` | [`Financial Report Package`](#financial-report-package) | Code ile eşleşir |
+| `Financial Report Name` | [`Financial Report`](#financial-report) | Name ile eşleşir |
+
+## Fin. Report Package Schedule
+
+Mali rapor paketinin gönderim zamanlaması
+
+> Tablo numarası 8373. SQL adı: Business Central'da `[ŞİRKET ADI$Fin_ Report Package Schedule$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Fin_ Report Package Schedule]`.
+
+**Birincil anahtar:** `Package Code`, `Schedule Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Package Code` | Code | 20 | Paket kodu | 1 |
+| `Schedule Code` | Code | 20 | Zamanlama kodu | 2 |
+| `Name` | Text | 100 | Ad | 3 |
+| `Send Email` | Boolean |  | E-posta gönder | 4 |
+| `Next Run Date/Time` | DateTime |  | Sonraki çalışma zamanı | 5 |
+| `Recurrence Run Date Formula` | DateFormula |  | Yineleme tarihi formülü | 6 |
+| `Expiration Date/Time` | DateTime |  | Bitiş zamanı sınırı | 7 |
+| `No. of Recipients` | Integer |  | Alıcı sayısı; FlowField, SQL'de yok, kaynağı Fin. Report Package Recipient | 8 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Package Code` | [`Financial Report Package`](#financial-report-package) | Code ile eşleşir |
+
+## Fin. Report Package Recipient
+
+Mali rapor paketinin alıcıları
+
+> Tablo numarası 8374. SQL adı: Business Central'da `[ŞİRKET ADI$Fin_ Report Package Recipient$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Fin_ Report Package Recipient]`.
+
+**Birincil anahtar:** `Package Code`, `Schedule Code`, `User ID`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Package Code` | Code | 20 | Paket kodu | 1 |
+| `Schedule Code` | Code | 20 | Zamanlama kodu | 2 |
+| `User ID` | Text | 50 | Kullanıcı | 3 |
+| `User Full Name` | Text | 80 | Kullanıcının tam adı; FlowField, SQL'de yok, kaynağı User | 4 |
+| `User Email` | Text | 100 | Kullanıcının e-postası; FlowField, SQL'de yok, kaynağı User Setup | 5 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Package Code` | [`Fin. Report Package Schedule`](#fin-report-package-schedule) | Package Code ile eşleşir |
+| `Schedule Code` | [`Fin. Report Package Schedule`](#fin-report-package-schedule) | Schedule Code ile eşleşir; Package Code = Package Code |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
+
+## Acc. Sched. KPI Web Srv. Setup
+
+Mali göstergeleri web servisiyle yayımlama ayarları
+
+> Tablo numarası 135. SQL adı: Business Central'da `[ŞİRKET ADI$Acc_ Sched_ KPI Web Srv_ Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Acc_ Sched_ KPI Web Srv_ Setup]`.
+
+**Birincil anahtar:** `Primary Key`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Primary Key` | Code | 10 | Birincil anahtar (tabloda tek satır vardır, değeri boştur) | 1 |
+| `Forecasted Values Start` | Option |  | Tahmin değerlerinin başladığı yer (0 Son kapalı dönemden sonra, 1 Bugünden sonra) | 2 |
+| `G/L Budget Name` | Code | 10 | Muhasebe bütçesi adı | 3 |
+| `Period` | Option |  | Dönem uzunluğu (0 Mali yıl, son kilitli döneme kadar, 1 Bu mali yıl, 2 Bu takvim yılı, 3 Bu çeyrek, 4 Bu ay, 5 Bugün, 6 Bu dönem, 7 Son kilitli dönem, 8 Bu mali yıl ve önceki 3 yıl) | 4 |
+| `View By` | Option |  | Görünüm dönemi (0 Gün, 1 Hafta, 2 Ay, 3 Çeyrek, 4 Yıl, 5 Dönem) | 5 |
+| `Web Service Name` | Text | 240 | Web servisi adı | 6 |
+| `Published` | Boolean |  | Yayımlandı; FlowField, SQL'de yok, kaynağı Web Service | 7 |
+| `Data Last Updated` | DateTime |  | Verinin güncellendiği zaman | 8 |
+| `Last G/L Entry Included` | Integer |  | Hesaba katılan son muhasebe kaydı | 9 |
+| `Data Time To Live (hours)` | Integer |  | Verinin geçerlilik süresi (saat) | 10 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `G/L Budget Name` | [`G/L Budget Name`](#gl-budget-name) | Name ile eşleşir |
+
+## Acc. Sched. KPI Web Srv. Line
+
+Web servisiyle yayımlanan satır tanımları
+
+> Tablo numarası 136. SQL adı: Business Central'da `[ŞİRKET ADI$Acc_ Sched_ KPI Web Srv_ Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Acc_ Sched_ KPI Web Srv_ Line]`.
+
+**Birincil anahtar:** `Acc. Schedule Name`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Acc. Schedule Name` | Code | 10 | Satır tanımı adı | 1 |
+| `Acc. Schedule Description` | Text | 80 | Satır tanımı açıklaması; FlowField, SQL'de yok, kaynağı Acc. Schedule Name | 2 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Acc. Schedule Name` | [`Acc. Schedule Name`](#acc-schedule-name) | Name ile eşleşir |
+
+## Account Schedules Chart Setup
+
+Mali rapor grafiklerinin kullanıcı ayarları
+
+> Tablo numarası 762. SQL adı: Business Central'da `[ŞİRKET ADI$Account Schedules Chart Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Account Schedules Chart Setup]`.
+
+**Birincil anahtar:** `User ID`, `Name`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `User ID` | Text | 132 | Kullanıcı | 1 |
+| `Name` | Text | 30 | Ad | 2 |
+| `Description` | Text | 250 | Açıklama | 3 |
+| `Account Schedule Name` | Code | 10 | Satır tanımı adı | 10 |
+| `Column Layout Name` | Code | 10 | Sütun tanımı adı | 20 |
+| `Base X-Axis on` | Option |  | Yatay eksende ne gösterilsin (0 Dönem, 1 Rapor satırı, 2 Rapor sütunu) | 30 |
+| `Start Date` | Date |  | Başlangıç tarihi | 31 |
+| `End Date` | Date |  | Bitiş tarihi | 32 |
+| `Period Length` | Option |  | Dönem uzunluğu (0 Gün, 1 Hafta, 2 Ay, 3 Çeyrek, 4 Yıl) | 41 |
+| `No. of Periods` | Integer |  | Dönem sayısı | 42 |
+| `Last Viewed` | Boolean |  | Son görüntülenen grafik | 50 |
+| `Look Ahead` | Boolean |  | İleriye bak | 51 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Account Schedule Name` | [`Acc. Schedule Name`](#acc-schedule-name) | Name ile eşleşir |
+| `Column Layout Name` | [`Column Layout Name`](#column-layout-name) | Name ile eşleşir |
+
+## Acc. Sched. Chart Setup Line
+
+Mali rapor grafiğinin ölçüleri
+
+> Tablo numarası 763. SQL adı: Business Central'da `[ŞİRKET ADI$Acc_ Sched_ Chart Setup Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Acc_ Sched_ Chart Setup Line]`.
+
+**Birincil anahtar:** `User ID`, `Name`, `Account Schedule Line No.`, `Column Layout Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `User ID` | Text | 132 | Kullanıcı | 1 |
+| `Name` | Text | 30 | Ad | 2 |
+| `Account Schedule Name` | Code | 10 | Satır tanımı adı | 3 |
+| `Account Schedule Line No.` | Integer |  | Satır tanımının satır numarası | 4 |
+| `Column Layout Name` | Code | 10 | Sütun tanımı adı | 5 |
+| `Column Layout Line No.` | Integer |  | Sütun tanımının satır numarası | 6 |
+| `Original Measure Name` | Text | 111 | Ölçünün ilk adı | 10 |
+| `Measure Name` | Text | 111 | Ölçü adı | 15 |
+| `Measure Value` | Text | 30 | Ölçü değeri | 20 |
+| `Chart Type` | Enum |  | Grafik türü (0 boş, 1 Satır, 2 Basamaklı çizgi, 3 Sütun, 4 Yığılmış sütun) | 40 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `User ID` | [`Account Schedules Chart Setup`](#account-schedules-chart-setup) | User ID ile eşleşir; Name = Name |
+| `Name` | [`Account Schedules Chart Setup`](#account-schedules-chart-setup) | Name ile eşleşir; User ID = User ID |
+| `Account Schedule Name` | [`Acc. Schedule Name`](#acc-schedule-name) | Name ile eşleşir |
+| `Account Schedule Line No.` | [`Acc. Schedule Line`](#acc-schedule-line) | Line No. ile eşleşir; Schedule Name = Account Schedule Name |
+| `Column Layout Name` | [`Column Layout Name`](#column-layout-name) | Name ile eşleşir |
+| `Column Layout Line No.` | [`Column Layout`](#column-layout) | Line No. ile eşleşir; Column Layout Name = Column Layout Name |
+
+## Spend Request
+
+Harcama talepleri (kayıttan önce onaylanan harcamalar)
+
+> Tablo numarası 6840. SQL adı: Business Central'da `[ŞİRKET ADI$Spend Request$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Spend Request]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Expense Agent `$66efe10c-8033-403b-a86d-77c0887178ba`.
+
+**Birincil anahtar:** `No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `No.` | Code | 20 | Numara | 1 |
+| `Document Type` | Enum |  | Belge türü (0 boş, 6900 Seyahat talebi) | 2 |
+| `Requested By` | Code | 20 | Talep eden | 3 |
+| `Status` | Enum |  | Durum (0 Açık, 1 Gönderildi, 2 Onaylandı, 3 Reddedildi, 4 Kapandı) | 6 |
+| `G/L Account No.` | Code | 20 | Ana hesap numarası | 7 |
+| `Purpose` | Text | 1000 | Harcamanın amacı | 8 |
+| `Currency Code` | Code | 10 | Para birimi kodu (boş: yerel para birimi) | 9 |
+| `Total Expected Amount` | Decimal |  | Beklenen toplam tutar | 10 |
+| `Currency Exchange Rate` | Decimal |  | Döviz kuru | 11 |
+| `Total Expected Amount (LCY)` | Decimal |  | Beklenen toplam tutar, yerel para biriminde | 12 |
+| `Expected Start Date` | Date |  | Beklenen başlangıç tarihi | 13 |
+| `Expected End Date` | Date |  | Beklenen bitiş tarihi | 14 |
+| `Approved/Rejected by User ID` | Guid |  | Onaylayan veya reddeden kullanıcı | 15 |
+| `Approved/Rejected by User Name` | Code | 50 | Onaylayan veya reddeden kullanıcının adı | 16 |
+| `Approved/Rejected At` | DateTime |  | Onay veya ret zamanı | 17 |
+| `Closed At` | DateTime |  | Kapanma zamanı | 18 |
+| `Closed By Document No.` | Code | 20 | Kapatan belge numarası | 19 |
+| `Total Spent Amount (LCY)` | Decimal |  | Harcanan toplam tutar, yerel para biriminde; FlowField, SQL'de yok, kaynağı Spend Request To G/L Link | 20 |
+| `Total Line Amount (LCY)` | Decimal |  | Satırların toplam tutarı, yerel para biriminde; FlowField, SQL'de yok, kaynağı Spend Request Detail | 21 |
+| `Shortcut Dimension 1 Code` | Code | 20 | 1. kısayol boyutu değeri kodu | 29 |
+| `Shortcut Dimension 2 Code` | Code | 20 | 2. kısayol boyutu değeri kodu | 30 |
+| `Dimension Set ID` | Integer |  | Boyut kümesi numarası | 480 |
+| `Requested For` | Code | 20 | Kimin için istendi; Expense Agent eklentisi | 6900 |
+| `Business Justification` | Text | 2048 | İş gerekçesi; Expense Agent eklentisi | 6901 |
+| `Travel Policy Acknowledgment` | Boolean |  | Seyahat kuralları onayı; Expense Agent eklentisi | 6902 |
+| `International Travel` | Boolean |  | Yurt dışı seyahat; Expense Agent eklentisi | 6903 |
+| `Origin Country/Region Code` | Code | 10 | Menşe ülke/bölge kodu; Expense Agent eklentisi | 6904 |
+| `Dest. Country/Region Code` | Code | 10 | Varış ülkesi/bölgesi kodu; Expense Agent eklentisi | 6905 |
+| `Expense Location` | Code | 20 | Masraf yeri; Expense Agent eklentisi | 6908 |
+| `Requested For Name` | Text | 100 | Kimin için istendiği (ad); FlowField, SQL'de yok, kaynağı Expense User; Expense Agent eklentisi | 6910 |
+| `Actual Start Date and Time` | DateTime |  | Gerçekleşen başlangıç tarihi ve saati; Expense Agent eklentisi | 6911 |
+| `Actual End Date and Time` | DateTime |  | Gerçekleşen bitiş tarihi ve saati; Expense Agent eklentisi | 6912 |
+| `Submitted By Expense User No.` | Code | 20 | Gönderen masraf kullanıcısının numarası; Expense Agent eklentisi | 6914 |
+| `Submitted At` | DateTime |  | Gönderilme zamanı; Expense Agent eklentisi | 6915 |
+| `Approval Expense User No.` | Code | 20 | Onaylayan masraf kullanıcısının numarası; Expense Agent eklentisi | 6916 |
+| `Rejection Reason` | Text | 2048 | Ret nedeni; Expense Agent eklentisi | 6917 |
+| `Approval Expense User Name` | Text | 100 | Onaylayan masraf kullanıcısının adı; FlowField, SQL'de yok, kaynağı Expense User; Expense Agent eklentisi | 6920 |
+| `Submitter Comment` | Text | 2048 | Gönderenin yorumu; Expense Agent eklentisi | 6921 |
+| `Approver Expense User No.` | Code | 20 | Onaylayacak masraf kullanıcısı numarası; Expense Agent eklentisi | 6922 |
+| `Alternate Approver No.` | Code | 20 | Yedek onaylayan numarası; Expense Agent eklentisi | 6924 |
+| `Alternate Approver Name` | Text | 100 | Yedek onaylayanın adı; FlowField, SQL'de yok, kaynağı Expense User; Expense Agent eklentisi | 6925 |
+| `Primary Approver No.` | Code | 20 | Asıl onaylayanın numarası; Expense Agent eklentisi | 6926 |
+| `Start Time Zone` | Text | 180 | Başlangıç saat dilimi; Expense Agent eklentisi | 6927 |
+| `End Time Zone` | Text | 180 | Bitiş saat dilimi; Expense Agent eklentisi | 6928 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Requested By` | [`Employee`](14-insan-kaynaklari.md#employee) | No. ile eşleşir |
+| `G/L Account No.` | [`G/L Account`](#gl-account) | No. ile eşleşir |
+| `Currency Code` | [`Currency`](#currency) | Code ile eşleşir |
+| `Approved/Rejected by User ID` | [`User`](30-platform.md#user) | User Security ID ile eşleşir |
+| `Shortcut Dimension 1 Code` | [`Dimension Value`](#dimension-value) | Code ile eşleşir; Global Dimension No. = 1 |
+| `Shortcut Dimension 2 Code` | [`Dimension Value`](#dimension-value) | Code ile eşleşir; Global Dimension No. = 2 |
+| `Dimension Set ID` | [`Dimension Set Entry`](#dimension-set-entry) | Dimension Set ID ile eşleşir |
+| `Requested For` | [`Expense User`](28-masraf.md#expense-user) | No. ile eşleşir |
+| `Origin Country/Region Code` | [`Country/Region`](20-genel.md#countryregion) | Code ile eşleşir |
+| `Dest. Country/Region Code` | [`Country/Region`](20-genel.md#countryregion) | Code ile eşleşir |
+| `Expense Location` | [`Expense Location`](28-masraf.md#expense-location) | No. ile eşleşir |
+| `Submitted By Expense User No.` | [`Expense User`](28-masraf.md#expense-user) | No. ile eşleşir |
+| `Approval Expense User No.` | [`Expense User`](28-masraf.md#expense-user) | No. ile eşleşir |
+| `Approver Expense User No.` | [`Expense User`](28-masraf.md#expense-user) | No. ile eşleşir |
+| `Alternate Approver No.` | [`Expense User`](28-masraf.md#expense-user) | No. ile eşleşir |
+| `Primary Approver No.` | [`Expense User`](28-masraf.md#expense-user) | No. ile eşleşir |
+
+## Spend Request Detail
+
+Harcama talebinin satırları
+
+> Tablo numarası 6841. SQL adı: Business Central'da `[ŞİRKET ADI$Spend Request Detail$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Spend Request Detail]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Expense Agent `$66efe10c-8033-403b-a86d-77c0887178ba`.
+
+**Birincil anahtar:** `Spend Request No.`, `Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Spend Request No.` | Code | 20 | Harcama talebi numarası | 1 |
+| `Line No.` | Integer |  | Satır numarası | 3 |
+| `Description` | Text | 100 | Açıklama | 4 |
+| `Currency Code` | Code | 10 | Para birimi kodu (boş: yerel para birimi) | 5 |
+| `Expected Amount` | Decimal |  | Beklenen tutar | 6 |
+| `Currency Exchange Rate` | Decimal |  | Döviz kuru | 7 |
+| `Expected Amount (LCY)` | Decimal |  | Beklenen tutar, yerel para biriminde | 8 |
+| `G/L Account No.` | Code | 20 | Ana hesap numarası | 10 |
+| `Type` | Enum |  | Tür; Expense Agent eklentisi | 6900 |
+| `Expense Category Code` | Code | 20 | Masraf kategorisi kodu; Expense Agent eklentisi | 6901 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Spend Request No.` | [`Spend Request`](#spend-request) | No. ile eşleşir |
+| `Currency Code` | [`Currency`](#currency) | Code ile eşleşir |
+| `G/L Account No.` | [`G/L Account`](#gl-account) | No. ile eşleşir |
+| `Expense Category Code` | [`Expense Category`](28-masraf.md#expense-category) | Code ile eşleşir |
+
+## Spend Request To G/L Link
+
+Harcama talebi ile muhasebe kaydının bağı
+
+> Tablo numarası 6845. SQL adı: Business Central'da `[ŞİRKET ADI$Spend Request To G_L Link$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Spend Request To G_L Link]`.
+
+**Birincil anahtar:** `Spend Request No.`, `Spend Request Detail No.`, `G/L Entry No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Spend Request No.` | Code | 20 | Harcama talebi numarası | 1 |
+| `Spend Request Detail No.` | Integer |  | Harcama talebi satır numarası | 2 |
+| `G/L Entry No.` | Integer |  | Muhasebe kaydı numarası | 3 |
+| `G/L Account No.` | Code | 20 | Ana hesap numarası | 4 |
+| `Amount` | Decimal |  | Tutar | 5 |
+| `Posting Date` | Date |  | Kayıt (muhasebeleştirme) tarihi | 6 |
+| `Document No.` | Code | 20 | Belge numarası | 7 |
+| `Detail Description` | Text | 100 | Satır açıklaması; FlowField, SQL'de yok, kaynağı Spend Request Detail | 10 |
+| `Posting Description` | Text | 100 | Kayıt açıklaması; FlowField, SQL'de yok, kaynağı G/L Entry | 12 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Spend Request No.` | [`Spend Request`](#spend-request) | No. ile eşleşir |
+| `G/L Entry No.` | [`G/L Entry`](#gl-entry) | Entry No. ile eşleşir |
+| `G/L Account No.` | [`G/L Account`](#gl-account) | No. ile eşleşir |
+
+## Payroll Setup
+
+Bordro içe aktarma kurulumu (tek satır)
+
+> Tablo numarası 1660. SQL adı: Business Central'da `[ŞİRKET ADI$Payroll Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Payroll Setup]`.
+
+**Birincil anahtar:** `Primary Key`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Primary Key` | Integer |  | Birincil anahtar (tabloda tek satır vardır, değeri boştur) | 1 |
+| `General Journal Template Name` | Code | 10 | Genel günlük şablonu adı | 2 |
+| `General Journal Batch Name` | Code | 10 | Genel günlük grubu adı | 3 |
+| `User Name` | Code | 50 | Kullanıcı adı | 10 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `General Journal Template Name` | [`Gen. Journal Template`](#gen-journal-template) | Name ile eşleşir |
+| `General Journal Batch Name` | [`Gen. Journal Batch`](#gen-journal-batch) | Name ile eşleşir; Journal Template Name = General Journal Template Name |

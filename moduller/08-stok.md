@@ -1,14 +1,14 @@
 # Stok Modülü
 
-[← Ana sayfa](../README.md) · 72 tablo
+[← Ana sayfa](../README.md) · 108 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`Item`](#item) | Stok (malzeme, hizmet) kartı | 225 |
-| [`Item Ledger Entry`](#item-ledger-entry) | Stok hareketleri (miktar) | 85 |
-| [`Value Entry`](#value-entry) | Değer hareketleri: stok hareketlerinin maliyet ve satış tutarları | 79 |
+| [`Item`](#item) | Stok (malzeme, hizmet) kartı | 261 |
+| [`Item Ledger Entry`](#item-ledger-entry) | Stok hareketleri (miktar) | 100 |
+| [`Value Entry`](#value-entry) | Değer hareketleri: stok hareketlerinin maliyet ve satış tutarları | 81 |
 | [`Item Application Entry`](#item-application-entry) | Giriş ve çıkış hareketlerinin eşleşmesi | 19 |
-| [`Item Journal Line`](#item-journal-line) | Kaydedilmemiş stok günlüğü satırları | 169 |
+| [`Item Journal Line`](#item-journal-line) | Kaydedilmemiş stok günlüğü satırları | 187 |
 | [`Item Journal Batch`](#item-journal-batch) | Stok günlüğü grupları | 10 |
 | [`Item Journal Template`](#item-journal-template) | Stok günlüğü şablonları | 18 |
 | [`Standard Item Journal`](#standard-item-journal) | Tekrar kullanılan stok günlüğü başlıkları | 3 |
@@ -16,35 +16,35 @@
 | [`Item Register`](#item-register) | Stok kayıt defteri: her kayıt işleminin ilk ve son numaraları | 15 |
 | [`Item Variant`](#item-variant) | Stok varyantları (renk, beden vb.) | 11 |
 | [`Item Unit of Measure`](#item-unit-of-measure) | Stokun ölçü birimleri ve çevrim katsayıları | 10 |
-| [`Item Category`](#item-category) | Stok kategorileri | 7 |
+| [`Item Category`](#item-category) | Stok kategorileri | 8 |
 | [`Item Translation`](#item-translation) | Stok açıklamalarının çevirileri | 5 |
-| [`Item Reference`](#item-reference) | Stok referansları: barkod, müşteri ve satıcı ürün numaraları | 10 |
-| [`Item Vendor`](#item-vendor) | Stokun satıcıları ve tedarik süreleri | 5 |
+| [`Item Reference`](#item-reference) | Stok referansları: barkod, müşteri ve satıcı ürün numaraları | 11 |
+| [`Item Vendor`](#item-vendor) | Stokun satıcıları ve tedarik süreleri | 6 |
 | [`Item Substitution`](#item-substitution) | İkame (muadil) ürünler | 15 |
-| [`Item Charge`](#item-charge) | Ek maliyet türleri (navlun, sigorta, gümrük) | 12 |
-| [`Item Templ.`](#item-templ) | Yeni stok açarken kullanılan şablonlar | 107 |
-| [`Item Attribute`](#item-attribute) | Stok özellikleri | 5 |
+| [`Item Charge`](#item-charge) | Ek maliyet türleri (navlun, sigorta, gümrük) | 18 |
+| [`Item Templ.`](#item-templ) | Yeni stok açarken kullanılan şablonlar | 109 |
+| [`Item Attribute`](#item-attribute) | Stok özellikleri | 6 |
 | [`Item Attribute Value`](#item-attribute-value) | Stok özelliklerinin değerleri | 7 |
 | [`Item Attribute Value Mapping`](#item-attribute-value-mapping) | Stok veya kategoriye bağlanan özellik değerleri | 4 |
 | [`Nonstock Item`](#nonstock-item) | Katalog ürünleri (stok kartı henüz açılmamış) | 18 |
 | [`Manufacturer`](#manufacturer) | Üretici firmalar | 2 |
 | [`Purchasing`](#purchasing) | Satınalma kodları (doğrudan sevkiyat, özel sipariş) | 4 |
-| [`Location`](#location) | Lokasyonlar (depolar) | 60 |
+| [`Location`](#location) | Lokasyonlar (depolar) | 62 |
 | [`Stockkeeping Unit`](#stockkeeping-unit) | Stok tutma birimi: stokun lokasyon ve varyant bazındaki ayarları | 91 |
-| [`Responsibility Center`](#responsibility-center) | Sorumluluk merkezleri | 19 |
+| [`Responsibility Center`](#responsibility-center) | Sorumluluk merkezleri | 20 |
 | [`Inventory Posting Group`](#inventory-posting-group) | Stok muhasebe grupları | 2 |
 | [`Inventory Posting Setup`](#inventory-posting-setup) | Stok muhasebe kurulumu: lokasyon ve gruba göre stok hesapları | 13 |
-| [`Inventory Setup`](#inventory-setup) | Stok kurulumu (tek satır) | 45 |
+| [`Inventory Setup`](#inventory-setup) | Stok kurulumu (tek satır) | 56 |
 | [`Inventory Period`](#inventory-period) | Stok dönemleri | 3 |
 | [`Inventory Comment Line`](#inventory-comment-line) | Stok belgelerinin yorumları | 6 |
-| [`Transfer Header`](#transfer-header) | Açık transfer siparişi başlıkları | 56 |
-| [`Transfer Line`](#transfer-line) | Açık transfer siparişi satırları | 62 |
-| [`Transfer Shipment Header`](#transfer-shipment-header) | Kaydedilmiş transfer sevkiyatı başlıkları | 43 |
-| [`Transfer Shipment Line`](#transfer-shipment-line) | Kaydedilmiş transfer sevkiyatı satırları | 34 |
-| [`Transfer Receipt Header`](#transfer-receipt-header) | Kaydedilmiş transfer girişi başlıkları | 43 |
-| [`Transfer Receipt Line`](#transfer-receipt-line) | Kaydedilmiş transfer girişi satırları | 31 |
-| [`Direct Trans. Header`](#direct-trans-header) | Kaydedilmiş doğrudan transfer başlıkları | 30 |
-| [`Direct Trans. Line`](#direct-trans-line) | Kaydedilmiş doğrudan transfer satırları | 29 |
+| [`Transfer Header`](#transfer-header) | Açık transfer siparişi başlıkları | 66 |
+| [`Transfer Line`](#transfer-line) | Açık transfer siparişi satırları | 83 |
+| [`Transfer Shipment Header`](#transfer-shipment-header) | Kaydedilmiş transfer sevkiyatı başlıkları | 52 |
+| [`Transfer Shipment Line`](#transfer-shipment-line) | Kaydedilmiş transfer sevkiyatı satırları | 51 |
+| [`Transfer Receipt Header`](#transfer-receipt-header) | Kaydedilmiş transfer girişi başlıkları | 50 |
+| [`Transfer Receipt Line`](#transfer-receipt-line) | Kaydedilmiş transfer girişi satırları | 42 |
+| [`Direct Trans. Header`](#direct-trans-header) | Kaydedilmiş doğrudan transfer başlıkları | 38 |
+| [`Direct Trans. Line`](#direct-trans-line) | Kaydedilmiş doğrudan transfer satırları | 40 |
 | [`Transfer Route`](#transfer-route) | Lokasyonlar arası transfer rotaları | 7 |
 | [`Invt. Document Header`](#invt-document-header) | Açık stok giriş ve çıkış belgesi başlıkları | 23 |
 | [`Invt. Document Line`](#invt-document-line) | Açık stok giriş ve çıkış belgesi satırları | 57 |
@@ -59,9 +59,9 @@
 | [`Phys. Invt. Record Header`](#phys-invt-record-header) | Sayım tutanağı başlıkları | 13 |
 | [`Phys. Invt. Record Line`](#phys-invt-record-line) | Sayım tutanağı satırları | 32 |
 | [`Item Tracking Code`](#item-tracking-code) | Seri, lot ve paket izleme kuralları | 60 |
-| [`Serial No. Information`](#serial-no-information) | Seri numarası kartları | 11 |
-| [`Lot No. Information`](#lot-no-information) | Lot kartları | 13 |
-| [`Package No. Information`](#package-no-information) | Paket kartları | 13 |
+| [`Serial No. Information`](#serial-no-information) | Seri numarası kartları | 13 |
+| [`Lot No. Information`](#lot-no-information) | Lot kartları | 15 |
+| [`Package No. Information`](#package-no-information) | Paket kartları | 14 |
 | [`Tracking Specification`](#tracking-specification) | Belge satırlarına girilen seri, lot ve paket bilgileri | 47 |
 | [`Item Entry Relation`](#item-entry-relation) | Stok hareketinin kaydedilmiş belge satırıyla bağı (izlemeli stoklar) | 12 |
 | [`Value Entry Relation`](#value-entry-relation) | Değer hareketinin kaydedilmiş fatura satırıyla bağı (izlemeli stoklar) | 2 |
@@ -73,9 +73,45 @@
 | [`Item Budget Entry`](#item-budget-entry) | Satış ve satınalma bütçesi kayıtları | 19 |
 | [`Item Analysis View`](#item-analysis-view) | Stok analizi görünümleri | 17 |
 | [`Item Analysis View Entry`](#item-analysis-view-entry) | Stok analizi için özetlenen kayıtlar | 20 |
-| [`Tariff Number`](#tariff-number) | Gümrük tarife numaraları (GTİP) | 3 |
+| [`Tariff Number`](#tariff-number) | Gümrük tarife numaraları (GTİP) | 5 |
 | [`Unit of Measure`](#unit-of-measure) | Ölçü birimleri | 6 |
 | [`Unit of Measure Translation`](#unit-of-measure-translation) | Ölçü birimi açıklamalarının çevirileri | 3 |
+| [`Item Attribute Translation`](#item-attribute-translation) | Stok özelliği adlarının çevirileri | 3 |
+| [`Item Attr. Value Translation`](#item-attr-value-translation) | Stok özelliği değerlerinin çevirileri | 4 |
+| [`Item Var. Attr. Value Mapping`](#item-var-attr-value-mapping) | Stok varyantına bağlanan özellik değerleri | 6 |
+| [`Substitution Condition`](#substitution-condition) | İkame ürün kullanım koşulları | 8 |
+| [`Nonstock Item Setup`](#nonstock-item-setup) | Katalog ürününden stok numarası oluşturma ayarı (tek satır) | 3 |
+| [`Unit Group`](#unit-group) | Dataverse'e eşlenen ölçü birimi grupları | 4 |
+| [`Item Application Entry History`](#item-application-entry-history) | Silinen veya değişen stok kapamalarının geçmişi | 16 |
+| [`Stockkeeping Unit Comment Line`](#stockkeeping-unit-comment-line) | Stok tutma birimi yorumları | 7 |
+| [`Item Tracking Comment`](#item-tracking-comment) | Seri, lot ve paket kartlarının yorumları | 7 |
+| [`Phys. Invt. Comment Line`](#phys-invt-comment-line) | Sayım emirlerinin yorumları | 7 |
+| [`Pstd. Phys. Invt. Order Hdr`](#pstd-phys-invt-order-hdr) | Kaydedilmiş sayım emri başlıkları | 20 |
+| [`Pstd. Phys. Invt. Order Line`](#pstd-phys-invt-order-line) | Kaydedilmiş sayım emri satırları | 38 |
+| [`Pstd. Phys. Invt. Record Hdr`](#pstd-phys-invt-record-hdr) | Kaydedilmiş sayım tutanağı başlıkları | 12 |
+| [`Pstd. Phys. Invt. Record Line`](#pstd-phys-invt-record-line) | Kaydedilmiş sayım tutanağı satırları | 25 |
+| [`Pstd. Phys. Invt. Tracking`](#pstd-phys-invt-tracking) | Kaydedilmiş sayımda seri ve lot bazında farklar | 15 |
+| [`Exp. Invt. Order Tracking`](#exp-invt-order-tracking) | Sayım emrinde beklenen seri, lot ve paketler | 7 |
+| [`Pstd.Exp.Invt.Order.Tracking`](#pstdexpinvtordertracking) | Kaydedilmiş sayım emrinde beklenen seri, lot ve paketler | 7 |
+| [`Invt. Order Tracking`](#invt-order-tracking) | Sayım emrinde seri, lot ve paket bazında sayılan ve beklenen miktar | 10 |
+| [`Inventory Period Entry`](#inventory-period-entry) | Stok dönemini kapatma ve yeniden açma geçmişi | 8 |
+| [`Standard Cost Worksheet Name`](#standard-cost-worksheet-name) | Standart maliyet çalışma sayfası adları | 2 |
+| [`Standard Cost Worksheet`](#standard-cost-worksheet) | Standart maliyeti toplu değiştirme sayfası satırları | 32 |
+| [`Cost Adjustment Log`](#cost-adjustment-log) | Maliyet düzeltme çalıştırmalarının günlüğü | 10 |
+| [`Cost Adjmt. Action Message`](#cost-adjmt-action-message) | Maliyet düzeltmesiyle ilgili uyarılar ve öneriler | 9 |
+| [`Inventory Report Header`](#inventory-report-header) | Stok-muhasebe mutabakat raporunun başlığı | 8 |
+| [`Inventory Report Entry`](#inventory-report-entry) | Stok-muhasebe mutabakat raporunun satırları | 41 |
+| [`Item Analysis View Filter`](#item-analysis-view-filter) | Stok analizi görünümünün boyut süzgeçleri | 4 |
+| [`Item Analysis View Budg. Entry`](#item-analysis-view-budg-entry) | Stok analizi için özetlenen bütçe kayıtları | 15 |
+| [`Analysis Report Name`](#analysis-report-name) | Satış, alış ve stok analiz raporları | 5 |
+| [`Analysis Line Template`](#analysis-line-template) | Analiz raporu satır şablonları | 5 |
+| [`Analysis Line`](#analysis-line) | Analiz raporu satır tanımları | 26 |
+| [`Analysis Column Template`](#analysis-column-template) | Analiz raporu sütun şablonları | 3 |
+| [`Analysis Column`](#analysis-column) | Analiz raporu sütun tanımları | 19 |
+| [`Analysis Type`](#analysis-type) | Analiz sütunlarında kullanılan ölçüler | 5 |
+| [`ABC Analysis Setup`](#abc-analysis-setup) | ABC analizi sınıf payları (tek satır) | 4 |
+| [`Matched Order Line`](#matched-order-line) | Fatura satırı ile eşleşen sipariş satırlarının bağı | 6 |
+| [`Posted Matched Order Line`](#posted-matched-order-line) | Kaydedilmiş fatura satırı ile sipariş satırlarının bağı | 6 |
 
 ## Item
 
@@ -84,6 +120,8 @@ Stok (malzeme, hizmet) kartı
 > Tablo numarası 27. SQL adı: Business Central'da `[ŞİRKET ADI$Item$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Item]`.
 
 > Eldeki stok (`Inventory`) FlowField'dır, `Item Ledger Entry` tablosundaki `Quantity` toplanarak bulunur.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Subscription Billing `$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c`; Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`; Intrastat Core `$70912191-3c4c-49fc-a1de-bc6ea1ac9da6`; Service Declaration `$e2ae191d-8829-44c3-a373-3749a2742d4d`; Withholding Tax `$c31ee575-3fc7-4388-98ee-d75aa2fc5f87`; Sales and Inventory Forecast `$c526b3e9-b8ca-4683-81ba-fcd5f6b1472a`; Excise Taxes `$a7bd3b4e-5469-4185-88b5-06745dd4c153`.
 
 **Birincil anahtar:** `No.`
 
@@ -316,6 +354,42 @@ Stok (malzeme, hizmet) kartı
 | `Service Item Group` | Code | 10 | Servis ürünü grubu | 5900 |
 | `Qty. on Service Order` | Decimal |  | Servis siparişlerindeki miktar; FlowField, SQL'de yok, kaynağı Service Line | 5901 |
 | `Res. Qty. on Service Orders` | Decimal |  | Servis siparişlerine rezerve miktar; FlowField, SQL'de yok, kaynağı Reservation Entry | 5902 |
+| `Subscription Option` | Enum |  | Stokun abonelikte kullanımı; Subscription Billing eklentisi | 8052 |
+| `Sust. Cert. No.` | Code | 50 | Sürdürülebilirlik sertifikası numarası; Sustainability eklentisi | 6210 |
+| `Sust. Cert. Name` | Text | 100 | Sürdürülebilirlik sertifikası adı; Sustainability eklentisi | 6211 |
+| `GHG Credit` | Boolean |  | Karbon kredisi olan stok; Sustainability eklentisi | 6212 |
+| `Carbon Credit Per UOM` | Decimal |  | Birim başına karbon kredisi; Sustainability eklentisi | 6213 |
+| `Default Sust. Account` | Code | 20 | Varsayılan sürdürülebilirlik hesabı; Sustainability eklentisi | 6214 |
+| `Default CO2 Emission` | Decimal |  | Varsayılan CO2 emisyonu; Sustainability eklentisi | 6215 |
+| `Default CH4 Emission` | Decimal |  | Varsayılan CH4 emisyonu; Sustainability eklentisi | 6216 |
+| `Default N2O Emission` | Decimal |  | Varsayılan N2O emisyonu; Sustainability eklentisi | 6217 |
+| `CO2e per Unit` | Decimal |  | Birim başına CO2 eşdeğeri; Sustainability eklentisi | 6218 |
+| `CO2e Last Date Modified` | Date |  | CO2 eşdeğerinin son değiştiği tarih; Sustainability eklentisi | 6219 |
+| `Source of Emission Data` | Enum |  | Emisyon verisinin kaynağı (0 boş, 1 Satıcı, 2 Hesaplama, 3 Diğer); Sustainability eklentisi | 6220 |
+| `Emission Verified` | Boolean |  | Emisyon doğrulandı; Sustainability eklentisi | 6221 |
+| `CBAM Compliance` | Boolean |  | Sınırda karbon düzenlemesine (CBAM) uygun; Sustainability eklentisi | 6222 |
+| `EPR Category` | Enum |  | Üretici sorumluluğu kategorisi; Sustainability eklentisi | 6223 |
+| `Material Composition No.` | Code | 20 | Malzeme bileşimi numarası; Sustainability eklentisi | 6224 |
+| `Total EPR Weight` | Decimal |  | Üretici sorumluluğuna giren toplam ağırlık; FlowField, SQL'de yok, kaynağı Sust. Item Mat. Comp. Line; Sustainability eklentisi | 6225 |
+| `EPR Fees Per Unit` | Decimal |  | Birim başına üretici sorumluluğu ücreti; Sustainability eklentisi | 6226 |
+| `End-of-Life Disposal Req.` | Text | 50 | Ömür sonunda bertaraf gerekli; Sustainability eklentisi | 6227 |
+| `Item of Concern` | Boolean |  | Dikkat gerektiren stok (sürdürülebilirlik); Sustainability eklentisi | 6230 |
+| `Recyclability Percentage` | Decimal |  | Geri dönüştürülebilirlik yüzdesi; Sustainability eklentisi | 6231 |
+| `Energy Efficiency Rating` | Code | 10 | Enerji verimlilik sınıfı; Sustainability eklentisi | 6232 |
+| `End-of-Life Information` | Text | 50 | Ömür sonu bilgisi; Sustainability eklentisi | 6233 |
+| `Product Classification Type` | Enum |  | Ürün sınıflama türü (0 boş, 1 UNSPSC ürün ve hizmet kodu); Sustainability eklentisi | 6235 |
+| `Product Classification Code` | Code | 50 | Ürün sınıflama kodu; Sustainability eklentisi | 6236 |
+| `Product Classification Name` | Text | 250 | Ürün sınıflama adı; FlowField, SQL'de yok, kaynağı Product Classification Code; Sustainability eklentisi | 6237 |
+| `Carbon Tracking Method` | Enum |  | Karbon izleme yöntemi (0 Ortalama, 1 Özel tanımlı); Sustainability eklentisi | 6250 |
+| `Exclude from Intrastat Report` | Boolean |  | Intrastat bildirimi dışında tut; Intrastat Core eklentisi | 4810 |
+| `Supplementary Unit of Measure` | Code | 10 | Tamamlayıcı ölçü birimi (Intrastat); Intrastat Core eklentisi | 4811 |
+| `Service Transaction Type Code` | Code | 20 | Hizmet işlem türü kodu; Service Declaration eklentisi | 5010 |
+| `Exclude From Service Decl.` | Boolean |  | Hizmet beyanı dışında tut; Service Declaration eklentisi | 5011 |
+| `Wthldg. Tax Prod. Post. Group` | Code | 20 | Stopaj ürün muhasebe grubu; Withholding Tax eklentisi | 6784 |
+| `Has Sales Forecast` | Boolean |  | Satış tahmini var; Sales and Inventory Forecast eklentisi | 21850 |
+| `Excise Tax Type` | Code | 20 | Özel tüketim vergisi türü; Excise Taxes eklentisi | 7412 |
+| `Quantity for Excise Tax` | Decimal |  | Vergiye esas miktar; Excise Taxes eklentisi | 7413 |
+| `Excise Unit of Measure Code` | Code | 10 | Vergiye esas ölçü birimi; Excise Taxes eklentisi | 7414 |
 
 **İlişkiler**
 
@@ -360,6 +434,15 @@ Stok (malzeme, hizmet) kartı
 | `Routing No.` | [`Routing Header`](10-uretim.md#routing-header) | No. ile eşleşir |
 | `Production BOM No.` | [`Production BOM Header`](10-uretim.md#production-bom-header) | No. ile eşleşir |
 | `Service Item Group` | [`Service Item Group`](15-servis.md#service-item-group) | Code ile eşleşir |
+| `Sust. Cert. No.` | [`Sustainability Certificate`](27-surdurulebilirlik.md#sustainability-certificate) | No. ile eşleşir |
+| `Default Sust. Account` | [`Sustainability Account`](27-surdurulebilirlik.md#sustainability-account) | No. ile eşleşir |
+| `Material Composition No.` | [`Sust. Item Mat. Comp. Header`](27-surdurulebilirlik.md#sust-item-mat-comp-header) | No. ile eşleşir |
+| `Product Classification Code` | [`Product Classification Code`](27-surdurulebilirlik.md#product-classification-code) | Code ile eşleşir; Type = Product Classification Type |
+| `Supplementary Unit of Measure` | [`Item Unit of Measure`](#item-unit-of-measure) | Code ile eşleşir; Item No. = No. |
+| `Service Transaction Type Code` | [`Service Transaction Type`](29-diger-eklentiler.md#service-transaction-type) | Code ile eşleşir |
+| `Wthldg. Tax Prod. Post. Group` | [`Wthldg. Tax Prod. Post. Group`](29-diger-eklentiler.md#wthldg-tax-prod-post-group) | Code ile eşleşir |
+| `Excise Tax Type` | [`Excise Tax Type`](29-diger-eklentiler.md#excise-tax-type) | Code ile eşleşir |
+| `Excise Unit of Measure Code` | [`Unit of Measure`](#unit-of-measure) | Code ile eşleşir |
 
 ## Item Ledger Entry
 
@@ -370,6 +453,8 @@ Stok hareketleri (miktar)
 > Yalnızca miktarı tutar. Maliyet ve satış tutarları `Value Entry` tablosundadır; buradaki tutar alanları FlowField'dır.
 
 > Giriş artı, çıkış eksi miktardır. Satışta miktar eksi gelir.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`; Subcontracting `$1f32a50d-0057-4b95-b5df-cc04d7e89470`; Service Declaration `$e2ae191d-8829-44c3-a373-3749a2742d4d`; Excise Taxes `$a7bd3b4e-5469-4185-88b5-06745dd4c153`.
 
 **Birincil anahtar:** `Entry No.`
 
@@ -462,6 +547,21 @@ Stok hareketleri (miktar)
 | `Package No.` | Code | 50 | Paket numarası | 6515 |
 | `Return Reason Code` | Code | 10 | İade nedeni kodu | 6602 |
 | `Item Description` | Text | 100 | Stok açıklaması; FlowField, SQL'de yok, kaynağı Item | 6603 |
+| `Sust. Account No.` | Code | 20 | Sürdürülebilirlik hesabı numarası; Sustainability eklentisi | 6210 |
+| `Sust. Account Name` | Text | 100 | Sürdürülebilirlik hesabı adı; Sustainability eklentisi | 6211 |
+| `Sust. Account Category` | Code | 20 | Sürdürülebilirlik hesabı kategorisi; Sustainability eklentisi | 6212 |
+| `Sust. Account Subcategory` | Code | 20 | Sürdürülebilirlik hesabı alt kategorisi; Sustainability eklentisi | 6213 |
+| `EPR Fee per Unit` | Decimal |  | Birim başına üretici sorumluluğu ücreti; Sustainability eklentisi | 6219 |
+| `Total EPR Fee` | Decimal |  | Toplam üretici sorumluluğu ücreti; Sustainability eklentisi | 6220 |
+| `EPR Reported` | Boolean |  | Üretici sorumluluğu bildirimine girdi; Sustainability eklentisi | 6250 |
+| `Subc. Prod. Order No.` | Code | 20 | Üretim emri numarası (fason); Subcontracting eklentisi | 20510 |
+| `Subc. Prod. Order Line No.` | Integer |  | Üretim emri satır numarası (fason); Subcontracting eklentisi | 20511 |
+| `Subc. Purch. Order No.` | Code | 20 | Fason satınalma siparişi numarası; Subcontracting eklentisi | 20512 |
+| `Subc. Purch. Order Line No.` | Integer |  | Fason satınalma siparişi satır numarası; Subcontracting eklentisi | 20513 |
+| `Subc. Operation No.` | Code | 10 | Fason operasyon numarası; Subcontracting eklentisi | 20514 |
+| `Service Transaction Type Code` | Code | 20 | Hizmet işlem türü kodu; Service Declaration eklentisi | 5010 |
+| `Applicable For Serv. Decl.` | Boolean |  | Hizmet beyanına girer; Service Declaration eklentisi | 5011 |
+| `Excise Tax Posted` | Boolean |  | Özel tüketim vergisi kaydedildi; Excise Taxes eklentisi | 7412 |
 
 **İlişkiler**
 
@@ -493,6 +593,12 @@ Stok hareketleri (miktar)
 | `Item Category Code` | [`Item Category`](#item-category) | Code ile eşleşir |
 | `Purchasing Code` | [`Purchasing`](#purchasing) | Code ile eşleşir |
 | `Return Reason Code` | [`Return Reason`](20-genel.md#return-reason) | Code ile eşleşir |
+| `Sust. Account No.` | [`Sustainability Account`](27-surdurulebilirlik.md#sustainability-account) | No. ile eşleşir |
+| `Sust. Account Category` | [`Sustain. Account Category`](27-surdurulebilirlik.md#sustain-account-category) | Code ile eşleşir |
+| `Sust. Account Subcategory` | [`Sustain. Account Subcategory`](27-surdurulebilirlik.md#sustain-account-subcategory) | Code ile eşleşir; Category Code = Sust. Account Category |
+| `Subc. Purch. Order No.` | [`Purchase Header`](06-satinalma.md#purchase-header) | No. ile eşleşir |
+| `Subc. Purch. Order Line No.` | [`Purchase Line`](06-satinalma.md#purchase-line) | Line No. ile eşleşir; Document No. = Subc. Purch. Order No. |
+| `Service Transaction Type Code` | [`Service Transaction Type`](29-diger-eklentiler.md#service-transaction-type) | Code ile eşleşir |
 
 ## Value Entry
 
@@ -503,6 +609,8 @@ Değer hareketleri: stok hareketlerinin maliyet ve satış tutarları
 > Bir stok hareketinin birden çok değer hareketi olabilir: beklenen maliyet, fatura, yeniden değerleme, düzeltme.
 
 > Satışta `Sales Amount (Actual)` artı, `Cost Amount (Actual)` eksidir.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Service Declaration `$e2ae191d-8829-44c3-a373-3749a2742d4d`.
 
 **Birincil anahtar:** `Entry No.`
 
@@ -589,6 +697,8 @@ Değer hareketleri: stok hareketlerinin maliyet ve satış tutarları
 | `No.` | Code | 20 | Numara | 5834 |
 | `Return Reason Code` | Code | 10 | İade nedeni kodu | 6602 |
 | `Item Description` | Text | 100 | Stok açıklaması; FlowField, SQL'de yok, kaynağı Item | 6603 |
+| `Service Transaction Type Code` | Code | 20 | Hizmet işlem türü kodu; Service Declaration eklentisi | 5010 |
+| `Applicable For Serv. Decl.` | Boolean |  | Hizmet beyanına girer; Service Declaration eklentisi | 5011 |
 
 **İlişkiler**
 
@@ -606,6 +716,7 @@ Değer hareketleri: stok hareketlerinin maliyet ve satış tutarları
 | `Item Ledger Entry No.` | [`Item Ledger Entry`](#item-ledger-entry) | Entry No. ile eşleşir |
 | `Item Register No.` | [`Item Register`](#item-register) | No. ile eşleşir |
 | `Salespers./Purch. Code` | [`Salesperson/Purchaser`](16-crm.md#salespersonpurchaser) | Code ile eşleşir |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Source Code` | [`Source Code`](20-genel.md#source-code) | Code ile eşleşir |
 | `Global Dimension 1 Code` | [`Dimension Value`](01-finans.md#dimension-value) | Code ile eşleşir; Global Dimension No. = 1 |
 | `Global Dimension 2 Code` | [`Dimension Value`](01-finans.md#dimension-value) | Code ile eşleşir; Global Dimension No. = 2 |
@@ -623,6 +734,7 @@ Değer hareketleri: stok hareketlerinin maliyet ve satış tutarları
 | `No.` | [`Machine Center`](10-uretim.md#machine-center) | No. ile eşleşir; Type = Machine Center iken |
 | `No.` | [`Work Center`](10-uretim.md#work-center) | No. ile eşleşir; Type = Work Center iken |
 | `Return Reason Code` | [`Return Reason`](20-genel.md#return-reason) | Code ile eşleşir |
+| `Service Transaction Type Code` | [`Service Transaction Type`](29-diger-eklentiler.md#service-transaction-type) | Code ile eşleşir |
 
 ## Item Application Entry
 
@@ -665,12 +777,16 @@ Giriş ve çıkış hareketlerinin eşleşmesi
 | `Outbound Item Entry No.` | [`Item Ledger Entry`](#item-ledger-entry) | Entry No. ile eşleşir |
 | `Item Register No.` | [`Item Register`](#item-register) | No. ile eşleşir |
 | `Transferred-from Entry No.` | [`Item Ledger Entry`](#item-ledger-entry) | Entry No. ile eşleşir |
+| `Created By User` | [`User`](30-platform.md#user) | User Name ile eşleşir |
+| `Last Modified By User` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 
 ## Item Journal Line
 
 Kaydedilmemiş stok günlüğü satırları
 
 > Tablo numarası 83. SQL adı: Business Central'da `[ŞİRKET ADI$Item Journal Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Item Journal Line]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`; Subcontracting `$1f32a50d-0057-4b95-b5df-cc04d7e89470`; Service Declaration `$e2ae191d-8829-44c3-a373-3749a2742d4d`.
 
 **Birincil anahtar:** `Journal Template Name`, `Journal Batch Name`, `Line No.`
 
@@ -847,6 +963,24 @@ Kaydedilmemiş stok günlüğü satırları
 | `Work Center Group Code` | Code | 10 | İş merkezi grubu kodu | 5898 |
 | `Work Shift Code` | Code | 10 | Vardiya kodu | 5899 |
 | `Rev. Capacity Ledger Entry No.` | Integer |  | Ters çevrilen kapasite hareketi numarası | 5900 |
+| `Sust. Account No.` | Code | 20 | Sürdürülebilirlik hesabı numarası; Sustainability eklentisi | 6210 |
+| `Sust. Account Name` | Text | 100 | Sürdürülebilirlik hesabı adı; Sustainability eklentisi | 6211 |
+| `Sust. Account Category` | Code | 20 | Sürdürülebilirlik hesabı kategorisi; Sustainability eklentisi | 6212 |
+| `Sust. Account Subcategory` | Code | 20 | Sürdürülebilirlik hesabı alt kategorisi; Sustainability eklentisi | 6213 |
+| `Emission CO2` | Decimal |  | CO2 emisyonu; Sustainability eklentisi | 6214 |
+| `Emission CH4` | Decimal |  | CH4 emisyonu; Sustainability eklentisi | 6215 |
+| `Emission N2O` | Decimal |  | N2O emisyonu; Sustainability eklentisi | 6216 |
+| `CO2e per Unit` | Decimal |  | Birim başına CO2 eşdeğeri; Sustainability eklentisi | 6217 |
+| `Total CO2e` | Decimal |  | Toplam CO2 eşdeğeri; Sustainability eklentisi | 6218 |
+| `EPR Fee per Unit` | Decimal |  | Birim başına üretici sorumluluğu ücreti; Sustainability eklentisi | 6219 |
+| `Total EPR Fee` | Decimal |  | Toplam üretici sorumluluğu ücreti; Sustainability eklentisi | 6220 |
+| `Subc. Prod. Order No.` | Code | 20 | Üretim emri numarası (fason); Subcontracting eklentisi | 20510 |
+| `Subc. Prod. Order Line No.` | Integer |  | Üretim emri satır numarası (fason); Subcontracting eklentisi | 20511 |
+| `Subc. Purch. Order No.` | Code | 20 | Fason satınalma siparişi numarası; Subcontracting eklentisi | 20512 |
+| `Subc. Purch. Order Line No.` | Integer |  | Fason satınalma siparişi satır numarası; Subcontracting eklentisi | 20513 |
+| `Subc. Operation No.` | Code | 10 | Fason operasyon numarası; Subcontracting eklentisi | 20514 |
+| `Service Transaction Type Code` | Code | 20 | Hizmet işlem türü kodu; Service Declaration eklentisi | 5010 |
+| `Applicable For Serv. Decl.` | Boolean |  | Hizmet beyanına girer; Service Declaration eklentisi | 5011 |
 
 **İlişkiler**
 
@@ -916,6 +1050,12 @@ Kaydedilmemiş stok günlüğü satırları
 | `Work Center Group Code` | [`Work Center Group`](10-uretim.md#work-center-group) | Code ile eşleşir |
 | `Work Shift Code` | [`Work Shift`](10-uretim.md#work-shift) | Code ile eşleşir |
 | `Rev. Capacity Ledger Entry No.` | [`Capacity Ledger Entry`](10-uretim.md#capacity-ledger-entry) | Entry No. ile eşleşir |
+| `Sust. Account No.` | [`Sustainability Account`](27-surdurulebilirlik.md#sustainability-account) | No. ile eşleşir |
+| `Sust. Account Category` | [`Sustain. Account Category`](27-surdurulebilirlik.md#sustain-account-category) | Code ile eşleşir |
+| `Sust. Account Subcategory` | [`Sustain. Account Subcategory`](27-surdurulebilirlik.md#sustain-account-subcategory) | Code ile eşleşir; Category Code = Sust. Account Category |
+| `Subc. Purch. Order No.` | [`Purchase Header`](06-satinalma.md#purchase-header) | No. ile eşleşir |
+| `Subc. Purch. Order Line No.` | [`Purchase Line`](06-satinalma.md#purchase-line) | Line No. ile eşleşir; Document No. = Subc. Purch. Order No. |
+| `Service Transaction Type Code` | [`Service Transaction Type`](29-diger-eklentiler.md#service-transaction-type) | Code ile eşleşir |
 
 ## Item Journal Batch
 
@@ -1145,6 +1285,7 @@ Stok kayıt defteri: her kayıt işleminin ilk ve son numaraları
 | `From Entry No.` | [`Item Ledger Entry`](#item-ledger-entry) | Entry No. ile eşleşir |
 | `To Entry No.` | [`Item Ledger Entry`](#item-ledger-entry) | Entry No. ile eşleşir |
 | `Source Code` | [`Source Code`](20-genel.md#source-code) | Code ile eşleşir |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Journal Batch Name` | [`Item Journal Batch`](#item-journal-batch) | Name ile eşleşir |
 | `From Phys. Inventory Entry No.` | [`Phys. Inventory Ledger Entry`](#phys-inventory-ledger-entry) | Entry No. ile eşleşir |
 | `To Phys. Inventory Entry No.` | [`Phys. Inventory Ledger Entry`](#phys-inventory-ledger-entry) | Entry No. ile eşleşir |
@@ -1220,6 +1361,8 @@ Stok kategorileri
 
 > Tablo numarası 5722. SQL adı: Business Central'da `[ŞİRKET ADI$Item Category$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Item Category]`.
 
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`.
+
 **Birincil anahtar:** `Code`
 
 **Alanlar**
@@ -1233,12 +1376,14 @@ Stok kategorileri
 | `Presentation Order` | Integer |  | Gösterim sırası | 10 |
 | `Has Children` | Boolean |  | Alt kaydı var | 11 |
 | `Last Modified Date Time` | DateTime |  | Son değişiklik tarihi ve saati | 12 |
+| `Default Sust. Account` | Code | 20 | Varsayılan sürdürülebilirlik hesabı; Sustainability eklentisi | 6210 |
 
 **İlişkiler**
 
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `Parent Category` | [`Item Category`](#item-category) | Code ile eşleşir |
+| `Default Sust. Account` | [`Sustainability Account`](27-surdurulebilirlik.md#sustainability-account) | No. ile eşleşir |
 
 ## Item Translation
 
@@ -1274,6 +1419,8 @@ Stok referansları: barkod, müşteri ve satıcı ürün numaraları
 
 > Barkodlar `Reference Type` = 3 olan satırlardadır. Bu tablo eski `Item Cross Reference` tablosunun yerini alır.
 
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Subscription Billing `$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c`.
+
 **Birincil anahtar:** `Item No.`, `Variant Code`, `Unit of Measure`, `Reference Type`, `Reference Type No.`, `Reference No.`
 
 **Alanlar**
@@ -1290,6 +1437,7 @@ Stok referansları: barkod, müşteri ve satıcı ürün numaraları
 | `Description 2` | Text | 50 | Açıklamanın devamı | 9 |
 | `Starting Date` | Date |  | Başlangıç tarihi | 10 |
 | `Ending Date` | Date |  | Bitiş tarihi | 11 |
+| `Supplier Ref. Entry No.` | Integer |  | Tedarikçi referansının kayıt numarası; Subscription Billing eklentisi | 8000 |
 
 **İlişkiler**
 
@@ -1300,12 +1448,15 @@ Stok referansları: barkod, müşteri ve satıcı ürün numaraları
 | `Unit of Measure` | [`Item Unit of Measure`](#item-unit-of-measure) | Code ile eşleşir; Item No. = Item No. |
 | `Reference Type No.` | [`Customer`](02-musteri.md#customer) | No. ile eşleşir; Reference Type = Customer iken |
 | `Reference Type No.` | [`Vendor`](03-satici.md#vendor) | No. ile eşleşir; Reference Type = Vendor iken |
+| `Supplier Ref. Entry No.` | [`Usage Data Supplier Reference`](25-abonelik.md#usage-data-supplier-reference) | Entry No. ile eşleşir |
 
 ## Item Vendor
 
 Stokun satıcıları ve tedarik süreleri
 
 > Tablo numarası 99. SQL adı: Business Central'da `[ŞİRKET ADI$Item Vendor$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Item Vendor]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Subscription Billing `$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c`.
 
 **Birincil anahtar:** `Vendor No.`, `Item No.`, `Variant Code`
 
@@ -1318,6 +1469,7 @@ Stokun satıcıları ve tedarik süreleri
 | `Lead Time Calculation` | DateFormula |  | Tedarik süresi formülü | 6 |
 | `Vendor Item No.` | Text | 50 | Satıcının ürün numarası | 7 |
 | `Variant Code` | Code | 10 | Varyant kodu | 5700 |
+| `Supplier Ref. Entry No.` | Integer |  | Tedarikçi referansının kayıt numarası; Subscription Billing eklentisi | 8000 |
 
 **İlişkiler**
 
@@ -1326,6 +1478,7 @@ Stokun satıcıları ve tedarik süreleri
 | `Item No.` | [`Item`](#item) | No. ile eşleşir |
 | `Vendor No.` | [`Vendor`](03-satici.md#vendor) | No. ile eşleşir |
 | `Variant Code` | [`Item Variant`](#item-variant) | Code ile eşleşir; Item No. = Item No. |
+| `Supplier Ref. Entry No.` | [`Usage Data Supplier Reference`](25-abonelik.md#usage-data-supplier-reference) | Entry No. ile eşleşir |
 
 ## Item Substitution
 
@@ -1372,7 +1525,7 @@ Ek maliyet türleri (navlun, sigorta, gümrük)
 
 > Tablo numarası 5800. SQL adı: Business Central'da `[ŞİRKET ADI$Item Charge$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Item Charge]`.
 
-> Base Application uygulamasının eklediği alanlar: `E-Invoice Mapping`, `E-Invoice Reason Text`, `E-Invoice Reason Code`, `E-Invoice Unit Code`. SQL'de sütun adının sonuna `$437dbf0e-84ff-417a-965d-ed2bb9650972` eklenir.
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: E-Document Core `$e1d97edc-c239-46b4-8d84-6368bdf67c8b`; Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`; Service Declaration `$e2ae191d-8829-44c3-a373-3749a2742d4d`.
 
 **Birincil anahtar:** `No.`
 
@@ -1388,10 +1541,16 @@ Ek maliyet türleri (navlun, sigorta, gümrük)
 | `Search Description` | Code | 100 | Arama açıklaması | 6 |
 | `Global Dimension 1 Code` | Code | 20 | 1. genel boyut değeri kodu | 7 |
 | `Global Dimension 2 Code` | Code | 20 | 2. genel boyut değeri kodu | 8 |
-| `E-Invoice Mapping` | Enum |  | E-faturada gösterim biçimi | 6530 |
-| `E-Invoice Reason Text` | Text | 100 | E-fatura neden metni | 6531 |
-| `E-Invoice Reason Code` | Code | 10 | E-fatura neden kodu | 6532 |
-| `E-Invoice Unit Code` | Code | 10 | E-fatura birim kodu | 6533 |
+| `E-Invoice Mapping` | Enum |  | E-faturada gösterim biçimi (0 boş, 1 Otomatik, 2 Belge düzeyinde indirim/ek ücret, 3 Satır düzeyinde indirim/ek ücret, 4 Birim kodlu fatura satırı); E-Document Core eklentisi | 6530 |
+| `E-Invoice Reason Text` | Text | 100 | E-fatura neden metni; E-Document Core eklentisi | 6531 |
+| `E-Invoice Reason Code` | Code | 10 | E-fatura neden kodu; E-Document Core eklentisi | 6532 |
+| `E-Invoice Unit Code` | Code | 10 | E-fatura birim kodu; E-Document Core eklentisi | 6533 |
+| `Default Sust. Account` | Code | 20 | Varsayılan sürdürülebilirlik hesabı; Sustainability eklentisi | 6210 |
+| `Default CO2 Emission` | Decimal |  | Varsayılan CO2 emisyonu; Sustainability eklentisi | 6211 |
+| `Default CH4 Emission` | Decimal |  | Varsayılan CH4 emisyonu; Sustainability eklentisi | 6212 |
+| `Default N2O Emission` | Decimal |  | Varsayılan N2O emisyonu; Sustainability eklentisi | 6213 |
+| `Service Transaction Type Code` | Code | 20 | Hizmet işlem türü kodu; Service Declaration eklentisi | 5010 |
+| `Exclude From Service Decl.` | Boolean |  | Hizmet beyanı dışında tut; Service Declaration eklentisi | 5011 |
 
 **İlişkiler**
 
@@ -1402,12 +1561,16 @@ Ek maliyet türleri (navlun, sigorta, gümrük)
 | `VAT Prod. Posting Group` | [`VAT Product Posting Group`](17-kdv-vergi.md#vat-product-posting-group) | Code ile eşleşir |
 | `Global Dimension 1 Code` | [`Dimension Value`](01-finans.md#dimension-value) | Code ile eşleşir; Global Dimension No. = 1 |
 | `Global Dimension 2 Code` | [`Dimension Value`](01-finans.md#dimension-value) | Code ile eşleşir; Global Dimension No. = 2 |
+| `Default Sust. Account` | [`Sustainability Account`](27-surdurulebilirlik.md#sustainability-account) | No. ile eşleşir |
+| `Service Transaction Type Code` | [`Service Transaction Type`](29-diger-eklentiler.md#service-transaction-type) | Code ile eşleşir |
 
 ## Item Templ.
 
 Yeni stok açarken kullanılan şablonlar
 
 > Tablo numarası 1382. SQL adı: Business Central'da `[ŞİRKET ADI$Item Templ_$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Item Templ_]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Subscription Billing `$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c`; Intrastat Core `$70912191-3c4c-49fc-a1de-bc6ea1ac9da6`.
 
 **Birincil anahtar:** `Code`
 
@@ -1522,6 +1685,8 @@ Yeni stok açarken kullanılan şablonlar
 | `Single-Lvl Mat. Non-Invt. Cost` | Decimal |  | Tek düzey stok dışı malzeme maliyeti | 99000779 |
 | `Allow Whse. Overpick` | Boolean |  | Depoda fazla toplamaya izin ver | 99000780 |
 | `Service Item Group` | Code | 10 | Servis ürünü grubu | 5900 |
+| `Subscription Option` | Enum |  | Stokun abonelikte kullanımı; Subscription Billing eklentisi | 8052 |
+| `Exclude from Intrastat Report` | Boolean |  | Intrastat bildirimi dışında tut; Intrastat Core eklentisi | 4810 |
 
 **İlişkiler**
 
@@ -1564,6 +1729,8 @@ Stok özellikleri
 
 > Tablo numarası 7500. SQL adı: Business Central'da `[ŞİRKET ADI$Item Attribute$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Item Attribute]`.
 
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Shopify Connector `$ec255f57-31d0-4ca2-b751-f2fa7c745abb`.
+
 **Birincil anahtar:** `ID`
 
 **Alanlar**
@@ -1575,6 +1742,7 @@ Stok özellikleri
 | `Blocked` | Boolean |  | Bloke | 6 |
 | `Type` | Option |  | Tür (0 Seçenek, 1 Metin, 2 Tam sayı, 3 Ondalık sayı, 4 Tarih) | 7 |
 | `Unit of Measure` | Text | 30 | Ölçü birimi | 8 |
+| `Shpfy Incl. in Product Sync` | Enum |  | Shopify ürün eşitlemesine girer; Shopify Connector eklentisi | 30100 |
 
 ## Item Attribute Value
 
@@ -1707,7 +1875,7 @@ Lokasyonlar (depolar)
 
 > Tablo numarası 14. SQL adı: Business Central'da `[ŞİRKET ADI$Location$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Location]`.
 
-> Base Application uygulamasının eklediği alanlar: `Transfer Doc. Sending Profile`. SQL'de sütun adının sonuna `$437dbf0e-84ff-417a-965d-ed2bb9650972` eklenir.
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: E-Document Core `$e1d97edc-c239-46b4-8d84-6368bdf67c8b`; Field Service Integration `$1ba1031e-eae9-4f20-b9d2-d19b6d1e3f29`; Excise Taxes `$a7bd3b4e-5469-4185-88b5-06745dd4c153`.
 
 **Birincil anahtar:** `Code`
 
@@ -1774,7 +1942,9 @@ Lokasyonlar (depolar)
 | `Prod. Output Whse. Handling` | Enum |  | Üretim çıktısında depo işlemi (0 Depo işlemi yok, 20 Stok yerleştirme, 40 Depo yerleştirme) | 7318 |
 | `Missing SKU Planning Policy` | Enum |  | Stok tutma birimi yoksa planlama kuralı (0 En az bilgi, 1 Stok kartı, 3 Planlama) | 7350 |
 | `SKU Creation Policy` | Enum |  | Stok tutma birimi oluşturma kuralı (0 İzinli, 1 Bloke) | 7351 |
-| `Transfer Doc. Sending Profile` | Code | 20 | Transfer belgesi gönderme profili | 6100 |
+| `Transfer Doc. Sending Profile` | Code | 20 | Transfer belgesi gönderme profili; E-Document Core eklentisi | 6100 |
+| `Coupled to FS` | Boolean |  | Field Service kaydıyla eşlendi; FlowField, SQL'de yok, kaynağı CRM Integration Record; Field Service Integration eklentisi | 12000 |
+| `Excise Bonded Location` | Enum |  | Özel tüketim vergisi askıya alınan lokasyon; Excise Taxes eklentisi | 7412 |
 
 **İlişkiler**
 
@@ -1926,6 +2096,8 @@ Sorumluluk merkezleri
 
 > Tablo numarası 5714. SQL adı: Business Central'da `[ŞİRKET ADI$Responsibility Center$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Responsibility Center]`.
 
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`.
+
 **Birincil anahtar:** `Code`
 
 **Alanlar**
@@ -1951,6 +2123,7 @@ Sorumluluk merkezleri
 | `Home Page` | Text | 255 | Web sitesi | 103 |
 | `Date Filter` | Date |  | Tarih süzgeci; FlowFilter, SQL'de yok | 5900 |
 | `Contract Gain/Loss Amount` | Decimal |  | Sözleşme kâr/zarar tutarı; FlowField, SQL'de yok, kaynağı Contract Gain/Loss Entry | 5901 |
+| `Water Capacity Unit` | Code | 10 | Su kapasitesi birimi; Sustainability eklentisi | 6212 |
 
 **İlişkiler**
 
@@ -1962,6 +2135,7 @@ Sorumluluk merkezleri
 | `Global Dimension 1 Code` | [`Dimension Value`](01-finans.md#dimension-value) | Code ile eşleşir; Global Dimension No. = 1 |
 | `Global Dimension 2 Code` | [`Dimension Value`](01-finans.md#dimension-value) | Code ile eşleşir; Global Dimension No. = 2 |
 | `Location Code` | [`Location`](#location) | Code ile eşleşir |
+| `Water Capacity Unit` | [`Unit of Measure`](#unit-of-measure) | Code ile eşleşir |
 
 ## Inventory Posting Group
 
@@ -2026,8 +2200,6 @@ Stok kurulumu (tek satır)
 
 > Tablo numarası 313. SQL adı: Business Central'da `[ŞİRKET ADI$Inventory Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Inventory Setup]`.
 
-> Tablodaki 56 alandan öne çıkan 45 alan listelenir.
-
 **Birincil anahtar:** `Primary Key`
 
 **Alanlar**
@@ -2051,12 +2223,16 @@ Stok kurulumu (tek satır)
 | `Blank Overflow Level` | Option |  | Boş taşma düzeyinin anlamı (0 Varsayılan hesaba izin ver, 1 Yalnızca stok değerleri) | 43 |
 | `Default Dampener Period` | DateFormula |  | Varsayılan küçük değişiklik süresi | 44 |
 | `Variant Mandatory if Exists` | Boolean |  | Varyant varsa zorunlu | 45 |
+| `Skip Prompt to Create Item` | Boolean |  | Stok kartı oluşturma sorusunu atla | 50 |
 | `Copy Item Descr. to Entries` | Boolean |  | Stok açıklamasını hareketlere kopyala | 51 |
 | `Allow Inventory Adjustment` | Boolean |  | Stok düzeltmesine izin | 60 |
+| `Invt. Cost Jnl. Template Name` | Code | 10 | Stok maliyeti kaydının günlük şablonu | 180 |
+| `Invt. Cost Jnl. Batch Name` | Code | 10 | Stok maliyeti kaydının günlük grubu | 181 |
 | `Transfer Order Nos.` | Code | 20 | Transfer siparişi numara serisi | 5700 |
 | `Posted Transfer Shpt. Nos.` | Code | 20 | Kaydedilmiş transfer sevkiyatı numara serisi | 5701 |
 | `Posted Transfer Rcpt. Nos.` | Code | 20 | Kaydedilmiş transfer girişi numara serisi | 5702 |
 | `Copy Comments Order to Shpt.` | Boolean |  | Yorumları siparişten sevkiyata kopyala | 5703 |
+| `Copy Comments Order to Rcpt.` | Boolean |  | Yorumları siparişten mal girişine kopyala | 5704 |
 | `Nonstock Item Nos.` | Code | 20 | Katalog ürünü numara serisi | 5718 |
 | `Outbound Whse. Handling Time` | DateFormula |  | Depo çıkış hazırlık süresi | 5790 |
 | `Inbound Whse. Handling Time` | DateFormula |  | Depo giriş hazırlık süresi | 5791 |
@@ -2064,21 +2240,28 @@ Stok kurulumu (tek satır)
 | `Default Costing Method` | Enum |  | Varsayılan maliyet yöntemi (0 FIFO, 1 LIFO, 2 Özel tanımlı, 3 Ortalama, 4 Standart) | 5801 |
 | `Average Cost Calc. Type` | Enum |  | Ortalama maliyet hesaplama türü (0 boş, 1 Stok, 2 Stok, lokasyon ve varyant) | 5804 |
 | `Average Cost Period` | Enum |  | Ortalama maliyet dönemi (0 boş, 1 Gün, 2 Hafta, 3 Ay, 4 Çeyrek, 5 Yıl, 6 Muhasebe dönemi) | 5805 |
+| `Allow Invt. Doc. Reservation` | Boolean |  | Stok belgelerinde rezervasyona izin ver | 5849 |
 | `Invt. Receipt Nos.` | Code | 20 | Stok giriş belgesi numara serisi | 5850 |
 | `Posted Invt. Receipt Nos.` | Code | 20 | Kaydedilmiş stok girişi numara serisi | 5851 |
 | `Invt. Shipment Nos.` | Code | 20 | Stok çıkış belgesi numara serisi | 5852 |
 | `Posted Invt. Shipment Nos.` | Code | 20 | Kaydedilmiş stok çıkışı numara serisi | 5853 |
-| `Direct Transfer Posting` | Option |  | Doğrudan transfer kaydı; kaldırılacak | 5855 |
+| `Copy Comments to Invt. Doc.` | Boolean |  | Yorumları stok belgesine kopyala | 5854 |
+| `Direct Transfer Posting` | Option |  | Doğrudan transfer kaydı (0 Giriş ve sevkiyat, 1 Doğrudan transfer); kaldırılacak | 5855 |
 | `Posted Direct Trans. Nos.` | Code | 20 | Kaydedilmiş doğrudan transfer numara serisi | 5856 |
+| `Direct Transfer Posting Type` | Enum |  | Doğrudan transferin kaydedilme biçimi (0 boş, 10 Sevkiyat ve giriş, 20 Doğrudan transfer) | 5857 |
 | `Package Nos.` | Code | 20 | Paket numarası numara serisi | 5860 |
 | `Phys. Invt. Order Nos.` | Code | 20 | Sayım emri numara serisi | 5875 |
 | `Posted Phys. Invt. Order Nos.` | Code | 20 | Kaydedilmiş sayım emri numara serisi | 5876 |
 | `Package Caption` | Text | 30 | Paket alanının başlığı | 6500 |
+| `Item Group Dimension Code` | Code | 20 | Stok grubu boyutu kodu | 7101 |
 | `Inventory Put-away Nos.` | Code | 20 | Stok yerleştirme numara serisi | 7300 |
 | `Inventory Pick Nos.` | Code | 20 | Stok toplama numara serisi | 7301 |
 | `Posted Invt. Put-away Nos.` | Code | 20 | Kaydedilmiş yerleştirme numara serisi | 7302 |
 | `Posted Invt. Pick Nos.` | Code | 20 | Kaydedilmiş toplama numara serisi | 7303 |
 | `Inventory Movement Nos.` | Code | 20 | Stok taşıma numara serisi | 7304 |
+| `Registered Invt. Movement Nos.` | Code | 20 | Kaydedilmiş stok taşıma numara serisi | 7305 |
+| `Internal Movement Nos.` | Code | 20 | Depo içi taşıma numara serisi | 7306 |
+| `Disable Cost Adjmt. Signals` | Boolean |  | Maliyet düzeltme uyarılarını kapat | 5840 |
 
 **İlişkiler**
 
@@ -2086,6 +2269,8 @@ Stok kurulumu (tek satır)
 |---|---|---|
 | `Item Nos.` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
 | `Current Demand Forecast` | [`Production Forecast Name`](11-planlama.md#production-forecast-name) | Name ile eşleşir |
+| `Invt. Cost Jnl. Template Name` | [`Gen. Journal Template`](01-finans.md#gen-journal-template) | Name ile eşleşir |
+| `Invt. Cost Jnl. Batch Name` | [`Gen. Journal Batch`](01-finans.md#gen-journal-batch) | Name ile eşleşir; Journal Template Name = Invt. Cost Jnl. Template Name; Invt. Cost Jnl. Template Name ≠ '' iken |
 | `Transfer Order Nos.` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
 | `Posted Transfer Shpt. Nos.` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
 | `Posted Transfer Rcpt. Nos.` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
@@ -2098,11 +2283,14 @@ Stok kurulumu (tek satır)
 | `Package Nos.` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
 | `Phys. Invt. Order Nos.` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
 | `Posted Phys. Invt. Order Nos.` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
+| `Item Group Dimension Code` | [`Dimension`](01-finans.md#dimension) | Code ile eşleşir |
 | `Inventory Put-away Nos.` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
 | `Inventory Pick Nos.` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
 | `Posted Invt. Put-away Nos.` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
 | `Posted Invt. Pick Nos.` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
 | `Inventory Movement Nos.` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
+| `Registered Invt. Movement Nos.` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
+| `Internal Movement Nos.` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
 
 ## Inventory Period
 
@@ -2144,6 +2332,8 @@ Stok belgelerinin yorumları
 Açık transfer siparişi başlıkları
 
 > Tablo numarası 5740. SQL adı: Business Central'da `[ŞİRKET ADI$Transfer Header$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Transfer Header]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Quality Management `$bc7b3891-f61b-4883-bbb3-384cdef88bec`; Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`; Subcontracting `$1f32a50d-0057-4b95-b5df-cc04d7e89470`.
 
 **Birincil anahtar:** `No.`
 
@@ -2207,6 +2397,16 @@ Açık transfer siparişi başlıkları
 | `Date Filter` | Date |  | Tarih süzgeci; FlowFilter, SQL'de yok | 5796 |
 | `Has Shipped Lines` | Boolean |  | Sevk edilmiş satırı var; FlowField, SQL'de yok, kaynağı Transfer Line | 8000 |
 | `Assigned User ID` | Code | 50 | Atanan kullanıcı | 9000 |
+| `Qlty. Inspection No.` | Code | 20 | Kalite muayenesi numarası; Quality Management eklentisi | 20400 |
+| `Qlty. Re-inspection No.` | Integer |  | Yeniden muayene numarası; Quality Management eklentisi | 20401 |
+| `Sustainability Lines Exist` | Boolean |  | Sürdürülebilirlik satırı var; FlowField, SQL'de yok, kaynağı Transfer Line; Sustainability eklentisi | 6210 |
+| `Total CO2e` | Decimal |  | Toplam CO2 eşdeğeri; FlowField, SQL'de yok, kaynağı Transfer Line; Sustainability eklentisi | 6211 |
+| `Posted Shipped Total CO2e` | Decimal |  | Kaydedilmiş sevkiyatın toplam CO2 eşdeğeri; FlowField, SQL'de yok, kaynağı Transfer Line; Sustainability eklentisi | 6212 |
+| `Subcontr. Purch. Order No.` | Code | 20 | Fason satınalma siparişi numarası; Subcontracting eklentisi | 20530 |
+| `Subcontr. PO Line No.` | Integer |  | Fason satınalma siparişi satır numarası; Subcontracting eklentisi | 20531 |
+| `Source ID` | Code | 20 | Kaynak belge numarası; Subcontracting eklentisi | 20536 |
+| `Source Ref. No.` | Integer |  | Kaynak satır numarası; Subcontracting eklentisi | 20537 |
+| `Subc. Return Order` | Boolean |  | Fason iade siparişi mi; Subcontracting eklentisi | 20541 |
 
 **İlişkiler**
 
@@ -2236,12 +2436,16 @@ Açık transfer siparişi başlıkları
 | `Transaction Specification` | [`Transaction Specification`](20-genel.md#transaction-specification) | Code ile eşleşir |
 | `Dimension Set ID` | [`Dimension Set Entry`](01-finans.md#dimension-set-entry) | Dimension Set ID ile eşleşir |
 | `Assigned User ID` | [`User Setup`](21-sistem.md#user-setup) | User ID ile eşleşir |
+| `Qlty. Inspection No.` | [`Qlty. Inspection Header`](26-kalite.md#qlty-inspection-header) | No. ile eşleşir |
+| `Qlty. Re-inspection No.` | [`Qlty. Inspection Header`](26-kalite.md#qlty-inspection-header) | Re-inspection No. ile eşleşir; No. = Qlty. Inspection No. |
 
 ## Transfer Line
 
 Açık transfer siparişi satırları
 
 > Tablo numarası 5741. SQL adı: Business Central'da `[ŞİRKET ADI$Transfer Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Transfer Line]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`; Subcontracting `$1f32a50d-0057-4b95-b5df-cc04d7e89470`.
 
 **Birincil anahtar:** `Document No.`, `Line No.`
 
@@ -2311,6 +2515,27 @@ Açık transfer siparişi satırları
 | `Transfer-from Bin Code` | Code | 20 | Çıkış lokasyonu: raf (bin) kodu | 7300 |
 | `Transfer-To Bin Code` | Code | 20 | Varış rafı (bin) kodu | 7301 |
 | `Planning Flexibility` | Enum |  | Planlama esnekliği (0 Sınırsız, 1 Yok) | 99000755 |
+| `Sust. Account No.` | Code | 20 | Sürdürülebilirlik hesabı numarası; Sustainability eklentisi | 6210 |
+| `Sust. Account Name` | Text | 100 | Sürdürülebilirlik hesabı adı; Sustainability eklentisi | 6211 |
+| `Sust. Account Category` | Code | 20 | Sürdürülebilirlik hesabı kategorisi; Sustainability eklentisi | 6212 |
+| `Sust. Account Subcategory` | Code | 20 | Sürdürülebilirlik hesabı alt kategorisi; Sustainability eklentisi | 6213 |
+| `CO2e per Unit` | Decimal |  | Birim başına CO2 eşdeğeri; Sustainability eklentisi | 6214 |
+| `Total CO2e` | Decimal |  | Toplam CO2 eşdeğeri; Sustainability eklentisi | 6215 |
+| `Posted Shipped Total CO2e` | Decimal |  | Kaydedilmiş sevkiyatın toplam CO2 eşdeğeri; Sustainability eklentisi | 6216 |
+| `Subc. Purch. Order No.` | Code | 20 | Fason satınalma siparişi numarası; Subcontracting eklentisi | 20530 |
+| `Subc. Purch. Order Line No.` | Integer |  | Fason satınalma siparişi satır numarası; Subcontracting eklentisi | 20531 |
+| `Subc. Prod. Order No.` | Code | 20 | Üretim emri numarası (fason); Subcontracting eklentisi | 20532 |
+| `Subc. Prod. Order Line No.` | Integer |  | Üretim emri satır numarası (fason); Subcontracting eklentisi | 20533 |
+| `Subc. Prod. Ord. Comp Line No.` | Integer |  | Üretim emri bileşen satır numarası (fason); Subcontracting eklentisi | 20534 |
+| `Subc. Routing No.` | Code | 20 | Rota numarası (fason); Subcontracting eklentisi | 20535 |
+| `Subc. Routing Reference No.` | Integer |  | Rota referans numarası (fason); Subcontracting eklentisi | 20536 |
+| `Subc. Work Center No.` | Code | 20 | Fason iş merkezi numarası; Subcontracting eklentisi | 20537 |
+| `Subc. Operation No.` | Code | 10 | Fason operasyon numarası; Subcontracting eklentisi | 20538 |
+| `Subc. Return Order` | Boolean |  | Fason iade siparişi mi; Subcontracting eklentisi | 20539 |
+| `Transfer WIP Item` | Boolean |  | Yarı mamul transferi; Subcontracting eklentisi | 20560 |
+| `Whse. Inbnd. Otsdg. Qty` | Decimal |  | Depo girişinde bekleyen miktar; FlowField, SQL'de yok, kaynağı Warehouse Receipt Line; Subcontracting eklentisi | 20561 |
+| `Whse Outbnd. Otsdg. Qty` | Decimal |  | Depo çıkışında bekleyen miktar; FlowField, SQL'de yok, kaynağı Warehouse Shipment Line; Subcontracting eklentisi | 20562 |
+| `Prev. Operation No.` | Code | 10 | Önceki operasyon numarası; Subcontracting eklentisi | 20563 |
 
 **İlişkiler**
 
@@ -2334,12 +2559,24 @@ Açık transfer siparişi satırları
 | `Item Category Code` | [`Item Category`](#item-category) | Code ile eşleşir |
 | `Transfer-from Bin Code` | [`Bin Content`](09-depo.md#bin-content) | Bin Code ile eşleşir; Location Code = Transfer-from Code; Item No. = Item No.; Variant Code = Variant Code |
 | `Transfer-To Bin Code` | [`Bin`](09-depo.md#bin) | Code ile eşleşir; Location Code = Transfer-to Code |
+| `Sust. Account No.` | [`Sustainability Account`](27-surdurulebilirlik.md#sustainability-account) | No. ile eşleşir |
+| `Sust. Account Category` | [`Sustain. Account Category`](27-surdurulebilirlik.md#sustain-account-category) | Code ile eşleşir |
+| `Sust. Account Subcategory` | [`Sustain. Account Subcategory`](27-surdurulebilirlik.md#sustain-account-subcategory) | Code ile eşleşir; Category Code = Sust. Account Category |
+| `Subc. Prod. Order No.` | [`Production Order`](10-uretim.md#production-order) | No. ile eşleşir |
+| `Subc. Prod. Order Line No.` | [`Prod. Order Line`](10-uretim.md#prod-order-line) | Line No. ile eşleşir; Prod. Order No. = Subc. Prod. Order No. |
+| `Subc. Prod. Ord. Comp Line No.` | [`Prod. Order Component`](10-uretim.md#prod-order-component) | Line No. ile eşleşir; Prod. Order No. = Subc. Prod. Order No.; Prod. Order Line No. = Subc. Prod. Order Line No. |
+| `Subc. Routing No.` | [`Routing Header`](10-uretim.md#routing-header) | No. ile eşleşir |
+| `Subc. Work Center No.` | [`Work Center`](10-uretim.md#work-center) | No. ile eşleşir |
+| `Subc. Operation No.` | [`Prod. Order Routing Line`](10-uretim.md#prod-order-routing-line) | Operation No. ile eşleşir; Prod. Order No. = Subc. Prod. Order No.; Routing No. = Subc. Routing No. |
+| `Prev. Operation No.` | [`Prod. Order Routing Line`](10-uretim.md#prod-order-routing-line) | Operation No. ile eşleşir; Prod. Order No. = Subc. Prod. Order No.; Routing No. = Subc. Routing No. |
 
 ## Transfer Shipment Header
 
 Kaydedilmiş transfer sevkiyatı başlıkları
 
 > Tablo numarası 5744. SQL adı: Business Central'da `[ŞİRKET ADI$Transfer Shipment Header$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Transfer Shipment Header]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Quality Management `$bc7b3891-f61b-4883-bbb3-384cdef88bec`; Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`; Subcontracting `$1f32a50d-0057-4b95-b5df-cc04d7e89470`.
 
 **Birincil anahtar:** `No.`
 
@@ -2390,6 +2627,15 @@ Kaydedilmiş transfer sevkiyatı başlıkları
 | `Transaction Specification` | Code | 10 | İşlem ayrıntısı (Intrastat) | 64 |
 | `Direct Transfer` | Boolean |  | Doğrudan transfer | 70 |
 | `Dimension Set ID` | Integer |  | Boyut kümesi numarası | 480 |
+| `Qlty. Inspection No.` | Code | 20 | Kalite muayenesi numarası; Quality Management eklentisi | 20400 |
+| `Qlty. Re-inspection No.` | Integer |  | Yeniden muayene numarası; Quality Management eklentisi | 20401 |
+| `Sustainability Lines Exist` | Boolean |  | Sürdürülebilirlik satırı var; FlowField, SQL'de yok, kaynağı Transfer Shipment Line; Sustainability eklentisi | 6210 |
+| `Total CO2e` | Decimal |  | Toplam CO2 eşdeğeri; FlowField, SQL'de yok, kaynağı Sustainability Value Entry; Sustainability eklentisi | 6211 |
+| `Subcontr. Purch. Order No.` | Code | 20 | Fason satınalma siparişi numarası; Subcontracting eklentisi | 20530 |
+| `Subcontr. PO Line No.` | Integer |  | Fason satınalma siparişi satır numarası; Subcontracting eklentisi | 20531 |
+| `Source ID` | Code | 20 | Kaynak belge numarası; Subcontracting eklentisi | 20536 |
+| `Source Ref. No.` | Integer |  | Kaynak satır numarası; Subcontracting eklentisi | 20537 |
+| `Subc. Return Order` | Boolean |  | Fason iade siparişi mi; Subcontracting eklentisi | 20541 |
 
 **İlişkiler**
 
@@ -2417,12 +2663,16 @@ Kaydedilmiş transfer sevkiyatı başlıkları
 | `Area` | [`Area`](20-genel.md#area) | Code ile eşleşir |
 | `Transaction Specification` | [`Transaction Specification`](20-genel.md#transaction-specification) | Code ile eşleşir |
 | `Dimension Set ID` | [`Dimension Set Entry`](01-finans.md#dimension-set-entry) | Dimension Set ID ile eşleşir |
+| `Qlty. Inspection No.` | [`Qlty. Inspection Header`](26-kalite.md#qlty-inspection-header) | No. ile eşleşir |
+| `Qlty. Re-inspection No.` | [`Qlty. Inspection Header`](26-kalite.md#qlty-inspection-header) | Re-inspection No. ile eşleşir; No. = Qlty. Inspection No. |
 
 ## Transfer Shipment Line
 
 Kaydedilmiş transfer sevkiyatı satırları
 
 > Tablo numarası 5745. SQL adı: Business Central'da `[ŞİRKET ADI$Transfer Shipment Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Transfer Shipment Line]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`; Subcontracting `$1f32a50d-0057-4b95-b5df-cc04d7e89470`.
 
 **Birincil anahtar:** `Document No.`, `Line No.`
 
@@ -2464,6 +2714,23 @@ Kaydedilmiş transfer sevkiyatı satırları
 | `Item Category Code` | Code | 20 | Stok kategorisi kodu | 5704 |
 | `Correction Line` | Boolean |  | Düzeltme satırı | 5817 |
 | `Transfer-from Bin Code` | Code | 20 | Çıkış lokasyonu: raf (bin) kodu | 7300 |
+| `Sust. Account No.` | Code | 20 | Sürdürülebilirlik hesabı numarası; Sustainability eklentisi | 6210 |
+| `Sust. Account Name` | Text | 100 | Sürdürülebilirlik hesabı adı; Sustainability eklentisi | 6211 |
+| `Sust. Account Category` | Code | 20 | Sürdürülebilirlik hesabı kategorisi; Sustainability eklentisi | 6212 |
+| `Sust. Account Subcategory` | Code | 20 | Sürdürülebilirlik hesabı alt kategorisi; Sustainability eklentisi | 6213 |
+| `CO2e per Unit` | Decimal |  | Birim başına CO2 eşdeğeri; Sustainability eklentisi | 6214 |
+| `Total CO2e` | Decimal |  | Toplam CO2 eşdeğeri; Sustainability eklentisi | 6215 |
+| `Subc. Purch. Order No.` | Code | 20 | Fason satınalma siparişi numarası; Subcontracting eklentisi | 20530 |
+| `Subc. Purch. Order Line No.` | Integer |  | Fason satınalma siparişi satır numarası; Subcontracting eklentisi | 20531 |
+| `Subc. Prod. Order No.` | Code | 20 | Üretim emri numarası (fason); Subcontracting eklentisi | 20532 |
+| `Subc. Prod. Order Line No.` | Integer |  | Üretim emri satır numarası (fason); Subcontracting eklentisi | 20533 |
+| `Subc. Prod. Ord. Comp Line No.` | Integer |  | Üretim emri bileşen satır numarası (fason); Subcontracting eklentisi | 20534 |
+| `Subc. Routing No.` | Code | 20 | Rota numarası (fason); Subcontracting eklentisi | 20535 |
+| `Subc. Routing Reference No.` | Integer |  | Rota referans numarası (fason); Subcontracting eklentisi | 20536 |
+| `Subc. Work Center No.` | Code | 20 | Fason iş merkezi numarası; Subcontracting eklentisi | 20537 |
+| `Subc. Operation No.` | Code | 10 | Fason operasyon numarası; Subcontracting eklentisi | 20538 |
+| `Subc. Return Order` | Boolean |  | Fason iade siparişi mi; Subcontracting eklentisi | 20539 |
+| `Transfer WIP Item` | Boolean |  | Yarı mamul transferi; Subcontracting eklentisi | 20560 |
 
 **İlişkiler**
 
@@ -2485,12 +2752,23 @@ Kaydedilmiş transfer sevkiyatı satırları
 | `Dimension Set ID` | [`Dimension Set Entry`](01-finans.md#dimension-set-entry) | Dimension Set ID ile eşleşir |
 | `Item Category Code` | [`Item Category`](#item-category) | Code ile eşleşir |
 | `Transfer-from Bin Code` | [`Bin`](09-depo.md#bin) | Code ile eşleşir; Location Code = Transfer-from Code; Item Filter = Item No.; Variant Filter = Variant Code |
+| `Sust. Account No.` | [`Sustainability Account`](27-surdurulebilirlik.md#sustainability-account) | No. ile eşleşir |
+| `Sust. Account Category` | [`Sustain. Account Category`](27-surdurulebilirlik.md#sustain-account-category) | Code ile eşleşir |
+| `Sust. Account Subcategory` | [`Sustain. Account Subcategory`](27-surdurulebilirlik.md#sustain-account-subcategory) | Code ile eşleşir; Category Code = Sust. Account Category |
+| `Subc. Prod. Order No.` | [`Production Order`](10-uretim.md#production-order) | No. ile eşleşir |
+| `Subc. Prod. Order Line No.` | [`Prod. Order Line`](10-uretim.md#prod-order-line) | Line No. ile eşleşir; Prod. Order No. = Subc. Prod. Order No. |
+| `Subc. Prod. Ord. Comp Line No.` | [`Prod. Order Component`](10-uretim.md#prod-order-component) | Line No. ile eşleşir; Prod. Order No. = Subc. Prod. Order No.; Prod. Order Line No. = Subc. Prod. Order Line No. |
+| `Subc. Routing No.` | [`Routing Header`](10-uretim.md#routing-header) | No. ile eşleşir |
+| `Subc. Work Center No.` | [`Work Center`](10-uretim.md#work-center) | No. ile eşleşir |
+| `Subc. Operation No.` | [`Prod. Order Routing Line`](10-uretim.md#prod-order-routing-line) | Operation No. ile eşleşir; Prod. Order No. = Subc. Prod. Order No.; Routing No. = Subc. Routing No. |
 
 ## Transfer Receipt Header
 
 Kaydedilmiş transfer girişi başlıkları
 
 > Tablo numarası 5746. SQL adı: Business Central'da `[ŞİRKET ADI$Transfer Receipt Header$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Transfer Receipt Header]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Quality Management `$bc7b3891-f61b-4883-bbb3-384cdef88bec`; Subcontracting `$1f32a50d-0057-4b95-b5df-cc04d7e89470`.
 
 **Birincil anahtar:** `No.`
 
@@ -2541,6 +2819,13 @@ Kaydedilmiş transfer girişi başlıkları
 | `Transaction Specification` | Code | 10 | İşlem ayrıntısı (Intrastat) | 64 |
 | `Direct Transfer` | Boolean |  | Doğrudan transfer | 70 |
 | `Dimension Set ID` | Integer |  | Boyut kümesi numarası | 480 |
+| `Qlty. Inspection No.` | Code | 20 | Kalite muayenesi numarası; Quality Management eklentisi | 20400 |
+| `Qlty. Re-inspection No.` | Integer |  | Yeniden muayene numarası; Quality Management eklentisi | 20401 |
+| `Subcontr. Purch. Order No.` | Code | 20 | Fason satınalma siparişi numarası; Subcontracting eklentisi | 20530 |
+| `Subcontr. PO Line No.` | Integer |  | Fason satınalma siparişi satır numarası; Subcontracting eklentisi | 20531 |
+| `Source ID` | Code | 20 | Kaynak belge numarası; Subcontracting eklentisi | 20536 |
+| `Source Ref. No.` | Integer |  | Kaynak satır numarası; Subcontracting eklentisi | 20537 |
+| `Subc. Return Order` | Boolean |  | Fason iade siparişi mi; Subcontracting eklentisi | 20541 |
 
 **İlişkiler**
 
@@ -2568,12 +2853,16 @@ Kaydedilmiş transfer girişi başlıkları
 | `Area` | [`Area`](20-genel.md#area) | Code ile eşleşir |
 | `Transaction Specification` | [`Transaction Specification`](20-genel.md#transaction-specification) | Code ile eşleşir |
 | `Dimension Set ID` | [`Dimension Set Entry`](01-finans.md#dimension-set-entry) | Dimension Set ID ile eşleşir |
+| `Qlty. Inspection No.` | [`Qlty. Inspection Header`](26-kalite.md#qlty-inspection-header) | No. ile eşleşir |
+| `Qlty. Re-inspection No.` | [`Qlty. Inspection Header`](26-kalite.md#qlty-inspection-header) | Re-inspection No. ile eşleşir; No. = Qlty. Inspection No. |
 
 ## Transfer Receipt Line
 
 Kaydedilmiş transfer girişi satırları
 
 > Tablo numarası 5747. SQL adı: Business Central'da `[ŞİRKET ADI$Transfer Receipt Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Transfer Receipt Line]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Subcontracting `$1f32a50d-0057-4b95-b5df-cc04d7e89470`.
 
 **Birincil anahtar:** `Document No.`, `Line No.`
 
@@ -2612,6 +2901,17 @@ Kaydedilmiş transfer girişi satırları
 | `Dimension Set ID` | Integer |  | Boyut kümesi numarası | 480 |
 | `Item Category Code` | Code | 20 | Stok kategorisi kodu | 5704 |
 | `Transfer-To Bin Code` | Code | 20 | Varış rafı (bin) kodu | 7301 |
+| `Subc. Purch. Order No.` | Code | 20 | Fason satınalma siparişi numarası; Subcontracting eklentisi | 20530 |
+| `Subc. Purch. Order Line No.` | Integer |  | Fason satınalma siparişi satır numarası; Subcontracting eklentisi | 20531 |
+| `Subc. Prod. Order No.` | Code | 20 | Üretim emri numarası (fason); Subcontracting eklentisi | 20532 |
+| `Subc. Prod. Order Line No.` | Integer |  | Üretim emri satır numarası (fason); Subcontracting eklentisi | 20533 |
+| `Subc. Prod. Ord. Comp Line No.` | Integer |  | Üretim emri bileşen satır numarası (fason); Subcontracting eklentisi | 20534 |
+| `Subc. Routing No.` | Code | 20 | Rota numarası (fason); Subcontracting eklentisi | 20535 |
+| `Subc. Routing Reference No.` | Integer |  | Rota referans numarası (fason); Subcontracting eklentisi | 20536 |
+| `Subc. Work Center No.` | Code | 20 | Fason iş merkezi numarası; Subcontracting eklentisi | 20537 |
+| `Subc. Operation No.` | Code | 10 | Fason operasyon numarası; Subcontracting eklentisi | 20538 |
+| `Subc. Return Order` | Boolean |  | Fason iade siparişi mi; Subcontracting eklentisi | 20539 |
+| `Transfer WIP Item` | Boolean |  | Yarı mamul transferi; Subcontracting eklentisi | 20560 |
 
 **İlişkiler**
 
@@ -2633,12 +2933,20 @@ Kaydedilmiş transfer girişi satırları
 | `Dimension Set ID` | [`Dimension Set Entry`](01-finans.md#dimension-set-entry) | Dimension Set ID ile eşleşir |
 | `Item Category Code` | [`Item Category`](#item-category) | Code ile eşleşir |
 | `Transfer-To Bin Code` | [`Bin`](09-depo.md#bin) | Code ile eşleşir; Location Code = Transfer-to Code; Item Filter = Item No.; Variant Filter = Variant Code |
+| `Subc. Prod. Order No.` | [`Production Order`](10-uretim.md#production-order) | No. ile eşleşir |
+| `Subc. Prod. Order Line No.` | [`Prod. Order Line`](10-uretim.md#prod-order-line) | Line No. ile eşleşir; Prod. Order No. = Subc. Prod. Order No. |
+| `Subc. Prod. Ord. Comp Line No.` | [`Prod. Order Component`](10-uretim.md#prod-order-component) | Line No. ile eşleşir; Prod. Order No. = Subc. Prod. Order No.; Prod. Order Line No. = Subc. Prod. Order Line No. |
+| `Subc. Routing No.` | [`Routing Header`](10-uretim.md#routing-header) | No. ile eşleşir |
+| `Subc. Work Center No.` | [`Work Center`](10-uretim.md#work-center) | No. ile eşleşir |
+| `Subc. Operation No.` | [`Prod. Order Routing Line`](10-uretim.md#prod-order-routing-line) | Operation No. ile eşleşir; Prod. Order No. = Subc. Prod. Order No.; Routing No. = Subc. Routing No. |
 
 ## Direct Trans. Header
 
 Kaydedilmiş doğrudan transfer başlıkları
 
 > Tablo numarası 5856. SQL adı: Business Central'da `[ŞİRKET ADI$Direct Trans_ Header$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Direct Trans_ Header]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Quality Management `$bc7b3891-f61b-4883-bbb3-384cdef88bec`; Subcontracting `$1f32a50d-0057-4b95-b5df-cc04d7e89470`.
 
 **Birincil anahtar:** `No.`
 
@@ -2676,6 +2984,14 @@ Kaydedilmiş doğrudan transfer başlıkları
 | `Transfer-to Contact` | Text | 100 | Varış lokasyonu: ilgili kişi | 31 |
 | `External Document No.` | Code | 35 | Dış belge numarası | 32 |
 | `Dimension Set ID` | Integer |  | Boyut kümesi numarası | 480 |
+| `Qlty. Inspection No.` | Code | 20 | Kalite muayenesi numarası; Quality Management eklentisi | 20400 |
+| `Qlty. Re-inspection No.` | Integer |  | Yeniden muayene numarası; Quality Management eklentisi | 20401 |
+| `Subcontr. Purch. Order No.` | Code | 20 | Fason satınalma siparişi numarası; Subcontracting eklentisi | 20530 |
+| `Subcontr. PO Line No.` | Integer |  | Fason satınalma siparişi satır numarası; Subcontracting eklentisi | 20531 |
+| `Source ID` | Code | 20 | Kaynak belge numarası; Subcontracting eklentisi | 20536 |
+| `Source Ref. No.` | Integer |  | Kaynak satır numarası; Subcontracting eklentisi | 20537 |
+| `Source Type` | Enum |  | Kaynak türü; Subcontracting eklentisi | 20540 |
+| `Return Order` | Boolean |  | İade siparişi mi; Subcontracting eklentisi | 20541 |
 
 **İlişkiler**
 
@@ -2692,12 +3008,16 @@ Kaydedilmiş doğrudan transfer başlıkları
 | `Transfer Order No.` | [`Transfer Header`](#transfer-header) | No. ile eşleşir |
 | `No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
 | `Dimension Set ID` | [`Dimension Set Entry`](01-finans.md#dimension-set-entry) | Dimension Set ID ile eşleşir |
+| `Qlty. Inspection No.` | [`Qlty. Inspection Header`](26-kalite.md#qlty-inspection-header) | No. ile eşleşir |
+| `Qlty. Re-inspection No.` | [`Qlty. Inspection Header`](26-kalite.md#qlty-inspection-header) | Re-inspection No. ile eşleşir; No. = Qlty. Inspection No. |
 
 ## Direct Trans. Line
 
 Kaydedilmiş doğrudan transfer satırları
 
 > Tablo numarası 5857. SQL adı: Business Central'da `[ŞİRKET ADI$Direct Trans_ Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Direct Trans_ Line]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Subcontracting `$1f32a50d-0057-4b95-b5df-cc04d7e89470`.
 
 **Birincil anahtar:** `Document No.`, `Line No.`
 
@@ -2734,6 +3054,17 @@ Kaydedilmiş doğrudan transfer satırları
 | `Item Category Code` | Code | 20 | Stok kategorisi kodu | 5704 |
 | `Transfer-from Bin Code` | Code | 20 | Çıkış lokasyonu: raf (bin) kodu | 7300 |
 | `Transfer-To Bin Code` | Code | 20 | Varış rafı (bin) kodu | 7301 |
+| `Subcontr. Purch. Order No.` | Code | 20 | Fason satınalma siparişi numarası; Subcontracting eklentisi | 20530 |
+| `Subcontr. PO Line No.` | Integer |  | Fason satınalma siparişi satır numarası; Subcontracting eklentisi | 20531 |
+| `Prod. Order No.` | Code | 20 | Üretim emri numarası; Subcontracting eklentisi | 20532 |
+| `Prod. Order Line No.` | Integer |  | Üretim emri satır numarası; Subcontracting eklentisi | 20533 |
+| `Prod. Order Comp. Line No.` | Integer |  | Üretim emri bileşen satırı numarası; Subcontracting eklentisi | 20534 |
+| `Routing No.` | Code | 20 | Rota numarası; Subcontracting eklentisi | 20535 |
+| `Routing Reference No.` | Integer |  | Rota referans numarası; Subcontracting eklentisi | 20536 |
+| `Work Center No.` | Code | 20 | İş merkezi numarası; Subcontracting eklentisi | 20537 |
+| `Operation No.` | Code | 10 | Operasyon numarası; Subcontracting eklentisi | 20538 |
+| `Return Order` | Boolean |  | İade siparişi mi; Subcontracting eklentisi | 20539 |
+| `Transfer WIP Item` | Boolean |  | Yarı mamul transferi; Subcontracting eklentisi | 20560 |
 
 **İlişkiler**
 
@@ -2753,6 +3084,12 @@ Kaydedilmiş doğrudan transfer satırları
 | `Item Category Code` | [`Item Category`](#item-category) | Code ile eşleşir |
 | `Transfer-from Bin Code` | [`Bin`](09-depo.md#bin) | Code ile eşleşir; Location Code = Transfer-from Code; Item Filter = Item No.; Variant Filter = Variant Code |
 | `Transfer-To Bin Code` | [`Bin`](09-depo.md#bin) | Code ile eşleşir; Location Code = Transfer-to Code; Item Filter = Item No.; Variant Filter = Variant Code |
+| `Prod. Order No.` | [`Production Order`](10-uretim.md#production-order) | No. ile eşleşir |
+| `Prod. Order Line No.` | [`Prod. Order Line`](10-uretim.md#prod-order-line) | Line No. ile eşleşir; Prod. Order No. = Prod. Order No. |
+| `Prod. Order Comp. Line No.` | [`Prod. Order Component`](10-uretim.md#prod-order-component) | Line No. ile eşleşir; Prod. Order No. = Prod. Order No.; Prod. Order Line No. = Prod. Order Line No. |
+| `Routing No.` | [`Routing Header`](10-uretim.md#routing-header) | No. ile eşleşir |
+| `Work Center No.` | [`Work Center`](10-uretim.md#work-center) | No. ile eşleşir |
+| `Operation No.` | [`Prod. Order Routing Line`](10-uretim.md#prod-order-routing-line) | Operation No. ile eşleşir; Prod. Order No. = Prod. Order No.; Routing No. = Routing No. |
 
 ## Transfer Route
 
@@ -3260,6 +3597,7 @@ Sayım hareketleri
 | `Inventory Posting Group` | [`Inventory Posting Group`](#inventory-posting-group) | Code ile eşleşir |
 | `Item Register No.` | [`Item Register`](#item-register) | No. ile eşleşir |
 | `Salespers./Purch. Code` | [`Salesperson/Purchaser`](16-crm.md#salespersonpurchaser) | Code ile eşleşir |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Source Code` | [`Source Code`](20-genel.md#source-code) | Code ile eşleşir |
 | `Global Dimension 1 Code` | [`Dimension Value`](01-finans.md#dimension-value) | Code ile eşleşir; Global Dimension No. = 1 |
 | `Global Dimension 2 Code` | [`Dimension Value`](01-finans.md#dimension-value) | Code ile eşleşir; Global Dimension No. = 2 |
@@ -3442,6 +3780,7 @@ Sayım tutanağı başlıkları
 | `Order No.` | [`Phys. Invt. Order Header`](#phys-invt-order-header) | No. ile eşleşir |
 | `Person Responsible` | [`Employee`](14-insan-kaynaklari.md#employee) | No. ile eşleşir |
 | `Person Recorded` | [`Employee`](14-insan-kaynaklari.md#employee) | No. ile eşleşir |
+| `Recorded by User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Location Code` | [`Location`](#location) | Code ile eşleşir |
 | `Bin Code` | [`Bin`](09-depo.md#bin) | Code ile eşleşir; Location Code = Location Code |
 
@@ -3503,6 +3842,7 @@ Sayım tutanağı satırları
 | `Bin Code` | [`Bin`](09-depo.md#bin) | Code ile eşleşir; Location Code = Location Code |
 | `Unit of Measure Code` | [`Item Unit of Measure`](#item-unit-of-measure) | Code ile eşleşir; Item No. = Item No. |
 | `Person Recorded` | [`Employee`](14-insan-kaynaklari.md#employee) | No. ile eşleşir |
+| `Recorded by User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Item Reference Unit of Measure` | [`Item Unit of Measure`](#item-unit-of-measure) | Code ile eşleşir; Item No. = Item No. |
 
 ## Item Tracking Code
@@ -3584,6 +3924,8 @@ Seri numarası kartları
 
 > Tablo numarası 6504. SQL adı: Business Central'da `[ŞİRKET ADI$Serial No_ Information$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Serial No_ Information]`.
 
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Quality Management `$bc7b3891-f61b-4883-bbb3-384cdef88bec`; Intrastat Core `$70912191-3c4c-49fc-a1de-bc6ea1ac9da6`.
+
 **Birincil anahtar:** `Item No.`, `Variant Code`, `Serial No.`
 
 **Alanlar**
@@ -3601,6 +3943,8 @@ Seri numarası kartları
 | `Location Filter` | Code | 10 | Lokasyon süzgeci; FlowFilter, SQL'de yok | 22 |
 | `Bin Filter` | Code | 20 | Raf (bin) süzgeci; FlowFilter, SQL'de yok | 23 |
 | `Expired Inventory` | Decimal |  | Süresi dolan stok; FlowField, SQL'de yok, kaynağı Item Ledger Entry | 24 |
+| `Qlty. Inspection Count` | Integer |  | Kalite muayenesi sayısı; FlowField, SQL'de yok, kaynağı Qlty. Inspection Header; Quality Management eklentisi | 20400 |
+| `Country/Region Code` | Code | 10 | Ülke/bölge kodu; Intrastat Core eklentisi | 4810 |
 
 **İlişkiler**
 
@@ -3608,12 +3952,15 @@ Seri numarası kartları
 |---|---|---|
 | `Item No.` | [`Item`](#item) | No. ile eşleşir |
 | `Variant Code` | [`Item Variant`](#item-variant) | Code ile eşleşir; Item No. = Item No. |
+| `Country/Region Code` | [`Country/Region`](20-genel.md#countryregion) | Code ile eşleşir |
 
 ## Lot No. Information
 
 Lot kartları
 
 > Tablo numarası 6505. SQL adı: Business Central'da `[ŞİRKET ADI$Lot No_ Information$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Lot No_ Information]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Quality Management `$bc7b3891-f61b-4883-bbb3-384cdef88bec`; Intrastat Core `$70912191-3c4c-49fc-a1de-bc6ea1ac9da6`.
 
 **Birincil anahtar:** `Item No.`, `Variant Code`, `Lot No.`
 
@@ -3634,6 +3981,8 @@ Lot kartları
 | `Location Filter` | Code | 10 | Lokasyon süzgeci; FlowFilter, SQL'de yok | 22 |
 | `Bin Filter` | Code | 20 | Raf (bin) süzgeci; FlowFilter, SQL'de yok | 23 |
 | `Expired Inventory` | Decimal |  | Süresi dolan stok; FlowField, SQL'de yok, kaynağı Item Ledger Entry | 24 |
+| `Qlty. Inspection Count` | Integer |  | Kalite muayenesi sayısı; FlowField, SQL'de yok, kaynağı Qlty. Inspection Header; Quality Management eklentisi | 20400 |
+| `Country/Region Code` | Code | 10 | Ülke/bölge kodu; Intrastat Core eklentisi | 4810 |
 
 **İlişkiler**
 
@@ -3641,12 +3990,15 @@ Lot kartları
 |---|---|---|
 | `Item No.` | [`Item`](#item) | No. ile eşleşir |
 | `Variant Code` | [`Item Variant`](#item-variant) | Code ile eşleşir; Item No. = Item No. |
+| `Country/Region Code` | [`Country/Region`](20-genel.md#countryregion) | Code ile eşleşir |
 
 ## Package No. Information
 
 Paket kartları
 
 > Tablo numarası 6515. SQL adı: Business Central'da `[ŞİRKET ADI$Package No_ Information$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Package No_ Information]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Quality Management `$bc7b3891-f61b-4883-bbb3-384cdef88bec`.
 
 **Birincil anahtar:** `Item No.`, `Variant Code`, `Package No.`
 
@@ -3667,6 +4019,7 @@ Paket kartları
 | `Location Filter` | Code | 10 | Lokasyon süzgeci; FlowFilter, SQL'de yok | 22 |
 | `Bin Filter` | Code | 20 | Raf (bin) süzgeci; FlowFilter, SQL'de yok | 23 |
 | `Expired Inventory` | Decimal |  | Süresi dolan stok; FlowField, SQL'de yok, kaynağı Item Ledger Entry | 24 |
+| `Qlty. Inspection Count` | Integer |  | Kalite muayenesi sayısı; FlowField, SQL'de yok, kaynağı Qlty. Inspection Header; Quality Management eklentisi | 20400 |
 
 **İlişkiler**
 
@@ -3716,8 +4069,8 @@ Belge satırlarına girilen seri, lot ve paket bilgileri
 | `Quantity Invoiced (Base)` | Decimal |  | Faturalanan miktar (temel birimde) | 53 |
 | `Qty. to Handle` | Decimal |  | İşlenecek miktar | 60 |
 | `Qty. to Invoice` | Decimal |  | Faturalanacak miktar | 61 |
-| `Buffer Status` | Option |  | Geçici durum bilgisi | 70 |
-| `Buffer Status2` | Option |  | İkinci geçici durum bilgisi | 71 |
+| `Buffer Status` | Option |  | Geçici durum bilgisi (0 boş, 1 Değiştir, 2 Ekle) | 70 |
+| `Buffer Status2` | Option |  | İkinci geçici durum bilgisi (0 boş, 1 Son kullanma tarihi kilitli) | 71 |
 | `Buffer Value1` | Decimal |  | Geçici değer 1 | 72 |
 | `Buffer Value2` | Decimal |  | Geçici değer 2 | 73 |
 | `Buffer Value3` | Decimal |  | Geçici değer 3 | 74 |
@@ -3992,6 +4345,7 @@ Satış ve satınalma bütçesi kayıtları
 | `Source No.` | [`Customer`](02-musteri.md#customer) | No. ile eşleşir; Source Type = Customer iken |
 | `Source No.` | [`Vendor`](03-satici.md#vendor) | No. ile eşleşir; Source Type = Vendor iken |
 | `Source No.` | [`Item`](#item) | No. ile eşleşir; Source Type = Item iken |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Location Code` | [`Location`](#location) | Code ile eşleşir |
 | `Global Dimension 1 Code` | [`Dimension Value`](01-finans.md#dimension-value) | Code ile eşleşir; Global Dimension No. = 1 |
 | `Global Dimension 2 Code` | [`Dimension Value`](01-finans.md#dimension-value) | Code ile eşleşir; Global Dimension No. = 2 |
@@ -4087,6 +4441,8 @@ Gümrük tarife numaraları (GTİP)
 
 > Tablo numarası 260. SQL adı: Business Central'da `[ŞİRKET ADI$Tariff Number$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Tariff Number]`.
 
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Intrastat Core `$70912191-3c4c-49fc-a1de-bc6ea1ac9da6`.
+
 **Birincil anahtar:** `No.`
 
 **Alanlar**
@@ -4096,6 +4452,14 @@ Gümrük tarife numaraları (GTİP)
 | `No.` | Code | 20 | Numara | 1 |
 | `Description` | Text | 100 | Açıklama | 2 |
 | `Supplementary Units` | Boolean |  | Ek ölçü birimi istenir | 3 |
+| `Suppl. Conversion Factor` | Decimal |  | Ek ölçü birimi çevrim katsayısı; Intrastat Core eklentisi | 4810 |
+| `Suppl. Unit of Measure` | Text | 10 | Ek ölçü birimi; Intrastat Core eklentisi | 4811 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Suppl. Unit of Measure` | [`Unit of Measure`](#unit-of-measure) | Code ile eşleşir |
 
 ## Unit of Measure
 
@@ -4138,3 +4502,1114 @@ Gümrük tarife numaraları (GTİP)
 |---|---|---|
 | `Code` | [`Unit of Measure`](#unit-of-measure) | Code ile eşleşir |
 | `Language Code` | [`Language`](20-genel.md#language) | Code ile eşleşir |
+
+## Item Attribute Translation
+
+Stok özelliği adlarının çevirileri
+
+> Tablo numarası 7502. SQL adı: Business Central'da `[ŞİRKET ADI$Item Attribute Translation$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Item Attribute Translation]`.
+
+**Birincil anahtar:** `Attribute ID`, `Language Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Attribute ID` | Integer |  | Özellik numarası | 1 |
+| `Language Code` | Code | 10 | Dil kodu | 2 |
+| `Name` | Text | 250 | Ad | 3 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Attribute ID` | [`Item Attribute`](#item-attribute) | ID ile eşleşir |
+| `Language Code` | [`Language`](20-genel.md#language) | Code ile eşleşir |
+
+## Item Attr. Value Translation
+
+Stok özelliği değerlerinin çevirileri
+
+> Tablo numarası 7503. SQL adı: Business Central'da `[ŞİRKET ADI$Item Attr_ Value Translation$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Item Attr_ Value Translation]`.
+
+**Birincil anahtar:** `Attribute ID`, `ID`, `Language Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Attribute ID` | Integer |  | Özellik numarası | 1 |
+| `ID` | Integer |  | Kimlik numarası | 2 |
+| `Language Code` | Code | 10 | Dil kodu | 4 |
+| `Name` | Text | 250 | Ad | 5 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Language Code` | [`Language`](20-genel.md#language) | Code ile eşleşir |
+
+## Item Var. Attr. Value Mapping
+
+Stok varyantına bağlanan özellik değerleri
+
+> Tablo numarası 7507. SQL adı: Business Central'da `[ŞİRKET ADI$Item Var_ Attr_ Value Mapping$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Item Var_ Attr_ Value Mapping]`.
+
+**Birincil anahtar:** `Item No.`, `Variant Code`, `Item Attribute ID`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Item No.` | Code | 20 | Stok numarası | 1 |
+| `Variant Code` | Code | 10 | Varyant kodu | 2 |
+| `Item Attribute ID` | Integer |  | Stok özelliği numarası | 3 |
+| `Item Attribute Value ID` | Integer |  | Stok özelliği değeri numarası | 4 |
+| `Inherited-From Table ID` | Integer |  | Değerin devralındığı tablo numarası | 8 |
+| `Inherited-From Key Value` | Code | 20 | Değerin devralındığı kaydın anahtarı | 9 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Item No.` | [`Item`](#item) | No. ile eşleşir |
+| `Variant Code` | [`Item Variant`](#item-variant) | Code ile eşleşir; Item No. = Item No. |
+| `Item Attribute ID` | [`Item Attribute`](#item-attribute) | ID ile eşleşir |
+| `Item Attribute Value ID` | [`Item Attribute Value`](#item-attribute-value) | ID ile eşleşir |
+
+## Substitution Condition
+
+İkame ürün kullanım koşulları
+
+> Tablo numarası 5716. SQL adı: Business Central'da `[ŞİRKET ADI$Substitution Condition$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Substitution Condition]`.
+
+**Birincil anahtar:** `Type`, `No.`, `Variant Code`, `Substitute Type`, `Substitute No.`, `Substitute Variant Code`, `Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `No.` | Code | 20 | Numara | 1 |
+| `Variant Code` | Code | 10 | Varyant kodu | 2 |
+| `Substitute No.` | Code | 20 | İkame numarası | 3 |
+| `Substitute Variant Code` | Code | 10 | İkamenin varyant kodu | 4 |
+| `Line No.` | Integer |  | Satır numarası | 5 |
+| `Condition` | Text | 80 | Koşul | 6 |
+| `Type` | Enum |  | Tür (0 Stok, 1 Katalog ürünü) | 100 |
+| `Substitute Type` | Enum |  | İkame türü (0 Stok, 1 Katalog ürünü) | 101 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `No.` | [`Item Substitution`](#item-substitution) | No. ile eşleşir; No. = No. |
+| `Variant Code` | [`Item Substitution`](#item-substitution) | Variant Code ile eşleşir; No. = No.; Variant Code = Variant Code |
+| `Substitute No.` | [`Item Substitution`](#item-substitution) | Substitute No. ile eşleşir; No. = No.; Variant Code = Variant Code; Substitute No. = Substitute No. |
+| `Substitute Variant Code` | [`Item Substitution`](#item-substitution) | Substitute Variant Code ile eşleşir; No. = No.; Variant Code = Variant Code; Substitute No. = Substitute No.; Substitute Variant Code = Substitute Variant Code |
+
+## Nonstock Item Setup
+
+Katalog ürününden stok numarası oluşturma ayarı (tek satır)
+
+> Tablo numarası 5719. SQL adı: Business Central'da `[ŞİRKET ADI$Nonstock Item Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Nonstock Item Setup]`.
+
+**Birincil anahtar:** `Primary Key`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Primary Key` | Code | 10 | Birincil anahtar (tabloda tek satır vardır, değeri boştur) | 1 |
+| `No. Format` | Enum |  | Stok numarasının oluşturulma biçimi (0 Satıcının ürün numarası, 1 Üretici + satıcı stok no, 2 Satıcı stok no + üretici, 3 Kayıt numarası, 4 Stok numara serisi) | 2 |
+| `No. Format Separator` | Code | 1 | Numara parçaları arasındaki ayırıcı | 3 |
+
+## Unit Group
+
+Dataverse'e eşlenen ölçü birimi grupları
+
+> Tablo numarası 5400. SQL adı: Business Central'da `[ŞİRKET ADI$Unit Group$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Unit Group]`.
+
+**Birincil anahtar:** `Source Type`, `Source Id`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Source Type` | Enum |  | Kaynak türü (0 Stok, 1 Kaynak) | 1 |
+| `Source Id` | Guid |  | Kaynak kaydının SystemId değeri | 2 |
+| `Source No.` | Code | 20 | Kaynak numarası | 3 |
+| `Coupled to Dataverse` | Boolean |  | Dataverse ile eşlendi; FlowField, SQL'de yok, kaynağı CRM Integration Record | 721 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Source Id` | [`Item`](#item) | SystemId ile eşleşir; Source Type = Item iken |
+| `Source Id` | [`Resource`](12-proje-kaynak.md#resource) | SystemId ile eşleşir |
+| `Source No.` | [`Item`](#item) | No. ile eşleşir; Source Type = Item iken |
+| `Source No.` | [`Resource`](12-proje-kaynak.md#resource) | No. ile eşleşir |
+
+## Item Application Entry History
+
+Silinen veya değişen stok kapamalarının geçmişi
+
+> Tablo numarası 343. SQL adı: Business Central'da `[ŞİRKET ADI$Item Application Entry History$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Item Application Entry History]`.
+
+**Birincil anahtar:** `Primary Entry No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Entry No.` | Integer |  | Kayıt numarası | 1 |
+| `Item Ledger Entry No.` | Integer |  | Stok hareketi numarası | 2 |
+| `Inbound Item Entry No.` | Integer |  | Giriş hareketi numarası | 3 |
+| `Outbound Item Entry No.` | Integer |  | Çıkış hareketi numarası | 4 |
+| `Primary Entry No.` | Integer |  | Özgün kapama kaydının numarası | 9 |
+| `Quantity` | Decimal |  | Miktar | 11 |
+| `Posting Date` | Date |  | Kayıt (muhasebeleştirme) tarihi | 21 |
+| `Transferred-from Entry No.` | Integer |  | Transferin çıktığı hareket numarası | 23 |
+| `Creation Date` | DateTime |  | Oluşturma tarihi | 25 |
+| `Created By User` | Code | 50 | Oluşturan kullanıcı | 26 |
+| `Last Modified Date` | DateTime |  | Son değişiklik tarihi | 27 |
+| `Last Modified By User` | Code | 50 | Son değiştiren kullanıcı | 28 |
+| `Deleted Date` | DateTime |  | Silinme tarihi | 29 |
+| `Deleted By User` | Code | 50 | Silen kullanıcı | 30 |
+| `Cost Application` | Boolean |  | Maliyet kapaması | 5800 |
+| `Output Completely Invd. Date` | Date |  | Üretim çıktısının tam faturalandığı tarih | 5804 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Item Ledger Entry No.` | [`Item Ledger Entry`](#item-ledger-entry) | Entry No. ile eşleşir |
+| `Inbound Item Entry No.` | [`Item Ledger Entry`](#item-ledger-entry) | Entry No. ile eşleşir |
+| `Outbound Item Entry No.` | [`Item Ledger Entry`](#item-ledger-entry) | Entry No. ile eşleşir |
+| `Transferred-from Entry No.` | [`Item Ledger Entry`](#item-ledger-entry) | Entry No. ile eşleşir |
+| `Created By User` | [`User`](30-platform.md#user) | User Name ile eşleşir |
+| `Last Modified By User` | [`User`](30-platform.md#user) | User Name ile eşleşir |
+| `Deleted By User` | [`User`](30-platform.md#user) | User Name ile eşleşir |
+
+## Stockkeeping Unit Comment Line
+
+Stok tutma birimi yorumları
+
+> Tablo numarası 5701. SQL adı: Business Central'da `[ŞİRKET ADI$Stockkeeping Unit Comment Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Stockkeeping Unit Comment Line]`.
+
+**Birincil anahtar:** `Item No.`, `Variant Code`, `Location Code`, `Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Item No.` | Code | 20 | Stok numarası | 1 |
+| `Variant Code` | Code | 10 | Varyant kodu | 2 |
+| `Location Code` | Code | 10 | Lokasyon (depo) kodu | 3 |
+| `Line No.` | Integer |  | Satır numarası | 4 |
+| `Date` | Date |  | Tarih | 5 |
+| `Code` | Code | 10 | Kod | 6 |
+| `Comment` | Text | 80 | Yorum | 7 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Item No.` | [`Item`](#item) | No. ile eşleşir |
+| `Variant Code` | [`Item Variant`](#item-variant) | Code ile eşleşir; Item No. = Item No. |
+| `Location Code` | [`Location`](#location) | Code ile eşleşir |
+
+## Item Tracking Comment
+
+Seri, lot ve paket kartlarının yorumları
+
+> Tablo numarası 6506. SQL adı: Business Central'da `[ŞİRKET ADI$Item Tracking Comment$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Item Tracking Comment]`.
+
+**Birincil anahtar:** `Type`, `Item No.`, `Variant Code`, `Serial/Lot No.`, `Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Type` | Enum |  | Tür (0 boş, 1 Seri numarası, 2 Lot numarası, 3 Paket numarası) | 1 |
+| `Item No.` | Code | 20 | Stok numarası | 2 |
+| `Variant Code` | Code | 10 | Varyant kodu | 3 |
+| `Serial/Lot No.` | Code | 50 | Seri, lot veya paket numarası | 4 |
+| `Line No.` | Integer |  | Satır numarası | 5 |
+| `Date` | Date |  | Tarih | 11 |
+| `Comment` | Text | 80 | Yorum | 13 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Item No.` | [`Item`](#item) | No. ile eşleşir |
+| `Variant Code` | [`Item Variant`](#item-variant) | Code ile eşleşir; Item No. = Item No. |
+
+## Phys. Invt. Comment Line
+
+Sayım emirlerinin yorumları
+
+> Tablo numarası 5883. SQL adı: Business Central'da `[ŞİRKET ADI$Phys_ Invt_ Comment Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Phys_ Invt_ Comment Line]`.
+
+**Birincil anahtar:** `Document Type`, `Order No.`, `Recording No.`, `Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Document Type` | Option |  | Belge türü (0 Sipariş, 1 Sayım kaydı, 2 Kaydedilmiş emir, 3 Kaydedilmiş sayım kaydı) | 1 |
+| `Order No.` | Code | 20 | Sayım emri numarası | 2 |
+| `Recording No.` | Integer |  | Sayım tutanağı numarası | 3 |
+| `Line No.` | Integer |  | Satır numarası | 4 |
+| `Date` | Date |  | Tarih | 10 |
+| `Code` | Code | 10 | Kod | 11 |
+| `Comment` | Text | 80 | Yorum | 12 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Order No.` | [`Phys. Invt. Order Header`](#phys-invt-order-header) | No. ile eşleşir; Document Type = Order iken |
+| `Order No.` | [`Phys. Invt. Record Header`](#phys-invt-record-header) | Order No. ile eşleşir; Document Type = Recording iken |
+| `Order No.` | [`Pstd. Phys. Invt. Order Hdr`](#pstd-phys-invt-order-hdr) | No. ile eşleşir; Document Type = Posted Order iken |
+| `Order No.` | [`Pstd. Phys. Invt. Record Hdr`](#pstd-phys-invt-record-hdr) | Order No. ile eşleşir; Document Type = Posted Recording iken |
+| `Recording No.` | [`Phys. Invt. Record Header`](#phys-invt-record-header) | Recording No. ile eşleşir; Order No. = Order No.; Document Type = Recording iken |
+| `Recording No.` | [`Pstd. Phys. Invt. Record Hdr`](#pstd-phys-invt-record-hdr) | Recording No. ile eşleşir; Order No. = Order No.; Document Type = Posted Recording iken |
+
+## Pstd. Phys. Invt. Order Hdr
+
+Kaydedilmiş sayım emri başlıkları
+
+> Tablo numarası 5879. SQL adı: Business Central'da `[ŞİRKET ADI$Pstd_ Phys_ Invt_ Order Hdr$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Pstd_ Phys_ Invt_ Order Hdr]`.
+
+**Birincil anahtar:** `No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `No.` | Code | 20 | Numara | 1 |
+| `Description` | Text | 100 | Açıklama | 10 |
+| `Status` | Option |  | Durum (0 Açık, 1 Bitti) | 11 |
+| `Order Date` | Date |  | Sayım emri tarihi | 20 |
+| `Posting Date` | Date |  | Kayıt (muhasebeleştirme) tarihi | 21 |
+| `Comment` | Boolean |  | Yorum var mı; FlowField, SQL'de yok, kaynağı Phys. Invt. Comment Line | 30 |
+| `Person Responsible` | Code | 20 | Sorumlu kişi | 31 |
+| `Reason Code` | Code | 10 | Neden kodu | 40 |
+| `Gen. Bus. Posting Group` | Code | 20 | Genel iş muhasebe grubu | 41 |
+| `Shortcut Dimension 1 Code` | Code | 20 | 1. kısayol boyutu değeri kodu | 50 |
+| `Shortcut Dimension 2 Code` | Code | 20 | 2. kısayol boyutu değeri kodu | 51 |
+| `Pre-Assigned No. Series` | Code | 20 | Taslak belgenin numara serisi | 60 |
+| `No. Series` | Code | 20 | Numara serisi | 61 |
+| `Pre-Assigned No.` | Code | 20 | Taslak belge numarası | 62 |
+| `User ID` | Code | 50 | Kullanıcı | 63 |
+| `Source Code` | Code | 10 | Kaynak kodu | 66 |
+| `No. Finished Recordings` | Integer |  | Biten sayım tutanağı sayısı; FlowField, SQL'de yok, kaynağı Pstd. Phys. Invt. Record Hdr | 71 |
+| `Location Code` | Code | 10 | Lokasyon (depo) kodu | 110 |
+| `Bin Code` | Code | 20 | Raf (bin) kodu | 111 |
+| `Dimension Set ID` | Integer |  | Boyut kümesi numarası | 480 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Person Responsible` | [`Employee`](14-insan-kaynaklari.md#employee) | No. ile eşleşir |
+| `Reason Code` | [`Reason Code`](20-genel.md#reason-code) | Code ile eşleşir |
+| `Gen. Bus. Posting Group` | [`Gen. Business Posting Group`](01-finans.md#gen-business-posting-group) | Code ile eşleşir |
+| `Shortcut Dimension 1 Code` | [`Dimension Value`](01-finans.md#dimension-value) | Code ile eşleşir; Global Dimension No. = 1 |
+| `Shortcut Dimension 2 Code` | [`Dimension Value`](01-finans.md#dimension-value) | Code ile eşleşir; Global Dimension No. = 2 |
+| `Pre-Assigned No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
+| `No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
+| `Source Code` | [`Source Code`](20-genel.md#source-code) | Code ile eşleşir |
+| `Location Code` | [`Location`](#location) | Code ile eşleşir |
+| `Bin Code` | [`Bin`](09-depo.md#bin) | Code ile eşleşir; Location Code = Location Code |
+| `Dimension Set ID` | [`Dimension Set Entry`](01-finans.md#dimension-set-entry) | Dimension Set ID ile eşleşir |
+
+## Pstd. Phys. Invt. Order Line
+
+Kaydedilmiş sayım emri satırları
+
+> Tablo numarası 5880. SQL adı: Business Central'da `[ŞİRKET ADI$Pstd_ Phys_ Invt_ Order Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Pstd_ Phys_ Invt_ Order Line]`.
+
+**Birincil anahtar:** `Document No.`, `Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Document No.` | Code | 20 | Belge numarası | 1 |
+| `Line No.` | Integer |  | Satır numarası | 2 |
+| `On Recording Lines` | Boolean |  | Sayım tutanağında var | 12 |
+| `Item No.` | Code | 20 | Stok numarası | 20 |
+| `Variant Code` | Code | 10 | Varyant kodu | 21 |
+| `Location Code` | Code | 10 | Lokasyon (depo) kodu | 22 |
+| `Bin Code` | Code | 20 | Raf (bin) kodu | 23 |
+| `Description` | Text | 100 | Açıklama | 30 |
+| `Description 2` | Text | 50 | Açıklamanın devamı | 31 |
+| `Unit of Measure` | Text | 50 | Ölçü birimi | 32 |
+| `Base Unit of Measure Code` | Code | 10 | Temel ölçü birimi kodu | 40 |
+| `Qty. Expected (Base)` | Decimal |  | Beklenen miktar (temel birimde) | 50 |
+| `Qty. Exp. Calculated` | Boolean |  | Beklenen miktar hesaplandı | 51 |
+| `Use Item Tracking` | Boolean |  | Stok izleme kullan | 53 |
+| `Qty. Exp. Tracking (Base)` | Decimal |  | İzlemeyle beklenen miktar (temel birimde); FlowField, SQL'de yok, kaynağı Pstd.Exp.Invt.Order.Tracking | 54 |
+| `Last Item Ledger Entry No.` | Integer |  | Son stok hareketi numarası | 55 |
+| `Unit Amount` | Decimal |  | Birim tutar | 60 |
+| `Unit Cost` | Decimal |  | Birim maliyet | 62 |
+| `No. Finished Rec.-Lines` | Integer |  | Biten sayım satırı sayısı | 70 |
+| `Qty. Recorded (Base)` | Decimal |  | Sayılan miktar (temel birimde) | 71 |
+| `Quantity (Base)` | Decimal |  | Miktar (temel birimde) | 72 |
+| `Entry Type` | Option |  | Hareket türü (0 boş, 1 Artı düzeltme, 2 Eksi düzeltme) | 73 |
+| `Pos. Qty. (Base)` | Decimal |  | Artı fark miktarı (temel birimde) | 74 |
+| `Neg. Qty. (Base)` | Decimal |  | Eksi fark miktarı (temel birimde) | 75 |
+| `Without Difference` | Boolean |  | Farkı yok | 76 |
+| `Recorded Without Order` | Boolean |  | Emirde olmadan sayıldı | 80 |
+| `Shortcut Dimension 1 Code` | Code | 20 | 1. kısayol boyutu değeri kodu | 90 |
+| `Shortcut Dimension 2 Code` | Code | 20 | 2. kısayol boyutu değeri kodu | 91 |
+| `Shelf No.` | Code | 10 | Raf numarası | 100 |
+| `Gen. Bus. Posting Group` | Code | 20 | Genel iş muhasebe grubu | 110 |
+| `Gen. Prod. Posting Group` | Code | 20 | Genel ürün muhasebe grubu | 111 |
+| `Inventory Posting Group` | Code | 20 | Stok muhasebe grubu | 112 |
+| `Intern Item Track. Pos. Qut.` | Integer |  | İzleme artı fark miktarı (iç kullanım) | 130 |
+| `Intern Item Track. Neg. Qut.` | Integer |  | İzleme eksi fark miktarı (iç kullanım) | 131 |
+| `Dimension Set ID` | Integer |  | Boyut kümesi numarası | 480 |
+| `Item Category Code` | Code | 20 | Stok kategorisi kodu | 5704 |
+| `Phys Invt Counting Period Code` | Code | 10 | Dönemsel sayım kodu | 7380 |
+| `Phys Invt Counting Period Type` | Option |  | Sayım döneminin türü (0 boş, 1 Stok, 2 Stok tutma birimi) | 7381 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Document No.` | [`Pstd. Phys. Invt. Order Hdr`](#pstd-phys-invt-order-hdr) | No. ile eşleşir |
+| `Item No.` | [`Item`](#item) | No. ile eşleşir |
+| `Variant Code` | [`Item Variant`](#item-variant) | Code ile eşleşir; Item No. = Item No. |
+| `Location Code` | [`Location`](#location) | Code ile eşleşir |
+| `Bin Code` | [`Bin`](09-depo.md#bin) | Code ile eşleşir; Location Code = Location Code |
+| `Base Unit of Measure Code` | [`Unit of Measure`](#unit-of-measure) | Code ile eşleşir |
+| `Last Item Ledger Entry No.` | [`Item Ledger Entry`](#item-ledger-entry) | Entry No. ile eşleşir |
+| `Gen. Bus. Posting Group` | [`Gen. Business Posting Group`](01-finans.md#gen-business-posting-group) | Code ile eşleşir |
+| `Gen. Prod. Posting Group` | [`Gen. Product Posting Group`](01-finans.md#gen-product-posting-group) | Code ile eşleşir |
+| `Inventory Posting Group` | [`Inventory Posting Group`](#inventory-posting-group) | Code ile eşleşir |
+| `Dimension Set ID` | [`Dimension Set Entry`](01-finans.md#dimension-set-entry) | Dimension Set ID ile eşleşir |
+| `Item Category Code` | [`Item Category`](#item-category) | Code ile eşleşir |
+| `Phys Invt Counting Period Code` | [`Phys. Invt. Counting Period`](#phys-invt-counting-period) | Code ile eşleşir |
+
+## Pstd. Phys. Invt. Record Hdr
+
+Kaydedilmiş sayım tutanağı başlıkları
+
+> Tablo numarası 5881. SQL adı: Business Central'da `[ŞİRKET ADI$Pstd_ Phys_ Invt_ Record Hdr$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Pstd_ Phys_ Invt_ Record Hdr]`.
+
+**Birincil anahtar:** `Order No.`, `Recording No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Order No.` | Code | 20 | Sayım emri numarası | 1 |
+| `Recording No.` | Integer |  | Sayım tutanağı numarası | 2 |
+| `Description` | Text | 100 | Açıklama | 10 |
+| `Status` | Option |  | Durum (0 Açık, 1 Bitti) | 11 |
+| `Comment` | Boolean |  | Yorum var mı; FlowField, SQL'de yok, kaynağı Phys. Invt. Comment Line | 30 |
+| `Person Responsible` | Code | 20 | Sorumlu kişi | 31 |
+| `Allow Recording Without Order` | Boolean |  | Emirde olmayan stokun sayımına izin ver | 40 |
+| `Date Recorded` | Date |  | Sayım tarihi | 100 |
+| `Time Recorded` | Time |  | Sayım saati | 101 |
+| `Person Recorded` | Code | 20 | Sayımı yapan kişi | 102 |
+| `Location Code` | Code | 10 | Lokasyon (depo) kodu | 110 |
+| `Bin Code` | Code | 20 | Raf (bin) kodu | 111 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Order No.` | [`Phys. Invt. Order Header`](#phys-invt-order-header) | No. ile eşleşir |
+| `Person Responsible` | [`Employee`](14-insan-kaynaklari.md#employee) | No. ile eşleşir |
+| `Person Recorded` | [`Employee`](14-insan-kaynaklari.md#employee) | No. ile eşleşir |
+| `Location Code` | [`Location`](#location) | Code ile eşleşir |
+| `Bin Code` | [`Bin`](09-depo.md#bin) | Code ile eşleşir; Location Code = Location Code |
+
+## Pstd. Phys. Invt. Record Line
+
+Kaydedilmiş sayım tutanağı satırları
+
+> Tablo numarası 5882. SQL adı: Business Central'da `[ŞİRKET ADI$Pstd_ Phys_ Invt_ Record Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Pstd_ Phys_ Invt_ Record Line]`.
+
+**Birincil anahtar:** `Order No.`, `Recording No.`, `Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Order No.` | Code | 20 | Sayım emri numarası | 1 |
+| `Recording No.` | Integer |  | Sayım tutanağı numarası | 2 |
+| `Line No.` | Integer |  | Satır numarası | 3 |
+| `Order Line No.` | Integer |  | Sipariş satır numarası | 16 |
+| `Recorded without Order` | Boolean |  | Emirde olmadan sayıldı | 17 |
+| `Item No.` | Code | 20 | Stok numarası | 20 |
+| `Variant Code` | Code | 10 | Varyant kodu | 21 |
+| `Location Code` | Code | 10 | Lokasyon (depo) kodu | 22 |
+| `Bin Code` | Code | 20 | Raf (bin) kodu | 23 |
+| `Description` | Text | 100 | Açıklama | 30 |
+| `Description 2` | Text | 50 | Açıklamanın devamı | 31 |
+| `Unit of Measure` | Text | 50 | Ölçü birimi | 32 |
+| `Unit of Measure Code` | Code | 10 | Ölçü birimi kodu | 40 |
+| `Quantity` | Decimal |  | Miktar | 41 |
+| `Quantity (Base)` | Decimal |  | Miktar (temel birimde) | 42 |
+| `Qty. per Unit of Measure` | Decimal |  | Ölçü birimindeki temel miktar | 43 |
+| `Recorded` | Boolean |  | Sayıldı | 45 |
+| `Use Item Tracking` | Boolean |  | Stok izleme kullan | 53 |
+| `Shelf No.` | Code | 10 | Raf numarası | 99 |
+| `Date Recorded` | Date |  | Sayım tarihi | 100 |
+| `Time Recorded` | Time |  | Sayım saati | 101 |
+| `Person Recorded` | Code | 20 | Sayımı yapan kişi | 102 |
+| `Serial No.` | Code | 50 | Seri numarası | 130 |
+| `Lot No.` | Code | 50 | Lot numarası | 131 |
+| `Package No.` | Code | 50 | Paket numarası | 132 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Order No.` | [`Pstd. Phys. Invt. Order Hdr`](#pstd-phys-invt-order-hdr) | No. ile eşleşir |
+| `Recording No.` | [`Pstd. Phys. Invt. Record Hdr`](#pstd-phys-invt-record-hdr) | Recording No. ile eşleşir; Order No. = Order No. |
+| `Order Line No.` | [`Phys. Invt. Order Line`](#phys-invt-order-line) | Line No. ile eşleşir; Document No. = Order No. |
+| `Item No.` | [`Item`](#item) | No. ile eşleşir |
+| `Variant Code` | [`Item Variant`](#item-variant) | Code ile eşleşir; Item No. = Item No. |
+| `Location Code` | [`Location`](#location) | Code ile eşleşir |
+| `Bin Code` | [`Bin`](09-depo.md#bin) | Code ile eşleşir; Location Code = Location Code |
+| `Unit of Measure Code` | [`Item Unit of Measure`](#item-unit-of-measure) | Code ile eşleşir; Item No. = Item No. |
+| `Person Recorded` | [`Employee`](14-insan-kaynaklari.md#employee) | No. ile eşleşir |
+
+## Pstd. Phys. Invt. Tracking
+
+Kaydedilmiş sayımda seri ve lot bazında farklar
+
+> Tablo numarası 5884. SQL adı: Business Central'da `[ŞİRKET ADI$Pstd_ Phys_ Invt_ Tracking$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Pstd_ Phys_ Invt_ Tracking]`.
+
+**Birincil anahtar:** `Document No.`, `Item Tracking No.`, `Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Item Tracking No.` | Integer |  | İzleme numarası | 1 |
+| `Line No.` | Integer |  | Satır numarası | 2 |
+| `Document No.` | Code | 20 | Belge numarası | 3 |
+| `Item No.` | Code | 20 | Stok numarası | 11 |
+| `Description` | Text | 100 | Açıklama | 12 |
+| `Location Code` | Code | 10 | Lokasyon (depo) kodu | 13 |
+| `Quantity` | Decimal |  | Miktar | 14 |
+| `Serial No.` | Code | 50 | Seri numarası | 15 |
+| `Positive` | Boolean |  | Artı tutarlı mı | 18 |
+| `Warranty Date` | Date |  | Garanti bitiş tarihi | 19 |
+| `Expiration Date` | Date |  | Bitiş veya son kullanma tarihi | 20 |
+| `Lot No.` | Code | 50 | Lot numarası | 5400 |
+| `Variant Code` | Code | 10 | Varyant kodu | 5401 |
+| `Bin Code` | Code | 20 | Raf (bin) kodu | 5402 |
+| `Entry Type` | Option |  | Hareket türü (0 boş, 1 Artı düzeltme, 2 Eksi düzeltme) | 5403 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Item No.` | [`Item`](#item) | No. ile eşleşir |
+| `Location Code` | [`Location`](#location) | Code ile eşleşir |
+| `Serial No.` | [`Serial No. Information`](#serial-no-information) | Serial No. ile eşleşir; Item No. = Item No.; Variant Code = Variant Code |
+| `Lot No.` | [`Lot No. Information`](#lot-no-information) | Lot No. ile eşleşir; Item No. = Item No.; Variant Code = Variant Code |
+| `Bin Code` | [`Bin`](09-depo.md#bin) | Code ile eşleşir; Location Code = Location Code |
+
+## Exp. Invt. Order Tracking
+
+Sayım emrinde beklenen seri, lot ve paketler
+
+> Tablo numarası 6026. SQL adı: Business Central'da `[ŞİRKET ADI$Exp_ Invt_ Order Tracking$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Exp_ Invt_ Order Tracking]`.
+
+**Birincil anahtar:** `Order No`, `Order Line No.`, `Serial No.`, `Lot No.`, `Package No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Order No` | Code | 20 | Sayım emri numarası | 1 |
+| `Order Line No.` | Integer |  | Sipariş satır numarası | 2 |
+| `Serial No.` | Code | 50 | Seri numarası | 3 |
+| `Lot No.` | Code | 50 | Lot numarası | 4 |
+| `Package No.` | Code | 50 | Paket numarası | 5 |
+| `Expiration Date` | Date |  | Bitiş veya son kullanma tarihi | 6 |
+| `Quantity (Base)` | Decimal |  | Miktar (temel birimde) | 30 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Order No` | [`Phys. Invt. Order Header`](#phys-invt-order-header) | No. ile eşleşir |
+| `Order Line No.` | [`Phys. Invt. Order Line`](#phys-invt-order-line) | Line No. ile eşleşir; Document No. = Order No |
+
+## Pstd.Exp.Invt.Order.Tracking
+
+Kaydedilmiş sayım emrinde beklenen seri, lot ve paketler
+
+> Tablo numarası 6027. SQL adı: Business Central'da `[ŞİRKET ADI$Pstd_Exp_Invt_Order_Tracking$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Pstd_Exp_Invt_Order_Tracking]`.
+
+**Birincil anahtar:** `Order No`, `Order Line No.`, `Serial No.`, `Lot No.`, `Package No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Order No` | Code | 20 | Sayım emri numarası | 1 |
+| `Order Line No.` | Integer |  | Sipariş satır numarası | 2 |
+| `Serial No.` | Code | 50 | Seri numarası | 3 |
+| `Lot No.` | Code | 50 | Lot numarası | 4 |
+| `Package No.` | Code | 50 | Paket numarası | 5 |
+| `Expiration Date` | Date |  | Bitiş veya son kullanma tarihi | 6 |
+| `Quantity (Base)` | Decimal |  | Miktar (temel birimde) | 30 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Order No` | [`Pstd. Phys. Invt. Order Hdr`](#pstd-phys-invt-order-hdr) | No. ile eşleşir |
+| `Order Line No.` | [`Pstd. Phys. Invt. Order Line`](#pstd-phys-invt-order-line) | Line No. ile eşleşir; Document No. = Order No |
+
+## Invt. Order Tracking
+
+Sayım emrinde seri, lot ve paket bazında sayılan ve beklenen miktar
+
+> Tablo numarası 6025. SQL adı: Business Central'da `[ŞİRKET ADI$Invt_ Order Tracking$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Invt_ Order Tracking]`.
+
+**Birincil anahtar:** `Serial No.`, `Lot No.`, `Package No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Serial No.` | Code | 50 | Seri numarası | 1 |
+| `Lot No.` | Code | 50 | Lot numarası | 2 |
+| `Package No.` | Code | 50 | Paket numarası | 3 |
+| `Expiration Date` | Date |  | Bitiş veya son kullanma tarihi | 4 |
+| `Qty. Recorded (Base)` | Decimal |  | Sayılan miktar (temel birimde) | 10 |
+| `Qty. Expected (Base)` | Decimal |  | Beklenen miktar (temel birimde) | 11 |
+| `Qty. To Transfer` | Decimal |  | Aktarılacak miktar | 20 |
+| `Outstanding Quantity` | Decimal |  | Açık (bekleyen) miktar | 21 |
+| `Open` | Boolean |  | Açık mı | 22 |
+| `Line No.` | Integer |  | Satır numarası | 23 |
+
+## Inventory Period Entry
+
+Stok dönemini kapatma ve yeniden açma geçmişi
+
+> Tablo numarası 5815. SQL adı: Business Central'da `[ŞİRKET ADI$Inventory Period Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Inventory Period Entry]`.
+
+**Birincil anahtar:** `Ending Date`, `Entry No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Entry No.` | Integer |  | Kayıt numarası | 1 |
+| `Ending Date` | Date |  | Bitiş tarihi | 2 |
+| `User ID` | Code | 50 | Kullanıcı | 3 |
+| `Creation Date` | Date |  | Oluşturma tarihi | 4 |
+| `Creation Time` | Time |  | Oluşturma saati | 5 |
+| `Closing Item Register No.` | Integer |  | Kapanıştaki son stok kayıt defteri | 6 |
+| `Entry Type` | Option |  | Hareket türü | 7 |
+| `Description` | Text | 100 | Açıklama | 8 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Ending Date` | [`Inventory Period`](#inventory-period) | Ending Date ile eşleşir |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
+| `Closing Item Register No.` | [`Item Register`](#item-register) | No. ile eşleşir |
+
+## Standard Cost Worksheet Name
+
+Standart maliyet çalışma sayfası adları
+
+> Tablo numarası 5840. SQL adı: Business Central'da `[ŞİRKET ADI$Standard Cost Worksheet Name$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Standard Cost Worksheet Name]`.
+
+**Birincil anahtar:** `Name`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Name` | Code | 10 | Ad | 2 |
+| `Description` | Text | 100 | Açıklama | 3 |
+
+## Standard Cost Worksheet
+
+Standart maliyeti toplu değiştirme sayfası satırları
+
+> Tablo numarası 5841. SQL adı: Business Central'da `[ŞİRKET ADI$Standard Cost Worksheet$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Standard Cost Worksheet]`.
+
+**Birincil anahtar:** `Standard Cost Worksheet Name`, `Type`, `No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Standard Cost Worksheet Name` | Code | 10 | Standart maliyet çalışma sayfası adı | 2 |
+| `Type` | Enum |  | Tür (0 Stok, 1 İş merkezi, 2 Makine, 3 Kaynak) | 3 |
+| `No.` | Code | 20 | Numara | 4 |
+| `Description` | Text | 100 | Açıklama | 5 |
+| `Implemented` | Boolean |  | Karta uygulandı | 6 |
+| `Replenishment System` | Enum |  | Tedarik sistemi (0 Alış, 1 Üretim emri, 2 Transfer, 3 Montaj, 4 boş) | 7 |
+| `Standard Cost` | Decimal |  | Standart maliyet | 11 |
+| `New Standard Cost` | Decimal |  | Yeni standart maliyet | 12 |
+| `Indirect Cost %` | Decimal |  | Dolaylı maliyet (%) | 13 |
+| `New Indirect Cost %` | Decimal |  | Yeni dolaylı maliyet (%) | 14 |
+| `Overhead Rate` | Decimal |  | Genel gider oranı | 15 |
+| `New Overhead Rate` | Decimal |  | Yeni genel gider oranı | 16 |
+| `Single-Lvl Material Cost` | Decimal |  | Tek düzey malzeme maliyeti | 21 |
+| `New Single-Lvl Material Cost` | Decimal |  | Yeni tek düzey malzeme maliyeti | 22 |
+| `Single-Lvl Cap. Cost` | Decimal |  | Tek düzey kapasite maliyeti | 23 |
+| `New Single-Lvl Cap. Cost` | Decimal |  | Yeni tek düzey kapasite maliyeti | 24 |
+| `Single-Lvl Subcontrd Cost` | Decimal |  | Tek düzey fason maliyeti | 25 |
+| `New Single-Lvl Subcontrd Cost` | Decimal |  | Yeni tek düzey fason maliyeti | 26 |
+| `Single-Lvl Cap. Ovhd Cost` | Decimal |  | Tek düzey kapasite genel gideri | 27 |
+| `New Single-Lvl Cap. Ovhd Cost` | Decimal |  | Yeni tek düzey kapasite genel gideri | 28 |
+| `Single-Lvl Mfg. Ovhd Cost` | Decimal |  | Tek düzey üretim genel gideri | 29 |
+| `New Single-Lvl Mfg. Ovhd Cost` | Decimal |  | Yeni tek düzey üretim genel gideri | 30 |
+| `Rolled-up Material Cost` | Decimal |  | Alt düzeylerle malzeme maliyeti | 41 |
+| `New Rolled-up Material Cost` | Decimal |  | Yeni alt düzeylerle malzeme maliyeti | 42 |
+| `Rolled-up Cap. Cost` | Decimal |  | Alt düzeylerle kapasite maliyeti | 43 |
+| `New Rolled-up Cap. Cost` | Decimal |  | Yeni alt düzeylerle kapasite maliyeti | 44 |
+| `Rolled-up Subcontrd Cost` | Decimal |  | Alt düzeylerle fason maliyeti | 45 |
+| `New Rolled-up Subcontrd Cost` | Decimal |  | Yeni alt düzeylerle fason maliyeti | 46 |
+| `Rolled-up Cap. Ovhd Cost` | Decimal |  | Alt düzeylerle kapasite genel gideri | 47 |
+| `New Rolled-up Cap. Ovhd Cost` | Decimal |  | Yeni alt düzeylerle kapasite genel gideri | 48 |
+| `Rolled-up Mfg. Ovhd Cost` | Decimal |  | Alt düzeylerle üretim genel gideri | 49 |
+| `New Rolled-up Mfg. Ovhd Cost` | Decimal |  | Yeni alt düzeylerle üretim genel gideri | 50 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Standard Cost Worksheet Name` | [`Standard Cost Worksheet Name`](#standard-cost-worksheet-name) | Name ile eşleşir |
+| `No.` | [`Item`](#item) | No. ile eşleşir; Type = Item iken |
+| `No.` | [`Resource`](12-proje-kaynak.md#resource) | No. ile eşleşir; Type = Resource iken |
+| `No.` | [`Machine Center`](10-uretim.md#machine-center) | No. ile eşleşir; Type = Machine Center iken |
+| `No.` | [`Work Center`](10-uretim.md#work-center) | No. ile eşleşir; Type = Work Center iken |
+
+## Cost Adjustment Log
+
+Maliyet düzeltme çalıştırmalarının günlüğü
+
+> Tablo numarası 5806. SQL adı: Business Central'da `[ŞİRKET ADI$Cost Adjustment Log$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Cost Adjustment Log]`.
+
+**Birincil anahtar:** `Entry No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Entry No.` | Integer |  | Kayıt numarası | 1 |
+| `Cost Adjustment Run Guid` | Guid |  | Maliyet düzeltme çalıştırmasının GUID değeri | 2 |
+| `Status` | Enum |  | Durum (0 Başlamadı, 1 Çalışıyor, 2 Başarılı, 3 Başarısız, 4 Zaman aşımı, 5 İptal edildi) | 3 |
+| `Starting Date-Time` | DateTime |  | Başlangıç zamanı | 4 |
+| `Ending Date-Time` | DateTime |  | Bitiş zamanı | 5 |
+| `Item Register No.` | Integer |  | Stok kayıt defteri numarası | 6 |
+| `Item Filter` | Text | 2048 | Stok süzgeci | 7 |
+| `Last Error` | Text | 2048 | Son hata iletisi | 11 |
+| `Last Error Call Stack` | Text | 2048 | Son hatanın çağrı yığını | 12 |
+| `Failed Item No.` | Code | 20 | Hataya neden olan stok | 13 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Item Register No.` | [`Item Register`](#item-register) | No. ile eşleşir |
+
+## Cost Adjmt. Action Message
+
+Maliyet düzeltmesiyle ilgili uyarılar ve öneriler
+
+> Tablo numarası 5842. SQL adı: Business Central'da `[ŞİRKET ADI$Cost Adjmt_ Action Message$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Cost Adjmt_ Action Message]`.
+
+**Birincil anahtar:** `Entry No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Entry No.` | Integer |  | Kayıt numarası | 1 |
+| `Type` | Enum |  | Tür (0 boş, 10 Maliyet düzeltmesi çalışmıyor, 20 Maliyet düzeltmesi uzun sürüyor, 30 Ortalama maliyet ayarı uygun değil, 40 Stok dönemleri kullanılmıyor, 50 Düzeltilmemiş çok kayıt var, 60 Düzeltilmemiş çok emir var, 70 Stok maliyet düzeltmesi dışında, 100 Veri tutarsızlığı) | 2 |
+| `Message` | Text | 250 | İleti | 3 |
+| `Next Check Date/Time` | DateTime |  | Sonraki denetim zamanı | 4 |
+| `Importance` | Integer |  | Önem derecesi | 5 |
+| `Table Id` | Integer |  | Tablo numarası | 9 |
+| `System ID` | Guid |  | İlgili kaydın SystemId değeri | 10 |
+| `Active` | Boolean |  | Etkin | 20 |
+| `Custom Dimensions` | Text | 2048 | Ek bilgi (JSON) | 100 |
+
+## Inventory Report Header
+
+Stok-muhasebe mutabakat raporunun başlığı
+
+> Tablo numarası 5845. SQL adı: Business Central'da `[ŞİRKET ADI$Inventory Report Header$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Inventory Report Header]`.
+
+**Birincil anahtar:** `Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Code` | Code | 10 | Kod | 1 |
+| `Item Filter` | Code | 20 | Stok süzgeci; FlowFilter, SQL'de yok | 3 |
+| `Location Filter` | Code | 10 | Lokasyon süzgeci; FlowFilter, SQL'de yok | 5 |
+| `Posting Date Filter` | Date |  | Kayıt (muhasebeleştirme) tarihi süzgeci; FlowFilter, SQL'de yok | 6 |
+| `Calculated` | Boolean |  | Hesaplandı | 7 |
+| `Line Option` | Option |  | Satır seçeneği (0 Bilanço, 1 Gelir tablosu) | 9 |
+| `Column Option` | Option |  | Sütun seçeneği (0 Bilanço, 1 Gelir tablosu) | 10 |
+| `Show Warning` | Boolean |  | Uyarıları göster | 11 |
+
+## Inventory Report Entry
+
+Stok-muhasebe mutabakat raporunun satırları
+
+> Tablo numarası 5846. SQL adı: Business Central'da `[ŞİRKET ADI$Inventory Report Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Inventory Report Entry]`.
+
+**Birincil anahtar:** `Type`, `Entry No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Entry No.` | Integer |  | Kayıt numarası | 1 |
+| `No.` | Code | 20 | Numara | 3 |
+| `Location Filter` | Code | 10 | Lokasyon süzgeci; FlowFilter, SQL'de yok | 5 |
+| `Posting Date Filter` | Date |  | Kayıt (muhasebeleştirme) tarihi süzgeci; FlowFilter, SQL'de yok | 6 |
+| `Inventory` | Decimal |  | Eldeki stok | 8 |
+| `Inventory (Interim)` | Decimal |  | Stok ara hesabı tutarı | 9 |
+| `WIP Inventory` | Decimal |  | Yarı mamul stoku | 10 |
+| `Direct Cost Applied Actual` | Decimal |  | Yüklenen doğrudan maliyet (gerçekleşen) | 11 |
+| `Overhead Applied Actual` | Decimal |  | Yüklenen genel gider (gerçekleşen) | 12 |
+| `Purchase Variance` | Decimal |  | Alış fiyat farkı | 13 |
+| `Inventory Adjmt.` | Decimal |  | Stok düzeltmesi | 14 |
+| `Invt. Accrual (Interim)` | Decimal |  | Stok tahakkuku ara hesabı tutarı | 16 |
+| `COGS` | Decimal |  | Satılan malın maliyeti | 17 |
+| `COGS (Interim)` | Decimal |  | Satılan malın maliyeti ara hesabı tutarı | 18 |
+| `Material Variance` | Decimal |  | Malzeme sapması | 19 |
+| `Capacity Variance` | Decimal |  | Kapasite sapması | 20 |
+| `Subcontracted Variance` | Decimal |  | Fason sapması | 21 |
+| `Capacity Overhead Variance` | Decimal |  | Kapasite genel gideri sapması | 22 |
+| `Mfg. Overhead Variance` | Decimal |  | Üretim genel gideri sapması | 23 |
+| `Total` | Decimal |  | Toplam | 28 |
+| `G/L Total` | Decimal |  | Muhasebedeki toplam | 29 |
+| `Difference` | Decimal |  | Fark | 30 |
+| `Type` | Option |  | Tür (0 boş, 1 Ana hesap, 2 Stok) | 31 |
+| `Direct Cost Applied WIP` | Decimal |  | Yarı mamule yüklenen doğrudan maliyet | 32 |
+| `Overhead Applied WIP` | Decimal |  | Yarı mamule yüklenen genel gider | 33 |
+| `Inventory To WIP` | Decimal |  | Stoktan yarı mamule geçen tutar | 35 |
+| `WIP To Interim` | Decimal |  | Yarı mamulden ara hesaba geçen tutar | 36 |
+| `Direct Cost Applied` | Decimal |  | Yüklenen doğrudan maliyet | 37 |
+| `Overhead Applied` | Decimal |  | Yüklenen genel gider | 38 |
+| `Description` | Text | 100 | Açıklama | 39 |
+| `Warning` | Text | 50 | Uyarı | 40 |
+| `Cost is Posted to G/L Warning` | Boolean |  | Uyarı: maliyet muhasebeleşmemiş | 61 |
+| `Expected Cost Posting Warning` | Boolean |  | Uyarı: beklenen maliyet kaydı ayarı değişmiş | 62 |
+| `Compression Warning` | Boolean |  | Uyarı: kayıtlar sıkıştırılmış | 63 |
+| `Posting Group Warning` | Boolean |  | Uyarı: muhasebe grubu değişmiş | 64 |
+| `Direct Postings Warning` | Boolean |  | Uyarı: hesaba doğrudan kayıt var | 65 |
+| `Posting Date Warning` | Boolean |  | Uyarı: kayıt tarihleri farklı | 66 |
+| `Closing Period Overlap Warning` | Boolean |  | Uyarı: kapanan dönemle çakışma | 67 |
+| `Similar Accounts Warning` | Boolean |  | Uyarı: aynı hesap birden çok amaçla kullanılıyor | 68 |
+| `Deleted G/L Accounts Warning` | Boolean |  | Uyarı: silinmiş ana hesap var | 69 |
+| `Mat. Non-Inventory Variance` | Decimal |  | Stok dışı malzeme sapması | 70 |
+
+## Item Analysis View Filter
+
+Stok analizi görünümünün boyut süzgeçleri
+
+> Tablo numarası 7153. SQL adı: Business Central'da `[ŞİRKET ADI$Item Analysis View Filter$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Item Analysis View Filter]`.
+
+**Birincil anahtar:** `Analysis Area`, `Analysis View Code`, `Dimension Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Analysis Area` | Enum |  | Analiz alanı (0 Satış, 1 Alış, 2 Stok) | 1 |
+| `Analysis View Code` | Code | 10 | Analiz görünümü kodu | 2 |
+| `Dimension Code` | Code | 20 | Boyut kodu | 3 |
+| `Dimension Value Filter` | Code | 250 | Boyut değeri süzgeci (alan, saklanır) | 4 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Analysis View Code` | [`Item Analysis View`](#item-analysis-view) | Code ile eşleşir; Analysis Area = Analysis Area; Code = Analysis View Code |
+| `Dimension Code` | [`Dimension`](01-finans.md#dimension) | Code ile eşleşir |
+| `Dimension Value Filter` | [`Dimension Value`](01-finans.md#dimension-value) | Code ile eşleşir; Dimension Code = Dimension Code |
+
+## Item Analysis View Budg. Entry
+
+Stok analizi için özetlenen bütçe kayıtları
+
+> Tablo numarası 7156. SQL adı: Business Central'da `[ŞİRKET ADI$Item Analysis View Budg_ Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Item Analysis View Budg_ Entry]`.
+
+**Birincil anahtar:** `Analysis Area`, `Analysis View Code`, `Budget Name`, `Item No.`, `Source Type`, `Source No.`, `Dimension 1 Value Code`, `Dimension 2 Value Code`, `Dimension 3 Value Code`, `Location Code`, `Posting Date`, `Entry No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Analysis Area` | Enum |  | Analiz alanı (0 Satış, 1 Alış, 2 Stok) | 1 |
+| `Analysis View Code` | Code | 10 | Analiz görünümü kodu | 2 |
+| `Budget Name` | Code | 10 | Bütçe adı | 3 |
+| `Item No.` | Code | 20 | Stok numarası | 4 |
+| `Source Type` | Enum |  | Kaynak türü (0 boş, 1 Müşteri, 2 Satıcı, 3 Stok) | 5 |
+| `Source No.` | Code | 20 | Kaynak numarası | 6 |
+| `Location Code` | Code | 10 | Lokasyon (depo) kodu | 8 |
+| `Dimension 1 Value Code` | Code | 20 | 1. boyut değeri kodu | 9 |
+| `Dimension 2 Value Code` | Code | 20 | 2. boyut değeri kodu | 10 |
+| `Dimension 3 Value Code` | Code | 20 | 3. boyut değeri kodu | 11 |
+| `Posting Date` | Date |  | Kayıt (muhasebeleştirme) tarihi | 12 |
+| `Entry No.` | Integer |  | Kayıt numarası | 13 |
+| `Quantity` | Decimal |  | Miktar | 21 |
+| `Sales Amount` | Decimal |  | Satış tutarı | 22 |
+| `Cost Amount` | Decimal |  | Maliyet tutarı | 23 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Analysis View Code` | [`Item Analysis View`](#item-analysis-view) | Code ile eşleşir; Analysis Area = Analysis Area; Code = Analysis View Code |
+| `Budget Name` | [`Item Budget Name`](#item-budget-name) | Name ile eşleşir; Analysis Area = Analysis Area |
+| `Item No.` | [`Item`](#item) | No. ile eşleşir |
+| `Source No.` | [`Customer`](02-musteri.md#customer) | No. ile eşleşir; Source Type = Customer iken |
+| `Source No.` | [`Vendor`](03-satici.md#vendor) | No. ile eşleşir; Source Type = Vendor iken |
+| `Source No.` | [`Item`](#item) | No. ile eşleşir; Source Type = Item iken |
+| `Location Code` | [`Location`](#location) | Code ile eşleşir |
+
+## Analysis Report Name
+
+Satış, alış ve stok analiz raporları
+
+> Tablo numarası 7111. SQL adı: Business Central'da `[ŞİRKET ADI$Analysis Report Name$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Analysis Report Name]`.
+
+**Birincil anahtar:** `Analysis Area`, `Name`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Analysis Area` | Enum |  | Analiz alanı (0 Satış, 1 Alış, 2 Stok) | 1 |
+| `Name` | Code | 10 | Ad | 2 |
+| `Description` | Text | 100 | Açıklama | 3 |
+| `Analysis Line Template Name` | Code | 10 | Analiz satır şablonu adı | 4 |
+| `Analysis Column Template Name` | Code | 10 | Analiz sütun şablonu adı | 5 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Analysis Line Template Name` | [`Analysis Line Template`](#analysis-line-template) | Name ile eşleşir; Analysis Area = Analysis Area |
+| `Analysis Column Template Name` | [`Analysis Column Template`](#analysis-column-template) | Name ile eşleşir; Analysis Area = Analysis Area |
+
+## Analysis Line Template
+
+Analiz raporu satır şablonları
+
+> Tablo numarası 7112. SQL adı: Business Central'da `[ŞİRKET ADI$Analysis Line Template$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Analysis Line Template]`.
+
+**Birincil anahtar:** `Analysis Area`, `Name`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Analysis Area` | Enum |  | Analiz alanı (0 Satış, 1 Alış, 2 Stok) | 1 |
+| `Name` | Code | 10 | Ad | 2 |
+| `Description` | Text | 80 | Açıklama | 3 |
+| `Default Column Template Name` | Code | 10 | Varsayılan sütun şablonu adı | 4 |
+| `Item Analysis View Code` | Code | 10 | Stok analizi görünümü kodu | 5 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Default Column Template Name` | [`Analysis Column Template`](#analysis-column-template) | Name ile eşleşir; Analysis Area = Analysis Area |
+| `Item Analysis View Code` | [`Item Analysis View`](#item-analysis-view) | Code ile eşleşir; Analysis Area = Analysis Area |
+
+## Analysis Line
+
+Analiz raporu satır tanımları
+
+> Tablo numarası 7114. SQL adı: Business Central'da `[ŞİRKET ADI$Analysis Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Analysis Line]`.
+
+**Birincil anahtar:** `Analysis Area`, `Analysis Line Template Name`, `Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Analysis Area` | Enum |  | Analiz alanı (0 Satış, 1 Alış, 2 Stok) | 1 |
+| `Analysis Line Template Name` | Code | 10 | Analiz satır şablonu adı | 2 |
+| `Line No.` | Integer |  | Satır numarası | 3 |
+| `Row Ref. No.` | Code | 20 | Satır referans numarası | 4 |
+| `Description` | Text | 100 | Açıklama | 5 |
+| `Type` | Enum |  | Tür (0 Stok, 1 Stok grubu, 2 Müşteri, 3 Müşteri grubu, 4 Satıcı, 5 Satış temsilcisi/satınalmacı, 6 Formül) | 6 |
+| `Range` | Text | 250 | Kapsanan aralık | 7 |
+| `New Page` | Boolean |  | Raporda yeni sayfadan başla | 8 |
+| `Show` | Option |  | Gösterim koşulu (0 Evet, 1 Hayır, 2 Sıfırdan farklı sütun varsa) | 9 |
+| `Bold` | Boolean |  | Kalın | 10 |
+| `Italic` | Boolean |  | İtalik | 11 |
+| `Underline` | Boolean |  | Altı çizili | 12 |
+| `Show Opposite Sign` | Boolean |  | Ters işaretle göster | 13 |
+| `Source Type Filter` | Enum |  | Kaynak türü süzgeci (0 boş, 1 Müşteri, 2 Satıcı, 3 Stok); FlowFilter, SQL'de yok | 14 |
+| `Date Filter` | Date |  | Tarih süzgeci; FlowFilter, SQL'de yok | 15 |
+| `Item Budget Filter` | Code | 10 | Stok bütçesi süzgeci; FlowFilter, SQL'de yok | 16 |
+| `Location Filter` | Code | 10 | Lokasyon süzgeci; FlowFilter, SQL'de yok | 17 |
+| `Dimension 1 Filter` | Code | 20 | 1. boyut süzgeci; FlowFilter, SQL'de yok | 18 |
+| `Dimension 2 Filter` | Code | 20 | 2. boyut süzgeci; FlowFilter, SQL'de yok | 19 |
+| `Dimension 3 Filter` | Code | 20 | 3. boyut süzgeci; FlowFilter, SQL'de yok | 20 |
+| `Dimension 1 Totaling` | Text | 80 | 1. boyut toplamı | 21 |
+| `Dimension 2 Totaling` | Text | 80 | 2. boyut toplamı | 22 |
+| `Dimension 3 Totaling` | Text | 80 | 3. boyut toplamı | 23 |
+| `Source No. Filter` | Code | 20 | Kaynak numarası süzgeci; FlowFilter, SQL'de yok | 24 |
+| `Group Dimension Code` | Code | 20 | Grup boyutu kodu | 25 |
+| `Indentation` | Integer |  | Girinti düzeyi | 26 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Analysis Line Template Name` | [`Analysis Line Template`](#analysis-line-template) | Name ile eşleşir; Analysis Area = Analysis Area |
+| `Range` | [`Item`](#item) | No. ile eşleşir; Type = Item iken |
+| `Range` | [`Customer`](02-musteri.md#customer) | No. ile eşleşir; Type = Customer iken |
+| `Range` | [`Vendor`](03-satici.md#vendor) | No. ile eşleşir; Type = Vendor iken |
+| `Range` | [`Dimension Value`](01-finans.md#dimension-value) | Code ile eşleşir; Dimension Code = Group Dimension Code; Type = Item Group iken |
+| `Group Dimension Code` | [`Dimension`](01-finans.md#dimension) | Code ile eşleşir |
+
+## Analysis Column Template
+
+Analiz raporu sütun şablonları
+
+> Tablo numarası 7116. SQL adı: Business Central'da `[ŞİRKET ADI$Analysis Column Template$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Analysis Column Template]`.
+
+**Birincil anahtar:** `Analysis Area`, `Name`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Analysis Area` | Enum |  | Analiz alanı (0 Satış, 1 Alış, 2 Stok) | 1 |
+| `Name` | Code | 10 | Ad | 2 |
+| `Description` | Text | 80 | Açıklama | 3 |
+
+## Analysis Column
+
+Analiz raporu sütun tanımları
+
+> Tablo numarası 7118. SQL adı: Business Central'da `[ŞİRKET ADI$Analysis Column$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Analysis Column]`.
+
+**Birincil anahtar:** `Analysis Area`, `Analysis Column Template`, `Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Analysis Area` | Enum |  | Analiz alanı (0 Satış, 1 Alış, 2 Stok) | 1 |
+| `Analysis Column Template` | Code | 10 | Analiz sütun şablonu | 2 |
+| `Line No.` | Integer |  | Satır numarası | 3 |
+| `Column No.` | Code | 10 | Sütun numarası | 4 |
+| `Column Header` | Text | 50 | Sütun başlığı | 5 |
+| `Column Type` | Enum |  | Sütun türü (0 Formül, 1 Net değişim, 2 Tarih itibarıyla bakiye, 3 Açılış bakiyesi, 4 Yıl başından bugüne, 5 Mali yılın kalanı, 6 Bütün mali yıl) | 6 |
+| `Ledger Entry Type` | Option |  | Hareket kaynağı (0 Stok hareketleri, 1 Stok bütçe kayıtları) | 7 |
+| `Formula` | Code | 80 | Formül | 8 |
+| `Comparison Date Formula` | DateFormula |  | Karşılaştırma tarihi formülü | 9 |
+| `Show Opposite Sign` | Boolean |  | Ters işaretle göster | 10 |
+| `Show` | Option |  | Gösterim koşulu (0 Her zaman, 1 Hiçbir zaman, 2 Artıysa, 3 Eksiyse) | 11 |
+| `Rounding Factor` | Enum |  | Yuvarlama katsayısı | 12 |
+| `Comparison Period Formula` | Code | 20 | Karşılaştırma dönemi formülü | 13 |
+| `Analysis Type Code` | Code | 10 | Analiz türü kodu | 14 |
+| `Item Ledger Entry Type Filter` | Text | 250 | Stok hareketi türü süzgeci | 15 |
+| `Value Entry Type Filter` | Text | 250 | Değer hareketinin türü süzgeci | 16 |
+| `Value Type` | Enum |  | Değer türü (0 boş, 1 Miktar, 2 Satış tutarı, 3 Maliyet tutarı, 4 Stoka yüklenmeyen tutar, 5 Birim fiyat, 6 Standart maliyet, 7 Dolaylı maliyet, 8 Birim maliyet) | 17 |
+| `Invoiced` | Boolean |  | Yalnızca faturalananlar | 18 |
+| `Comparison Period Formula LCID` | Integer |  | Dönem formülünün yazıldığı dil (LCID) | 30 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Analysis Column Template` | [`Analysis Column Template`](#analysis-column-template) | Name ile eşleşir; Analysis Area = Analysis Area |
+| `Analysis Type Code` | [`Analysis Type`](#analysis-type) | Code ile eşleşir |
+
+## Analysis Type
+
+Analiz sütunlarında kullanılan ölçüler
+
+> Tablo numarası 7113. SQL adı: Business Central'da `[ŞİRKET ADI$Analysis Type$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Analysis Type]`.
+
+**Birincil anahtar:** `Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Code` | Code | 10 | Kod | 1 |
+| `Name` | Text | 50 | Ad | 2 |
+| `Value Type` | Enum |  | Değer türü (0 boş, 1 Miktar, 2 Satış tutarı, 3 Maliyet tutarı, 4 Stoka yüklenmeyen tutar, 5 Birim fiyat, 6 Standart maliyet, 7 Dolaylı maliyet, 8 Birim maliyet) | 3 |
+| `Item Ledger Entry Type Filter` | Text | 250 | Stok hareketi türü süzgeci | 4 |
+| `Value Entry Type Filter` | Text | 250 | Değer hareketinin türü süzgeci | 5 |
+
+## ABC Analysis Setup
+
+ABC analizi sınıf payları (tek satır)
+
+> Tablo numarası 7160. SQL adı: Business Central'da `[ŞİRKET ADI$ABC Analysis Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$ABC Analysis Setup]`.
+
+**Birincil anahtar:** `Primary Key`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Primary Key` | Code | 10 | Birincil anahtar (tabloda tek satır vardır, değeri boştur) | 1 |
+| `Category A` | Decimal |  | A sınıfı payı (%) | 2 |
+| `Category B` | Decimal |  | B sınıfı payı (%) | 3 |
+| `Category C` | Decimal |  | C sınıfı payı (%) | 4 |
+
+## Matched Order Line
+
+Fatura satırı ile eşleşen sipariş satırlarının bağı
+
+> Tablo numarası 5817. SQL adı: Business Central'da `[ŞİRKET ADI$Matched Order Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Matched Order Line]`.
+
+**Birincil anahtar:** `Document Line SystemId`, `Matched Order Line SystemId`, `Matched Rcpt./Shpt. Line SysId`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Document Line SystemId` | Guid |  | Fatura satırının SystemId değeri | 1 |
+| `Matched Order Line SystemId` | Guid |  | Eşleşen sipariş satırının SystemId değeri | 2 |
+| `Matched Rcpt./Shpt. Line SysId` | Guid |  | Eşleşen giriş/sevkiyat satırının SystemId değeri | 3 |
+| `Qty. to Invoice` | Decimal |  | Faturalanacak miktar | 4 |
+| `Qty. to Invoice (Base)` | Decimal |  | Faturalanacak miktar (temel birimde) | 5 |
+| `Receipt on Invoice` | Boolean |  | Faturayla mal girişi yap | 6 |
+
+## Posted Matched Order Line
+
+Kaydedilmiş fatura satırı ile sipariş satırlarının bağı
+
+> Tablo numarası 5819. SQL adı: Business Central'da `[ŞİRKET ADI$Posted Matched Order Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Posted Matched Order Line]`.
+
+**Birincil anahtar:** `Document Line SystemId`, `Matched Order Line SystemId`, `Matched Rcpt./Shpt. Line SysId`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Document Line SystemId` | Guid |  | Fatura satırının SystemId değeri | 1 |
+| `Matched Order Line SystemId` | Guid |  | Eşleşen sipariş satırının SystemId değeri | 2 |
+| `Matched Rcpt./Shpt. Line SysId` | Guid |  | Eşleşen giriş/sevkiyat satırının SystemId değeri | 3 |
+| `Qty. Invoiced` | Decimal |  | Faturalanan miktar | 4 |
+| `Qty. Invoiced (Base)` | Decimal |  | Faturalanan miktar (temel birimde) | 5 |
+| `Receipt on Invoice` | Boolean |  | Faturayla mal girişi yap | 6 |

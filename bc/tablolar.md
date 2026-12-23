@@ -31,6 +31,27 @@
 | Döviz kuru | [`Currency Exchange Rate`](../moduller/01-finans.md#currency-exchange-rate) |
 | Hangi hesap nereden geliyor? | [`General Posting Setup`](../moduller/01-finans.md#general-posting-setup), [`Customer Posting Group`](../moduller/02-musteri.md#customer-posting-group), [`Vendor Posting Group`](../moduller/03-satici.md#vendor-posting-group), [`Inventory Posting Setup`](../moduller/08-stok.md#inventory-posting-setup), [`VAT Posting Setup`](../moduller/17-kdv-vergi.md#vat-posting-setup) |
 | Kim ne zaman değiştirdi? | [`Change Log Entry`](../moduller/21-sistem.md#change-log-entry) |
+| Onaylar ve iş akışı | [`Approval Entry`](../moduller/21-sistem.md#approval-entry), [`Posted Approval Entry`](../moduller/21-sistem.md#posted-approval-entry), [`Workflow`](../moduller/21-sistem.md#workflow), [`Workflow Step`](../moduller/21-sistem.md#workflow-step) |
+| Arka plan işleri ve hataları | [`Job Queue Entry`](../moduller/21-sistem.md#job-queue-entry), [`Job Queue Log Entry`](../moduller/21-sistem.md#job-queue-log-entry) |
+| Servis | [`Service Header`](../moduller/15-servis.md#service-header), [`Service Item Line`](../moduller/15-servis.md#service-item-line), [`Service Item`](../moduller/15-servis.md#service-item), [`Service Contract Header`](../moduller/15-servis.md#service-contract-header) |
+| Şirketler arası işlemler | [`IC Inbox Transaction`](../moduller/19-sirketler-arasi.md#ic-inbox-transaction), [`IC Outbox Transaction`](../moduller/19-sirketler-arasi.md#ic-outbox-transaction), [`Handled IC Inbox Trans.`](../moduller/19-sirketler-arasi.md#handled-ic-inbox-trans), [`IC Partner`](../moduller/19-sirketler-arasi.md#ic-partner) |
+| Bütçe ve finansal raporlar | [`G/L Budget Entry`](../moduller/01-finans.md#gl-budget-entry), [`Financial Report`](../moduller/01-finans.md#financial-report), [`Acc. Schedule Line`](../moduller/01-finans.md#acc-schedule-line), [`Column Layout`](../moduller/01-finans.md#column-layout) |
+| Maliyet muhasebesi, nakit akışı | [`Cost Entry`](../moduller/18-maliyet-nakit.md#cost-entry), [`Cost Type`](../moduller/18-maliyet-nakit.md#cost-type), [`Cash Flow Forecast Entry`](../moduller/18-maliyet-nakit.md#cash-flow-forecast-entry) |
+| E-belge | [`E-Document`](../moduller/22-e-belge.md#e-document), [`E-Document Service Status`](../moduller/22-e-belge.md#e-document-service-status), [`E-Document Purchase Header`](../moduller/22-e-belge.md#e-document-purchase-header) |
+| Belge ekleri, notlar ve bağlantılar | [`Document Attachment`](../moduller/21-sistem.md#document-attachment), [`Record Link`](../moduller/30-platform.md#record-link) |
+| Kullanıcılar ve yetkileri | [`User`](../moduller/30-platform.md#user), [`Access Control`](../moduller/30-platform.md#access-control), [`User Setup`](../moduller/21-sistem.md#user-setup) |
+
+Resmî eklentiler (yalnızca kuruluysa):
+
+| Aradığınız | Tablo |
+|---|---|
+| Shopify siparişi ve ürünü | [`Shpfy Order Header`](../moduller/24-shopify.md#shpfy-order-header), [`Shpfy Order Line`](../moduller/24-shopify.md#shpfy-order-line), [`Shpfy Product`](../moduller/24-shopify.md#shpfy-product), [`Shpfy Variant`](../moduller/24-shopify.md#shpfy-variant) |
+| Abonelik ve sözleşme | [`Subscription Header`](../moduller/25-abonelik.md#subscription-header), [`Subscription Line`](../moduller/25-abonelik.md#subscription-line), [`Customer Subscription Contract`](../moduller/25-abonelik.md#customer-subscription-contract), [`Billing Line`](../moduller/25-abonelik.md#billing-line) |
+| Kalite muayenesi | [`Qlty. Inspection Header`](../moduller/26-kalite.md#qlty-inspection-header), [`Qlty. Inspection Line`](../moduller/26-kalite.md#qlty-inspection-line), [`Qlty. Test`](../moduller/26-kalite.md#qlty-test) |
+| Emisyon ve karbon | [`Sustainability Ledger Entry`](../moduller/27-surdurulebilirlik.md#sustainability-ledger-entry), [`Sustainability Account`](../moduller/27-surdurulebilirlik.md#sustainability-account) |
+| Çalışan masrafı | [`Expense`](../moduller/28-masraf.md#expense), [`Expense Report Header`](../moduller/28-masraf.md#expense-report-header), [`Posted Expense Report Header`](../moduller/28-masraf.md#posted-expense-report-header) |
+| Stopaj | [`Withholding Tax Entry`](../moduller/29-diger-eklentiler.md#withholding-tax-entry), [`Withholding Tax Posting Setup`](../moduller/29-diger-eklentiler.md#withholding-tax-posting-setup) |
+| Fasoncudaki yarı mamul | [`Subcontractor WIP Ledger Entry`](../moduller/29-diger-eklentiler.md#subcontractor-wip-ledger-entry), [`Subcontractor Price`](../moduller/29-diger-eklentiler.md#subcontractor-price) |
 
 ## Belge kaydedilince ne olur?
 
@@ -63,14 +84,52 @@ Programdaki ad ile SQL'deki ad aynı değildir. SQL adı üç parçadan oluşur 
 - Aynı uygulamanın kendi tablosuna eklediği alanlar (Base Application'ın üretim ve servis alanları gibi) 24. sürümden beri doğrudan ana tablodadır.
 - Şirketten bağımsız tablolarda şirket adı bulunmaz.
 
+Platform tablolarının (`User`, `Company` gibi) adı sadedir: `[User]`.
+
 Uygulama numaraları her kurulumda aynıdır:
 
 | Uygulama | Numara | Bu rehberdeki tablolar |
 |---|---|---|
 | Base Application | `437dbf0e-84ff-417a-965d-ed2bb9650972` | Çoğu |
-| Business Foundation | `f3552374-a1f2-4356-848e-196002525837` | `No. Series`, `No. Series Line`, `No. Series Relationship`, `Source Code`, `Source Code Setup`, `Reason Code`, `Return Reason` |
-| System Application | `63ca2fa4-4f03-4f2b-a480-172fef340d3f` | `Language`, `Email Message`, `Email Outbox`, `Sent Email`, `Email Scenario`, `Email Recipient`, `Retention Period`, `Retention Policy Setup`, `Retention Policy Setup Line` |
-| E-Document Core | `e1d97edc-c239-46b4-8d84-6368bdf67c8b` | Elektronik Belge modülü |
+| Business Foundation | `f3552374-a1f2-4356-848e-196002525837` | `No. Series`, `No. Series Line`, `No. Series Relationship`, `Source Code`, `Source Code Setup`, `Reason Code`, `Return Reason`, `No. Series Tenant` |
+| System Application | `63ca2fa4-4f03-4f2b-a480-172fef340d3f` | `Language`, `Email Message`, `Email Outbox`, `Sent Email`, `Email Scenario`, `Email Recipient`, `Retention Period`, `Retention Policy Setup`, `Retention Policy Setup Line`, `Email Message Attachment`, `Email Related Record`, `Email Error`, `Email Retry`, `Email Inbox`, `Email Rate Limit`, `Email View Policy`, `Email Scenario Attachments`, `User Login`, `User Plan`, `Plan`, `Default Permission Set In Plan`, `Custom Permission Set In Plan`, `Security Group`, `Cue Setup`, `Word Template`, `Word Template Field`, `Word Templates Table`, `Word Templates Related Table`, `Translation`, `Recurrence Schedule`, `Retention Policy Log Entry`, `Retention Policy Allowed Table`, `Table Information Cache`, `Upgrade Tags`, `Persistent Blob`, `File Scenario`, `Tenant Web Service OData`, `Tenant Web Service Columns`, `Tenant Web Service Filter` |
+| E-Document Core | `e1d97edc-c239-46b4-8d84-6368bdf67c8b` | [Elektronik Belge](../moduller/22-e-belge.md) |
+| E-Document Connector - Continia | `31ef535a-1182-4354-98e8-e0e66a587055` | `Continia Connection Setup`, `Continia Participation`, `Continia Activated Net. Prof.`, `Continia Network Profile` ve 1 tablo daha |
+| E-Document Connector - Pagero | `d852a468-263e-49e5-bfda-f09e33342b89` | `E-Doc. Ext. Connection Setup` |
+| E-Document Connector - SignUp | `b56171bd-9a8e-47ad-a527-99f476d5af83` | `SignUp Connection Setup`, `SignUp Metadata Profile` |
+| E-Document Connector - Logiq | `f4a198ad-cd8c-44bb-aff1-814e0e28ab79` | `Logiq Connection Setup`, `Logiq Connection User Setup` |
+| E-Document Connector - B2Brouter | `b4305a63-f987-425b-8520-ca9ccf7b22b6` | `B2Brouter Setup` |
+| E-Document Connector - FORNAV | `0addc017-80c4-40ad-bac6-5852f4fc4c55` | `ForNAV Peppol Setup`, `ForNAV Incoming E-Document` |
+| E-Document Connector - Avalara | `f35c56a6-7c5f-4dbe-89c4-fef5145d00f4` | `Connection Setup`, `Activation Header`, `Activation Mandate` |
+| E-Document Connector - Microsoft 365 | `ec6b3b0e-f983-408b-8476-bafb4368ecbc` | `OneDrive Setup`, `Outlook Setup`, `Sharepoint Setup` |
+| Shopify Connector | `ec255f57-31d0-4ca2-b751-f2fa7c745abb` | [Shopify Bağlantısı](../moduller/24-shopify.md) |
+| Subscription Billing | `3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c` | [Abonelik ve Sözleşme Faturalama](../moduller/25-abonelik.md) |
+| Quality Management | `bc7b3891-f61b-4883-bbb3-384cdef88bec` | [Kalite Yönetimi](../moduller/26-kalite.md) |
+| Sustainability | `b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af` | [Sürdürülebilirlik](../moduller/27-surdurulebilirlik.md) |
+| Expense Agent | `66efe10c-8033-403b-a86d-77c0887178ba` | [Çalışan Masrafları](../moduller/28-masraf.md) |
+| Withholding Tax | `c31ee575-3fc7-4388-98ee-d75aa2fc5f87` | `Withholding Tax Entry`, `Withholding Tax Posting Setup`, `Withholding Tax Group`, `Withholding Tax Group Line` ve 4 tablo daha |
+| Intrastat Core | `70912191-3c4c-49fc-a1de-bc6ea1ac9da6` | `Intrastat Report Header`, `Intrastat Report Line`, `Intrastat Report Setup`, `Intrastat Report Checklist` |
+| Service Declaration | `e2ae191d-8829-44c3-a373-3749a2742d4d` | `Service Declaration Header`, `Service Declaration Line`, `Service Declaration Setup`, `Service Transaction Type` |
+| Statistical Accounts | `ea130081-c669-460f-a5f4-5dde14f03131` | `Statistical Account`, `Statistical Ledger Entry`, `Statistical Acc. Journal Batch`, `Statistical Acc. Journal Line` |
+| Subcontracting | `1f32a50d-0057-4b95-b5df-cc04d7e89470` | `Subcontractor Price`, `Subcontractor WIP Ledger Entry`, `Subc. Prod. Rtng. Comment`, `Subc. Routing Comment Line` ve 1 tablo daha |
+| Bank Deposits | `7a129d06-5fd6-4fb6-b82b-0bf539c779d0` | `Bank Deposit Header`, `Posted Bank Deposit Header`, `Posted Bank Deposit Line`, `Bank Acc. Comment Line` |
+| Payment Practices | `64977288-facd-4b48-aaaa-bb0e288edfb3` | `Payment Practice Header`, `Payment Practice Line`, `Payment Practice Data`, `Payment Period` |
+| Automatic Account Codes | `639580c8-7356-11ed-a1eb-0242ac120002` | `Automatic Account Header`, `Automatic Account Line` |
+| Enforced Digital Vouchers | `e2ae191d-8829-44c3-a373-3749a2742d4e` | `Digital Voucher Setup`, `Digital Voucher Entry Setup`, `Voucher Entry Source Code` |
+| Review General Ledger Entries | `87990153-0e35-4e5d-ba61-2e93077d1699` | `G/L Entry Review Log`, `G/L Entry Review Setup` |
+| Excise Taxes | `a7bd3b4e-5469-4185-88b5-06745dd4c153` | `Excise Tax Type`, `Excise Tax Rate`, `Excise Tax Item/FA Rate`, `Item Excise Tax` ve 1 tablo daha |
+| VAT Group Management | `c50a4bf0-db51-4ad2-88d5-fe2287da0eb8` | `VAT Group Calculation` |
+| Data Archive | `7819d79d-feea-4f09-bbed-5bbaca4bf323` | `Data Archive`, `Data Archive Table`, `Data Archive Media Field` |
+| Master Data Management | `a01864f8-9c3f-42f6-8328-8d7be1ce3e20` | `Master Data Management Setup`, `Master Data Mgt. Coupling`, `Master Data Mgt. Subscriber`, `Master Data Full Synch. R. Ln.` |
+| Audit File Export | `a41b0c3e-bf1c-4c97-ad1b-b430a3933ada` | `Audit File Export Header`, `Audit File Export Line`, `Audit File`, `Audit File Export Setup` ve 6 tablo daha |
+| Transactions and Receipts Storage | `12fe63f9-1931-4404-be38-abfc46a2298d` | `Transaction Storage Setup`, `Transact. Storage Task Entry`, `Transact. Storage Table Entry` |
+| Power BI Report embeddings for Dynamics 365 Business Central | `e4e86220-cac0-4ec3-b853-7c2fa610399d` | `PowerBI Reports Setup`, `PowerBI Flat Dim. Set Entry`, `Account Category`, `Working Day` |
+| Data Search | `ac14293f-1eb7-4a7b-9936-b280da31970b` | `Data Search Setup (Table)`, `Data Search Setup (Field)` |
+| Sales and Inventory Forecast | `c526b3e9-b8ca-4683-81ba-fcd5f6b1472a` | `MS - Sales Forecast`, `MS - Sales Forecast Parameter`, `MS - Sales Forecast Setup` |
+| Payment Links to PayPal | `d09fa965-9a2a-424d-b704-69f3b54ed0ce` | `MS - PayPal Standard Account`, `MS - PayPal Standard Template`, `MS - PayPal Transaction` |
+| PEPPOL | `e1966889-b5fb-4fda-a84c-ea71b590e1a9` | `PEPPOL 3.0 Setup` |
+| Email Logging Using Graph API | `114e4e19-182b-42e2-b5a9-91d8b8ee8ce1` | `Email Logging Setup` |
+| Company Hub | `c512d720-63b9-4b26-b062-a0c09b4ed322` | `COHUB Enviroment`, `COHUB Company Endpoint`, `COHUB Group`, `COHUB User Task` |
 
 Bu dağılım 29. sürüme göredir. Eski sürümde bir tablo bulunamazsa aynı adı Base Application numarasıyla arayın; Microsoft bazı tabloları zamanla ayrı uygulamalara taşıdı.
 
@@ -209,6 +268,7 @@ Option ve Enum alanları SQL'de sayı olarak durur. Eklentiler Enum'lara yeni de
 | `4` | Fixed Asset | Duran varlık |
 | `5` | Charge (Item) | Ek maliyet |
 | `10` | Allocation Account | Dağıtım hesabı |
+| `8000` | Subscription | Abonelik |
 
 ### Hareketin belge türü
 
@@ -594,6 +654,84 @@ Option ve Enum alanları SQL'de sayı olarak durur. Eklentiler Enum'lara yeni de
 | `3` | Rejected | Reddedildi |
 | `4` | Approved | Onaylandı |
 | `5` |   | boş |
+
+### Servis siparişi durumu
+
+[`Service Header`](../moduller/15-servis.md#service-header) `Status`
+
+| Kod | API adı | Anlamı |
+|---|---|---|
+| `0` | Pending | Bekliyor |
+| `1` | In Process | İşlemde |
+| `2` | Finished | Bitti |
+| `3` | On Hold | Beklemede |
+
+### Abonelik tarafı
+
+[`Subscription Line`](../moduller/25-abonelik.md#subscription-line) `Partner`, [`Billing Line`](../moduller/25-abonelik.md#billing-line) `Partner`
+
+| Kod | API adı | Anlamı |
+|---|---|---|
+| `0` | Customer | Müşteri |
+| `1` | Vendor | Satıcı |
+
+### Kalite sonucu kategorisi
+
+[`Qlty. Inspection Result`](../moduller/26-kalite.md#qlty-inspection-result) `Result Category`
+
+| Kod | API adı | Anlamı |
+|---|---|---|
+| `0` | Uncategorized | Sınıflanmamış |
+| `1` | Acceptable | Kabul |
+| `2` | Not acceptable | Ret |
+
+### Shopify siparişinin ödeme durumu
+
+[`Shpfy Order Header`](../moduller/24-shopify.md#shpfy-order-header) `Financial Status`
+
+| Kod | API adı | Anlamı |
+|---|---|---|
+| `0` |   | boş |
+| `1` | Pending | Bekliyor |
+| `2` | Authorized | Provizyon alındı |
+| `3` | Partially Paid | Kısmen ödendi |
+| `4` | Paid | Ödendi |
+| `5` | Partially Refunded | Kısmen geri ödendi |
+| `6` | Refunded | Geri ödendi |
+| `7` | Voided | İptal edildi |
+| `8` | Expired | Süresi doldu |
+| `99` | Unknown | Bilinmiyor |
+
+### Shopify siparişinin teslimat durumu
+
+[`Shpfy Order Header`](../moduller/24-shopify.md#shpfy-order-header) `Fulfillment Status`
+
+| Kod | API adı | Anlamı |
+|---|---|---|
+| `0` |   | boş |
+| `2` | Fulfilled | Gönderildi |
+| `3` | In Progress | Sürüyor |
+| `4` | Open | Açık |
+| `5` | Pending Fulfillment | Gönderim bekliyor |
+| `6` | Restocked | Stoka alındı |
+| `7` | Unfulfilled | Gönderilmedi |
+| `8` | Partially Fulfilled | Kısmen gönderildi |
+| `9` | On Hold | Beklemede |
+| `10` | Scheduled | Zamanlandı |
+| `11` | Request Declined | İstek reddedildi |
+
+### Emisyon kapsamı
+
+[`Sustain. Account Category`](../moduller/27-surdurulebilirlik.md#sustain-account-category) `Emission Scope`
+
+| Kod | API adı | Anlamı |
+|---|---|---|
+| `0` |   | boş |
+| `1` | Scope 1 | Kapsam 1 |
+| `2` | Scope 2 | Kapsam 2 |
+| `3` | Scope 3 | Kapsam 3 |
+| `4` | Water/Waste | Su/atık |
+| `5` | Out of Scope | Kapsam dışı |
 
 ### Belge numarası ve kaynak alanları
 

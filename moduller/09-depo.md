@@ -1,6 +1,6 @@
 # Depo Yönetimi Modülü
 
-[← Ana sayfa](../README.md) · 49 tablo
+[← Ana sayfa](../README.md) · 62 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
@@ -15,15 +15,15 @@
 | [`Warehouse Employee`](#warehouse-employee) | Kullanıcıların yetkili olduğu lokasyonlar | 4 |
 | [`Warehouse Setup`](#warehouse-setup) | Depo kurulumu (tek satır) | 21 |
 | [`Warehouse Receipt Header`](#warehouse-receipt-header) | Açık depo mal girişi başlıkları | 19 |
-| [`Warehouse Receipt Line`](#warehouse-receipt-line) | Açık depo mal girişi satırları | 41 |
+| [`Warehouse Receipt Line`](#warehouse-receipt-line) | Açık depo mal girişi satırları | 43 |
 | [`Posted Whse. Receipt Header`](#posted-whse-receipt-header) | Kaydedilmiş depo mal girişi başlıkları | 13 |
-| [`Posted Whse. Receipt Line`](#posted-whse-receipt-line) | Kaydedilmiş depo mal girişi satırları | 43 |
+| [`Posted Whse. Receipt Line`](#posted-whse-receipt-line) | Kaydedilmiş depo mal girişi satırları | 45 |
 | [`Warehouse Shipment Header`](#warehouse-shipment-header) | Açık depo sevkiyatı başlıkları | 23 |
-| [`Warehouse Shipment Line`](#warehouse-shipment-line) | Açık depo sevkiyatı satırları | 44 |
+| [`Warehouse Shipment Line`](#warehouse-shipment-line) | Açık depo sevkiyatı satırları | 45 |
 | [`Posted Whse. Shipment Header`](#posted-whse-shipment-header) | Kaydedilmiş depo sevkiyatı başlıkları | 16 |
-| [`Posted Whse. Shipment Line`](#posted-whse-shipment-line) | Kaydedilmiş depo sevkiyatı satırları | 31 |
+| [`Posted Whse. Shipment Line`](#posted-whse-shipment-line) | Kaydedilmiş depo sevkiyatı satırları | 32 |
 | [`Warehouse Activity Header`](#warehouse-activity-header) | Açık yerleştirme, toplama ve taşıma başlıkları | 33 |
-| [`Warehouse Activity Line`](#warehouse-activity-line) | Açık yerleştirme, toplama ve taşıma satırları | 64 |
+| [`Warehouse Activity Line`](#warehouse-activity-line) | Açık yerleştirme, toplama ve taşıma satırları | 66 |
 | [`Registered Whse. Activity Hdr.`](#registered-whse-activity-hdr) | Kaydedilmiş yerleştirme, toplama ve taşıma başlıkları | 12 |
 | [`Registered Whse. Activity Line`](#registered-whse-activity-line) | Kaydedilmiş yerleştirme, toplama ve taşıma satırları | 43 |
 | [`Warehouse Request`](#warehouse-request) | Serbest bırakılan belgelerin depo istekleri | 18 |
@@ -45,14 +45,27 @@
 | [`Internal Movement Header`](#internal-movement-header) | Depo içi taşıma başlıkları | 10 |
 | [`Internal Movement Line`](#internal-movement-line) | Depo içi taşıma satırları | 18 |
 | [`Posted Invt. Pick Header`](#posted-invt-pick-header) | Kaydedilmiş stok toplama başlıkları | 21 |
-| [`Posted Invt. Pick Line`](#posted-invt-pick-line) | Kaydedilmiş stok toplama satırları | 36 |
+| [`Posted Invt. Pick Line`](#posted-invt-pick-line) | Kaydedilmiş stok toplama satırları | 38 |
 | [`Posted Invt. Put-away Header`](#posted-invt-put-away-header) | Kaydedilmiş stok yerleştirme başlıkları | 21 |
-| [`Posted Invt. Put-away Line`](#posted-invt-put-away-line) | Kaydedilmiş stok yerleştirme satırları | 36 |
+| [`Posted Invt. Put-away Line`](#posted-invt-put-away-line) | Kaydedilmiş stok yerleştirme satırları | 38 |
 | [`Registered Invt. Movement Hdr.`](#registered-invt-movement-hdr) | Kaydedilmiş stok taşıma başlıkları | 20 |
 | [`Registered Invt. Movement Line`](#registered-invt-movement-line) | Kaydedilmiş stok taşıma satırları | 36 |
 | [`Put-away Template Header`](#put-away-template-header) | Yerleştirme şablonları | 2 |
 | [`Put-away Template Line`](#put-away-template-line) | Yerleştirme şablonunun raf arama kuralları | 9 |
 | [`Item Identifier`](#item-identifier) | El terminalinde okutulan stok tanımlayıcıları | 4 |
+| [`Whse. Cross-Dock Opportunity`](#whse-cross-dock-opportunity) | Çapraz sevkiyat olanakları: gelen malın doğrudan sevk edileceği belgeler | 36 |
+| [`Warehouse Comment Line`](#warehouse-comment-line) | Depo belgelerinin yorumları | 7 |
+| [`Warehouse Source Filter`](#warehouse-source-filter) | Depo belgesine kaynak seçen kayıtlı süzgeçler | 48 |
+| [`Warehouse Reason Code`](#warehouse-reason-code) | Depo neden kodları | 2 |
+| [`Bin Creation Wksh. Template`](#bin-creation-wksh-template) | Raf oluşturma sayfası şablonları | 5 |
+| [`Bin Creation Wksh. Name`](#bin-creation-wksh-name) | Raf oluşturma sayfası adları | 6 |
+| [`Bin Creation Worksheet Line`](#bin-creation-worksheet-line) | Toplu raf oluşturma satırları | 26 |
+| [`ADCS User`](#adcs-user) | El terminali kullanıcıları | 2 |
+| [`Miniform Header`](#miniform-header) | El terminali ekranları | 8 |
+| [`Miniform Line`](#miniform-line) | El terminali ekranının satırları | 9 |
+| [`Miniform Function`](#miniform-function) | El terminali ekranının işlevleri | 2 |
+| [`Miniform Function Group`](#miniform-function-group) | El terminali işlev tuşları | 3 |
+| [`Report Selection Warehouse`](#report-selection-warehouse) | Depo belgelerinde kullanılacak raporlar | 4 |
 
 ## Warehouse Entry
 
@@ -126,6 +139,7 @@ Depo hareketleri (raf bazında miktar)
 | `Reason Code` | [`Reason Code`](20-genel.md#reason-code) | Code ile eşleşir |
 | `No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
 | `Bin Type Code` | [`Bin Type`](#bin-type) | Code ile eşleşir |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Variant Code` | [`Item Variant`](08-stok.md#item-variant) | Code ile eşleşir; Item No. = Item No. |
 | `Unit of Measure Code` | [`Item Unit of Measure`](08-stok.md#item-unit-of-measure) | Code ile eşleşir; Item No. = Item No. |
 | `Phys Invt Counting Period Code` | [`Phys. Invt. Counting Period`](08-stok.md#phys-invt-counting-period) | Code ile eşleşir |
@@ -368,7 +382,9 @@ Kullanıcıların yetkili olduğu lokasyonlar
 
 | Alan | Tablo | Koşul |
 |---|---|---|
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Location Code` | [`Location`](08-stok.md#location) | Code ile eşleşir |
+| `ADCS User` | [`ADCS User`](#adcs-user) | Name ile eşleşir |
 
 ## Warehouse Setup
 
@@ -473,6 +489,8 @@ Açık depo mal girişi satırları
 
 > Tablo numarası 7317. SQL adı: Business Central'da `[ŞİRKET ADI$Warehouse Receipt Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Warehouse Receipt Line]`.
 
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Subcontracting `$1f32a50d-0057-4b95-b5df-cc04d7e89470`.
+
 **Birincil anahtar:** `No.`, `Line No.`
 
 **Alanlar**
@@ -520,6 +538,8 @@ Açık depo mal girişi satırları
 | `Qty. Rounding Precision (Base)` | Decimal |  | Miktar yuvarlama hassasiyeti (temel birimde) | 56 |
 | `Over-Receipt Quantity` | Decimal |  | Fazla teslim alınan miktar | 8509 |
 | `Over-Receipt Code` | Code | 20 | Fazla teslim alma kodu | 8510 |
+| `Subc. Purchase Line Type` | Enum |  | Satınalma satırının fason türü; Subcontracting eklentisi | 20549 |
+| `Transfer WIP Item` | Boolean |  | Yarı mamul transferi; Subcontracting eklentisi | 20560 |
 
 **İlişkiler**
 
@@ -577,6 +597,8 @@ Kaydedilmiş depo mal girişi satırları
 
 > Tablo numarası 7319. SQL adı: Business Central'da `[ŞİRKET ADI$Posted Whse_ Receipt Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Posted Whse_ Receipt Line]`.
 
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Subcontracting `$1f32a50d-0057-4b95-b5df-cc04d7e89470`.
+
 **Birincil anahtar:** `No.`, `Line No.`
 
 **Alanlar**
@@ -626,6 +648,8 @@ Kaydedilmiş depo mal girişi satırları
 | `Warranty Date` | Date |  | Garanti bitiş tarihi | 6502 |
 | `Expiration Date` | Date |  | Bitiş veya son kullanma tarihi | 6503 |
 | `Package No.` | Code | 50 | Paket numarası | 6515 |
+| `Subc. Purchase Line Type` | Enum |  | Satınalma satırının fason türü; Subcontracting eklentisi | 20549 |
+| `Transfer WIP Item` | Boolean |  | Yarı mamul transferi; Subcontracting eklentisi | 20560 |
 
 **İlişkiler**
 
@@ -697,6 +721,8 @@ Açık depo sevkiyatı satırları
 
 > Tablo numarası 7321. SQL adı: Business Central'da `[ŞİRKET ADI$Warehouse Shipment Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Warehouse Shipment Line]`.
 
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Subcontracting `$1f32a50d-0057-4b95-b5df-cc04d7e89470`.
+
 **Birincil anahtar:** `No.`, `Line No.`
 
 **Alanlar**
@@ -747,6 +773,7 @@ Açık depo sevkiyatı satırları
 | `Qty. Rounding Precision` | Decimal |  | Miktar yuvarlama hassasiyeti | 50 |
 | `Qty. Rounding Precision (Base)` | Decimal |  | Miktar yuvarlama hassasiyeti (temel birimde) | 51 |
 | `Assemble to Order` | Boolean |  | Siparişe montaj | 900 |
+| `Transfer WIP Item` | Boolean |  | Yarı mamul transferi; Subcontracting eklentisi | 20560 |
 
 **İlişkiler**
 
@@ -810,6 +837,8 @@ Kaydedilmiş depo sevkiyatı satırları
 
 > Tablo numarası 7323. SQL adı: Business Central'da `[ŞİRKET ADI$Posted Whse_ Shipment Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Posted Whse_ Shipment Line]`.
 
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Subcontracting `$1f32a50d-0057-4b95-b5df-cc04d7e89470`.
+
 **Birincil anahtar:** `No.`, `Line No.`
 
 **Alanlar**
@@ -847,6 +876,7 @@ Kaydedilmiş depo sevkiyatı satırları
 | `Posting Date` | Date |  | Kayıt (muhasebeleştirme) tarihi | 62 |
 | `Whse. Shipment No.` | Code | 20 | Depo sevkiyatı numarası | 63 |
 | `Whse Shipment Line No.` | Integer |  | Depo sevkiyatı satır numarası | 64 |
+| `Transfer WIP Item` | Boolean |  | Yarı mamul transferi; Subcontracting eklentisi | 20560 |
 
 **İlişkiler**
 
@@ -930,6 +960,8 @@ Açık yerleştirme, toplama ve taşıma satırları
 
 > Tablo numarası 5767. SQL adı: Business Central'da `[ŞİRKET ADI$Warehouse Activity Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Warehouse Activity Line]`.
 
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Subcontracting `$1f32a50d-0057-4b95-b5df-cc04d7e89470`.
+
 **Birincil anahtar:** `Activity Type`, `No.`, `Line No.`
 
 **Alanlar**
@@ -995,11 +1027,13 @@ Açık yerleştirme, toplama ve taşıma satırları
 | `Breakbulk No.` | Integer |  | Koli bozma numarası | 7314 |
 | `Original Breakbulk` | Boolean |  | İlk koli bozma satırı | 7315 |
 | `Breakbulk` | Boolean |  | Koli bozma | 7316 |
-| `Cross-Dock Information` | Option |  | Çapraz sevkiyat bilgisi | 7317 |
+| `Cross-Dock Information` | Option |  | Çapraz sevkiyat bilgisi (0 boş, 1 Doğrudan sevk edilecek stoklar, 2 Bir kısmı doğrudan sevk edildi) | 7317 |
 | `Dedicated` | Boolean |  | Özel amaca ayrılmış | 7318 |
 | `Over-Receipt Quantity` | Decimal |  | Fazla teslim alınan miktar | 7319 |
 | `Over-Receipt Code` | Code | 20 | Fazla teslim alma kodu | 7320 |
 | `Warehouse Reason Code` | Code | 10 | Depo neden kodu | 7321 |
+| `Subc. Purchase Line Type` | Enum |  | Satınalma satırının fason türü; Subcontracting eklentisi | 20549 |
+| `Subc. Transfer WIP Item` | Boolean |  | Yarı mamulü fasoncuya gönder; Subcontracting eklentisi | 20560 |
 
 **İlişkiler**
 
@@ -1037,6 +1071,7 @@ Açık yerleştirme, toplama ve taşıma satırları
 | `Special Equipment Code` | [`Special Equipment`](#special-equipment) | Code ile eşleşir |
 | `Bin Type Code` | [`Bin Type`](#bin-type) | Code ile eşleşir |
 | `Over-Receipt Code` | [`Over-Receipt Code`](06-satinalma.md#over-receipt-code) | Code ile eşleşir |
+| `Warehouse Reason Code` | [`Warehouse Reason Code`](#warehouse-reason-code) | Code ile eşleşir |
 
 ## Registered Whse. Activity Hdr.
 
@@ -1440,6 +1475,7 @@ Kaydedilmemiş depo günlüğü satırları
 | `Reason Code` | [`Reason Code`](20-genel.md#reason-code) | Code ile eşleşir |
 | `Registering No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
 | `From Bin Type Code` | [`Bin Type`](#bin-type) | Code ile eşleşir |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Variant Code` | [`Item Variant`](08-stok.md#item-variant) | Code ile eşleşir; Item No. = Item No. |
 | `Unit of Measure Code` | [`Item Unit of Measure`](08-stok.md#item-unit-of-measure) | Code ile eşleşir; Item No. = Item No. |
 | `Phys Invt Counting Period Code` | [`Phys. Invt. Counting Period`](08-stok.md#phys-invt-counting-period) | Code ile eşleşir |
@@ -1472,6 +1508,7 @@ Depo kayıt defteri
 | `From Entry No.` | [`Warehouse Entry`](#warehouse-entry) | Entry No. ile eşleşir |
 | `To Entry No.` | [`Warehouse Entry`](#warehouse-entry) | Entry No. ile eşleşir |
 | `Source Code` | [`Source Code`](20-genel.md#source-code) | Code ile eşleşir |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Journal Batch Name` | [`Item Journal Batch`](08-stok.md#item-journal-batch) | Name ile eşleşir |
 
 ## Whse. Item Tracking Line
@@ -1506,8 +1543,8 @@ Depo belgelerindeki seri, lot ve paket satırları
 | `Quantity Handled (Base)` | Decimal |  | İşlenen miktar (temel birimde) | 52 |
 | `Quantity Invoiced (Base)` | Decimal |  | Faturalanan miktar (temel birimde) | 53 |
 | `Qty. to Handle` | Decimal |  | İşlenecek miktar | 60 |
-| `Buffer Status` | Option |  | Geçici durum bilgisi | 70 |
-| `Buffer Status2` | Option |  | İkinci geçici durum bilgisi | 71 |
+| `Buffer Status` | Option |  | Geçici durum bilgisi (0 boş, 1 Değiştir) | 70 |
+| `Buffer Status2` | Option |  | İkinci geçici durum bilgisi (0 boş, 1 Son kullanma tarihi kilitli) | 71 |
 | `New Serial No.` | Code | 50 | Yeni seri numarası | 80 |
 | `New Lot No.` | Code | 50 | Yeni lot numarası | 81 |
 | `Source Type Filter` | Option |  | Kaynak türü süzgeci (0 boş, 1 Mal girişi, 2 Sevkiyat, 3 Depo içi yerleştirme, 4 Depo içi toplama, 5 Üretim, 6 Taşıma çalışma sayfası, 7 Montaj, 8 Proje); FlowFilter, SQL'de yok | 90 |
@@ -1655,7 +1692,7 @@ Depo çalışma sayfası satırları
 | `Shipment Method Code` | Code | 10 | Teslim şekli kodu | 43 |
 | `Shipping Advice` | Enum |  | Sevk şekli (0 Kısmi, 1 Tam) | 44 |
 | `Shipment Date` | Date |  | Sevk tarihi | 45 |
-| `Whse. Document Type` | Enum |  | Depo belgesi türü (0 boş, 1 Mal girişi, 2 Sevkiyat, 3 Depo içi yerleştirme, 4 Depo içi toplama, 5 Üretim, 6 Whse. Mov.-Worksheet, 7 Depo içi taşıma, 8 Montaj, 9 Proje) | 46 |
+| `Whse. Document Type` | Enum |  | Depo belgesi türü (0 boş, 1 Mal girişi, 2 Sevkiyat, 3 Depo içi yerleştirme, 4 Depo içi toplama, 5 Üretim, 6 Depo taşıma çalışma sayfası, 7 Depo içi taşıma, 8 Montaj, 9 Proje) | 46 |
 | `Whse. Document No.` | Code | 20 | Depo belgesi numarası | 47 |
 | `Whse. Document Line No.` | Integer |  | Depo belgesi satır numarası | 48 |
 | `Qty. Rounding Precision` | Decimal |  | Miktar yuvarlama hassasiyeti | 50 |
@@ -1995,6 +2032,8 @@ Kaydedilmiş stok toplama satırları
 
 > Tablo numarası 7343. SQL adı: Business Central'da `[ŞİRKET ADI$Posted Invt_ Pick Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Posted Invt_ Pick Line]`.
 
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Subcontracting `$1f32a50d-0057-4b95-b5df-cc04d7e89470`.
+
 **Birincil anahtar:** `No.`, `Line No.`
 
 **Alanlar**
@@ -2037,6 +2076,8 @@ Kaydedilmiş stok toplama satırları
 | `Zone Code` | Code | 10 | Bölge (zone) kodu | 7301 |
 | `Action Type` | Enum |  | İşlem türü (0 boş, 1 Al, 2 Koy) | 7305 |
 | `Special Equipment Code` | Code | 10 | Özel ekipman kodu | 7312 |
+| `Subc. Purchase Line Type` | Enum |  | Satınalma satırının fason türü; Subcontracting eklentisi | 20549 |
+| `Subc. Transfer WIP Item` | Boolean |  | Yarı mamulü fasoncuya gönder; Subcontracting eklentisi | 20560 |
 
 **İlişkiler**
 
@@ -2121,6 +2162,8 @@ Kaydedilmiş stok yerleştirme satırları
 
 > Tablo numarası 7341. SQL adı: Business Central'da `[ŞİRKET ADI$Posted Invt_ Put-away Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Posted Invt_ Put-away Line]`.
 
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Subcontracting `$1f32a50d-0057-4b95-b5df-cc04d7e89470`.
+
 **Birincil anahtar:** `No.`, `Line No.`
 
 **Alanlar**
@@ -2163,6 +2206,8 @@ Kaydedilmiş stok yerleştirme satırları
 | `Zone Code` | Code | 10 | Bölge (zone) kodu | 7301 |
 | `Action Type` | Enum |  | İşlem türü (0 boş, 1 Al, 2 Koy) | 7305 |
 | `Special Equipment Code` | Code | 10 | Özel ekipman kodu | 7312 |
+| `Subc. Purchase Line Type` | Enum |  | Satınalma satırının fason türü; Subcontracting eklentisi | 20549 |
+| `Transfer WIP Item` | Boolean |  | Yarı mamul transferi; Subcontracting eklentisi | 20560 |
 
 **İlişkiler**
 
@@ -2373,3 +2418,405 @@ El terminalinde okutulan stok tanımlayıcıları
 | `Item No.` | [`Item`](08-stok.md#item) | No. ile eşleşir |
 | `Variant Code` | [`Item Variant`](08-stok.md#item-variant) | Code ile eşleşir; Item No. = Item No. |
 | `Unit of Measure Code` | [`Item Unit of Measure`](08-stok.md#item-unit-of-measure) | Code ile eşleşir; Item No. = Item No. |
+
+## Whse. Cross-Dock Opportunity
+
+Çapraz sevkiyat olanakları: gelen malın doğrudan sevk edileceği belgeler
+
+> Tablo numarası 5768. SQL adı: Business Central'da `[ŞİRKET ADI$Whse_ Cross-Dock Opportunity$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Whse_ Cross-Dock Opportunity]`.
+
+**Birincil anahtar:** `Source Template Name`, `Source Name/No.`, `Source Line No.`, `Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Source Template Name` | Code | 10 | Kaynak çalışma sayfası şablonu | 1 |
+| `Source Name/No.` | Code | 20 | Kaynak adı veya numarası | 2 |
+| `Source Line No.` | Integer |  | Kaynak satır numarası | 3 |
+| `Line No.` | Integer |  | Satır numarası | 4 |
+| `From Source Type` | Integer |  | Gelen malın kaynak türü (tablo numarası) | 5 |
+| `From Source Subtype` | Option |  | Gelen malın kaynak alt türü | 6 |
+| `From Source No.` | Code | 20 | Gelen malın belge numarası | 7 |
+| `From Source Line No.` | Integer |  | Gelen malın belge satır numarası | 8 |
+| `From Source Subline No.` | Integer |  | Gelen malın alt satır numarası | 9 |
+| `From Source Document` | Option |  | Gelen malın kaynak belgesi | 10 |
+| `To Source Type` | Integer |  | İhtiyacın kaynak türü (tablo numarası) | 11 |
+| `To Source Subtype` | Option |  | İhtiyacın kaynak alt türü | 12 |
+| `To Source No.` | Code | 20 | İhtiyacın belge numarası | 13 |
+| `To Source Line No.` | Integer |  | İhtiyacın belge satır numarası | 14 |
+| `To Source Subline No.` | Integer |  | İhtiyacın alt satır numarası | 15 |
+| `To Source Document` | Option |  | İhtiyacın kaynak belgesi | 16 |
+| `Item No.` | Code | 20 | Stok numarası | 17 |
+| `Variant Code` | Code | 10 | Varyant kodu | 18 |
+| `Unit of Measure Code` | Code | 10 | Ölçü birimi kodu | 19 |
+| `Qty. per Unit of Measure` | Decimal |  | Ölçü birimindeki temel miktar | 20 |
+| `Location Code` | Code | 10 | Lokasyon (depo) kodu | 21 |
+| `Qty. Needed` | Decimal |  | Gereken miktar | 24 |
+| `Qty. Needed (Base)` | Decimal |  | Gereken miktar (temel birimde) | 25 |
+| `Qty. to Cross-Dock` | Decimal |  | Çapraz sevk edilecek miktar | 26 |
+| `Qty. to Cross-Dock (Base)` | Decimal |  | Çapraz sevk edilecek miktar (temel birimde) | 27 |
+| `Qty. Cross-Docked (Base)` | Decimal |  | Çapraz sevk edilen miktar (temel birimde); FlowField, SQL'de yok, kaynağı Whse. Cross-Dock Opportunity | 28 |
+| `Total Qty. Needed (Base)` | Decimal |  | Toplam gereken miktar (temel birimde); FlowField, SQL'de yok, kaynağı Whse. Cross-Dock Opportunity | 29 |
+| `Reserved Quantity` | Decimal |  | Rezerve miktar; FlowField, SQL'de yok, kaynağı Reservation Entry | 36 |
+| `Reserved Qty. (Base)` | Decimal |  | Rezerve miktar (temel birimde); FlowField, SQL'de yok, kaynağı Reservation Entry | 37 |
+| `To-Src. Unit of Measure Code` | Code | 10 | İhtiyacın ölçü birimi kodu | 39 |
+| `To-Src. Qty. per Unit of Meas.` | Decimal |  | İhtiyacın ölçü birimindeki temel miktar | 40 |
+| `Due Date` | Date |  | Vade tarihi | 41 |
+| `Pick Qty.` | Decimal |  | Toplama miktarı | 42 |
+| `Pick Qty. (Base)` | Decimal |  | Toplama miktarı (temel birimde) | 43 |
+| `Picked Qty.` | Decimal |  | Toplanan miktar | 44 |
+| `Picked Qty. (Base)` | Decimal |  | Toplanan miktar (temel birimde) | 45 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Item No.` | [`Item`](08-stok.md#item) | No. ile eşleşir |
+| `Variant Code` | [`Item Variant`](08-stok.md#item-variant) | Code ile eşleşir; Item No. = Item No. |
+| `Unit of Measure Code` | [`Item Unit of Measure`](08-stok.md#item-unit-of-measure) | Code ile eşleşir; Item No. = Item No. |
+| `Location Code` | [`Location`](08-stok.md#location) | Code ile eşleşir |
+| `To-Src. Unit of Measure Code` | [`Item Unit of Measure`](08-stok.md#item-unit-of-measure) | Code ile eşleşir; Item No. = Item No. |
+
+## Warehouse Comment Line
+
+Depo belgelerinin yorumları
+
+> Tablo numarası 5770. SQL adı: Business Central'da `[ŞİRKET ADI$Warehouse Comment Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Warehouse Comment Line]`.
+
+**Birincil anahtar:** `Table Name`, `Type`, `No.`, `Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Table Name` | Option |  | Tablo adı (0 Depo faaliyeti, 1 Depo girişi, 2 Depo sevkiyatı, 3 Depo içi yerleştirme, 4 Depo içi toplama, 5 Kaydedilmiş depo faaliyeti, 6 Kaydedilmiş depo girişi, 7 Kaydedilmiş depo sevkiyatı, 8 Kaydedilmiş stok yerleştirme, 9 Kaydedilmiş stok toplama, 10 Kaydedilmiş stok taşıma, 11 Depo içi taşıma) | 1 |
+| `Type` | Enum |  | Tür (0 boş, 1 Yerleştirme, 2 Toplama, 3 Taşıma, 4 Stok yerleştirme, 5 Stok toplama, 6 Stok taşıma) | 2 |
+| `No.` | Code | 20 | Numara | 3 |
+| `Line No.` | Integer |  | Satır numarası | 4 |
+| `Date` | Date |  | Tarih | 5 |
+| `Code` | Code | 10 | Kod | 6 |
+| `Comment` | Text | 80 | Yorum | 7 |
+
+## Warehouse Source Filter
+
+Depo belgesine kaynak seçen kayıtlı süzgeçler
+
+> Tablo numarası 5771. SQL adı: Business Central'da `[ŞİRKET ADI$Warehouse Source Filter$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Warehouse Source Filter]`.
+
+**Birincil anahtar:** `Type`, `Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Code` | Code | 10 | Kod | 1 |
+| `Description` | Text | 100 | Açıklama | 2 |
+| `Item No. Filter` | Code | 100 | Stok numarası süzgeci | 3 |
+| `Variant Code Filter` | Code | 100 | Varyant kodu süzgeci | 4 |
+| `Unit of Measure Filter` | Code | 100 | Ölçü birimi süzgeci | 5 |
+| `Sell-to Customer No. Filter` | Code | 100 | Sipariş müşterisi: müşteri numarası süzgeci | 6 |
+| `Buy-from Vendor No. Filter` | Code | 100 | Sipariş verilen satıcı: satıcı numarası süzgeci | 7 |
+| `Customer No. Filter` | Code | 100 | Müşteri numarası süzgeci | 8 |
+| `Planned Delivery Date Filter` | Date |  | Planlanan teslim tarihi süzgeci; FlowFilter, SQL'de yok | 10 |
+| `Shipment Method Code Filter` | Code | 100 | Teslim şekli kodu süzgeci | 11 |
+| `Shipping Agent Code Filter` | Code | 100 | Nakliyeci kodu süzgeci | 12 |
+| `Shipping Advice Filter` | Code | 100 | Sevk şekli (kısmi veya tam) süzgeci | 13 |
+| `Do Not Fill Qty. to Handle` | Boolean |  | İşlenecek miktarı doldurma | 15 |
+| `Show Filter Request` | Boolean |  | Süzgeç penceresini göster | 16 |
+| `Shipping Agent Service Filter` | Code | 100 | Nakliyeci hizmeti süzgeci | 17 |
+| `In-Transit Code Filter` | Code | 100 | Yoldaki stok lokasyonu kodu süzgeci | 18 |
+| `Transfer-from Code Filter` | Code | 100 | Çıkış lokasyonu: kod süzgeci | 19 |
+| `Transfer-to Code Filter` | Code | 100 | Varış lokasyonu: kod süzgeci | 20 |
+| `Planned Shipment Date Filter` | Date |  | Planlanan sevk tarihi süzgeci; FlowFilter, SQL'de yok | 21 |
+| `Planned Receipt Date Filter` | Date |  | Planlanan teslim alma tarihi süzgeci; FlowFilter, SQL'de yok | 22 |
+| `Expected Receipt Date Filter` | Date |  | Beklenen teslim alma tarihi süzgeci; FlowFilter, SQL'de yok | 23 |
+| `Shipment Date Filter` | Date |  | Sevk tarihi süzgeci; FlowFilter, SQL'de yok | 24 |
+| `Receipt Date Filter` | Date |  | Teslim alma tarihi süzgeci; FlowFilter, SQL'de yok | 25 |
+| `Sales Shipment Date Filter` | Date |  | Satış sevk tarihi süzgeci; FlowFilter, SQL'de yok | 28 |
+| `Job No.` | Code | 20 | Proje numarası | 45 |
+| `Reserved From Stock` | Enum |  | Stoktan rezerve olma koşulu (0 boş, 1 Yok, 2 Kısmi, 3 Tam ve kısmi, 4 Tam) | 96 |
+| `Source No. Filter` | Code | 100 | Kaynak numarası süzgeci | 98 |
+| `Source Document` | Code | 250 | Kaynak belge | 99 |
+| `Type` | Option |  | Tür (0 Giriş, 1 Çıkış) | 100 |
+| `Sales Orders` | Boolean |  | Satış siparişlerini al | 101 |
+| `Sales Return Orders` | Boolean |  | Satış iade siparişlerini al | 102 |
+| `Purchase Orders` | Boolean |  | Satınalma siparişlerini al | 103 |
+| `Purchase Return Orders` | Boolean |  | Satınalma iade siparişlerini al | 104 |
+| `Inbound Transfers` | Boolean |  | Giriş transferlerini al | 105 |
+| `Outbound Transfers` | Boolean |  | Çıkış transferlerini al | 106 |
+| `Partial` | Boolean |  | Kısmi sevkiyatı kabul eden belgeler | 108 |
+| `Complete` | Boolean |  | Tam sevkiyat isteyen belgeler | 109 |
+| `Job Task No. Filter` | Code | 100 | Proje görevi numarası süzgeci | 1001 |
+| `Planned Delivery Date` | Text | 250 | Planlanan teslim tarihi süzgeci | 7300 |
+| `Planned Shipment Date` | Text | 250 | Planlanan sevk tarihi süzgeci | 7301 |
+| `Planned Receipt Date` | Text | 250 | Planlanan teslim alma tarihi süzgeci | 7302 |
+| `Expected Receipt Date` | Text | 250 | Beklenen teslim alma tarihi süzgeci | 7303 |
+| `Shipment Date` | Text | 250 | Sevk tarihi süzgeci | 7304 |
+| `Receipt Date` | Text | 250 | Teslim alma tarihi süzgeci | 7305 |
+| `Sales Shipment Date` | Text | 250 | Satış sevk tarihi | 7306 |
+| `Prod. Order No.` | Code | 20 | Üretim emri numarası | 5401 |
+| `Prod. Order Line No. Filter` | Text | 100 | Üretim emri satır numarası süzgeci | 99000754 |
+| `Service Orders` | Boolean |  | Servis siparişlerini al | 110 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Item No. Filter` | [`Item`](08-stok.md#item) | No. ile eşleşir |
+| `Variant Code Filter` | [`Item Variant`](08-stok.md#item-variant) | Code ile eşleşir |
+| `Unit of Measure Filter` | [`Unit of Measure`](08-stok.md#unit-of-measure) | Code ile eşleşir |
+| `Sell-to Customer No. Filter` | [`Customer`](02-musteri.md#customer) | No. ile eşleşir |
+| `Buy-from Vendor No. Filter` | [`Vendor`](03-satici.md#vendor) | No. ile eşleşir |
+| `Customer No. Filter` | [`Customer`](02-musteri.md#customer) | No. ile eşleşir |
+| `Shipment Method Code Filter` | [`Shipment Method`](20-genel.md#shipment-method) | Code ile eşleşir |
+| `Shipping Agent Code Filter` | [`Shipping Agent`](20-genel.md#shipping-agent) | Code ile eşleşir |
+| `Shipping Agent Service Filter` | [`Shipping Agent Services`](20-genel.md#shipping-agent-services) | Code ile eşleşir |
+| `In-Transit Code Filter` | [`Location`](08-stok.md#location) | Code ile eşleşir |
+| `Transfer-from Code Filter` | [`Location`](08-stok.md#location) | Code ile eşleşir |
+| `Transfer-to Code Filter` | [`Location`](08-stok.md#location) | Code ile eşleşir |
+| `Job No.` | [`Job`](12-proje-kaynak.md#job) | No. ile eşleşir |
+| `Job Task No. Filter` | [`Job Task`](12-proje-kaynak.md#job-task) | Job Task No. ile eşleşir; Job No. = Job No. |
+| `Prod. Order No.` | [`Production Order`](10-uretim.md#production-order) | No. ile eşleşir |
+| `Prod. Order Line No. Filter` | [`Prod. Order Line`](10-uretim.md#prod-order-line) | Line No. ile eşleşir; Prod. Order No. = Prod. Order No. |
+
+## Warehouse Reason Code
+
+Depo neden kodları
+
+> Tablo numarası 7389. SQL adı: Business Central'da `[ŞİRKET ADI$Warehouse Reason Code$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Warehouse Reason Code]`.
+
+**Birincil anahtar:** `Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Code` | Code | 10 | Kod | 1 |
+| `Description` | Text | 100 | Açıklama | 2 |
+
+## Bin Creation Wksh. Template
+
+Raf oluşturma sayfası şablonları
+
+> Tablo numarası 7336. SQL adı: Business Central'da `[ŞİRKET ADI$Bin Creation Wksh_ Template$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Bin Creation Wksh_ Template]`.
+
+**Birincil anahtar:** `Name`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Name` | Code | 10 | Ad | 1 |
+| `Description` | Text | 80 | Açıklama | 2 |
+| `Page ID` | Integer |  | Sayfa numarası | 6 |
+| `Type` | Option |  | Tür (0 Raf, 1 Raf içeriği) | 9 |
+| `Page Caption` | Text | 250 | Sayfa adı; FlowField, SQL'de yok, kaynağı AllObjWithCaption | 16 |
+
+## Bin Creation Wksh. Name
+
+Raf oluşturma sayfası adları
+
+> Tablo numarası 7337. SQL adı: Business Central'da `[ŞİRKET ADI$Bin Creation Wksh_ Name$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Bin Creation Wksh_ Name]`.
+
+**Birincil anahtar:** `Worksheet Template Name`, `Name`, `Location Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Worksheet Template Name` | Code | 10 | Çalışma sayfası şablonu adı | 1 |
+| `Name` | Code | 10 | Ad | 2 |
+| `Description` | Text | 100 | Açıklama | 3 |
+| `Location Code` | Code | 10 | Lokasyon (depo) kodu | 7 |
+| `Template Type` | Option |  | Şablon türü (0 Yerleştirme, 1 Toplama, 2 Taşıma); FlowField, SQL'de yok, kaynağı Bin Creation Wksh. Template | 21 |
+| `No. of Lines` | Integer |  | Satır sayısı; FlowField, SQL'de yok, kaynağı Bin Creation Worksheet Line | 40 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Worksheet Template Name` | [`Bin Creation Wksh. Template`](#bin-creation-wksh-template) | Name ile eşleşir |
+| `Location Code` | [`Location`](08-stok.md#location) | Code ile eşleşir |
+
+## Bin Creation Worksheet Line
+
+Toplu raf oluşturma satırları
+
+> Tablo numarası 7338. SQL adı: Business Central'da `[ŞİRKET ADI$Bin Creation Worksheet Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Bin Creation Worksheet Line]`.
+
+**Birincil anahtar:** `Worksheet Template Name`, `Name`, `Location Code`, `Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Worksheet Template Name` | Code | 10 | Çalışma sayfası şablonu adı | 1 |
+| `Name` | Code | 10 | Ad | 2 |
+| `Line No.` | Integer |  | Satır numarası | 3 |
+| `Type` | Option |  | Tür (0 Raf, 1 Raf içeriği) | 4 |
+| `Location Code` | Code | 10 | Lokasyon (depo) kodu | 5 |
+| `Zone Code` | Code | 10 | Bölge (zone) kodu | 6 |
+| `Bin Code` | Code | 20 | Raf (bin) kodu | 7 |
+| `Item No.` | Code | 20 | Stok numarası | 8 |
+| `Description` | Text | 100 | Açıklama | 9 |
+| `Bin Type Code` | Code | 10 | Raf türü kodu | 10 |
+| `Warehouse Class Code` | Code | 10 | Depo sınıfı kodu | 11 |
+| `Block Movement` | Option |  | Hareket engeli (0 boş, 1 Giriş, 2 Çıkış, 3 Hepsi) | 12 |
+| `Min. Qty.` | Decimal |  | En az miktar | 15 |
+| `Max. Qty.` | Decimal |  | En çok miktar | 16 |
+| `Special Equipment Code` | Code | 10 | Özel ekipman kodu | 20 |
+| `Bin Ranking` | Integer |  | Raf sıralaması | 21 |
+| `Maximum Cubage` | Decimal |  | En çok hacim | 22 |
+| `Maximum Weight` | Decimal |  | En çok ağırlık | 23 |
+| `Fixed` | Boolean |  | Sabit raf | 37 |
+| `Default` | Boolean |  | Varsayılan | 38 |
+| `Cross-Dock Bin` | Boolean |  | Çapraz sevkiyat rafı | 40 |
+| `User ID` | Code | 50 | Kullanıcı | 67 |
+| `Variant Code` | Code | 10 | Varyant kodu | 5402 |
+| `Qty. per Unit of Measure` | Decimal |  | Ölçü birimindeki temel miktar | 5404 |
+| `Unit of Measure Code` | Code | 10 | Ölçü birimi kodu | 5407 |
+| `Dedicated` | Boolean |  | Özel amaca ayrılmış | 5408 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Worksheet Template Name` | [`Bin Creation Wksh. Template`](#bin-creation-wksh-template) | Name ile eşleşir; Type = Type |
+| `Name` | [`Bin Creation Wksh. Name`](#bin-creation-wksh-name) | Name ile eşleşir; Worksheet Template Name = Worksheet Template Name |
+| `Location Code` | [`Location`](08-stok.md#location) | Code ile eşleşir |
+| `Zone Code` | [`Zone`](#zone) | Code ile eşleşir; Location Code = Location Code |
+| `Bin Code` | [`Bin`](#bin) | Code ile eşleşir; Location Code = Location Code |
+| `Item No.` | [`Item`](08-stok.md#item) | No. ile eşleşir |
+| `Bin Type Code` | [`Bin Type`](#bin-type) | Code ile eşleşir |
+| `Warehouse Class Code` | [`Warehouse Class`](#warehouse-class) | Code ile eşleşir |
+| `Special Equipment Code` | [`Special Equipment`](#special-equipment) | Code ile eşleşir |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
+| `Variant Code` | [`Item Variant`](08-stok.md#item-variant) | Code ile eşleşir; Item No. = Item No. |
+| `Unit of Measure Code` | [`Item Unit of Measure`](08-stok.md#item-unit-of-measure) | Code ile eşleşir; Item No. = Item No. |
+
+## ADCS User
+
+El terminali kullanıcıları
+
+> Tablo numarası 7710. SQL adı: Business Central'da `[ŞİRKET ADI$ADCS User$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$ADCS User]`.
+
+**Birincil anahtar:** `Name`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Name` | Code | 50 | Ad | 1 |
+| `Password` | Text | 250 | El terminali parolası | 2 |
+
+## Miniform Header
+
+El terminali ekranları
+
+> Tablo numarası 7700. SQL adı: Business Central'da `[ŞİRKET ADI$Miniform Header$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Miniform Header]`.
+
+**Birincil anahtar:** `Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Code` | Code | 20 | Kod | 1 |
+| `Description` | Text | 30 | Açıklama | 11 |
+| `No. of Records in List` | Integer |  | Listede gösterilecek kayıt sayısı | 12 |
+| `Form Type` | Option |  | Form türü (0 Kart, 1 Seçim listesi, 2 Veri listesi, 3 Veri girişli liste) | 13 |
+| `Start Miniform` | Boolean |  | Başlangıç formu | 15 |
+| `Handling Codeunit` | Integer |  | Formu işleyen codeunit numarası | 20 |
+| `Next Miniform` | Code | 20 | Sonraki form | 21 |
+| `XMLin` | Blob |  | Gelen XML | 25 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Next Miniform` | [`Miniform Header`](#miniform-header) | Code ile eşleşir |
+
+## Miniform Line
+
+El terminali ekranının satırları
+
+> Tablo numarası 7701. SQL adı: Business Central'da `[ŞİRKET ADI$Miniform Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Miniform Line]`.
+
+**Birincil anahtar:** `Miniform Code`, `Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Miniform Code` | Code | 20 | El terminali formu kodu | 1 |
+| `Line No.` | Integer |  | Satır numarası | 3 |
+| `Area` | Option |  | Ekran bölümü (0 Başlık, 1 Gövde, 2 Alt bilgi) | 11 |
+| `Field Type` | Option |  | Alanın türü (0 Metin, 1 Girdi, 2 Çıktı, 3 Yıldız) | 12 |
+| `Table No.` | Integer |  | Tablo numarası | 13 |
+| `Field No.` | Integer |  | Alan numarası | 14 |
+| `Text` | Text | 30 | Metin | 15 |
+| `Field Length` | Integer |  | Alan uzunluğu | 16 |
+| `Call Miniform` | Code | 20 | Çağrılacak form | 21 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Miniform Code` | [`Miniform Header`](#miniform-header) | Code ile eşleşir |
+| `Call Miniform` | [`Miniform Header`](#miniform-header) | Code ile eşleşir |
+
+## Miniform Function
+
+El terminali ekranının işlevleri
+
+> Tablo numarası 7703. SQL adı: Business Central'da `[ŞİRKET ADI$Miniform Function$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Miniform Function]`.
+
+**Birincil anahtar:** `Miniform Code`, `Function Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Miniform Code` | Code | 20 | El terminali formu kodu | 1 |
+| `Function Code` | Code | 20 | İşlev kodu | 2 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Miniform Code` | [`Miniform Header`](#miniform-header) | Code ile eşleşir |
+| `Function Code` | [`Miniform Function Group`](#miniform-function-group) | Code ile eşleşir |
+
+## Miniform Function Group
+
+El terminali işlev tuşları
+
+> Tablo numarası 7702. SQL adı: Business Central'da `[ŞİRKET ADI$Miniform Function Group$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Miniform Function Group]`.
+
+**Birincil anahtar:** `Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Code` | Code | 20 | Kod | 1 |
+| `Description` | Text | 30 | Açıklama | 11 |
+| `KeyDef` | Option |  | Tuş tanımı (0 Girdi, 1 Esc, 2 İlk, 3 Son, 4 Kod, 5 PgUp, 6 PgDn, 7 Satır yukarı, 8 Satır aşağı, 9 Sıfırla, 10 Defter) | 20 |
+
+## Report Selection Warehouse
+
+Depo belgelerinde kullanılacak raporlar
+
+> Tablo numarası 7355. SQL adı: Business Central'da `[ŞİRKET ADI$Report Selection Warehouse$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Report Selection Warehouse]`.
+
+**Birincil anahtar:** `Usage`, `Sequence`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Usage` | Enum |  | Kullanım yeri (0 Yerleştirme, 1 Toplama, 2 Taşıma, 3 Stok yerleştirme, 4 Stok toplama, 5 Stok taşıma, 6 Mal girişi, 7 Sevkiyat, 8 Kaydedilmiş giriş, 9 Kaydedilmiş sevkiyat) | 1 |
+| `Sequence` | Code | 10 | Sıra | 2 |
+| `Report ID` | Integer |  | Rapor numarası | 3 |
+| `Report Caption` | Text | 250 | Rapor adı; FlowField, SQL'de yok, kaynağı AllObjWithCaption | 4 |

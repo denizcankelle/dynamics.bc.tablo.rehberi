@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Bank Account Statement Line tablosu: Kaydedilmiş banka ekstresi satırları | Business Central</title>
-<meta name="description" content="Business Central Bank Account Statement Line tablosu: Kaydedilmiş banka ekstresi satırları. 14 alanın Türkçe açıklaması ve tipi: Bank Account No., Statement No., Statement Line No., Document No., Transaction Date, Description.">
+<meta name="description" content="Business Central Bank Account Statement Line tablosu: Kaydedilmiş banka ekstresi satırları. 16 alanın Türkçe açıklaması ve tipi: Bank Account No., Statement No., Statement Line No., Document No., Transaction Date, Description.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Bank_Account_Statement_Line.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,6 +16,7 @@
 <h1><code>Bank Account Statement Line</code> tablosu</h1>
 <p>Kaydedilmiş banka ekstresi satırları. Business Central veritabanında, Banka ve Ödeme modülünde yer alır.</p>
 <p class="not">Tablo numarası 276. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Bank Account Statement Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Bank Account Statement Line]</code>.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Expense Agent <code>$66efe10c-8033-403b-a86d-77c0887178ba</code>.</p>
 <p>Birincil anahtar: <code>Bank Account No., Statement No., Statement Line No.</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -33,11 +34,15 @@
 <tr><td><code>Value Date</code></td><td>Valör tarihi</td><td>Date</td></tr>
 <tr><td><code>Check No.</code></td><td>Çek numarası</td><td>Code (20)</td></tr>
 <tr><td><code>Transaction ID</code></td><td>Banka işlem numarası</td><td>Text (50)</td></tr>
+<tr><td><code>EA Corp Card Trans Entry No.</code></td><td>Kart işleminin kayıt numarası; Expense Agent eklentisi</td><td>Integer</td></tr>
+<tr><td><code>EA Posted Exp. Report No.</code></td><td>Kaydedilmiş masraf raporu numarası; Expense Agent eklentisi</td><td>Code (20)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>Bank Account No.</code></td><td><a href="Bank_Account.html"><code>Bank Account</code></a></td><td>No. ile eşleşir</td></tr>
 <tr><td><code>Statement No.</code></td><td><a href="Bank_Account_Statement.html"><code>Bank Account Statement</code></a></td><td>Statement No. ile eşleşir; Bank Account No. = Bank Account No.</td></tr>
+<tr><td><code>EA Corp Card Trans Entry No.</code></td><td><a href="EA_Corp_Card_Trans.html"><code>EA Corp Card Trans</code></a></td><td>Entry No. ile eşleşir</td></tr>
+<tr><td><code>EA Posted Exp. Report No.</code></td><td><a href="Posted_Expense_Report_Header.html"><code>Posted Expense Report Header</code></a></td><td>No. ile eşleşir</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/04-banka-odeme.md#bank-account-statement-line">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

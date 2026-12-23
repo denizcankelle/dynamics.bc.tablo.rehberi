@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shpfy Orders to Import tablosu: İçe alınmayı bekleyen siparişler | Business Central</title>
+<meta name="description" content="Business Central Shpfy Orders to Import tablosu: İçe alınmayı bekleyen siparişler. 33 alanın Türkçe açıklaması ve tipi: Entry No., Shop Id, Shop Code, Id, Order No., Created At.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Shpfy_Orders_to_Import.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Shpfy Orders to Import", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Shpfy_Orders_to_Import.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m23">Shopify Bağlantısı</a></nav>
+<h1><code>Shpfy Orders to Import</code> tablosu</h1>
+<p>İçe alınmayı bekleyen siparişler. Business Central veritabanında, Shopify Bağlantısı modülünde yer alır.</p>
+<p class="not">Tablo numarası 30121. SQL adı: <code>[ŞİRKET ADI$Shpfy Orders to Import$ec255f57-31d0-4ca2-b751-f2fa7c745abb]</code> (Shopify Connector uygulaması).</p>
+<p>Birincil anahtar: <code>Entry No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Entry No.</code></td><td>Kayıt numarası</td><td>Integer</td></tr>
+<tr><td><code>Shop Id</code></td><td>Mağaza kimliği</td><td>Integer</td></tr>
+<tr><td><code>Shop Code</code></td><td>Mağaza kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Id</code></td><td>Shopify kimliği</td><td>BigInteger</td></tr>
+<tr><td><code>Order No.</code></td><td>Sipariş numarası</td><td>Text (50)</td></tr>
+<tr><td><code>Created At</code></td><td>Oluşturma zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Updated At</code></td><td>Shopify&#x27;daki son güncelleme zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Test</code></td><td>Deneme ortamı</td><td>Boolean</td></tr>
+<tr><td><code>Confirmed</code></td><td>Onaylandı</td><td>Boolean</td></tr>
+<tr><td><code>Fully Paid</code></td><td>Tamamı ödendi</td><td>Boolean</td></tr>
+<tr><td><code>Unpaid</code></td><td>Ödenmedi</td><td>Boolean</td></tr>
+<tr><td><code>Financial Status</code></td><td>Ödeme durumu (0 boş, 1 Bekliyor, 2 Provizyon alındı, 3 Kısmen ödendi, 4 Ödendi, 5 Kısmen geri ödendi, 6 Geri ödendi, 7 İptal edildi, 8 Süresi doldu, 99 Bilinmiyor)</td><td>Enum</td></tr>
+<tr><td><code>Fulfillment Status</code></td><td>Teslimat durumu (0 boş, 2 Gönderildi, 3 Sürüyor, 4 Açık, 5 Gönderim bekliyor, 6 Stoka alındı, 7 Gönderilmedi, 8 Kısmen gönderildi, 9 Beklemede, 10 Zamanlandı, 11 İstek reddedildi)</td><td>Enum</td></tr>
+<tr><td><code>Order Amount</code></td><td>Sipariş tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Currency Code</code></td><td>Para birimi kodu (boş: yerel para birimi)</td><td>Code (10)</td></tr>
+<tr><td><code>Total Quantity of Items</code></td><td>Toplam ürün miktarı</td><td>Integer</td></tr>
+<tr><td><code>Number of Order Lines</code></td><td>Sipariş satırı sayısı</td><td>Integer</td></tr>
+<tr><td><code>Tags</code></td><td>Etiketler</td><td>Text (2048)</td></tr>
+<tr><td><code>Attribute Key Filter</code></td><td>Öznitelik adı süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Text (100)</td></tr>
+<tr><td><code>Attribute Key Exists</code></td><td>Öznitelik var; FlowField, SQL&#x27;de yok, kaynağı Shpfy Order Attribute</td><td>Boolean</td></tr>
+<tr><td><code>Channel Name</code></td><td>Satış kanalı adı</td><td>Text (100)</td></tr>
+<tr><td><code>Purchasing Entity</code></td><td>Satın alan taraf (0 boş, 1 Müşteri, 2 Şirket)</td><td>Enum</td></tr>
+<tr><td><code>High Risk</code></td><td>Yüksek riskli</td><td>Boolean</td></tr>
+<tr><td><code>Sell-to Country/Region Code</code></td><td>Sipariş müşterisi: ülke/bölge kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Ship-to Country/Region Code</code></td><td>Sevk adresi: ülke/bölge kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Bill-to Country/Region Code</code></td><td>Fatura müşterisi: ülke/bölge kodu</td><td>Code (20)</td></tr>
+<tr><td><code>VAT Amount</code></td><td>KDV tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Presentment VAT Amount</code></td><td>KDV tutarı, müşteriye gösterilen para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Channel Liable Taxes</code></td><td>Vergiden satış kanalı sorumlu</td><td>Boolean</td></tr>
+<tr><td><code>Import Action</code></td><td>İçe alma işlemi (0 Yeni, 1 Güncelle)</td><td>Enum</td></tr>
+<tr><td><code>Has Error</code></td><td>Hata var</td><td>Boolean</td></tr>
+<tr><td><code>Error Message</code></td><td>Hata iletisi</td><td>Blob</td></tr>
+<tr><td><code>Error Call Stack</code></td><td>Hata çağrı yığını</td><td>Blob</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Shop Code</code></td><td><a href="Shpfy_Shop.html"><code>Shpfy Shop</code></a></td><td>Code ile eşleşir; Shop Id = Shop Id</td></tr>
+<tr><td><code>Channel Name</code></td><td><a href="Shpfy_Sales_Channel.html"><code>Shpfy Sales Channel</code></a></td><td>Name ile eşleşir; Shop Code = Shop Code</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/24-shopify.md#shpfy-orders-to-import">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

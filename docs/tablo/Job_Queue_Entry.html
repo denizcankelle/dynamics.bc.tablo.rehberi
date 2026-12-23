@@ -12,9 +12,9 @@
 </head>
 <body>
 <main>
-<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m20">Sistem, Onay ve Entegrasyon</a></nav>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m20">Sistem ve Onay</a></nav>
 <h1><code>Job Queue Entry</code> tablosu</h1>
-<p>İş kuyruğundaki zamanlanmış işler. Business Central veritabanında, Sistem, Onay ve Entegrasyon modülünde yer alır.</p>
+<p>İş kuyruğundaki zamanlanmış işler. Business Central veritabanında, Sistem ve Onay modülünde yer alır.</p>
 <p class="not">Tablo numarası 472. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Job Queue Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Job Queue Entry]</code>.</p>
 <p>Birincil anahtar: <code>ID</code></p>
 <h2>Alanlar</h2>
@@ -28,10 +28,10 @@
 <tr><td><code>Object Type to Run</code></td><td>Çalışacak nesne türü (0 boş, 1 boş, 2 boş, 3 Rapor, 4 boş, 5 Codeunit)</td><td>Option</td></tr>
 <tr><td><code>Object ID to Run</code></td><td>Çalışacak nesne numarası</td><td>Integer</td></tr>
 <tr><td><code>Object Caption to Run</code></td><td>Çalışacak nesne adı; FlowField, SQL&#x27;de yok, kaynağı AllObjWithCaption</td><td>Text (250)</td></tr>
-<tr><td><code>Report Output Type</code></td><td>Rapor çıktı türü (0 PDF, 1 Word, 2 Excel, 3 Yazdır, 4 None (Processing only))</td><td>Enum</td></tr>
+<tr><td><code>Report Output Type</code></td><td>Rapor çıktı türü (0 PDF, 1 Word, 2 Excel, 3 Yazdır, 4 Yok (yalnızca işlem))</td><td>Enum</td></tr>
 <tr><td><code>Maximum No. of Attempts to Run</code></td><td>En çok deneme sayısı</td><td>Integer</td></tr>
 <tr><td><code>No. of Attempts to Run</code></td><td>Deneme sayısı</td><td>Integer</td></tr>
-<tr><td><code>Status</code></td><td>Durum (0 Hazır, 1 İşlemde, 2 Hata, 3 Beklemede, 4 Bitti, 5 On Hold with Inactivity Timeout, 6 Bekliyor)</td><td>Option</td></tr>
+<tr><td><code>Status</code></td><td>Durum (0 Hazır, 1 İşlemde, 2 Hata, 3 Beklemede, 4 Bitti, 5 Hareketsizlik nedeniyle beklemede, 6 Bekliyor)</td><td>Option</td></tr>
 <tr><td><code>Record ID to Process</code></td><td>İşlenecek kaydın RecordID değeri</td><td>RecordId</td></tr>
 <tr><td><code>Parameter String</code></td><td>Parametre metni</td><td>Text (250)</td></tr>
 <tr><td><code>Recurring Job</code></td><td>Yinelenen iş</td><td>Boolean</td></tr>
@@ -70,11 +70,12 @@
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>User ID</code></td><td><a href="User.html"><code>User</code></a></td><td>User Name ile eşleşir</td></tr>
 <tr><td><code>Job Queue Category Code</code></td><td><a href="Job_Queue_Category.html"><code>Job Queue Category</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Error Message Register Id</code></td><td><a href="Error_Message_Register.html"><code>Error Message Register</code></a></td><td>ID ile eşleşir</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="E_Document.html"><code>E-Document</code></a></p>
+<p><a href="Notification_Schedule.html"><code>Notification Schedule</code></a>, <a href="E_Document.html"><code>E-Document</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/21-sistem.md#job-queue-entry">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>

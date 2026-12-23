@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Service Header tablosu: Açık servis belgesi başlıkları: teklif, sipariş, fatura, alacak dekontu | Business Central</title>
-<meta name="description" content="Business Central Service Header tablosu: Açık servis belgesi başlıkları: teklif, sipariş, fatura, alacak dekontu. 157 alanın Türkçe açıklaması ve tipi: Document Type, Customer No., No., Bill-to Customer No., Bill-to Name, Bill-to Name 2.">
+<meta name="description" content="Business Central Service Header tablosu: Açık servis belgesi başlıkları: teklif, sipariş, fatura, alacak dekontu. 162 alanın Türkçe açıklaması ve tipi: Document Type, Customer No., No., Bill-to Customer No., Bill-to Name, Bill-to Name 2.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Service_Header.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,6 +16,7 @@
 <h1><code>Service Header</code> tablosu</h1>
 <p>Açık servis belgesi başlıkları: teklif, sipariş, fatura, alacak dekontu. Business Central veritabanında, Servis modülünde yer alır.</p>
 <p class="not">Tablo numarası 5900. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Service Header$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Service Header]</code>.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Sustainability <code>$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af</code>; Service Declaration <code>$e2ae191d-8829-44c3-a373-3749a2742d4d</code>; Field Service Integration <code>$1ba1031e-eae9-4f20-b9d2-d19b6d1e3f29</code>.</p>
 <p>Birincil anahtar: <code>Document Type, No.</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -176,6 +177,11 @@
 <tr><td><code>Allow Line Disc.</code></td><td>Satır iskontosuna izin ver</td><td>Boolean</td></tr>
 <tr><td><code>Assigned User ID</code></td><td>Atanan kullanıcı</td><td>Code (50)</td></tr>
 <tr><td><code>Quote No.</code></td><td>Teklif numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Sustainability Lines Exist</code></td><td>Sürdürülebilirlik satırı var; FlowField, SQL&#x27;de yok, kaynağı Service Line; Sustainability eklentisi</td><td>Boolean</td></tr>
+<tr><td><code>Total CO2e</code></td><td>Toplam CO2 eşdeğeri; FlowField, SQL&#x27;de yok, kaynağı Service Line; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Posted Total CO2e</code></td><td>Kaydedilmiş toplam CO2 eşdeğeri; FlowField, SQL&#x27;de yok, kaynağı Service Line; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Applicable For Serv. Decl.</code></td><td>Hizmet beyanına girer; Service Declaration eklentisi</td><td>Boolean</td></tr>
+<tr><td><code>Coupled to FS</code></td><td>Field Service kaydıyla eşlendi; FlowField, SQL&#x27;de yok, kaynağı CRM Integration Record; Field Service Integration eklentisi</td><td>Boolean</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -236,7 +242,7 @@
 <tr><td><code>Assigned User ID</code></td><td><a href="User_Setup.html"><code>User Setup</code></a></td><td>User ID ile eşleşir</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="Time_Sheet_Line.html"><code>Time Sheet Line</code></a>, <a href="Time_Sheet_Detail.html"><code>Time Sheet Detail</code></a>, <a href="Time_Sheet_Line_Archive.html"><code>Time Sheet Line Archive</code></a>, <a href="Service_Item_Line.html"><code>Service Item Line</code></a>, <a href="Service_Line.html"><code>Service Line</code></a>, <a href="Service_Item_Log.html"><code>Service Item Log</code></a>, <a href="Service_Comment_Line.html"><code>Service Comment Line</code></a>, <a href="Service_Document_Log.html"><code>Service Document Log</code></a>, <a href="Cash_Flow_Forecast_Entry.html"><code>Cash Flow Forecast Entry</code></a>, <a href="Cash_Flow_Worksheet_Line.html"><code>Cash Flow Worksheet Line</code></a></p>
+<p><a href="Time_Sheet_Line.html"><code>Time Sheet Line</code></a>, <a href="Time_Sheet_Detail.html"><code>Time Sheet Detail</code></a>, <a href="Time_Sheet_Line_Archive.html"><code>Time Sheet Line Archive</code></a>, <a href="Time_Sheet_Detail_Archive.html"><code>Time Sheet Detail Archive</code></a>, <a href="Service_Item_Line.html"><code>Service Item Line</code></a>, <a href="Service_Line.html"><code>Service Line</code></a>, <a href="Service_Item_Log.html"><code>Service Item Log</code></a>, <a href="Service_Comment_Line.html"><code>Service Comment Line</code></a>, <a href="Service_Document_Log.html"><code>Service Document Log</code></a>, <a href="Cash_Flow_Forecast_Entry.html"><code>Cash Flow Forecast Entry</code></a>, <a href="Cash_Flow_Worksheet_Line.html"><code>Cash Flow Worksheet Line</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/15-servis.md#service-header">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>

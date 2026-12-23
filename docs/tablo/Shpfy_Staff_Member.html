@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shpfy Staff Member tablosu: Shopify mağaza çalışanları ve eşlenen satış temsilcileri | Business Central</title>
+<meta name="description" content="Business Central Shpfy Staff Member tablosu: Shopify mağaza çalışanları ve eşlenen satış temsilcileri. 14 alanın Türkçe açıklaması ve tipi: Shop Code, Id, Account Type, Active, Email, Exists.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Shpfy_Staff_Member.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Shpfy Staff Member", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Shpfy_Staff_Member.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m23">Shopify Bağlantısı</a></nav>
+<h1><code>Shpfy Staff Member</code> tablosu</h1>
+<p>Shopify mağaza çalışanları ve eşlenen satış temsilcileri. Business Central veritabanında, Shopify Bağlantısı modülünde yer alır.</p>
+<p class="not">Tablo numarası 30136. SQL adı: <code>[ŞİRKET ADI$Shpfy Staff Member$ec255f57-31d0-4ca2-b751-f2fa7c745abb]</code> (Shopify Connector uygulaması).</p>
+<p>Birincil anahtar: <code>Shop Code, Id</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Shop Code</code></td><td>Mağaza kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Id</code></td><td>Shopify kimliği</td><td>BigInteger</td></tr>
+<tr><td><code>Account Type</code></td><td>Hesap türü (0 boş, 1 Ortak çalışan, 2 Ortak ekip üyesi, 3 Davet edildi, 4 Davet edilen mağaza sahibi, 5 Normal, 6 İstendi, 7 Kısıtlı, 8 SAML)</td><td>Enum</td></tr>
+<tr><td><code>Active</code></td><td>Etkin</td><td>Boolean</td></tr>
+<tr><td><code>Email</code></td><td>E-posta</td><td>Text (100)</td></tr>
+<tr><td><code>Exists</code></td><td>Shopify&#x27;da duruyor</td><td>Boolean</td></tr>
+<tr><td><code>First Name</code></td><td>Ad</td><td>Text (100)</td></tr>
+<tr><td><code>Initials</code></td><td>Baş harfler</td><td>Text (10)</td></tr>
+<tr><td><code>Shop Owner</code></td><td>Mağaza sahibi</td><td>Boolean</td></tr>
+<tr><td><code>Last Name</code></td><td>Soyadı</td><td>Text (100)</td></tr>
+<tr><td><code>Locale</code></td><td>Dil ayarı</td><td>Text (5)</td></tr>
+<tr><td><code>Name</code></td><td>Ad</td><td>Text (100)</td></tr>
+<tr><td><code>Phone</code></td><td>Telefon</td><td>Text (20)</td></tr>
+<tr><td><code>Salesperson Code</code></td><td>Satış temsilcisi kodu</td><td>Code (20)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Shop Code</code></td><td><a href="Shpfy_Shop.html"><code>Shpfy Shop</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Salesperson Code</code></td><td><a href="Salesperson_Purchaser.html"><code>Salesperson/Purchaser</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/24-shopify.md#shpfy-staff-member">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

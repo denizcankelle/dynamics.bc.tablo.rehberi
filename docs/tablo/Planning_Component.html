@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Planning Component tablosu: Planlama satırının bileşenleri | Business Central</title>
-<meta name="description" content="Business Central Planning Component tablosu: Planlama satırının bileşenleri. 56 alanın Türkçe açıklaması ve tipi: Worksheet Template Name, Worksheet Batch Name, Worksheet Line No., Line No., Item No., Description.">
+<meta name="description" content="Business Central Planning Component tablosu: Planlama satırının bileşenleri. 59 alanın Türkçe açıklaması ve tipi: Worksheet Template Name, Worksheet Batch Name, Worksheet Line No., Line No., Item No., Description.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Planning_Component.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,6 +16,7 @@
 <h1><code>Planning Component</code> tablosu</h1>
 <p>Planlama satırının bileşenleri. Business Central veritabanında, Planlama ve Rezervasyon modülünde yer alır.</p>
 <p class="not">Tablo numarası 99000829. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Planning Component$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Planning Component]</code>.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Subcontracting <code>$1f32a50d-0057-4b95-b5df-cc04d7e89470</code>.</p>
 <p>Birincil anahtar: <code>Worksheet Template Name, Worksheet Batch Name, Worksheet Line No., Line No.</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -75,6 +76,9 @@
 <tr><td><code>Planning Line Origin</code></td><td>Planlama satırının kaynağı (0 boş, 1 Eylem mesajı, 2 Planlama, 3 Sipariş planlama)</td><td>Enum</td></tr>
 <tr><td><code>Routing Link Code</code></td><td>Rota bağlantı kodu</td><td>Code (10)</td></tr>
 <tr><td><code>Scrap %</code></td><td>Fire (%)</td><td>Decimal</td></tr>
+<tr><td><code>Component Supply Method</code></td><td>Fasoncuya bileşen verme yöntemi; Subcontracting eklentisi</td><td>Enum</td></tr>
+<tr><td><code>Orig. Location Code</code></td><td>Özgün lokasyon kodu; Subcontracting eklentisi</td><td>Code (10)</td></tr>
+<tr><td><code>Orig. Bin Code</code></td><td>Özgün raf kodu; Subcontracting eklentisi</td><td>Code (20)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -91,6 +95,8 @@
 <tr><td><code>Supplied-by Line No.</code></td><td><a href="Requisition_Line.html"><code>Requisition Line</code></a></td><td>Line No. ile eşleşir; Worksheet Template Name = Worksheet Template Name; Journal Batch Name = Worksheet Batch Name; Line No. = Supplied-by Line No.</td></tr>
 <tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Dimension Set ID ile eşleşir</td></tr>
 <tr><td><code>Routing Link Code</code></td><td><a href="Routing_Link.html"><code>Routing Link</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Orig. Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Orig. Bin Code</code></td><td><a href="Bin.html"><code>Bin</code></a></td><td>anahtarla eşleşir</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/11-planlama.md#planning-component">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shpfy Order Line tablosu: Shopify sipariş satırları | Business Central</title>
+<meta name="description" content="Business Central Shpfy Order Line tablosu: Shopify sipariş satırları. 24 alanın Türkçe açıklaması ve tipi: Shopify Order Id, Line Id, Shopify Product Id, Description, Quantity, Unit Price.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Shpfy_Order_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Shpfy Order Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Shpfy_Order_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m23">Shopify Bağlantısı</a></nav>
+<h1><code>Shpfy Order Line</code> tablosu</h1>
+<p>Shopify sipariş satırları. Business Central veritabanında, Shopify Bağlantısı modülünde yer alır.</p>
+<p class="not">Tablo numarası 30119. SQL adı: <code>[ŞİRKET ADI$Shpfy Order Line$ec255f57-31d0-4ca2-b751-f2fa7c745abb]</code> (Shopify Connector uygulaması).</p>
+<p>Birincil anahtar: <code>Shopify Order Id, Line Id</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Shopify Order Id</code></td><td>Shopify sipariş kimliği</td><td>BigInteger</td></tr>
+<tr><td><code>Line Id</code></td><td>Shopify satır kimliği</td><td>BigInteger</td></tr>
+<tr><td><code>Shopify Product Id</code></td><td>Shopify ürün kimliği</td><td>BigInteger</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Quantity</code></td><td>Miktar</td><td>Decimal</td></tr>
+<tr><td><code>Unit Price</code></td><td>Birim satış fiyatı</td><td>Decimal</td></tr>
+<tr><td><code>Discount Amount</code></td><td>İskonto tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Shopify Variant Id</code></td><td>Shopify varyant kimliği</td><td>BigInteger</td></tr>
+<tr><td><code>Variant Description</code></td><td>Varyant açıklaması</td><td>Text (50)</td></tr>
+<tr><td><code>Fulfillment Service</code></td><td>Teslimat hizmeti</td><td>Text (100)</td></tr>
+<tr><td><code>Taxable</code></td><td>Vergiye tabi</td><td>Boolean</td></tr>
+<tr><td><code>Gift Card</code></td><td>Hediye kartı</td><td>Boolean</td></tr>
+<tr><td><code>Product Exists</code></td><td>Ürün Shopify&#x27;da duruyor</td><td>Boolean</td></tr>
+<tr><td><code>Fulfillable Quantity</code></td><td>Teslim edilebilir miktar</td><td>Decimal</td></tr>
+<tr><td><code>Tip</code></td><td>Bahşiş satırı</td><td>Boolean</td></tr>
+<tr><td><code>Location Id</code></td><td>Shopify lokasyon kimliği</td><td>BigInteger</td></tr>
+<tr><td><code>Presentment Unit Price</code></td><td>Birim satış fiyatı, müşteriye gösterilen para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Presentment Discount Amount</code></td><td>İskonto tutarı, müşteriye gösterilen para biriminde</td><td>Decimal</td></tr>
+<tr><td><code>Delivery Method Type</code></td><td>Teslim yöntemi (0 boş, 1 Yerel, 2 Yok, 3 Teslim alma, 4 Mağazadan, 5 Kargo, 6 Teslim noktası)</td><td>Enum</td></tr>
+<tr><td><code>Weight</code></td><td>Ağırlık</td><td>Decimal</td></tr>
+<tr><td><code>Is Exchange Item</code></td><td>Değişim ürünü mü</td><td>Boolean</td></tr>
+<tr><td><code>Item No.</code></td><td>Stok numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Variant Code</code></td><td>Varyant kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td>Ölçü birimi kodu</td><td>Code (10)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Item No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Variant Code</code></td><td><a href="Item_Variant.html"><code>Item Variant</code></a></td><td>Code ile eşleşir; Item No. = Item No.</td></tr>
+<tr><td><code>Unit of Measure Code</code></td><td><a href="Item_Unit_of_Measure.html"><code>Item Unit of Measure</code></a></td><td>Code ile eşleşir; Item No. = Item No.</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Shpfy_Fulfillment_Line.html"><code>Shpfy Fulfillment Line</code></a>, <a href="Shpfy_Refund_Line.html"><code>Shpfy Refund Line</code></a>, <a href="Shpfy_Return_Line.html"><code>Shpfy Return Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/24-shopify.md#shpfy-order-line">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

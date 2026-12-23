@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sustainability Ledger Entry tablosu: Sürdürülebilirlik hareketleri (emisyon, su, atık) | Business Central</title>
+<meta name="description" content="Business Central Sustainability Ledger Entry tablosu: Sürdürülebilirlik hareketleri (emisyon, su, atık). 65 alanın Türkçe açıklaması ve tipi: Journal Template Name, Journal Batch Name, Line No., Posting Date, Document No., Document Type.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Sustainability_Ledger_Entry.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Sustainability Ledger Entry", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Sustainability_Ledger_Entry.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m26">Sürdürülebilirlik</a></nav>
+<h1><code>Sustainability Ledger Entry</code> tablosu</h1>
+<p>Sürdürülebilirlik hareketleri (emisyon, su, atık). Business Central veritabanında, Sürdürülebilirlik modülünde yer alır.</p>
+<p class="not">Tablo numarası 6216. SQL adı: <code>[ŞİRKET ADI$Sustainability Ledger Entry$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af]</code> (Sustainability uygulaması).</p>
+<p>Birincil anahtar: <code>Entry No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Journal Template Name</code></td><td>Günlük şablonu adı</td><td>Code (10)</td></tr>
+<tr><td><code>Journal Batch Name</code></td><td>Günlük grubu adı</td><td>Code (10)</td></tr>
+<tr><td><code>Line No.</code></td><td>Satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Posting Date</code></td><td>Kayıt (muhasebeleştirme) tarihi</td><td>Date</td></tr>
+<tr><td><code>Document No.</code></td><td>Belge numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Document Type</code></td><td>Belge türü (0 boş, 1 Fatura, 2 Alacak dekontu, 3 Karbon kredisi)</td><td>Enum</td></tr>
+<tr><td><code>Account No.</code></td><td>Hesap numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Account Name</code></td><td>Hesap adı</td><td>Text (100)</td></tr>
+<tr><td><code>Account Category</code></td><td>Hesap kategorisi</td><td>Code (20)</td></tr>
+<tr><td><code>Account Subcategory</code></td><td>Sürdürülebilirlik hesabı alt kategorisi</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Manual Input</code></td><td>Elle giriş</td><td>Boolean</td></tr>
+<tr><td><code>Unit of Measure</code></td><td>Ölçü birimi</td><td>Code (10)</td></tr>
+<tr><td><code>Fuel/Electricity</code></td><td>Yakıt/elektrik miktarı</td><td>Decimal</td></tr>
+<tr><td><code>Distance</code></td><td>Uzaklık</td><td>Decimal</td></tr>
+<tr><td><code>Custom Amount</code></td><td>Özel miktar</td><td>Decimal</td></tr>
+<tr><td><code>Installation Multiplier</code></td><td>Kurulum çarpanı</td><td>Decimal</td></tr>
+<tr><td><code>Time Factor</code></td><td>Süre katsayısı</td><td>Decimal</td></tr>
+<tr><td><code>Emission CO2</code></td><td>CO2 emisyonu</td><td>Decimal</td></tr>
+<tr><td><code>Emission CH4</code></td><td>CH4 emisyonu</td><td>Decimal</td></tr>
+<tr><td><code>Emission N2O</code></td><td>N2O emisyonu</td><td>Decimal</td></tr>
+<tr><td><code>Country/Region Code</code></td><td>Ülke/bölge kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Responsibility Center</code></td><td>Sorumluluk merkezi</td><td>Code (10)</td></tr>
+<tr><td><code>Recurring Method</code></td><td>Yineleme yöntemi (0 boş, 1 Sabit, 2 Değişken)</td><td>Enum</td></tr>
+<tr><td><code>Recurring Frequency</code></td><td>Yineleme sıklığı</td><td>DateFormula</td></tr>
+<tr><td><code>Expiration Date</code></td><td>Bitiş veya son kullanma tarihi</td><td>Date</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td>Boyut kümesi numarası</td><td>Integer</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td>1. genel boyut değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td>2. genel boyut değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Source Code</code></td><td>Kaynak kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Reason Code</code></td><td>Neden kodu</td><td>Code (10)</td></tr>
+<tr><td><code>CO2e Emission</code></td><td>CO2 eşdeğeri emisyon</td><td>Decimal</td></tr>
+<tr><td><code>Carbon Fee</code></td><td>Karbon ücreti</td><td>Decimal</td></tr>
+<tr><td><code>Water Intensity</code></td><td>Su miktarı</td><td>Decimal</td></tr>
+<tr><td><code>Discharged Into Water</code></td><td>Suya deşarj miktarı</td><td>Decimal</td></tr>
+<tr><td><code>Waste Intensity</code></td><td>Atık miktarı</td><td>Decimal</td></tr>
+<tr><td><code>Water/Waste Intensity Type</code></td><td>Su/atık türü (0 boş, 1 Çekilen, 2 Deşarj edilen, 3 Tüketilen, 4 Geri dönüştürülen, 5 Oluşan, 6 Bertaraf edilen, 7 Geri kazanılan)</td><td>Enum</td></tr>
+<tr><td><code>Water Type</code></td><td>Su türü (0 boş, 1 Yüzey suyu, 2 Deniz suyu, 3 Yer altı suyu, 4 Başkasından alınan su, 5 Üretilen su)</td><td>Enum</td></tr>
+<tr><td><code>Energy Source Code</code></td><td>Enerji kaynağı kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Energy Consumption</code></td><td>Enerji tüketimi</td><td>Decimal</td></tr>
+<tr><td><code>Collected from G/L Entries</code></td><td>Muhasebe kayıtlarından toplanan tutar</td><td>Boolean</td></tr>
+<tr><td><code>Collect From Date</code></td><td>Toplanacak kayıtların ilk tarihi</td><td>Date</td></tr>
+<tr><td><code>Collect To Date</code></td><td>Toplanacak kayıtların son tarihi</td><td>Date</td></tr>
+<tr><td><code>Emission Scope</code></td><td>Emisyon kapsamı (0 boş, 1 Kapsam 1, 2 Kapsam 2, 3 Kapsam 3, 4 Su/atık, 5 Kapsam dışı)</td><td>Enum</td></tr>
+<tr><td><code>CO2</code></td><td>Karbondioksit (CO2) izlenir</td><td>Boolean</td></tr>
+<tr><td><code>CH4</code></td><td>Metan (CH4) izlenir</td><td>Boolean</td></tr>
+<tr><td><code>N2O</code></td><td>Azot protoksit (N2O) izlenir</td><td>Boolean</td></tr>
+<tr><td><code>Calculation Foundation</code></td><td>Hesaplama dayanağı (0 boş, 1 Yakıt/elektrik, 2 Mesafe, 3 Tesisler, 4 Özel)</td><td>Enum</td></tr>
+<tr><td><code>Emission Factor CO2</code></td><td>CO2 emisyon katsayısı</td><td>Decimal</td></tr>
+<tr><td><code>Emission Factor CH4</code></td><td>CH4 emisyon katsayısı</td><td>Decimal</td></tr>
+<tr><td><code>Emission Factor N2O</code></td><td>N2O emisyon katsayısı</td><td>Decimal</td></tr>
+<tr><td><code>Renewable Energy</code></td><td>Yenilenebilir enerji</td><td>Boolean</td></tr>
+<tr><td><code>Entry No.</code></td><td>Kayıt numarası</td><td>Integer</td></tr>
+<tr><td><code>Shortcut Dimension 3 Code</code></td><td>3. kısayol boyutu değeri kodu; FlowField, SQL&#x27;de yok, kaynağı Dimension Set Entry</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 4 Code</code></td><td>4. kısayol boyutu değeri kodu; FlowField, SQL&#x27;de yok, kaynağı Dimension Set Entry</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 5 Code</code></td><td>5. kısayol boyutu değeri kodu; FlowField, SQL&#x27;de yok, kaynağı Dimension Set Entry</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 6 Code</code></td><td>6. kısayol boyutu değeri kodu; FlowField, SQL&#x27;de yok, kaynağı Dimension Set Entry</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 7 Code</code></td><td>7. kısayol boyutu değeri kodu; FlowField, SQL&#x27;de yok, kaynağı Dimension Set Entry</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 8 Code</code></td><td>8. kısayol boyutu değeri kodu; FlowField, SQL&#x27;de yok, kaynağı Dimension Set Entry</td><td>Code (20)</td></tr>
+<tr><td><code>User ID</code></td><td>Kullanıcı</td><td>Code (50)</td></tr>
+<tr><td><code>Correction</code></td><td>Düzeltme kaydı (borç/alacak eksi tutarla)</td><td>Boolean</td></tr>
+<tr><td><code>Reversed</code></td><td>Ters kaydı yapıldı</td><td>Boolean</td></tr>
+<tr><td><code>Reversed by Entry No.</code></td><td>Bu kaydı ters çeviren kayıt numarası</td><td>Integer</td></tr>
+<tr><td><code>Reversed Entry No.</code></td><td>Ters çevrilen kayıt numarası</td><td>Integer</td></tr>
+<tr><td><code>G/L Entry No.</code></td><td>Muhasebe kaydı numarası</td><td>Integer</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Journal Template Name</code></td><td><a href="Sustainability_Jnl_Template.html"><code>Sustainability Jnl. Template</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>Journal Batch Name</code></td><td><a href="Sustainability_Jnl_Batch.html"><code>Sustainability Jnl. Batch</code></a></td><td>Name ile eşleşir; Journal Template Name = Journal Template Name</td></tr>
+<tr><td><code>Account No.</code></td><td><a href="Sustainability_Account.html"><code>Sustainability Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Account Category</code></td><td><a href="Sustain_Account_Category.html"><code>Sustain. Account Category</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Account Subcategory</code></td><td><a href="Sustain_Account_Subcategory.html"><code>Sustain. Account Subcategory</code></a></td><td>Code ile eşleşir; Category Code = Account Category</td></tr>
+<tr><td><code>Unit of Measure</code></td><td><a href="Unit_of_Measure.html"><code>Unit of Measure</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Responsibility Center</code></td><td><a href="Responsibility_Center.html"><code>Responsibility Center</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Dimension Set ID ile eşleşir</td></tr>
+<tr><td><code>Global Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 1</td></tr>
+<tr><td><code>Global Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 2</td></tr>
+<tr><td><code>Source Code</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Reason Code</code></td><td><a href="Reason_Code.html"><code>Reason Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Energy Source Code</code></td><td><a href="Sustainability_Energy_Source.html"><code>Sustainability Energy Source</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>User ID</code></td><td><a href="User.html"><code>User</code></a></td><td>User Name ile eşleşir</td></tr>
+<tr><td><code>Reversed by Entry No.</code></td><td><a href="Sustainability_Ledger_Entry.html"><code>Sustainability Ledger Entry</code></a></td><td>Entry No. ile eşleşir</td></tr>
+<tr><td><code>Reversed Entry No.</code></td><td><a href="Sustainability_Ledger_Entry.html"><code>Sustainability Ledger Entry</code></a></td><td>Entry No. ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Sust_G_L_Sust_Ledger_Rel_.html"><code>Sust. G/L - Sust. Ledger Rel.</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/27-surdurulebilirlik.md#sustainability-ledger-entry">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

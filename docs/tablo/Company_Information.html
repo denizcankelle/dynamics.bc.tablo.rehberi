@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Company Information tablosu: Şirket bilgileri (tek satır) | Business Central</title>
-<meta name="description" content="Business Central Company Information tablosu: Şirket bilgileri (tek satır). 62 alanın Türkçe açıklaması ve tipi: Primary Key, Name, Name 2, Address, Address 2, City.">
+<meta name="description" content="Business Central Company Information tablosu: Şirket bilgileri (tek satır). 65 alanın Türkçe açıklaması ve tipi: Primary Key, Name, Name 2, Address, Address 2, City.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Company_Information.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,8 +16,7 @@
 <h1><code>Company Information</code> tablosu</h1>
 <p>Şirket bilgileri (tek satır). Business Central veritabanında, Genel Tanımlar ve Kurulum modülünde yer alır.</p>
 <p class="not">Tablo numarası 79. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Company Information$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Company Information]</code>.</p>
-<p class="not">Base Application uygulamasının eklediği alanlar: <code>Use Reg. No. in E-Document</code>. SQL&#x27;de sütun adının sonuna <code>$437dbf0e-84ff-417a-965d-ed2bb9650972</code> eklenir.</p>
-<p class="not">Tablodaki 64 alandan öne çıkan 62 alan listelenir.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: E-Document Core <code>$e1d97edc-c239-46b4-8d84-6368bdf67c8b</code>; Withholding Tax <code>$c31ee575-3fc7-4388-98ee-d75aa2fc5f87</code>.</p>
 <p>Birincil anahtar: <code>Primary Key</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -62,7 +61,7 @@
 <tr><td><code>Industrial Classification</code></td><td>Sanayi sınıflaması</td><td>Text (30)</td></tr>
 <tr><td><code>System Indicator</code></td><td>Sistem göstergesi (0 Yok, 1 Özel)</td><td>Option</td></tr>
 <tr><td><code>Custom System Indicator Text</code></td><td>Sistem göstergesinin özel metni</td><td>Text (250)</td></tr>
-<tr><td><code>System Indicator Style</code></td><td>Sistem göstergesinin rengi</td><td>Option</td></tr>
+<tr><td><code>System Indicator Style</code></td><td>Sistem göstergesinin rengi (0 Standart, 1 1. renk, 2 2. renk, 3 3. renk, 4 4. renk, 5 5. renk, 6 6. renk, 7 7. renk, 8 8. renk, 9 9. renk)</td><td>Option</td></tr>
 <tr><td><code>Allow Blank Payment Info.</code></td><td>Boş ödeme bilgisine izin ver</td><td>Boolean</td></tr>
 <tr><td><code>Contact Person</code></td><td>İlgili kişi</td><td>Text (50)</td></tr>
 <tr><td><code>Ship-to Phone No.</code></td><td>Sevk adresi: telefon</td><td>Text (30)</td></tr>
@@ -82,7 +81,10 @@
 <tr><td><code>Check-Avail. Time Bucket</code></td><td>Kullanılabilirlik denetimi zaman dilimi (0 Gün, 1 Hafta, 2 Ay, 3 Çeyrek, 4 Yıl, 5 Muhasebe dönemi)</td><td>Enum</td></tr>
 <tr><td><code>Base Calendar Code</code></td><td>Temel takvim kodu</td><td>Code (10)</td></tr>
 <tr><td><code>Cal. Convergence Time Frame</code></td><td>Takvim yakınsama süresi</td><td>DateFormula</td></tr>
-<tr><td><code>Use Reg. No. in E-Document</code></td><td>E-belgede sicil numarasını kullan</td><td>Boolean</td></tr>
+<tr><td><code>Power BI Workspace Id</code></td><td>Power BI çalışma alanı kimliği</td><td>Guid</td></tr>
+<tr><td><code>Power BI Workspace Name</code></td><td>Power BI çalışma alanı adı</td><td>Text (200)</td></tr>
+<tr><td><code>Use Reg. No. in E-Document</code></td><td>E-belgede sicil numarasını kullan; E-Document Core eklentisi</td><td>Boolean</td></tr>
+<tr><td><code>Withholding Tax Reg. ID</code></td><td>Stopaj sicil numarası; Withholding Tax eklentisi</td><td>Text (30)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>

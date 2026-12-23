@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Date Compr. Register tablosu: Tarih sıkıştırma çalıştırmaları | Business Central</title>
+<meta name="description" content="Business Central Date Compr. Register tablosu: Tarih sıkıştırma çalıştırmaları. 15 alanın Türkçe açıklaması ve tipi: No., Creation Date, Table Caption, Period Length, Ending Date, No. of New Records.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Date_Compr_Register.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Date Compr. Register", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Date_Compr_Register.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m0">Finans ve Genel Muhasebe</a></nav>
+<h1><code>Date Compr. Register</code> tablosu</h1>
+<p>Tarih sıkıştırma çalıştırmaları. Business Central veritabanında, Finans ve Genel Muhasebe modülünde yer alır.</p>
+<p class="not">Tablo numarası 87. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Date Compr_ Register$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Date Compr_ Register]</code>.</p>
+<p>Birincil anahtar: <code>No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Numara</td><td>Integer</td></tr>
+<tr><td><code>Creation Date</code></td><td>Oluşturma tarihi</td><td>Date</td></tr>
+<tr><td><code>Table Caption</code></td><td>Tablo adı; FlowField, SQL&#x27;de yok, kaynağı AllObjWithCaption</td><td>Text (250)</td></tr>
+<tr><td><code>Period Length</code></td><td>Dönem uzunluğu (0 Gün, 1 Hafta, 2 Ay, 3 Çeyrek, 4 Yıl, 5 Dönem)</td><td>Option</td></tr>
+<tr><td><code>Ending Date</code></td><td>Bitiş tarihi</td><td>Date</td></tr>
+<tr><td><code>No. of New Records</code></td><td>Oluşan yeni kayıt sayısı</td><td>Integer</td></tr>
+<tr><td><code>No. Records Deleted</code></td><td>Silinen kayıt sayısı</td><td>Integer</td></tr>
+<tr><td><code>User ID</code></td><td>Kullanıcı</td><td>Code (50)</td></tr>
+<tr><td><code>Filter</code></td><td>Süzgeç</td><td>Text (250)</td></tr>
+<tr><td><code>Starting Date</code></td><td>Başlangıç tarihi</td><td>Date</td></tr>
+<tr><td><code>Table ID</code></td><td>Tablo numarası</td><td>Integer</td></tr>
+<tr><td><code>Register No.</code></td><td>Kayıt defteri numarası</td><td>Integer</td></tr>
+<tr><td><code>Source Code</code></td><td>Kaynak kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Retain Field Contents</code></td><td>Korunan alan içerikleri</td><td>Text (80)</td></tr>
+<tr><td><code>Retain Totals</code></td><td>Korunan toplamlar</td><td>Text (80)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>User ID</code></td><td><a href="User.html"><code>User</code></a></td><td>User Name ile eşleşir</td></tr>
+<tr><td><code>Register No.</code></td><td><a href="G_L_Register.html"><code>G/L Register</code></a></td><td>No. ile eşleşir; Table ID = 17 iken</td></tr>
+<tr><td><code>Register No.</code></td><td><a href="Item_Register.html"><code>Item Register</code></a></td><td>No. ile eşleşir; Table ID = 32 iken</td></tr>
+<tr><td><code>Register No.</code></td><td><a href="Resource_Register.html"><code>Resource Register</code></a></td><td>No. ile eşleşir; Table ID = 203 iken</td></tr>
+<tr><td><code>Register No.</code></td><td><a href="Job_Register.html"><code>Job Register</code></a></td><td>No. ile eşleşir; Table ID = 169 iken</td></tr>
+<tr><td><code>Register No.</code></td><td><a href="FA_Register.html"><code>FA Register</code></a></td><td>No. ile eşleşir; Table ID = 5601 iken</td></tr>
+<tr><td><code>Register No.</code></td><td><a href="Insurance_Register.html"><code>Insurance Register</code></a></td><td>No. ile eşleşir; Table ID = 5629 iken</td></tr>
+<tr><td><code>Register No.</code></td><td><a href="Warehouse_Register.html"><code>Warehouse Register</code></a></td><td>No. ile eşleşir; Table ID = 7312 iken</td></tr>
+<tr><td><code>Source Code</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/01-finans.md#date-compr-register">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

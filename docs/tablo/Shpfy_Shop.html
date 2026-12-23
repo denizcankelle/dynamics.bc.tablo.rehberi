@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shpfy Shop tablosu: Bağlı Shopify mağazaları ve eşitleme ayarları | Business Central</title>
+<meta name="description" content="Business Central Shpfy Shop tablosu: Bağlı Shopify mağazaları ve eşitleme ayarları. 97 alanın Türkçe açıklaması ve tipi: Code, Shopify URL, Enabled, Customer Price Group, Customer Discount Group, Shipping Charges Account.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Shpfy_Shop.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Shpfy Shop", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Shpfy_Shop.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m23">Shopify Bağlantısı</a></nav>
+<h1><code>Shpfy Shop</code> tablosu</h1>
+<p>Bağlı Shopify mağazaları ve eşitleme ayarları. Business Central veritabanında, Shopify Bağlantısı modülünde yer alır.</p>
+<p class="not">Tablo numarası 30102. SQL adı: <code>[ŞİRKET ADI$Shpfy Shop$ec255f57-31d0-4ca2-b751-f2fa7c745abb]</code> (Shopify Connector uygulaması).</p>
+<p>Birincil anahtar: <code>Code</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Code</code></td><td>Kod</td><td>Code (20)</td></tr>
+<tr><td><code>Shopify URL</code></td><td>Mağaza adresi</td><td>Text (250)</td></tr>
+<tr><td><code>Enabled</code></td><td>Etkin</td><td>Boolean</td></tr>
+<tr><td><code>Customer Price Group</code></td><td>Müşteri fiyat grubu</td><td>Code (10)</td></tr>
+<tr><td><code>Customer Discount Group</code></td><td>Müşteri iskonto grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Shipping Charges Account</code></td><td>Kargo ücreti hesabı</td><td>Code (20)</td></tr>
+<tr><td><code>Language Code</code></td><td>Dil kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Sync Item</code></td><td>Stok kartlarını hangi yönde eşitle (0 boş, 1 Shopify&#x27;a, 2 Shopify&#x27;dan)</td><td>Option</td></tr>
+<tr><td><code>Sync Item Images</code></td><td>Resimleri hangi yönde eşitle (0 Kapalı, 1 Shopify&#x27;a, 2 Shopify&#x27;dan)</td><td>Option</td></tr>
+<tr><td><code>Sync Item Extended Text</code></td><td>Ek metinleri gönder</td><td>Boolean</td></tr>
+<tr><td><code>Sync Item Attributes</code></td><td>Stok özelliklerini gönder</td><td>Boolean</td></tr>
+<tr><td><code>Sync Item Marketing Text</code></td><td>Pazarlama metnini gönder</td><td>Boolean</td></tr>
+<tr><td><code>Auto Create Orders</code></td><td>Satış siparişini kendiliğinden oluştur</td><td>Boolean</td></tr>
+<tr><td><code>Auto Create Unknown Items</code></td><td>Bilinmeyen stoku kendiliğinden oluştur</td><td>Boolean</td></tr>
+<tr><td><code>Auto Create Unknown Customers</code></td><td>Bilinmeyen müşteriyi kendiliğinden oluştur</td><td>Boolean</td></tr>
+<tr><td><code>Product Collection</code></td><td>Ürün koleksiyonu (0 boş, 1 Vergi grubu, 2 KDV ürün muhasebe grubu)</td><td>Option</td></tr>
+<tr><td><code>Shopify Order No. on Doc. Line</code></td><td>Shopify sipariş numarasını belge satırına yaz</td><td>Boolean</td></tr>
+<tr><td><code>Customer Import From Shopify</code></td><td>Shopify&#x27;dan müşteri alma kuralı (0 Yok, 1 Siparişle birlikte, 2 Bütün müşteriler)</td><td>Enum</td></tr>
+<tr><td><code>Shopify Can Update Customer</code></td><td>Shopify müşteri kartını değiştirebilir</td><td>Boolean</td></tr>
+<tr><td><code>Can Update Shopify Customer</code></td><td>Shopify&#x27;daki müşteri güncellenebilir</td><td>Boolean</td></tr>
+<tr><td><code>Name Source</code></td><td>Ad alanının kaynağı (0 Şirket adı, 1 Ad ve soyad, 2 Soyad ve ad, 3 Yok)</td><td>Enum</td></tr>
+<tr><td><code>Name 2 Source</code></td><td>Adın devamının kaynağı (0 Şirket adı, 1 Ad ve soyad, 2 Soyad ve ad, 3 Yok)</td><td>Enum</td></tr>
+<tr><td><code>Contact Source</code></td><td>İlgili kişi alanının kaynağı (0 Şirket adı, 1 Ad ve soyad, 2 Soyad ve ad, 3 Yok)</td><td>Enum</td></tr>
+<tr><td><code>County Source</code></td><td>Bölge/eyalet alanının kaynağı (0 Kod, 1 Ad)</td><td>Enum</td></tr>
+<tr><td><code>Default Customer No.</code></td><td>Varsayılan müşteri numarası</td><td>Code (20)</td></tr>
+<tr><td><code>UoM as Variant</code></td><td>Ölçü birimi varyant olarak gitsin</td><td>Boolean</td></tr>
+<tr><td><code>Option Name for UoM</code></td><td>Ölçü birimi seçeneğinin adı</td><td>Text (50)</td></tr>
+<tr><td><code>Shopify Can Update Items</code></td><td>Shopify stok kartını değiştirebilir</td><td>Boolean</td></tr>
+<tr><td><code>Can Update Shopify Products</code></td><td>Shopify&#x27;daki ürün güncellenebilir</td><td>Boolean</td></tr>
+<tr><td><code>Variant Prefix</code></td><td>Varyant ön eki</td><td>Code (5)</td></tr>
+<tr><td><code>Inventory Tracked</code></td><td>Shopify stok takibi yapsın</td><td>Boolean</td></tr>
+<tr><td><code>Default Inventory Policy</code></td><td>Stok bitince satış kuralı (0 Satışı durdur, 1 Devam)</td><td>Enum</td></tr>
+<tr><td><code>Allow Background Syncs</code></td><td>Arka planda eşitlemeye izin ver</td><td>Boolean</td></tr>
+<tr><td><code>Tip Account</code></td><td>Bahşiş hesabı</td><td>Code (20)</td></tr>
+<tr><td><code>Sold Gift Card Account</code></td><td>Satılan hediye kartı hesabı</td><td>Code (20)</td></tr>
+<tr><td><code>Customer Mapping Type</code></td><td>Müşteri eşleştirme yöntemi (0 E-posta veya telefonla, 1 Fatura bilgisiyle, 2 Her zaman varsayılan müşteri)</td><td>Enum</td></tr>
+<tr><td><code>Status for Created Products</code></td><td>Yeni ürünün durumu (0 Etkin, 1 Taslak, 2 Listelenmeyen)</td><td>Enum</td></tr>
+<tr><td><code>Action for Removed Products</code></td><td>Silinen veya bloke ürün için işlem (0 Bir şey yapma, 1 Arşive al, 2 Taslağa al)</td><td>Enum</td></tr>
+<tr><td><code>Currency Code</code></td><td>Para birimi kodu (boş: yerel para birimi)</td><td>Code (10)</td></tr>
+<tr><td><code>Gen. Bus. Posting Group</code></td><td>Genel iş muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>VAT Bus. Posting Group</code></td><td>KDV iş muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Tax Area Code</code></td><td>Satış vergisi bölgesi kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Tax Liable</code></td><td>Satış vergisine tabi mi</td><td>Boolean</td></tr>
+<tr><td><code>VAT Country/Region Code</code></td><td>KDV ülke/bölge kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Customer Posting Group</code></td><td>Müşteri muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Prices Including VAT</code></td><td>Fiyatlar KDV dahil</td><td>Boolean</td></tr>
+<tr><td><code>Auto Release Sales Orders</code></td><td>Satış siparişini kendiliğinden serbest bırak</td><td>Boolean</td></tr>
+<tr><td><code>Allow Line Disc.</code></td><td>Satır iskontosuna izin ver</td><td>Boolean</td></tr>
+<tr><td><code>Customer Templ. Code</code></td><td>Müşteri şablonu kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Item Templ. Code</code></td><td>Stok şablonu kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Return and Refund Process</code></td><td>İade ve geri ödemenin işlenme biçimi (0 boş, 1 Yalnızca içe aktar, 3 Satış belgesini kendiliğinden oluştur)</td><td>Enum</td></tr>
+<tr><td><code>Return Location</code></td><td>İade lokasyonu</td><td>Code (10)</td></tr>
+<tr><td><code>Refund Acc. non-restock Items</code></td><td>Stoka dönmeyen ürünün iade hesabı</td><td>Code (20)</td></tr>
+<tr><td><code>Refund Account</code></td><td>Geri ödeme hesabı</td><td>Code (20)</td></tr>
+<tr><td><code>SKU Mapping</code></td><td>SKU alanının karşılığı (0 boş, 1 Stok numarası, 2 Varyant kodu, 3 Stok numarası + varyant kodu, 4 Satıcının ürün numarası, 5 Barkod)</td><td>Enum</td></tr>
+<tr><td><code>SKU Field Separator</code></td><td>SKU alanı ayırıcısı</td><td>Code (10)</td></tr>
+<tr><td><code>Tax Area Priority</code></td><td>Vergi bölgesi öncelik sırası (0 Vergisiz, 1 Sevk, sipariş, fatura adresi, 2 Sevk, fatura, sipariş adresi, 3 Sipariş, sevk, fatura adresi, 4 Sipariş, fatura, sevk adresi, 5 Fatura, sipariş, sevk adresi, 6 Fatura, sevk, sipariş adresi)</td><td>Enum</td></tr>
+<tr><td><code>Allow Outgoing Requests</code></td><td>Shopify&#x27;a veri göndermeye izin ver</td><td>Boolean</td></tr>
+<tr><td><code>Order Created Webhooks</code></td><td>Yeni sipariş bildirimi (webhook) açık</td><td>Boolean</td></tr>
+<tr><td><code>Order Created Webhook User</code></td><td>Yeni sipariş bildirimini çalıştıran kullanıcı</td><td>Code (50)</td></tr>
+<tr><td><code>Fulfillment Service Activated</code></td><td>Teslimat hizmeti etkin</td><td>Boolean</td></tr>
+<tr><td><code>Order Created Webhook User Id</code></td><td>Yeni sipariş bildirimi kullanıcısının kimliği</td><td>Guid</td></tr>
+<tr><td><code>Order Created Webhook Id</code></td><td>Yeni sipariş bildiriminin kimliği</td><td>Text (500)</td></tr>
+<tr><td><code>Logging Mode</code></td><td>Günlük tutma düzeyi (0 Yalnızca hata, 1 Hepsi, 2 Kapalı)</td><td>Enum</td></tr>
+<tr><td><code>Bulk Operation Webhook User Id</code></td><td>Toplu işlem bildirimi kullanıcısının kimliği</td><td>Guid</td></tr>
+<tr><td><code>Bulk Operation Webhook Id</code></td><td>Toplu işlem bildiriminin kimliği</td><td>Text (500)</td></tr>
+<tr><td><code>Sync Prices</code></td><td>Fiyatları ürünle birlikte eşitle</td><td>Boolean</td></tr>
+<tr><td><code>B2B Enabled</code></td><td>Kurumsal satış (B2B) açık; kaldırılacak</td><td>Boolean</td></tr>
+<tr><td><code>Can Update Shopify Companies</code></td><td>Shopify&#x27;daki şirket güncellenebilir</td><td>Boolean</td></tr>
+<tr><td><code>Default Contact Permission</code></td><td>Yeni ilgili kişinin varsayılan yetkisi (0 Yetki yok, 1 Yalnızca sipariş, 2 Konum yöneticisi)</td><td>Enum</td></tr>
+<tr><td><code>Auto Create Catalog</code></td><td>Kataloğu kendiliğinden oluştur</td><td>Boolean</td></tr>
+<tr><td><code>Company Import From Shopify</code></td><td>Shopify&#x27;dan şirket alma kuralı (0 Yok, 1 Siparişle birlikte, 2 Bütün firmalar)</td><td>Enum</td></tr>
+<tr><td><code>Shopify Can Update Companies</code></td><td>Shopify şirket bilgisini değiştirebilir</td><td>Boolean</td></tr>
+<tr><td><code>Auto Create Unknown Companies</code></td><td>Bilinmeyen şirketi kendiliğinden oluştur</td><td>Boolean</td></tr>
+<tr><td><code>Send Shipping Confirmation</code></td><td>Müşteriye sevkiyat bildirimi gönder</td><td>Boolean</td></tr>
+<tr><td><code>Default Company No.</code></td><td>Varsayılan şirket numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Company Mapping Type</code></td><td>Şirket eşleştirme yöntemi (0 E-posta veya telefonla, 2 Her zaman varsayılan firma, 3 Vergi numarasıyla)</td><td>Enum</td></tr>
+<tr><td><code>Return Location Priority</code></td><td>İade lokasyonu önceliği (0 Varsayılan iade lokasyonu, 1 Önce özgün, sonra varsayılan lokasyon)</td><td>Enum</td></tr>
+<tr><td><code>Weight Unit</code></td><td>Ağırlık birimi (0 boş, 1 Gram, 2 Kilogram, 3 Ons, 4 Libre)</td><td>Enum</td></tr>
+<tr><td><code>Product Metafields To Shopify</code></td><td>Ürün ek alanlarını gönder</td><td>Boolean</td></tr>
+<tr><td><code>Customer Metafields To Shopify</code></td><td>Müşteri ek alanlarını gönder</td><td>Boolean</td></tr>
+<tr><td><code>Company Metafields To Shopify</code></td><td>Şirket ek alanlarını gönder</td><td>Boolean</td></tr>
+<tr><td><code>Order Attributes To Shopify</code></td><td>Sipariş özniteliklerini gönder</td><td>Boolean</td></tr>
+<tr><td><code>Shpfy Comp. Tax Id Mapping</code></td><td>Şirket vergi numarasının eşlendiği alan (0 Sicil numarası, 1 Vergi numarası)</td><td>Enum</td></tr>
+<tr><td><code>Currency Handling</code></td><td>Belgede kullanılacak para birimi (0 Mağaza para birimi, 1 Müşteriye gösterilen para birimi)</td><td>Enum</td></tr>
+<tr><td><code>Use Shopify Order No.</code></td><td>Belge numarası Shopify sipariş numarası olsun</td><td>Boolean</td></tr>
+<tr><td><code>Process Returns As</code></td><td>İadenin dönüşeceği belge (0 Teklif, 1 Sipariş, 2 Fatura, 3 Alacak dekontu, 4 Çerçeve sipariş, 5 İade siparişi)</td><td>Enum</td></tr>
+<tr><td><code>Shop Id</code></td><td>Mağaza kimliği</td><td>Integer</td></tr>
+<tr><td><code>Items Mapped to Products</code></td><td>Ürünle eşlenmiş stok var; kaldırılacak</td><td>Boolean</td></tr>
+<tr><td><code>Posted Invoice Sync</code></td><td>Kaydedilmiş faturaları gönder</td><td>Boolean</td></tr>
+<tr><td><code>Cash Roundings Account</code></td><td>Nakit yuvarlama hesabı</td><td>Code (20)</td></tr>
+<tr><td><code>Archive Processed Orders</code></td><td>İşlenen siparişi Shopify&#x27;da arşivle</td><td>Boolean</td></tr>
+<tr><td><code>Create Invoices From Orders</code></td><td>Siparişten fatura oluşturulabilir</td><td>Boolean</td></tr>
+<tr><td><code>Fulfillment Service Updated</code></td><td>Teslimat hizmeti güncellendi; kaldırılacak</td><td>Boolean</td></tr>
+<tr><td><code>Advanced Shopify Plan</code></td><td>Gelişmiş Shopify planı</td><td>Boolean</td></tr>
+<tr><td><code>Find Mapping by Barcode</code></td><td>Eşlemeyi barkodla ara</td><td>Boolean</td></tr>
+<tr><td><code>Sync HS Code and Country</code></td><td>GTİP ve menşe ülkeyi eşitle</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Customer Price Group</code></td><td><a href="Customer_Price_Group.html"><code>Customer Price Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Customer Discount Group</code></td><td><a href="Customer_Discount_Group.html"><code>Customer Discount Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Shipping Charges Account</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Language Code</code></td><td><a href="Language.html"><code>Language</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Default Customer No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Tip Account</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Sold Gift Card Account</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Gen. Bus. Posting Group</code></td><td><a href="Gen_Business_Posting_Group.html"><code>Gen. Business Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>VAT Bus. Posting Group</code></td><td><a href="VAT_Business_Posting_Group.html"><code>VAT Business Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Tax Area Code</code></td><td><a href="Tax_Area.html"><code>Tax Area</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>VAT Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Customer Posting Group</code></td><td><a href="Customer_Posting_Group.html"><code>Customer Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Customer Templ. Code</code></td><td><a href="Customer_Templ_.html"><code>Customer Templ.</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Item Templ. Code</code></td><td><a href="Item_Templ_.html"><code>Item Templ.</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Return Location</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Refund Acc. non-restock Items</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Refund Account</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Order Created Webhook User</code></td><td><a href="User.html"><code>User</code></a></td><td>User Name ile eşleşir</td></tr>
+<tr><td><code>Order Created Webhook User Id</code></td><td><a href="User.html"><code>User</code></a></td><td>User Security ID ile eşleşir</td></tr>
+<tr><td><code>Bulk Operation Webhook User Id</code></td><td><a href="User.html"><code>User</code></a></td><td>User Security ID ile eşleşir</td></tr>
+<tr><td><code>Default Company No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Cash Roundings Account</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Shpfy_Synchronization_Info.html"><code>Shpfy Synchronization Info</code></a>, <a href="Shpfy_Catalog.html"><code>Shpfy Catalog</code></a>, <a href="Shpfy_Market_Catalog_Relation.html"><code>Shpfy Market Catalog Relation</code></a>, <a href="Shpfy_Company.html"><code>Shpfy Company</code></a>, <a href="Shpfy_Customer_Template.html"><code>Shpfy Customer Template</code></a>, <a href="Shpfy_Shop_Inventory.html"><code>Shpfy Shop Inventory</code></a>, <a href="Shpfy_Shop_Location.html"><code>Shpfy Shop Location</code></a>, <a href="Shpfy_FulFillment_Order_Header.html"><code>Shpfy FulFillment Order Header</code></a>, <a href="Shpfy_Order_Header.html"><code>Shpfy Order Header</code></a>, <a href="Shpfy_Orders_to_Import.html"><code>Shpfy Orders to Import</code></a>, <a href="Shpfy_Dispute.html"><code>Shpfy Dispute</code></a>, <a href="Shpfy_Payment_Terms.html"><code>Shpfy Payment Terms</code></a>, <a href="Shpfy_Payment_Transaction.html"><code>Shpfy Payment Transaction</code></a>, <a href="Shpfy_Payout.html"><code>Shpfy Payout</code></a>, <a href="Shpfy_Product.html"><code>Shpfy Product</code></a>, <a href="Shpfy_Shop_Collection_Map.html"><code>Shpfy Shop Collection Map</code></a>, <a href="Shpfy_Variant.html"><code>Shpfy Variant</code></a>, <a href="Shpfy_Shipment_Method_Mapping.html"><code>Shpfy Shipment Method Mapping</code></a>, <a href="Shpfy_Staff_Member.html"><code>Shpfy Staff Member</code></a>, <a href="Shpfy_Order_Transaction.html"><code>Shpfy Order Transaction</code></a>, <a href="Shpfy_Payment_Method_Mapping.html"><code>Shpfy Payment Method Mapping</code></a>, <a href="Shpfy_Language.html"><code>Shpfy Language</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/24-shopify.md#shpfy-shop">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

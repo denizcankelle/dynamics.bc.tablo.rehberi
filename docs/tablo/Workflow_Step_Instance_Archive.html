@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Workflow Step Instance Archive tablosu: Tamamlanan iş akışlarının adımları | Business Central</title>
+<meta name="description" content="Business Central Workflow Step Instance Archive tablosu: Tamamlanan iş akışlarının adımları. 19 alanın Türkçe açıklaması ve tipi: ID, Workflow Code, Workflow Step ID, Description, Entry Point, Record ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Workflow_Step_Instance_Archive.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Workflow Step Instance Archive", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Workflow_Step_Instance_Archive.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m20">Sistem ve Onay</a></nav>
+<h1><code>Workflow Step Instance Archive</code> tablosu</h1>
+<p>Tamamlanan iş akışlarının adımları. Business Central veritabanında, Sistem ve Onay modülünde yer alır.</p>
+<p class="not">Tablo numarası 1530. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Workflow Step Instance Archive$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Workflow Step Instance Archive]</code>.</p>
+<p>Birincil anahtar: <code>ID, Workflow Code, Workflow Step ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>ID</code></td><td>Kimlik numarası</td><td>Guid</td></tr>
+<tr><td><code>Workflow Code</code></td><td>İş akışı kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Workflow Step ID</code></td><td>İş akışı adımı numarası</td><td>Integer</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Entry Point</code></td><td>Giriş noktası</td><td>Boolean</td></tr>
+<tr><td><code>Record ID</code></td><td>Kaydın RecordID değeri</td><td>RecordId</td></tr>
+<tr><td><code>Created Date-Time</code></td><td>Oluşturma zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Created By User ID</code></td><td>Oluşturan kullanıcı</td><td>Code (50)</td></tr>
+<tr><td><code>Last Modified Date-Time</code></td><td>Son değişiklik zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Last Modified By User ID</code></td><td>Son değiştiren kullanıcı</td><td>Code (50)</td></tr>
+<tr><td><code>Status</code></td><td>Durum (0 Etkin değil, 1 Etkin, 2 Tamamlandı, 3 Yok sayıldı, 4 İşleniyor)</td><td>Option</td></tr>
+<tr><td><code>Previous Workflow Step ID</code></td><td>Önceki adım numarası</td><td>Integer</td></tr>
+<tr><td><code>Next Workflow Step ID</code></td><td>Sonraki adım numarası</td><td>Integer</td></tr>
+<tr><td><code>Type</code></td><td>Tür (0 Olay, 1 Yanıt)</td><td>Option</td></tr>
+<tr><td><code>Function Name</code></td><td>İşlev adı</td><td>Code (128)</td></tr>
+<tr><td><code>Argument</code></td><td>Adım bağımsız değişkeni (GUID)</td><td>Guid</td></tr>
+<tr><td><code>Original Workflow Code</code></td><td>İlk iş akışı kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Original Workflow Step ID</code></td><td>İlk iş akışı adımı numarası</td><td>Integer</td></tr>
+<tr><td><code>Sequence No.</code></td><td>Sıra numarası</td><td>Integer</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Last Modified By User ID</code></td><td><a href="User.html"><code>User</code></a></td><td>User Name ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/21-sistem.md#workflow-step-instance-archive">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Marketing Setup tablosu: Pazarlama kurulumu (tek satır) | Business Central</title>
-<meta name="description" content="Business Central Marketing Setup tablosu: Pazarlama kurulumu (tek satır). 27 alanın Türkçe açıklaması ve tipi: Primary Key, Contact Nos., Campaign Nos., Segment Nos., To-do Nos., Opportunity Nos..">
+<meta name="description" content="Business Central Marketing Setup tablosu: Pazarlama kurulumu (tek satır). 36 alanın Türkçe açıklaması ve tipi: Primary Key, Contact Nos., Campaign Nos., Segment Nos., To-do Nos., Opportunity Nos..">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Marketing_Setup.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,7 +16,7 @@
 <h1><code>Marketing Setup</code> tablosu</h1>
 <p>Pazarlama kurulumu (tek satır). Business Central veritabanında, CRM ve İlişki Yönetimi modülünde yer alır.</p>
 <p class="not">Tablo numarası 5079. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Marketing Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Marketing Setup]</code>.</p>
-<p class="not">Tablodaki 38 alandan öne çıkan 27 alan listelenir.</p>
+<p class="not">Tablodaki 38 alandan öne çıkan 36 alan listelenir.</p>
 <p>Birincil anahtar: <code>Primary Key</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -40,13 +40,22 @@
 <tr><td><code>Default Territory Code</code></td><td>Varsayılan satış bölgesi</td><td>Code (10)</td></tr>
 <tr><td><code>Default Country/Region Code</code></td><td>Varsayılan ülke/bölge</td><td>Code (10)</td></tr>
 <tr><td><code>Default Language Code</code></td><td>Varsayılan dil</td><td>Code (10)</td></tr>
+<tr><td><code>Default Format Region</code></td><td>Varsayılan sayı ve tarih biçimi bölgesi</td><td>Text (80)</td></tr>
 <tr><td><code>Default Sales Cycle Code</code></td><td>Varsayılan satış döngüsü</td><td>Code (10)</td></tr>
 <tr><td><code>Attachment Storage Type</code></td><td>Ek saklama türü (0 Veritabanında, 1 Dosyada)</td><td>Enum</td></tr>
 <tr><td><code>Attachment Storage Location</code></td><td>Ek saklama yeri</td><td>Text (250)</td></tr>
 <tr><td><code>Autosearch for Duplicates</code></td><td>Yinelenen kişileri kendiliğinden ara</td><td>Boolean</td></tr>
 <tr><td><code>Search Hit %</code></td><td>Yinelenme eşiği (%)</td><td>Integer</td></tr>
+<tr><td><code>Maintain Dupl. Search Strings</code></td><td>Yinelenme arama metinlerini güncel tut</td><td>Boolean</td></tr>
+<tr><td><code>Mergefield Language ID</code></td><td>Birleştirme alanlarının dil numarası</td><td>Integer</td></tr>
+<tr><td><code>Def. Company Salutation Code</code></td><td>Şirketler için varsayılan hitap kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Default Person Salutation Code</code></td><td>Kişiler için varsayılan hitap kodu</td><td>Code (10)</td></tr>
 <tr><td><code>Default Correspondence Type</code></td><td>Varsayılan yazışma türü (0 boş, 1 Kâğıt, 2 E-posta)</td><td>Enum</td></tr>
 <tr><td><code>Default To-do Date Calculation</code></td><td>Varsayılan görev tarihi formülü</td><td>DateFormula</td></tr>
+<tr><td><code>WebHook Run Notification As</code></td><td>Webhook bildirimini çalıştıran kullanıcı</td><td>Guid</td></tr>
+<tr><td><code>Cust. Template Company Code</code></td><td>Şirketten müşteri oluşturma şablonu</td><td>Code (10)</td></tr>
+<tr><td><code>Cust. Template Person Code</code></td><td>Kişiden müşteri oluşturma şablonu</td><td>Code (10)</td></tr>
+<tr><td><code>Inherit Format Region</code></td><td>Biçim bölgesi şirketten alınsın</td><td>Boolean</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -64,6 +73,8 @@
 <tr><td><code>Default Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Default Language Code</code></td><td><a href="Language.html"><code>Language</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Default Sales Cycle Code</code></td><td><a href="Sales_Cycle.html"><code>Sales Cycle</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Def. Company Salutation Code</code></td><td><a href="Salutation.html"><code>Salutation</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Default Person Salutation Code</code></td><td><a href="Salutation.html"><code>Salutation</code></a></td><td>Code ile eşleşir</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/16-crm.md#marketing-setup">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

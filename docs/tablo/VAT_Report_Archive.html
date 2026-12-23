@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VAT Report Archive tablosu: Gönderilen KDV raporlarının ileti ve yanıtları | Business Central</title>
+<meta name="description" content="Business Central VAT Report Archive tablosu: Gönderilen KDV raporlarının ileti ve yanıtları. 7 alanın Türkçe açıklaması ve tipi: VAT Report Type, VAT Report No., Submitted By, Submission Message BLOB, Submittion Date, Response Message BLOB.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/VAT_Report_Archive.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "VAT Report Archive", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/VAT_Report_Archive.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m16">KDV ve Vergi</a></nav>
+<h1><code>VAT Report Archive</code> tablosu</h1>
+<p>Gönderilen KDV raporlarının ileti ve yanıtları. Business Central veritabanında, KDV ve Vergi modülünde yer alır.</p>
+<p class="not">Tablo numarası 747. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$VAT Report Archive$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$VAT Report Archive]</code>.</p>
+<p>Birincil anahtar: <code>VAT Report Type, VAT Report No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>VAT Report Type</code></td><td>KDV raporu türü (0 AB satış listesi, 1 KDV beyannamesi, 2 Intrastat raporu, 5010 Hizmet beyanı)</td><td>Enum</td></tr>
+<tr><td><code>VAT Report No.</code></td><td>KDV raporu numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Submitted By</code></td><td>Gönderen kullanıcı</td><td>Code (50)</td></tr>
+<tr><td><code>Submission Message BLOB</code></td><td>Gönderilen ileti</td><td>Blob</td></tr>
+<tr><td><code>Submittion Date</code></td><td>Gönderme tarihi</td><td>Date</td></tr>
+<tr><td><code>Response Message BLOB</code></td><td>Alınan yanıt</td><td>Blob</td></tr>
+<tr><td><code>Response Received Date</code></td><td>Yanıtın alındığı tarih</td><td>DateTime</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>VAT Report No.</code></td><td><a href="VAT_Report_Header.html"><code>VAT Report Header</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Submitted By</code></td><td><a href="User.html"><code>User</code></a></td><td>User Name ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/17-kdv-vergi.md#vat-report-archive">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

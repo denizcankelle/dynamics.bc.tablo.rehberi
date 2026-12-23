@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sales Header Archive tablosu: Arşivlenen satış belgesi sürümlerinin başlıkları | Business Central</title>
-<meta name="description" content="Business Central Sales Header Archive tablosu: Arşivlenen satış belgesi sürümlerinin başlıkları. 168 alanın Türkçe açıklaması ve tipi: Document Type, Sell-to Customer No., No., Bill-to Customer No., Bill-to Name, Bill-to Name 2.">
+<meta name="description" content="Business Central Sales Header Archive tablosu: Arşivlenen satış belgesi sürümlerinin başlıkları. 170 alanın Türkçe açıklaması ve tipi: Document Type, Sell-to Customer No., No., Bill-to Customer No., Bill-to Name, Bill-to Name 2.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Sales_Header_Archive.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,6 +16,7 @@
 <h1><code>Sales Header Archive</code> tablosu</h1>
 <p>Arşivlenen satış belgesi sürümlerinin başlıkları. Business Central veritabanında, Satış modülünde yer alır.</p>
 <p class="not">Tablo numarası 5107. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Sales Header Archive$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Sales Header Archive]</code>.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Shopify Connector <code>$ec255f57-31d0-4ca2-b751-f2fa7c745abb</code>.</p>
 <p>Birincil anahtar: <code>Document Type, No., Doc. No. Occurrence, Version No.</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -136,7 +137,7 @@
 <tr><td><code>Prepmt. Cr. Memo No. Series</code></td><td>Ön ödeme alacak dekontu numara serisi</td><td>Code (20)</td></tr>
 <tr><td><code>Prepmt. Posting Description</code></td><td>Ön ödeme kayıt açıklaması</td><td>Text (100)</td></tr>
 <tr><td><code>Prepmt. Pmt. Discount Date</code></td><td>Ön ödeme peşin iskontosu tarihi</td><td>Date</td></tr>
-<tr><td><code>Prepmt. Payment Terms Code</code></td><td>Ön ödeme ödeme koşulu kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Prepmt. Payment Terms Code</code></td><td>Ön ödemenin ödeme koşulu kodu</td><td>Code (10)</td></tr>
 <tr><td><code>Prepmt. Payment Discount %</code></td><td>Ön ödeme peşin iskontosu (%)</td><td>Decimal</td></tr>
 <tr><td><code>No. of Archived Versions</code></td><td>Arşivlenen sürüm sayısı; FlowField, SQL&#x27;de yok, kaynağı Sales Header Archive</td><td>Integer</td></tr>
 <tr><td><code>Sales Quote No.</code></td><td>Satış teklifi numarası</td><td>Code (20)</td></tr>
@@ -187,6 +188,8 @@
 <tr><td><code>Allow Line Disc.</code></td><td>Satır iskontosuna izin ver</td><td>Boolean</td></tr>
 <tr><td><code>Get Shipment Used</code></td><td>Sevkiyat satırı getirme kullanıldı</td><td>Boolean</td></tr>
 <tr><td><code>Assigned User ID</code></td><td>Atanan kullanıcı</td><td>Code (50)</td></tr>
+<tr><td><code>Shpfy Order Id</code></td><td>Shopify sipariş kimliği; Shopify Connector eklentisi</td><td>BigInteger</td></tr>
+<tr><td><code>Shpfy Order No.</code></td><td>Shopify sipariş numarası; Shopify Connector eklentisi</td><td>Code (50)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -244,6 +247,7 @@
 <tr><td><code>Incoming Document Entry No.</code></td><td><a href="Incoming_Document.html"><code>Incoming Document</code></a></td><td>Entry No. ile eşleşir</td></tr>
 <tr><td><code>Rcvd.-from Count./Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Dimension Set ID ile eşleşir</td></tr>
+<tr><td><code>Archived By</code></td><td><a href="User.html"><code>User</code></a></td><td>User Name ile eşleşir</td></tr>
 <tr><td><code>Campaign No.</code></td><td><a href="Campaign.html"><code>Campaign</code></a></td><td>No. ile eşleşir</td></tr>
 <tr><td><code>Sell-to Contact No.</code></td><td><a href="Contact.html"><code>Contact</code></a></td><td>No. ile eşleşir</td></tr>
 <tr><td><code>Bill-to Contact No.</code></td><td><a href="Contact.html"><code>Contact</code></a></td><td>No. ile eşleşir</td></tr>
@@ -257,7 +261,7 @@
 <tr><td><code>Assigned User ID</code></td><td><a href="User_Setup.html"><code>User Setup</code></a></td><td>User ID ile eşleşir</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="Sales_Line_Archive.html"><code>Sales Line Archive</code></a></p>
+<p><a href="Sales_Line_Archive.html"><code>Sales Line Archive</code></a>, <a href="Sales_Sub_Line_Archive.html"><code>Sales Sub. Line Archive</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/05-satis.md#sales-header-archive">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>

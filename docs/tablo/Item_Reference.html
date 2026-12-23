@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Item Reference tablosu: Stok referansları: barkod, müşteri ve satıcı ürün numaraları | Business Central</title>
-<meta name="description" content="Business Central Item Reference tablosu: Stok referansları: barkod, müşteri ve satıcı ürün numaraları. 10 alanın Türkçe açıklaması ve tipi: Item No., Variant Code, Unit of Measure, Reference Type, Reference Type No., Reference No..">
+<meta name="description" content="Business Central Item Reference tablosu: Stok referansları: barkod, müşteri ve satıcı ürün numaraları. 11 alanın Türkçe açıklaması ve tipi: Item No., Variant Code, Unit of Measure, Reference Type, Reference Type No., Reference No..">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Item_Reference.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -17,6 +17,7 @@
 <p>Stok referansları: barkod, müşteri ve satıcı ürün numaraları. Business Central veritabanında, Stok modülünde yer alır.</p>
 <p class="not">Tablo numarası 5777. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Item Reference$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Item Reference]</code>.</p>
 <p class="not">Barkodlar <code>Reference Type</code> = 3 olan satırlardadır. Bu tablo eski <code>Item Cross Reference</code> tablosunun yerini alır.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Subscription Billing <code>$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c</code>.</p>
 <p>Birincil anahtar: <code>Item No., Variant Code, Unit of Measure, Reference Type, Reference Type No., Reference No.</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -30,6 +31,7 @@
 <tr><td><code>Description 2</code></td><td>Açıklamanın devamı</td><td>Text (50)</td></tr>
 <tr><td><code>Starting Date</code></td><td>Başlangıç tarihi</td><td>Date</td></tr>
 <tr><td><code>Ending Date</code></td><td>Bitiş tarihi</td><td>Date</td></tr>
+<tr><td><code>Supplier Ref. Entry No.</code></td><td>Tedarikçi referansının kayıt numarası; Subscription Billing eklentisi</td><td>Integer</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -38,7 +40,10 @@
 <tr><td><code>Unit of Measure</code></td><td><a href="Item_Unit_of_Measure.html"><code>Item Unit of Measure</code></a></td><td>Code ile eşleşir; Item No. = Item No.</td></tr>
 <tr><td><code>Reference Type No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>No. ile eşleşir; Reference Type = Customer iken</td></tr>
 <tr><td><code>Reference Type No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>No. ile eşleşir; Reference Type = Vendor iken</td></tr>
+<tr><td><code>Supplier Ref. Entry No.</code></td><td><a href="Usage_Data_Supplier_Reference.html"><code>Usage Data Supplier Reference</code></a></td><td>Entry No. ile eşleşir</td></tr>
 </tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="E_Document_Purchase_Line.html"><code>E-Document Purchase Line</code></a>, <a href="E_Document_Line_Mapping.html"><code>E-Document Line Mapping</code></a>, <a href="E_Document_Sales_Line.html"><code>E-Document Sales Line</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/08-stok.md#item-reference">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>

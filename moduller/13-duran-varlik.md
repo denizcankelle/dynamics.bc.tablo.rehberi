@@ -1,25 +1,25 @@
 # Duran Varlık Modülü
 
-[← Ana sayfa](../README.md) · 27 tablo
+[← Ana sayfa](../README.md) · 37 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`Fixed Asset`](#fixed-asset) | Duran varlık (demirbaş) kartı | 32 |
-| [`FA Ledger Entry`](#fa-ledger-entry) | Duran varlık hareketleri | 84 |
-| [`FA Depreciation Book`](#fa-depreciation-book) | Duran varlığın amortisman defteri ayarları ve değerleri | 68 |
-| [`Depreciation Book`](#depreciation-book) | Amortisman defterleri (vergi, yönetim vb.) | 39 |
-| [`FA Posting Group`](#fa-posting-group) | Duran varlık muhasebe grupları | 26 |
-| [`FA Journal Line`](#fa-journal-line) | Muhasebeye yansımayan duran varlık günlüğü satırları | 40 |
+| [`Fixed Asset`](#fixed-asset) | Duran varlık (demirbaş) kartı | 46 |
+| [`FA Ledger Entry`](#fa-ledger-entry) | Duran varlık hareketleri | 90 |
+| [`FA Depreciation Book`](#fa-depreciation-book) | Duran varlığın amortisman defteri ayarları ve değerleri | 71 |
+| [`Depreciation Book`](#depreciation-book) | Amortisman defterleri (vergi, yönetim vb.) | 50 |
+| [`FA Posting Group`](#fa-posting-group) | Duran varlık muhasebe grupları | 49 |
+| [`FA Journal Line`](#fa-journal-line) | Muhasebeye yansımayan duran varlık günlüğü satırları | 45 |
 | [`FA Journal Batch`](#fa-journal-batch) | Duran varlık günlüğü grupları | 8 |
 | [`FA Journal Template`](#fa-journal-template) | Duran varlık günlüğü şablonları | 17 |
 | [`FA Register`](#fa-register) | Duran varlık kayıt defteri | 11 |
 | [`FA Class`](#fa-class) | Duran varlık sınıfları | 2 |
 | [`FA Subclass`](#fa-subclass) | Duran varlık alt sınıfları | 4 |
 | [`FA Location`](#fa-location) | Duran varlık konumları | 2 |
-| [`FA Setup`](#fa-setup) | Duran varlık kurulumu (tek satır) | 10 |
+| [`FA Setup`](#fa-setup) | Duran varlık kurulumu (tek satır) | 11 |
 | [`FA Allocation`](#fa-allocation) | Duran varlık tutarlarının hesaplara dağıtımı | 10 |
 | [`FA Posting Type Setup`](#fa-posting-type-setup) | Kayıt türlerinin amortisman ayarları | 10 |
-| [`FA Reclass. Journal Line`](#fa-reclass-journal-line) | Duran varlık yeniden sınıflama günlüğü satırları | 22 |
+| [`FA Reclass. Journal Line`](#fa-reclass-journal-line) | Duran varlık yeniden sınıflama günlüğü satırları | 25 |
 | [`Depreciation Table Header`](#depreciation-table-header) | Kullanıcı tanımlı amortisman tablosu başlıkları | 4 |
 | [`Depreciation Table Line`](#depreciation-table-line) | Kullanıcı tanımlı amortisman tablosu satırları | 4 |
 | [`Main Asset Component`](#main-asset-component) | Ana varlığın bileşenleri | 3 |
@@ -31,12 +31,24 @@
 | [`Ins. Coverage Ledger Entry`](#ins-coverage-ledger-entry) | Sigorta teminatı hareketleri | 25 |
 | [`Insurance Journal Line`](#insurance-journal-line) | Kaydedilmemiş sigorta günlüğü satırları | 20 |
 | [`Insurance Register`](#insurance-register) | Sigorta kayıt defteri | 8 |
+| [`FA Journal Setup`](#fa-journal-setup) | Amortisman defterine göre kullanılacak günlükler | 8 |
+| [`FA Posting Type`](#fa-posting-type) | Duran varlık kayıt türlerinin adları | 5 |
+| [`FA Date Type`](#fa-date-type) | Duran varlık tarih türlerinin adları | 5 |
+| [`FA Matrix Posting Type`](#fa-matrix-posting-type) | Duran varlık matrisindeki kayıt türleri | 2 |
+| [`FA Reclass. Journal Batch`](#fa-reclass-journal-batch) | Duran varlık yeniden sınıflama günlüğü grupları | 4 |
+| [`FA Reclass. Journal Template`](#fa-reclass-journal-template) | Duran varlık yeniden sınıflama günlüğü şablonları | 5 |
+| [`Insurance Journal Batch`](#insurance-journal-batch) | Sigorta günlüğü grupları | 7 |
+| [`Insurance Journal Template`](#insurance-journal-template) | Sigorta günlüğü şablonları | 14 |
+| [`Adv. Bonus Depreciation Setup`](#adv-bonus-depreciation-setup) | Varlık alt sınıfına göre ek (bonus) amortisman ayarları | 4 |
+| [`Total Value Insured`](#total-value-insured) | Duran varlığın poliçe bazında sigortalanan değeri | 4 |
 
 ## Fixed Asset
 
 Duran varlık (demirbaş) kartı
 
 > Tablo numarası 5600. SQL adı: Business Central'da `[ŞİRKET ADI$Fixed Asset$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Fixed Asset]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`; Intrastat Core `$70912191-3c4c-49fc-a1de-bc6ea1ac9da6`; Withholding Tax `$c31ee575-3fc7-4388-98ee-d75aa2fc5f87`; Excise Taxes `$a7bd3b4e-5469-4185-88b5-06745dd4c153`.
 
 **Birincil anahtar:** `No.`
 
@@ -76,6 +88,20 @@ Duran varlık (demirbaş) kartı
 | `Image` | Media |  | Resim (medya) | 140 |
 | `FA Location Id` | Guid |  | Duran varlık konumu kaydının SystemId değeri | 9001 |
 | `Responsible Employee Id` | Guid |  | Sorumlu çalışan kaydının SystemId değeri | 9002 |
+| `Default Sust. Account` | Code | 20 | Varsayılan sürdürülebilirlik hesabı; Sustainability eklentisi | 6210 |
+| `Default CO2 Emission` | Decimal |  | Varsayılan CO2 emisyonu; Sustainability eklentisi | 6211 |
+| `Default CH4 Emission` | Decimal |  | Varsayılan CH4 emisyonu; Sustainability eklentisi | 6212 |
+| `Default N2O Emission` | Decimal |  | Varsayılan N2O emisyonu; Sustainability eklentisi | 6213 |
+| `Exclude from Intrastat Report` | Boolean |  | Intrastat bildirimi dışında tut; Intrastat Core eklentisi | 4810 |
+| `Tariff No.` | Code | 20 | Gümrük tarife numarası; Intrastat Core eklentisi | 4811 |
+| `Country/Region of Origin Code` | Code | 10 | Menşe ülke/bölge kodu; Intrastat Core eklentisi | 4812 |
+| `Gross Weight` | Decimal |  | Brüt ağırlık; Intrastat Core eklentisi | 4813 |
+| `Net Weight` | Decimal |  | Net ağırlık; Intrastat Core eklentisi | 4814 |
+| `Supplementary Unit of Measure` | Code | 10 | Tamamlayıcı ölçü birimi (Intrastat); Intrastat Core eklentisi | 4815 |
+| `Wthldg. Tax Prod. Post. Group` | Code | 20 | Stopaj ürün muhasebe grubu; Withholding Tax eklentisi | 6784 |
+| `Excise Tax Type` | Code | 20 | Özel tüketim vergisi türü; Excise Taxes eklentisi | 7412 |
+| `Quantity for Excise Tax` | Decimal |  | Vergiye esas miktar; Excise Taxes eklentisi | 7413 |
+| `Excise Unit of Measure Code` | Code | 10 | Vergiye esas ölçü birimi; Excise Taxes eklentisi | 7414 |
 
 **İlişkiler**
 
@@ -95,12 +121,21 @@ Duran varlık (demirbaş) kartı
 | `FA Posting Group` | [`FA Posting Group`](#fa-posting-group) | Code ile eşleşir |
 | `FA Location Id` | [`FA Location`](#fa-location) | SystemId ile eşleşir |
 | `Responsible Employee Id` | [`Employee`](14-insan-kaynaklari.md#employee) | SystemId ile eşleşir |
+| `Default Sust. Account` | [`Sustainability Account`](27-surdurulebilirlik.md#sustainability-account) | No. ile eşleşir |
+| `Tariff No.` | [`Tariff Number`](08-stok.md#tariff-number) | No. ile eşleşir |
+| `Country/Region of Origin Code` | [`Country/Region`](20-genel.md#countryregion) | Code ile eşleşir |
+| `Supplementary Unit of Measure` | [`Unit of Measure`](08-stok.md#unit-of-measure) | Code ile eşleşir |
+| `Wthldg. Tax Prod. Post. Group` | [`Wthldg. Tax Prod. Post. Group`](29-diger-eklentiler.md#wthldg-tax-prod-post-group) | Code ile eşleşir |
+| `Excise Tax Type` | [`Excise Tax Type`](29-diger-eklentiler.md#excise-tax-type) | Code ile eşleşir |
+| `Excise Unit of Measure Code` | [`Unit of Measure`](08-stok.md#unit-of-measure) | Code ile eşleşir |
 
 ## FA Ledger Entry
 
 Duran varlık hareketleri
 
 > Tablo numarası 5601. SQL adı: Business Central'da `[ŞİRKET ADI$FA Ledger Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$FA Ledger Entry]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`; Excise Taxes `$a7bd3b4e-5469-4185-88b5-06745dd4c153`.
 
 **Birincil anahtar:** `Entry No.`
 
@@ -192,6 +227,12 @@ Duran varlık hareketleri
 | `Derogatory Source Entry No.` | Integer |  | İstisnai amortismanın kaynak kaydı | 5866 |
 | `Legacy Derogatory Ambiguous` | Boolean |  | Eski istisnai kayıt belirsiz | 5867 |
 | `Non-Ded. VAT FA Cost` | Boolean |  | Duran varlık maliyetine eklenen indirilemeyen KDV | 6210 |
+| `Sust. Account No.` | Code | 20 | Sürdürülebilirlik hesabı numarası; Sustainability eklentisi | 6214 |
+| `Sust. Account Name` | Text | 100 | Sürdürülebilirlik hesabı adı; Sustainability eklentisi | 6215 |
+| `Sust. Account Category` | Code | 20 | Sürdürülebilirlik hesabı kategorisi; Sustainability eklentisi | 6216 |
+| `Sust. Account Subcategory` | Code | 20 | Sürdürülebilirlik hesabı alt kategorisi; Sustainability eklentisi | 6217 |
+| `Total CO2e` | Decimal |  | Toplam CO2 eşdeğeri; Sustainability eklentisi | 6219 |
+| `Excise Tax Posted` | Boolean |  | Özel tüketim vergisi kaydedildi; Excise Taxes eklentisi | 7412 |
 
 **İlişkiler**
 
@@ -207,6 +248,7 @@ Duran varlık hareketleri
 | `Global Dimension 1 Code` | [`Dimension Value`](01-finans.md#dimension-value) | Code ile eşleşir; Global Dimension No. = 1 |
 | `Global Dimension 2 Code` | [`Dimension Value`](01-finans.md#dimension-value) | Code ile eşleşir; Global Dimension No. = 2 |
 | `Location Code` | [`Location`](08-stok.md#location) | Code ile eşleşir |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Depreciation Table Code` | [`Depreciation Table Header`](#depreciation-table-header) | Code ile eşleşir |
 | `Source Code` | [`Source Code`](20-genel.md#source-code) | Code ile eşleşir |
 | `Reason Code` | [`Reason Code`](20-genel.md#reason-code) | Code ile eşleşir |
@@ -228,6 +270,9 @@ Duran varlık hareketleri
 | `Reversed Entry No.` | [`FA Ledger Entry`](#fa-ledger-entry) | Entry No. ile eşleşir |
 | `Dimension Set ID` | [`Dimension Set Entry`](01-finans.md#dimension-set-entry) | Dimension Set ID ile eşleşir |
 | `Derogatory Source Entry No.` | [`FA Ledger Entry`](#fa-ledger-entry) | Entry No. ile eşleşir |
+| `Sust. Account No.` | [`Sustainability Account`](27-surdurulebilirlik.md#sustainability-account) | No. ile eşleşir |
+| `Sust. Account Category` | [`Sustain. Account Category`](27-surdurulebilirlik.md#sustain-account-category) | Code ile eşleşir |
+| `Sust. Account Subcategory` | [`Sustain. Account Subcategory`](27-surdurulebilirlik.md#sustain-account-subcategory) | Code ile eşleşir; Category Code = Sust. Account Category |
 
 ## FA Depreciation Book
 
@@ -236,6 +281,8 @@ Duran varlığın amortisman defteri ayarları ve değerleri
 > Tablo numarası 5612. SQL adı: Business Central'da `[ŞİRKET ADI$FA Depreciation Book$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$FA Depreciation Book]`.
 
 > Edinme maliyeti, amortisman ve defter değeri FlowField'dır, `FA Ledger Entry` tablosundan hesaplanır.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`.
 
 **Birincil anahtar:** `FA No.`, `Depreciation Book Code`
 
@@ -311,6 +358,9 @@ Duran varlığın amortisman defteri ayarları ve değerleri
 | `Default FA Depreciation Book` | Boolean |  | Varsayılan amortisman defteri | 70 |
 | `Derogatory Amount` | Decimal |  | İstisnai amortisman tutarı; FlowField, SQL'de yok, kaynağı FA Ledger Entry | 5865 |
 | `Last Derogatory` | Date |  | Son istisnai amortisman tarihi | 5866 |
+| `Acquisition Total CO2e` | Decimal |  | Edinmenin toplam CO2 eşdeğeri; FlowField, SQL'de yok, kaynağı FA Ledger Entry; Sustainability eklentisi | 6214 |
+| `Book Total CO2e` | Decimal |  | Defterdeki toplam CO2 eşdeğeri; FlowField, SQL'de yok, kaynağı FA Ledger Entry; Sustainability eklentisi | 6215 |
+| `Proceeds on Disposal CO2e` | Decimal |  | Elden çıkarmanın CO2 eşdeğeri; FlowField, SQL'de yok, kaynağı FA Ledger Entry; Sustainability eklentisi | 6216 |
 
 **İlişkiler**
 
@@ -327,8 +377,6 @@ Duran varlığın amortisman defteri ayarları ve değerleri
 Amortisman defterleri (vergi, yönetim vb.)
 
 > Tablo numarası 5611. SQL adı: Business Central'da `[ŞİRKET ADI$Depreciation Book$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Depreciation Book]`.
-
-> Tablodaki 50 alandan öne çıkan 39 alan listelenir.
 
 **Birincil anahtar:** `Code`
 
@@ -363,8 +411,16 @@ Amortisman defterleri (vergi, yönetim vb.)
 | `Allow Changes in Depr. Fields` | Boolean |  | Amortisman alanlarının değişmesine izin ver | 27 |
 | `Default Final Rounding Amount` | Decimal |  | Varsayılan son yuvarlama tutarı | 28 |
 | `Default Ending Book Value` | Decimal |  | Varsayılan dönem sonu değeri | 29 |
-| `Periodic Depr. Date Calc.` | Option |  | Dönemsel amortisman tarihi hesabı | 32 |
+| `Periodic Depr. Date Calc.` | Option |  | Dönemsel amortisman tarihi hesabı (0 Son kayıt, 1 Son amortisman kaydı) | 32 |
 | `Mark Errors as Corrections` | Boolean |  | Hataları düzeltme olarak işaretle | 33 |
+| `Add-Curr Exch Rate - Acq. Cost` | Boolean |  | Ek para birimi kuru: edinme maliyeti | 34 |
+| `Add.-Curr. Exch. Rate - Depr.` | Boolean |  | Ek para birimi kuru: amortisman | 35 |
+| `Add-Curr Exch Rate -Write-Down` | Boolean |  | Ek para birimi kuru: değer düşüklüğü | 36 |
+| `Add-Curr. Exch. Rate - Apprec.` | Boolean |  | Ek para birimi kuru: değer artışı | 37 |
+| `Add-Curr. Exch Rate - Custom 1` | Boolean |  | Ek para birimi kuru: özel 1 | 38 |
+| `Add-Curr. Exch Rate - Custom 2` | Boolean |  | Ek para birimi kuru: özel 2 | 39 |
+| `Add.-Curr. Exch. Rate - Disp.` | Boolean |  | Ek para birimi kuru: elden çıkarma | 40 |
+| `Add.-Curr. Exch. Rate - Maint.` | Boolean |  | Ek para birimi kuru: bakım | 41 |
 | `Use Default Dimension` | Boolean |  | Varsayılan boyutu kullan | 42 |
 | `Subtract Disc. in Purch. Inv.` | Boolean |  | Alış faturasında iskontoyu düş | 43 |
 | `Allow Correction of Disposal` | Boolean |  | Elden çıkarmanın düzeltilmesine izin ver | 44 |
@@ -374,15 +430,22 @@ Amortisman defterleri (vergi, yönetim vb.)
 | `Allow Identical Document No.` | Boolean |  | Aynı belge numarasına izin ver | 48 |
 | `Fiscal Year 365 Days` | Boolean |  | Mali yıl 365 gün | 49 |
 | `Use Bonus Depreciation` | Boolean |  | Ek (bonus) amortisman kullan | 50 |
+| `Derogatory Calc.` | Code | 10 | İstisnai amortismanın hesaplandığı defter | 5865 |
+| `Derogatory Book Code` | Code | 10 | İstisnai amortisman defteri kodu; FlowField, SQL'de yok, kaynağı Depreciation Book | 5866 |
+| `Integration G/L - Derogatory` | Boolean |  | Muhasebeyle bütünleşme: istisnai amortisman | 5867 |
 | `Use Accounting Period` | Boolean |  | Muhasebe dönemini kullan | 10500 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Derogatory Calc.` | [`Depreciation Book`](#depreciation-book) | Code ile eşleşir |
 
 ## FA Posting Group
 
 Duran varlık muhasebe grupları
 
 > Tablo numarası 5606. SQL adı: Business Central'da `[ŞİRKET ADI$FA Posting Group$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$FA Posting Group]`.
-
-> Tablodaki 49 alandan öne çıkan 26 alan listelenir.
 
 **Birincil anahtar:** `Code`
 
@@ -401,21 +464,44 @@ Duran varlık muhasebe grupları
 | `Accum. Depr. Acc. on Disposal` | Code | 20 | Elden çıkarmada birikmiş amortisman hesabı | 9 |
 | `Write-Down Acc. on Disposal` | Code | 20 | Elden çıkarmada değer düşüklüğü hesabı | 10 |
 | `Appreciation Acc. on Disposal` | Code | 20 | Elden çıkarmada değer artışı hesabı | 11 |
+| `Custom 1 Account on Disposal` | Code | 20 | Elden çıkarmada özel 1 hesabı | 12 |
+| `Custom 2 Account on Disposal` | Code | 20 | Elden çıkarmada özel 2 hesabı | 13 |
 | `Gains Acc. on Disposal` | Code | 20 | Elden çıkarma kârı hesabı | 14 |
 | `Losses Acc. on Disposal` | Code | 20 | Elden çıkarma zararı hesabı | 15 |
 | `Book Val. Acc. on Disp. (Gain)` | Code | 20 | Kârlı elden çıkarmada defter değeri hesabı | 16 |
 | `Sales Acc. on Disp. (Gain)` | Code | 20 | Kârlı elden çıkarmada satış hesabı | 17 |
+| `Write-Down Bal. Acc. on Disp.` | Code | 20 | Elden çıkarmada değer düşüklüğü karşı hesabı | 18 |
+| `Apprec. Bal. Acc. on Disp.` | Code | 20 | Elden çıkarmada değer artışı karşı hesabı | 19 |
+| `Custom 1 Bal. Acc. on Disposal` | Code | 20 | Elden çıkarmada özel 1 karşı hesabı | 20 |
+| `Custom 2 Bal. Acc. on Disposal` | Code | 20 | Elden çıkarmada özel 2 karşı hesabı | 21 |
 | `Maintenance Expense Account` | Code | 20 | Bakım gideri hesabı | 22 |
 | `Maintenance Bal. Acc.` | Code | 20 | Bakım karşı hesabı | 23 |
 | `Acquisition Cost Bal. Acc.` | Code | 20 | Edinme maliyeti karşı hesabı | 24 |
 | `Depreciation Expense Acc.` | Code | 20 | Amortisman gideri hesabı | 25 |
 | `Write-Down Expense Acc.` | Code | 20 | Değer düşüklüğü gideri hesabı | 26 |
 | `Appreciation Bal. Account` | Code | 20 | Değer artışı karşı hesabı | 27 |
+| `Custom 1 Expense Acc.` | Code | 20 | Özel 1 gider hesabı | 28 |
+| `Custom 2 Expense Acc.` | Code | 20 | Özel 2 gider hesabı | 29 |
 | `Sales Bal. Acc.` | Code | 20 | Satış karşı hesabı | 30 |
 | `Allocated Acquisition Cost %` | Decimal |  | Dağıtılan edinme maliyeti (%); FlowField, SQL'de yok, kaynağı FA Allocation | 31 |
 | `Allocated Depreciation %` | Decimal |  | Dağıtılan amortisman (%); FlowField, SQL'de yok, kaynağı FA Allocation | 32 |
+| `Allocated Write-Down %` | Decimal |  | Dağıtılan değer düşüklüğü (%); FlowField, SQL'de yok, kaynağı FA Allocation | 33 |
+| `Allocated Appreciation %` | Decimal |  | Dağıtılan değer artışı (%); FlowField, SQL'de yok, kaynağı FA Allocation | 34 |
+| `Allocated Custom 1 %` | Decimal |  | Dağıtılan özel 1 tutarı (%); FlowField, SQL'de yok, kaynağı FA Allocation | 35 |
+| `Allocated Custom 2 %` | Decimal |  | Dağıtılan özel 2 tutarı (%); FlowField, SQL'de yok, kaynağı FA Allocation | 36 |
+| `Allocated Sales Price %` | Decimal |  | Dağıtılan satış fiyatı (%); FlowField, SQL'de yok, kaynağı FA Allocation | 37 |
+| `Allocated Maintenance %` | Decimal |  | Dağıtılan bakım (%); FlowField, SQL'de yok, kaynağı FA Allocation | 38 |
+| `Allocated Gain %` | Decimal |  | Dağıtılan kâr (%); FlowField, SQL'de yok, kaynağı FA Allocation | 39 |
+| `Allocated Loss %` | Decimal |  | Dağıtılan zarar (%); FlowField, SQL'de yok, kaynağı FA Allocation | 40 |
+| `Allocated Book Value % (Gain)` | Decimal |  | Kârlı çıkışta dağıtılan defter değeri (%); FlowField, SQL'de yok, kaynağı FA Allocation | 41 |
+| `Allocated Book Value % (Loss)` | Decimal |  | Zararlı çıkışta dağıtılan defter değeri (%); FlowField, SQL'de yok, kaynağı FA Allocation | 42 |
 | `Sales Acc. on Disp. (Loss)` | Code | 20 | Zararlı elden çıkarmada satış hesabı | 43 |
 | `Book Val. Acc. on Disp. (Loss)` | Code | 20 | Zararlı elden çıkarmada defter değeri hesabı | 44 |
+| `Derogatory Acc.` | Code | 20 | İstisnai amortisman hesabı | 5865 |
+| `Derogatory Account (Decrease)` | Code | 20 | İstisnai amortisman azalış hesabı | 5866 |
+| `Derog. Bal. Account (Decrease)` | Code | 20 | İstisnai amortisman azalış karşı hesabı | 5867 |
+| `Derogatory Expense Acc.` | Code | 20 | İstisnai amortisman gider hesabı | 5868 |
+| `Allocated Derogatory Pct.` | Decimal |  | Dağıtılan istisnai amortisman (%); FlowField, SQL'de yok, kaynağı FA Allocation | 5869 |
 
 **İlişkiler**
 
@@ -431,25 +517,39 @@ Duran varlık muhasebe grupları
 | `Accum. Depr. Acc. on Disposal` | [`G/L Account`](01-finans.md#gl-account) | No. ile eşleşir |
 | `Write-Down Acc. on Disposal` | [`G/L Account`](01-finans.md#gl-account) | No. ile eşleşir |
 | `Appreciation Acc. on Disposal` | [`G/L Account`](01-finans.md#gl-account) | No. ile eşleşir |
+| `Custom 1 Account on Disposal` | [`G/L Account`](01-finans.md#gl-account) | No. ile eşleşir |
+| `Custom 2 Account on Disposal` | [`G/L Account`](01-finans.md#gl-account) | No. ile eşleşir |
 | `Gains Acc. on Disposal` | [`G/L Account`](01-finans.md#gl-account) | No. ile eşleşir |
 | `Losses Acc. on Disposal` | [`G/L Account`](01-finans.md#gl-account) | No. ile eşleşir |
 | `Book Val. Acc. on Disp. (Gain)` | [`G/L Account`](01-finans.md#gl-account) | No. ile eşleşir |
 | `Sales Acc. on Disp. (Gain)` | [`G/L Account`](01-finans.md#gl-account) | No. ile eşleşir |
+| `Write-Down Bal. Acc. on Disp.` | [`G/L Account`](01-finans.md#gl-account) | No. ile eşleşir |
+| `Apprec. Bal. Acc. on Disp.` | [`G/L Account`](01-finans.md#gl-account) | No. ile eşleşir |
+| `Custom 1 Bal. Acc. on Disposal` | [`G/L Account`](01-finans.md#gl-account) | No. ile eşleşir |
+| `Custom 2 Bal. Acc. on Disposal` | [`G/L Account`](01-finans.md#gl-account) | No. ile eşleşir |
 | `Maintenance Expense Account` | [`G/L Account`](01-finans.md#gl-account) | No. ile eşleşir |
 | `Maintenance Bal. Acc.` | [`G/L Account`](01-finans.md#gl-account) | No. ile eşleşir |
 | `Acquisition Cost Bal. Acc.` | [`G/L Account`](01-finans.md#gl-account) | No. ile eşleşir |
 | `Depreciation Expense Acc.` | [`G/L Account`](01-finans.md#gl-account) | No. ile eşleşir |
 | `Write-Down Expense Acc.` | [`G/L Account`](01-finans.md#gl-account) | No. ile eşleşir |
 | `Appreciation Bal. Account` | [`G/L Account`](01-finans.md#gl-account) | No. ile eşleşir |
+| `Custom 1 Expense Acc.` | [`G/L Account`](01-finans.md#gl-account) | No. ile eşleşir |
+| `Custom 2 Expense Acc.` | [`G/L Account`](01-finans.md#gl-account) | No. ile eşleşir |
 | `Sales Bal. Acc.` | [`G/L Account`](01-finans.md#gl-account) | No. ile eşleşir |
 | `Sales Acc. on Disp. (Loss)` | [`G/L Account`](01-finans.md#gl-account) | No. ile eşleşir |
 | `Book Val. Acc. on Disp. (Loss)` | [`G/L Account`](01-finans.md#gl-account) | No. ile eşleşir |
+| `Derogatory Acc.` | [`G/L Account`](01-finans.md#gl-account) | No. ile eşleşir |
+| `Derogatory Account (Decrease)` | [`G/L Account`](01-finans.md#gl-account) | No. ile eşleşir |
+| `Derog. Bal. Account (Decrease)` | [`G/L Account`](01-finans.md#gl-account) | No. ile eşleşir |
+| `Derogatory Expense Acc.` | [`G/L Account`](01-finans.md#gl-account) | No. ile eşleşir |
 
 ## FA Journal Line
 
 Muhasebeye yansımayan duran varlık günlüğü satırları
 
 > Tablo numarası 5621. SQL adı: Business Central'da `[ŞİRKET ADI$FA Journal Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$FA Journal Line]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`.
 
 **Birincil anahtar:** `Journal Template Name`, `Journal Batch Name`, `Line No.`
 
@@ -491,12 +591,17 @@ Muhasebeye yansımayan duran varlık günlüğü satırları
 | `FA Error Entry No.` | Integer |  | Hatalı duran varlık kaydının numarası | 35 |
 | `Reason Code` | Code | 10 | Neden kodu | 36 |
 | `Source Code` | Code | 10 | Kaynak kodu | 37 |
-| `Recurring Method` | Option |  | Yineleme yöntemi | 38 |
+| `Recurring Method` | Option |  | Yineleme yöntemi (0 boş, 1 Sabit, 2 Değişken) | 38 |
 | `Recurring Frequency` | DateFormula |  | Yineleme sıklığı | 39 |
 | `Expiration Date` | Date |  | Bitiş veya son kullanma tarihi | 41 |
 | `Index Entry` | Boolean |  | Endeksleme kaydı | 42 |
 | `Posting No. Series` | Code | 20 | Kayıt numara serisi | 43 |
 | `Dimension Set ID` | Integer |  | Boyut kümesi numarası | 480 |
+| `Sust. Account No.` | Code | 20 | Sürdürülebilirlik hesabı numarası; Sustainability eklentisi | 6210 |
+| `Sust. Account Name` | Text | 100 | Sürdürülebilirlik hesabı adı; Sustainability eklentisi | 6211 |
+| `Sust. Account Category` | Code | 20 | Sürdürülebilirlik hesabı kategorisi; Sustainability eklentisi | 6212 |
+| `Sust. Account Subcategory` | Code | 20 | Sürdürülebilirlik hesabı alt kategorisi; Sustainability eklentisi | 6213 |
+| `Total CO2e` | Decimal |  | Toplam CO2 eşdeğeri; Sustainability eklentisi | 6215 |
 
 **İlişkiler**
 
@@ -518,6 +623,9 @@ Muhasebeye yansımayan duran varlık günlüğü satırları
 | `Source Code` | [`Source Code`](20-genel.md#source-code) | Code ile eşleşir |
 | `Posting No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
 | `Dimension Set ID` | [`Dimension Set Entry`](01-finans.md#dimension-set-entry) | Dimension Set ID ile eşleşir |
+| `Sust. Account No.` | [`Sustainability Account`](27-surdurulebilirlik.md#sustainability-account) | No. ile eşleşir |
+| `Sust. Account Category` | [`Sustain. Account Category`](27-surdurulebilirlik.md#sustain-account-category) | Code ile eşleşir |
+| `Sust. Account Subcategory` | [`Sustain. Account Subcategory`](27-surdurulebilirlik.md#sustain-account-subcategory) | Code ile eşleşir; Category Code = Sust. Account Category |
 
 ## FA Journal Batch
 
@@ -619,6 +727,7 @@ Duran varlık kayıt defteri
 | `From Entry No.` | [`FA Ledger Entry`](#fa-ledger-entry) | Entry No. ile eşleşir |
 | `To Entry No.` | [`FA Ledger Entry`](#fa-ledger-entry) | Entry No. ile eşleşir |
 | `Source Code` | [`Source Code`](20-genel.md#source-code) | Code ile eşleşir |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `G/L Register No.` | [`G/L Register`](01-finans.md#gl-register) | No. ile eşleşir |
 | `From Maintenance Entry No.` | [`Maintenance Ledger Entry`](#maintenance-ledger-entry) | Entry No. ile eşleşir |
 | `To Maintenance Entry No.` | [`Maintenance Ledger Entry`](#maintenance-ledger-entry) | Entry No. ile eşleşir |
@@ -683,8 +792,6 @@ Duran varlık kurulumu (tek satır)
 
 > Tablo numarası 5603. SQL adı: Business Central'da `[ŞİRKET ADI$FA Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$FA Setup]`.
 
-> Tablodaki 11 alandan öne çıkan 10 alan listelenir.
-
 **Birincil anahtar:** `Primary Key`
 
 **Alanlar**
@@ -701,6 +808,7 @@ Duran varlık kurulumu (tek satır)
 | `Fixed Asset Nos.` | Code | 20 | Duran varlık numara serisi | 9 |
 | `Insurance Nos.` | Code | 20 | Sigorta numara serisi | 10 |
 | `Bonus Depreciation %` | Decimal |  | Ek amortisman oranı (%) | 11 |
+| `Bonus Depr. Effective Date` | Date |  | Ek amortismanın geçerlilik tarihi | 12 |
 
 **İlişkiler**
 
@@ -730,7 +838,7 @@ Duran varlık tutarlarının hesaplara dağıtımı
 | `Global Dimension 1 Code` | Code | 20 | 1. genel boyut değeri kodu | 5 |
 | `Global Dimension 2 Code` | Code | 20 | 2. genel boyut değeri kodu | 6 |
 | `Allocation %` | Decimal |  | Dağıtım oranı (%) | 7 |
-| `Allocation Type` | Enum |  | Dağıtım türü (0 Edinme, 1 Amortisman, 2 Değer düşüklüğü, 3 Değer artışı, 4 Özel 1, 5 Özel 2, 6 Elden çıkarma, 7 Bakım, 8 Kâr, 9 Zarar, 10 Book Value (Gain), 11 Book Value (Loss), 12 İstisnai amortisman) | 8 |
+| `Allocation Type` | Enum |  | Dağıtım türü (0 Edinme, 1 Amortisman, 2 Değer düşüklüğü, 3 Değer artışı, 4 Özel 1, 5 Özel 2, 6 Elden çıkarma, 7 Bakım, 8 Kâr, 9 Zarar, 10 Defter değeri (kâr), 11 Defter değeri (zarar), 12 İstisnai amortisman) | 8 |
 | `Account Name` | Text | 100 | Hesap adı; FlowField, SQL'de yok, kaynağı G/L Account | 9 |
 | `Dimension Set ID` | Integer |  | Boyut kümesi numarası | 480 |
 
@@ -779,6 +887,8 @@ Duran varlık yeniden sınıflama günlüğü satırları
 
 > Tablo numarası 5624. SQL adı: Business Central'da `[ŞİRKET ADI$FA Reclass_ Journal Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$FA Reclass_ Journal Line]`.
 
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`.
+
 **Birincil anahtar:** `Journal Template Name`, `Journal Batch Name`, `Line No.`
 
 **Alanlar**
@@ -807,14 +917,21 @@ Duran varlık yeniden sınıflama günlüğü satırları
 | `Document No.` | Code | 20 | Belge numarası | 20 |
 | `Calc. DB1 Depr. Amount` | Boolean |  | Azalan bakiyeler tutarını hesapla | 22 |
 | `Reclass. Derogatory` | Boolean |  | İstisnai amortismanı yeniden sınıfla | 5865 |
+| `Sust. Account No.` | Code | 20 | Sürdürülebilirlik hesabı numarası; Sustainability eklentisi | 6210 |
+| `New Sust. Account No.` | Code | 20 | Yeni sürdürülebilirlik hesabı numarası; Sustainability eklentisi | 6211 |
+| `Reclassify CO2e %` | Decimal |  | Yeniden sınıflanacak CO2 eşdeğeri yüzdesi; Sustainability eklentisi | 6212 |
 
 **İlişkiler**
 
 | Alan | Tablo | Koşul |
 |---|---|---|
+| `Journal Template Name` | [`FA Reclass. Journal Template`](#fa-reclass-journal-template) | Name ile eşleşir |
+| `Journal Batch Name` | [`FA Reclass. Journal Batch`](#fa-reclass-journal-batch) | Name ile eşleşir; Journal Template Name = Journal Template Name |
 | `FA No.` | [`Fixed Asset`](#fixed-asset) | No. ile eşleşir |
 | `New FA No.` | [`Fixed Asset`](#fixed-asset) | No. ile eşleşir |
 | `Depreciation Book Code` | [`Depreciation Book`](#depreciation-book) | Code ile eşleşir |
+| `Sust. Account No.` | [`Sustainability Account`](27-surdurulebilirlik.md#sustainability-account) | No. ile eşleşir |
+| `New Sust. Account No.` | [`Sustainability Account`](27-surdurulebilirlik.md#sustainability-account) | No. ile eşleşir |
 
 ## Depreciation Table Header
 
@@ -979,6 +1096,7 @@ Bakım hareketleri
 | `Global Dimension 1 Code` | [`Dimension Value`](01-finans.md#dimension-value) | Code ile eşleşir; Global Dimension No. = 1 |
 | `Global Dimension 2 Code` | [`Dimension Value`](01-finans.md#dimension-value) | Code ile eşleşir; Global Dimension No. = 2 |
 | `Location Code` | [`Location`](08-stok.md#location) | Code ile eşleşir |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Source Code` | [`Source Code`](20-genel.md#source-code) | Code ile eşleşir |
 | `Reason Code` | [`Reason Code`](20-genel.md#reason-code) | Code ile eşleşir |
 | `Bal. Account No.` | [`G/L Account`](01-finans.md#gl-account) | No. ile eşleşir; Bal. Account Type = G/L Account iken |
@@ -1143,6 +1261,7 @@ Sigorta teminatı hareketleri
 | `Global Dimension 1 Code` | [`Dimension Value`](01-finans.md#dimension-value) | Code ile eşleşir; Global Dimension No. = 1 |
 | `Global Dimension 2 Code` | [`Dimension Value`](01-finans.md#dimension-value) | Code ile eşleşir; Global Dimension No. = 2 |
 | `Location Code` | [`Location`](08-stok.md#location) | Code ile eşleşir |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Source Code` | [`Source Code`](20-genel.md#source-code) | Code ile eşleşir |
 | `Reason Code` | [`Reason Code`](20-genel.md#reason-code) | Code ile eşleşir |
 | `No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
@@ -1185,6 +1304,8 @@ Kaydedilmemiş sigorta günlüğü satırları
 
 | Alan | Tablo | Koşul |
 |---|---|---|
+| `Journal Template Name` | [`Insurance Journal Template`](#insurance-journal-template) | Name ile eşleşir |
+| `Journal Batch Name` | [`Insurance Journal Batch`](#insurance-journal-batch) | Name ile eşleşir; Journal Template Name = Journal Template Name |
 | `Insurance No.` | [`Insurance`](#insurance) | No. ile eşleşir |
 | `FA No.` | [`Fixed Asset`](#fixed-asset) | No. ile eşleşir |
 | `Shortcut Dimension 1 Code` | [`Dimension Value`](01-finans.md#dimension-value) | Code ile eşleşir; Global Dimension No. = 1 |
@@ -1222,3 +1343,242 @@ Sigorta kayıt defteri
 | `From Entry No.` | [`Ins. Coverage Ledger Entry`](#ins-coverage-ledger-entry) | Entry No. ile eşleşir |
 | `To Entry No.` | [`Ins. Coverage Ledger Entry`](#ins-coverage-ledger-entry) | Entry No. ile eşleşir |
 | `Source Code` | [`Source Code`](20-genel.md#source-code) | Code ile eşleşir |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
+
+## FA Journal Setup
+
+Amortisman defterine göre kullanılacak günlükler
+
+> Tablo numarası 5605. SQL adı: Business Central'da `[ŞİRKET ADI$FA Journal Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$FA Journal Setup]`.
+
+**Birincil anahtar:** `Depreciation Book Code`, `User ID`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Depreciation Book Code` | Code | 10 | Amortisman defteri kodu | 1 |
+| `User ID` | Code | 50 | Kullanıcı | 2 |
+| `FA Jnl. Template Name` | Code | 10 | Duran varlık günlüğü şablonu adı | 3 |
+| `FA Jnl. Batch Name` | Code | 10 | Duran varlık günlüğü grubu adı | 4 |
+| `Gen. Jnl. Template Name` | Code | 10 | Genel günlük şablonu adı | 5 |
+| `Gen. Jnl. Batch Name` | Code | 10 | Genel günlük grubu adı | 6 |
+| `Insurance Jnl. Template Name` | Code | 10 | Sigorta günlüğü şablonu adı | 7 |
+| `Insurance Jnl. Batch Name` | Code | 10 | Sigorta günlüğü grubu adı | 8 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Depreciation Book Code` | [`Depreciation Book`](#depreciation-book) | Code ile eşleşir |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
+| `FA Jnl. Template Name` | [`FA Journal Template`](#fa-journal-template) | Name ile eşleşir |
+| `FA Jnl. Batch Name` | [`FA Journal Batch`](#fa-journal-batch) | Name ile eşleşir; Journal Template Name = FA Jnl. Template Name |
+| `Gen. Jnl. Template Name` | [`Gen. Journal Template`](01-finans.md#gen-journal-template) | Name ile eşleşir |
+| `Gen. Jnl. Batch Name` | [`Gen. Journal Batch`](01-finans.md#gen-journal-batch) | Name ile eşleşir; Journal Template Name = Gen. Jnl. Template Name |
+| `Insurance Jnl. Template Name` | [`Insurance Journal Template`](#insurance-journal-template) | Name ile eşleşir |
+| `Insurance Jnl. Batch Name` | [`Insurance Journal Batch`](#insurance-journal-batch) | Name ile eşleşir; Journal Template Name = Insurance Jnl. Template Name |
+
+## FA Posting Type
+
+Duran varlık kayıt türlerinin adları
+
+> Tablo numarası 5644. SQL adı: Business Central'da `[ŞİRKET ADI$FA Posting Type$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$FA Posting Type]`.
+
+**Birincil anahtar:** `FA Posting Type No.`, `FA Posting Type Name`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `FA Posting Type No.` | Integer |  | Kayıt türünün numarası | 1 |
+| `FA Posting Type Name` | Text | 50 | Kayıt türünün adı | 2 |
+| `FA Entry` | Boolean |  | Duran varlık kaydında kullanılır | 3 |
+| `G/L Entry` | Boolean |  | Muhasebe kaydında kullanılır | 4 |
+| `Entry No.` | Integer |  | Kayıt numarası | 5 |
+
+## FA Date Type
+
+Duran varlık tarih türlerinin adları
+
+> Tablo numarası 5645. SQL adı: Business Central'da `[ŞİRKET ADI$FA Date Type$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$FA Date Type]`.
+
+**Birincil anahtar:** `FA Date Type No.`, `FA Date Type Name`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `FA Date Type No.` | Integer |  | Tarih türünün numarası | 1 |
+| `FA Date Type Name` | Text | 50 | Tarih türünün adı | 2 |
+| `FA Entry` | Boolean |  | Duran varlık kaydında kullanılır | 3 |
+| `G/L Entry` | Boolean |  | Muhasebe kaydında kullanılır | 4 |
+| `Entry No.` | Integer |  | Kayıt numarası | 5 |
+
+## FA Matrix Posting Type
+
+Duran varlık matrisindeki kayıt türleri
+
+> Tablo numarası 5647. SQL adı: Business Central'da `[ŞİRKET ADI$FA Matrix Posting Type$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$FA Matrix Posting Type]`.
+
+**Birincil anahtar:** `Entry No.`, `FA Posting Type Name`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Entry No.` | Integer |  | Kayıt numarası | 1 |
+| `FA Posting Type Name` | Text | 50 | Kayıt türünün adı | 2 |
+
+## FA Reclass. Journal Batch
+
+Duran varlık yeniden sınıflama günlüğü grupları
+
+> Tablo numarası 5623. SQL adı: Business Central'da `[ŞİRKET ADI$FA Reclass_ Journal Batch$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$FA Reclass_ Journal Batch]`.
+
+**Birincil anahtar:** `Journal Template Name`, `Name`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Journal Template Name` | Code | 10 | Günlük şablonu adı | 1 |
+| `Name` | Code | 10 | Ad | 2 |
+| `Description` | Text | 100 | Açıklama | 3 |
+| `No. of Lines` | Integer |  | Satır sayısı; FlowField, SQL'de yok, kaynağı FA Reclass. Journal Line | 40 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Journal Template Name` | [`FA Reclass. Journal Template`](#fa-reclass-journal-template) | Name ile eşleşir |
+
+## FA Reclass. Journal Template
+
+Duran varlık yeniden sınıflama günlüğü şablonları
+
+> Tablo numarası 5622. SQL adı: Business Central'da `[ŞİRKET ADI$FA Reclass_ Journal Template$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$FA Reclass_ Journal Template]`.
+
+**Birincil anahtar:** `Name`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Name` | Code | 10 | Ad | 1 |
+| `Description` | Text | 80 | Açıklama | 2 |
+| `Page ID` | Integer |  | Sayfa numarası | 6 |
+| `Page Caption` | Text | 250 | Sayfa adı; FlowField, SQL'de yok, kaynağı AllObjWithCaption | 16 |
+| `Increment Batch Name` | Boolean |  | Grup adını artır | 30 |
+
+## Insurance Journal Batch
+
+Sigorta günlüğü grupları
+
+> Tablo numarası 5634. SQL adı: Business Central'da `[ŞİRKET ADI$Insurance Journal Batch$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Insurance Journal Batch]`.
+
+**Birincil anahtar:** `Journal Template Name`, `Name`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Journal Template Name` | Code | 10 | Günlük şablonu adı | 1 |
+| `Name` | Code | 10 | Ad | 2 |
+| `Description` | Text | 100 | Açıklama | 3 |
+| `Reason Code` | Code | 10 | Neden kodu | 4 |
+| `No. Series` | Code | 20 | Numara serisi | 5 |
+| `Posting No. Series` | Code | 20 | Kayıt numara serisi | 6 |
+| `No. of Lines` | Integer |  | Satır sayısı; FlowField, SQL'de yok, kaynağı Insurance Journal Line | 40 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Journal Template Name` | [`Insurance Journal Template`](#insurance-journal-template) | Name ile eşleşir |
+| `Reason Code` | [`Reason Code`](20-genel.md#reason-code) | Code ile eşleşir |
+| `No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
+| `Posting No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
+
+## Insurance Journal Template
+
+Sigorta günlüğü şablonları
+
+> Tablo numarası 5633. SQL adı: Business Central'da `[ŞİRKET ADI$Insurance Journal Template$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Insurance Journal Template]`.
+
+**Birincil anahtar:** `Name`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Name` | Code | 10 | Ad | 1 |
+| `Description` | Text | 80 | Açıklama | 2 |
+| `Test Report ID` | Integer |  | Deneme raporu numarası | 5 |
+| `Page ID` | Integer |  | Sayfa numarası | 6 |
+| `Posting Report ID` | Integer |  | Kayıt raporu numarası | 7 |
+| `Force Posting Report` | Boolean |  | Kayıt raporunu zorunlu yazdır | 8 |
+| `Source Code` | Code | 10 | Kaynak kodu | 10 |
+| `Reason Code` | Code | 10 | Neden kodu | 11 |
+| `Test Report Caption` | Text | 250 | Deneme raporu adı; FlowField, SQL'de yok, kaynağı AllObjWithCaption | 13 |
+| `Page Caption` | Text | 250 | Sayfa adı; FlowField, SQL'de yok, kaynağı AllObjWithCaption | 14 |
+| `Posting Report Caption` | Text | 250 | Kayıt raporu adı; FlowField, SQL'de yok, kaynağı AllObjWithCaption | 15 |
+| `No. Series` | Code | 20 | Numara serisi | 16 |
+| `Posting No. Series` | Code | 20 | Kayıt numara serisi | 17 |
+| `Increment Batch Name` | Boolean |  | Grup adını artır | 30 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Source Code` | [`Source Code`](20-genel.md#source-code) | Code ile eşleşir |
+| `Reason Code` | [`Reason Code`](20-genel.md#reason-code) | Code ile eşleşir |
+| `No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
+| `Posting No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
+
+## Adv. Bonus Depreciation Setup
+
+Varlık alt sınıfına göre ek (bonus) amortisman ayarları
+
+> Tablo numarası 5610. SQL adı: Business Central'da `[ŞİRKET ADI$Adv_ Bonus Depreciation Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Adv_ Bonus Depreciation Setup]`.
+
+**Birincil anahtar:** `Entry No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Entry No.` | Integer |  | Kayıt numarası | 1 |
+| `Effective Date` | Date |  | Yürürlük tarihi | 2 |
+| `FA Class Code` | Code | 10 | Duran varlık sınıfı kodu | 3 |
+| `Bonus Depreciation %` | Decimal |  | Ek amortisman oranı (%) | 4 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `FA Class Code` | [`FA Class`](#fa-class) | Code ile eşleşir |
+
+## Total Value Insured
+
+Duran varlığın poliçe bazında sigortalanan değeri
+
+> Tablo numarası 5650. SQL adı: Business Central'da `[ŞİRKET ADI$Total Value Insured$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Total Value Insured]`.
+
+**Birincil anahtar:** `FA No.`, `Insurance No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `FA No.` | Code | 20 | Duran varlık numarası | 1 |
+| `Insurance No.` | Code | 20 | Sigorta poliçesi numarası | 2 |
+| `Description` | Text | 100 | Açıklama | 3 |
+| `Total Value Insured` | Decimal |  | Toplam sigortalanan değer | 4 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `FA No.` | [`Fixed Asset`](#fixed-asset) | No. ile eşleşir |
+| `Insurance No.` | [`Insurance`](#insurance) | No. ile eşleşir |

@@ -4,8 +4,8 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`Vendor`](#vendor) | Satıcı (tedarikçi) kartı | 149 |
-| [`Vendor Ledger Entry`](#vendor-ledger-entry) | Satıcı hareketleri (cari hareket) | 87 |
+| [`Vendor`](#vendor) | Satıcı (tedarikçi) kartı | 162 |
+| [`Vendor Ledger Entry`](#vendor-ledger-entry) | Satıcı hareketleri (cari hareket) | 93 |
 | [`Detailed Vendor Ledg. Entry`](#detailed-vendor-ledg-entry) | Satıcı hareketlerinin ayrıntısı: ilk tutar, kapama, kur farkı, iskonto | 40 |
 | [`Vendor Posting Group`](#vendor-posting-group) | Satıcı muhasebe grupları ve borç hesapları | 14 |
 | [`Alt. Vendor Posting Group`](#alt-vendor-posting-group) | Satıcı grubunun yerine kullanılabilecek gruplar | 2 |
@@ -13,7 +13,7 @@
 | [`Order Address`](#order-address) | Satıcıların sipariş adresleri | 18 |
 | [`Remit Address`](#remit-address) | Satıcıların ödeme gönderilecek adresleri | 16 |
 | [`Vendor Invoice Disc.`](#vendor-invoice-disc) | Satıcı fatura iskontosu koşulları | 5 |
-| [`Vendor Templ.`](#vendor-templ) | Yeni satıcı açarken kullanılan şablonlar | 63 |
+| [`Vendor Templ.`](#vendor-templ) | Yeni satıcı açarken kullanılan şablonlar | 67 |
 
 ## Vendor
 
@@ -23,7 +23,7 @@ Satıcı (tedarikçi) kartı
 
 > Bakiye (`Balance (LCY)`) FlowField'dır, SQL'de sütunu yoktur. `Detailed Vendor Ledg. Entry` tablosundaki `Amount (LCY)` toplanır; ekranda ters işaretle gösterilir.
 
-> Base Application uygulamasının eklediği alanlar: `Receive E-Document To`, `Use Reg. No. in E-Document`. SQL'de sütun adının sonuna `$437dbf0e-84ff-417a-965d-ed2bb9650972` eklenir.
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: E-Document Core `$e1d97edc-c239-46b4-8d84-6368bdf67c8b`; Subscription Billing `$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c`; Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`; Intrastat Core `$70912191-3c4c-49fc-a1de-bc6ea1ac9da6`; Subcontracting `$1f32a50d-0057-4b95-b5df-cc04d7e89470`; Withholding Tax `$c31ee575-3fc7-4388-98ee-d75aa2fc5f87`.
 
 **Birincil anahtar:** `No.`
 
@@ -174,12 +174,25 @@ Satıcı (tedarikçi) kartı
 | `Validate EU Vat Reg. No.` | Boolean |  | AB vergi numarasını doğrula | 7602 |
 | `Copy Buy-from Add. to Qte From` | Enum |  | Tekliflerde satıcı adresi nereden kopyalansın (0 Şirket, 1 Kişi) | 7603 |
 | `Currency Id` | Guid |  | Para birimi kaydının SystemId değeri | 8001 |
-| `Payment Terms Id` | Guid |  | Ödeme koşulu kaydının SystemId değeri | 8002 |
+| `Payment Terms Id` | Guid |  | Ödeme koşulları kaydının SystemId değeri | 8002 |
 | `Payment Method Id` | Guid |  | Ödeme yöntemi kaydının SystemId değeri | 8003 |
 | `Over-Receipt Code` | Code | 20 | Fazla teslim alma kodu | 8510 |
 | `Receipt on Invoice Policy` | Enum |  | Faturada mal girişi kuralı (0 Elle, 1 Otomatik) | 8551 |
-| `Receive E-Document To` | Enum |  | Gelen e-belge neye dönüşsün | 6101 |
-| `Use Reg. No. in E-Document` | Boolean |  | E-belgede sicil numarasını kullan | 6102 |
+| `Receive E-Document To` | Enum |  | Gelen e-belge neye dönüşsün; E-Document Core eklentisi | 6101 |
+| `Use Reg. No. in E-Document` | Boolean |  | E-belgede sicil numarasını kullan; E-Document Core eklentisi | 6102 |
+| `Vendor Contracts` | Integer |  | Satıcı sözleşmesi sayısı; FlowField, SQL'de yok, kaynağı Vendor Subscription Contract; Subscription Billing eklentisi | 8010 |
+| `Sust. Cert. No.` | Code | 50 | Sürdürülebilirlik sertifikası numarası; Sustainability eklentisi | 6210 |
+| `Sust. Cert. Name` | Text | 100 | Sürdürülebilirlik sertifikası adı; Sustainability eklentisi | 6211 |
+| `Carbon Pricing Paid` | Boolean |  | Ödenmiş karbon bedeli; Sustainability eklentisi | 6212 |
+| `Default Trans. Type` | Code | 10 | Varsayılan işlem türü (Intrastat); Intrastat Core eklentisi | 4810 |
+| `Default Trans. Type - Return` | Code | 10 | İadede varsayılan işlem türü (Intrastat); Intrastat Core eklentisi | 4811 |
+| `Def. Transport Method` | Code | 10 | Varsayılan taşıma yöntemi; Intrastat Core eklentisi | 4812 |
+| `Subc. Location Code` | Code | 10 | Fasoncu lokasyonu kodu; Subcontracting eklentisi | 20515 |
+| `Subc. Linked to Work Center` | Boolean |  | Fason iş merkezine bağlı; FlowField, SQL'de yok, kaynağı Work Center; Subcontracting eklentisi | 20516 |
+| `Subc. Work Center No.` | Code | 20 | Fason iş merkezi numarası; Subcontracting eklentisi | 20517 |
+| `Wthldg. Tax Bus. Post. Group` | Code | 20 | Stopaj iş muhasebe grubu; Withholding Tax eklentisi | 6784 |
+| `Withholding Tax Reg. ID` | Text | 20 | Stopaj sicil numarası; Withholding Tax eklentisi | 6789 |
+| `Withholding Tax Liable` | Boolean |  | Stopaja tabi; Withholding Tax eklentisi | 6790 |
 
 **İlişkiler**
 
@@ -219,6 +232,13 @@ Satıcı (tedarikçi) kartı
 | `Payment Terms Id` | [`Payment Terms`](02-musteri.md#payment-terms) | SystemId ile eşleşir |
 | `Payment Method Id` | [`Payment Method`](04-banka-odeme.md#payment-method) | SystemId ile eşleşir |
 | `Over-Receipt Code` | [`Over-Receipt Code`](06-satinalma.md#over-receipt-code) | Code ile eşleşir |
+| `Sust. Cert. No.` | [`Sustainability Certificate`](27-surdurulebilirlik.md#sustainability-certificate) | No. ile eşleşir |
+| `Default Trans. Type` | [`Transaction Type`](20-genel.md#transaction-type) | Code ile eşleşir |
+| `Default Trans. Type - Return` | [`Transaction Type`](20-genel.md#transaction-type) | Code ile eşleşir |
+| `Def. Transport Method` | [`Transport Method`](20-genel.md#transport-method) | Code ile eşleşir |
+| `Subc. Location Code` | [`Location`](08-stok.md#location) | Code ile eşleşir |
+| `Subc. Work Center No.` | [`Work Center`](10-uretim.md#work-center) | No. ile eşleşir; Subcontractor No. = No. |
+| `Wthldg. Tax Bus. Post. Group` | [`Wthldg. Tax Bus. Post. Group`](29-diger-eklentiler.md#wthldg-tax-bus-post-group) | Code ile eşleşir |
 
 ## Vendor Ledger Entry
 
@@ -229,6 +249,8 @@ Satıcı hareketleri (cari hareket)
 > Satıcıya borç eksi, satıcıya ödeme artı tutardır.
 
 > Tutar ve kalan tutar FlowField'dır. SQL'de `Detailed Vendor Ledg. Entry` tablosundan hesaplayın.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Subscription Billing `$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c`; Payment Practices `$64977288-facd-4b48-aaaa-bb0e288edfb3`; Withholding Tax `$c31ee575-3fc7-4388-98ee-d75aa2fc5f87`.
 
 **Birincil anahtar:** `Entry No.`
 
@@ -323,6 +345,12 @@ Satıcı hareketleri (cari hareket)
 | `Shortcut Dimension 8 Code` | Code | 20 | 8. kısayol boyutu değeri kodu; FlowField, SQL'de yok, kaynağı Dimension Set Entry | 486 |
 | `Remit-to Code` | Code | 20 | Ödeme adresi: kod | 1000 |
 | `Dispute Status` | Code | 10 | Uyuşmazlık durumu | 1340 |
+| `Recurring Billing` | Boolean |  | Abonelik faturalamasından oluştu; Subscription Billing eklentisi | 8000 |
+| `SCF Payment Date` | Date |  | Tedarik zinciri finansmanı ödeme tarihi; Payment Practices eklentisi | 680 |
+| `Rem. Amt for Withholding Tax` | Decimal |  | Stopaj için kalan tutar; Withholding Tax eklentisi | 6784 |
+| `WHT Rem. Amt` | Decimal |  | Stopaj için kalan tutar; Withholding Tax eklentisi | 6785 |
+| `Withholding Tax Amount` | Decimal |  | Stopaj tutarı; FlowField, SQL'de yok, kaynağı Withholding Tax Entry; Withholding Tax eklentisi | 6786 |
+| `Withholding Tax Amount (LCY)` | Decimal |  | Stopaj tutarı, yerel para biriminde; FlowField, SQL'de yok, kaynağı Withholding Tax Entry; Withholding Tax eklentisi | 6787 |
 
 **İlişkiler**
 
@@ -335,6 +363,7 @@ Satıcı hareketleri (cari hareket)
 | `Global Dimension 1 Code` | [`Dimension Value`](01-finans.md#dimension-value) | Code ile eşleşir; Global Dimension No. = 1 |
 | `Global Dimension 2 Code` | [`Dimension Value`](01-finans.md#dimension-value) | Code ile eşleşir; Global Dimension No. = 2 |
 | `Purchaser Code` | [`Salesperson/Purchaser`](16-crm.md#salespersonpurchaser) | Code ile eşleşir |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Source Code` | [`Source Code`](20-genel.md#source-code) | Code ile eşleşir |
 | `Closed by Entry No.` | [`Vendor Ledger Entry`](#vendor-ledger-entry) | Entry No. ile eşleşir |
 | `Reason Code` | [`Reason Code`](20-genel.md#reason-code) | Code ile eşleşir |
@@ -343,6 +372,7 @@ Satıcı hareketleri (cari hareket)
 | `Bal. Account No.` | [`Vendor`](#vendor) | No. ile eşleşir; Bal. Account Type = Vendor iken |
 | `Bal. Account No.` | [`Bank Account`](04-banka-odeme.md#bank-account) | No. ile eşleşir; Bal. Account Type = Bank Account iken |
 | `Bal. Account No.` | [`Fixed Asset`](13-duran-varlik.md#fixed-asset) | No. ile eşleşir; Bal. Account Type = Fixed Asset iken |
+| `Transaction No.` | [`G/L Transaction`](01-finans.md#gl-transaction) | No. ile eşleşir |
 | `No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
 | `Closed by Currency Code` | [`Currency`](01-finans.md#currency) | Code ile eşleşir |
 | `IC Partner Code` | [`IC Partner`](19-sirketler-arasi.md#ic-partner) | Code ile eşleşir |
@@ -416,7 +446,9 @@ Satıcı hareketlerinin ayrıntısı: ilk tutar, kapama, kur farkı, iskonto
 | `Vendor Ledger Entry No.` | [`Vendor Ledger Entry`](#vendor-ledger-entry) | Entry No. ile eşleşir |
 | `Vendor No.` | [`Vendor`](#vendor) | No. ile eşleşir |
 | `Currency Code` | [`Currency`](01-finans.md#currency) | Code ile eşleşir |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Source Code` | [`Source Code`](20-genel.md#source-code) | Code ile eşleşir |
+| `Transaction No.` | [`G/L Transaction`](01-finans.md#gl-transaction) | No. ile eşleşir |
 | `Reason Code` | [`Reason Code`](20-genel.md#reason-code) | Code ile eşleşir |
 | `Initial Entry Global Dim. 1` | [`Dimension Value`](01-finans.md#dimension-value) | Code ile eşleşir; Global Dimension No. = 1 |
 | `Initial Entry Global Dim. 2` | [`Dimension Value`](01-finans.md#dimension-value) | Code ile eşleşir; Global Dimension No. = 2 |
@@ -655,7 +687,7 @@ Yeni satıcı açarken kullanılan şablonlar
 
 > Tablo numarası 1383. SQL adı: Business Central'da `[ŞİRKET ADI$Vendor Templ_$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Vendor Templ_]`.
 
-> Base Application uygulamasının eklediği alanlar: `Receive E-Document To`. SQL'de sütun adının sonuna `$437dbf0e-84ff-417a-965d-ed2bb9650972` eklenir.
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: E-Document Core `$e1d97edc-c239-46b4-8d84-6368bdf67c8b`; Intrastat Core `$70912191-3c4c-49fc-a1de-bc6ea1ac9da6`; Withholding Tax `$c31ee575-3fc7-4388-98ee-d75aa2fc5f87`.
 
 **Birincil anahtar:** `Code`
 
@@ -725,7 +757,11 @@ Yeni satıcı açarken kullanılan şablonlar
 | `Validate EU Vat Reg. No.` | Boolean |  | AB vergi numarasını doğrula | 7602 |
 | `Copy Buy-from Add. to Qte From` | Enum |  | Tekliflerde satıcı adresi nereden kopyalansın (0 Şirket, 1 Kişi) | 7603 |
 | `Over-Receipt Code` | Code | 20 | Fazla teslim alma kodu | 8510 |
-| `Receive E-Document To` | Enum |  | Gelen e-belge neye dönüşsün | 6101 |
+| `Receive E-Document To` | Enum |  | Gelen e-belge neye dönüşsün; E-Document Core eklentisi | 6101 |
+| `Default Trans. Type` | Code | 10 | Varsayılan işlem türü (Intrastat); Intrastat Core eklentisi | 4810 |
+| `Default Trans. Type - Return` | Code | 10 | İadede varsayılan işlem türü (Intrastat); Intrastat Core eklentisi | 4811 |
+| `Def. Transport Method` | Code | 10 | Varsayılan taşıma yöntemi; Intrastat Core eklentisi | 4812 |
+| `Wthldg. Tax Bus. Post. Group` | Code | 20 | Stopaj iş muhasebe grubu; Withholding Tax eklentisi | 6784 |
 
 **İlişkiler**
 
@@ -756,3 +792,7 @@ Yeni satıcı açarken kullanılan şablonlar
 | `Base Calendar Code` | [`Base Calendar`](20-genel.md#base-calendar) | Code ile eşleşir |
 | `Document Sending Profile` | [`Document Sending Profile`](20-genel.md#document-sending-profile) | Code ile eşleşir |
 | `Over-Receipt Code` | [`Over-Receipt Code`](06-satinalma.md#over-receipt-code) | Code ile eşleşir |
+| `Default Trans. Type` | [`Transaction Type`](20-genel.md#transaction-type) | Code ile eşleşir |
+| `Default Trans. Type - Return` | [`Transaction Type`](20-genel.md#transaction-type) | Code ile eşleşir |
+| `Def. Transport Method` | [`Transport Method`](20-genel.md#transport-method) | Code ile eşleşir |
+| `Wthldg. Tax Bus. Post. Group` | [`Wthldg. Tax Bus. Post. Group`](29-diger-eklentiler.md#wthldg-tax-bus-post-group) | Code ile eşleşir |

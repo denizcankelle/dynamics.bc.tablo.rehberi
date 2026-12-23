@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Bank Acc. Reconciliation Line tablosu: Açık banka mutabakatı satırları (ekstre satırları) | Business Central</title>
-<meta name="description" content="Business Central Bank Acc. Reconciliation Line tablosu: Açık banka mutabakatı satırları (ekstre satırları). 33 alanın Türkçe açıklaması ve tipi: Bank Account No., Statement No., Statement Line No., Document No., Transaction Date, Description.">
+<meta name="description" content="Business Central Bank Acc. Reconciliation Line tablosu: Açık banka mutabakatı satırları (ekstre satırları). 35 alanın Türkçe açıklaması ve tipi: Bank Account No., Statement No., Statement Line No., Document No., Transaction Date, Description.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Bank_Acc_Reconciliation_Line.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,6 +16,7 @@
 <h1><code>Bank Acc. Reconciliation Line</code> tablosu</h1>
 <p>Açık banka mutabakatı satırları (ekstre satırları). Business Central veritabanında, Banka ve Ödeme modülünde yer alır.</p>
 <p class="not">Tablo numarası 274. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Bank Acc_ Reconciliation Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Bank Acc_ Reconciliation Line]</code>.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Expense Agent <code>$66efe10c-8033-403b-a86d-77c0887178ba</code>.</p>
 <p>Birincil anahtar: <code>Statement Type, Bank Account No., Statement No., Statement Line No.</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -52,6 +53,8 @@
 <tr><td><code>Parent Line No.</code></td><td>Üst satır numarası</td><td>Integer</td></tr>
 <tr><td><code>Transaction ID</code></td><td>Banka işlem numarası</td><td>Text (50)</td></tr>
 <tr><td><code>Dimension Set ID</code></td><td>Boyut kümesi numarası</td><td>Integer</td></tr>
+<tr><td><code>EA Corp Card Trans Entry No.</code></td><td>Kart işleminin kayıt numarası; Expense Agent eklentisi</td><td>Integer</td></tr>
+<tr><td><code>EA Posted Exp. Report No.</code></td><td>Kaydedilmiş masraf raporu numarası; Expense Agent eklentisi</td><td>Code (20)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -68,6 +71,8 @@
 <tr><td><code>Shortcut Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 1</td></tr>
 <tr><td><code>Shortcut Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 2</td></tr>
 <tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Dimension Set ID ile eşleşir</td></tr>
+<tr><td><code>EA Corp Card Trans Entry No.</code></td><td><a href="EA_Corp_Card_Trans.html"><code>EA Corp Card Trans</code></a></td><td>Entry No. ile eşleşir</td></tr>
+<tr><td><code>EA Posted Exp. Report No.</code></td><td><a href="Posted_Expense_Report_Header.html"><code>Posted Expense Report Header</code></a></td><td>No. ile eşleşir</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
 <p><a href="Bank_Account_Ledger_Entry.html"><code>Bank Account Ledger Entry</code></a>, <a href="Check_Ledger_Entry.html"><code>Check Ledger Entry</code></a></p>

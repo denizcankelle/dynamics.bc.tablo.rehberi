@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>FA Reclass. Journal Line tablosu: Duran varlık yeniden sınıflama günlüğü satırları | Business Central</title>
-<meta name="description" content="Business Central FA Reclass. Journal Line tablosu: Duran varlık yeniden sınıflama günlüğü satırları. 22 alanın Türkçe açıklaması ve tipi: Journal Template Name, Journal Batch Name, Line No., FA No., New FA No., FA Posting Date.">
+<meta name="description" content="Business Central FA Reclass. Journal Line tablosu: Duran varlık yeniden sınıflama günlüğü satırları. 25 alanın Türkçe açıklaması ve tipi: Journal Template Name, Journal Batch Name, Line No., FA No., New FA No., FA Posting Date.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/FA_Reclass_Journal_Line.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,6 +16,7 @@
 <h1><code>FA Reclass. Journal Line</code> tablosu</h1>
 <p>Duran varlık yeniden sınıflama günlüğü satırları. Business Central veritabanında, Duran Varlık modülünde yer alır.</p>
 <p class="not">Tablo numarası 5624. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$FA Reclass_ Journal Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$FA Reclass_ Journal Line]</code>.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Sustainability <code>$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af</code>.</p>
 <p>Birincil anahtar: <code>Journal Template Name, Journal Batch Name, Line No.</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -41,12 +42,19 @@
 <tr><td><code>Document No.</code></td><td>Belge numarası</td><td>Code (20)</td></tr>
 <tr><td><code>Calc. DB1 Depr. Amount</code></td><td>Azalan bakiyeler tutarını hesapla</td><td>Boolean</td></tr>
 <tr><td><code>Reclass. Derogatory</code></td><td>İstisnai amortismanı yeniden sınıfla</td><td>Boolean</td></tr>
+<tr><td><code>Sust. Account No.</code></td><td>Sürdürülebilirlik hesabı numarası; Sustainability eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>New Sust. Account No.</code></td><td>Yeni sürdürülebilirlik hesabı numarası; Sustainability eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Reclassify CO2e %</code></td><td>Yeniden sınıflanacak CO2 eşdeğeri yüzdesi; Sustainability eklentisi</td><td>Decimal</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Journal Template Name</code></td><td><a href="FA_Reclass_Journal_Template.html"><code>FA Reclass. Journal Template</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>Journal Batch Name</code></td><td><a href="FA_Reclass_Journal_Batch.html"><code>FA Reclass. Journal Batch</code></a></td><td>Name ile eşleşir; Journal Template Name = Journal Template Name</td></tr>
 <tr><td><code>FA No.</code></td><td><a href="Fixed_Asset.html"><code>Fixed Asset</code></a></td><td>No. ile eşleşir</td></tr>
 <tr><td><code>New FA No.</code></td><td><a href="Fixed_Asset.html"><code>Fixed Asset</code></a></td><td>No. ile eşleşir</td></tr>
 <tr><td><code>Depreciation Book Code</code></td><td><a href="Depreciation_Book.html"><code>Depreciation Book</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Sust. Account No.</code></td><td><a href="Sustainability_Account.html"><code>Sustainability Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>New Sust. Account No.</code></td><td><a href="Sustainability_Account.html"><code>Sustainability Account</code></a></td><td>No. ile eşleşir</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/13-duran-varlik.md#fa-reclass-journal-line">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

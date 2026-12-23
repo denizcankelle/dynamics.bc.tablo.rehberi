@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Document Attachment tablosu: Kart ve belgelere eklenen dosyalar | Business Central</title>
-<meta name="description" content="Business Central Document Attachment tablosu: Kart ve belgelere eklenen dosyalar. 19 alanın Türkçe açıklaması ve tipi: ID, Table ID, No., Attached Date, File Name, File Type.">
+<meta name="description" content="Business Central Document Attachment tablosu: Kart ve belgelere eklenen dosyalar. 21 alanın Türkçe açıklaması ve tipi: ID, Table ID, No., Attached Date, File Name, File Type.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Document_Attachment.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -12,11 +12,11 @@
 </head>
 <body>
 <main>
-<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m20">Sistem, Onay ve Entegrasyon</a></nav>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m20">Sistem ve Onay</a></nav>
 <h1><code>Document Attachment</code> tablosu</h1>
-<p>Kart ve belgelere eklenen dosyalar. Business Central veritabanında, Sistem, Onay ve Entegrasyon modülünde yer alır.</p>
+<p>Kart ve belgelere eklenen dosyalar. Business Central veritabanında, Sistem ve Onay modülünde yer alır.</p>
 <p class="not">Tablo numarası 1173. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Document Attachment$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Document Attachment]</code>.</p>
-<p class="not">Base Application uygulamasının eklediği alanlar: <code>E-Document Attachment</code>, <code>E-Document Entry No.</code>. SQL&#x27;de sütun adının sonuna <code>$437dbf0e-84ff-417a-965d-ed2bb9650972</code> eklenir.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: E-Document Core <code>$e1d97edc-c239-46b4-8d84-6368bdf67c8b</code>; Expense Agent <code>$66efe10c-8033-403b-a86d-77c0887178ba</code>.</p>
 <p>Birincil anahtar: <code>Table ID, No., Document Type, Line No., ID</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -32,16 +32,20 @@
 <tr><td><code>User</code></td><td>Kullanıcı; FlowField, SQL&#x27;de yok, kaynağı User</td><td>Code (50)</td></tr>
 <tr><td><code>Document Flow Purchase</code></td><td>Satınalma belgelerine taşınsın</td><td>Boolean</td></tr>
 <tr><td><code>Document Flow Sales</code></td><td>Satış belgelerine taşınsın</td><td>Boolean</td></tr>
-<tr><td><code>Document Type</code></td><td>Belge türü</td><td>Enum</td></tr>
+<tr><td><code>Document Type</code></td><td>Belge türü (0 Teklif, 1 Sipariş, 2 Fatura, 3 Alacak dekontu, 4 Çerçeve sipariş, 5 İade siparişi, 6 KDV beyanı gönderimi, 7 KDV beyanı yanıtı, 20 Servis sözleşmesi teklifi, 21 Servis sözleşmesi, 61 Benzetim üretim emri, 62 Planlı üretim emri, 63 Kesin planlı üretim emri, 64 Serbest üretim emri, 65 Tamamlanmış üretim emri, 6900 Giderler)</td><td>Enum</td></tr>
 <tr><td><code>Line No.</code></td><td>Satır numarası</td><td>Integer</td></tr>
-<tr><td><code>VAT Report Config. Code</code></td><td>KDV raporu yapılandırma kodu (0 AB satış listesi, 1 KDV beyannamesi, 2 Intrastat raporu)</td><td>Enum</td></tr>
+<tr><td><code>VAT Report Config. Code</code></td><td>KDV raporu yapılandırma kodu (0 AB satış listesi, 1 KDV beyannamesi, 2 Intrastat raporu, 5010 Hizmet beyanı)</td><td>Enum</td></tr>
 <tr><td><code>Document Flow Service</code></td><td>Servis belgelerine taşınsın</td><td>Boolean</td></tr>
 <tr><td><code>Document Flow Production</code></td><td>Üretim belgelerine taşınsın</td><td>Boolean</td></tr>
-<tr><td><code>E-Document Attachment</code></td><td>E-belge eki</td><td>Boolean</td></tr>
-<tr><td><code>E-Document Entry No.</code></td><td>E-belge kayıt numarası</td><td>Integer</td></tr>
+<tr><td><code>E-Document Attachment</code></td><td>E-belge eki; E-Document Core eklentisi</td><td>Boolean</td></tr>
+<tr><td><code>E-Document Entry No.</code></td><td>E-belge kayıt numarası; E-Document Core eklentisi</td><td>Integer</td></tr>
+<tr><td><code>No Receipt Declaration</code></td><td>Fişsiz masraf beyanı; Expense Agent eklentisi</td><td>Boolean</td></tr>
+<tr><td><code>System Generated</code></td><td>Sistem oluşturdu; Expense Agent eklentisi</td><td>Boolean</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Attached By</code></td><td><a href="User.html"><code>User</code></a></td><td>User Security ID ile eşleşir</td></tr>
+<tr><td><code>VAT Report Config. Code</code></td><td><a href="VAT_Reports_Configuration.html"><code>VAT Reports Configuration</code></a></td><td>VAT Report Type ile eşleşir</td></tr>
 <tr><td><code>E-Document Entry No.</code></td><td><a href="E_Document.html"><code>E-Document</code></a></td><td>Entry No ile eşleşir</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/21-sistem.md#document-attachment">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>

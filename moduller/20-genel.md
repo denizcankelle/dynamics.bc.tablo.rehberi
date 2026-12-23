@@ -1,10 +1,10 @@
 # Genel Tanımlar ve Kurulum Modülü
 
-[← Ana sayfa](../README.md) · 35 tablo
+[← Ana sayfa](../README.md) · 48 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`Company Information`](#company-information) | Şirket bilgileri (tek satır) | 62 |
+| [`Company Information`](#company-information) | Şirket bilgileri (tek satır) | 65 |
 | [`Country/Region`](#countryregion) | Ülkeler ve bölgeler | 11 |
 | [`Post Code`](#post-code) | Posta kodları ve il/ilçe | 6 |
 | [`Territory`](#territory) | Satış bölgeleri | 2 |
@@ -18,7 +18,7 @@
 | [`No. Series Line`](#no-series-line) | Numara serilerinin aralıkları ve son kullanılan numara | 14 |
 | [`No. Series Relationship`](#no-series-relationship) | Birbirinin yerine seçilebilen numara serileri | 4 |
 | [`Source Code`](#source-code) | Kaynak kodları: kaydın hangi işlemden geldiği | 2 |
-| [`Source Code Setup`](#source-code-setup) | İşlemlere göre kaynak kodu ayarları (tek satır) | 53 |
+| [`Source Code Setup`](#source-code-setup) | İşlemlere göre kaynak kodu ayarları (tek satır) | 86 |
 | [`Reason Code`](#reason-code) | Neden kodları | 4 |
 | [`Return Reason`](#return-reason) | İade nedenleri | 4 |
 | [`Standard Text`](#standard-text) | Belge satırlarında kullanılan standart metinler | 2 |
@@ -27,18 +27,31 @@
 | [`Comment Line`](#comment-line) | Kartların yorumları (müşteri, satıcı, stok, hesap) | 6 |
 | [`Shipment Method`](#shipment-method) | Teslim şekilleri | 3 |
 | [`Shipment Method Translation`](#shipment-method-translation) | Teslim şekli açıklamalarının çevirileri | 3 |
-| [`Shipping Agent`](#shipping-agent) | Nakliyeciler | 4 |
+| [`Shipping Agent`](#shipping-agent) | Nakliyeciler | 5 |
 | [`Shipping Agent Services`](#shipping-agent-services) | Nakliyecilerin hizmetleri ve süreleri | 5 |
 | [`Base Calendar`](#base-calendar) | Temel takvimler | 3 |
 | [`Base Calendar Change`](#base-calendar-change) | Temel takvimin çalışılmayan günleri | 6 |
 | [`Customized Calendar Change`](#customized-calendar-change) | Müşteri, satıcı ve lokasyona özel takvim değişiklikleri | 10 |
 | [`Rounding Method`](#rounding-method) | Yuvarlama yöntemleri | 6 |
-| [`Report Selections`](#report-selections) | Belge türüne göre kullanılacak raporlar | 13 |
-| [`Custom Report Selection`](#custom-report-selection) | Müşteri ve satıcıya özel rapor seçimleri | 16 |
+| [`Report Selections`](#report-selections) | Belge türüne göre kullanılacak raporlar | 18 |
+| [`Custom Report Selection`](#custom-report-selection) | Müşteri ve satıcıya özel rapor seçimleri | 20 |
 | [`Document Sending Profile`](#document-sending-profile) | Belge gönderme profilleri (yazıcı, e-posta, elektronik belge) | 16 |
 | [`Electronic Document Format`](#electronic-document-format) | Elektronik belge biçimleri | 7 |
 | [`Certificate of Supply`](#certificate-of-supply) | AB teslim belgeleri | 12 |
 | [`Printer Selection`](#printer-selection) | Kullanıcı ve rapora göre yazıcı seçimi | 4 |
+| [`Country/Region Translation`](#countryregion-translation) | Ülke/bölge adlarının çevirileri | 3 |
+| [`Custom Address Format`](#custom-address-format) | Ülkeye özel adres biçimleri | 5 |
+| [`Custom Address Format Line`](#custom-address-format-line) | Ülkeye özel adres biçiminin alanları | 6 |
+| [`Postcode Service Config`](#postcode-service-config) | Posta kodu hizmeti ayarı | 2 |
+| [`No. Series Tenant`](#no-series-tenant) | Şirketten bağımsız numara serileri | 3 |
+| [`Custom Report Layout`](#custom-report-layout) | Kullanıcının oluşturduğu rapor düzenleri | 14 |
+| [`Report Layout Selection`](#report-layout-selection) | Raporun kullanacağı düzen | 7 |
+| [`Report List Translation`](#report-list-translation) | Rapor listesi adlarının çevirileri | 5 |
+| [`Customized Calendar Entry`](#customized-calendar-entry) | Özelleştirilmiş takvimin günleri | 7 |
+| [`Online Map Setup`](#online-map-setup) | Çevrimiçi harita ayarı | 5 |
+| [`Online Map Parameter Setup`](#online-map-parameter-setup) | Çevrimiçi harita hizmetinin adres parametreleri | 9 |
+| [`Comment Line Archive`](#comment-line-archive) | Arşivlenen kart yorumları | 7 |
+| [`Geolocation`](#geolocation) | Harita için saklanan enlem ve boylamlar | 3 |
 
 ## Company Information
 
@@ -46,9 +59,7 @@
 
 > Tablo numarası 79. SQL adı: Business Central'da `[ŞİRKET ADI$Company Information$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Company Information]`.
 
-> Base Application uygulamasının eklediği alanlar: `Use Reg. No. in E-Document`. SQL'de sütun adının sonuna `$437dbf0e-84ff-417a-965d-ed2bb9650972` eklenir.
-
-> Tablodaki 64 alandan öne çıkan 62 alan listelenir.
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: E-Document Core `$e1d97edc-c239-46b4-8d84-6368bdf67c8b`; Withholding Tax `$c31ee575-3fc7-4388-98ee-d75aa2fc5f87`.
 
 **Birincil anahtar:** `Primary Key`
 
@@ -97,7 +108,7 @@
 | `Industrial Classification` | Text | 30 | Sanayi sınıflaması | 40 |
 | `System Indicator` | Option |  | Sistem göstergesi (0 Yok, 1 Özel) | 46 |
 | `Custom System Indicator Text` | Text | 250 | Sistem göstergesinin özel metni | 47 |
-| `System Indicator Style` | Option |  | Sistem göstergesinin rengi | 48 |
+| `System Indicator Style` | Option |  | Sistem göstergesinin rengi (0 Standart, 1 1. renk, 2 2. renk, 3 3. renk, 4 4. renk, 5 5. renk, 6 6. renk, 7 7. renk, 8 8. renk, 9 9. renk) | 48 |
 | `Allow Blank Payment Info.` | Boolean |  | Boş ödeme bilgisine izin ver | 50 |
 | `Contact Person` | Text | 50 | İlgili kişi | 51 |
 | `Ship-to Phone No.` | Text | 30 | Sevk adresi: telefon | 52 |
@@ -117,7 +128,10 @@
 | `Check-Avail. Time Bucket` | Enum |  | Kullanılabilirlik denetimi zaman dilimi (0 Gün, 1 Hafta, 2 Ay, 3 Çeyrek, 4 Yıl, 5 Muhasebe dönemi) | 5792 |
 | `Base Calendar Code` | Code | 10 | Temel takvim kodu | 7600 |
 | `Cal. Convergence Time Frame` | DateFormula |  | Takvim yakınsama süresi | 7601 |
-| `Use Reg. No. in E-Document` | Boolean |  | E-belgede sicil numarasını kullan | 6101 |
+| `Power BI Workspace Id` | Guid |  | Power BI çalışma alanı kimliği | 7610 |
+| `Power BI Workspace Name` | Text | 200 | Power BI çalışma alanı adı | 7611 |
+| `Use Reg. No. in E-Document` | Boolean |  | E-belgede sicil numarasını kullan; E-Document Core eklentisi | 6101 |
+| `Withholding Tax Reg. ID` | Text | 30 | Stopaj sicil numarası; Withholding Tax eklentisi | 6784 |
 
 **İlişkiler**
 
@@ -336,7 +350,7 @@ Numara serilerinin aralıkları ve son kullanılan numara
 | `Last Date Used` | Date |  | Son kullanım tarihi | 10 |
 | `Sequence Name` | Code | 40 | SQL sıra nesnesinin adı | 12 |
 | `Starting Sequence No.` | BigInteger |  | Sıranın başlangıç değeri | 13 |
-| `Implementation` | Enum |  | Kullanılan uygulama | 14 |
+| `Implementation` | Enum |  | Kullanılan uygulama (0 Normal, 1 SQL dizisi (sequence)) | 14 |
 | `Temp Current Sequence No.` | BigInteger |  | Geçici güncel sıra numarası | 15 |
 
 **İlişkiler**
@@ -392,7 +406,7 @@ Kaynak kodları: kaydın hangi işlemden geldiği
 
 > Base Application uygulamasının eklediği alanlar: `Primary Key` dışındaki alanların çoğu. SQL'de sütun adının sonuna `$437dbf0e-84ff-417a-965d-ed2bb9650972` eklenir.
 
-> Tablodaki 83 alandan öne çıkan 53 alan listelenir.
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Subscription Billing `$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c`; Expense Agent `$66efe10c-8033-403b-a86d-77c0887178ba`; Bank Deposits `$7a129d06-5fd6-4fb6-b82b-0bf539c779d0`.
 
 **Birincil anahtar:** `Primary Key`
 
@@ -420,18 +434,42 @@ Kaynak kodları: kaydın hangi işlemden geldiği
 | `Sales Entry Application` | Code | 10 | Müşteri hareketi kapama | 21 |
 | `Purchase Entry Application` | Code | 10 | Satıcı hareketi kapama | 22 |
 | `VAT Settlement` | Code | 10 | KDV mahsubu | 23 |
+| `Compress G/L` | Code | 10 | Muhasebe kayıtlarını sıkıştırma | 24 |
+| `Compress VAT Entries` | Code | 10 | KDV hareketlerini sıkıştırma | 25 |
+| `Compress Cust. Ledger` | Code | 10 | Müşteri hareketlerini sıkıştırma | 26 |
+| `Compress Vend. Ledger` | Code | 10 | Satıcı hareketlerini sıkıştırma | 27 |
+| `Compress Item Ledger` | Code | 10 | Stok hareketlerini sıkıştırma | 28 |
+| `Compress Res. Ledger` | Code | 10 | Kaynak hareketlerini sıkıştırma | 31 |
+| `Compress Job Ledger` | Code | 10 | Proje hareketlerini sıkıştırma | 32 |
 | `Item Reclass. Journal` | Code | 10 | Stok yeniden sınıflama günlüğü | 33 |
 | `Phys. Inventory Journal` | Code | 10 | Sayım günlüğü | 34 |
+| `Compress Bank Acc. Ledger` | Code | 10 | Banka hareketlerini sıkıştırma | 35 |
+| `Compress Check Ledger` | Code | 10 | Çek hareketlerini sıkıştırma | 36 |
 | `Financially Voided Check` | Code | 10 | Mali iptali yapılan çek | 37 |
 | `Finance Charge Memo` | Code | 10 | Gecikme faizi belgesi | 38 |
 | `Reminder` | Code | 10 | İhtar | 39 |
 | `Deleted Document` | Code | 10 | Silinen belge | 40 |
+| `Adjust Add. Reporting Currency` | Code | 10 | Ek raporlama para birimini düzeltme | 41 |
+| `Trans. Bank Rec. to Gen. Jnl.` | Code | 10 | Banka mutabakatını genel günlüğe aktarma | 42 |
 | `IC General Journal` | Code | 10 | Şirketler arası genel günlük | 43 |
+| `Unapplied Empl. Entry Appln.` | Code | 10 | Çalışan kapamasını geri alma | 44 |
 | `Unapplied Sales Entry Appln.` | Code | 10 | Müşteri kapamasını geri alma | 45 |
 | `Unapplied Purch. Entry Appln.` | Code | 10 | Satıcı kapamasını geri alma | 46 |
 | `Reversal` | Code | 10 | Ters kayıt | 47 |
+| `Employee Entry Application` | Code | 10 | Çalışan hareketi kapama | 48 |
 | `Payment Reconciliation Journal` | Code | 10 | Ödeme mutabakatı günlüğü | 49 |
+| `G/L Currency Revaluation` | Code | 10 | Ana hesap kur değerlemesi | 50 |
+| `Cash Flow Worksheet` | Code | 10 | Nakit akışı çalışma sayfası | 840 |
 | `Assembly` | Code | 10 | Montaj | 900 |
+| `Job G/L Journal` | Code | 10 | Proje muhasebe günlüğü | 1000 |
+| `Job G/L WIP` | Code | 10 | Proje devam eden iş muhasebesi | 1001 |
+| `G/L Entry to CA` | Code | 10 | Muhasebeden maliyet muhasebesine aktarma | 1100 |
+| `Cost Journal` | Code | 10 | Maliyet günlüğü | 1102 |
+| `Cost Allocation` | Code | 10 | Maliyet dağıtımı | 1104 |
+| `Transfer Budget to Actual` | Code | 10 | Bütçeyi gerçekleşene aktarma | 1105 |
+| `General Deferral` | Code | 10 | Genel erteleme | 1700 |
+| `Sales Deferral` | Code | 10 | Satış ertelemesi | 1701 |
+| `Purchase Deferral` | Code | 10 | Alış ertelemesi | 1702 |
 | `Consumption Journal` | Code | 10 | Sarf günlüğü | 5400 |
 | `Output Journal` | Code | 10 | Çıktı günlüğü | 5402 |
 | `Flushing` | Code | 10 | Otomatik sarf | 5403 |
@@ -441,18 +479,27 @@ Kaynak kodları: kaydın hangi işlemden geldiği
 | `Fixed Asset Journal` | Code | 10 | Duran varlık günlüğü | 5600 |
 | `Fixed Asset G/L Journal` | Code | 10 | Duran varlık muhasebe günlüğü | 5601 |
 | `Insurance Journal` | Code | 10 | Sigorta günlüğü | 5602 |
+| `Compress FA Ledger` | Code | 10 | Duran varlık hareketlerini sıkıştırma | 5603 |
+| `Compress Maintenance Ledger` | Code | 10 | Bakım hareketlerini sıkıştırma | 5604 |
+| `Compress Insurance Ledger` | Code | 10 | Sigorta hareketlerini sıkıştırma | 5605 |
 | `Transfer` | Code | 10 | Transfer | 5700 |
 | `Revaluation Journal` | Code | 10 | Yeniden değerleme günlüğü | 5800 |
 | `Adjust Cost` | Code | 10 | Maliyet düzeltme | 5801 |
 | `Invt. Receipt` | Code | 10 | Stok girişi | 5850 |
 | `Invt. Shipment` | Code | 10 | Stok çıkışı | 5851 |
 | `Phys. Invt. Orders` | Code | 10 | Sayım emirleri | 5875 |
+| `Compress Item Budget` | Code | 10 | Stok bütçesini sıkıştırma | 7139 |
 | `Whse. Item Journal` | Code | 10 | Depo stok günlüğü | 7300 |
 | `Whse. Phys. Invt. Journal` | Code | 10 | Depo sayım günlüğü | 7302 |
+| `Whse. Reclassification Journal` | Code | 10 | Depo yeniden sınıflama günlüğü | 7303 |
 | `Whse. Put-away` | Code | 10 | Depo yerleştirme | 7304 |
 | `Whse. Pick` | Code | 10 | Depo toplama | 7305 |
 | `Whse. Movement` | Code | 10 | Depo taşıma | 7306 |
+| `Compress Whse. Entries` | Code | 10 | Depo hareketlerini sıkıştırma | 7307 |
 | `Service Management` | Code | 10 | Servis yönetimi | 5900 |
+| `Sub. Contr. Deferrals Release` | Code | 10 | Abonelik ertelemelerini çözme kaynağı; Subscription Billing eklentisi | 8051 |
+| `Expense` | Code | 10 | Masraf; Expense Agent eklentisi | 6500 |
+| `Bank Deposit` | Code | 10 | Banka yatırma; Bank Deposits eklentisi | 1690 |
 
 **İlişkiler**
 
@@ -477,18 +524,42 @@ Kaynak kodları: kaydın hangi işlemden geldiği
 | `Sales Entry Application` | [`Source Code`](#source-code) | Code ile eşleşir |
 | `Purchase Entry Application` | [`Source Code`](#source-code) | Code ile eşleşir |
 | `VAT Settlement` | [`Source Code`](#source-code) | Code ile eşleşir |
+| `Compress G/L` | [`Source Code`](#source-code) | Code ile eşleşir |
+| `Compress VAT Entries` | [`Source Code`](#source-code) | Code ile eşleşir |
+| `Compress Cust. Ledger` | [`Source Code`](#source-code) | Code ile eşleşir |
+| `Compress Vend. Ledger` | [`Source Code`](#source-code) | Code ile eşleşir |
+| `Compress Item Ledger` | [`Source Code`](#source-code) | Code ile eşleşir |
+| `Compress Res. Ledger` | [`Source Code`](#source-code) | Code ile eşleşir |
+| `Compress Job Ledger` | [`Source Code`](#source-code) | Code ile eşleşir |
 | `Item Reclass. Journal` | [`Source Code`](#source-code) | Code ile eşleşir |
 | `Phys. Inventory Journal` | [`Source Code`](#source-code) | Code ile eşleşir |
+| `Compress Bank Acc. Ledger` | [`Source Code`](#source-code) | Code ile eşleşir |
+| `Compress Check Ledger` | [`Source Code`](#source-code) | Code ile eşleşir |
 | `Financially Voided Check` | [`Source Code`](#source-code) | Code ile eşleşir |
 | `Finance Charge Memo` | [`Source Code`](#source-code) | Code ile eşleşir |
 | `Reminder` | [`Source Code`](#source-code) | Code ile eşleşir |
 | `Deleted Document` | [`Source Code`](#source-code) | Code ile eşleşir |
+| `Adjust Add. Reporting Currency` | [`Source Code`](#source-code) | Code ile eşleşir |
+| `Trans. Bank Rec. to Gen. Jnl.` | [`Source Code`](#source-code) | Code ile eşleşir |
 | `IC General Journal` | [`Source Code`](#source-code) | Code ile eşleşir |
+| `Unapplied Empl. Entry Appln.` | [`Source Code`](#source-code) | Code ile eşleşir |
 | `Unapplied Sales Entry Appln.` | [`Source Code`](#source-code) | Code ile eşleşir |
 | `Unapplied Purch. Entry Appln.` | [`Source Code`](#source-code) | Code ile eşleşir |
 | `Reversal` | [`Source Code`](#source-code) | Code ile eşleşir |
+| `Employee Entry Application` | [`Source Code`](#source-code) | Code ile eşleşir |
 | `Payment Reconciliation Journal` | [`Source Code`](#source-code) | Code ile eşleşir |
+| `G/L Currency Revaluation` | [`Source Code`](#source-code) | Code ile eşleşir |
+| `Cash Flow Worksheet` | [`Source Code`](#source-code) | Code ile eşleşir |
 | `Assembly` | [`Source Code`](#source-code) | Code ile eşleşir |
+| `Job G/L Journal` | [`Source Code`](#source-code) | Code ile eşleşir |
+| `Job G/L WIP` | [`Source Code`](#source-code) | Code ile eşleşir |
+| `G/L Entry to CA` | [`Source Code`](#source-code) | Code ile eşleşir |
+| `Cost Journal` | [`Source Code`](#source-code) | Code ile eşleşir |
+| `Cost Allocation` | [`Source Code`](#source-code) | Code ile eşleşir |
+| `Transfer Budget to Actual` | [`Source Code`](#source-code) | Code ile eşleşir |
+| `General Deferral` | [`Source Code`](#source-code) | Code ile eşleşir |
+| `Sales Deferral` | [`Source Code`](#source-code) | Code ile eşleşir |
+| `Purchase Deferral` | [`Source Code`](#source-code) | Code ile eşleşir |
 | `Consumption Journal` | [`Source Code`](#source-code) | Code ile eşleşir |
 | `Output Journal` | [`Source Code`](#source-code) | Code ile eşleşir |
 | `Flushing` | [`Source Code`](#source-code) | Code ile eşleşir |
@@ -498,18 +569,27 @@ Kaynak kodları: kaydın hangi işlemden geldiği
 | `Fixed Asset Journal` | [`Source Code`](#source-code) | Code ile eşleşir |
 | `Fixed Asset G/L Journal` | [`Source Code`](#source-code) | Code ile eşleşir |
 | `Insurance Journal` | [`Source Code`](#source-code) | Code ile eşleşir |
+| `Compress FA Ledger` | [`Source Code`](#source-code) | Code ile eşleşir |
+| `Compress Maintenance Ledger` | [`Source Code`](#source-code) | Code ile eşleşir |
+| `Compress Insurance Ledger` | [`Source Code`](#source-code) | Code ile eşleşir |
 | `Transfer` | [`Source Code`](#source-code) | Code ile eşleşir |
 | `Revaluation Journal` | [`Source Code`](#source-code) | Code ile eşleşir |
 | `Adjust Cost` | [`Source Code`](#source-code) | Code ile eşleşir |
 | `Invt. Receipt` | [`Source Code`](#source-code) | Code ile eşleşir |
 | `Invt. Shipment` | [`Source Code`](#source-code) | Code ile eşleşir |
 | `Phys. Invt. Orders` | [`Source Code`](#source-code) | Code ile eşleşir |
+| `Compress Item Budget` | [`Source Code`](#source-code) | Code ile eşleşir |
 | `Whse. Item Journal` | [`Source Code`](#source-code) | Code ile eşleşir |
 | `Whse. Phys. Invt. Journal` | [`Source Code`](#source-code) | Code ile eşleşir |
+| `Whse. Reclassification Journal` | [`Source Code`](#source-code) | Code ile eşleşir |
 | `Whse. Put-away` | [`Source Code`](#source-code) | Code ile eşleşir |
 | `Whse. Pick` | [`Source Code`](#source-code) | Code ile eşleşir |
 | `Whse. Movement` | [`Source Code`](#source-code) | Code ile eşleşir |
+| `Compress Whse. Entries` | [`Source Code`](#source-code) | Code ile eşleşir |
 | `Service Management` | [`Source Code`](#source-code) | Code ile eşleşir |
+| `Sub. Contr. Deferrals Release` | [`Source Code`](#source-code) | Code ile eşleşir |
+| `Expense` | [`Source Code`](#source-code) | Code ile eşleşir |
+| `Bank Deposit` | [`Source Code`](#source-code) | Code ile eşleşir |
 
 ## Reason Code
 
@@ -667,7 +747,7 @@ Kartların yorumları (müşteri, satıcı, stok, hesap)
 
 | Alan | Tip | Uzunluk | Açıklama | No |
 |---|---|---|---|---|
-| `Table Name` | Enum |  | Tablo adı | 1 |
+| `Table Name` | Enum |  | Tablo adı (0 Ana hesap, 1 Müşteri, 2 Satıcı, 3 Stok, 4 Kaynak, 5 Proje, 7 Kaynak grubu, 8 Banka hesabı, 9 Kampanya, 10 Duran varlık, 11 Sigorta, 12 Katalog stoku, 13 Şirketler arası ortak, 23 Satıcı anlaşması, 24 Müşteri anlaşması, 6210 Sürdürülebilirlik hesabı) | 1 |
 | `No.` | Code | 20 | Numara | 2 |
 | `Line No.` | Integer |  | Satır numarası | 3 |
 | `Date` | Date |  | Tarih | 4 |
@@ -736,6 +816,8 @@ Nakliyeciler
 
 > Tablo numarası 291. SQL adı: Business Central'da `[ŞİRKET ADI$Shipping Agent$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Shipping Agent]`.
 
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Shopify Connector `$ec255f57-31d0-4ca2-b751-f2fa7c745abb`.
+
 **Birincil anahtar:** `Code`
 
 **Alanlar**
@@ -746,6 +828,7 @@ Nakliyeciler
 | `Name` | Text | 50 | Ad | 2 |
 | `Internet Address` | Text | 250 | Takip sayfasının web adresi | 3 |
 | `Account No.` | Text | 30 | Hesap numarası | 4 |
+| `Shpfy Tracking Company` | Enum |  | Shopify kargo firması; Shopify Connector eklentisi | 30100 |
 
 ## Shipping Agent Services
 
@@ -867,8 +950,6 @@ Belge türüne göre kullanılacak raporlar
 
 > Tablo numarası 77. SQL adı: Business Central'da `[ŞİRKET ADI$Report Selections$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Report Selections]`.
 
-> Tablodaki 18 alandan öne çıkan 13 alan listelenir.
-
 **Birincil anahtar:** `Usage`, `Sequence`
 
 **Alanlar**
@@ -884,18 +965,28 @@ Belge türüne göre kullanılacak raporlar
 | `Use for Email Body` | Boolean |  | E-posta gövdesi olarak kullan | 20 |
 | `Email Body Layout Code` | Code | 20 | E-posta gövdesi düzeni kodu | 21 |
 | `Email Body Layout Description` | Text | 250 | E-posta gövdesi düzeni açıklaması; FlowField, SQL'de yok, kaynağı Custom Report Layout | 22 |
-| `Email Body Layout Type` | Enum |  | E-posta gövdesi düzeni türü | 25 |
+| `Email Body Layout Type` | Enum |  | E-posta gövdesi düzeni türü (0 Özel rapor düzeni, 1 HTML düzeni) | 25 |
 | `Email Body Layout Name` | Text | 250 | E-posta gövdesi düzeni adı | 26 |
+| `Email Body Layout AppID` | Guid |  | E-posta gövdesi düzeninin uygulama kimliği | 27 |
+| `Email Body Layout Publisher` | Text | 250 | E-posta gövdesi düzeninin yayıncısı; FlowField, SQL'de yok, kaynağı Report Layout List | 28 |
+| `Email Body Layout Caption` | Text | 250 | E-posta gövdesi düzeninin başlığı; FlowField, SQL'de yok, kaynağı Report Layout List | 29 |
 | `Report Layout Name` | Text | 250 | Rapor düzeni adı | 30 |
+| `Report Layout AppID` | Guid |  | Rapor düzeninin uygulama kimliği | 31 |
 | `Report Layout Caption` | Text | 250 | Rapor düzeni başlığı; FlowField, SQL'de yok, kaynağı Report Layout List | 32 |
+| `Report Layout Publisher` | Text | 250 | Rapor düzeninin yayıncısı; FlowField, SQL'de yok, kaynağı Report Layout List | 33 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Custom Report Layout Code` | [`Custom Report Layout`](#custom-report-layout) | Code ile eşleşir; Code = Custom Report Layout Code |
+| `Email Body Layout Code` | [`Custom Report Layout`](#custom-report-layout) | Code ile eşleşir; Code = Email Body Layout Code; Report ID = Report ID; Email Body Layout Type = Custom Report Layout iken |
 
 ## Custom Report Selection
 
 Müşteri ve satıcıya özel rapor seçimleri
 
 > Tablo numarası 9657. SQL adı: Business Central'da `[ŞİRKET ADI$Custom Report Selection$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Custom Report Selection]`.
-
-> Tablodaki 20 alandan öne çıkan 16 alan listelenir.
 
 **Birincil anahtar:** `Source Type`, `Source No.`, `Usage`, `Sequence`
 
@@ -918,7 +1009,11 @@ Müşteri ve satıcıya özel rapor seçimleri
 | `Email Body Layout Description` | Text | 250 | E-posta gövdesi düzeni açıklaması; FlowField, SQL'de yok, kaynağı Custom Report Layout | 22 |
 | `Use Email from Contact` | Boolean |  | İlgili kişinin e-postasını kullan | 23 |
 | `Selected Contacts Filter` | Blob |  | Seçilen kişi sayısı süzgeci | 24 |
+| `Email Attachment Layout Name` | Text | 250 | E-posta eki düzeni adı | 25 |
+| `Email Attachment Layout AppID` | Guid |  | E-posta eki düzeninin uygulama kimliği | 26 |
 | `Email Body Layout Name` | Text | 250 | E-posta gövdesi düzeni adı | 27 |
+| `Email Body Layout AppID` | Guid |  | E-posta gövdesi düzeninin uygulama kimliği | 28 |
+| `Email Body Layout Caption` | Text | 250 | E-posta gövdesi düzeninin başlığı; FlowField, SQL'de yok, kaynağı Report Layout List | 29 |
 
 **İlişkiler**
 
@@ -926,6 +1021,8 @@ Müşteri ve satıcıya özel rapor seçimleri
 |---|---|---|
 | `Source No.` | [`Customer`](02-musteri.md#customer) | No. ile eşleşir; Source Type = 18 iken |
 | `Source No.` | [`Vendor`](03-satici.md#vendor) | No. ile eşleşir; Source Type = 23 iken |
+| `Custom Report Layout Code` | [`Custom Report Layout`](#custom-report-layout) | Code ile eşleşir; Code = Custom Report Layout Code |
+| `Email Body Layout Code` | [`Custom Report Layout`](#custom-report-layout) | Code ile eşleşir; Code = Email Body Layout Code; Report ID = Report ID |
 
 ## Document Sending Profile
 
@@ -933,7 +1030,7 @@ Belge gönderme profilleri (yazıcı, e-posta, elektronik belge)
 
 > Tablo numarası 60. SQL adı: Business Central'da `[ŞİRKET ADI$Document Sending Profile$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Document Sending Profile]`.
 
-> Base Application uygulamasının eklediği alanlar: `Electronic Service Flow`. SQL'de sütun adının sonuna `$437dbf0e-84ff-417a-965d-ed2bb9650972` eklenir.
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: E-Document Core `$e1d97edc-c239-46b4-8d84-6368bdf67c8b`.
 
 **Birincil anahtar:** `Code`
 
@@ -945,18 +1042,18 @@ Belge gönderme profilleri (yazıcı, e-posta, elektronik belge)
 | `Description` | Text | 100 | Açıklama | 2 |
 | `Printer` | Option |  | Yazıcı kullanımı (0 Hayır, 1 Evet (ayarları sor), 2 Evet (varsayılan ayarlarla)) | 10 |
 | `E-Mail` | Option |  | E-posta ile gönderme (0 Hayır, 1 Evet (ayarları sor), 2 Evet (varsayılan ayarlarla)) | 11 |
-| `E-Mail Attachment` | Enum |  | E-posta eki (0 PDF, 1 Elektronik belge, 2 PDF ve elektronik belge) | 12 |
+| `E-Mail Attachment` | Enum |  | E-posta eki (0 PDF, 1 Elektronik belge, 2 PDF ve elektronik belge, 6100 E-belge, 6101 PDF ve e-belge) | 12 |
 | `E-Mail Format` | Code | 20 | E-posta biçimi | 13 |
 | `Disk` | Enum |  | Dosyaya kaydetme (0 Hayır, 1 PDF, 2 Elektronik belge, 3 PDF ve elektronik belge) | 15 |
 | `Disk Format` | Code | 20 | Dosya biçimi | 16 |
-| `Electronic Document` | Enum |  | Elektronik belge | 20 |
+| `Electronic Document` | Enum |  | Elektronik belge (0 Hayır, 1 Belge değişim hizmetiyle, 6102 E-belge iş akışıyla) | 20 |
 | `Electronic Format` | Code | 20 | Elektronik belge biçimi | 21 |
 | `Default` | Boolean |  | Varsayılan | 30 |
 | `Send To` | Enum |  | Gönderim yolu (0 Disk, 1 E-posta, 2 Yazdır, 3 Elektronik belge) | 50 |
 | `Usage` | Enum |  | Kullanım yeri (0 Satış faturası, 1 Satış alacak dekontu, 3 Servis faturası, 4 Servis alacak dekontu, 5 Proje teklifi) | 51 |
 | `One Related Party Selected` | Boolean |  | Tek taraf seçildi | 52 |
 | `Combine Email Documents` | Boolean |  | E-posta belgelerini birleştir | 60 |
-| `Electronic Service Flow` | Code | 20 | E-belge gönderen iş akışı kodu | 6102 |
+| `Electronic Service Flow` | Code | 20 | E-belge gönderen iş akışı kodu; E-Document Core eklentisi | 6102 |
 
 **İlişkiler**
 
@@ -980,7 +1077,7 @@ Elektronik belge biçimleri
 | Alan | Tip | Uzunluk | Açıklama | No |
 |---|---|---|---|---|
 | `Code` | Code | 20 | Kod | 1 |
-| `Usage` | Enum |  | Kullanım yeri | 2 |
+| `Usage` | Enum |  | Kullanım yeri (0 Satış faturası, 1 Satış alacak dekontu, 2 Satış doğrulaması, 3 Servis faturası, 4 Servis alacak dekontu, 5 Servis doğrulaması, 6 Proje teklifi, 7 Proje görevi teklifi) | 2 |
 | `Description` | Text | 250 | Açıklama | 4 |
 | `Codeunit ID` | Integer |  | Codeunit numarası | 5 |
 | `Codeunit Caption` | Text | 250 | Codeunit adı; FlowField, SQL'de yok, kaynağı AllObjWithCaption | 6 |
@@ -1038,3 +1135,301 @@ Kullanıcı ve rapora göre yazıcı seçimi
 | `Report ID` | Integer |  | Rapor numarası | 2 |
 | `Printer Name` | Text | 250 | Yazıcı adı | 3 |
 | `Report Caption` | Text | 250 | Rapor adı; FlowField, SQL'de yok, kaynağı AllObjWithCaption | 4 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
+
+## Country/Region Translation
+
+Ülke/bölge adlarının çevirileri
+
+> Tablo numarası 11. SQL adı: Business Central'da `[ŞİRKET ADI$Country_Region Translation$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Country_Region Translation]`.
+
+**Birincil anahtar:** `Country/Region Code`, `Language Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Country/Region Code` | Code | 10 | Ülke/bölge kodu | 1 |
+| `Language Code` | Code | 10 | Dil kodu | 2 |
+| `Name` | Text | 50 | Ad | 3 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Country/Region Code` | [`Country/Region`](#countryregion) | Code ile eşleşir |
+| `Language Code` | [`Language`](#language) | Code ile eşleşir |
+
+## Custom Address Format
+
+Ülkeye özel adres biçimleri
+
+> Tablo numarası 725. SQL adı: Business Central'da `[ŞİRKET ADI$Custom Address Format$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Custom Address Format]`.
+
+**Birincil anahtar:** `Country/Region Code`, `Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Country/Region Code` | Code | 10 | Ülke/bölge kodu | 1 |
+| `Line Position` | Option |  | Satırın adresteki yeri | 2 |
+| `Line Format` | Text | 80 | Satırın biçimi | 3 |
+| `Line No.` | Integer |  | Satır numarası | 4 |
+| `Field ID` | Integer |  | Alan numarası | 5 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Country/Region Code` | [`Country/Region`](#countryregion) | Code ile eşleşir |
+
+## Custom Address Format Line
+
+Ülkeye özel adres biçiminin alanları
+
+> Tablo numarası 726. SQL adı: Business Central'da `[ŞİRKET ADI$Custom Address Format Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Custom Address Format Line]`.
+
+**Birincil anahtar:** `Country/Region Code`, `Line No.`, `Field ID`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Country/Region Code` | Code | 10 | Ülke/bölge kodu | 1 |
+| `Field Position` | Option |  | Alanın satırdaki yeri | 3 |
+| `Separator` | Text | 10 | Ayırıcı | 4 |
+| `Field ID` | Integer |  | Alan numarası | 5 |
+| `Field Name` | Text | 30 | Alan adı | 6 |
+| `Line No.` | Integer |  | Satır numarası | 7 |
+
+## Postcode Service Config
+
+Posta kodu hizmeti ayarı
+
+> Tablo numarası 9091. SQL adı: Business Central'da `[ŞİRKET ADI$Postcode Service Config$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Postcode Service Config]`.
+
+**Birincil anahtar:** `Primary Key`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Primary Key` | Code | 10 | Birincil anahtar (tabloda tek satır vardır, değeri boştur) | 1 |
+| `ServiceKey` | Text | 250 | Hizmet anahtarı | 2 |
+
+## No. Series Tenant
+
+Şirketten bağımsız numara serileri
+
+> Tablo numarası 1263. SQL adı: Business Central'da `[No_ Series Tenant$f3552374-a1f2-4356-848e-196002525837]` (Business Foundation uygulaması), NAV'da (o sürümde varsa) `[No_ Series Tenant]`.
+
+> Şirketten bağımsızdır, bütün şirketler aynı tabloyu kullanır; SQL adında şirket adı yoktur.
+
+**Birincil anahtar:** `Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Code` | Code | 10 | Kod | 1 |
+| `Description` | Text | 50 | Açıklama | 2 |
+| `Last Used number` | Code | 10 | Son kullanılan numara | 3 |
+
+## Custom Report Layout
+
+Kullanıcının oluşturduğu rapor düzenleri
+
+> Tablo numarası 9650. SQL adı: Business Central'da `[Custom Report Layout$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[Custom Report Layout]`.
+
+> Şirketten bağımsızdır, bütün şirketler aynı tabloyu kullanır; SQL adında şirket adı yoktur.
+
+**Birincil anahtar:** `Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Code` | Code | 20 | Kod | 1 |
+| `Report ID` | Integer |  | Rapor numarası | 2 |
+| `Report Name` | Text | 250 | Raporun adı; FlowField, SQL'de yok, kaynağı AllObjWithCaption | 3 |
+| `Company Name` | Text | 30 | Şirket adı | 4 |
+| `Type` | Enum |  | Tür (0 RDLC, 1 Word) | 6 |
+| `Layout` | Blob |  | Rapor düzeni dosyası | 7 |
+| `Last Modified` | DateTime |  | Son değişiklik zamanı | 8 |
+| `Last Modified by User` | Code | 50 | Son değiştiren kullanıcı | 9 |
+| `File Extension` | Text | 30 | Dosya uzantısı | 10 |
+| `Description` | Text | 250 | Açıklama | 11 |
+| `Custom XML Part` | Blob |  | Word düzeninin veri şeması (XML) | 12 |
+| `App ID` | Guid |  | Uzantı kimliği | 13 |
+| `Built-In` | Boolean |  | Hazır gelen düzen | 14 |
+| `Layout Last Updated` | DateTime |  | Düzenin son güncellenme zamanı | 15 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Company Name` | [`Company`](30-platform.md#company) | Name ile eşleşir |
+| `Last Modified by User` | [`User`](30-platform.md#user) | User Name ile eşleşir |
+
+## Report Layout Selection
+
+Raporun kullanacağı düzen
+
+> Tablo numarası 9651. SQL adı: Business Central'da `[Report Layout Selection$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[Report Layout Selection]`.
+
+> Şirketten bağımsızdır, bütün şirketler aynı tabloyu kullanır; SQL adında şirket adı yoktur.
+
+**Birincil anahtar:** `Report ID`, `Company Name`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Report ID` | Integer |  | Rapor numarası | 1 |
+| `Report Name` | Text | 80 | Raporun adı | 2 |
+| `Company Name` | Text | 30 | Şirket adı | 3 |
+| `Type` | Option |  | Tür (0 RDLC, 1 Word, 2 Özel düzen, 3 Excel, 4 Dış) | 4 |
+| `Custom Report Layout Code` | Code | 20 | Özel rapor düzeni kodu | 6 |
+| `Report Layout Description` | Text | 250 | Rapor düzeni açıklaması; FlowField, SQL'de yok, kaynağı Custom Report Layout | 7 |
+| `Report Caption` | Text | 80 | Rapor adı; FlowField, SQL'de yok, kaynağı Report Metadata | 8 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Company Name` | [`Company`](30-platform.md#company) | Name ile eşleşir |
+| `Custom Report Layout Code` | [`Custom Report Layout`](#custom-report-layout) | Code ile eşleşir; Report ID = Report ID |
+
+## Report List Translation
+
+Rapor listesi adlarının çevirileri
+
+> Tablo numarası 378. SQL adı: Business Central'da `[Report List Translation$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[Report List Translation]`.
+
+> Şirketten bağımsızdır, bütün şirketler aynı tabloyu kullanır; SQL adında şirket adı yoktur.
+
+**Birincil anahtar:** `Menu ID`, `Line No.`, `Language ID`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Menu ID` | Integer |  | Menü numarası | 1 |
+| `Line No.` | Integer |  | Satır numarası | 2 |
+| `Language ID` | Integer |  | Dil numarası (Windows LCID; Türkçe 1055) | 3 |
+| `Language Name` | Text | 80 | Dil adı; FlowField, SQL'de yok, kaynağı Windows Language | 4 |
+| `Description` | Text | 100 | Açıklama | 5 |
+
+## Customized Calendar Entry
+
+Özelleştirilmiş takvimin günleri
+
+> Tablo numarası 7603. SQL adı: Business Central'da `[ŞİRKET ADI$Customized Calendar Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Customized Calendar Entry]`.
+
+**Birincil anahtar:** `Source Type`, `Source Code`, `Additional Source Code`, `Base Calendar Code`, `Date`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Source Type` | Enum |  | Kaynak türü (0 Şirket, 1 Müşteri, 2 Satıcı, 3 Lokasyon, 4 Nakliyeci, 5 Servis) | 1 |
+| `Source Code` | Code | 20 | Kaynak kodu | 2 |
+| `Additional Source Code` | Code | 20 | Ek kaynak kodu | 3 |
+| `Base Calendar Code` | Code | 10 | Temel takvim kodu | 4 |
+| `Date` | Date |  | Tarih | 5 |
+| `Description` | Text | 30 | Açıklama | 6 |
+| `Nonworking` | Boolean |  | Çalışılmayan gün | 7 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Base Calendar Code` | [`Base Calendar`](#base-calendar) | Code ile eşleşir |
+
+## Online Map Setup
+
+Çevrimiçi harita ayarı
+
+> Tablo numarası 800. SQL adı: Business Central'da `[ŞİRKET ADI$Online Map Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Online Map Setup]`.
+
+**Birincil anahtar:** `Primary Key`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Primary Key` | Code | 10 | Birincil anahtar (tabloda tek satır vardır, değeri boştur) | 1 |
+| `Map Parameter Setup Code` | Code | 10 | Harita parametresi kurulum kodu | 2 |
+| `Distance In` | Option |  | Uzaklık birimi (0 Mil, 1 Kilometre) | 3 |
+| `Route` | Option |  | Güzergâh türü (0 En hızlı, 1 En kısa) | 4 |
+| `Enabled` | Boolean |  | Etkin | 13 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Map Parameter Setup Code` | [`Online Map Parameter Setup`](#online-map-parameter-setup) | Code ile eşleşir |
+
+## Online Map Parameter Setup
+
+Çevrimiçi harita hizmetinin adres parametreleri
+
+> Tablo numarası 801. SQL adı: Business Central'da `[ŞİRKET ADI$Online Map Parameter Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Online Map Parameter Setup]`.
+
+**Birincil anahtar:** `Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Code` | Code | 10 | Kod | 1 |
+| `Name` | Text | 30 | Ad | 2 |
+| `Map Service` | Text | 250 | Harita hizmetinin adresi | 3 |
+| `Directions Service` | Text | 250 | Yol tarifi hizmetinin adresi | 4 |
+| `Comment` | Text | 250 | Yorum | 5 |
+| `URL Encode Non-ASCII Chars` | Boolean |  | ASCII dışı karakterleri adreste kodla | 6 |
+| `Miles/Kilometers Option List` | Text | 250 | Mil/kilometre seçenekleri | 7 |
+| `Quickest/Shortest Option List` | Text | 250 | En hızlı/en kısa seçenekleri | 8 |
+| `Directions from Location Serv.` | Text | 250 | Konumdan yol tarifi hizmeti | 9 |
+
+## Comment Line Archive
+
+Arşivlenen kart yorumları
+
+> Tablo numarası 5138. SQL adı: Business Central'da `[ŞİRKET ADI$Comment Line Archive$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Comment Line Archive]`.
+
+**Birincil anahtar:** `Table Name`, `No.`, `Version No.`, `Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Table Name` | Enum |  | Tablo adı (0 Ana hesap, 1 Müşteri, 2 Satıcı, 3 Stok, 4 Kaynak, 5 Proje, 7 Kaynak grubu, 8 Banka hesabı, 9 Kampanya, 10 Duran varlık, 11 Sigorta, 12 Katalog stoku, 13 Şirketler arası ortak, 23 Satıcı anlaşması, 24 Müşteri anlaşması, 6210 Sürdürülebilirlik hesabı) | 1 |
+| `No.` | Code | 20 | Numara | 2 |
+| `Line No.` | Integer |  | Satır numarası | 3 |
+| `Date` | Date |  | Tarih | 4 |
+| `Code` | Code | 10 | Kod | 5 |
+| `Comment` | Text | 80 | Yorum | 6 |
+| `Version No.` | Integer |  | Sürüm numarası | 20 |
+
+## Geolocation
+
+Harita için saklanan enlem ve boylamlar
+
+> Tablo numarası 806. SQL adı: Business Central'da `[ŞİRKET ADI$Geolocation$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Geolocation]`.
+
+**Birincil anahtar:** `ID`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `ID` | Guid |  | Kimlik numarası | 1 |
+| `Latitude` | Decimal |  | Enlem | 2 |
+| `Longitude` | Decimal |  | Boylam | 3 |

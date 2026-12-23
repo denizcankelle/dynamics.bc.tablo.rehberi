@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Warehouse Activity Line tablosu: Açık yerleştirme, toplama ve taşıma satırları | Business Central</title>
-<meta name="description" content="Business Central Warehouse Activity Line tablosu: Açık yerleştirme, toplama ve taşıma satırları. 64 alanın Türkçe açıklaması ve tipi: Activity Type, No., Line No., Source Type, Source Subtype, Source No..">
+<meta name="description" content="Business Central Warehouse Activity Line tablosu: Açık yerleştirme, toplama ve taşıma satırları. 66 alanın Türkçe açıklaması ve tipi: Activity Type, No., Line No., Source Type, Source Subtype, Source No..">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Warehouse_Activity_Line.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,6 +16,7 @@
 <h1><code>Warehouse Activity Line</code> tablosu</h1>
 <p>Açık yerleştirme, toplama ve taşıma satırları. Business Central veritabanında, Depo Yönetimi modülünde yer alır.</p>
 <p class="not">Tablo numarası 5767. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Warehouse Activity Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Warehouse Activity Line]</code>.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Subcontracting <code>$1f32a50d-0057-4b95-b5df-cc04d7e89470</code>.</p>
 <p>Birincil anahtar: <code>Activity Type, No., Line No.</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -78,11 +79,13 @@
 <tr><td><code>Breakbulk No.</code></td><td>Koli bozma numarası</td><td>Integer</td></tr>
 <tr><td><code>Original Breakbulk</code></td><td>İlk koli bozma satırı</td><td>Boolean</td></tr>
 <tr><td><code>Breakbulk</code></td><td>Koli bozma</td><td>Boolean</td></tr>
-<tr><td><code>Cross-Dock Information</code></td><td>Çapraz sevkiyat bilgisi</td><td>Option</td></tr>
+<tr><td><code>Cross-Dock Information</code></td><td>Çapraz sevkiyat bilgisi (0 boş, 1 Doğrudan sevk edilecek stoklar, 2 Bir kısmı doğrudan sevk edildi)</td><td>Option</td></tr>
 <tr><td><code>Dedicated</code></td><td>Özel amaca ayrılmış</td><td>Boolean</td></tr>
 <tr><td><code>Over-Receipt Quantity</code></td><td>Fazla teslim alınan miktar</td><td>Decimal</td></tr>
 <tr><td><code>Over-Receipt Code</code></td><td>Fazla teslim alma kodu</td><td>Code (20)</td></tr>
 <tr><td><code>Warehouse Reason Code</code></td><td>Depo neden kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Subc. Purchase Line Type</code></td><td>Satınalma satırının fason türü; Subcontracting eklentisi</td><td>Enum</td></tr>
+<tr><td><code>Subc. Transfer WIP Item</code></td><td>Yarı mamulü fasoncuya gönder; Subcontracting eklentisi</td><td>Boolean</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -118,6 +121,7 @@
 <tr><td><code>Special Equipment Code</code></td><td><a href="Special_Equipment.html"><code>Special Equipment</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Bin Type Code</code></td><td><a href="Bin_Type.html"><code>Bin Type</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Over-Receipt Code</code></td><td><a href="Over_Receipt_Code.html"><code>Over-Receipt Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Warehouse Reason Code</code></td><td><a href="Warehouse_Reason_Code.html"><code>Warehouse Reason Code</code></a></td><td>Code ile eşleşir</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/09-depo.md#warehouse-activity-line">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

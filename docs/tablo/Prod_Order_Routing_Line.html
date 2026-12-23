@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Prod. Order Routing Line tablosu: Üretim emrinin operasyonları | Business Central</title>
-<meta name="description" content="Business Central Prod. Order Routing Line tablosu: Üretim emrinin operasyonları. 63 alanın Türkçe açıklaması ve tipi: Routing No., Routing Reference No., Operation No., Next Operation No., Previous Operation No., Type.">
+<meta name="description" content="Business Central Prod. Order Routing Line tablosu: Üretim emrinin operasyonları. 75 alanın Türkçe açıklaması ve tipi: Routing No., Routing Reference No., Operation No., Next Operation No., Previous Operation No., Type.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Prod_Order_Routing_Line.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,6 +16,7 @@
 <h1><code>Prod. Order Routing Line</code> tablosu</h1>
 <p>Üretim emrinin operasyonları. Business Central veritabanında, Üretim ve Montaj modülünde yer alır.</p>
 <p class="not">Tablo numarası 5409. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Prod_ Order Routing Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Prod_ Order Routing Line]</code>.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Sustainability <code>$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af</code>; Subcontracting <code>$1f32a50d-0057-4b95-b5df-cc04d7e89470</code>.</p>
 <p>Birincil anahtar: <code>Status, Prod. Order No., Routing Reference No., Routing No., Operation No.</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -82,6 +83,18 @@
 <tr><td><code>Posted Scrap Quantity</code></td><td>Kaydedilen fire miktarı; FlowField, SQL&#x27;de yok, kaynağı Capacity Ledger Entry</td><td>Decimal</td></tr>
 <tr><td><code>Posted Run Time</code></td><td>Kaydedilen işlem süresi; FlowField, SQL&#x27;de yok, kaynağı Capacity Ledger Entry</td><td>Decimal</td></tr>
 <tr><td><code>Posted Setup Time</code></td><td>Kaydedilen hazırlık süresi; FlowField, SQL&#x27;de yok, kaynağı Capacity Ledger Entry</td><td>Decimal</td></tr>
+<tr><td><code>Sust. Account No.</code></td><td>Sürdürülebilirlik hesabı numarası; Sustainability eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Sust. Account Name</code></td><td>Sürdürülebilirlik hesabı adı; Sustainability eklentisi</td><td>Text (100)</td></tr>
+<tr><td><code>Sust. Account Category</code></td><td>Sürdürülebilirlik hesabı kategorisi; Sustainability eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Sust. Account Subcategory</code></td><td>Sürdürülebilirlik hesabı alt kategorisi; Sustainability eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>CO2e per Unit</code></td><td>Birim başına CO2 eşdeğeri; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Total CO2e</code></td><td>Toplam CO2 eşdeğeri; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Posted Total CO2e</code></td><td>Kaydedilmiş toplam CO2 eşdeğeri; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Vendor No. Subc. Price</code></td><td>Fasoncu fiyatının satıcı numarası; Subcontracting eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Subcontracting</code></td><td>Fason; FlowField, SQL&#x27;de yok, kaynağı Work Center; Subcontracting eklentisi</td><td>Boolean</td></tr>
+<tr><td><code>Transfer WIP Item</code></td><td>Yarı mamul transferi; Subcontracting eklentisi</td><td>Boolean</td></tr>
+<tr><td><code>WIP Qty. (Base) at Subc.</code></td><td>Fasoncudaki yarı mamul miktarı (temel birimde); FlowField, SQL&#x27;de yok, kaynağı Subcontractor WIP Ledger Entry; Subcontracting eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>WIP Qty. (Base) in Transit</code></td><td>Yoldaki yarı mamul miktarı (temel birimde); FlowField, SQL&#x27;de yok, kaynağı Subcontractor WIP Ledger Entry; Subcontracting eklentisi</td><td>Decimal</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -97,9 +110,13 @@
 <tr><td><code>Routing Link Code</code></td><td><a href="Routing_Link.html"><code>Routing Link</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Standard Task Code</code></td><td><a href="Standard_Task.html"><code>Standard Task</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Prod. Order No.</code></td><td><a href="Production_Order.html"><code>Production Order</code></a></td><td>No. ile eşleşir; Status = Status</td></tr>
+<tr><td><code>Sust. Account No.</code></td><td><a href="Sustainability_Account.html"><code>Sustainability Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Sust. Account Category</code></td><td><a href="Sustain_Account_Category.html"><code>Sustain. Account Category</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Sust. Account Subcategory</code></td><td><a href="Sustain_Account_Subcategory.html"><code>Sustain. Account Subcategory</code></a></td><td>Code ile eşleşir; Category Code = Sust. Account Category</td></tr>
+<tr><td><code>Vendor No. Subc. Price</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>No. ile eşleşir</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="Purchase_Line.html"><code>Purchase Line</code></a>, <a href="Purch_Rcpt_Line.html"><code>Purch. Rcpt. Line</code></a>, <a href="Purch_Inv_Line.html"><code>Purch. Inv. Line</code></a>, <a href="Purchase_Line_Archive.html"><code>Purchase Line Archive</code></a>, <a href="Item_Journal_Line.html"><code>Item Journal Line</code></a>, <a href="Requisition_Line.html"><code>Requisition Line</code></a></p>
+<p><a href="Purchase_Line.html"><code>Purchase Line</code></a>, <a href="Purch_Rcpt_Line.html"><code>Purch. Rcpt. Line</code></a>, <a href="Purch_Inv_Line.html"><code>Purch. Inv. Line</code></a>, <a href="Purch_Cr_Memo_Line.html"><code>Purch. Cr. Memo Line</code></a>, <a href="Purchase_Line_Archive.html"><code>Purchase Line Archive</code></a>, <a href="Item_Journal_Line.html"><code>Item Journal Line</code></a>, <a href="Transfer_Line.html"><code>Transfer Line</code></a>, <a href="Transfer_Shipment_Line.html"><code>Transfer Shipment Line</code></a>, <a href="Transfer_Receipt_Line.html"><code>Transfer Receipt Line</code></a>, <a href="Direct_Trans_Line.html"><code>Direct Trans. Line</code></a>, <a href="Prod_Order_Rtng_Comment_Line.html"><code>Prod. Order Rtng Comment Line</code></a>, <a href="Prod_Order_Routing_Personnel.html"><code>Prod. Order Routing Personnel</code></a>, <a href="Prod_Order_Routing_Tool.html"><code>Prod. Order Routing Tool</code></a>, <a href="Prod_Order_Rtng_Qlty_Meas_.html"><code>Prod. Order Rtng Qlty Meas.</code></a>, <a href="Requisition_Line.html"><code>Requisition Line</code></a>, <a href="Subcontractor_WIP_Ledger_Entry.html"><code>Subcontractor WIP Ledger Entry</code></a>, <a href="Subc_Prod_Rtng_Comment.html"><code>Subc. Prod. Rtng. Comment</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/10-uretim.md#prod-order-routing-line">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>

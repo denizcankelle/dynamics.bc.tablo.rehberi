@@ -28,8 +28,8 @@
 <tr><td><code>Service Integration</code></td><td>Hizmet bağlantısı; kaldırılacak</td><td>Enum</td></tr>
 <tr><td><code>Document Type</code></td><td>Belge türü</td><td>Enum</td></tr>
 <tr><td><code>Document No.</code></td><td>Belge numarası</td><td>Code (20)</td></tr>
-<tr><td><code>Service Integration V2</code></td><td>Hizmet bağlantısı</td><td>Enum</td></tr>
-<tr><td><code>Document Format</code></td><td>Belge biçimi</td><td>Enum</td></tr>
+<tr><td><code>Service Integration V2</code></td><td>Hizmet bağlantısı (0 Bağlantı yok, 6361 Pagero, 6370 Avalara, 6381 OneDrive, 6382 SharePoint, 6383 Outlook, 6390 Continia, 6410 ForNAV, 6432 Logiq, 6440 ExFlow E-Invoicing, 6490 B2Brouter)</td><td>Enum</td></tr>
+<tr><td><code>Document Format</code></td><td>Belge biçimi (0 Veri değişimi, 1 PEPPOL BIS 3.0)</td><td>Enum</td></tr>
 <tr><td><code>Processing Status</code></td><td>İşleme aşaması (0 İşlenmedi, 1 Okunabilir, 2 Taslağa hazır, 3 Taslak hazır, 4 İşlendi)</td><td>Enum</td></tr>
 <tr><td><code>Step Undone</code></td><td>Adım geri alındı</td><td>Boolean</td></tr>
 </tbody></table>
@@ -39,6 +39,8 @@
 <tr><td><code>Service Code</code></td><td><a href="E_Document_Service.html"><code>E-Document Service</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>E-Doc. Data Storage Entry No.</code></td><td><a href="E_Doc_Data_Storage.html"><code>E-Doc. Data Storage</code></a></td><td>Entry No. ile eşleşir</td></tr>
 </tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="E_Doc_Mapping_Log.html"><code>E-Doc. Mapping Log</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/22-e-belge.md#e-document-log">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>

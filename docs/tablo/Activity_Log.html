@@ -12,9 +12,9 @@
 </head>
 <body>
 <main>
-<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m20">Sistem, Onay ve Entegrasyon</a></nav>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m20">Sistem ve Onay</a></nav>
 <h1><code>Activity Log</code> tablosu</h1>
-<p>Arka plan işlemlerinin günlüğü. Business Central veritabanında, Sistem, Onay ve Entegrasyon modülünde yer alır.</p>
+<p>Arka plan işlemlerinin günlüğü. Business Central veritabanında, Sistem ve Onay modülünde yer alır.</p>
 <p class="not">Tablo numarası 710. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Activity Log$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Activity Log]</code>.</p>
 <p>Birincil anahtar: <code>ID</code></p>
 <h2>Alanlar</h2>
@@ -29,6 +29,10 @@
 <tr><td><code>Activity Message</code></td><td>İşlem iletisi</td><td>Text (250)</td></tr>
 <tr><td><code>Detailed Info</code></td><td>Ayrıntılı bilgi</td><td>Blob</td></tr>
 <tr><td><code>Table No Filter</code></td><td>Tablo numarası süzgeci</td><td>Integer</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>User ID</code></td><td><a href="User.html"><code>User</code></a></td><td>User Name ile eşleşir</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/21-sistem.md#activity-log">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

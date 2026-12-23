@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Qlty. Inspection Header tablosu: Kalite muayeneleri | Business Central</title>
+<meta name="description" content="Business Central Qlty. Inspection Header tablosu: Kalite muayeneleri. 50 alanın Türkçe açıklaması ve tipi: No., Re-inspection No., Most Recent Re-inspection, Template Code, Description, Status.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Qlty_Inspection_Header.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Qlty. Inspection Header", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Qlty_Inspection_Header.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m25">Kalite Yönetimi</a></nav>
+<h1><code>Qlty. Inspection Header</code> tablosu</h1>
+<p>Kalite muayeneleri. Business Central veritabanında, Kalite Yönetimi modülünde yer alır.</p>
+<p class="not">Tablo numarası 20405. SQL adı: <code>[ŞİRKET ADI$Qlty_ Inspection Header$bc7b3891-f61b-4883-bbb3-384cdef88bec]</code> (Quality Management uygulaması).</p>
+<p>Birincil anahtar: <code>No., Re-inspection No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Numara</td><td>Code (20)</td></tr>
+<tr><td><code>Re-inspection No.</code></td><td>Yeniden muayene sırası (0: ilk muayene)</td><td>Integer</td></tr>
+<tr><td><code>Most Recent Re-inspection</code></td><td>En son yeniden muayene</td><td>Boolean</td></tr>
+<tr><td><code>Template Code</code></td><td>Şablon kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (250)</td></tr>
+<tr><td><code>Status</code></td><td>Durum (0 Açık, 1 Bitti)</td><td>Enum</td></tr>
+<tr><td><code>Source Quantity (Base)</code></td><td>Kaynak belgedeki miktar (temel birimde)</td><td>Decimal</td></tr>
+<tr><td><code>Pass Quantity</code></td><td>Uygun miktar</td><td>Decimal</td></tr>
+<tr><td><code>Fail Quantity</code></td><td>Uygun olmayan miktar</td><td>Decimal</td></tr>
+<tr><td><code>Sample Size</code></td><td>Örnek sayısı</td><td>Integer</td></tr>
+<tr><td><code>Assigned User ID</code></td><td>Atanan kullanıcı</td><td>Code (50)</td></tr>
+<tr><td><code>Planned Start Date</code></td><td>Planlanan başlangıç tarihi</td><td>DateTime</td></tr>
+<tr><td><code>Finished Date</code></td><td>Bitiş (kapanış) tarihi</td><td>DateTime</td></tr>
+<tr><td><code>Finished By User ID</code></td><td>Bitiren kullanıcı</td><td>Code (50)</td></tr>
+<tr><td><code>Result Code</code></td><td>Sonuç kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Result Description</code></td><td>Sonuç açıklaması; FlowField, SQL&#x27;de yok, kaynağı Qlty. Inspection Result</td><td>Text (100)</td></tr>
+<tr><td><code>Evaluation Sequence</code></td><td>Değerlendirme sırası</td><td>Integer</td></tr>
+<tr><td><code>Location Code</code></td><td>Lokasyon (depo) kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Most Recent Picture</code></td><td>En son resim</td><td>Media</td></tr>
+<tr><td><code>Existing Inspections This Rec.</code></td><td>Bu kayıt için muayene sayısı; FlowField, SQL&#x27;de yok, kaynağı Qlty. Inspection Header</td><td>Integer</td></tr>
+<tr><td><code>Existing Inspections This Item</code></td><td>Bu stok için muayene sayısı; FlowField, SQL&#x27;de yok, kaynağı Qlty. Inspection Header</td><td>Integer</td></tr>
+<tr><td><code>Source Table No.</code></td><td>Kaynak tablo numarası</td><td>Integer</td></tr>
+<tr><td><code>Source Table Name</code></td><td>Kaynak tablo adı; FlowField, SQL&#x27;de yok, kaynağı AllObjWithCaption</td><td>Text (249)</td></tr>
+<tr><td><code>Source Type</code></td><td>Kaynak türü</td><td>Integer</td></tr>
+<tr><td><code>Source Sub Type</code></td><td>Kaynak alt türü</td><td>Integer</td></tr>
+<tr><td><code>Source Document No.</code></td><td>Kaynak belge numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Source Document Line No.</code></td><td>Kaynak belge satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Source Task No.</code></td><td>Kaynak operasyon numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Source Item No.</code></td><td>Kaynak stok numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Source Variant Code</code></td><td>Kaynak varyant kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Source Serial No.</code></td><td>Kaynak seri numarası</td><td>Code (50)</td></tr>
+<tr><td><code>Source Lot No.</code></td><td>Kaynak lot numarası</td><td>Code (50)</td></tr>
+<tr><td><code>Source Package No.</code></td><td>Kaynak paket numarası</td><td>Code (50)</td></tr>
+<tr><td><code>Trigger Record Table No.</code></td><td>Muayeneyi başlatan tablo numarası</td><td>Integer</td></tr>
+<tr><td><code>Trigger RecordId</code></td><td>Muayeneyi başlatan kaydın RecordID değeri</td><td>RecordId</td></tr>
+<tr><td><code>Source Record Table No.</code></td><td>Kaynak kaydın tablo numarası</td><td>Integer</td></tr>
+<tr><td><code>Source RecordId</code></td><td>Kaynak kaydın RecordID değeri</td><td>RecordId</td></tr>
+<tr><td><code>Source RecordId 2</code></td><td>2. kaynak kaydın RecordID değeri</td><td>RecordId</td></tr>
+<tr><td><code>Source RecordId 3</code></td><td>3. kaynak kaydın RecordID değeri</td><td>RecordId</td></tr>
+<tr><td><code>Source RecordId 4</code></td><td>4. kaynak kaydın RecordID değeri</td><td>RecordId</td></tr>
+<tr><td><code>Source Custom 1</code></td><td>Kaynaktan gelen özel alan 1</td><td>Text (60)</td></tr>
+<tr><td><code>Source Custom 2</code></td><td>Kaynaktan gelen özel alan 2</td><td>Text (60)</td></tr>
+<tr><td><code>Source Custom 3</code></td><td>Kaynaktan gelen özel alan 3</td><td>Text (60)</td></tr>
+<tr><td><code>Source Custom 4</code></td><td>Kaynaktan gelen özel alan 4</td><td>Text (60)</td></tr>
+<tr><td><code>Source Custom 5</code></td><td>Kaynaktan gelen özel alan 5</td><td>Text (60)</td></tr>
+<tr><td><code>Source Custom 6</code></td><td>Kaynaktan gelen özel alan 6</td><td>Text (60)</td></tr>
+<tr><td><code>Source Custom 7</code></td><td>Kaynaktan gelen özel alan 7</td><td>Integer</td></tr>
+<tr><td><code>Source Custom 8</code></td><td>Kaynaktan gelen özel alan 8</td><td>Integer</td></tr>
+<tr><td><code>Source Custom 9</code></td><td>Kaynaktan gelen özel alan 9</td><td>Decimal</td></tr>
+<tr><td><code>Source Custom 10</code></td><td>Kaynaktan gelen özel alan 10</td><td>Decimal</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Template Code</code></td><td><a href="Qlty_Inspection_Template_Hdr_.html"><code>Qlty. Inspection Template Hdr.</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Assigned User ID</code></td><td><a href="User.html"><code>User</code></a></td><td>User Name ile eşleşir</td></tr>
+<tr><td><code>Result Code</code></td><td><a href="Qlty_Inspection_Result.html"><code>Qlty. Inspection Result</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Source Item No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Source Variant Code</code></td><td><a href="Item_Variant.html"><code>Item Variant</code></a></td><td>Code ile eşleşir; Item No. = Source Item No.</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Transfer_Header.html"><code>Transfer Header</code></a>, <a href="Transfer_Shipment_Header.html"><code>Transfer Shipment Header</code></a>, <a href="Transfer_Receipt_Header.html"><code>Transfer Receipt Header</code></a>, <a href="Direct_Trans_Header.html"><code>Direct Trans. Header</code></a>, <a href="Qlty_I_Result_Condit_Conf_.html"><code>Qlty. I. Result Condit. Conf.</code></a>, <a href="Qlty_Inspection_Line.html"><code>Qlty. Inspection Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/26-kalite.md#qlty-inspection-header">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

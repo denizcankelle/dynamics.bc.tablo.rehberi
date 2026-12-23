@@ -1,16 +1,16 @@
 # Proje ve Kaynak Modülü
 
-[← Ana sayfa](../README.md) · 35 tablo
+[← Ana sayfa](../README.md) · 53 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`Job`](#job) | Proje kartı (ekranda Project, eski adı Job) | 105 |
-| [`Job Task`](#job-task) | Proje görevleri | 74 |
+| [`Job`](#job) | Proje kartı (ekranda Project, eski adı Job) | 109 |
+| [`Job Task`](#job-task) | Proje görevleri | 79 |
 | [`Job Task Dimension`](#job-task-dimension) | Proje görevlerinin boyutları | 5 |
 | [`Job Planning Line`](#job-planning-line) | Proje planlama satırları (bütçe ve faturalanacak) | 102 |
 | [`Job Planning Line Invoice`](#job-planning-line-invoice) | Proje planlama satırlarının faturaları | 12 |
-| [`Job Ledger Entry`](#job-ledger-entry) | Proje hareketleri (kullanım ve satış) | 83 |
-| [`Job Journal Line`](#job-journal-line) | Kaydedilmemiş proje günlüğü satırları | 89 |
+| [`Job Ledger Entry`](#job-ledger-entry) | Proje hareketleri (kullanım ve satış) | 85 |
+| [`Job Journal Line`](#job-journal-line) | Kaydedilmemiş proje günlüğü satırları | 97 |
 | [`Job Journal Batch`](#job-journal-batch) | Proje günlüğü grupları | 8 |
 | [`Job Journal Template`](#job-journal-template) | Proje günlüğü şablonları | 15 |
 | [`Job Register`](#job-register) | Proje kayıt defteri | 8 |
@@ -24,10 +24,10 @@
 | [`Job Task Archive`](#job-task-archive) | Arşivlenen proje görevleri | 75 |
 | [`Job Planning Line Archive`](#job-planning-line-archive) | Arşivlenen proje planlama satırları | 103 |
 | [`Jobs Setup`](#jobs-setup) | Proje kurulumu (tek satır) | 16 |
-| [`Resource`](#resource) | Kaynak kartı (kişi veya makine) | 60 |
+| [`Resource`](#resource) | Kaynak kartı (kişi veya makine) | 68 |
 | [`Resource Group`](#resource-group) | Kaynak grupları | 18 |
-| [`Res. Ledger Entry`](#res-ledger-entry) | Kaynak hareketleri | 43 |
-| [`Res. Journal Line`](#res-journal-line) | Kaydedilmemiş kaynak günlüğü satırları | 41 |
+| [`Res. Ledger Entry`](#res-ledger-entry) | Kaynak hareketleri | 45 |
+| [`Res. Journal Line`](#res-journal-line) | Kaydedilmemiş kaynak günlüğü satırları | 49 |
 | [`Res. Capacity Entry`](#res-capacity-entry) | Kaynakların kapasite kayıtları | 5 |
 | [`Resource Register`](#resource-register) | Kaynak kayıt defteri | 8 |
 | [`Resource Unit of Measure`](#resource-unit-of-measure) | Kaynağın ölçü birimleri | 5 |
@@ -39,6 +39,24 @@
 | [`Time Sheet Posting Entry`](#time-sheet-posting-entry) | Zaman çizelgesinden kaydedilen saatler | 8 |
 | [`Time Sheet Header Archive`](#time-sheet-header-archive) | Arşivlenen zaman çizelgesi başlıkları | 16 |
 | [`Time Sheet Line Archive`](#time-sheet-line-archive) | Arşivlenen zaman çizelgesi satırları | 21 |
+| [`Job Assigned Resource`](#job-assigned-resource) | Projeye atanan kaynaklar | 4 |
+| [`Job Assigned Resource Archive`](#job-assigned-resource-archive) | Arşivlenen projeye atanan kaynaklar | 5 |
+| [`Job WIP Warning`](#job-wip-warning) | Devam eden iş hesabının uyarıları | 5 |
+| [`Job Entry No.`](#job-entry-no) | Proje hareketlerinin son numarası | 2 |
+| [`Job Journal Quantity`](#job-journal-quantity) | Proje günlüğü mutabakatında ölçü birimine göre miktarlar | 5 |
+| [`Job Planning Line - Calendar`](#job-planning-line---calendar) | Planlama satırı için gönderilen takvim davetleri | 9 |
+| [`Job Resource Price`](#job-resource-price) | Eski fiyat yapısında projeye özel kaynak fiyatları | 12 |
+| [`Job Item Price`](#job-item-price) | Eski fiyat yapısında projeye özel stok fiyatları | 12 |
+| [`Job G/L Account Price`](#job-gl-account-price) | Eski fiyat yapısında projeye özel hesap fiyatları | 9 |
+| [`Res. Journal Batch`](#res-journal-batch) | Kaynak günlüğü grupları | 8 |
+| [`Res. Journal Template`](#res-journal-template) | Kaynak günlüğü şablonları | 15 |
+| [`Resource Cost`](#resource-cost) | Eski fiyat yapısında kaynak maliyetleri | 6 |
+| [`Resource Price`](#resource-price) | Eski fiyat yapısında kaynak fiyatları | 5 |
+| [`Resource Price Change`](#resource-price-change) | Toplu kaynak fiyatı değişikliği satırları | 6 |
+| [`Time Sheet Comment Line`](#time-sheet-comment-line) | Zaman çizelgesi yorumları | 6 |
+| [`Time Sheet Detail Archive`](#time-sheet-detail-archive) | Arşivlenen zaman çizelgesinin günlük saatleri | 18 |
+| [`Time Sheet Cmt. Line Archive`](#time-sheet-cmt-line-archive) | Arşivlenen zaman çizelgesi yorumları | 6 |
+| [`User Time Register`](#user-time-register) | Kullanıcıların günlük program kullanım süresi | 3 |
 
 ## Job
 
@@ -47,6 +65,8 @@ Proje kartı (ekranda Project, eski adı Job)
 > Tablo numarası 167. SQL adı: Business Central'da `[ŞİRKET ADI$Job$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Job]`.
 
 > Ekranda adı Project olarak görünür, tablo ve alan adları Job olarak kalmıştır.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`.
 
 **Birincil anahtar:** `No.`
 
@@ -159,6 +179,10 @@ Proje kartı (ekranda Project, eski adı Job)
 | `Price Calculation Method` | Enum |  | Fiyat hesaplama yöntemi (0 boş, 1 En düşük fiyat) | 7000 |
 | `Cost Calculation Method` | Enum |  | Maliyet hesaplama yöntemi (0 boş, 1 En düşük fiyat) | 7001 |
 | `Completely Picked` | Boolean |  | Tamamı toplandı; FlowField, SQL'de yok, kaynağı Job Planning Line | 7300 |
+| `Resource (Total CO2e)` | Decimal |  | Kaynak satırlarının toplam CO2 eşdeğeri; FlowField, SQL'de yok, kaynağı Sustainability Value Entry; Sustainability eklentisi | 6210 |
+| `Item (Total CO2e)` | Decimal |  | Stok satırlarının toplam CO2 eşdeğeri; FlowField, SQL'de yok, kaynağı Sustainability Value Entry; Sustainability eklentisi | 6211 |
+| `G/L Account (Total CO2e)` | Decimal |  | Ana hesap satırlarının toplam CO2 eşdeğeri; FlowField, SQL'de yok, kaynağı Sustainability Value Entry; Sustainability eklentisi | 6212 |
+| `Total CO2e` | Decimal |  | Toplam CO2 eşdeğeri; FlowField, SQL'de yok, kaynağı Sustainability Value Entry; Sustainability eklentisi | 6213 |
 
 **İlişkiler**
 
@@ -202,6 +226,8 @@ Proje kartı (ekranda Project, eski adı Job)
 Proje görevleri
 
 > Tablo numarası 1001. SQL adı: Business Central'da `[ŞİRKET ADI$Job Task$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Job Task]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`; Field Service Integration `$1ba1031e-eae9-4f20-b9d2-d19b6d1e3f29`.
 
 **Birincil anahtar:** `Job No.`, `Job Task No.`
 
@@ -283,6 +309,11 @@ Proje görevleri
 | `Your Reference` | Text | 35 | Karşı tarafın referansı | 133 |
 | `Price Calculation Method` | Enum |  | Fiyat hesaplama yöntemi (0 boş, 1 En düşük fiyat) | 134 |
 | `Invoice Currency Code` | Code | 10 | Fatura para birimi kodu | 140 |
+| `Resource (Total CO2e)` | Decimal |  | Kaynak satırlarının toplam CO2 eşdeğeri; FlowField, SQL'de yok, kaynağı Sustainability Value Entry; Sustainability eklentisi | 6210 |
+| `Item (Total CO2e)` | Decimal |  | Stok satırlarının toplam CO2 eşdeğeri; FlowField, SQL'de yok, kaynağı Sustainability Value Entry; Sustainability eklentisi | 6211 |
+| `G/L Account (Total CO2e)` | Decimal |  | Ana hesap satırlarının toplam CO2 eşdeğeri; FlowField, SQL'de yok, kaynağı Sustainability Value Entry; Sustainability eklentisi | 6212 |
+| `Total CO2e` | Decimal |  | Toplam CO2 eşdeğeri; FlowField, SQL'de yok, kaynağı Sustainability Value Entry; Sustainability eklentisi | 6213 |
+| `Coupled to FS` | Boolean |  | Field Service kaydıyla eşlendi; FlowField, SQL'de yok, kaynağı CRM Integration Record; Field Service Integration eklentisi | 12000 |
 
 **İlişkiler**
 
@@ -473,6 +504,7 @@ Proje planlama satırları (bütçe ve faturalanacak)
 | `Unit of Measure Code` | [`Resource Unit of Measure`](#resource-unit-of-measure) | Code ile eşleşir; Resource No. = No.; Type = Resource iken |
 | `Unit of Measure Code` | [`Unit of Measure`](08-stok.md#unit-of-measure) | Code ile eşleşir |
 | `Location Code` | [`Location`](08-stok.md#location) | Code ile eşleşir |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Work Type Code` | [`Work Type`](#work-type) | Code ile eşleşir |
 | `Customer Price Group` | [`Customer Price Group`](07-fiyat.md#customer-price-group) | Code ile eşleşir |
 | `Country/Region Code` | [`Country/Region`](20-genel.md#countryregion) | Code ile eşleşir |
@@ -528,6 +560,8 @@ Proje planlama satırlarının faturaları
 Proje hareketleri (kullanım ve satış)
 
 > Tablo numarası 169. SQL adı: Business Central'da `[ŞİRKET ADI$Job Ledger Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Job Ledger Entry]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Expense Agent `$66efe10c-8033-403b-a86d-77c0887178ba`.
 
 **Birincil anahtar:** `Entry No.`
 
@@ -618,6 +652,8 @@ Proje hareketleri (kullanım ve satış)
 | `Package No.` | Code | 50 | Paket numarası | 6515 |
 | `Service Order No.` | Code | 20 | Servis siparişi numarası | 5900 |
 | `Posted Service Shipment No.` | Code | 20 | Kaydedilmiş servis sevkiyatı numarası | 5901 |
+| `Expense Report No.` | Code | 20 | Masraf raporu numarası; Expense Agent eklentisi | 6900 |
+| `Expense Report Line No.` | Integer |  | Masraf raporu satır numarası; Expense Agent eklentisi | 6901 |
 
 **İlişkiler**
 
@@ -637,6 +673,7 @@ Proje hareketleri (kullanım ve satış)
 | `Global Dimension 2 Code` | [`Dimension Value`](01-finans.md#dimension-value) | Code ile eşleşir; Global Dimension No. = 2 |
 | `Work Type Code` | [`Work Type`](#work-type) | Code ile eşleşir |
 | `Customer Price Group` | [`Customer Price Group`](07-fiyat.md#customer-price-group) | Code ile eşleşir |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Source Code` | [`Source Code`](20-genel.md#source-code) | Code ile eşleşir |
 | `Shpt. Method Code` | [`Shipment Method`](20-genel.md#shipment-method) | Code ile eşleşir |
 | `Reason Code` | [`Reason Code`](20-genel.md#reason-code) | Code ile eşleşir |
@@ -657,12 +694,16 @@ Proje hareketleri (kullanım ve satış)
 | `Ledger Entry No.` | [`G/L Entry`](01-finans.md#gl-entry) | Entry No. ile eşleşir; Ledger Entry Type = G/L Account iken |
 | `Variant Code` | [`Item Variant`](08-stok.md#item-variant) | Code ile eşleşir; Item No. = No.; Type = Item iken |
 | `Bin Code` | [`Bin`](09-depo.md#bin) | Code ile eşleşir; Location Code = Location Code |
+| `Expense Report No.` | [`Posted Expense Report Header`](28-masraf.md#posted-expense-report-header) | No. ile eşleşir |
+| `Expense Report Line No.` | [`Posted Expense Report Line`](28-masraf.md#posted-expense-report-line) | Line No. ile eşleşir; Document No. = Expense Report No. |
 
 ## Job Journal Line
 
 Kaydedilmemiş proje günlüğü satırları
 
 > Tablo numarası 210. SQL adı: Business Central'da `[ŞİRKET ADI$Job Journal Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Job Journal Line]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`; Expense Agent `$66efe10c-8033-403b-a86d-77c0887178ba`.
 
 **Birincil anahtar:** `Journal Template Name`, `Journal Batch Name`, `Line No.`
 
@@ -759,6 +800,14 @@ Kaydedilmemiş proje günlüğü satırları
 | `Cost Calculation Method` | Enum |  | Maliyet hesaplama yöntemi (0 boş, 1 En düşük fiyat) | 7001 |
 | `Service Order No.` | Code | 20 | Servis siparişi numarası | 5900 |
 | `Posted Service Shipment No.` | Code | 20 | Kaydedilmiş servis sevkiyatı numarası | 5901 |
+| `Sust. Account No.` | Code | 20 | Sürdürülebilirlik hesabı numarası; Sustainability eklentisi | 6210 |
+| `Sust. Account Name` | Text | 100 | Sürdürülebilirlik hesabı adı; Sustainability eklentisi | 6211 |
+| `Sust. Account Category` | Code | 20 | Sürdürülebilirlik hesabı kategorisi; Sustainability eklentisi | 6212 |
+| `Sust. Account Subcategory` | Code | 20 | Sürdürülebilirlik hesabı alt kategorisi; Sustainability eklentisi | 6213 |
+| `CO2e per Unit` | Decimal |  | Birim başına CO2 eşdeğeri; Sustainability eklentisi | 6214 |
+| `Total CO2e` | Decimal |  | Toplam CO2 eşdeğeri; Sustainability eklentisi | 6215 |
+| `Expense Report No.` | Code | 20 | Masraf raporu numarası; Expense Agent eklentisi | 6900 |
+| `Expense Report Line No.` | Integer |  | Masraf raporu satır numarası; Expense Agent eklentisi | 6901 |
 
 **İlişkiler**
 
@@ -803,6 +852,11 @@ Kaydedilmemiş proje günlüğü satırları
 | `Ledger Entry No.` | [`Item Ledger Entry`](08-stok.md#item-ledger-entry) | Entry No. ile eşleşir; Ledger Entry Type = Item iken |
 | `Ledger Entry No.` | [`G/L Entry`](01-finans.md#gl-entry) | Entry No. ile eşleşir; Ledger Entry Type = G/L Account iken |
 | `Variant Code` | [`Item Variant`](08-stok.md#item-variant) | Code ile eşleşir; Item No. = No.; Type = Item iken |
+| `Sust. Account No.` | [`Sustainability Account`](27-surdurulebilirlik.md#sustainability-account) | No. ile eşleşir |
+| `Sust. Account Category` | [`Sustain. Account Category`](27-surdurulebilirlik.md#sustain-account-category) | Code ile eşleşir |
+| `Sust. Account Subcategory` | [`Sustain. Account Subcategory`](27-surdurulebilirlik.md#sustain-account-subcategory) | Code ile eşleşir; Category Code = Sust. Account Category |
+| `Expense Report No.` | [`Posted Expense Report Header`](28-masraf.md#posted-expense-report-header) | No. ile eşleşir |
+| `Expense Report Line No.` | [`Posted Expense Report Line`](28-masraf.md#posted-expense-report-line) | Line No. ile eşleşir; Document No. = Expense Report No. |
 
 ## Job Journal Batch
 
@@ -899,6 +953,7 @@ Proje kayıt defteri
 | `From Entry No.` | [`Job Ledger Entry`](#job-ledger-entry) | Entry No. ile eşleşir |
 | `To Entry No.` | [`Job Ledger Entry`](#job-ledger-entry) | Entry No. ile eşleşir |
 | `Source Code` | [`Source Code`](20-genel.md#source-code) | Code ile eşleşir |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 
 ## Job Posting Group
 
@@ -990,8 +1045,8 @@ Devam eden iş hesaplama yöntemleri
 | `Description` | Text | 100 | Açıklama | 2 |
 | `WIP Cost` | Boolean |  | Devam eden iş maliyeti | 3 |
 | `WIP Sales` | Boolean |  | Devam eden iş satışı | 4 |
-| `Recognized Costs` | Enum |  | Tanınan maliyet yöntemi (0 Tamamlanınca, 1 Satış maliyeti, 2 Maliyet değeri, 3 Contract (Invoiced Cost), 4 Kullanım maliyeti) | 5 |
-| `Recognized Sales` | Enum |  | Tanınan satış yöntemi | 6 |
+| `Recognized Costs` | Enum |  | Tanınan maliyet yöntemi (0 Tamamlanınca, 1 Satış maliyeti, 2 Maliyet değeri, 3 Sözleşme (faturalanan maliyet), 4 Kullanım maliyeti) | 5 |
+| `Recognized Sales` | Enum |  | Tanınan satış yöntemi (0 Tamamlanınca, 1 Sözleşme (faturalanan fiyat), 2 Kullanım maliyeti, 3 Kullanım (toplam fiyat), 4 Tamamlanma yüzdesi, 5 Satış değeri) | 6 |
 | `Valid` | Boolean |  | Geçerli | 7 |
 | `System Defined` | Boolean |  | Sistemle gelen yöntem | 8 |
 | `System-Defined Index` | Integer |  | Sistemle gelen yöntemin sırası | 9 |
@@ -1290,6 +1345,7 @@ Arşivlenen proje sürümleri
 | `Ship-to Country/Region Code` | [`Country/Region`](20-genel.md#countryregion) | Code ile eşleşir |
 | `Payment Method Code` | [`Payment Method`](04-banka-odeme.md#payment-method) | Code ile eşleşir |
 | `Payment Terms Code` | [`Payment Terms`](02-musteri.md#payment-terms) | Code ile eşleşir |
+| `Archived By` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 
 ## Job Task Archive
 
@@ -1541,6 +1597,7 @@ Arşivlenen proje planlama satırları
 | `Unit of Measure Code` | [`Resource Unit of Measure`](#resource-unit-of-measure) | Code ile eşleşir; Resource No. = No.; Type = Resource iken |
 | `Unit of Measure Code` | [`Unit of Measure`](08-stok.md#unit-of-measure) | Code ile eşleşir |
 | `Location Code` | [`Location`](08-stok.md#location) | Code ile eşleşir |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Work Type Code` | [`Work Type`](#work-type) | Code ile eşleşir |
 | `Customer Price Group` | [`Customer Price Group`](07-fiyat.md#customer-price-group) | Code ile eşleşir |
 | `Country/Region Code` | [`Country/Region`](20-genel.md#countryregion) | Code ile eşleşir |
@@ -1602,6 +1659,8 @@ Proje kurulumu (tek satır)
 Kaynak kartı (kişi veya makine)
 
 > Tablo numarası 156. SQL adı: Business Central'da `[ŞİRKET ADI$Resource$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Resource]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`; Service Declaration `$e2ae191d-8829-44c3-a373-3749a2742d4d`.
 
 **Birincil anahtar:** `No.`
 
@@ -1669,6 +1728,14 @@ Kaynak kartı (kişi veya makine)
 | `Qty. on Service Order` | Decimal |  | Servis siparişlerindeki miktar; FlowField, SQL'de yok, kaynağı Service Order Allocation | 5900 |
 | `Service Zone Filter` | Code | 10 | Servis bölgesi süzgeci | 5901 |
 | `In Customer Zone` | Boolean |  | Müşterinin servis bölgesinde; FlowField, SQL'de yok, kaynağı Resource Service Zone | 5902 |
+| `Default Sust. Account` | Code | 20 | Varsayılan sürdürülebilirlik hesabı; Sustainability eklentisi | 6210 |
+| `Default CO2 Emission` | Decimal |  | Varsayılan CO2 emisyonu; Sustainability eklentisi | 6211 |
+| `Default CH4 Emission` | Decimal |  | Varsayılan CH4 emisyonu; Sustainability eklentisi | 6212 |
+| `Default N2O Emission` | Decimal |  | Varsayılan N2O emisyonu; Sustainability eklentisi | 6213 |
+| `CO2e per Unit` | Decimal |  | Birim başına CO2 eşdeğeri; Sustainability eklentisi | 6214 |
+| `CO2e Last Date Modified` | Date |  | CO2 eşdeğerinin son değiştiği tarih; Sustainability eklentisi | 6215 |
+| `Service Transaction Type Code` | Code | 20 | Hizmet işlem türü kodu; Service Declaration eklentisi | 5010 |
+| `Exclude From Service Decl.` | Boolean |  | Hizmet beyanı dışında tut; Service Declaration eklentisi | 5011 |
 
 **İlişkiler**
 
@@ -1691,6 +1758,8 @@ Kaynak kartı (kişi veya makine)
 | `Time Sheet Approver User ID` | [`User Setup`](21-sistem.md#user-setup) | User ID ile eşleşir |
 | `Default Deferral Template Code` | [`Deferral Template`](01-finans.md#deferral-template) | Deferral Code ile eşleşir |
 | `Service Zone Filter` | [`Service Zone`](15-servis.md#service-zone) | Code ile eşleşir |
+| `Default Sust. Account` | [`Sustainability Account`](27-surdurulebilirlik.md#sustainability-account) | No. ile eşleşir |
+| `Service Transaction Type Code` | [`Service Transaction Type`](29-diger-eklentiler.md#service-transaction-type) | Code ile eşleşir |
 
 ## Resource Group
 
@@ -1735,6 +1804,8 @@ Kaynak grupları
 Kaynak hareketleri
 
 > Tablo numarası 203. SQL adı: Business Central'da `[ŞİRKET ADI$Res_ Ledger Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Res_ Ledger Entry]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Service Declaration `$e2ae191d-8829-44c3-a373-3749a2742d4d`.
 
 **Birincil anahtar:** `Entry No.`
 
@@ -1785,6 +1856,8 @@ Kaynak hareketleri
 | `Shortcut Dimension 6 Code` | Code | 20 | 6. kısayol boyutu değeri kodu; FlowField, SQL'de yok, kaynağı Dimension Set Entry | 484 |
 | `Shortcut Dimension 7 Code` | Code | 20 | 7. kısayol boyutu değeri kodu; FlowField, SQL'de yok, kaynağı Dimension Set Entry | 485 |
 | `Shortcut Dimension 8 Code` | Code | 20 | 8. kısayol boyutu değeri kodu; FlowField, SQL'de yok, kaynağı Dimension Set Entry | 486 |
+| `Service Transaction Type Code` | Code | 20 | Hizmet işlem türü kodu; Service Declaration eklentisi | 5010 |
+| `Applicable For Serv. Decl.` | Boolean |  | Hizmet beyanına girer; Service Declaration eklentisi | 5011 |
 
 **İlişkiler**
 
@@ -1797,6 +1870,7 @@ Kaynak hareketleri
 | `Unit of Measure Code` | [`Unit of Measure`](08-stok.md#unit-of-measure) | Code ile eşleşir |
 | `Global Dimension 1 Code` | [`Dimension Value`](01-finans.md#dimension-value) | Code ile eşleşir; Global Dimension No. = 1 |
 | `Global Dimension 2 Code` | [`Dimension Value`](01-finans.md#dimension-value) | Code ile eşleşir; Global Dimension No. = 2 |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Source Code` | [`Source Code`](20-genel.md#source-code) | Code ile eşleşir |
 | `Reason Code` | [`Reason Code`](20-genel.md#reason-code) | Code ile eşleşir |
 | `Gen. Bus. Posting Group` | [`Gen. Business Posting Group`](01-finans.md#gen-business-posting-group) | Code ile eşleşir |
@@ -1806,12 +1880,15 @@ Kaynak hareketleri
 | `Source No.` | [`Vendor`](03-satici.md#vendor) | No. ile eşleşir; Source Type = Vendor iken |
 | `Resource Register No.` | [`Resource Register`](#resource-register) | No. ile eşleşir |
 | `Dimension Set ID` | [`Dimension Set Entry`](01-finans.md#dimension-set-entry) | Dimension Set ID ile eşleşir |
+| `Service Transaction Type Code` | [`Service Transaction Type`](29-diger-eklentiler.md#service-transaction-type) | Code ile eşleşir |
 
 ## Res. Journal Line
 
 Kaydedilmemiş kaynak günlüğü satırları
 
 > Tablo numarası 207. SQL adı: Business Central'da `[ŞİRKET ADI$Res_ Journal Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Res_ Journal Line]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`; Service Declaration `$e2ae191d-8829-44c3-a373-3749a2742d4d`.
 
 **Birincil anahtar:** `Journal Template Name`, `Journal Batch Name`, `Line No.`
 
@@ -1860,11 +1937,20 @@ Kaydedilmemiş kaynak günlüğü satırları
 | `Time Sheet Line No.` | Integer |  | Zaman çizelgesi satır numarası | 951 |
 | `Time Sheet Date` | Date |  | Zaman çizelgesi tarihi | 952 |
 | `System-Created Entry` | Boolean |  | Sistem tarafından oluşturuldu | 959 |
+| `Sust. Account No.` | Code | 20 | Sürdürülebilirlik hesabı numarası; Sustainability eklentisi | 6210 |
+| `Sust. Account Name` | Text | 100 | Sürdürülebilirlik hesabı adı; Sustainability eklentisi | 6211 |
+| `Sust. Account Category` | Code | 20 | Sürdürülebilirlik hesabı kategorisi; Sustainability eklentisi | 6212 |
+| `Sust. Account Subcategory` | Code | 20 | Sürdürülebilirlik hesabı alt kategorisi; Sustainability eklentisi | 6213 |
+| `CO2e per Unit` | Decimal |  | Birim başına CO2 eşdeğeri; Sustainability eklentisi | 6217 |
+| `Total CO2e` | Decimal |  | Toplam CO2 eşdeğeri; Sustainability eklentisi | 6218 |
+| `Service Transaction Type Code` | Code | 20 | Hizmet işlem türü kodu; Service Declaration eklentisi | 5010 |
+| `Applicable For Serv. Decl.` | Boolean |  | Hizmet beyanına girer; Service Declaration eklentisi | 5011 |
 
 **İlişkiler**
 
 | Alan | Tablo | Koşul |
 |---|---|---|
+| `Journal Template Name` | [`Res. Journal Template`](#res-journal-template) | Name ile eşleşir |
 | `Resource No.` | [`Resource`](#resource) | No. ile eşleşir |
 | `Resource Group No.` | [`Resource Group`](#resource-group) | No. ile eşleşir |
 | `Work Type Code` | [`Work Type`](#work-type) | Code ile eşleşir |
@@ -1873,6 +1959,7 @@ Kaydedilmemiş kaynak günlüğü satırları
 | `Shortcut Dimension 1 Code` | [`Dimension Value`](01-finans.md#dimension-value) | Code ile eşleşir; Global Dimension No. = 1 |
 | `Shortcut Dimension 2 Code` | [`Dimension Value`](01-finans.md#dimension-value) | Code ile eşleşir; Global Dimension No. = 2 |
 | `Source Code` | [`Source Code`](20-genel.md#source-code) | Code ile eşleşir |
+| `Journal Batch Name` | [`Res. Journal Batch`](#res-journal-batch) | Name ile eşleşir; Journal Template Name = Journal Template Name |
 | `Reason Code` | [`Reason Code`](20-genel.md#reason-code) | Code ile eşleşir |
 | `Gen. Bus. Posting Group` | [`Gen. Business Posting Group`](01-finans.md#gen-business-posting-group) | Code ile eşleşir |
 | `Gen. Prod. Posting Group` | [`Gen. Product Posting Group`](01-finans.md#gen-product-posting-group) | Code ile eşleşir |
@@ -1882,6 +1969,10 @@ Kaydedilmemiş kaynak günlüğü satırları
 | `Time Sheet No.` | [`Time Sheet Header`](#time-sheet-header) | No. ile eşleşir |
 | `Time Sheet Line No.` | [`Time Sheet Line`](#time-sheet-line) | Line No. ile eşleşir; Time Sheet No. = Time Sheet No. |
 | `Time Sheet Date` | [`Time Sheet Detail`](#time-sheet-detail) | Date ile eşleşir; Time Sheet No. = Time Sheet No.; Time Sheet Line No. = Time Sheet Line No. |
+| `Sust. Account No.` | [`Sustainability Account`](27-surdurulebilirlik.md#sustainability-account) | No. ile eşleşir |
+| `Sust. Account Category` | [`Sustain. Account Category`](27-surdurulebilirlik.md#sustain-account-category) | Code ile eşleşir |
+| `Sust. Account Subcategory` | [`Sustain. Account Subcategory`](27-surdurulebilirlik.md#sustain-account-subcategory) | Code ile eşleşir; Category Code = Sust. Account Category |
+| `Service Transaction Type Code` | [`Service Transaction Type`](29-diger-eklentiler.md#service-transaction-type) | Code ile eşleşir |
 
 ## Res. Capacity Entry
 
@@ -1936,6 +2027,7 @@ Kaynak kayıt defteri
 | `From Entry No.` | [`Res. Ledger Entry`](#res-ledger-entry) | Entry No. ile eşleşir |
 | `To Entry No.` | [`Res. Ledger Entry`](#res-ledger-entry) | Entry No. ile eşleşir |
 | `Source Code` | [`Source Code`](20-genel.md#source-code) | Code ile eşleşir |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 
 ## Resource Unit of Measure
 
@@ -1978,8 +2070,8 @@ Kaynak kurulumu (tek satır)
 | `Resource Nos.` | Code | 20 | Kaynak numara serisi | 2 |
 | `Time Sheet Nos.` | Code | 20 | Zaman çizelgesi numara serisi | 950 |
 | `Time Sheet First Weekday` | Option |  | Zaman çizelgesinin ilk günü (0 Pazartesi, 1 Salı, 2 Çarşamba, 3 Perşembe, 4 Cuma, 5 Cumartesi, 6 Pazar) | 951 |
-| `Time Sheet by Job Approval` | Option |  | Proje çizelgelerini kim onaylar | 952 |
-| `Time Sheet Submission Policy` | Option |  | Boş çizelge gönderme kuralı | 954 |
+| `Time Sheet by Job Approval` | Option |  | Proje çizelgelerini kim onaylar (0 Hiçbir zaman, 1 Yalnızca makine, 2 Her zaman) | 952 |
+| `Time Sheet Submission Policy` | Option |  | Boş çizelge gönderme kuralı (0 Boş satırlar gönderilmez, 1 Boş satırda hata ver) | 954 |
 | `Incl. Time Sheet Date in Jnl.` | Boolean |  | Günlük açıklamasına çizelge tarihini ekle | 955 |
 
 **İlişkiler**
@@ -2267,3 +2359,505 @@ Arşivlenen zaman çizelgesi satırları
 | `Service Order No.` | [`Service Header`](15-servis.md#service-header) | No. ile eşleşir; Posted = false iken |
 | `Assembly Order No.` | [`Assembly Header`](10-uretim.md#assembly-header) | No. ile eşleşir; Posted = false iken |
 | `Approved By` | [`User Setup`](21-sistem.md#user-setup) | User ID ile eşleşir |
+
+## Job Assigned Resource
+
+Projeye atanan kaynaklar
+
+> Tablo numarası 1008. SQL adı: Business Central'da `[ŞİRKET ADI$Job Assigned Resource$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Job Assigned Resource]`.
+
+**Birincil anahtar:** `Job No.`, `Job Task No.`, `Resource No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Job No.` | Code | 20 | Proje numarası | 1 |
+| `Job Task No.` | Code | 20 | Proje görevi numarası | 2 |
+| `Resource No.` | Code | 20 | Kaynak numarası | 3 |
+| `Resource Name` | Text | 100 | Kaynak adı; FlowField, SQL'de yok, kaynağı Resource | 4 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Job No.` | [`Job`](#job) | No. ile eşleşir |
+| `Job Task No.` | [`Job Task`](#job-task) | Job Task No. ile eşleşir; Job No. = Job No. |
+| `Resource No.` | [`Resource`](#resource) | No. ile eşleşir |
+
+## Job Assigned Resource Archive
+
+Arşivlenen projeye atanan kaynaklar
+
+> Tablo numarası 5140. SQL adı: Business Central'da `[ŞİRKET ADI$Job Assigned Resource Archive$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Job Assigned Resource Archive]`.
+
+**Birincil anahtar:** `Job No.`, `Job Task No.`, `Resource No.`, `Version No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Job No.` | Code | 20 | Proje numarası | 1 |
+| `Job Task No.` | Code | 20 | Proje görevi numarası | 2 |
+| `Resource No.` | Code | 20 | Kaynak numarası | 3 |
+| `Resource Name` | Text | 100 | Kaynak adı; FlowField, SQL'de yok, kaynağı Resource | 4 |
+| `Version No.` | Integer |  | Sürüm numarası | 5047 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Job No.` | [`Job Archive`](#job-archive) | anahtarla eşleşir |
+| `Resource No.` | [`Resource`](#resource) | No. ile eşleşir |
+
+## Job WIP Warning
+
+Devam eden iş hesabının uyarıları
+
+> Tablo numarası 1007. SQL adı: Business Central'da `[ŞİRKET ADI$Job WIP Warning$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Job WIP Warning]`.
+
+**Birincil anahtar:** `Entry No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Entry No.` | Integer |  | Kayıt numarası | 1 |
+| `Job No.` | Code | 20 | Proje numarası | 2 |
+| `Job Task No.` | Code | 20 | Proje görevi numarası | 3 |
+| `Job WIP Total Entry No.` | Integer |  | Devam eden iş toplamının kayıt numarası | 4 |
+| `Warning Message` | Text | 250 | Uyarı metni | 5 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Job No.` | [`Job`](#job) | No. ile eşleşir |
+| `Job Task No.` | [`Job Task`](#job-task) | Job Task No. ile eşleşir |
+| `Job WIP Total Entry No.` | [`Job WIP Total`](#job-wip-total) | Entry No. ile eşleşir |
+
+## Job Entry No.
+
+Proje hareketlerinin son numarası
+
+> Tablo numarası 1015. SQL adı: Business Central'da `[ŞİRKET ADI$Job Entry No_$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Job Entry No_]`.
+
+**Birincil anahtar:** `Primary Key`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Primary Key` | Code | 10 | Birincil anahtar (tabloda tek satır vardır, değeri boştur) | 1 |
+| `Entry No.` | Integer |  | Kayıt numarası | 2 |
+
+## Job Journal Quantity
+
+Proje günlüğü mutabakatında ölçü birimine göre miktarlar
+
+> Tablo numarası 278. SQL adı: Business Central'da `[ŞİRKET ADI$Job Journal Quantity$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Job Journal Quantity]`.
+
+**Birincil anahtar:** `Is Total`, `Unit of Measure Code`, `Line Type`, `Work Type Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Is Total` | Boolean |  | Toplam satırı mı | 1 |
+| `Unit of Measure Code` | Code | 10 | Ölçü birimi kodu | 2 |
+| `Line Type` | Option |  | Satır türü (0 boş, 1 Toplam) | 3 |
+| `Work Type Code` | Code | 10 | İş türü kodu | 4 |
+| `Quantity` | Decimal |  | Miktar | 5 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Unit of Measure Code` | [`Unit of Measure`](08-stok.md#unit-of-measure) | Code ile eşleşir |
+| `Work Type Code` | [`Work Type`](#work-type) | Code ile eşleşir |
+
+## Job Planning Line - Calendar
+
+Planlama satırı için gönderilen takvim davetleri
+
+> Tablo numarası 1034. SQL adı: Business Central'da `[ŞİRKET ADI$Job Planning Line - Calendar$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Job Planning Line - Calendar]`.
+
+**Birincil anahtar:** `Job No.`, `Job Task No.`, `Planning Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Job No.` | Code | 20 | Proje numarası | 1 |
+| `Job Task No.` | Code | 20 | Proje görevi numarası | 2 |
+| `Planning Line No.` | Integer |  | Planlama satırı numarası | 3 |
+| `Resource No.` | Code | 20 | Kaynak numarası | 4 |
+| `Planning Date` | Date |  | Planlama tarihi | 6 |
+| `Quantity` | Decimal |  | Miktar | 7 |
+| `Description` | Text | 100 | Açıklama | 8 |
+| `UID` | Guid |  | Takvim daveti kimliği | 9 |
+| `Sequence` | Integer |  | Sıra | 10 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Job No.` | [`Job Planning Line`](#job-planning-line) | Job No. ile eşleşir |
+| `Job Task No.` | [`Job Planning Line`](#job-planning-line) | Job Task No. ile eşleşir |
+| `Planning Line No.` | [`Job Planning Line`](#job-planning-line) | Line No. ile eşleşir |
+| `Resource No.` | [`Resource`](#resource) | No. ile eşleşir |
+
+## Job Resource Price
+
+Eski fiyat yapısında projeye özel kaynak fiyatları
+
+> Tablo numarası 1012. SQL adı: Business Central'da `[ŞİRKET ADI$Job Resource Price$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Job Resource Price]`.
+
+**Birincil anahtar:** `Job No.`, `Job Task No.`, `Type`, `Code`, `Work Type Code`, `Currency Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Job No.` | Code | 20 | Proje numarası | 1 |
+| `Job Task No.` | Code | 20 | Proje görevi numarası | 2 |
+| `Type` | Option |  | Tür (0 Kaynak, 1 Kaynak grubu, 2 Hepsi) | 3 |
+| `Code` | Code | 20 | Kod | 4 |
+| `Work Type Code` | Code | 10 | İş türü kodu | 5 |
+| `Unit Price` | Decimal |  | Birim satış fiyatı | 6 |
+| `Currency Code` | Code | 10 | Para birimi kodu (boş: yerel para birimi) | 7 |
+| `Unit Cost Factor` | Decimal |  | Birim maliyet çarpanı | 8 |
+| `Line Discount %` | Decimal |  | Satır iskontosu (%) | 9 |
+| `Description` | Text | 100 | Açıklama | 10 |
+| `Apply Job Price` | Boolean |  | Proje fiyatını uygula | 11 |
+| `Apply Job Discount` | Boolean |  | Proje iskontosunu uygula | 12 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Job No.` | [`Job`](#job) | No. ile eşleşir |
+| `Job Task No.` | [`Job Task`](#job-task) | Job Task No. ile eşleşir; Job No. = Job No. |
+| `Code` | [`Resource`](#resource) | No. ile eşleşir; Type = Resource iken |
+| `Code` | [`Resource Group`](#resource-group) | No. ile eşleşir; Type = Group(Resource) iken |
+| `Work Type Code` | [`Work Type`](#work-type) | Code ile eşleşir |
+| `Currency Code` | [`Currency`](01-finans.md#currency) | Code ile eşleşir |
+
+## Job Item Price
+
+Eski fiyat yapısında projeye özel stok fiyatları
+
+> Tablo numarası 1013. SQL adı: Business Central'da `[ŞİRKET ADI$Job Item Price$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Job Item Price]`.
+
+**Birincil anahtar:** `Job No.`, `Job Task No.`, `Item No.`, `Variant Code`, `Unit of Measure Code`, `Currency Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Job No.` | Code | 20 | Proje numarası | 1 |
+| `Job Task No.` | Code | 20 | Proje görevi numarası | 2 |
+| `Item No.` | Code | 20 | Stok numarası | 3 |
+| `Unit of Measure Code` | Code | 10 | Ölçü birimi kodu | 4 |
+| `Unit Price` | Decimal |  | Birim satış fiyatı | 5 |
+| `Currency Code` | Code | 10 | Para birimi kodu (boş: yerel para birimi) | 6 |
+| `Unit Cost Factor` | Decimal |  | Birim maliyet çarpanı | 7 |
+| `Line Discount %` | Decimal |  | Satır iskontosu (%) | 8 |
+| `Description` | Text | 100 | Açıklama; FlowField, SQL'de yok, kaynağı Item | 9 |
+| `Variant Code` | Code | 10 | Varyant kodu | 10 |
+| `Apply Job Price` | Boolean |  | Proje fiyatını uygula | 11 |
+| `Apply Job Discount` | Boolean |  | Proje iskontosunu uygula | 12 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Job No.` | [`Job`](#job) | No. ile eşleşir |
+| `Job Task No.` | [`Job Task`](#job-task) | Job Task No. ile eşleşir; Job No. = Job No. |
+| `Item No.` | [`Item`](08-stok.md#item) | No. ile eşleşir |
+| `Unit of Measure Code` | [`Item Unit of Measure`](08-stok.md#item-unit-of-measure) | Code ile eşleşir; Item No. = Item No. |
+| `Currency Code` | [`Currency`](01-finans.md#currency) | Code ile eşleşir |
+| `Variant Code` | [`Item Variant`](08-stok.md#item-variant) | Code ile eşleşir; Item No. = Item No. |
+
+## Job G/L Account Price
+
+Eski fiyat yapısında projeye özel hesap fiyatları
+
+> Tablo numarası 1014. SQL adı: Business Central'da `[ŞİRKET ADI$Job G_L Account Price$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Job G_L Account Price]`.
+
+**Birincil anahtar:** `Job No.`, `Job Task No.`, `G/L Account No.`, `Currency Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Job No.` | Code | 20 | Proje numarası | 1 |
+| `Job Task No.` | Code | 20 | Proje görevi numarası | 2 |
+| `G/L Account No.` | Code | 20 | Ana hesap numarası | 3 |
+| `Unit Price` | Decimal |  | Birim satış fiyatı | 5 |
+| `Currency Code` | Code | 10 | Para birimi kodu (boş: yerel para birimi) | 6 |
+| `Unit Cost Factor` | Decimal |  | Birim maliyet çarpanı | 7 |
+| `Line Discount %` | Decimal |  | Satır iskontosu (%) | 8 |
+| `Unit Cost` | Decimal |  | Birim maliyet | 9 |
+| `Description` | Text | 100 | Açıklama; FlowField, SQL'de yok, kaynağı G/L Account | 10 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Job No.` | [`Job`](#job) | No. ile eşleşir |
+| `Job Task No.` | [`Job Task`](#job-task) | Job Task No. ile eşleşir; Job No. = Job No. |
+| `G/L Account No.` | [`G/L Account`](01-finans.md#gl-account) | No. ile eşleşir |
+| `Currency Code` | [`Currency`](01-finans.md#currency) | Code ile eşleşir |
+
+## Res. Journal Batch
+
+Kaynak günlüğü grupları
+
+> Tablo numarası 236. SQL adı: Business Central'da `[ŞİRKET ADI$Res_ Journal Batch$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Res_ Journal Batch]`.
+
+**Birincil anahtar:** `Journal Template Name`, `Name`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Journal Template Name` | Code | 10 | Günlük şablonu adı | 1 |
+| `Name` | Code | 10 | Ad | 2 |
+| `Description` | Text | 100 | Açıklama | 3 |
+| `Reason Code` | Code | 10 | Neden kodu | 4 |
+| `No. Series` | Code | 20 | Numara serisi | 5 |
+| `Posting No. Series` | Code | 20 | Kayıt numara serisi | 6 |
+| `Recurring` | Boolean |  | Yinelenen; FlowField, SQL'de yok, kaynağı Res. Journal Template | 22 |
+| `No. of Lines` | Integer |  | Satır sayısı; FlowField, SQL'de yok, kaynağı Res. Journal Line | 40 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Journal Template Name` | [`Res. Journal Template`](#res-journal-template) | Name ile eşleşir |
+| `Reason Code` | [`Reason Code`](20-genel.md#reason-code) | Code ile eşleşir |
+| `No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
+| `Posting No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
+
+## Res. Journal Template
+
+Kaynak günlüğü şablonları
+
+> Tablo numarası 206. SQL adı: Business Central'da `[ŞİRKET ADI$Res_ Journal Template$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Res_ Journal Template]`.
+
+**Birincil anahtar:** `Name`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Name` | Code | 10 | Ad | 1 |
+| `Description` | Text | 80 | Açıklama | 2 |
+| `Test Report ID` | Integer |  | Deneme raporu numarası | 5 |
+| `Page ID` | Integer |  | Sayfa numarası | 6 |
+| `Posting Report ID` | Integer |  | Kayıt raporu numarası | 7 |
+| `Force Posting Report` | Boolean |  | Kayıt raporunu zorunlu yazdır | 8 |
+| `Source Code` | Code | 10 | Kaynak kodu | 10 |
+| `Reason Code` | Code | 10 | Neden kodu | 11 |
+| `Recurring` | Boolean |  | Yinelenen | 12 |
+| `Test Report Caption` | Text | 250 | Deneme raporu adı; FlowField, SQL'de yok, kaynağı AllObjWithCaption | 13 |
+| `Page Caption` | Text | 250 | Sayfa adı; FlowField, SQL'de yok, kaynağı AllObjWithCaption | 14 |
+| `Posting Report Caption` | Text | 250 | Kayıt raporu adı; FlowField, SQL'de yok, kaynağı AllObjWithCaption | 15 |
+| `No. Series` | Code | 20 | Numara serisi | 16 |
+| `Posting No. Series` | Code | 20 | Kayıt numara serisi | 17 |
+| `Increment Batch Name` | Boolean |  | Grup adını artır | 30 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Source Code` | [`Source Code`](20-genel.md#source-code) | Code ile eşleşir |
+| `Reason Code` | [`Reason Code`](20-genel.md#reason-code) | Code ile eşleşir |
+| `No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
+| `Posting No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
+
+## Resource Cost
+
+Eski fiyat yapısında kaynak maliyetleri
+
+> Tablo numarası 202. SQL adı: Business Central'da `[ŞİRKET ADI$Resource Cost$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Resource Cost]`.
+
+**Birincil anahtar:** `Type`, `Code`, `Work Type Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Type` | Option |  | Tür (0 Kaynak, 1 Kaynak grubu, 2 Hepsi) | 1 |
+| `Code` | Code | 20 | Kod | 2 |
+| `Work Type Code` | Code | 10 | İş türü kodu | 3 |
+| `Cost Type` | Option |  | Maliyet türü (0 Sabit, 1 Yüzde ek, 2 Tutar ek) | 4 |
+| `Direct Unit Cost` | Decimal |  | Doğrudan birim maliyet (alış fiyatı) | 5 |
+| `Unit Cost` | Decimal |  | Birim maliyet | 6 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Code` | [`Resource`](#resource) | No. ile eşleşir; Type = Resource iken |
+| `Code` | [`Resource Group`](#resource-group) | No. ile eşleşir; Type = Group(Resource) iken |
+| `Work Type Code` | [`Work Type`](#work-type) | Code ile eşleşir |
+
+## Resource Price
+
+Eski fiyat yapısında kaynak fiyatları
+
+> Tablo numarası 201. SQL adı: Business Central'da `[ŞİRKET ADI$Resource Price$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Resource Price]`.
+
+**Birincil anahtar:** `Type`, `Code`, `Work Type Code`, `Currency Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Type` | Option |  | Tür (0 Kaynak, 1 Kaynak grubu, 2 Hepsi) | 2 |
+| `Code` | Code | 20 | Kod | 3 |
+| `Work Type Code` | Code | 10 | İş türü kodu | 4 |
+| `Unit Price` | Decimal |  | Birim satış fiyatı | 5 |
+| `Currency Code` | Code | 10 | Para birimi kodu (boş: yerel para birimi) | 6 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Code` | [`Resource`](#resource) | No. ile eşleşir; Type = Resource iken |
+| `Code` | [`Resource Group`](#resource-group) | No. ile eşleşir; Type = Group(Resource) iken |
+| `Work Type Code` | [`Work Type`](#work-type) | Code ile eşleşir |
+| `Currency Code` | [`Currency`](01-finans.md#currency) | Code ile eşleşir |
+
+## Resource Price Change
+
+Toplu kaynak fiyatı değişikliği satırları
+
+> Tablo numarası 335. SQL adı: Business Central'da `[ŞİRKET ADI$Resource Price Change$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Resource Price Change]`.
+
+**Birincil anahtar:** `Type`, `Code`, `Work Type Code`, `Currency Code`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Type` | Option |  | Tür (0 Kaynak, 1 Kaynak grubu, 2 Hepsi) | 2 |
+| `Code` | Code | 20 | Kod | 3 |
+| `Work Type Code` | Code | 10 | İş türü kodu | 4 |
+| `Currency Code` | Code | 10 | Para birimi kodu (boş: yerel para birimi) | 5 |
+| `Current Unit Price` | Decimal |  | Geçerli birim fiyat | 6 |
+| `New Unit Price` | Decimal |  | Yeni birim satış fiyatı | 7 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Code` | [`Resource`](#resource) | No. ile eşleşir; Type = Resource iken |
+| `Code` | [`Resource Group`](#resource-group) | No. ile eşleşir; Type = Group(Resource) iken |
+| `Work Type Code` | [`Work Type`](#work-type) | Code ile eşleşir |
+| `Currency Code` | [`Currency`](01-finans.md#currency) | Code ile eşleşir |
+
+## Time Sheet Comment Line
+
+Zaman çizelgesi yorumları
+
+> Tablo numarası 953. SQL adı: Business Central'da `[ŞİRKET ADI$Time Sheet Comment Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Time Sheet Comment Line]`.
+
+**Birincil anahtar:** `No.`, `Time Sheet Line No.`, `Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `No.` | Code | 20 | Numara | 1 |
+| `Time Sheet Line No.` | Integer |  | Zaman çizelgesi satır numarası | 2 |
+| `Line No.` | Integer |  | Satır numarası | 3 |
+| `Date` | Date |  | Tarih | 4 |
+| `Code` | Code | 10 | Kod | 5 |
+| `Comment` | Text | 80 | Yorum | 6 |
+
+## Time Sheet Detail Archive
+
+Arşivlenen zaman çizelgesinin günlük saatleri
+
+> Tablo numarası 956. SQL adı: Business Central'da `[ŞİRKET ADI$Time Sheet Detail Archive$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Time Sheet Detail Archive]`.
+
+**Birincil anahtar:** `Time Sheet No.`, `Time Sheet Line No.`, `Date`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Time Sheet No.` | Code | 20 | Zaman çizelgesi numarası | 1 |
+| `Time Sheet Line No.` | Integer |  | Zaman çizelgesi satır numarası | 2 |
+| `Date` | Date |  | Tarih | 3 |
+| `Type` | Enum |  | Tür (0 boş, 1 Kaynak, 2 Proje, 3 Servis, 4 Devamsızlık, 5 Montaj emri) | 4 |
+| `Resource No.` | Code | 20 | Kaynak numarası | 5 |
+| `Job No.` | Code | 20 | Proje numarası | 6 |
+| `Job Task No.` | Code | 20 | Proje görevi numarası | 7 |
+| `Cause of Absence Code` | Code | 10 | Devamsızlık nedeni kodu | 9 |
+| `Quantity` | Decimal |  | Miktar | 15 |
+| `Posted Quantity` | Decimal |  | Kaydedilen miktar | 16 |
+| `Assembly Order No.` | Code | 20 | Montaj emri numarası | 18 |
+| `Assembly Order Line No.` | Integer |  | Montaj emri satır numarası | 19 |
+| `Status` | Enum |  | Durum (0 Açık, 1 Gönderildi, 2 Reddedildi, 3 Onaylandı) | 20 |
+| `Posted` | Boolean |  | Kaydedildi | 23 |
+| `Document No.` | Code | 20 | Belge numarası | 24 |
+| `Posting Date` | Date |  | Kayıt (muhasebeleştirme) tarihi | 25 |
+| `Service Order No.` | Code | 20 | Servis siparişi numarası | 13 |
+| `Service Order Line No.` | Integer |  | Servis siparişi satır numarası | 14 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Time Sheet No.` | [`Time Sheet Header Archive`](#time-sheet-header-archive) | No. ile eşleşir |
+| `Resource No.` | [`Resource`](#resource) | No. ile eşleşir |
+| `Job No.` | [`Job`](#job) | No. ile eşleşir |
+| `Job Task No.` | [`Job Task`](#job-task) | Job Task No. ile eşleşir; Job No. = Job No. |
+| `Cause of Absence Code` | [`Cause of Absence`](14-insan-kaynaklari.md#cause-of-absence) | Code ile eşleşir |
+| `Assembly Order No.` | [`Assembly Header`](10-uretim.md#assembly-header) | No. ile eşleşir; Posted = false iken |
+| `Service Order No.` | [`Service Header`](15-servis.md#service-header) | No. ile eşleşir; Posted = false iken |
+
+## Time Sheet Cmt. Line Archive
+
+Arşivlenen zaman çizelgesi yorumları
+
+> Tablo numarası 957. SQL adı: Business Central'da `[ŞİRKET ADI$Time Sheet Cmt_ Line Archive$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Time Sheet Cmt_ Line Archive]`.
+
+**Birincil anahtar:** `No.`, `Time Sheet Line No.`, `Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `No.` | Code | 20 | Numara | 1 |
+| `Time Sheet Line No.` | Integer |  | Zaman çizelgesi satır numarası | 2 |
+| `Line No.` | Integer |  | Satır numarası | 3 |
+| `Date` | Date |  | Tarih | 4 |
+| `Code` | Code | 10 | Kod | 5 |
+| `Comment` | Text | 80 | Yorum | 6 |
+
+## User Time Register
+
+Kullanıcıların günlük program kullanım süresi
+
+> Tablo numarası 51. SQL adı: Business Central'da `[ŞİRKET ADI$User Time Register$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$User Time Register]`.
+
+**Birincil anahtar:** `User ID`, `Date`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `User ID` | Code | 50 | Kullanıcı | 1 |
+| `Date` | Date |  | Tarih | 2 |
+| `Minutes` | Decimal |  | Çalışılan dakika | 3 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |

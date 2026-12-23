@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sust. Excise Jnl. Line tablosu: CBAM ve üretici sorumluluğu günlüğü satırları | Business Central</title>
+<meta name="description" content="Business Central Sust. Excise Jnl. Line tablosu: CBAM ve üretici sorumluluğu günlüğü satırları. 59 alanın Türkçe açıklaması ve tipi: Journal Template Name, Journal Batch Name, Line No., Posting Date, Entry Type, Document Type.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Sust_Excise_Jnl_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Sust. Excise Jnl. Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Sust_Excise_Jnl_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m26">Sürdürülebilirlik</a></nav>
+<h1><code>Sust. Excise Jnl. Line</code> tablosu</h1>
+<p>CBAM ve üretici sorumluluğu günlüğü satırları. Business Central veritabanında, Sürdürülebilirlik modülünde yer alır.</p>
+<p class="not">Tablo numarası 6240. SQL adı: <code>[ŞİRKET ADI$Sust_ Excise Jnl_ Line$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af]</code> (Sustainability uygulaması).</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Excise Taxes <code>$a7bd3b4e-5469-4185-88b5-06745dd4c153</code>.</p>
+<p>Birincil anahtar: <code>Journal Template Name, Journal Batch Name, Line No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Journal Template Name</code></td><td>Günlük şablonu adı</td><td>Code (10)</td></tr>
+<tr><td><code>Journal Batch Name</code></td><td>Günlük grubu adı</td><td>Code (10)</td></tr>
+<tr><td><code>Line No.</code></td><td>Satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Posting Date</code></td><td>Kayıt (muhasebeleştirme) tarihi</td><td>Date</td></tr>
+<tr><td><code>Entry Type</code></td><td>Hareket türü (0 boş, 1 Alış, 2 Satış)</td><td>Enum</td></tr>
+<tr><td><code>Document Type</code></td><td>Belge türü (0 boş, 1 Fatura, 2 Alacak dekontu, 3 Günlük, 7412 Üretim emri, 7413 Montaj emri)</td><td>Enum</td></tr>
+<tr><td><code>Document No.</code></td><td>Belge numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Account No.</code></td><td>Hesap numarası; kaldırılacak</td><td>Code (20)</td></tr>
+<tr><td><code>Account Name</code></td><td>Hesap adı; kaldırılacak</td><td>Text (100)</td></tr>
+<tr><td><code>Account Category</code></td><td>Hesap kategorisi; kaldırılacak</td><td>Code (20)</td></tr>
+<tr><td><code>Account Subcategory</code></td><td>Sürdürülebilirlik hesabı alt kategorisi; kaldırılacak</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Partner Type</code></td><td>Taraf türü (0 boş, 1 Satıcı, 2 Müşteri)</td><td>Enum</td></tr>
+<tr><td><code>Partner No.</code></td><td>Müşteri veya satıcı numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Source of Emission Data</code></td><td>Emisyon verisinin kaynağı (0 boş, 1 Satıcı, 2 Hesaplama, 3 Diğer)</td><td>Enum</td></tr>
+<tr><td><code>Emission Verified</code></td><td>Emisyon doğrulandı</td><td>Boolean</td></tr>
+<tr><td><code>CBAM Compliance</code></td><td>Sınırda karbon düzenlemesine (CBAM) uygun</td><td>Boolean</td></tr>
+<tr><td><code>Source Type</code></td><td>Kaynak türü (0 boş, 1 Stok, 2 Ana hesap, 3 Kaynak, 4 Ek maliyet, 5 Duran varlık, 6 Sertifika)</td><td>Enum</td></tr>
+<tr><td><code>Source No.</code></td><td>Kaynak numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Source Description</code></td><td>Kaynağın açıklaması</td><td>Text (100)</td></tr>
+<tr><td><code>Source Unit of Measure Code</code></td><td>Kaynağın ölçü birimi</td><td>Code (10)</td></tr>
+<tr><td><code>Source Qty.</code></td><td>Kaynağın miktarı</td><td>Decimal</td></tr>
+<tr><td><code>Material Breakdown No.</code></td><td>Malzeme dökümü numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Material Breakdown Description</code></td><td>Malzeme dökümü açıklaması</td><td>Text (100)</td></tr>
+<tr><td><code>Material Breakdown UOM</code></td><td>Malzeme dökümü birimi</td><td>Code (10)</td></tr>
+<tr><td><code>Material Breakdown Weight</code></td><td>Malzeme dökümü ağırlığı</td><td>Decimal</td></tr>
+<tr><td><code>CO2e Emission per Unit</code></td><td>Birim başına CO2 eşdeğeri emisyon</td><td>Decimal</td></tr>
+<tr><td><code>CO2e Unit of Measure</code></td><td>CO2 eşdeğeri ölçü birimi</td><td>Code (10)</td></tr>
+<tr><td><code>Total Embedded CO2e Emission</code></td><td>Toplam gömülü CO2 eşdeğeri emisyon</td><td>Decimal</td></tr>
+<tr><td><code>CBAM Certificates Required</code></td><td>Gereken CBAM sertifikası</td><td>Boolean</td></tr>
+<tr><td><code>Emission Cost per Unit</code></td><td>Birim başına emisyon maliyeti</td><td>Decimal</td></tr>
+<tr><td><code>Total Emission Cost</code></td><td>Toplam emisyon maliyeti</td><td>Decimal</td></tr>
+<tr><td><code>Carbon Pricing Paid</code></td><td>Ödenmiş karbon bedeli</td><td>Boolean</td></tr>
+<tr><td><code>Already Paid Emission</code></td><td>Bedeli ödenmiş emisyon</td><td>Decimal</td></tr>
+<tr><td><code>Adjusted CBAM Cost</code></td><td>Düzeltilmiş CBAM maliyeti</td><td>Decimal</td></tr>
+<tr><td><code>Certificate Amount</code></td><td>Sertifika tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Qty. per Unit of Measure</code></td><td>Ölçü birimindeki temel miktar</td><td>Decimal</td></tr>
+<tr><td><code>Country/Region Code</code></td><td>Ülke/bölge kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Source Document No.</code></td><td>Kaynak belge numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Source Document Line No.</code></td><td>Kaynak belge satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Responsibility Center</code></td><td>Sorumluluk merkezi</td><td>Code (10)</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td>1. kısayol boyutu değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td>2. kısayol boyutu değeri kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Source Code</code></td><td>Kaynak kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Reason Code</code></td><td>Neden kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td>Boyut kümesi numarası</td><td>Integer</td></tr>
+<tr><td><code>Item Ledger Entry No.</code></td><td>Stok hareketi numarası</td><td>Integer</td></tr>
+<tr><td><code>Calculated Date</code></td><td>Hesaplama tarihi</td><td>Date</td></tr>
+<tr><td><code>Calculated By</code></td><td>Hesaplayan kullanıcı</td><td>Code (50)</td></tr>
+<tr><td><code>Excise Tax Type</code></td><td>Özel tüketim vergisi türü; Excise Taxes eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Excise Entry Type</code></td><td>Vergi doğuran stok hareketi türü (0 boş, 1 Alış, 2 Satış, 3 Artı düzeltme, 4 Eksi düzeltme, 5 Çıktı, 6 Montaj çıktısı, 7 Transfer sevkiyatı, 8 Transfer girişi, 9 Sarf); Excise Taxes eklentisi</td><td>Enum</td></tr>
+<tr><td><code>Excise Unit of Measure Code</code></td><td>Vergiye esas ölçü birimi; Excise Taxes eklentisi</td><td>Code (10)</td></tr>
+<tr><td><code>Quantity for Excise Tax</code></td><td>Vergiye esas miktar; Excise Taxes eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Excise Duty</code></td><td>Birim başına vergi tutarı; Excise Taxes eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Tax Amount</code></td><td>Vergi tutarı; Excise Taxes eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Excise Calculation Type</code></td><td>Hesaplama yöntemi (0 Maktu (birim başına), 1 Nispi, 2 Karma); Excise Taxes eklentisi</td><td>Enum</td></tr>
+<tr><td><code>Excise Duty %</code></td><td>Vergi oranı (%); Excise Taxes eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>FA Ledger Entry No.</code></td><td>Duran varlık hareketi numarası; Excise Taxes eklentisi</td><td>Integer</td></tr>
+<tr><td><code>Item Category Code</code></td><td>Stok kategorisi kodu; Excise Taxes eklentisi</td><td>Code (20)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Journal Template Name</code></td><td><a href="Sust_Excise_Journal_Template.html"><code>Sust. Excise Journal Template</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>Journal Batch Name</code></td><td><a href="Sust_Excise_Journal_Batch.html"><code>Sust. Excise Journal Batch</code></a></td><td>Name ile eşleşir; Journal Template Name = Journal Template Name</td></tr>
+<tr><td><code>Account No.</code></td><td><a href="Sustainability_Account.html"><code>Sustainability Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Account Category</code></td><td><a href="Sustain_Account_Category.html"><code>Sustain. Account Category</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Account Subcategory</code></td><td><a href="Sustain_Account_Subcategory.html"><code>Sustain. Account Subcategory</code></a></td><td>Code ile eşleşir; Category Code = Account Category</td></tr>
+<tr><td><code>Partner No.</code></td><td><a href="Vendor.html"><code>Vendor</code></a></td><td>No. ile eşleşir; Partner Type = Vendor iken</td></tr>
+<tr><td><code>Partner No.</code></td><td><a href="Customer.html"><code>Customer</code></a></td><td>No. ile eşleşir; Partner Type = Customer iken</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>No. ile eşleşir; Source Type = Item iken</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir; Source Type = G/L Account iken</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="Fixed_Asset.html"><code>Fixed Asset</code></a></td><td>No. ile eşleşir; Source Type = Fixed Asset iken</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="Item_Charge.html"><code>Item Charge</code></a></td><td>No. ile eşleşir; Source Type = Charge (Item) iken</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="Resource.html"><code>Resource</code></a></td><td>No. ile eşleşir; Source Type = Resource iken</td></tr>
+<tr><td><code>Source No.</code></td><td><a href="Sustainability_Certificate.html"><code>Sustainability Certificate</code></a></td><td>No. ile eşleşir; Source Type = Certificate iken</td></tr>
+<tr><td><code>Source Unit of Measure Code</code></td><td><a href="Unit_of_Measure.html"><code>Unit of Measure</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Material Breakdown No.</code></td><td><a href="Sust_Item_Mat_Comp_Header.html"><code>Sust. Item Mat. Comp. Header</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Material Breakdown UOM</code></td><td><a href="Unit_of_Measure.html"><code>Unit of Measure</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>CO2e Unit of Measure</code></td><td><a href="Unit_of_Measure.html"><code>Unit of Measure</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Responsibility Center</code></td><td><a href="Responsibility_Center.html"><code>Responsibility Center</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Shortcut Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 1</td></tr>
+<tr><td><code>Shortcut Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 2</td></tr>
+<tr><td><code>Source Code</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Reason Code</code></td><td><a href="Reason_Code.html"><code>Reason Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Dimension Set ID ile eşleşir</td></tr>
+<tr><td><code>Item Ledger Entry No.</code></td><td><a href="Item_Ledger_Entry.html"><code>Item Ledger Entry</code></a></td><td>Entry No. ile eşleşir</td></tr>
+<tr><td><code>Calculated By</code></td><td><a href="User.html"><code>User</code></a></td><td>User Name ile eşleşir</td></tr>
+<tr><td><code>Excise Tax Type</code></td><td><a href="Excise_Tax_Type.html"><code>Excise Tax Type</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Excise Unit of Measure Code</code></td><td><a href="Unit_of_Measure.html"><code>Unit of Measure</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>FA Ledger Entry No.</code></td><td><a href="FA_Ledger_Entry.html"><code>FA Ledger Entry</code></a></td><td>Entry No. ile eşleşir</td></tr>
+<tr><td><code>Item Category Code</code></td><td><a href="Item_Category.html"><code>Item Category</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/27-surdurulebilirlik.md#sust-excise-jnl-line">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

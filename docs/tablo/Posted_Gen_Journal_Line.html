@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Posted Gen. Journal Line tablosu: Kaydedilmiş genel günlük satırlarının kopyası | Business Central</title>
-<meta name="description" content="Business Central Posted Gen. Journal Line tablosu: Kaydedilmiş genel günlük satırlarının kopyası. 192 alanın Türkçe açıklaması ve tipi: Journal Template Name, Line No., Account Type, Account No., Posting Date, Document Type.">
+<meta name="description" content="Business Central Posted Gen. Journal Line tablosu: Kaydedilmiş genel günlük satırlarının kopyası. 202 alanın Türkçe açıklaması ve tipi: Journal Template Name, Line No., Account Type, Account No., Posting Date, Document Type.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Posted_Gen_Journal_Line.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,6 +16,7 @@
 <h1><code>Posted Gen. Journal Line</code> tablosu</h1>
 <p>Kaydedilmiş genel günlük satırlarının kopyası. Business Central veritabanında, Finans ve Genel Muhasebe modülünde yer alır.</p>
 <p class="not">Tablo numarası 181. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Posted Gen_ Journal Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Posted Gen_ Journal Line]</code>.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Sustainability <code>$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af</code>; Automatic Account Codes <code>$639580c8-7356-11ed-a1eb-0242ac120002</code>.</p>
 <p>Birincil anahtar: <code>Line No.</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -211,6 +212,16 @@
 <tr><td><code>Payment Method Id</code></td><td>Ödeme yöntemi kaydının SystemId değeri</td><td>Guid</td></tr>
 <tr><td><code>G/L Register No.</code></td><td>Genel muhasebe kayıt defteri numarası</td><td>Integer</td></tr>
 <tr><td><code>Indentation</code></td><td>Girinti düzeyi</td><td>Integer</td></tr>
+<tr><td><code>Sust. Account No.</code></td><td>Sürdürülebilirlik hesabı numarası; Sustainability eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Sust. Account Name</code></td><td>Sürdürülebilirlik hesabı adı; Sustainability eklentisi</td><td>Text (100)</td></tr>
+<tr><td><code>Sust. Account Category</code></td><td>Sürdürülebilirlik hesabı kategorisi; Sustainability eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Sust. Account Subcategory</code></td><td>Sürdürülebilirlik hesabı alt kategorisi; Sustainability eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Total Emission CO2</code></td><td>Toplam CO2 emisyonu; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Total Emission CH4</code></td><td>Toplam CH4 emisyonu; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Total Emission N2O</code></td><td>Toplam N2O emisyonu; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>CO2e per Unit</code></td><td>Birim başına CO2 eşdeğeri; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Total CO2e</code></td><td>Toplam CO2 eşdeğeri; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Automatic Account Group</code></td><td>Otomatik hesap dağıtımı grubu; Automatic Account Codes eklentisi</td><td>Code (10)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -270,6 +281,7 @@
 <tr><td><code>Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>IC Account No.</code></td><td><a href="IC_G_L_Account.html"><code>IC G/L Account</code></a></td><td>No. ile eşleşir; IC Account Type = G/L Account iken</td></tr>
 <tr><td><code>IC Account No.</code></td><td><a href="IC_Bank_Account.html"><code>IC Bank Account</code></a></td><td>anahtarla eşleşir; IC Partner Code = IC Partner Code; Account Type = Customer iken; IC Account Type = Bank Account iken</td></tr>
+<tr><td><code>Spend Request No.</code></td><td><a href="Spend_Request.html"><code>Spend Request</code></a></td><td>No. ile eşleşir</td></tr>
 <tr><td><code>Incoming Document Entry No.</code></td><td><a href="Incoming_Document.html"><code>Incoming Document</code></a></td><td>Entry No. ile eşleşir</td></tr>
 <tr><td><code>Payment Method Code</code></td><td><a href="Payment_Method.html"><code>Payment Method</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Recipient Bank Account</code></td><td><a href="Customer_Bank_Account.html"><code>Customer Bank Account</code></a></td><td>Code ile eşleşir; Customer No. = Account No.; Account Type = Customer iken</td></tr>
@@ -294,6 +306,10 @@
 <tr><td><code>Journal Batch Id</code></td><td><a href="Gen_Journal_Batch.html"><code>Gen. Journal Batch</code></a></td><td>SystemId ile eşleşir</td></tr>
 <tr><td><code>Payment Method Id</code></td><td><a href="Payment_Method.html"><code>Payment Method</code></a></td><td>SystemId ile eşleşir</td></tr>
 <tr><td><code>G/L Register No.</code></td><td><a href="G_L_Register.html"><code>G/L Register</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Sust. Account No.</code></td><td><a href="Sustainability_Account.html"><code>Sustainability Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Sust. Account Category</code></td><td><a href="Sustain_Account_Category.html"><code>Sustain. Account Category</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Sust. Account Subcategory</code></td><td><a href="Sustain_Account_Subcategory.html"><code>Sustain. Account Subcategory</code></a></td><td>Code ile eşleşir; Category Code = Sust. Account Category</td></tr>
+<tr><td><code>Automatic Account Group</code></td><td><a href="Automatic_Account_Header.html"><code>Automatic Account Header</code></a></td><td>No. ile eşleşir</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/01-finans.md#posted-gen-journal-line">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

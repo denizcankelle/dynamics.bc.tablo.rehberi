@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Expense Agent Setup tablosu: Masraf yönetimi kurulumu (tek satır) | Business Central</title>
+<meta name="description" content="Business Central Expense Agent Setup tablosu: Masraf yönetimi kurulumu (tek satır). 66 alanın Türkçe açıklaması ve tipi: Primary Key, Expense Reports Nos., Posted Expense Reports Nos., Expense Nos., Use Rules, Enable Agent.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Expense_Agent_Setup.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Expense Agent Setup", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Expense_Agent_Setup.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m27">Çalışan Masrafları</a></nav>
+<h1><code>Expense Agent Setup</code> tablosu</h1>
+<p>Masraf yönetimi kurulumu (tek satır). Business Central veritabanında, Çalışan Masrafları modülünde yer alır.</p>
+<p class="not">Tablo numarası 6930. SQL adı: <code>[ŞİRKET ADI$Expense Agent Setup$66efe10c-8033-403b-a86d-77c0887178ba]</code> (Expense Agent uygulaması).</p>
+<p class="not">Tablodaki 85 alandan öne çıkan 66 alan listelenir.</p>
+<p>Birincil anahtar: <code>Primary Key</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Primary Key</code></td><td>Birincil anahtar (tabloda tek satır vardır, değeri boştur)</td><td>Code (10)</td></tr>
+<tr><td><code>Expense Reports Nos.</code></td><td>Masraf raporu numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Posted Expense Reports Nos.</code></td><td>Kaydedilmiş masraf raporu numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Expense Nos.</code></td><td>Masraf numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Use Rules</code></td><td>Masraf kurallarını kullan</td><td>Boolean</td></tr>
+<tr><td><code>Enable Agent</code></td><td>Yapay zekâ aracısı açık</td><td>Boolean</td></tr>
+<tr><td><code>Exchange Rate for Expenses</code></td><td>Masraflarda kullanılacak kur (0 Masraf tarihi, 1 Kayıt tarihi)</td><td>Enum</td></tr>
+<tr><td><code>Do Not Allow Exp. Older Than</code></td><td>Kabul edilen en eski masraf</td><td>DateFormula</td></tr>
+<tr><td><code>If Exp. Is Older Than Allowed</code></td><td>Eski masrafta yapılacak işlem (0 boş, 1 Uyarı, 2 Gerekçe, 3 Hata)</td><td>Enum</td></tr>
+<tr><td><code>Allow Prepayment-Cash Advance</code></td><td>Ön ödeme ve nakit avansa izin ver</td><td>Boolean</td></tr>
+<tr><td><code>Allow Grp. of Trans. in Report</code></td><td>Raporda işlem gruplamaya izin ver</td><td>Boolean</td></tr>
+<tr><td><code>Exp. Report Rounding Precision</code></td><td>Masraf raporu yuvarlama hassasiyeti; kaldırılacak</td><td>Decimal</td></tr>
+<tr><td><code>Expense Report Rounding Type</code></td><td>Masraf raporu yuvarlama türü (0 En yakın, 1 Yukarı, 2 Aşağı); kaldırılacak</td><td>Enum</td></tr>
+<tr><td><code>Check Category/SubCat. Usage</code></td><td>Silmeden önce kategori kullanımını denetle</td><td>Boolean</td></tr>
+<tr><td><code>Create Exp. Rep. Automatically</code></td><td>Masraf raporunu kendiliğinden oluştur</td><td>Boolean</td></tr>
+<tr><td><code>When to Create Expense Reports</code></td><td>Raporun oluşturulma zamanı (0 boş, 1 Günlük, 2 Haftalık, 3 Aylık, 4 Özel)</td><td>Enum</td></tr>
+<tr><td><code>Custom Report Creation Formula</code></td><td>Özel rapor oluşturma formülü</td><td>DateFormula</td></tr>
+<tr><td><code>Communication Channel</code></td><td>İletişim kanalı (0 E-posta, 1 Teams)</td><td>Enum</td></tr>
+<tr><td><code>System Communication Channel</code></td><td>Sistem iletileri için iletişim kanalı</td><td>Text (100)</td></tr>
+<tr><td><code>Approval Reminder After</code></td><td>Onay hatırlatma süresi</td><td>DateFormula</td></tr>
+<tr><td><code>Standard Rate of Mileage</code></td><td>Standart yol ücreti</td><td>Decimal</td></tr>
+<tr><td><code>Full Per-Diem Calculation</code></td><td>Tam harcırah hesaplama yöntemi (0 Yok, 1 Tam takvim günü, 2 24 saatlik süre, 3 Geceleme)</td><td>Enum</td></tr>
+<tr><td><code>Per Diem Rounding Precision</code></td><td>Harcırah yuvarlama hassasiyeti; kaldırılacak</td><td>Decimal</td></tr>
+<tr><td><code>Minimum Hours for Per Diem</code></td><td>Harcırah için en az saat</td><td>Decimal</td></tr>
+<tr><td><code>Partial Day Rules</code></td><td>Yarım gün kuralı (0 Tam tutarın sabit yüzdesi, 1 Hak edilen saate göre)</td><td>Enum</td></tr>
+<tr><td><code>Reduction for Breakfast %</code></td><td>Kahvaltı kesintisi (%)</td><td>Decimal</td></tr>
+<tr><td><code>Reduction for Lunch %</code></td><td>Öğle yemeği kesintisi (%)</td><td>Decimal</td></tr>
+<tr><td><code>Reduction for Dinner %</code></td><td>Akşam yemeği kesintisi (%)</td><td>Decimal</td></tr>
+<tr><td><code>Enable Anti-Corp. Statement</code></td><td>Yolsuzlukla mücadele beyanı istenir</td><td>Boolean</td></tr>
+<tr><td><code>Evaluate Policies</code></td><td>Kuralları denetle</td><td>Boolean</td></tr>
+<tr><td><code>Submitter-run Evaluation</code></td><td>Gönderen de kural denetimi çalıştırabilir</td><td>Boolean</td></tr>
+<tr><td><code>Expense User Nos.</code></td><td>Masraf kullanıcısı numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Expense Vendor Nos.</code></td><td>Masraf satıcısı numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Min Hours for Partial Per Diem</code></td><td>Yarım gün harcırahı için en az saat</td><td>Decimal</td></tr>
+<tr><td><code>Percentage For Partial Day</code></td><td>Yarım gün harcırah oranı (%)</td><td>Decimal</td></tr>
+<tr><td><code>Receipt No. Mandatory</code></td><td>Fiş numarası zorunlu</td><td>Boolean</td></tr>
+<tr><td><code>Merchant Name Mandatory</code></td><td>İşletme adı zorunlu</td><td>Boolean</td></tr>
+<tr><td><code>Default Mileage UOM</code></td><td>Varsayılan yol ölçü birimi</td><td>Code (10)</td></tr>
+<tr><td><code>Only Shortest Route</code></td><td>Yalnızca en kısa yolu kabul et</td><td>Boolean</td></tr>
+<tr><td><code>Partial Day Rounding Precision</code></td><td>Yarım gün yuvarlama hassasiyeti</td><td>Decimal</td></tr>
+<tr><td><code>User Security ID</code></td><td>Kullanıcının güvenlik numarası (GUID)</td><td>Guid</td></tr>
+<tr><td><code>Email Account ID</code></td><td>E-posta hesabı kimliği</td><td>Guid</td></tr>
+<tr><td><code>Email Connector</code></td><td>E-posta bağlayıcısı</td><td>Enum</td></tr>
+<tr><td><code>Email Address</code></td><td>E-posta adresi</td><td>Text (250)</td></tr>
+<tr><td><code>Email Folder</code></td><td>E-posta klasörü</td><td>Text (2048)</td></tr>
+<tr><td><code>Email Folder Id</code></td><td>E-posta klasörü kimliği</td><td>Text (2048)</td></tr>
+<tr><td><code>Enable Approval Workflow</code></td><td>Onay iş akışı açık</td><td>Boolean</td></tr>
+<tr><td><code>Expense Report Grouping</code></td><td>Masrafların rapora gruplanma biçimi</td><td>Enum</td></tr>
+<tr><td><code>Enable Approval Notif.</code></td><td>Onay bildirimi açık</td><td>Boolean</td></tr>
+<tr><td><code>Enable Email with Receipts</code></td><td>E-postayla fiş almaya izin ver</td><td>Boolean</td></tr>
+<tr><td><code>Noreply Email Address</code></td><td>Bildirimlerin gönderildiği adres</td><td>Text (250)</td></tr>
+<tr><td><code>Default Approver No.</code></td><td>Varsayılan onaylayanın numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Default Approver Name</code></td><td>Varsayılan onaylayanın adı; FlowField, SQL&#x27;de yok, kaynağı Expense User</td><td>Text (100)</td></tr>
+<tr><td><code>Create Emp. for Expense Users</code></td><td>Masraf kullanıcısı için çalışan kartı oluştur</td><td>Boolean</td></tr>
+<tr><td><code>Default VAT Bus. Posting Group</code></td><td>Varsayılan KDV iş muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Allow VAT Reclaim</code></td><td>KDV geri almaya izin ver</td><td>Boolean</td></tr>
+<tr><td><code>Allow No Receipt</code></td><td>Fişsiz masrafa izin ver</td><td>Boolean</td></tr>
+<tr><td><code>Enable Project Fields</code></td><td>Proje alanları açık</td><td>Boolean</td></tr>
+<tr><td><code>Project Visibility</code></td><td>Kullanıcının görebildiği projeler (0 Atanmış projeler, 1 Bütün projeler)</td><td>Enum</td></tr>
+<tr><td><code>Corp Card Create Mode</code></td><td>Kart işleminden masraf oluşturma biçimi (0 Kendiliğinden taslak, 1 Elle bağlama)</td><td>Enum</td></tr>
+<tr><td><code>Corp Card Date Match Window</code></td><td>Kart eşleştirmede tarih aralığı (gün)</td><td>Integer</td></tr>
+<tr><td><code>Corp Card Amount Tolerance</code></td><td>Kart eşleştirmede tutar toleransı</td><td>Decimal</td></tr>
+<tr><td><code>Corp Card Auto Create Draft</code></td><td>Kart işleminden taslak masraf oluştur</td><td>Boolean</td></tr>
+<tr><td><code>Corp Card Default Provider</code></td><td>Varsayılan kart sağlayıcısı</td><td>Code (20)</td></tr>
+<tr><td><code>Require Corporate Card</code></td><td>Şirket kartı zorunlu</td><td>Boolean</td></tr>
+<tr><td><code>Allow Interim Approvers</code></td><td>Ara onaylayana izin ver</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Expense Reports Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Posted Expense Reports Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Expense Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Expense User Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Expense Vendor Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Default Mileage UOM</code></td><td><a href="Unit_of_Measure.html"><code>Unit of Measure</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Default Approver No.</code></td><td><a href="Expense_User.html"><code>Expense User</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Default VAT Bus. Posting Group</code></td><td><a href="VAT_Business_Posting_Group.html"><code>VAT Business Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Corp Card Default Provider</code></td><td><a href="EA_Corp_Card_Provider.html"><code>EA Corp Card Provider</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/28-masraf.md#expense-agent-setup">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

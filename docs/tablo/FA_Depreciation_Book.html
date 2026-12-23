@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>FA Depreciation Book tablosu: Duran varlığın amortisman defteri ayarları ve değerleri | Business Central</title>
-<meta name="description" content="Business Central FA Depreciation Book tablosu: Duran varlığın amortisman defteri ayarları ve değerleri. 68 alanın Türkçe açıklaması ve tipi: FA No., Depreciation Book Code, Depreciation Method, Depreciation Starting Date, Straight-Line %, No. of Depreciation Years.">
+<meta name="description" content="Business Central FA Depreciation Book tablosu: Duran varlığın amortisman defteri ayarları ve değerleri. 71 alanın Türkçe açıklaması ve tipi: FA No., Depreciation Book Code, Depreciation Method, Depreciation Starting Date, Straight-Line %, No. of Depreciation Years.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/FA_Depreciation_Book.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -17,6 +17,7 @@
 <p>Duran varlığın amortisman defteri ayarları ve değerleri. Business Central veritabanında, Duran Varlık modülünde yer alır.</p>
 <p class="not">Tablo numarası 5612. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$FA Depreciation Book$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$FA Depreciation Book]</code>.</p>
 <p class="not">Edinme maliyeti, amortisman ve defter değeri FlowField&#x27;dır, <code>FA Ledger Entry</code> tablosundan hesaplanır.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Sustainability <code>$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af</code>.</p>
 <p>Birincil anahtar: <code>FA No., Depreciation Book Code</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -88,6 +89,9 @@
 <tr><td><code>Default FA Depreciation Book</code></td><td>Varsayılan amortisman defteri</td><td>Boolean</td></tr>
 <tr><td><code>Derogatory Amount</code></td><td>İstisnai amortisman tutarı; FlowField, SQL&#x27;de yok, kaynağı FA Ledger Entry</td><td>Decimal</td></tr>
 <tr><td><code>Last Derogatory</code></td><td>Son istisnai amortisman tarihi</td><td>Date</td></tr>
+<tr><td><code>Acquisition Total CO2e</code></td><td>Edinmenin toplam CO2 eşdeğeri; FlowField, SQL&#x27;de yok, kaynağı FA Ledger Entry; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Book Total CO2e</code></td><td>Defterdeki toplam CO2 eşdeğeri; FlowField, SQL&#x27;de yok, kaynağı FA Ledger Entry; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Proceeds on Disposal CO2e</code></td><td>Elden çıkarmanın CO2 eşdeğeri; FlowField, SQL&#x27;de yok, kaynağı FA Ledger Entry; Sustainability eklentisi</td><td>Decimal</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>

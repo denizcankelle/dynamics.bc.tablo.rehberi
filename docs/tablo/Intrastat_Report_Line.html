@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Intrastat Report Line tablosu: Intrastat bildirimi satırları | Business Central</title>
+<meta name="description" content="Business Central Intrastat Report Line tablosu: Intrastat bildirimi satırları. 50 alanın Türkçe açıklaması ve tipi: Intrastat No., Line No., Type, Date, Tariff No., Tariff Description.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Intrastat_Report_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Intrastat Report Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Intrastat_Report_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m28">Diğer Resmî Eklentiler</a></nav>
+<h1><code>Intrastat Report Line</code> tablosu</h1>
+<p>Intrastat bildirimi satırları. Business Central veritabanında, Diğer Resmî Eklentiler modülünde yer alır.</p>
+<p class="not">Tablo numarası 4812. SQL adı: <code>[ŞİRKET ADI$Intrastat Report Line$70912191-3c4c-49fc-a1de-bc6ea1ac9da6]</code> (Intrastat Core uygulaması).</p>
+<p>Birincil anahtar: <code>Intrastat No., Line No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Intrastat No.</code></td><td>Intrastat raporu numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Line No.</code></td><td>Satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Type</code></td><td>Tür (0 Mal girişi, 1 Sevkiyat)</td><td>Enum</td></tr>
+<tr><td><code>Date</code></td><td>Tarih</td><td>Date</td></tr>
+<tr><td><code>Tariff No.</code></td><td>Gümrük tarife numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Tariff Description</code></td><td>Tarife açıklaması</td><td>Text (250)</td></tr>
+<tr><td><code>Country/Region Code</code></td><td>Ülke/bölge kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Transaction Type</code></td><td>İşlem türü (Intrastat)</td><td>Code (10)</td></tr>
+<tr><td><code>Transport Method</code></td><td>Taşıma yöntemi (Intrastat)</td><td>Code (10)</td></tr>
+<tr><td><code>Source Type</code></td><td>Kaynak türü (0 boş, 1 Stok hareketi, 2 Proje hareketi, 3 Duran varlık hareketi)</td><td>Enum</td></tr>
+<tr><td><code>Source Entry No.</code></td><td>Kaynak hareket numarası</td><td>Integer</td></tr>
+<tr><td><code>Net Weight</code></td><td>Net ağırlık</td><td>Decimal</td></tr>
+<tr><td><code>Amount</code></td><td>Tutar</td><td>Decimal</td></tr>
+<tr><td><code>Quantity</code></td><td>Miktar</td><td>Decimal</td></tr>
+<tr><td><code>Cost Regulation %</code></td><td>Maliyet düzeltme oranı (%)</td><td>Decimal</td></tr>
+<tr><td><code>Indirect Cost</code></td><td>Dolaylı maliyet</td><td>Decimal</td></tr>
+<tr><td><code>Statistical Value</code></td><td>İstatistiki kıymet</td><td>Decimal</td></tr>
+<tr><td><code>Document No.</code></td><td>Belge numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Item No.</code></td><td>Stok numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Item Name</code></td><td>Ürün adı</td><td>Text (100)</td></tr>
+<tr><td><code>Total Weight</code></td><td>Toplam ağırlık</td><td>Decimal</td></tr>
+<tr><td><code>Supplementary Units</code></td><td>Ek ölçü birimi istenir</td><td>Boolean</td></tr>
+<tr><td><code>Internal Ref. No.</code></td><td>İç referans numarası</td><td>Text (10)</td></tr>
+<tr><td><code>Country/Region of Origin Code</code></td><td>Menşe ülke/bölge kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Entry/Exit Point</code></td><td>Giriş/çıkış noktası</td><td>Code (10)</td></tr>
+<tr><td><code>Area</code></td><td>Alan (Intrastat)</td><td>Code (10)</td></tr>
+<tr><td><code>Transaction Specification</code></td><td>İşlem ayrıntısı (Intrastat)</td><td>Code (10)</td></tr>
+<tr><td><code>Shpt. Method Code</code></td><td>Teslim şekli kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Partner VAT ID</code></td><td>Karşı tarafın vergi numarası</td><td>Text (50)</td></tr>
+<tr><td><code>Location Code</code></td><td>Lokasyon (depo) kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Counterparty</code></td><td>Karşı taraf</td><td>Boolean</td></tr>
+<tr><td><code>Correction</code></td><td>Düzeltme kaydı (borç/alacak eksi tutarla)</td><td>Boolean</td></tr>
+<tr><td><code>Suppl. Conversion Factor</code></td><td>Ek ölçü birimi çevrim katsayısı</td><td>Decimal</td></tr>
+<tr><td><code>Suppl. Unit of Measure</code></td><td>Ek ölçü birimi</td><td>Text (10)</td></tr>
+<tr><td><code>Supplementary Quantity</code></td><td>Ek ölçü birimindeki miktar</td><td>Decimal</td></tr>
+<tr><td><code>Statistical System</code></td><td>İstatistiki rejim (0 boş, 1 Son varış, 2 Geçici varış, 3 Geçici varış ve işleme, 4 İade, 5 İade ve işleme)</td><td>Enum</td></tr>
+<tr><td><code>Currency Code</code></td><td>Para birimi kodu (boş: yerel para birimi)</td><td>Code (10)</td></tr>
+<tr><td><code>Source Currency Amount</code></td><td>Kaynak para biriminde tutar</td><td>Decimal</td></tr>
+<tr><td><code>Corrective entry</code></td><td>Düzeltme kaydı</td><td>Boolean</td></tr>
+<tr><td><code>Group Code</code></td><td>Grup kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Statistics Period</code></td><td>İstatistik dönemi (YYAA)</td><td>Code (10)</td></tr>
+<tr><td><code>Reference Period</code></td><td>Düzeltilen dönem</td><td>Code (10)</td></tr>
+<tr><td><code>Payment Method</code></td><td>Ödeme yöntemi</td><td>Code (10)</td></tr>
+<tr><td><code>Corrected Intrastat Report No.</code></td><td>Düzeltilen Intrastat raporu</td><td>Code (20)</td></tr>
+<tr><td><code>Country/Region of Payment Code</code></td><td>Ödemenin yapıldığı ülke/bölge kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Progressive No.</code></td><td>Ardışık numara</td><td>Code (5)</td></tr>
+<tr><td><code>Obligation Level</code></td><td>Yükümlülük düzeyi</td><td>Code (20)</td></tr>
+<tr><td><code>Corrected Document No.</code></td><td>Düzeltilen belge numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Record ID Filter</code></td><td>Kaydın RecordID değeri süzgeci</td><td>Text (250)</td></tr>
+<tr><td><code>Intrastat Country/Region Code</code></td><td>Intrastat ülke/bölge kodu</td><td>Code (10)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Intrastat No.</code></td><td><a href="Intrastat_Report_Header.html"><code>Intrastat Report Header</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Tariff No.</code></td><td><a href="Tariff_Number.html"><code>Tariff Number</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Country/Region Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Transaction Type</code></td><td><a href="Transaction_Type.html"><code>Transaction Type</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Transport Method</code></td><td><a href="Transport_Method.html"><code>Transport Method</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Source Entry No.</code></td><td><a href="Item_Ledger_Entry.html"><code>Item Ledger Entry</code></a></td><td>Entry No. ile eşleşir; Source Type = Item Entry iken</td></tr>
+<tr><td><code>Source Entry No.</code></td><td><a href="Job_Ledger_Entry.html"><code>Job Ledger Entry</code></a></td><td>Entry No. ile eşleşir; Source Type = Job Entry iken</td></tr>
+<tr><td><code>Source Entry No.</code></td><td><a href="FA_Ledger_Entry.html"><code>FA Ledger Entry</code></a></td><td>Entry No. ile eşleşir; Source Type = FA Entry iken</td></tr>
+<tr><td><code>Item No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>No. ile eşleşir; Source Type = Item Entry iken</td></tr>
+<tr><td><code>Item No.</code></td><td><a href="Fixed_Asset.html"><code>Fixed Asset</code></a></td><td>No. ile eşleşir; Source Type = FA Entry iken</td></tr>
+<tr><td><code>Country/Region of Origin Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Entry/Exit Point</code></td><td><a href="Entry_Exit_Point.html"><code>Entry/Exit Point</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Area</code></td><td><a href="Area.html"><code>Area</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Transaction Specification</code></td><td><a href="Transaction_Specification.html"><code>Transaction Specification</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Shpt. Method Code</code></td><td><a href="Shipment_Method.html"><code>Shipment Method</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Location Code</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Suppl. Unit of Measure</code></td><td><a href="Item_Unit_of_Measure.html"><code>Item Unit of Measure</code></a></td><td>Code ile eşleşir; Item No. = Item No.</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Payment Method</code></td><td><a href="Payment_Method.html"><code>Payment Method</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Country/Region of Payment Code</code></td><td><a href="Country_Region.html"><code>Country/Region</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/29-diger-eklentiler.md#intrastat-report-line">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

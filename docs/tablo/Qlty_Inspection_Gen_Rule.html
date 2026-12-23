@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Qlty. Inspection Gen. Rule tablosu: Muayenenin ne zaman ve hangi şablonla oluşacağı | Business Central</title>
+<meta name="description" content="Business Central Qlty. Inspection Gen. Rule tablosu: Muayenenin ne zaman ve hangi şablonla oluşacağı. 20 alanın Türkçe açıklaması ve tipi: Entry No., Sort Order, Intent, Schedule Group, Template Code, Source Table No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Qlty_Inspection_Gen_Rule.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Qlty. Inspection Gen. Rule", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Qlty_Inspection_Gen_Rule.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m25">Kalite Yönetimi</a></nav>
+<h1><code>Qlty. Inspection Gen. Rule</code> tablosu</h1>
+<p>Muayenenin ne zaman ve hangi şablonla oluşacağı. Business Central veritabanında, Kalite Yönetimi modülünde yer alır.</p>
+<p class="not">Tablo numarası 20404. SQL adı: <code>[ŞİRKET ADI$Qlty_ Inspection Gen_ Rule$bc7b3891-f61b-4883-bbb3-384cdef88bec]</code> (Quality Management uygulaması).</p>
+<p>Birincil anahtar: <code>Entry No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Entry No.</code></td><td>Kayıt numarası</td><td>Integer</td></tr>
+<tr><td><code>Sort Order</code></td><td>Kuralların denenme sırası</td><td>Integer</td></tr>
+<tr><td><code>Intent</code></td><td>Kuralın amacı (0 Bilinmiyor, 1 Alış, 2 Satış iadesi, 3 Depo girişi, 4 Depo taşıması, 5 Transfer, 6 Üretim, 7 Montaj)</td><td>Enum</td></tr>
+<tr><td><code>Schedule Group</code></td><td>Zamanlama grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Template Code</code></td><td>Şablon kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Source Table No.</code></td><td>Kaynak tablo numarası</td><td>Integer</td></tr>
+<tr><td><code>Condition Filter</code></td><td>Koşul süzgeci</td><td>Text (2048)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>Table Caption</code></td><td>Tablo adı; FlowField, SQL&#x27;de yok, kaynağı AllObjWithCaption</td><td>Text (250)</td></tr>
+<tr><td><code>Table ID Filter</code></td><td>Tablo numarası süzgeci; FlowFilter, SQL&#x27;de yok</td><td>Integer</td></tr>
+<tr><td><code>Item Filter</code></td><td>Stok süzgeci</td><td>Text (2048)</td></tr>
+<tr><td><code>Item Attribute Filter</code></td><td>Stok özelliği süzgeci</td><td>Text (2048)</td></tr>
+<tr><td><code>Activation Trigger</code></td><td>Kuralın hangi durumda çalışacağı (0 Elle veya kendiliğinden, 1 Yalnızca elle, 2 Yalnızca kendiliğinden, 3 Kapalı)</td><td>Enum</td></tr>
+<tr><td><code>Warehouse Receipt Trigger</code></td><td>Depo mal girişinde tetikleme (0 Hiçbir zaman, 1 Depo girişi oluşturulunca, 2 Depo girişi kaydedilince)</td><td>Enum</td></tr>
+<tr><td><code>Purchase Order Trigger</code></td><td>Satınalma mal girişinde tetikleme (0 Hiçbir zaman, 1 Satınalma siparişi teslim alınınca, 2 Satınalma siparişi serbest bırakılınca)</td><td>Enum</td></tr>
+<tr><td><code>Sales Return Trigger</code></td><td>Satış iadesinde tetikleme (0 Hiçbir zaman, 1 Satış iadesi teslim alınınca)</td><td>Enum</td></tr>
+<tr><td><code>Transfer Order Trigger</code></td><td>Transfer girişinde tetikleme (0 Hiçbir zaman, 1 Transfer teslim alınınca)</td><td>Enum</td></tr>
+<tr><td><code>Production Order Trigger</code></td><td>Üretimde tetikleme (0 Hiçbir zaman, 1 Üretim çıktısı kaydedilince, 2 Üretim emri serbest bırakılınca, 3 Serbest üretim emri yenilenince)</td><td>Enum</td></tr>
+<tr><td><code>Assembly Trigger</code></td><td>Montajda tetikleme (0 Hiçbir zaman, 1 Montaj çıktısı kaydedilince)</td><td>Enum</td></tr>
+<tr><td><code>Warehouse Movement Trigger</code></td><td>Depo taşımasında tetikleme (0 Hiçbir zaman, 1 Depo taşıması kaydedilince)</td><td>Enum</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Template Code</code></td><td><a href="Qlty_Inspection_Template_Hdr_.html"><code>Qlty. Inspection Template Hdr.</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/26-kalite.md#qlty-inspection-gen-rule">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

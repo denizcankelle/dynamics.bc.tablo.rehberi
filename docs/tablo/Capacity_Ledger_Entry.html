@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Capacity Ledger Entry tablosu: Kapasite hareketleri (çalışma, duruş, çıktı) | Business Central</title>
-<meta name="description" content="Business Central Capacity Ledger Entry tablosu: Kapasite hareketleri (çalışma, duruş, çıktı). 56 alanın Türkçe açıklaması ve tipi: Entry No., No., Posting Date, Type, Document No., Description.">
+<meta name="description" content="Business Central Capacity Ledger Entry tablosu: Kapasite hareketleri (çalışma, duruş, çıktı). 65 alanın Türkçe açıklaması ve tipi: Entry No., No., Posting Date, Type, Document No., Description.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Capacity_Ledger_Entry.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,6 +16,7 @@
 <h1><code>Capacity Ledger Entry</code> tablosu</h1>
 <p>Kapasite hareketleri (çalışma, duruş, çıktı). Business Central veritabanında, Üretim ve Montaj modülünde yer alır.</p>
 <p class="not">Tablo numarası 5832. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Capacity Ledger Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Capacity Ledger Entry]</code>.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Sustainability <code>$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af</code>; Subcontracting <code>$1f32a50d-0057-4b95-b5df-cc04d7e89470</code>.</p>
 <p>Birincil anahtar: <code>Entry No.</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -75,6 +76,15 @@
 <tr><td><code>Scrap Code</code></td><td>Fire kodu</td><td>Code (10)</td></tr>
 <tr><td><code>Work Center Group Code</code></td><td>İş merkezi grubu kodu</td><td>Code (10)</td></tr>
 <tr><td><code>Work Shift Code</code></td><td>Vardiya kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Sust. Account No.</code></td><td>Sürdürülebilirlik hesabı numarası; Sustainability eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Sust. Account Name</code></td><td>Sürdürülebilirlik hesabı adı; Sustainability eklentisi</td><td>Text (100)</td></tr>
+<tr><td><code>Sust. Account Category</code></td><td>Sürdürülebilirlik hesabı kategorisi; Sustainability eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Sust. Account Subcategory</code></td><td>Sürdürülebilirlik hesabı alt kategorisi; Sustainability eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>CO2e per Unit</code></td><td>Birim başına CO2 eşdeğeri; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Total CO2e</code></td><td>Toplam CO2 eşdeğeri; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Subc. Subcontractor No.</code></td><td>Fasoncu satıcı numarası; Subcontracting eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Subc. Purch. Order No.</code></td><td>Fason satınalma siparişi numarası; Subcontracting eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Subc. Purch. Order Line No.</code></td><td>Fason satınalma siparişi satır numarası; Subcontracting eklentisi</td><td>Integer</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -99,9 +109,14 @@
 <tr><td><code>Scrap Code</code></td><td><a href="Scrap.html"><code>Scrap</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Work Center Group Code</code></td><td><a href="Work_Center_Group.html"><code>Work Center Group</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Work Shift Code</code></td><td><a href="Work_Shift.html"><code>Work Shift</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Sust. Account No.</code></td><td><a href="Sustainability_Account.html"><code>Sustainability Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Sust. Account Category</code></td><td><a href="Sustain_Account_Category.html"><code>Sustain. Account Category</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Sust. Account Subcategory</code></td><td><a href="Sustain_Account_Subcategory.html"><code>Sustain. Account Subcategory</code></a></td><td>Code ile eşleşir; Category Code = Sust. Account Category</td></tr>
+<tr><td><code>Subc. Purch. Order No.</code></td><td><a href="Purchase_Header.html"><code>Purchase Header</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Subc. Purch. Order Line No.</code></td><td><a href="Purchase_Line.html"><code>Purchase Line</code></a></td><td>Line No. ile eşleşir; Document No. = Subc. Purch. Order No.</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="Value_Entry.html"><code>Value Entry</code></a>, <a href="Item_Journal_Line.html"><code>Item Journal Line</code></a>, <a href="Item_Register.html"><code>Item Register</code></a></p>
+<p><a href="Value_Entry.html"><code>Value Entry</code></a>, <a href="Item_Journal_Line.html"><code>Item Journal Line</code></a>, <a href="Item_Register.html"><code>Item Register</code></a>, <a href="Sustainability_Value_Entry.html"><code>Sustainability Value Entry</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/10-uretim.md#capacity-ledger-entry">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>

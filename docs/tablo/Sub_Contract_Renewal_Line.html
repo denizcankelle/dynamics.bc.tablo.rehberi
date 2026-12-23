@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sub. Contract Renewal Line tablosu: Yenilenecek sözleşme satırları | Business Central</title>
+<meta name="description" content="Business Central Sub. Contract Renewal Line tablosu: Yenilenecek sözleşme satırları. 20 alanın Türkçe açıklaması ve tipi: Subscription Header No., Subscription Line Entry No., Linked to Sub. Line Entry No., Linked to Sub. Contract No., Linked to Sub. Contr. Line No., Subscription Contract No..">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Sub_Contract_Renewal_Line.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Sub. Contract Renewal Line", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Sub_Contract_Renewal_Line.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m24">Abonelik ve Sözleşme Faturalama</a></nav>
+<h1><code>Sub. Contract Renewal Line</code> tablosu</h1>
+<p>Yenilenecek sözleşme satırları. Business Central veritabanında, Abonelik ve Sözleşme Faturalama modülünde yer alır.</p>
+<p class="not">Tablo numarası 8001. SQL adı: <code>[ŞİRKET ADI$Sub_ Contract Renewal Line$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c]</code> (Subscription Billing uygulaması).</p>
+<p>Birincil anahtar: <code>Subscription Line Entry No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Subscription Header No.</code></td><td>Abonelik numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Subscription Line Entry No.</code></td><td>Abonelik satırı kayıt numarası</td><td>Integer</td></tr>
+<tr><td><code>Linked to Sub. Line Entry No.</code></td><td>Bağlı abonelik satırı</td><td>Integer</td></tr>
+<tr><td><code>Linked to Sub. Contract No.</code></td><td>Bağlı sözleşme numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Linked to Sub. Contr. Line No.</code></td><td>Bağlı sözleşme satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Subscription Contract No.</code></td><td>Abonelik sözleşmesi numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Subscription Contract Line No.</code></td><td>Abonelik sözleşmesi satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Error Message</code></td><td>Hata iletisi</td><td>Text (500)</td></tr>
+<tr><td><code>Partner</code></td><td>Taraf (0 Müşteri, 1 Satıcı); FlowField, SQL&#x27;de yok, kaynağı Subscription Line</td><td>Enum</td></tr>
+<tr><td><code>Subscription t Description</code></td><td>Abonelik açıklaması; FlowField, SQL&#x27;de yok, kaynağı Subscription Header</td><td>Text (100)</td></tr>
+<tr><td><code>Subscription Line Description</code></td><td>Abonelik satırı açıklaması; FlowField, SQL&#x27;de yok, kaynağı Subscription Line</td><td>Text (100)</td></tr>
+<tr><td><code>Subscription Line Start Date</code></td><td>Abonelik satırı başlangıcı; FlowField, SQL&#x27;de yok, kaynağı Subscription Line</td><td>Date</td></tr>
+<tr><td><code>Subscription Line End Date</code></td><td>Abonelik satırı bitişi; FlowField, SQL&#x27;de yok, kaynağı Subscription Line</td><td>Date</td></tr>
+<tr><td><code>Price</code></td><td>Fiyat; FlowField, SQL&#x27;de yok, kaynağı Subscription Line</td><td>Decimal</td></tr>
+<tr><td><code>Amount</code></td><td>Tutar; FlowField, SQL&#x27;de yok, kaynağı Subscription Line</td><td>Decimal</td></tr>
+<tr><td><code>Billing Rhythm</code></td><td>Faturalama sıklığı; FlowField, SQL&#x27;de yok, kaynağı Subscription Line</td><td>DateFormula</td></tr>
+<tr><td><code>Planned Sub. Line exists</code></td><td>Planlanan satırı var; FlowField, SQL&#x27;de yok, kaynağı Planned Subscription Line</td><td>Boolean</td></tr>
+<tr><td><code>Currency Code</code></td><td>Para birimi kodu (boş: yerel para birimi); FlowField, SQL&#x27;de yok, kaynağı Subscription Line</td><td>Code (10)</td></tr>
+<tr><td><code>Agreed Sub. Line Start Date</code></td><td>Kararlaştırılan başlangıç tarihi</td><td>Date</td></tr>
+<tr><td><code>Renewal Term</code></td><td>Yenileme süresi</td><td>DateFormula</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Subscription Header No.</code></td><td><a href="Subscription_Header.html"><code>Subscription Header</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Subscription Line Entry No.</code></td><td><a href="Subscription_Line.html"><code>Subscription Line</code></a></td><td>Entry No. ile eşleşir</td></tr>
+<tr><td><code>Linked to Sub. Contract No.</code></td><td><a href="Customer_Subscription_Contract.html"><code>Customer Subscription Contract</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Linked to Sub. Contr. Line No.</code></td><td><a href="Cust_Sub_Contract_Line.html"><code>Cust. Sub. Contract Line</code></a></td><td>Line No. ile eşleşir; Subscription Contract No. = Linked to Sub. Contract No.</td></tr>
+<tr><td><code>Subscription Contract No.</code></td><td><a href="Customer_Subscription_Contract.html"><code>Customer Subscription Contract</code></a></td><td>No. ile eşleşir; Partner = Customer iken</td></tr>
+<tr><td><code>Subscription Contract No.</code></td><td><a href="Vendor_Subscription_Contract.html"><code>Vendor Subscription Contract</code></a></td><td>No. ile eşleşir; Partner = Vendor iken</td></tr>
+<tr><td><code>Subscription Contract Line No.</code></td><td><a href="Cust_Sub_Contract_Line.html"><code>Cust. Sub. Contract Line</code></a></td><td>Line No. ile eşleşir; Subscription Contract No. = Subscription Contract No.; Partner = Customer iken</td></tr>
+<tr><td><code>Subscription Contract Line No.</code></td><td><a href="Vend_Sub_Contract_Line.html"><code>Vend. Sub. Contract Line</code></a></td><td>Line No. ile eşleşir; Subscription Contract No. = Subscription Contract No.; Partner = Vendor iken</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/25-abonelik.md#sub-contract-renewal-line">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

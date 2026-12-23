@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Price Update Template tablosu: Fiyat güncelleme şablonları | Business Central</title>
+<meta name="description" content="Business Central Price Update Template tablosu: Fiyat güncelleme şablonları. 12 alanın Türkçe açıklaması ve tipi: Code, Description, Partner, Subscription Contract Filter, Subscription Line Filter, Subscription Filter.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Price_Update_Template.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Price Update Template", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Price_Update_Template.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m24">Abonelik ve Sözleşme Faturalama</a></nav>
+<h1><code>Price Update Template</code> tablosu</h1>
+<p>Fiyat güncelleme şablonları. Business Central veritabanında, Abonelik ve Sözleşme Faturalama modülünde yer alır.</p>
+<p class="not">Tablo numarası 8003. SQL adı: <code>[ŞİRKET ADI$Price Update Template$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c]</code> (Subscription Billing uygulaması).</p>
+<p>Birincil anahtar: <code>Code</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Code</code></td><td>Kod</td><td>Code (20)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (80)</td></tr>
+<tr><td><code>Partner</code></td><td>Taraf (0 Müşteri, 1 Satıcı)</td><td>Enum</td></tr>
+<tr><td><code>Subscription Contract Filter</code></td><td>Abonelik sözleşmesi süzgeci</td><td>Blob</td></tr>
+<tr><td><code>Subscription Line Filter</code></td><td>Abonelik satırı süzgeci</td><td>Blob</td></tr>
+<tr><td><code>Subscription Filter</code></td><td>Abonelik süzgeci</td><td>Blob</td></tr>
+<tr><td><code>Price Update Method</code></td><td>Fiyat güncelleme yöntemi (0 Hesap tabanını yüzdeyle, 1 Fiyatı yüzdeyle, 2 Güncel stok fiyatları)</td><td>Enum</td></tr>
+<tr><td><code>Update Value %</code></td><td>Güncelleme oranı (%)</td><td>Decimal</td></tr>
+<tr><td><code>Perform Update on Formula</code></td><td>Uygulama tarihi formülü</td><td>DateFormula</td></tr>
+<tr><td><code>InclContrLinesUpToDateFormula</code></td><td>Kapsanacak satırların son tarihi formülü</td><td>DateFormula</td></tr>
+<tr><td><code>Price Binding Period</code></td><td>Fiyatın sabit kalacağı süre</td><td>DateFormula</td></tr>
+<tr><td><code>Group by</code></td><td>Gruplama (0 Yok, 1 Sözleşme, 2 Sözleşme tarafı)</td><td>Enum</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Sub_Contr_Price_Update_Line.html"><code>Sub. Contr. Price Update Line</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/25-abonelik.md#price-update-template">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

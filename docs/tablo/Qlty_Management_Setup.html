@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Qlty. Management Setup tablosu: Kalite kurulumu (tek satır) | Business Central</title>
+<meta name="description" content="Business Central Qlty. Management Setup tablosu: Kalite kurulumu (tek satır). 26 alanın Türkçe açıklaması ve tipi: Primary Key, Quality Inspection Nos., Inspection Creation Option, Inspection Search Criteria, Certificate Contact No., Production Order Trigger.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Qlty_Management_Setup.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Qlty. Management Setup", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Qlty_Management_Setup.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m25">Kalite Yönetimi</a></nav>
+<h1><code>Qlty. Management Setup</code> tablosu</h1>
+<p>Kalite kurulumu (tek satır). Business Central veritabanında, Kalite Yönetimi modülünde yer alır.</p>
+<p class="not">Tablo numarası 20400. SQL adı: <code>[ŞİRKET ADI$Qlty_ Management Setup$bc7b3891-f61b-4883-bbb3-384cdef88bec]</code> (Quality Management uygulaması).</p>
+<p>Birincil anahtar: <code>Primary Key</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Primary Key</code></td><td>Birincil anahtar (tabloda tek satır vardır, değeri boştur)</td><td>Code (10)</td></tr>
+<tr><td><code>Quality Inspection Nos.</code></td><td>Kalite muayenesi numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Inspection Creation Option</code></td><td>Muayene zaten varsa ne yapılsın (0 Her zaman yeni muayene, 1 Eşleşen muayene bitmişse yeniden muayene, 2 Her zaman yeniden muayene, 3 Varsa açık muayene, 4 Varsa herhangi bir muayene)</td><td>Enum</td></tr>
+<tr><td><code>Inspection Search Criteria</code></td><td>Var olan muayeneyi arama ölçütü (0 Standart kaynak alanlarıyla, 1 Kaynak kayıtla, 2 Seri/lot ile, 3 Yalnızca belge ve stokla)</td><td>Enum</td></tr>
+<tr><td><code>Certificate Contact No.</code></td><td>Sertifikada gösterilecek ilgili kişi</td><td>Code (20)</td></tr>
+<tr><td><code>Production Order Trigger</code></td><td>Üretimde tetikleme (0 Hiçbir zaman, 1 Üretim çıktısı kaydedilince, 2 Üretim emri serbest bırakılınca, 3 Serbest üretim emri yenilenince)</td><td>Enum</td></tr>
+<tr><td><code>Production Update Control</code></td><td>Üretim değişince muayenenin güncellenmesi (0 Kaynak değişince güncelle, 1 Güncelleme)</td><td>Enum</td></tr>
+<tr><td><code>Item Tracking Before Finishing</code></td><td>Bitirmeden önce stok izleme zorunluluğu (0 Seri/lot olmadan izin ver, 1 Yalnızca kaydedilmiş seri/lot, 2 Rezerve veya kaydedilmiş seri/lot, 3 Boş olmayan her değer)</td><td>Enum</td></tr>
+<tr><td><code>Scheduler Template Code</code></td><td>Zamanlanmış iş şablonu</td><td>Code (20)</td></tr>
+<tr><td><code>Additional Picture Handling</code></td><td>Resmin ayrıca nereye ekleneceği (0 Yok, 1 Ek olarak sakla, 2 Ek olarak sakla ve OneDrive&#x27;a yükle)</td><td>Enum</td></tr>
+<tr><td><code>Inspection Selection Criteria</code></td><td>Sonucu belirleyen muayene ölçütü (0 Eşleşen herhangi biri, 1 En son değiştirilen, 2 En yeni, 3 Eşleşen bitmiş herhangi biri, 4 En son değiştirilen bitmiş, 5 En yeni bitmiş)</td><td>Enum</td></tr>
+<tr><td><code>Warehouse Trigger</code></td><td>Depo kaydında tetikleme (0 Hiçbir zaman, 1 Depo taşıması kaydedilince)</td><td>Enum</td></tr>
+<tr><td><code>Item Reclass. Batch Name</code></td><td>Stok yeniden sınıflama günlüğü grubu</td><td>Code (10)</td></tr>
+<tr><td><code>Whse. Reclass. Batch Name</code></td><td>Depo yeniden sınıflama günlüğü grubu</td><td>Code (10)</td></tr>
+<tr><td><code>Max Rows Field Lookups</code></td><td>Aramada en çok satır sayısı</td><td>Integer</td></tr>
+<tr><td><code>Prod. Trigger Output Condition</code></td><td>Çıktıda tetikleme koşulu (0 Her çıktı kaydı (süre veya miktar), 1 Miktarlı her çıktı, 2 Yalnızca sağlam miktar varsa, 3 Yalnızca fire varsa)</td><td>Enum</td></tr>
+<tr><td><code>Movement Worksheet Name</code></td><td>Taşıma çalışma sayfası adı</td><td>Code (10)</td></tr>
+<tr><td><code>Item Journal Batch Name</code></td><td>Stok günlüğü grubu adı</td><td>Code (10)</td></tr>
+<tr><td><code>Whse. Item Journal Batch Name</code></td><td>Depo günlüğü grubu adı</td><td>Code (10)</td></tr>
+<tr><td><code>Warehouse Receipt Trigger</code></td><td>Depo mal girişinde tetikleme (0 Hiçbir zaman, 1 Depo girişi oluşturulunca, 2 Depo girişi kaydedilince)</td><td>Enum</td></tr>
+<tr><td><code>Purchase Order Trigger</code></td><td>Satınalma mal girişinde tetikleme (0 Hiçbir zaman, 1 Satınalma siparişi teslim alınınca, 2 Satınalma siparişi serbest bırakılınca)</td><td>Enum</td></tr>
+<tr><td><code>Sales Return Trigger</code></td><td>Satış iadesinde tetikleme (0 Hiçbir zaman, 1 Satış iadesi teslim alınınca)</td><td>Enum</td></tr>
+<tr><td><code>Transfer Order Trigger</code></td><td>Transfer girişinde tetikleme (0 Hiçbir zaman, 1 Transfer teslim alınınca)</td><td>Enum</td></tr>
+<tr><td><code>Assembly Trigger</code></td><td>Montajda tetikleme (0 Hiçbir zaman, 1 Montaj çıktısı kaydedilince)</td><td>Enum</td></tr>
+<tr><td><code>Checklist Items Registered</code></td><td>Kurulum adımları kaydedildi</td><td>Boolean</td></tr>
+<tr><td><code>Guided Experience Registered</code></td><td>Yönlendirmeli kurulum kaydedildi</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Quality Inspection Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Certificate Contact No.</code></td><td><a href="Contact.html"><code>Contact</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Scheduler Template Code</code></td><td><a href="Qlty_Inspection_Template_Hdr_.html"><code>Qlty. Inspection Template Hdr.</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/26-kalite.md#qlty-management-setup">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

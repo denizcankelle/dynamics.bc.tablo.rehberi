@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sales &amp; Receivables Setup tablosu: Satış ve alacak kurulumu (tek satır) | Business Central</title>
-<meta name="description" content="Business Central Sales &amp; Receivables Setup tablosu: Satış ve alacak kurulumu (tek satır). 68 alanın Türkçe açıklaması ve tipi: Primary Key, Discount Posting, Credit Warnings, Stockout Warning, Shipment on Invoice, Invoice Rounding.">
+<meta name="description" content="Business Central Sales &amp; Receivables Setup tablosu: Satış ve alacak kurulumu (tek satır). 94 alanın Türkçe açıklaması ve tipi: Primary Key, Discount Posting, Credit Warnings, Stockout Warning, Shipment on Invoice, Invoice Rounding.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Sales_Receivables_Setup.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,7 +16,7 @@
 <h1><code>Sales &amp; Receivables Setup</code> tablosu</h1>
 <p>Satış ve alacak kurulumu (tek satır). Business Central veritabanında, Satış modülünde yer alır.</p>
 <p class="not">Tablo numarası 311. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Sales &amp; Receivables Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Sales &amp; Receivables Setup]</code>.</p>
-<p class="not">Tablodaki 92 alandan öne çıkan 68 alan listelenir.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Bank Deposits <code>$7a129d06-5fd6-4fb6-b82b-0bf539c779d0</code>.</p>
 <p>Birincil anahtar: <code>Primary Key</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -64,19 +64,41 @@
 <tr><td><code>Direct Debit Mandate Nos.</code></td><td>Otomatik tahsilat talimatı numara serisi</td><td>Code (20)</td></tr>
 <tr><td><code>Allow Document Deletion Before</code></td><td>Bu tarihten önceki belgelerin silinmesine izin</td><td>Date</td></tr>
 <tr><td><code>Report Output Type</code></td><td>Rapor çıktı türü (0 PDF, 3 Yazdır)</td><td>Enum</td></tr>
-<tr><td><code>Document Default Line Type</code></td><td>Belgede varsayılan satır türü (0 boş, 1 Ana hesap, 2 Stok, 3 Kaynak, 4 Duran varlık, 5 Ek maliyet, 10 Dağıtım hesabı)</td><td>Enum</td></tr>
+<tr><td><code>Document Default Line Type</code></td><td>Belgede varsayılan satır türü (0 boş, 1 Ana hesap, 2 Stok, 3 Kaynak, 4 Duran varlık, 5 Ek maliyet, 10 Dağıtım hesabı, 8000 Abonelik)</td><td>Enum</td></tr>
 <tr><td><code>Default Item Quantity</code></td><td>Miktar varsayılan olarak 1 gelsin</td><td>Boolean</td></tr>
+<tr><td><code>Create Item from Description</code></td><td>Açıklama yazılınca stok kartı oluştur</td><td>Boolean</td></tr>
 <tr><td><code>Archive Quotes</code></td><td>Teklifleri arşivle (0 Hiçbir zaman, 1 Soru, 2 Her zaman)</td><td>Option</td></tr>
 <tr><td><code>Archive Orders</code></td><td>Siparişleri arşivle</td><td>Boolean</td></tr>
 <tr><td><code>Archive Blanket Orders</code></td><td>Çerçeve siparişleri arşivle</td><td>Boolean</td></tr>
 <tr><td><code>Archive Return Orders</code></td><td>İade siparişlerini arşivle</td><td>Boolean</td></tr>
+<tr><td><code>Default G/L Account Quantity</code></td><td>Ana hesap satırında miktar 1 gelsin</td><td>Boolean</td></tr>
+<tr><td><code>Create Item from Item No.</code></td><td>Stok numarası yazılınca kart oluştur; kaldırılacak</td><td>Boolean</td></tr>
 <tr><td><code>Copy Customer Name to Entries</code></td><td>Müşteri adını hareketlere kopyala</td><td>Boolean</td></tr>
+<tr><td><code>Ignore Updated Addresses</code></td><td>Kart adresindeki değişiklikleri belgeye sorma</td><td>Boolean</td></tr>
 <tr><td><code>Skip Manual Reservation</code></td><td>Elle rezervasyonu atla</td><td>Boolean</td></tr>
 <tr><td><code>Disable Search by Name</code></td><td>Ada göre aramayı kapat</td><td>Boolean</td></tr>
 <tr><td><code>Allow Multiple Posting Groups</code></td><td>Birden çok muhasebe grubuna izin ver</td><td>Boolean</td></tr>
 <tr><td><code>Check Multiple Posting Groups</code></td><td>Birden çok muhasebe grubunu denetle</td><td>Enum</td></tr>
 <tr><td><code>Quote Validity Calculation</code></td><td>Teklif geçerlilik süresi</td><td>DateFormula</td></tr>
+<tr><td><code>S. Invoice Template Name</code></td><td>Satış faturası günlük şablonu</td><td>Code (10)</td></tr>
+<tr><td><code>S. Cr. Memo Template Name</code></td><td>Satış alacak dekontu günlük şablonu</td><td>Code (10)</td></tr>
+<tr><td><code>S. Prep. Inv. Template Name</code></td><td>Ön ödeme satış faturası günlük şablonu</td><td>Code (10)</td></tr>
+<tr><td><code>S. Prep. Cr.Memo Template Name</code></td><td>Ön ödeme satış dekontu günlük şablonu</td><td>Code (10)</td></tr>
+<tr><td><code>IC Sales Invoice Template Name</code></td><td>Şirketler arası satış faturası günlük şablonu</td><td>Code (10)</td></tr>
+<tr><td><code>IC Sales Cr. Memo Templ. Name</code></td><td>Şirketler arası satış dekontu günlük şablonu</td><td>Code (10)</td></tr>
+<tr><td><code>Fin. Charge Jnl. Template Name</code></td><td>Gecikme faizi günlük şablonu</td><td>Code (10)</td></tr>
+<tr><td><code>Reminder Journal Template Name</code></td><td>İhtar günlük şablonu</td><td>Code (10)</td></tr>
+<tr><td><code>Reminder Journal Batch Name</code></td><td>İhtar günlük grubu</td><td>Code (10)</td></tr>
+<tr><td><code>Copy Line Descr. to G/L Entry</code></td><td>Satır açıklamasını muhasebe kaydına kopyala</td><td>Boolean</td></tr>
+<tr><td><code>Fin. Charge Jnl. Batch Name</code></td><td>Gecikme faizi günlük grubu</td><td>Code (10)</td></tr>
+<tr><td><code>Canceled Issued Reminder Nos.</code></td><td>İptal edilen ihtar numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Canc. Iss. Fin. Ch. Mem. Nos.</code></td><td>İptal edilen gecikme faizi numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Write-in Product Type</code></td><td>Serbest yazılan ürünün satır türü (0 Stok, 1 Kaynak)</td><td>Option</td></tr>
+<tr><td><code>Write-in Product No.</code></td><td>Serbest yazılan ürünün numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Auto Post Non-Invt. via Whse.</code></td><td>Stok dışı satırları depo belgesiyle kaydet (0 Yok, 1 Ekli/atanmış, 2 Hepsi)</td><td>Enum</td></tr>
 <tr><td><code>Posted Return Receipt Nos.</code></td><td>Kaydedilmiş iade girişi numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Copy Cmts Ret.Ord. to Ret.Rcpt</code></td><td>Yorumları iade siparişinden iade girişine kopyala</td><td>Boolean</td></tr>
+<tr><td><code>Copy Cmts Ret.Ord. to Cr. Memo</code></td><td>Yorumları iade siparişinden dekonta kopyala</td><td>Boolean</td></tr>
 <tr><td><code>Return Order Nos.</code></td><td>İade siparişi numara serisi</td><td>Code (20)</td></tr>
 <tr><td><code>Return Receipt on Credit Memo</code></td><td>Alacak dekontu kaydında iade girişi oluştur</td><td>Boolean</td></tr>
 <tr><td><code>Exact Cost Reversing Mandatory</code></td><td>Aynı maliyetle ters kayıt zorunlu</td><td>Boolean</td></tr>
@@ -84,10 +106,14 @@
 <tr><td><code>Price List Nos.</code></td><td>Fiyat listesi numara serisi</td><td>Code (20)</td></tr>
 <tr><td><code>Allow Editing Active Price</code></td><td>Etkin fiyatların düzenlenmesine izin ver</td><td>Boolean</td></tr>
 <tr><td><code>Default Price List Code</code></td><td>Varsayılan fiyat listesi kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Use Customized Lookup</code></td><td>Özelleştirilmiş arama sayfalarını kullan</td><td>Boolean</td></tr>
 <tr><td><code>Customer Group Dimension Code</code></td><td>Müşteri grubu boyutu kodu</td><td>Code (20)</td></tr>
 <tr><td><code>Salesperson Dimension Code</code></td><td>Satış temsilcisi boyutu kodu</td><td>Code (20)</td></tr>
 <tr><td><code>Freight G/L Acc. No.</code></td><td>Navlun ana hesap numarası</td><td>Code (20)</td></tr>
 <tr><td><code>Link Doc. Date To Posting Date</code></td><td>Belge tarihini kayıt tarihine bağla</td><td>Boolean</td></tr>
+<tr><td><code>Posting Date Check on Posting</code></td><td>Kayıtta kayıt tarihini doğrulat</td><td>Boolean</td></tr>
+<tr><td><code>Bank Deposit Nos.</code></td><td>Banka yatırma numara serisi; Bank Deposits eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Post Bank Deposits as Lump Sum</code></td><td>Banka yatırmayı toplu tutarla kaydet; Bank Deposits eklentisi</td><td>Boolean</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -109,6 +135,20 @@
 <tr><td><code>Job Queue Category Code</code></td><td><a href="Job_Queue_Category.html"><code>Job Queue Category</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>VAT Bus. Posting Gr. (Price)</code></td><td><a href="VAT_Business_Posting_Group.html"><code>VAT Business Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Direct Debit Mandate Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>S. Invoice Template Name</code></td><td><a href="Gen_Journal_Template.html"><code>Gen. Journal Template</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>S. Cr. Memo Template Name</code></td><td><a href="Gen_Journal_Template.html"><code>Gen. Journal Template</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>S. Prep. Inv. Template Name</code></td><td><a href="Gen_Journal_Template.html"><code>Gen. Journal Template</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>S. Prep. Cr.Memo Template Name</code></td><td><a href="Gen_Journal_Template.html"><code>Gen. Journal Template</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>IC Sales Invoice Template Name</code></td><td><a href="Gen_Journal_Template.html"><code>Gen. Journal Template</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>IC Sales Cr. Memo Templ. Name</code></td><td><a href="Gen_Journal_Template.html"><code>Gen. Journal Template</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>Fin. Charge Jnl. Template Name</code></td><td><a href="Gen_Journal_Template.html"><code>Gen. Journal Template</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>Reminder Journal Template Name</code></td><td><a href="Gen_Journal_Template.html"><code>Gen. Journal Template</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>Reminder Journal Batch Name</code></td><td><a href="Gen_Journal_Batch.html"><code>Gen. Journal Batch</code></a></td><td>Name ile eşleşir; Journal Template Name = Reminder Journal Template Name; Reminder Journal Template Name ≠ &#x27;&#x27; iken</td></tr>
+<tr><td><code>Fin. Charge Jnl. Batch Name</code></td><td><a href="Gen_Journal_Batch.html"><code>Gen. Journal Batch</code></a></td><td>Name ile eşleşir; Journal Template Name = Fin. Charge Jnl. Template Name; Fin. Charge Jnl. Template Name ≠ &#x27;&#x27; iken</td></tr>
+<tr><td><code>Canceled Issued Reminder Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Canc. Iss. Fin. Ch. Mem. Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Write-in Product No.</code></td><td><a href="Item.html"><code>Item</code></a></td><td>No. ile eşleşir; Write-in Product Type = Item iken</td></tr>
+<tr><td><code>Write-in Product No.</code></td><td><a href="Resource.html"><code>Resource</code></a></td><td>No. ile eşleşir; Write-in Product Type = Resource iken</td></tr>
 <tr><td><code>Posted Return Receipt Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Return Order Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Price List Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
@@ -116,6 +156,7 @@
 <tr><td><code>Customer Group Dimension Code</code></td><td><a href="Dimension.html"><code>Dimension</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Salesperson Dimension Code</code></td><td><a href="Dimension.html"><code>Dimension</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Freight G/L Acc. No.</code></td><td><a href="G_L_Account.html"><code>G/L Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Bank Deposit Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/05-satis.md#sales--receivables-setup">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

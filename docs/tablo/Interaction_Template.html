@@ -36,7 +36,7 @@
 <tr><td><code>Cost (LCY)</code></td><td>Maliyet, yerel para biriminde; FlowField, SQL&#x27;de yok, kaynağı Interaction Log Entry</td><td>Decimal</td></tr>
 <tr><td><code>Duration (Min.)</code></td><td>Süre (dakika); FlowField, SQL&#x27;de yok, kaynağı Interaction Log Entry</td><td>Decimal</td></tr>
 <tr><td><code>Language Code (Default)</code></td><td>Varsayılan dil kodu</td><td>Code (10)</td></tr>
-<tr><td><code>Wizard Action</code></td><td>Sihirbaz işlemi</td><td>Enum</td></tr>
+<tr><td><code>Wizard Action</code></td><td>Sihirbaz işlemi (0 boş, 1 Açık, 2 İçe aktarma, 3 Birleştir)</td><td>Enum</td></tr>
 <tr><td><code>Ignore Contact Corres. Type</code></td><td>İlgili kişinin yazışma türünü yok say</td><td>Boolean</td></tr>
 <tr><td><code>Word Template Code</code></td><td>Word şablonu kodu</td><td>Code (30)</td></tr>
 </tbody></table>
@@ -44,9 +44,11 @@
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>Interaction Group Code</code></td><td><a href="Interaction_Group.html"><code>Interaction Group</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Campaign No.</code></td><td><a href="Campaign.html"><code>Campaign</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Language Code (Default)</code></td><td><a href="Interaction_Tmpl_Language.html"><code>Interaction Tmpl. Language</code></a></td><td>Language Code ile eşleşir; Interaction Template Code = Code</td></tr>
+<tr><td><code>Word Template Code</code></td><td><a href="Word_Template.html"><code>Word Template</code></a></td><td>Code ile eşleşir</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="Interaction_Log_Entry.html"><code>Interaction Log Entry</code></a>, <a href="Segment_Header.html"><code>Segment Header</code></a>, <a href="Segment_Line.html"><code>Segment Line</code></a>, <a href="To_do.html"><code>To-do</code></a></p>
+<p><a href="Interaction_Log_Entry.html"><code>Interaction Log Entry</code></a>, <a href="Segment_Header.html"><code>Segment Header</code></a>, <a href="Segment_Line.html"><code>Segment Line</code></a>, <a href="To_do.html"><code>To-do</code></a>, <a href="Interaction_Tmpl_Language.html"><code>Interaction Tmpl. Language</code></a>, <a href="Interaction_Template_Setup.html"><code>Interaction Template Setup</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/16-crm.md#interaction-template">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>

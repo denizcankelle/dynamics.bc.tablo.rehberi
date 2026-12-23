@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dimension Correction tablosu: Kaydedilmiş muhasebe kayıtlarında boyut düzeltme işlemleri | Business Central</title>
+<meta name="description" content="Business Central Dimension Correction tablosu: Kaydedilmiş muhasebe kayıtlarında boyut düzeltme işlemleri. 24 alanın Türkçe açıklaması ve tipi: Entry No., Status, Description, Generated Set IDs, Total Updated Ledger Entries, Invalidated.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Dimension_Correction.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Dimension Correction", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Dimension_Correction.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m0">Finans ve Genel Muhasebe</a></nav>
+<h1><code>Dimension Correction</code> tablosu</h1>
+<p>Kaydedilmiş muhasebe kayıtlarında boyut düzeltme işlemleri. Business Central veritabanında, Finans ve Genel Muhasebe modülünde yer alır.</p>
+<p class="not">Tablo numarası 2582. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Dimension Correction$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Dimension Correction]</code>.</p>
+<p>Birincil anahtar: <code>Entry No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Entry No.</code></td><td>Kayıt numarası</td><td>Integer</td></tr>
+<tr><td><code>Status</code></td><td>Durum (0 Taslak, 1 İşlemde, 2 Doğrulama sürüyor, 3 Başarısız, 4 Tamamlandı, 5 Geri alma sürüyor, 6 Geri alındı)</td><td>Option</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (250)</td></tr>
+<tr><td><code>Generated Set IDs</code></td><td>Boyut kümeleri üretildi</td><td>Boolean</td></tr>
+<tr><td><code>Total Updated Ledger Entries</code></td><td>Güncellenen toplam hareket sayısı</td><td>Integer</td></tr>
+<tr><td><code>Invalidated</code></td><td>Geçersiz kılındı; FlowField, SQL&#x27;de yok, kaynağı Invalidated Dim Correction</td><td>Boolean</td></tr>
+<tr><td><code>Total Selected Ledger Entries</code></td><td>Seçilen toplam hareket sayısı</td><td>Integer</td></tr>
+<tr><td><code>Undo Last Ledger Entry No.</code></td><td>Geri almanın ulaştığı son hareket</td><td>Integer</td></tr>
+<tr><td><code>Error Message</code></td><td>Hata iletisi</td><td>Text (2048)</td></tr>
+<tr><td><code>Completed</code></td><td>Tamamlandı</td><td>Boolean</td></tr>
+<tr><td><code>Last Job Queue Entry ID</code></td><td>Son iş kuyruğu kaydı</td><td>Guid</td></tr>
+<tr><td><code>Generated Selected Entries</code></td><td>Seçilen hareketler hazırlandı</td><td>Boolean</td></tr>
+<tr><td><code>Validated Selected Entries</code></td><td>Seçilen hareketler doğrulandı</td><td>Boolean</td></tr>
+<tr><td><code>Last Updated Entry No.</code></td><td>Güncellenen son hareket numarası</td><td>Integer</td></tr>
+<tr><td><code>Last Validated Entry No.</code></td><td>Doğrulanan son hareket numarası</td><td>Integer</td></tr>
+<tr><td><code>Started Correction</code></td><td>Düzeltme başladı</td><td>Boolean</td></tr>
+<tr><td><code>Validation Errors Register ID</code></td><td>Doğrulama hatalarının defter numarası</td><td>Guid</td></tr>
+<tr><td><code>Validated At</code></td><td>Doğrulama zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Validation Message</code></td><td>Doğrulama iletisi</td><td>Blob</td></tr>
+<tr><td><code>Update Analysis Views</code></td><td>Analiz görünümlerini de güncelle</td><td>Boolean</td></tr>
+<tr><td><code>Update Analysis Views Status</code></td><td>Analiz görünümü güncelleme durumu (0 boş, 1 İşlemde, 2 Başarısız, 3 Tamamlandı)</td><td>Option</td></tr>
+<tr><td><code>Update Analysis Views Error</code></td><td>Analiz görünümü güncelleme hatası</td><td>Blob</td></tr>
+<tr><td><code>Analysis View Update Type</code></td><td>Analiz görünümü güncelleme türü (0 boş, 1 Hepsi)</td><td>Option</td></tr>
+<tr><td><code>Update Analysis View Job ID</code></td><td>Analiz görünümünü güncelleyen iş</td><td>Guid</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Dim_Correction_Change.html"><code>Dim Correction Change</code></a>, <a href="Dim_Correction_Entry_Log.html"><code>Dim Correction Entry Log</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/01-finans.md#dimension-correction">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

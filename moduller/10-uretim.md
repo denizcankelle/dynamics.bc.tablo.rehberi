@@ -1,26 +1,26 @@
 # Üretim ve Montaj Modülü
 
-[← Ana sayfa](../README.md) · 42 tablo
+[← Ana sayfa](../README.md) · 57 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`Production Order`](#production-order) | Üretim emirleri | 56 |
-| [`Prod. Order Line`](#prod-order-line) | Üretim emri satırları (üretilecek mamuller) | 65 |
-| [`Prod. Order Component`](#prod-order-component) | Üretim emri bileşenleri (hammadde ihtiyacı) | 60 |
-| [`Prod. Order Routing Line`](#prod-order-routing-line) | Üretim emrinin operasyonları | 63 |
+| [`Production Order`](#production-order) | Üretim emirleri | 58 |
+| [`Prod. Order Line`](#prod-order-line) | Üretim emri satırları (üretilecek mamuller) | 74 |
+| [`Prod. Order Component`](#prod-order-component) | Üretim emri bileşenleri (hammadde ihtiyacı) | 75 |
+| [`Prod. Order Routing Line`](#prod-order-routing-line) | Üretim emrinin operasyonları | 75 |
 | [`Prod. Order Capacity Need`](#prod-order-capacity-need) | Üretim emirlerinin kapasite ihtiyacı | 28 |
 | [`Prod. Order Comment Line`](#prod-order-comment-line) | Üretim emri yorumları | 6 |
 | [`Production BOM Header`](#production-bom-header) | Üretim ürün ağacı başlıkları (reçete) | 12 |
-| [`Production BOM Line`](#production-bom-line) | Üretim ürün ağacı satırları (reçete bileşenleri) | 25 |
+| [`Production BOM Line`](#production-bom-line) | Üretim ürün ağacı satırları (reçete bileşenleri) | 28 |
 | [`Production BOM Version`](#production-bom-version) | Üretim ürün ağacı sürümleri | 8 |
 | [`Routing Header`](#routing-header) | Rota başlıkları | 10 |
-| [`Routing Line`](#routing-line) | Rota operasyonları | 35 |
+| [`Routing Line`](#routing-line) | Rota operasyonları | 39 |
 | [`Routing Version`](#routing-version) | Rota sürümleri | 8 |
 | [`Routing Link`](#routing-link) | Bileşeni operasyona bağlayan kodlar | 2 |
-| [`Work Center`](#work-center) | İş merkezleri | 50 |
+| [`Work Center`](#work-center) | İş merkezleri | 56 |
 | [`Work Center Group`](#work-center-group) | İş merkezi grupları | 8 |
-| [`Machine Center`](#machine-center) | Makineler | 54 |
-| [`Capacity Ledger Entry`](#capacity-ledger-entry) | Kapasite hareketleri (çalışma, duruş, çıktı) | 56 |
+| [`Machine Center`](#machine-center) | Makineler | 60 |
+| [`Capacity Ledger Entry`](#capacity-ledger-entry) | Kapasite hareketleri (çalışma, duruş, çıktı) | 65 |
 | [`Capacity Unit of Measure`](#capacity-unit-of-measure) | Kapasite ölçü birimleri | 3 |
 | [`Calendar Entry`](#calendar-entry) | İş merkezi ve makine takvimi kayıtları | 16 |
 | [`Calendar Absence Entry`](#calendar-absence-entry) | Takvimdeki duruş kayıtları | 12 |
@@ -38,14 +38,29 @@
 | [`Routing Quality Measure`](#routing-quality-measure) | Rota operasyonlarının kalite ölçütleri | 9 |
 | [`Routing Tool`](#routing-tool) | Rota operasyonlarının takımları | 6 |
 | [`Routing Personnel`](#routing-personnel) | Rota operasyonlarının personeli | 6 |
-| [`Manufacturing Setup`](#manufacturing-setup) | Üretim kurulumu (tek satır) | 27 |
+| [`Manufacturing Setup`](#manufacturing-setup) | Üretim kurulumu (tek satır) | 42 |
 | [`BOM Component`](#bom-component) | Montaj ürün ağacı bileşenleri | 18 |
-| [`Assembly Header`](#assembly-header) | Açık montaj emri başlıkları | 49 |
-| [`Assembly Line`](#assembly-line) | Açık montaj emri satırları | 49 |
-| [`Posted Assembly Header`](#posted-assembly-header) | Kaydedilmiş montaj emri başlıkları | 36 |
-| [`Posted Assembly Line`](#posted-assembly-line) | Kaydedilmiş montaj emri satırları | 31 |
+| [`Assembly Header`](#assembly-header) | Açık montaj emri başlıkları | 56 |
+| [`Assembly Line`](#assembly-line) | Açık montaj emri satırları | 56 |
+| [`Posted Assembly Header`](#posted-assembly-header) | Kaydedilmiş montaj emri başlıkları | 42 |
+| [`Posted Assembly Line`](#posted-assembly-line) | Kaydedilmiş montaj emri satırları | 37 |
 | [`Assemble-to-Order Link`](#assemble-to-order-link) | Satış satırı ile montaj emrinin bağı | 9 |
-| [`Assembly Setup`](#assembly-setup) | Montaj kurulumu (tek satır) | 10 |
+| [`Assembly Setup`](#assembly-setup) | Montaj kurulumu (tek satır) | 11 |
+| [`Prod. Order Comp. Cmt Line`](#prod-order-comp-cmt-line) | Üretim emri bileşenlerinin yorumları | 8 |
+| [`Prod. Order Rtng Comment Line`](#prod-order-rtng-comment-line) | Üretim emri operasyonlarının yorumları | 9 |
+| [`Prod. Order Routing Personnel`](#prod-order-routing-personnel) | Üretim emri operasyonlarının personeli | 8 |
+| [`Prod. Order Routing Tool`](#prod-order-routing-tool) | Üretim emri operasyonlarının takımları | 8 |
+| [`Prod. Order Rtng Qlty Meas.`](#prod-order-rtng-qlty-meas) | Üretim emri operasyonlarının kalite ölçütleri | 11 |
+| [`Production BOM Comment Line`](#production-bom-comment-line) | Üretim ürün ağacı satırlarının yorumları | 7 |
+| [`Routing Comment Line`](#routing-comment-line) | Rota operasyonlarının yorumları | 7 |
+| [`Manufacturing Comment Line`](#manufacturing-comment-line) | İş merkezi, makine, reçete ve rota yorumları | 6 |
+| [`Standard Task Description`](#standard-task-description) | Standart görevlerin açıklama metinleri | 3 |
+| [`Standard Task Personnel`](#standard-task-personnel) | Standart görevlerin personeli | 4 |
+| [`Standard Task Tool`](#standard-task-tool) | Standart görevlerin takımları | 4 |
+| [`Standard Task Quality Measure`](#standard-task-quality-measure) | Standart görevlerin kalite ölçütleri | 7 |
+| [`Registered Absence`](#registered-absence) | İş merkezi ve makine için kaydedilen duruşlar | 9 |
+| [`Assembly Comment Line`](#assembly-comment-line) | Montaj emirlerinin yorumları | 7 |
+| [`Posted Assemble-to-Order Link`](#posted-assemble-to-order-link) | Kaydedilmiş satış satırı ile kaydedilmiş montajın bağı | 12 |
 
 ## Production Order
 
@@ -54,6 +69,8 @@
 > Tablo numarası 5405. SQL adı: Business Central'da `[ŞİRKET ADI$Production Order$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Production Order]`.
 
 > Anahtar `Status` ve `No.` alanlarıdır. Durum değişince kayıt yeni durumla yeniden yazılır.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`; Subcontracting `$1f32a50d-0057-4b95-b5df-cc04d7e89470`.
 
 **Birincil anahtar:** `Status`, `No.`
 
@@ -68,7 +85,7 @@
 | `Description 2` | Text | 50 | Açıklamanın devamı | 5 |
 | `Creation Date` | Date |  | Oluşturma tarihi | 6 |
 | `Last Date Modified` | Date |  | Son değişiklik tarihi | 7 |
-| `Source Type` | Enum |  | Kaynak türü | 9 |
+| `Source Type` | Enum |  | Kaynak türü (0 Stok, 1 Üretim ailesi, 2 Satış belgesi) | 9 |
 | `Source No.` | Code | 20 | Kaynak numarası | 10 |
 | `Routing No.` | Code | 20 | Rota numarası | 11 |
 | `Variant Code` | Code | 10 | Varyant kodu | 12 |
@@ -117,6 +134,8 @@
 | `Dimension Set ID` | Integer |  | Boyut kümesi numarası | 480 |
 | `Completely Picked` | Boolean |  | Tamamı toplandı; FlowField, SQL'de yok, kaynağı Prod. Order Component | 7300 |
 | `Assigned User ID` | Code | 50 | Atanan kullanıcı | 9000 |
+| `Sustainability Lines Exist` | Boolean |  | Sürdürülebilirlik satırı var; FlowField, SQL'de yok, kaynağı Prod. Order Line; Sustainability eklentisi | 6210 |
+| `Created from Purch. Order` | Boolean |  | Satınalma siparişinden oluştu; Subcontracting eklentisi | 20552 |
 
 **İlişkiler**
 
@@ -144,6 +163,8 @@
 Üretim emri satırları (üretilecek mamuller)
 
 > Tablo numarası 5406. SQL adı: Business Central'da `[ŞİRKET ADI$Prod_ Order Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Prod_ Order Line]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`.
 
 **Birincil anahtar:** `Status`, `Prod. Order No.`, `Line No.`
 
@@ -216,6 +237,15 @@
 | `Planning Flexibility` | Enum |  | Planlama esnekliği (0 Sınırsız, 1 Yok) | 99000755 |
 | `Indirect Cost %` | Decimal |  | Dolaylı maliyet (%) | 99000764 |
 | `Overhead Rate` | Decimal |  | Genel gider oranı | 99000765 |
+| `Sust. Account No.` | Code | 20 | Sürdürülebilirlik hesabı numarası; Sustainability eklentisi | 6210 |
+| `Sust. Account Name` | Text | 100 | Sürdürülebilirlik hesabı adı; Sustainability eklentisi | 6211 |
+| `Sust. Account Category` | Code | 20 | Sürdürülebilirlik hesabı kategorisi; Sustainability eklentisi | 6212 |
+| `Sust. Account Subcategory` | Code | 20 | Sürdürülebilirlik hesabı alt kategorisi; Sustainability eklentisi | 6213 |
+| `CO2e per Unit` | Decimal |  | Birim başına CO2 eşdeğeri; Sustainability eklentisi | 6214 |
+| `Total CO2e` | Decimal |  | Toplam CO2 eşdeğeri; Sustainability eklentisi | 6215 |
+| `Posted Total CO2e` | Decimal |  | Kaydedilmiş toplam CO2 eşdeğeri; Sustainability eklentisi | 6216 |
+| `Expected Operation Total CO2e` | Decimal |  | Operasyonların beklenen toplam CO2 eşdeğeri; FlowField, SQL'de yok, kaynağı Prod. Order Routing Line; Sustainability eklentisi | 6217 |
+| `Expected Component Total CO2e` | Decimal |  | Bileşenlerin beklenen toplam CO2 eşdeğeri; FlowField, SQL'de yok, kaynağı Prod. Order Component; Sustainability eklentisi | 6218 |
 
 **İlişkiler**
 
@@ -237,12 +267,17 @@
 | `Dimension Set ID` | [`Dimension Set Entry`](01-finans.md#dimension-set-entry) | Dimension Set ID ile eşleşir |
 | `Production BOM Version Code` | [`Production BOM Version`](#production-bom-version) | Version Code ile eşleşir; Production BOM No. = Production BOM No. |
 | `Routing Version Code` | [`Routing Version`](#routing-version) | Version Code ile eşleşir; Routing No. = Routing No. |
+| `Sust. Account No.` | [`Sustainability Account`](27-surdurulebilirlik.md#sustainability-account) | No. ile eşleşir |
+| `Sust. Account Category` | [`Sustain. Account Category`](27-surdurulebilirlik.md#sustain-account-category) | Code ile eşleşir |
+| `Sust. Account Subcategory` | [`Sustain. Account Subcategory`](27-surdurulebilirlik.md#sustain-account-subcategory) | Code ile eşleşir; Category Code = Sust. Account Category |
 
 ## Prod. Order Component
 
 Üretim emri bileşenleri (hammadde ihtiyacı)
 
 > Tablo numarası 5407. SQL adı: Business Central'da `[ŞİRKET ADI$Prod_ Order Component$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Prod_ Order Component]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`; Subcontracting `$1f32a50d-0057-4b95-b5df-cc04d7e89470`.
 
 **Birincil anahtar:** `Status`, `Prod. Order No.`, `Prod. Order Line No.`, `Line No.`
 
@@ -310,6 +345,21 @@
 | `Overhead Rate` | Decimal |  | Genel gider oranı | 99000756 |
 | `Direct Cost Amount` | Decimal |  | Doğrudan maliyet tutarı | 99000757 |
 | `Overhead Amount` | Decimal |  | Genel gider tutarı | 99000758 |
+| `Sust. Account No.` | Code | 20 | Sürdürülebilirlik hesabı numarası; Sustainability eklentisi | 6210 |
+| `Sust. Account Name` | Text | 100 | Sürdürülebilirlik hesabı adı; Sustainability eklentisi | 6211 |
+| `Sust. Account Category` | Code | 20 | Sürdürülebilirlik hesabı kategorisi; Sustainability eklentisi | 6212 |
+| `Sust. Account Subcategory` | Code | 20 | Sürdürülebilirlik hesabı alt kategorisi; Sustainability eklentisi | 6213 |
+| `CO2e per Unit` | Decimal |  | Birim başına CO2 eşdeğeri; Sustainability eklentisi | 6214 |
+| `Total CO2e` | Decimal |  | Toplam CO2 eşdeğeri; Sustainability eklentisi | 6215 |
+| `Posted Total CO2e` | Decimal |  | Kaydedilmiş toplam CO2 eşdeğeri; Sustainability eklentisi | 6216 |
+| `Component Supply Method` | Enum |  | Fasoncuya bileşen verme yöntemi; Subcontracting eklentisi | 20522 |
+| `Subc. Original Location Code` | Code | 10 | Fason öncesi özgün lokasyon kodu; Subcontracting eklentisi | 20523 |
+| `Subc. Qty. transf. to Subcontr` | Decimal |  | Fasoncuya gönderilen miktar; FlowField, SQL'de yok, kaynağı Item Ledger Entry; Subcontracting eklentisi | 20524 |
+| `Subc. Qty. in Transit (Base)` | Decimal |  | Fasoncuya yoldaki miktar (temel birimde); FlowField, SQL'de yok, kaynağı Transfer Line; Subcontracting eklentisi | 20525 |
+| `Subc. Qty.on TransOrder (Base)` | Decimal |  | Fason transfer siparişindeki miktar (temel birimde); FlowField, SQL'de yok, kaynağı Transfer Line; Subcontracting eklentisi | 20526 |
+| `Subc. Orig. Bin Code` | Code | 20 | Fason öncesi özgün raf kodu; Subcontracting eklentisi | 20528 |
+| `RetQtyInTransit (Base)` | Decimal |  | Yoldaki iade miktarı (temel birimde); FlowField, SQL'de yok, kaynağı Transfer Line; Subcontracting eklentisi | 20530 |
+| `RetQtyOnTransOrder (Base)` | Decimal |  | Transfer siparişindeki iade miktarı (temel birimde); FlowField, SQL'de yok, kaynağı Transfer Line; Subcontracting eklentisi | 20531 |
 
 **İlişkiler**
 
@@ -329,12 +379,19 @@
 | `Dimension Set ID` | [`Dimension Set Entry`](01-finans.md#dimension-set-entry) | Dimension Set ID ile eşleşir |
 | `Original Item No.` | [`Item`](08-stok.md#item) | No. ile eşleşir |
 | `Original Variant Code` | [`Item Variant`](08-stok.md#item-variant) | Code ile eşleşir; Item No. = Original Item No. |
+| `Sust. Account No.` | [`Sustainability Account`](27-surdurulebilirlik.md#sustainability-account) | No. ile eşleşir |
+| `Sust. Account Category` | [`Sustain. Account Category`](27-surdurulebilirlik.md#sustain-account-category) | Code ile eşleşir |
+| `Sust. Account Subcategory` | [`Sustain. Account Subcategory`](27-surdurulebilirlik.md#sustain-account-subcategory) | Code ile eşleşir; Category Code = Sust. Account Category |
+| `Subc. Original Location Code` | [`Location`](08-stok.md#location) | Code ile eşleşir |
+| `Subc. Orig. Bin Code` | [`Bin`](09-depo.md#bin) | anahtarla eşleşir |
 
 ## Prod. Order Routing Line
 
 Üretim emrinin operasyonları
 
 > Tablo numarası 5409. SQL adı: Business Central'da `[ŞİRKET ADI$Prod_ Order Routing Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Prod_ Order Routing Line]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`; Subcontracting `$1f32a50d-0057-4b95-b5df-cc04d7e89470`.
 
 **Birincil anahtar:** `Status`, `Prod. Order No.`, `Routing Reference No.`, `Routing No.`, `Operation No.`
 
@@ -405,6 +462,18 @@
 | `Posted Scrap Quantity` | Decimal |  | Kaydedilen fire miktarı; FlowField, SQL'de yok, kaynağı Capacity Ledger Entry | 7305 |
 | `Posted Run Time` | Decimal |  | Kaydedilen işlem süresi; FlowField, SQL'de yok, kaynağı Capacity Ledger Entry | 7306 |
 | `Posted Setup Time` | Decimal |  | Kaydedilen hazırlık süresi; FlowField, SQL'de yok, kaynağı Capacity Ledger Entry | 7307 |
+| `Sust. Account No.` | Code | 20 | Sürdürülebilirlik hesabı numarası; Sustainability eklentisi | 6210 |
+| `Sust. Account Name` | Text | 100 | Sürdürülebilirlik hesabı adı; Sustainability eklentisi | 6211 |
+| `Sust. Account Category` | Code | 20 | Sürdürülebilirlik hesabı kategorisi; Sustainability eklentisi | 6212 |
+| `Sust. Account Subcategory` | Code | 20 | Sürdürülebilirlik hesabı alt kategorisi; Sustainability eklentisi | 6213 |
+| `CO2e per Unit` | Decimal |  | Birim başına CO2 eşdeğeri; Sustainability eklentisi | 6214 |
+| `Total CO2e` | Decimal |  | Toplam CO2 eşdeğeri; Sustainability eklentisi | 6215 |
+| `Posted Total CO2e` | Decimal |  | Kaydedilmiş toplam CO2 eşdeğeri; Sustainability eklentisi | 6216 |
+| `Vendor No. Subc. Price` | Code | 20 | Fasoncu fiyatının satıcı numarası; Subcontracting eklentisi | 20550 |
+| `Subcontracting` | Boolean |  | Fason; FlowField, SQL'de yok, kaynağı Work Center; Subcontracting eklentisi | 20551 |
+| `Transfer WIP Item` | Boolean |  | Yarı mamul transferi; Subcontracting eklentisi | 20560 |
+| `WIP Qty. (Base) at Subc.` | Decimal |  | Fasoncudaki yarı mamul miktarı (temel birimde); FlowField, SQL'de yok, kaynağı Subcontractor WIP Ledger Entry; Subcontracting eklentisi | 20563 |
+| `WIP Qty. (Base) in Transit` | Decimal |  | Yoldaki yarı mamul miktarı (temel birimde); FlowField, SQL'de yok, kaynağı Subcontractor WIP Ledger Entry; Subcontracting eklentisi | 20564 |
 
 **İlişkiler**
 
@@ -422,6 +491,10 @@
 | `Routing Link Code` | [`Routing Link`](#routing-link) | Code ile eşleşir |
 | `Standard Task Code` | [`Standard Task`](#standard-task) | Code ile eşleşir |
 | `Prod. Order No.` | [`Production Order`](#production-order) | No. ile eşleşir; Status = Status |
+| `Sust. Account No.` | [`Sustainability Account`](27-surdurulebilirlik.md#sustainability-account) | No. ile eşleşir |
+| `Sust. Account Category` | [`Sustain. Account Category`](27-surdurulebilirlik.md#sustain-account-category) | Code ile eşleşir |
+| `Sust. Account Subcategory` | [`Sustain. Account Subcategory`](27-surdurulebilirlik.md#sustain-account-subcategory) | Code ile eşleşir; Category Code = Sust. Account Category |
+| `Vendor No. Subc. Price` | [`Vendor`](03-satici.md#vendor) | No. ile eşleşir |
 
 ## Prod. Order Capacity Need
 
@@ -542,6 +615,8 @@
 
 > Tablo numarası 99000772. SQL adı: Business Central'da `[ŞİRKET ADI$Production BOM Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Production BOM Line]`.
 
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`; Subcontracting `$1f32a50d-0057-4b95-b5df-cc04d7e89470`.
+
 **Birincil anahtar:** `Production BOM No.`, `Version Code`, `Line No.`
 
 **Alanlar**
@@ -573,6 +648,9 @@
 | `Depth` | Decimal |  | Derinlik | 43 |
 | `Calculation Formula` | Enum |  | Miktar hesaplama formülü (0 boş, 1 Uzunluk, 2 Uzunluk x genişlik, 3 Uzunluk x genişlik x derinlik, 4 Ağırlık, 5 Sabit miktar) | 44 |
 | `Quantity per` | Decimal |  | Birim başına miktar | 45 |
+| `CO2e per Unit` | Decimal |  | Birim başına CO2 eşdeğeri; Sustainability eklentisi | 6210 |
+| `CO2e Last Date Modified` | Date |  | CO2 eşdeğerinin son değiştiği tarih; Sustainability eklentisi | 6211 |
+| `Component Supply Method` | Enum |  | Fasoncuya bileşen verme yöntemi; Subcontracting eklentisi | 20522 |
 
 **İlişkiler**
 
@@ -652,6 +730,8 @@ Rota operasyonları
 
 > Tablo numarası 99000764. SQL adı: Business Central'da `[ŞİRKET ADI$Routing Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Routing Line]`.
 
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`; Subcontracting `$1f32a50d-0057-4b95-b5df-cc04d7e89470`.
+
 **Birincil anahtar:** `Routing No.`, `Version Code`, `Operation No.`
 
 **Alanlar**
@@ -693,6 +773,10 @@ Rota operasyonları
 | `Sequence No. (Backward)` | Integer |  | Geri sıra numarası | 51 |
 | `Fixed Scrap Qty. (Accum.)` | Decimal |  | Birikimli sabit fire miktarı | 52 |
 | `Scrap Factor % (Accumulated)` | Decimal |  | Birikimli fire oranı (%) | 53 |
+| `CO2e per Unit` | Decimal |  | Birim başına CO2 eşdeğeri; Sustainability eklentisi | 6210 |
+| `CO2e Last Date Modified` | Date |  | CO2 eşdeğerinin son değiştiği tarih; Sustainability eklentisi | 6211 |
+| `Subcontracting` | Boolean |  | Fason; FlowField, SQL'de yok, kaynağı Work Center; Subcontracting eklentisi | 20551 |
+| `Transfer WIP Item` | Boolean |  | Yarı mamul transferi; Subcontracting eklentisi | 20560 |
 
 **İlişkiler**
 
@@ -760,6 +844,8 @@ Bileşeni operasyona bağlayan kodlar
 
 > Tablo numarası 99000754. SQL adı: Business Central'da `[ŞİRKET ADI$Work Center$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Work Center]`.
 
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`.
+
 **Birincil anahtar:** `No.`
 
 **Alanlar**
@@ -816,6 +902,12 @@ Bileşeni operasyona bağlayan kodlar
 | `To-Production Bin Code` | Code | 20 | Üretime giden raf kodu | 7302 |
 | `From-Production Bin Code` | Code | 20 | Üretimden çıkan raf kodu | 7303 |
 | `Calendar Entries Avail. Until` | Date |  | Takvimin hesaplandığı son tarih; FlowField, SQL'de yok, kaynağı Calendar Entry | 7304 |
+| `Default Sust. Account` | Code | 20 | Varsayılan sürdürülebilirlik hesabı; Sustainability eklentisi | 6210 |
+| `Default CO2 Emission` | Decimal |  | Varsayılan CO2 emisyonu; Sustainability eklentisi | 6211 |
+| `Default CH4 Emission` | Decimal |  | Varsayılan CH4 emisyonu; Sustainability eklentisi | 6212 |
+| `Default N2O Emission` | Decimal |  | Varsayılan N2O emisyonu; Sustainability eklentisi | 6213 |
+| `CO2e per Unit` | Decimal |  | Birim başına CO2 eşdeğeri; Sustainability eklentisi | 6214 |
+| `CO2e Last Date Modified` | Date |  | CO2 eşdeğerinin son değiştiği tarih; Sustainability eklentisi | 6215 |
 
 **İlişkiler**
 
@@ -838,6 +930,7 @@ Bileşeni operasyona bağlayan kodlar
 | `Open Shop Floor Bin Code` | [`Bin`](09-depo.md#bin) | Code ile eşleşir; Location Code = Location Code |
 | `To-Production Bin Code` | [`Bin`](09-depo.md#bin) | Code ile eşleşir; Location Code = Location Code |
 | `From-Production Bin Code` | [`Bin`](09-depo.md#bin) | Code ile eşleşir; Location Code = Location Code |
+| `Default Sust. Account` | [`Sustainability Account`](27-surdurulebilirlik.md#sustainability-account) | No. ile eşleşir |
 
 ## Work Center Group
 
@@ -865,6 +958,8 @@ Bileşeni operasyona bağlayan kodlar
 Makineler
 
 > Tablo numarası 99000758. SQL adı: Business Central'da `[ŞİRKET ADI$Machine Center$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Machine Center]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`.
 
 **Birincil anahtar:** `No.`
 
@@ -926,6 +1021,12 @@ Makineler
 | `To-Production Bin Code` | Code | 20 | Üretime giden raf kodu | 7302 |
 | `From-Production Bin Code` | Code | 20 | Üretimden çıkan raf kodu | 7303 |
 | `Calendar Entries Avail. Until` | Date |  | Takvimin hesaplandığı son tarih; FlowField, SQL'de yok, kaynağı Calendar Entry | 7304 |
+| `Default Sust. Account` | Code | 20 | Varsayılan sürdürülebilirlik hesabı; Sustainability eklentisi | 6210 |
+| `Default CO2 Emission` | Decimal |  | Varsayılan CO2 emisyonu; Sustainability eklentisi | 6211 |
+| `Default CH4 Emission` | Decimal |  | Varsayılan CH4 emisyonu; Sustainability eklentisi | 6212 |
+| `Default N2O Emission` | Decimal |  | Varsayılan N2O emisyonu; Sustainability eklentisi | 6213 |
+| `CO2e per Unit` | Decimal |  | Birim başına CO2 eşdeğeri; Sustainability eklentisi | 6214 |
+| `CO2e Last Date Modified` | Date |  | CO2 eşdeğerinin son değiştiği tarih; Sustainability eklentisi | 6215 |
 
 **İlişkiler**
 
@@ -945,12 +1046,15 @@ Makineler
 | `Open Shop Floor Bin Code` | [`Bin`](09-depo.md#bin) | Code ile eşleşir; Location Code = Location Code |
 | `To-Production Bin Code` | [`Bin`](09-depo.md#bin) | Code ile eşleşir; Location Code = Location Code |
 | `From-Production Bin Code` | [`Bin`](09-depo.md#bin) | Code ile eşleşir; Location Code = Location Code |
+| `Default Sust. Account` | [`Sustainability Account`](27-surdurulebilirlik.md#sustainability-account) | No. ile eşleşir |
 
 ## Capacity Ledger Entry
 
 Kapasite hareketleri (çalışma, duruş, çıktı)
 
 > Tablo numarası 5832. SQL adı: Business Central'da `[ŞİRKET ADI$Capacity Ledger Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Capacity Ledger Entry]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`; Subcontracting `$1f32a50d-0057-4b95-b5df-cc04d7e89470`.
 
 **Birincil anahtar:** `Entry No.`
 
@@ -1014,6 +1118,15 @@ Kapasite hareketleri (çalışma, duruş, çıktı)
 | `Scrap Code` | Code | 10 | Fire kodu | 66 |
 | `Work Center Group Code` | Code | 10 | İş merkezi grubu kodu | 68 |
 | `Work Shift Code` | Code | 10 | Vardiya kodu | 69 |
+| `Sust. Account No.` | Code | 20 | Sürdürülebilirlik hesabı numarası; Sustainability eklentisi | 6210 |
+| `Sust. Account Name` | Text | 100 | Sürdürülebilirlik hesabı adı; Sustainability eklentisi | 6211 |
+| `Sust. Account Category` | Code | 20 | Sürdürülebilirlik hesabı kategorisi; Sustainability eklentisi | 6212 |
+| `Sust. Account Subcategory` | Code | 20 | Sürdürülebilirlik hesabı alt kategorisi; Sustainability eklentisi | 6213 |
+| `CO2e per Unit` | Decimal |  | Birim başına CO2 eşdeğeri; Sustainability eklentisi | 6214 |
+| `Total CO2e` | Decimal |  | Toplam CO2 eşdeğeri; Sustainability eklentisi | 6215 |
+| `Subc. Subcontractor No.` | Code | 20 | Fasoncu satıcı numarası; Subcontracting eklentisi | 20500 |
+| `Subc. Purch. Order No.` | Code | 20 | Fason satınalma siparişi numarası; Subcontracting eklentisi | 20512 |
+| `Subc. Purch. Order Line No.` | Integer |  | Fason satınalma siparişi satır numarası; Subcontracting eklentisi | 20513 |
 
 **İlişkiler**
 
@@ -1040,6 +1153,11 @@ Kapasite hareketleri (çalışma, duruş, çıktı)
 | `Scrap Code` | [`Scrap`](#scrap) | Code ile eşleşir |
 | `Work Center Group Code` | [`Work Center Group`](#work-center-group) | Code ile eşleşir |
 | `Work Shift Code` | [`Work Shift`](#work-shift) | Code ile eşleşir |
+| `Sust. Account No.` | [`Sustainability Account`](27-surdurulebilirlik.md#sustainability-account) | No. ile eşleşir |
+| `Sust. Account Category` | [`Sustain. Account Category`](27-surdurulebilirlik.md#sustain-account-category) | Code ile eşleşir |
+| `Sust. Account Subcategory` | [`Sustain. Account Subcategory`](27-surdurulebilirlik.md#sustain-account-subcategory) | Code ile eşleşir; Category Code = Sust. Account Category |
+| `Subc. Purch. Order No.` | [`Purchase Header`](06-satinalma.md#purchase-header) | No. ile eşleşir |
+| `Subc. Purch. Order Line No.` | [`Purchase Line`](06-satinalma.md#purchase-line) | Line No. ile eşleşir; Document No. = Subc. Purch. Order No. |
 
 ## Capacity Unit of Measure
 
@@ -1452,7 +1570,7 @@ Rota operasyonlarının personeli
 
 > Tablo numarası 99000765. SQL adı: Business Central'da `[ŞİRKET ADI$Manufacturing Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Manufacturing Setup]`.
 
-> Tablodaki 36 alandan öne çıkan 27 alan listelenir.
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Subcontracting `$1f32a50d-0057-4b95-b5df-cc04d7e89470`.
 
 **Birincil anahtar:** `Primary Key`
 
@@ -1485,8 +1603,23 @@ Rota operasyonlarının personeli
 | `Default Safety Lead Time` | DateFormula |  | Varsayılan güvenlik süresi; kaldırılacak | 42 |
 | `Blank Overflow Level` | Option |  | Boş taşma düzeyinin anlamı (0 Varsayılan hesaba izin ver, 1 Yalnızca stok değerleri); kaldırılacak | 43 |
 | `Show Capacity In` | Code | 10 | Kapasite gösterim birimi | 50 |
+| `Default Consum. Calc. Based on` | Option |  | Sarf hesabının varsayılan dayanağı (0 Gerçekleşen çıktı, 1 Beklenen çıktı) | 55 |
+| `Finish Order without Output` | Boolean |  | Çıktısız emir bitirmeye izin ver | 210 |
+| `Inc. Non. Inv. Cost To Prod` | Boolean |  | Stok dışı maliyeti üretime ekle | 250 |
+| `Load SKU Cost on Manufacturing` | Boolean |  | Üretimde stok tutma birimi maliyetini kullan | 260 |
 | `Manual Scheduling` | Boolean |  | Elle çizelgeleme | 270 |
+| `Safety Lead Time for Man. Sch.` | DateFormula |  | Elle çizelgelemede güvenlik süresi | 271 |
+| `Default Gen. Bus. Post. Group` | Code | 20 | Varsayılan genel iş muhasebe grubu | 280 |
+| `Copy Loc. to Cap. Val. Entries` | Boolean |  | Lokasyonu kapasite değer hareketine kopyala | 290 |
 | `Default Flushing Method` | Enum |  | Varsayılan otomatik sarf yöntemi (0 Elle, 1 İleri, 2 Geri, 3 Toplama ve ileri, 4 Toplama ve geri, 6 Toplama ve elle) | 300 |
+| `Preset Output Quantity` | Option |  | Çıktı miktarı önceden doldurulsun (0 Beklenen miktar, 1 Bütün operasyonlarda sıfır, 2 Son operasyonda sıfır) | 5500 |
+| `Legacy Subcontracting` | Boolean |  | Eski fason yapısını kullan; kaldırılacak | 5600 |
+| `Create Prod. Order Info Line` | Boolean |  | Üretim emri bilgi satırı oluştur; Subcontracting eklentisi | 20500 |
+| `Subcontracting Template Name` | Code | 10 | Fason çalışma sayfası şablonu; Subcontracting eklentisi | 20501 |
+| `Subcontracting Batch Name` | Code | 10 | Fason çalışma sayfası grubu; Subcontracting eklentisi | 20502 |
+| `Component Direct Unit Cost` | Option |  | Bileşenin doğrudan birim maliyeti; Subcontracting eklentisi | 20504 |
+| `Subc. Comp. Transfer Lead Time` | DateFormula |  | Fasoncuya bileşen gönderme süresi; Subcontracting eklentisi | 20505 |
+| `Subc. Default Comp. Location` | Enum |  | Fason bileşenlerinin varsayılan lokasyonu; Subcontracting eklentisi | 20509 |
 
 **İlişkiler**
 
@@ -1503,6 +1636,9 @@ Rota operasyonlarının personeli
 | `Current Production Forecast` | [`Production Forecast Name`](11-planlama.md#production-forecast-name) | Name ile eşleşir |
 | `Components at Location` | [`Location`](08-stok.md#location) | Code ile eşleşir |
 | `Show Capacity In` | [`Capacity Unit of Measure`](#capacity-unit-of-measure) | Code ile eşleşir |
+| `Default Gen. Bus. Post. Group` | [`Gen. Business Posting Group`](01-finans.md#gen-business-posting-group) | Code ile eşleşir |
+| `Subcontracting Template Name` | [`Req. Wksh. Template`](11-planlama.md#req-wksh-template) | Name ile eşleşir |
+| `Subcontracting Batch Name` | [`Requisition Wksh. Name`](11-planlama.md#requisition-wksh-name) | Name ile eşleşir; Worksheet Template Name = Subcontracting Template Name |
 
 ## BOM Component
 
@@ -1552,6 +1688,8 @@ Montaj ürün ağacı bileşenleri
 Açık montaj emri başlıkları
 
 > Tablo numarası 900. SQL adı: Business Central'da `[ŞİRKET ADI$Assembly Header$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Assembly Header]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`.
 
 **Birincil anahtar:** `Document Type`, `No.`
 
@@ -1608,6 +1746,13 @@ Açık montaj emri başlıkları
 | `Status` | Option |  | Durum (0 Açık, 1 Serbest bırakıldı) | 120 |
 | `Dimension Set ID` | Integer |  | Boyut kümesi numarası | 480 |
 | `Assigned User ID` | Code | 50 | Atanan kullanıcı | 9000 |
+| `Sust. Account No.` | Code | 20 | Sürdürülebilirlik hesabı numarası; Sustainability eklentisi | 6210 |
+| `Sust. Account Name` | Text | 100 | Sürdürülebilirlik hesabı adı; Sustainability eklentisi | 6211 |
+| `Sust. Account Category` | Code | 20 | Sürdürülebilirlik hesabı kategorisi; Sustainability eklentisi | 6212 |
+| `Sust. Account Subcategory` | Code | 20 | Sürdürülebilirlik hesabı alt kategorisi; Sustainability eklentisi | 6213 |
+| `CO2e per Unit` | Decimal |  | Birim başına CO2 eşdeğeri; Sustainability eklentisi | 6214 |
+| `Total CO2e` | Decimal |  | Toplam CO2 eşdeğeri; Sustainability eklentisi | 6215 |
+| `Posted Total CO2e` | Decimal |  | Kaydedilmiş toplam CO2 eşdeğeri; Sustainability eklentisi | 6216 |
 
 **İlişkiler**
 
@@ -1628,12 +1773,17 @@ Açık montaj emri başlıkları
 | `Posting No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
 | `Dimension Set ID` | [`Dimension Set Entry`](01-finans.md#dimension-set-entry) | Dimension Set ID ile eşleşir |
 | `Assigned User ID` | [`User Setup`](21-sistem.md#user-setup) | User ID ile eşleşir |
+| `Sust. Account No.` | [`Sustainability Account`](27-surdurulebilirlik.md#sustainability-account) | No. ile eşleşir |
+| `Sust. Account Category` | [`Sustain. Account Category`](27-surdurulebilirlik.md#sustain-account-category) | Code ile eşleşir |
+| `Sust. Account Subcategory` | [`Sustain. Account Subcategory`](27-surdurulebilirlik.md#sustain-account-subcategory) | Code ile eşleşir; Category Code = Sust. Account Category |
 
 ## Assembly Line
 
 Açık montaj emri satırları
 
 > Tablo numarası 901. SQL adı: Business Central'da `[ŞİRKET ADI$Assembly Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Assembly Line]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`.
 
 **Birincil anahtar:** `Document Type`, `Document No.`, `Line No.`
 
@@ -1690,6 +1840,13 @@ Açık montaj emri satırları
 | `Pick Qty. (Base)` | Decimal |  | Toplama miktarı (temel birimde); FlowField, SQL'de yok, kaynağı Warehouse Activity Line | 7302 |
 | `Qty. Picked` | Decimal |  | Toplanan miktar | 7303 |
 | `Qty. Picked (Base)` | Decimal |  | Toplanan miktar (temel birimde) | 7304 |
+| `Sust. Account No.` | Code | 20 | Sürdürülebilirlik hesabı numarası; Sustainability eklentisi | 6210 |
+| `Sust. Account Name` | Text | 100 | Sürdürülebilirlik hesabı adı; Sustainability eklentisi | 6211 |
+| `Sust. Account Category` | Code | 20 | Sürdürülebilirlik hesabı kategorisi; Sustainability eklentisi | 6212 |
+| `Sust. Account Subcategory` | Code | 20 | Sürdürülebilirlik hesabı alt kategorisi; Sustainability eklentisi | 6213 |
+| `CO2e per Unit` | Decimal |  | Birim başına CO2 eşdeğeri; Sustainability eklentisi | 6214 |
+| `Total CO2e` | Decimal |  | Toplam CO2 eşdeğeri; Sustainability eklentisi | 6215 |
+| `Posted Total CO2e` | Decimal |  | Kaydedilmiş toplam CO2 eşdeğeri; Sustainability eklentisi | 6216 |
 
 **İlişkiler**
 
@@ -1709,12 +1866,17 @@ Açık montaj emri satırları
 | `Unit of Measure Code` | [`Item Unit of Measure`](08-stok.md#item-unit-of-measure) | Code ile eşleşir; Item No. = No.; Type = Item iken |
 | `Unit of Measure Code` | [`Resource Unit of Measure`](12-proje-kaynak.md#resource-unit-of-measure) | Code ile eşleşir; Resource No. = No.; Type = Resource iken |
 | `Dimension Set ID` | [`Dimension Set Entry`](01-finans.md#dimension-set-entry) | Dimension Set ID ile eşleşir |
+| `Sust. Account No.` | [`Sustainability Account`](27-surdurulebilirlik.md#sustainability-account) | No. ile eşleşir |
+| `Sust. Account Category` | [`Sustain. Account Category`](27-surdurulebilirlik.md#sustain-account-category) | Code ile eşleşir |
+| `Sust. Account Subcategory` | [`Sustain. Account Subcategory`](27-surdurulebilirlik.md#sustain-account-subcategory) | Code ile eşleşir; Category Code = Sust. Account Category |
 
 ## Posted Assembly Header
 
 Kaydedilmiş montaj emri başlıkları
 
 > Tablo numarası 910. SQL adı: Business Central'da `[ŞİRKET ADI$Posted Assembly Header$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Posted Assembly Header]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`.
 
 **Birincil anahtar:** `No.`
 
@@ -1758,6 +1920,12 @@ Kaydedilmiş montaj emri başlıkları
 | `Dimension Set ID` | Integer |  | Boyut kümesi numarası | 480 |
 | `User ID` | Code | 50 | Kullanıcı | 9010 |
 | `Source Code` | Code | 10 | Kaynak kodu | 9020 |
+| `Sust. Account No.` | Code | 20 | Sürdürülebilirlik hesabı numarası; Sustainability eklentisi | 6210 |
+| `Sust. Account Name` | Text | 100 | Sürdürülebilirlik hesabı adı; Sustainability eklentisi | 6211 |
+| `Sust. Account Category` | Code | 20 | Sürdürülebilirlik hesabı kategorisi; Sustainability eklentisi | 6212 |
+| `Sust. Account Subcategory` | Code | 20 | Sürdürülebilirlik hesabı alt kategorisi; Sustainability eklentisi | 6213 |
+| `CO2e per Unit` | Decimal |  | Birim başına CO2 eşdeğeri; Sustainability eklentisi | 6214 |
+| `Total CO2e` | Decimal |  | Toplam CO2 eşdeğeri; Sustainability eklentisi | 6215 |
 
 **İlişkiler**
 
@@ -1775,13 +1943,19 @@ Kaydedilmiş montaj emri başlıkları
 | `No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
 | `Posting No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
 | `Dimension Set ID` | [`Dimension Set Entry`](01-finans.md#dimension-set-entry) | Dimension Set ID ile eşleşir |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Source Code` | [`Source Code`](20-genel.md#source-code) | Code ile eşleşir |
+| `Sust. Account No.` | [`Sustainability Account`](27-surdurulebilirlik.md#sustainability-account) | No. ile eşleşir |
+| `Sust. Account Category` | [`Sustain. Account Category`](27-surdurulebilirlik.md#sustain-account-category) | Code ile eşleşir |
+| `Sust. Account Subcategory` | [`Sustain. Account Subcategory`](27-surdurulebilirlik.md#sustain-account-subcategory) | Code ile eşleşir; Category Code = Sust. Account Category |
 
 ## Posted Assembly Line
 
 Kaydedilmiş montaj emri satırları
 
 > Tablo numarası 911. SQL adı: Business Central'da `[ŞİRKET ADI$Posted Assembly Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Posted Assembly Line]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Sustainability `$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af`.
 
 **Birincil anahtar:** `Document No.`, `Line No.`
 
@@ -1820,6 +1994,12 @@ Kaydedilmiş montaj emri satırları
 | `Cost Amount` | Decimal |  | Maliyet tutarı | 67 |
 | `Unit of Measure Code` | Code | 10 | Ölçü birimi kodu | 80 |
 | `Dimension Set ID` | Integer |  | Boyut kümesi numarası | 480 |
+| `Sust. Account No.` | Code | 20 | Sürdürülebilirlik hesabı numarası; Sustainability eklentisi | 6210 |
+| `Sust. Account Name` | Text | 100 | Sürdürülebilirlik hesabı adı; Sustainability eklentisi | 6211 |
+| `Sust. Account Category` | Code | 20 | Sürdürülebilirlik hesabı kategorisi; Sustainability eklentisi | 6212 |
+| `Sust. Account Subcategory` | Code | 20 | Sürdürülebilirlik hesabı alt kategorisi; Sustainability eklentisi | 6213 |
+| `CO2e per Unit` | Decimal |  | Birim başına CO2 eşdeğeri; Sustainability eklentisi | 6214 |
+| `Total CO2e` | Decimal |  | Toplam CO2 eşdeğeri; Sustainability eklentisi | 6215 |
 
 **İlişkiler**
 
@@ -1837,6 +2017,9 @@ Kaydedilmiş montaj emri satırları
 | `Unit of Measure Code` | [`Item Unit of Measure`](08-stok.md#item-unit-of-measure) | Code ile eşleşir; Item No. = No.; Type = Item iken |
 | `Unit of Measure Code` | [`Resource Unit of Measure`](12-proje-kaynak.md#resource-unit-of-measure) | Code ile eşleşir; Resource No. = No.; Type = Resource iken |
 | `Dimension Set ID` | [`Dimension Set Entry`](01-finans.md#dimension-set-entry) | Dimension Set ID ile eşleşir |
+| `Sust. Account No.` | [`Sustainability Account`](27-surdurulebilirlik.md#sustainability-account) | No. ile eşleşir |
+| `Sust. Account Category` | [`Sustain. Account Category`](27-surdurulebilirlik.md#sustain-account-category) | Code ile eşleşir |
+| `Sust. Account Subcategory` | [`Sustain. Account Subcategory`](27-surdurulebilirlik.md#sustain-account-subcategory) | Code ile eşleşir; Category Code = Sust. Account Category |
 
 ## Assemble-to-Order Link
 
@@ -1876,8 +2059,6 @@ Montaj kurulumu (tek satır)
 
 > Tablo numarası 905. SQL adı: Business Central'da `[ŞİRKET ADI$Assembly Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Assembly Setup]`.
 
-> Tablodaki 11 alandan öne çıkan 10 alan listelenir.
-
 **Birincil anahtar:** `Primary Key`
 
 **Alanlar**
@@ -1890,10 +2071,11 @@ Montaj kurulumu (tek satır)
 | `Assembly Quote Nos.` | Code | 20 | Montaj teklifi numara serisi | 20 |
 | `Blanket Assembly Order Nos.` | Code | 20 | Çerçeve montaj emri numara serisi | 30 |
 | `Posted Assembly Order Nos.` | Code | 20 | Kaydedilmiş montaj emri numara serisi | 50 |
-| `Copy Component Dimensions from` | Option |  | Bileşen boyutları nereden kopyalansın | 100 |
+| `Copy Component Dimensions from` | Option |  | Bileşen boyutları nereden kopyalansın (0 Stok veya kaynak kartı, 1 Emir başlığı) | 100 |
 | `Default Location for Orders` | Code | 10 | Emirler için varsayılan lokasyon | 110 |
 | `Copy Comments when Posting` | Boolean |  | Kayıtta yorumları kopyala | 120 |
 | `Create Movements Automatically` | Boolean |  | Taşımaları kendiliğinden oluştur | 130 |
+| `Default Gen. Bus. Post. Group` | Code | 20 | Varsayılan genel iş muhasebe grubu | 140 |
 
 **İlişkiler**
 
@@ -1904,3 +2086,427 @@ Montaj kurulumu (tek satır)
 | `Blanket Assembly Order Nos.` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
 | `Posted Assembly Order Nos.` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
 | `Default Location for Orders` | [`Location`](08-stok.md#location) | Code ile eşleşir |
+| `Default Gen. Bus. Post. Group` | [`Gen. Business Posting Group`](01-finans.md#gen-business-posting-group) | Code ile eşleşir |
+
+## Prod. Order Comp. Cmt Line
+
+Üretim emri bileşenlerinin yorumları
+
+> Tablo numarası 5416. SQL adı: Business Central'da `[ŞİRKET ADI$Prod_ Order Comp_ Cmt Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Prod_ Order Comp_ Cmt Line]`.
+
+**Birincil anahtar:** `Status`, `Prod. Order No.`, `Prod. Order Line No.`, `Prod. Order BOM Line No.`, `Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Prod. Order BOM Line No.` | Integer |  | Bileşen satır numarası | 2 |
+| `Line No.` | Integer |  | Satır numarası | 3 |
+| `Date` | Date |  | Tarih | 10 |
+| `Comment` | Text | 80 | Yorum | 12 |
+| `Code` | Code | 10 | Kod | 13 |
+| `Status` | Enum |  | Durum (0 Benzetim, 1 Planlandı, 2 Kesin planlandı, 3 Serbest bırakıldı, 4 Bitti) | 22 |
+| `Prod. Order No.` | Code | 20 | Üretim emri numarası | 23 |
+| `Prod. Order Line No.` | Integer |  | Üretim emri satır numarası | 24 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Prod. Order BOM Line No.` | [`Prod. Order Component`](#prod-order-component) | Line No. ile eşleşir; Status = Status; Prod. Order No. = Prod. Order No.; Prod. Order Line No. = Prod. Order Line No. |
+| `Prod. Order No.` | [`Production Order`](#production-order) | No. ile eşleşir; Status = Status |
+| `Prod. Order Line No.` | [`Prod. Order Line`](#prod-order-line) | Line No. ile eşleşir; Status = Status; Prod. Order No. = Prod. Order No. |
+
+## Prod. Order Rtng Comment Line
+
+Üretim emri operasyonlarının yorumları
+
+> Tablo numarası 5415. SQL adı: Business Central'da `[ŞİRKET ADI$Prod_ Order Rtng Comment Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Prod_ Order Rtng Comment Line]`.
+
+**Birincil anahtar:** `Status`, `Prod. Order No.`, `Routing Reference No.`, `Routing No.`, `Operation No.`, `Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Routing No.` | Code | 20 | Rota numarası | 1 |
+| `Operation No.` | Code | 10 | Operasyon numarası | 2 |
+| `Line No.` | Integer |  | Satır numarası | 3 |
+| `Date` | Date |  | Tarih | 10 |
+| `Comment` | Text | 80 | Yorum | 12 |
+| `Code` | Code | 10 | Kod | 13 |
+| `Status` | Enum |  | Durum (0 Benzetim, 1 Planlandı, 2 Kesin planlandı, 3 Serbest bırakıldı, 4 Bitti) | 22 |
+| `Prod. Order No.` | Code | 20 | Üretim emri numarası | 23 |
+| `Routing Reference No.` | Integer |  | Rota referans numarası | 24 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Routing No.` | [`Routing Header`](#routing-header) | No. ile eşleşir |
+| `Operation No.` | [`Prod. Order Routing Line`](#prod-order-routing-line) | Operation No. ile eşleşir; Status = Status; Prod. Order No. = Prod. Order No.; Routing No. = Routing No. |
+| `Prod. Order No.` | [`Production Order`](#production-order) | No. ile eşleşir; Status = Status |
+| `Routing Reference No.` | [`Prod. Order Routing Line`](#prod-order-routing-line) | Routing Reference No. ile eşleşir; Routing No. = Routing No.; Operation No. = Operation No.; Prod. Order No. = Prod. Order No.; Status = Status |
+
+## Prod. Order Routing Personnel
+
+Üretim emri operasyonlarının personeli
+
+> Tablo numarası 5412. SQL adı: Business Central'da `[ŞİRKET ADI$Prod_ Order Routing Personnel$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Prod_ Order Routing Personnel]`.
+
+**Birincil anahtar:** `Status`, `Prod. Order No.`, `Routing Reference No.`, `Routing No.`, `Operation No.`, `Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Routing No.` | Code | 20 | Rota numarası | 1 |
+| `Line No.` | Integer |  | Satır numarası | 2 |
+| `No.` | Code | 20 | Numara | 4 |
+| `Description` | Text | 100 | Açıklama | 5 |
+| `Operation No.` | Code | 10 | Operasyon numarası | 21 |
+| `Status` | Enum |  | Durum (0 Benzetim, 1 Planlandı, 2 Kesin planlandı, 3 Serbest bırakıldı, 4 Bitti) | 22 |
+| `Prod. Order No.` | Code | 20 | Üretim emri numarası | 23 |
+| `Routing Reference No.` | Integer |  | Rota referans numarası | 24 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Routing No.` | [`Routing Header`](#routing-header) | No. ile eşleşir |
+| `Operation No.` | [`Prod. Order Routing Line`](#prod-order-routing-line) | Operation No. ile eşleşir; Status = Status; Prod. Order No. = Prod. Order No.; Routing No. = Routing No. |
+| `Prod. Order No.` | [`Production Order`](#production-order) | No. ile eşleşir; Status = Status |
+| `Routing Reference No.` | [`Prod. Order Routing Line`](#prod-order-routing-line) | Routing Reference No. ile eşleşir; Routing No. = Routing No.; Operation No. = Operation No.; Prod. Order No. = Prod. Order No.; Status = Status |
+
+## Prod. Order Routing Tool
+
+Üretim emri operasyonlarının takımları
+
+> Tablo numarası 5411. SQL adı: Business Central'da `[ŞİRKET ADI$Prod_ Order Routing Tool$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Prod_ Order Routing Tool]`.
+
+**Birincil anahtar:** `Status`, `Prod. Order No.`, `Routing Reference No.`, `Routing No.`, `Operation No.`, `Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Routing No.` | Code | 20 | Rota numarası | 1 |
+| `Line No.` | Integer |  | Satır numarası | 2 |
+| `No.` | Code | 20 | Numara | 4 |
+| `Description` | Text | 100 | Açıklama | 5 |
+| `Operation No.` | Code | 10 | Operasyon numarası | 21 |
+| `Status` | Enum |  | Durum (0 Benzetim, 1 Planlandı, 2 Kesin planlandı, 3 Serbest bırakıldı, 4 Bitti) | 22 |
+| `Prod. Order No.` | Code | 20 | Üretim emri numarası | 23 |
+| `Routing Reference No.` | Integer |  | Rota referans numarası | 24 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Routing No.` | [`Routing Header`](#routing-header) | No. ile eşleşir |
+| `Operation No.` | [`Prod. Order Routing Line`](#prod-order-routing-line) | Operation No. ile eşleşir; Status = Status; Prod. Order No. = Prod. Order No.; Routing No. = Routing No. |
+| `Prod. Order No.` | [`Production Order`](#production-order) | No. ile eşleşir; Status = Status |
+| `Routing Reference No.` | [`Prod. Order Routing Line`](#prod-order-routing-line) | Routing Reference No. ile eşleşir; Routing No. = Routing No.; Operation No. = Operation No.; Prod. Order No. = Prod. Order No.; Status = Status |
+
+## Prod. Order Rtng Qlty Meas.
+
+Üretim emri operasyonlarının kalite ölçütleri
+
+> Tablo numarası 5413. SQL adı: Business Central'da `[ŞİRKET ADI$Prod_ Order Rtng Qlty Meas_$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Prod_ Order Rtng Qlty Meas_]`.
+
+**Birincil anahtar:** `Status`, `Prod. Order No.`, `Routing Reference No.`, `Routing No.`, `Operation No.`, `Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Routing No.` | Code | 20 | Rota numarası | 1 |
+| `Line No.` | Integer |  | Satır numarası | 2 |
+| `Qlty Measure Code` | Code | 10 | Kalite ölçütü kodu | 9 |
+| `Description` | Text | 100 | Açıklama | 10 |
+| `Min. Value` | Decimal |  | En küçük değer | 11 |
+| `Max. Value` | Decimal |  | En büyük değer | 12 |
+| `Mean Tolerance` | Decimal |  | Ortalama tolerans | 13 |
+| `Operation No.` | Code | 10 | Operasyon numarası | 21 |
+| `Status` | Enum |  | Durum (0 Benzetim, 1 Planlandı, 2 Kesin planlandı, 3 Serbest bırakıldı, 4 Bitti) | 22 |
+| `Prod. Order No.` | Code | 20 | Üretim emri numarası | 23 |
+| `Routing Reference No.` | Integer |  | Rota referans numarası | 24 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Routing No.` | [`Routing Header`](#routing-header) | No. ile eşleşir |
+| `Qlty Measure Code` | [`Quality Measure`](#quality-measure) | Code ile eşleşir |
+| `Operation No.` | [`Prod. Order Routing Line`](#prod-order-routing-line) | Operation No. ile eşleşir; Status = Status; Prod. Order No. = Prod. Order No.; Routing No. = Routing No. |
+| `Prod. Order No.` | [`Production Order`](#production-order) | No. ile eşleşir; Status = Status |
+| `Routing Reference No.` | [`Prod. Order Routing Line`](#prod-order-routing-line) | Routing Reference No. ile eşleşir; Routing No. = Routing No.; Operation No. = Operation No.; Prod. Order No. = Prod. Order No.; Status = Status |
+
+## Production BOM Comment Line
+
+Üretim ürün ağacı satırlarının yorumları
+
+> Tablo numarası 99000776. SQL adı: Business Central'da `[ŞİRKET ADI$Production BOM Comment Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Production BOM Comment Line]`.
+
+**Birincil anahtar:** `Production BOM No.`, `BOM Line No.`, `Version Code`, `Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Production BOM No.` | Code | 20 | Üretim ürün ağacı numarası | 1 |
+| `BOM Line No.` | Integer |  | Ürün ağacı satır numarası | 2 |
+| `Line No.` | Integer |  | Satır numarası | 3 |
+| `Version Code` | Code | 20 | Sürüm kodu | 4 |
+| `Date` | Date |  | Tarih | 10 |
+| `Comment` | Text | 80 | Yorum | 12 |
+| `Code` | Code | 10 | Kod | 13 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Production BOM No.` | [`Production BOM Header`](#production-bom-header) | No. ile eşleşir |
+| `BOM Line No.` | [`Production BOM Line`](#production-bom-line) | Line No. ile eşleşir; Production BOM No. = Production BOM No. |
+| `Version Code` | [`Production BOM Version`](#production-bom-version) | Version Code ile eşleşir; Production BOM No. = Production BOM No.; Version Code = Version Code |
+
+## Routing Comment Line
+
+Rota operasyonlarının yorumları
+
+> Tablo numarası 99000775. SQL adı: Business Central'da `[ŞİRKET ADI$Routing Comment Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Routing Comment Line]`.
+
+**Birincil anahtar:** `Routing No.`, `Version Code`, `Operation No.`, `Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Routing No.` | Code | 20 | Rota numarası | 1 |
+| `Operation No.` | Code | 10 | Operasyon numarası | 2 |
+| `Line No.` | Integer |  | Satır numarası | 3 |
+| `Version Code` | Code | 20 | Sürüm kodu | 4 |
+| `Date` | Date |  | Tarih | 10 |
+| `Comment` | Text | 80 | Yorum | 12 |
+| `Code` | Code | 10 | Kod | 13 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Routing No.` | [`Routing Header`](#routing-header) | No. ile eşleşir |
+| `Operation No.` | [`Routing Line`](#routing-line) | Operation No. ile eşleşir; Routing No. = Routing No.; Version Code = Version Code |
+| `Version Code` | [`Routing Version`](#routing-version) | Version Code ile eşleşir; Routing No. = Routing No. |
+
+## Manufacturing Comment Line
+
+İş merkezi, makine, reçete ve rota yorumları
+
+> Tablo numarası 99000770. SQL adı: Business Central'da `[ŞİRKET ADI$Manufacturing Comment Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Manufacturing Comment Line]`.
+
+**Birincil anahtar:** `Table Name`, `No.`, `Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Table Name` | Enum |  | Tablo adı (0 İş merkezi, 1 Makine, 2 Rota, 3 Üretim reçetesi) | 1 |
+| `No.` | Code | 20 | Numara | 2 |
+| `Line No.` | Integer |  | Satır numarası | 3 |
+| `Date` | Date |  | Tarih | 4 |
+| `Code` | Code | 10 | Kod | 5 |
+| `Comment` | Text | 80 | Yorum | 6 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `No.` | [`Work Center`](#work-center) | No. ile eşleşir; Table Name = Work Center iken |
+| `No.` | [`Machine Center`](#machine-center) | No. ile eşleşir; Table Name = Machine Center iken |
+| `No.` | [`Routing Header`](#routing-header) | No. ile eşleşir; Table Name = Routing Header iken |
+| `No.` | [`Production BOM Header`](#production-bom-header) | No. ile eşleşir; Table Name = Production BOM Header iken |
+
+## Standard Task Description
+
+Standart görevlerin açıklama metinleri
+
+> Tablo numarası 99000783. SQL adı: Business Central'da `[ŞİRKET ADI$Standard Task Description$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Standard Task Description]`.
+
+**Birincil anahtar:** `Standard Task Code`, `Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Standard Task Code` | Code | 10 | Standart görev kodu | 1 |
+| `Line No.` | Integer |  | Satır numarası | 2 |
+| `Text` | Text | 50 | Metin | 10 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Standard Task Code` | [`Standard Task`](#standard-task) | Code ile eşleşir |
+
+## Standard Task Personnel
+
+Standart görevlerin personeli
+
+> Tablo numarası 99000782. SQL adı: Business Central'da `[ŞİRKET ADI$Standard Task Personnel$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Standard Task Personnel]`.
+
+**Birincil anahtar:** `Standard Task Code`, `Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Standard Task Code` | Code | 10 | Standart görev kodu | 1 |
+| `Line No.` | Integer |  | Satır numarası | 2 |
+| `No.` | Code | 20 | Numara | 4 |
+| `Description` | Text | 100 | Açıklama | 5 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Standard Task Code` | [`Standard Task`](#standard-task) | Code ile eşleşir |
+
+## Standard Task Tool
+
+Standart görevlerin takımları
+
+> Tablo numarası 99000781. SQL adı: Business Central'da `[ŞİRKET ADI$Standard Task Tool$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Standard Task Tool]`.
+
+**Birincil anahtar:** `Standard Task Code`, `Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Standard Task Code` | Code | 10 | Standart görev kodu | 1 |
+| `Line No.` | Integer |  | Satır numarası | 2 |
+| `No.` | Code | 20 | Numara | 4 |
+| `Description` | Text | 100 | Açıklama | 5 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Standard Task Code` | [`Standard Task`](#standard-task) | Code ile eşleşir |
+
+## Standard Task Quality Measure
+
+Standart görevlerin kalite ölçütleri
+
+> Tablo numarası 99000784. SQL adı: Business Central'da `[ŞİRKET ADI$Standard Task Quality Measure$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Standard Task Quality Measure]`.
+
+**Birincil anahtar:** `Standard Task Code`, `Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Standard Task Code` | Code | 10 | Standart görev kodu | 1 |
+| `Line No.` | Integer |  | Satır numarası | 2 |
+| `Qlty Measure Code` | Code | 10 | Kalite ölçütü kodu | 9 |
+| `Description` | Text | 100 | Açıklama | 10 |
+| `Min. Value` | Decimal |  | En küçük değer | 11 |
+| `Max. Value` | Decimal |  | En büyük değer | 12 |
+| `Mean Tolerance` | Decimal |  | Ortalama tolerans | 13 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Standard Task Code` | [`Standard Task`](#standard-task) | Code ile eşleşir |
+| `Qlty Measure Code` | [`Quality Measure`](#quality-measure) | Code ile eşleşir |
+
+## Registered Absence
+
+İş merkezi ve makine için kaydedilen duruşlar
+
+> Tablo numarası 99000848. SQL adı: Business Central'da `[ŞİRKET ADI$Registered Absence$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Registered Absence]`.
+
+**Birincil anahtar:** `Capacity Type`, `No.`, `Date`, `Starting Time`, `Ending Time`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Capacity Type` | Enum |  | Kapasite türü (0 İş merkezi, 1 Makine) | 1 |
+| `No.` | Code | 20 | Numara | 2 |
+| `Date` | Date |  | Tarih | 3 |
+| `Starting Time` | Time |  | Başlangıç saati | 4 |
+| `Ending Time` | Time |  | Bitiş saati | 5 |
+| `Description` | Text | 100 | Açıklama | 6 |
+| `Capacity` | Decimal |  | Kapasite | 7 |
+| `Starting Date-Time` | DateTime |  | Başlangıç zamanı | 8 |
+| `Ending Date-Time` | DateTime |  | Bitiş zamanı | 9 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `No.` | [`Work Center`](#work-center) | No. ile eşleşir; Capacity Type = Work Center iken |
+| `No.` | [`Machine Center`](#machine-center) | No. ile eşleşir; Capacity Type = Machine Center iken |
+
+## Assembly Comment Line
+
+Montaj emirlerinin yorumları
+
+> Tablo numarası 906. SQL adı: Business Central'da `[ŞİRKET ADI$Assembly Comment Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Assembly Comment Line]`.
+
+**Birincil anahtar:** `Document Type`, `Document No.`, `Document Line No.`, `Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Document Type` | Enum |  | Belge türü (0 Teklif, 1 Montaj emri, 4 Çerçeve sipariş, 5 Kaydedilmiş montaj) | 1 |
+| `Document No.` | Code | 20 | Belge numarası | 2 |
+| `Document Line No.` | Integer |  | Belge satır numarası | 3 |
+| `Line No.` | Integer |  | Satır numarası | 4 |
+| `Date` | Date |  | Tarih | 10 |
+| `Code` | Code | 10 | Kod | 11 |
+| `Comment` | Text | 80 | Yorum | 12 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Document No.` | [`Posted Assembly Header`](#posted-assembly-header) | No. ile eşleşir; Document Type = Posted Assembly iken |
+| `Document No.` | [`Assembly Header`](#assembly-header) | No. ile eşleşir; Document Type = Document Type |
+
+## Posted Assemble-to-Order Link
+
+Kaydedilmiş satış satırı ile kaydedilmiş montajın bağı
+
+> Tablo numarası 914. SQL adı: Business Central'da `[ŞİRKET ADI$Posted Assemble-to-Order Link$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Posted Assemble-to-Order Link]`.
+
+**Birincil anahtar:** `Assembly Document Type`, `Assembly Document No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Assembly Document Type` | Option |  | Montaj belgesi türü (0 boş, 1 Montaj) | 1 |
+| `Assembly Document No.` | Code | 20 | Montaj belgesi numarası | 2 |
+| `Document Type` | Enum |  | Belge türü (0 boş, 1 Satış sevkiyatı) | 12 |
+| `Document No.` | Code | 20 | Belge numarası | 13 |
+| `Document Line No.` | Integer |  | Belge satır numarası | 14 |
+| `Assembled Quantity` | Decimal |  | Montajı yapılan miktar | 20 |
+| `Assembled Quantity (Base)` | Decimal |  | Montajı yapılan miktar (temel birimde) | 21 |
+| `Assembly Order No.` | Code | 20 | Montaj emri numarası | 32 |
+| `Order No.` | Code | 20 | Sipariş numarası | 33 |
+| `Order Line No.` | Integer |  | Sipariş satır numarası | 34 |
+| `Job No.` | Code | 20 | Proje numarası | 40 |
+| `Job Task No.` | Code | 20 | Proje görevi numarası | 41 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Assembly Document No.` | [`Posted Assembly Header`](#posted-assembly-header) | No. ile eşleşir; No. = Assembly Document No.; Assembly Document Type = Assembly iken |
+| `Document No.` | [`Sales Shipment Line`](05-satis.md#sales-shipment-line) | Document No. ile eşleşir; Document No. = Document No.; Line No. = Document Line No.; Document Type = Sales Shipment iken |
+| `Job No.` | [`Job`](12-proje-kaynak.md#job) | No. ile eşleşir |
+| `Job Task No.` | [`Job Task`](12-proje-kaynak.md#job-task) | Job Task No. ile eşleşir; Job No. = Job No. |

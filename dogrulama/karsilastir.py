@@ -48,7 +48,8 @@ def main():
     rehber = {}
     for _, _, liste in oku():
         for t in liste:
-            rehber[sql_adi(t[0]).lower()] = t
+            if t[7][2] != 2:  # sanal tabloların SQL'de karşılığı yoktur
+                rehber[sql_adi(t[0]).lower()] = t
     sizde = {}
     for s in csv_oku(sys.argv[1]):
         ad, uygulama = tablo_adi(s["TABLO"])
@@ -66,7 +67,7 @@ def main():
     tamam, detay = 0, []
     for a in ortak:
         ad, _, alanlar, _, anahtar, *_ = rehber[a]
-        gercek = [x for x in alanlar if "SQL'de yok" not in x[3]]
+        gercek = [x for x in alanlar if "SQL'de yok" not in x[3] and "bulunmayabilir" not in x[3]]
         eksik = [x[0] for x in gercek if sql_adi(x[0]).lower() not in sizde[a]]
         uzunluk = []
         for x in gercek:
@@ -75,7 +76,8 @@ def main():
                 uzunluk.append(f"`{x[0]}` (rehber {x[2]}, sizde {g['UZUNLUK']})")
         s_anahtar = {k for k, g in sizde[a].items() if g["ANA"] and g.get("ANAHTAR") == "1"}
         r_anahtar = {sql_adi(x).lower() for x in anahtar.split(", ")}
-        anahtar_farki = bool(s_anahtar) and s_anahtar != r_anahtar
+        # Yıldızlı veya bilinmeyen anahtar karşılaştırılmaz.
+        anahtar_farki = "*" not in anahtar and "doğrulanamadı" not in anahtar and bool(s_anahtar) and s_anahtar != r_anahtar
         if not (eksik or uzunluk or anahtar_farki):
             tamam += 1
             continue

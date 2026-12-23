@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Table Metadata tablosu: Bütün tablolar ve özellikleri | Business Central</title>
+<meta name="description" content="Business Central Table Metadata tablosu: Bütün tablolar ve özellikleri. 23 alanın Türkçe açıklaması ve tipi: ID, Name, Caption, DataPerCompany, LookupPageID, DrillDownPageId.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Table_Metadata.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Table Metadata", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Table_Metadata.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m29">Platform (Sistem) Tabloları</a></nav>
+<h1><code>Table Metadata</code> tablosu</h1>
+<p>Bütün tablolar ve özellikleri. Business Central veritabanında, Platform (Sistem) Tabloları modülünde yer alır.</p>
+<p class="not">Tablo numarası 2000000136. Sanal tablodur: program çalışırken hesaplanır, SQL&#x27;de karşılığı yoktur.</p>
+<p>Birincil anahtar: <code>ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>ID</code></td><td>Tablo numarası</td><td>Integer</td></tr>
+<tr><td><code>Name</code></td><td>Ad</td><td>Text (30)</td></tr>
+<tr><td><code>Caption</code></td><td>Görünen ad</td><td>Text (80)</td></tr>
+<tr><td><code>DataPerCompany</code></td><td>Şirket bazında mı</td><td>Boolean</td></tr>
+<tr><td><code>LookupPageID</code></td><td>Seçim sayfasının numarası</td><td>Integer</td></tr>
+<tr><td><code>DrillDownPageId</code></td><td>Ayrıntı sayfasının numarası</td><td>Integer</td></tr>
+<tr><td><code>DataCaptionFields</code></td><td>Başlıkta gösterilen alanlar</td><td>Text (80)</td></tr>
+<tr><td><code>PasteIsValid</code></td><td>Kayıt yapıştırılabilir</td><td>Boolean</td></tr>
+<tr><td><code>LinkedObject</code></td><td>SQL görünümüne veya dış tabloya bağlı</td><td>Boolean</td></tr>
+<tr><td><code>DataIsExternal</code></td><td>Verisi dış kaynakta</td><td>Boolean</td></tr>
+<tr><td><code>TableType</code></td><td>Tablo türü (olağan, geçici, dış kaynak)</td><td>Option</td></tr>
+<tr><td><code>ExternalName</code></td><td>Dış kaynaktaki ad</td><td>Text (248)</td></tr>
+<tr><td><code>ObsoleteState</code></td><td>Kullanımdan kalkma durumu</td><td>Option</td></tr>
+<tr><td><code>ObsoleteReason</code></td><td>Kullanımdan kalkma nedeni</td><td>Text (248)</td></tr>
+<tr><td><code>DataClassification</code></td><td>Kişisel veri sınıfı</td><td>Option</td></tr>
+<tr><td><code>ReplicateData</code></td><td>Buluta kopyalanır</td><td>Boolean</td></tr>
+<tr><td><code>CompressionType</code></td><td>SQL sıkıştırma türü</td><td>Option</td></tr>
+<tr><td><code>App ID</code></td><td>Uzantı kimliği</td><td>Guid</td></tr>
+<tr><td><code>InherentPermissions</code></td><td>Herkese verilen izinler</td><td>Text (5)</td></tr>
+<tr><td><code>InherentEntitlements</code></td><td>Lisansla gelen haklar</td><td>Text (5)</td></tr>
+<tr><td><code>Scope</code></td><td>Kullanılabildiği ortam (bulut veya yerel kurulum)</td><td>Option</td></tr>
+<tr><td><code>Access</code></td><td>Erişim düzeyi (herkese açık veya iç kullanım)</td><td>Option</td></tr>
+<tr><td><code>AL Namespace</code></td><td>AL ad alanı</td><td>Text (500)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/30-platform.md#table-metadata">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

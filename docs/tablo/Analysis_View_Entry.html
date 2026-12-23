@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Analysis View Entry tablosu: Boyut analizi için özetlenen muhasebe kayıtları | Business Central</title>
-<meta name="description" content="Business Central Analysis View Entry tablosu: Boyut analizi için özetlenen muhasebe kayıtları. 17 alanın Türkçe açıklaması ve tipi: Analysis View Code, Business Unit Code, Account No., Dimension 1 Value Code, Dimension 2 Value Code, Dimension 3 Value Code.">
+<meta name="description" content="Business Central Analysis View Entry tablosu: Boyut analizi için özetlenen muhasebe kayıtları. 22 alanın Türkçe açıklaması ve tipi: Analysis View Code, Business Unit Code, Account No., Dimension 1 Value Code, Dimension 2 Value Code, Dimension 3 Value Code.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Analysis_View_Entry.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,6 +16,7 @@
 <h1><code>Analysis View Entry</code> tablosu</h1>
 <p>Boyut analizi için özetlenen muhasebe kayıtları. Business Central veritabanında, Finans ve Genel Muhasebe modülünde yer alır.</p>
 <p class="not">Tablo numarası 365. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Analysis View Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Analysis View Entry]</code>.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Sustainability <code>$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af</code>.</p>
 <p>Birincil anahtar: <code>Analysis View Code, Account No., Account Source, Dimension 1 Value Code, Dimension 2 Value Code, Dimension 3 Value Code, Dimension 4 Value Code, Business Unit Code, Posting Date, Entry No., Cash Flow Forecast No.</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -34,8 +35,13 @@
 <tr><td><code>Add.-Curr. Amount</code></td><td>Tutar, ek raporlama para biriminde</td><td>Decimal</td></tr>
 <tr><td><code>Add.-Curr. Debit Amount</code></td><td>Borç tutarı, ek raporlama para biriminde</td><td>Decimal</td></tr>
 <tr><td><code>Add.-Curr. Credit Amount</code></td><td>Alacak tutarı, ek raporlama para biriminde</td><td>Decimal</td></tr>
-<tr><td><code>Account Source</code></td><td>Hesap kaynağı (0 Ana hesap, 1 Nakit akışı hesabı)</td><td>Enum</td></tr>
+<tr><td><code>Account Source</code></td><td>Hesap kaynağı (0 Ana hesap, 1 Nakit akışı hesabı, 2630 İstatistik hesabı, 6210 Sürdürülebilirlik hesabı)</td><td>Enum</td></tr>
 <tr><td><code>Cash Flow Forecast No.</code></td><td>Nakit akışı tahmini numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Emission CO2</code></td><td>CO2 emisyonu; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Emission CH4</code></td><td>CH4 emisyonu; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Emission N2O</code></td><td>N2O emisyonu; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>CO2e Emission</code></td><td>CO2 eşdeğeri emisyon; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Carbon Fee</code></td><td>Karbon ücreti; Sustainability eklentisi</td><td>Decimal</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>

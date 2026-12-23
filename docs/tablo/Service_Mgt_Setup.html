@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Service Mgt. Setup tablosu: Servis yönetimi kurulumu (tek satır) | Business Central</title>
-<meta name="description" content="Business Central Service Mgt. Setup tablosu: Servis yönetimi kurulumu (tek satır). 47 alanın Türkçe açıklaması ve tipi: Primary Key, Fault Reporting Level, Link Service to Service Item, Salesperson Mandatory, Warranty Disc. % (Parts), Warranty Disc. % (Labor).">
+<meta name="description" content="Business Central Service Mgt. Setup tablosu: Servis yönetimi kurulumu (tek satır). 71 alanın Türkçe açıklaması ve tipi: Primary Key, Fault Reporting Level, Link Service to Service Item, Salesperson Mandatory, Warranty Disc. % (Parts), Warranty Disc. % (Labor).">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Service_Mgt_Setup.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,7 +16,6 @@
 <h1><code>Service Mgt. Setup</code> tablosu</h1>
 <p>Servis yönetimi kurulumu (tek satır). Business Central veritabanında, Servis modülünde yer alır.</p>
 <p class="not">Tablo numarası 5911. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Service Mgt_ Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Service Mgt_ Setup]</code>.</p>
-<p class="not">Tablodaki 71 alandan öne çıkan 47 alan listelenir.</p>
 <p>Birincil anahtar: <code>Primary Key</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -29,6 +28,10 @@
 <tr><td><code>Contract Rsp. Time Mandatory</code></td><td>Sözleşmede yanıt süresi zorunlu</td><td>Boolean</td></tr>
 <tr><td><code>Service Order Starting Fee</code></td><td>Servis siparişi başlangıç ücreti</td><td>Code (10)</td></tr>
 <tr><td><code>Register Contract Changes</code></td><td>Sözleşme değişikliklerini kaydet</td><td>Boolean</td></tr>
+<tr><td><code>Contract Inv. Line Text Code</code></td><td>Sözleşme faturası satır metni kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Contract Line Inv. Text Code</code></td><td>Sözleşme satırının fatura metni kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Contract Inv. Period Text Code</code></td><td>Sözleşme fatura dönemi metni kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Contract Credit Line Text Code</code></td><td>Sözleşme dekontu satır metni kodu</td><td>Code (20)</td></tr>
 <tr><td><code>Send First Warning To</code></td><td>İlk uyarının gideceği adres</td><td>Text (80)</td></tr>
 <tr><td><code>Send Second Warning To</code></td><td>İkinci uyarının gideceği adres</td><td>Text (80)</td></tr>
 <tr><td><code>Send Third Warning To</code></td><td>Üçüncü uyarının gideceği adres</td><td>Text (80)</td></tr>
@@ -38,11 +41,17 @@
 <tr><td><code>Next Service Calc. Method</code></td><td>Sonraki servis hesaplama yöntemi (0 Planlandı, 1 Gerçekleşen)</td><td>Option</td></tr>
 <tr><td><code>Service Order Type Mandatory</code></td><td>Servis siparişi türü zorunlu</td><td>Boolean</td></tr>
 <tr><td><code>Service Zones Option</code></td><td>Servis bölgesi denetimi (0 Kod gösterilir, 1 Uyarı gösterilir, 2 Kullanılmıyor)</td><td>Option</td></tr>
+<tr><td><code>Service Order Start Mandatory</code></td><td>Servis başlangıcı girilmesi zorunlu</td><td>Boolean</td></tr>
+<tr><td><code>Service Order Finish Mandatory</code></td><td>Servis bitişi girilmesi zorunlu</td><td>Boolean</td></tr>
 <tr><td><code>Resource Skills Option</code></td><td>Kaynak becerisi denetimi (0 Kod gösterilir, 1 Uyarı gösterilir, 2 Kullanılmıyor)</td><td>Option</td></tr>
 <tr><td><code>One Service Item Line/Order</code></td><td>Siparişte tek servis ürünü</td><td>Boolean</td></tr>
 <tr><td><code>Unit of Measure Mandatory</code></td><td>Ölçü birimi zorunlu</td><td>Boolean</td></tr>
 <tr><td><code>Fault Reason Code Mandatory</code></td><td>Arıza nedeni zorunlu</td><td>Boolean</td></tr>
+<tr><td><code>Contract Serv. Ord.  Max. Days</code></td><td>Sözleşmeli sipariş oluşturulacak en çok gün</td><td>Integer</td></tr>
+<tr><td><code>Last Contract Service Date</code></td><td>Sözleşmeli siparişin son oluşturulduğu tarih</td><td>Date</td></tr>
+<tr><td><code>Work Type Code Mandatory</code></td><td>İş türü kodu zorunlu</td><td>Boolean</td></tr>
 <tr><td><code>Logo Position on Documents</code></td><td>Belgelerde logo yeri (0 Logo yok, 1 Sol, 2 Orta, 3 Sağ)</td><td>Option</td></tr>
+<tr><td><code>Use Contract Cancel Reason</code></td><td>Sözleşme iptalinde neden sor</td><td>Boolean</td></tr>
 <tr><td><code>Default Response Time (Hours)</code></td><td>Varsayılan yanıt süresi (saat)</td><td>Decimal</td></tr>
 <tr><td><code>Ext. Doc. No. Mandatory</code></td><td>Dış belge numarası zorunlu</td><td>Boolean</td></tr>
 <tr><td><code>Default Warranty Duration</code></td><td>Varsayılan garanti süresi</td><td>DateFormula</td></tr>
@@ -51,7 +60,13 @@
 <tr><td><code>Service Item Nos.</code></td><td>Servis ürünü numara serisi</td><td>Code (20)</td></tr>
 <tr><td><code>Service Order Nos.</code></td><td>Servis siparişi numara serisi</td><td>Code (20)</td></tr>
 <tr><td><code>Service Contract Nos.</code></td><td>Servis sözleşmesi numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Contract Template Nos.</code></td><td>Sözleşme şablonu numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Troubleshooting Nos.</code></td><td>Sorun giderme numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Prepaid Posting Document Nos.</code></td><td>Peşin tahsilat kaydı belge numara serisi</td><td>Code (20)</td></tr>
 <tr><td><code>Loaner Nos.</code></td><td>Ödünç ürün numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Serv. Job Responsibility Code</code></td><td>Servis sorumlusunun görev kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Contract Value Calc. Method</code></td><td>Sözleşme değeri hesaplama yöntemi (0 Yok, 1 Birim fiyata göre, 2 Birim maliyete göre)</td><td>Option</td></tr>
+<tr><td><code>Contract Value %</code></td><td>Sözleşme değeri oranı (%)</td><td>Decimal</td></tr>
 <tr><td><code>Service Quote Nos.</code></td><td>Servis teklifi numara serisi</td><td>Code (20)</td></tr>
 <tr><td><code>Posted Service Invoice Nos.</code></td><td>Kaydedilmiş servis faturası numara serisi</td><td>Code (20)</td></tr>
 <tr><td><code>Posted Serv. Credit Memo Nos.</code></td><td>Kaydedilmiş servis alacak dekontu numara serisi</td><td>Code (20)</td></tr>
@@ -61,27 +76,47 @@
 <tr><td><code>Copy Comments Order to Invoice</code></td><td>Yorumları siparişten faturaya kopyala</td><td>Boolean</td></tr>
 <tr><td><code>Copy Comments Order to Shpt.</code></td><td>Yorumları siparişten sevkiyata kopyala</td><td>Boolean</td></tr>
 <tr><td><code>Service Credit Memo Nos.</code></td><td>Servis alacak dekontu numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Enable Concurrent Posting</code></td><td>Eşzamanlı kayda izin ver</td><td>Boolean</td></tr>
 <tr><td><code>Allow Multiple Posting Groups</code></td><td>Birden çok muhasebe grubuna izin ver</td><td>Boolean</td></tr>
 <tr><td><code>Check Multiple Posting Groups</code></td><td>Birden çok muhasebe grubunu denetle</td><td>Enum</td></tr>
 <tr><td><code>Archive Quotes</code></td><td>Teklifleri arşivle (0 Hiçbir zaman, 1 Soru, 2 Her zaman)</td><td>Enum</td></tr>
 <tr><td><code>Archive Orders</code></td><td>Siparişleri arşivle</td><td>Boolean</td></tr>
+<tr><td><code>Del. Filed Cont. w. main Cont.</code></td><td>Sözleşme silinince arşivi de sil</td><td>Boolean</td></tr>
+<tr><td><code>Serv. Inv. Template Name</code></td><td>Servis faturası günlük şablonu</td><td>Code (10)</td></tr>
+<tr><td><code>Serv. Contr. Inv. Templ. Name</code></td><td>Sözleşme faturası günlük şablonu</td><td>Code (10)</td></tr>
+<tr><td><code>Serv. Contr. Cr.M. Templ. Name</code></td><td>Sözleşme dekontu günlük şablonu</td><td>Code (10)</td></tr>
+<tr><td><code>Serv. Cr. Memo Templ. Name</code></td><td>Servis dekontu günlük şablonu</td><td>Code (10)</td></tr>
+<tr><td><code>Copy Line Descr. to G/L Entry</code></td><td>Satır açıklamasını muhasebe kaydına kopyala</td><td>Boolean</td></tr>
+<tr><td><code>Copy Time Sheet to Order</code></td><td>Zaman çizelgesini siparişe kopyala</td><td>Boolean</td></tr>
 <tr><td><code>Base Calendar Code</code></td><td>Temel takvim kodu</td><td>Code (10)</td></tr>
 <tr><td><code>Contract Credit Memo Nos.</code></td><td>Sözleşme alacak dekontu numara serisi</td><td>Code (20)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>Service Order Starting Fee</code></td><td><a href="Service_Cost.html"><code>Service Cost</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Contract Inv. Line Text Code</code></td><td><a href="Standard_Text.html"><code>Standard Text</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Contract Line Inv. Text Code</code></td><td><a href="Standard_Text.html"><code>Standard Text</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Contract Inv. Period Text Code</code></td><td><a href="Standard_Text.html"><code>Standard Text</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Contract Credit Line Text Code</code></td><td><a href="Standard_Text.html"><code>Standard Text</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Service Invoice Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Contract Invoice Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Service Item Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Service Order Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Service Contract Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Contract Template Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Troubleshooting Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Prepaid Posting Document Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Loaner Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Serv. Job Responsibility Code</code></td><td><a href="Job_Responsibility.html"><code>Job Responsibility</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Service Quote Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Posted Service Invoice Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Posted Serv. Credit Memo Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Posted Service Shipment Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Service Credit Memo Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Serv. Inv. Template Name</code></td><td><a href="Gen_Journal_Template.html"><code>Gen. Journal Template</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>Serv. Contr. Inv. Templ. Name</code></td><td><a href="Gen_Journal_Template.html"><code>Gen. Journal Template</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>Serv. Contr. Cr.M. Templ. Name</code></td><td><a href="Gen_Journal_Template.html"><code>Gen. Journal Template</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>Serv. Cr. Memo Templ. Name</code></td><td><a href="Gen_Journal_Template.html"><code>Gen. Journal Template</code></a></td><td>Name ile eşleşir</td></tr>
 <tr><td><code>Base Calendar Code</code></td><td><a href="Base_Calendar.html"><code>Base Calendar</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Contract Credit Memo Nos.</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
 </tbody></table>

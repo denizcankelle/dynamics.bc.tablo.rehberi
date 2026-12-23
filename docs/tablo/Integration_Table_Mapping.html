@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Integration Table Mapping tablosu: Dataverse/CRM tablo eşlemeleri | Business Central</title>
-<meta name="description" content="Business Central Integration Table Mapping tablosu: Dataverse/CRM tablo eşlemeleri. 26 alanın Türkçe açıklaması ve tipi: Name, Table ID, Integration Table ID, Synch. Codeunit ID, Integration Table UID Fld. No., Int. Tbl. Modified On Fld. No..">
+<meta name="description" content="Business Central Integration Table Mapping tablosu: Dataverse/CRM tablo eşlemeleri. 42 alanın Türkçe açıklaması ve tipi: Name, Table ID, Integration Table ID, Synch. Codeunit ID, Integration Table UID Fld. No., Int. Tbl. Modified On Fld. No..">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Integration_Table_Mapping.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -12,11 +12,11 @@
 </head>
 <body>
 <main>
-<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m20">Sistem, Onay ve Entegrasyon</a></nav>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m22">Veri Aktarımı ve Entegrasyon</a></nav>
 <h1><code>Integration Table Mapping</code> tablosu</h1>
-<p>Dataverse/CRM tablo eşlemeleri. Business Central veritabanında, Sistem, Onay ve Entegrasyon modülünde yer alır.</p>
+<p>Dataverse/CRM tablo eşlemeleri. Business Central veritabanında, Veri Aktarımı ve Entegrasyon modülünde yer alır.</p>
 <p class="not">Tablo numarası 5335. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Integration Table Mapping$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Integration Table Mapping]</code>.</p>
-<p class="not">Tablodaki 41 alandan öne çıkan 26 alan listelenir.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Master Data Management <code>$a01864f8-9c3f-42f6-8328-8d7be1ce3e20</code>.</p>
 <p>Birincil anahtar: <code>Name</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -27,29 +27,50 @@
 <tr><td><code>Integration Table UID Fld. No.</code></td><td>Karşı tablonun anahtar alan numarası</td><td>Integer</td></tr>
 <tr><td><code>Int. Tbl. Modified On Fld. No.</code></td><td>Karşı tablonun değişiklik alanı numarası</td><td>Integer</td></tr>
 <tr><td><code>Int. Table UID Field Type</code></td><td>Karşı tablonun anahtar alan türü</td><td>Integer</td></tr>
+<tr><td><code>Table Config Template Code</code></td><td>Bu taraftaki kayıt şablonu</td><td>Code (10)</td></tr>
+<tr><td><code>Int. Tbl. Config Template Code</code></td><td>Karşı taraftaki kayıt şablonu</td><td>Code (10)</td></tr>
 <tr><td><code>Direction</code></td><td>Yön (0 Çift yönlü, 1 Karşı tabloya, 2 Karşı tablodan)</td><td>Option</td></tr>
+<tr><td><code>Int. Tbl. Caption Prefix</code></td><td>Karşı tablo adının ön eki</td><td>Text (30)</td></tr>
 <tr><td><code>Synch. Int. Tbl. Mod. On Fltr.</code></td><td>Karşı tarafta değişiklik zamanı süzgeci</td><td>DateTime</td></tr>
 <tr><td><code>Synch. Modified On Filter</code></td><td>Son eşitlenen değişiklik zamanı süzgeci</td><td>DateTime</td></tr>
 <tr><td><code>Table Filter</code></td><td>Tablo adı süzgeci</td><td>Blob</td></tr>
 <tr><td><code>Integration Table Filter</code></td><td>Karşı tablo adı süzgeci</td><td>Blob</td></tr>
 <tr><td><code>Synch. Only Coupled Records</code></td><td>Yalnızca eşlenmiş kayıtları eşitle</td><td>Boolean</td></tr>
 <tr><td><code>Parent Name</code></td><td>Üst eşleme adı</td><td>Code (20)</td></tr>
+<tr><td><code>Graph Delta Token</code></td><td>Microsoft Graph değişiklik belirteci</td><td>Text (250)</td></tr>
+<tr><td><code>Int. Tbl. Delta Token Fld. No.</code></td><td>Karşı tablonun değişiklik belirteci alanı</td><td>Integer</td></tr>
+<tr><td><code>Int. Tbl. ChangeKey Fld. No.</code></td><td>Karşı tablonun sürüm anahtarı alanı</td><td>Integer</td></tr>
+<tr><td><code>Int. Tbl. State Fld. No.</code></td><td>Karşı tablonun durum alanı</td><td>Integer</td></tr>
 <tr><td><code>Delete After Synchronization</code></td><td>Eşitlemeden sonra sil</td><td>Boolean</td></tr>
+<tr><td><code>BC Rec Page Id</code></td><td>Business Central kayıt sayfası numarası</td><td>Integer</td></tr>
+<tr><td><code>CDS Rec Page Id</code></td><td>Dataverse kayıt sayfası numarası</td><td>Integer</td></tr>
 <tr><td><code>Deletion-Conflict Resolution</code></td><td>Silme çakışmasının çözümü (0 Yok, 1 Kaydı geri getir, 2 Eşlemeyi sil)</td><td>Enum</td></tr>
-<tr><td><code>Update-Conflict Resolution</code></td><td>Güncelleme çakışmasının çözümü</td><td>Enum</td></tr>
+<tr><td><code>Update-Conflict Resolution</code></td><td>Güncelleme çakışmasının çözümü (0 Yok, 1 Dış tablo güncellenir, 2 Dış tablodaki veri alınır)</td><td>Enum</td></tr>
 <tr><td><code>Uncouple Codeunit ID</code></td><td>Eşlemeyi kaldıran codeunit numarası</td><td>Integer</td></tr>
 <tr><td><code>Coupling Codeunit ID</code></td><td>Eşlemeyi yapan codeunit numarası</td><td>Integer</td></tr>
 <tr><td><code>Synch. After Bulk Coupling</code></td><td>Toplu eşlemeden sonra eşitle</td><td>Boolean</td></tr>
 <tr><td><code>Dependency Filter</code></td><td>Bağlı eşlemeler süzgeci</td><td>Text (250)</td></tr>
 <tr><td><code>Create New in Case of No Match</code></td><td>Eşleşme yoksa yeni oluştur</td><td>Boolean</td></tr>
-<tr><td><code>Type</code></td><td>Tür</td><td>Enum</td></tr>
+<tr><td><code>Type</code></td><td>Tür (0 Dataverse, 7230 Kart verisi eşitleme)</td><td>Enum</td></tr>
+<tr><td><code>Disable Event Job Resch.</code></td><td>Olayla yeniden zamanlamayı kapat</td><td>Boolean</td></tr>
+<tr><td><code>Multi Company Synch. Enabled</code></td><td>Çok şirketli eşitleme açık</td><td>Boolean</td></tr>
 <tr><td><code>Table Caption</code></td><td>Tablo adı</td><td>Text (250)</td></tr>
 <tr><td><code>No. of Errors</code></td><td>Hata sayısı; FlowField, SQL&#x27;de yok, kaynağı Integration Synch. Job</td><td>Integer</td></tr>
+<tr><td><code>No. of Skipped</code></td><td>Atlanan kayıt sayısı; FlowField, SQL&#x27;de yok, kaynağı CRM Integration Record</td><td>Integer</td></tr>
+<tr><td><code>Full Sync is Running</code></td><td>Tam eşitleme çalışıyor</td><td>Boolean</td></tr>
+<tr><td><code>Full Sync Session ID</code></td><td>Tam eşitleme oturumu</td><td>Integer</td></tr>
+<tr><td><code>Last Full Sync Start DateTime</code></td><td>Son tam eşitlemenin başlama zamanı</td><td>DateTime</td></tr>
 <tr><td><code>User Defined</code></td><td>Kullanıcı tanımlı</td><td>Boolean</td></tr>
+<tr><td><code>Status</code></td><td>Durum (0 Açık, 1 Kapalı); Master Data Management eklentisi</td><td>Option</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Table Config Template Code</code></td><td><a href="Config_Template_Header.html"><code>Config. Template Header</code></a></td><td>Code ile eşleşir; Table ID = Table ID</td></tr>
+<tr><td><code>Int. Tbl. Config Template Code</code></td><td><a href="Config_Template_Header.html"><code>Config. Template Header</code></a></td><td>Code ile eşleşir; Table ID = Integration Table ID</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="Integration_Field_Mapping.html"><code>Integration Field Mapping</code></a>, <a href="Integration_Synch_Job.html"><code>Integration Synch. Job</code></a></p>
-<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/21-sistem.md#integration-table-mapping">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<p><a href="Integration_Field_Mapping.html"><code>Integration Field Mapping</code></a>, <a href="Integration_Synch_Job.html"><code>Integration Synch. Job</code></a>, <a href="Table_Config_Template.html"><code>Table Config Template</code></a>, <a href="Int_Table_Config_Template.html"><code>Int. Table Config Template</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/23-veri-entegrasyon.md#integration-table-mapping">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>

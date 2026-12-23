@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EA Corp Card tablosu: Şirket kredi kartları | Business Central</title>
+<meta name="description" content="Business Central EA Corp Card tablosu: Şirket kredi kartları. 13 alanın Türkçe açıklaması ve tipi: Card Id, Provider Code, External Card Ref, Masked Card No., Expense User No., Currency Code.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/EA_Corp_Card.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "EA Corp Card", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/EA_Corp_Card.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m27">Çalışan Masrafları</a></nav>
+<h1><code>EA Corp Card</code> tablosu</h1>
+<p>Şirket kredi kartları. Business Central veritabanında, Çalışan Masrafları modülünde yer alır.</p>
+<p class="not">Tablo numarası 7421. SQL adı: <code>[ŞİRKET ADI$EA Corp Card$66efe10c-8033-403b-a86d-77c0887178ba]</code> (Expense Agent uygulaması).</p>
+<p>Birincil anahtar: <code>Card Id</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Card Id</code></td><td>Kart kimliği</td><td>Code (50)</td></tr>
+<tr><td><code>Provider Code</code></td><td>Kart sağlayıcısı kodu</td><td>Code (20)</td></tr>
+<tr><td><code>External Card Ref</code></td><td>Sağlayıcıdaki kart referansı</td><td>Code (50)</td></tr>
+<tr><td><code>Masked Card No.</code></td><td>Maskelenmiş kart numarası</td><td>Text (30)</td></tr>
+<tr><td><code>Expense User No.</code></td><td>Masrafı yapan kullanıcı numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Currency Code</code></td><td>Para birimi kodu (boş: yerel para birimi)</td><td>Code (10)</td></tr>
+<tr><td><code>Blocked</code></td><td>Bloke</td><td>Boolean</td></tr>
+<tr><td><code>Valid From</code></td><td>Geçerlilik başlangıcı</td><td>Date</td></tr>
+<tr><td><code>Valid To</code></td><td>Geçerlilik bitişi</td><td>Date</td></tr>
+<tr><td><code>Provider Short Name</code></td><td>Sağlayıcının kısa adı; FlowField, SQL&#x27;de yok, kaynağı EA Corp Card Provider</td><td>Text (4)</td></tr>
+<tr><td><code>Expense User Full Name</code></td><td>Kart sahibinin tam adı; FlowField, SQL&#x27;de yok, kaynağı Expense User</td><td>Text (100)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>Text (100)</td></tr>
+<tr><td><code>No. Series</code></td><td>Numara serisi</td><td>Code (20)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Provider Code</code></td><td><a href="EA_Corp_Card_Provider.html"><code>EA Corp Card Provider</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Expense User No.</code></td><td><a href="Expense_User.html"><code>Expense User</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Currency Code</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Expense.html"><code>Expense</code></a>, <a href="Expense_Report_Line.html"><code>Expense Report Line</code></a>, <a href="Posted_Expense_Report_Line.html"><code>Posted Expense Report Line</code></a>, <a href="EA_Corp_Card_Trans.html"><code>EA Corp Card Trans</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/28-masraf.md#ea-corp-card">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

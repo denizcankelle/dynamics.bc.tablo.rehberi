@@ -90,6 +90,76 @@ erDiagram
     "Work Center" ||--o{ "Capacity Ledger Entry" : "Work Center No."
 ```
 
+## Onay ve iş akışı
+
+```mermaid
+erDiagram
+    "Workflow" ||--o{ "Workflow Step" : "Workflow Code"
+    "Workflow" ||--o{ "Workflow Step Instance" : "Workflow Code"
+    "Workflow User Group" ||--o{ "Workflow User Group Member" : "Workflow User Group Code"
+    "User Setup" ||--o{ "Approval Entry" : "Approver ID"
+    "Approval Entry" ||--o{ "Approval Comment Line" : "Record ID to Approve"
+```
+
+## Servis
+
+```mermaid
+erDiagram
+    "Service Header" ||--o{ "Service Item Line" : "Document Type, Document No."
+    "Service Header" ||--o{ "Service Line" : "Document Type, Document No."
+    "Service Item" ||--o{ "Service Item Line" : "Service Item No."
+    "Customer" ||--o{ "Service Item" : "Customer No."
+    "Service Contract Header" ||--o{ "Service Contract Line" : "Contract Type, Contract No."
+    "Service Item" ||--o{ "Service Ledger Entry" : "Service Item No. (Serviced)"
+```
+
+## Şirketler arası işlemler
+
+```mermaid
+erDiagram
+    "IC Partner" ||--o{ "IC Outbox Transaction" : "IC Partner Code"
+    "IC Partner" ||--o{ "IC Inbox Transaction" : "IC Partner Code"
+    "IC Outbox Transaction" ||--o{ "IC Outbox Sales Header" : "IC Transaction No."
+    "IC Inbox Transaction" ||--o{ "IC Inbox Sales Header" : "IC Transaction No."
+    "IC Partner" ||--o{ "Handled IC Inbox Trans." : "IC Partner Code"
+```
+
+## Shopify eklentisi
+
+```mermaid
+erDiagram
+    "Shpfy Shop" ||--o{ "Shpfy Order Header" : "Shop Code"
+    "Shpfy Order Header" ||--o{ "Shpfy Order Line" : "Shopify Order Id"
+    "Shpfy Product" ||--o{ "Shpfy Variant" : "Product Id"
+    "Shpfy Variant" ||--o{ "Shpfy Order Line" : "Shopify Variant Id"
+    "Sales Header" ||--o| "Shpfy Order Header" : "Sales Order No."
+    "Shpfy Order Header" ||--o{ "Shpfy Refund Header" : "Order Id"
+```
+
+## Abonelik eklentisi
+
+```mermaid
+erDiagram
+    "Subscription Header" ||--o{ "Subscription Line" : "Subscription Header No."
+    "Customer Subscription Contract" ||--o{ "Cust. Sub. Contract Line" : "Subscription Contract No."
+    "Subscription Line" ||--o| "Cust. Sub. Contract Line" : "Subscription Line Entry No."
+    "Subscription Line" ||--o{ "Billing Line" : "Subscription Line Entry No."
+    "Customer" ||--o{ "Customer Subscription Contract" : "Sell-to Customer No."
+    "Billing Line Archive" }o--|| "Sales Invoice Header" : "Document No. = No."
+```
+
+## Kalite eklentisi
+
+```mermaid
+erDiagram
+    "Qlty. Inspection Template Hdr." ||--o{ "Qlty. Inspection Template Line" : "Template Code"
+    "Qlty. Test" ||--o{ "Qlty. Inspection Template Line" : "Test Code"
+    "Qlty. Inspection Template Hdr." ||--o{ "Qlty. Inspection Header" : "Template Code"
+    "Qlty. Inspection Header" ||--o{ "Qlty. Inspection Line" : "Inspection No., Re-inspection No."
+    "Qlty. Inspection Result" ||--o{ "Qlty. Inspection Header" : "Result Code"
+    "Item" ||--o{ "Qlty. Inspection Header" : "Source Item No."
+```
+
 ## CRM, proje ve duran varlık
 
 ```mermaid

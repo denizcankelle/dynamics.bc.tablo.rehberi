@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Res. Journal Line tablosu: Kaydedilmemiş kaynak günlüğü satırları | Business Central</title>
-<meta name="description" content="Business Central Res. Journal Line tablosu: Kaydedilmemiş kaynak günlüğü satırları. 41 alanın Türkçe açıklaması ve tipi: Journal Template Name, Line No., Entry Type, Document No., Posting Date, Resource No..">
+<meta name="description" content="Business Central Res. Journal Line tablosu: Kaydedilmemiş kaynak günlüğü satırları. 49 alanın Türkçe açıklaması ve tipi: Journal Template Name, Line No., Entry Type, Document No., Posting Date, Resource No..">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Res_Journal_Line.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,6 +16,7 @@
 <h1><code>Res. Journal Line</code> tablosu</h1>
 <p>Kaydedilmemiş kaynak günlüğü satırları. Business Central veritabanında, Proje ve Kaynak modülünde yer alır.</p>
 <p class="not">Tablo numarası 207. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Res_ Journal Line$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Res_ Journal Line]</code>.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Sustainability <code>$b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af</code>; Service Declaration <code>$e2ae191d-8829-44c3-a373-3749a2742d4d</code>.</p>
 <p>Birincil anahtar: <code>Journal Template Name, Journal Batch Name, Line No.</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -60,9 +61,18 @@
 <tr><td><code>Time Sheet Line No.</code></td><td>Zaman çizelgesi satır numarası</td><td>Integer</td></tr>
 <tr><td><code>Time Sheet Date</code></td><td>Zaman çizelgesi tarihi</td><td>Date</td></tr>
 <tr><td><code>System-Created Entry</code></td><td>Sistem tarafından oluşturuldu</td><td>Boolean</td></tr>
+<tr><td><code>Sust. Account No.</code></td><td>Sürdürülebilirlik hesabı numarası; Sustainability eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Sust. Account Name</code></td><td>Sürdürülebilirlik hesabı adı; Sustainability eklentisi</td><td>Text (100)</td></tr>
+<tr><td><code>Sust. Account Category</code></td><td>Sürdürülebilirlik hesabı kategorisi; Sustainability eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Sust. Account Subcategory</code></td><td>Sürdürülebilirlik hesabı alt kategorisi; Sustainability eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>CO2e per Unit</code></td><td>Birim başına CO2 eşdeğeri; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Total CO2e</code></td><td>Toplam CO2 eşdeğeri; Sustainability eklentisi</td><td>Decimal</td></tr>
+<tr><td><code>Service Transaction Type Code</code></td><td>Hizmet işlem türü kodu; Service Declaration eklentisi</td><td>Code (20)</td></tr>
+<tr><td><code>Applicable For Serv. Decl.</code></td><td>Hizmet beyanına girer; Service Declaration eklentisi</td><td>Boolean</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Journal Template Name</code></td><td><a href="Res_Journal_Template.html"><code>Res. Journal Template</code></a></td><td>Name ile eşleşir</td></tr>
 <tr><td><code>Resource No.</code></td><td><a href="Resource.html"><code>Resource</code></a></td><td>No. ile eşleşir</td></tr>
 <tr><td><code>Resource Group No.</code></td><td><a href="Resource_Group.html"><code>Resource Group</code></a></td><td>No. ile eşleşir</td></tr>
 <tr><td><code>Work Type Code</code></td><td><a href="Work_Type.html"><code>Work Type</code></a></td><td>Code ile eşleşir</td></tr>
@@ -71,6 +81,7 @@
 <tr><td><code>Shortcut Dimension 1 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 1</td></tr>
 <tr><td><code>Shortcut Dimension 2 Code</code></td><td><a href="Dimension_Value.html"><code>Dimension Value</code></a></td><td>Code ile eşleşir; Global Dimension No. = 2</td></tr>
 <tr><td><code>Source Code</code></td><td><a href="Source_Code.html"><code>Source Code</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Journal Batch Name</code></td><td><a href="Res_Journal_Batch.html"><code>Res. Journal Batch</code></a></td><td>Name ile eşleşir; Journal Template Name = Journal Template Name</td></tr>
 <tr><td><code>Reason Code</code></td><td><a href="Reason_Code.html"><code>Reason Code</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Gen. Bus. Posting Group</code></td><td><a href="Gen_Business_Posting_Group.html"><code>Gen. Business Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Gen. Prod. Posting Group</code></td><td><a href="Gen_Product_Posting_Group.html"><code>Gen. Product Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
@@ -80,6 +91,10 @@
 <tr><td><code>Time Sheet No.</code></td><td><a href="Time_Sheet_Header.html"><code>Time Sheet Header</code></a></td><td>No. ile eşleşir</td></tr>
 <tr><td><code>Time Sheet Line No.</code></td><td><a href="Time_Sheet_Line.html"><code>Time Sheet Line</code></a></td><td>Line No. ile eşleşir; Time Sheet No. = Time Sheet No.</td></tr>
 <tr><td><code>Time Sheet Date</code></td><td><a href="Time_Sheet_Detail.html"><code>Time Sheet Detail</code></a></td><td>Date ile eşleşir; Time Sheet No. = Time Sheet No.; Time Sheet Line No. = Time Sheet Line No.</td></tr>
+<tr><td><code>Sust. Account No.</code></td><td><a href="Sustainability_Account.html"><code>Sustainability Account</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Sust. Account Category</code></td><td><a href="Sustain_Account_Category.html"><code>Sustain. Account Category</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Sust. Account Subcategory</code></td><td><a href="Sustain_Account_Subcategory.html"><code>Sustain. Account Subcategory</code></a></td><td>Code ile eşleşir; Category Code = Sust. Account Category</td></tr>
+<tr><td><code>Service Transaction Type Code</code></td><td><a href="Service_Transaction_Type.html"><code>Service Transaction Type</code></a></td><td>Code ile eşleşir</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/12-proje-kaynak.md#res-journal-line">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

@@ -1,6 +1,6 @@
 # Fiyat ve İskonto Modülü
 
-[← Ana sayfa](../README.md) · 12 tablo
+[← Ana sayfa](../README.md) · 13 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
@@ -16,6 +16,7 @@
 | [`Customer Price Group`](#customer-price-group) | Müşteri fiyat grupları | 8 |
 | [`Customer Discount Group`](#customer-discount-group) | Müşteri iskonto grupları | 2 |
 | [`Item Discount Group`](#item-discount-group) | Stok iskonto grupları | 2 |
+| [`Sales Price Worksheet`](#sales-price-worksheet) | Eski fiyat yapısında toplu satış fiyatı değişikliği sayfası | 17 |
 
 ## Price List Header
 
@@ -251,7 +252,7 @@ Fiyat hesaplama yöntemi ayarları
 | `Asset Type` | Enum |  | Ürün türü (0 Hepsi, 10 Stok, 20 Stok iskonto grubu, 30 Kaynak, 40 Kaynak grubu, 50 Servis maliyeti, 60 Ana hesap) | 4 |
 | `Details` | Integer |  | Ayrıntı satırı sayısı; FlowField, SQL'de yok, kaynağı Dtld. Price Calculation Setup | 5 |
 | `Group Id` | Code | 100 | Grup tanımlayıcısı | 9 |
-| `Implementation` | Enum |  | Kullanılan uygulama | 10 |
+| `Implementation` | Enum |  | Kullanılan uygulama (0 Tanımsız, 7002 Business Central 16.0 yöntemi, 7003 Business Central 15.0 yöntemi) | 10 |
 | `Enabled` | Boolean |  | Etkin | 12 |
 | `Default` | Boolean |  | Varsayılan | 13 |
 
@@ -276,7 +277,7 @@ Fiyat hesaplama yönteminin müşteri veya ürün bazında ayrıntısı
 | `Source Group` | Enum |  | Kaynak grubu (0 Hepsi, 11 Müşteri, 21 Satıcı, 31 Proje) | 7 |
 | `Source Type` | Enum |  | Kaynak türü (0 Hepsi, 10 Bütün müşteriler, 11 Müşteri, 12 Müşteri fiyat grubu, 13 Müşteri iskonto grubu, 20 Bütün satıcılar, 21 Satıcı, 30 Bütün projeler, 31 Proje, 32 Proje görevi, 50 Kampanya, 51 İlgili kişi) | 8 |
 | `Source No.` | Code | 20 | Kaynak numarası | 9 |
-| `Implementation` | Enum |  | Kullanılan uygulama | 10 |
+| `Implementation` | Enum |  | Kullanılan uygulama (0 Tanımsız, 7002 Business Central 16.0 yöntemi, 7003 Business Central 15.0 yöntemi) | 10 |
 | `Group Id` | Code | 100 | Grup tanımlayıcısı | 11 |
 | `Enabled` | Boolean |  | Etkin | 12 |
 | `Product No.` | Code | 20 | Ürün numarası (seçim alanı) | 13 |
@@ -503,3 +504,46 @@ Stok iskonto grupları
 |---|---|---|---|---|
 | `Code` | Code | 20 | Kod | 1 |
 | `Description` | Text | 100 | Açıklama | 2 |
+
+## Sales Price Worksheet
+
+Eski fiyat yapısında toplu satış fiyatı değişikliği sayfası
+
+> Tablo numarası 7023. SQL adı: Business Central'da `[ŞİRKET ADI$Sales Price Worksheet$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Sales Price Worksheet]`.
+
+**Birincil anahtar:** `Starting Date`, `Ending Date`, `Sales Type`, `Sales Code`, `Currency Code`, `Item No.`, `Variant Code`, `Unit of Measure Code`, `Minimum Quantity`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Item No.` | Code | 20 | Stok numarası | 1 |
+| `Sales Code` | Code | 20 | Satış kodu | 2 |
+| `Currency Code` | Code | 10 | Para birimi kodu (boş: yerel para birimi) | 3 |
+| `Starting Date` | Date |  | Başlangıç tarihi | 4 |
+| `Current Unit Price` | Decimal |  | Geçerli birim fiyat | 5 |
+| `New Unit Price` | Decimal |  | Yeni birim satış fiyatı | 6 |
+| `Price Includes VAT` | Boolean |  | Fiyat KDV dahil | 7 |
+| `Allow Invoice Disc.` | Boolean |  | Fatura iskontosuna izin ver | 10 |
+| `VAT Bus. Posting Gr. (Price)` | Code | 20 | Fiyatta kullanılacak KDV iş muhasebe grubu | 11 |
+| `Sales Type` | Enum |  | Satış türü (0 Müşteri, 1 Müşteri fiyat grubu, 2 Bütün müşteriler, 3 Kampanya) | 13 |
+| `Minimum Quantity` | Decimal |  | En az miktar | 14 |
+| `Ending Date` | Date |  | Bitiş tarihi | 15 |
+| `Item Description` | Text | 100 | Stok açıklaması; FlowField, SQL'de yok, kaynağı Item | 20 |
+| `Sales Description` | Text | 100 | Satış kodunun açıklaması | 21 |
+| `Unit of Measure Code` | Code | 10 | Ölçü birimi kodu | 5400 |
+| `Variant Code` | Code | 10 | Varyant kodu | 5700 |
+| `Allow Line Disc.` | Boolean |  | Satır iskontosuna izin ver | 7001 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Item No.` | [`Item`](08-stok.md#item) | No. ile eşleşir |
+| `Sales Code` | [`Customer Price Group`](#customer-price-group) | Code ile eşleşir; Sales Type = Customer Price Group iken |
+| `Sales Code` | [`Customer`](02-musteri.md#customer) | No. ile eşleşir; Sales Type = Customer iken |
+| `Sales Code` | [`Campaign`](16-crm.md#campaign) | No. ile eşleşir; Sales Type = Campaign iken |
+| `Currency Code` | [`Currency`](01-finans.md#currency) | Code ile eşleşir |
+| `VAT Bus. Posting Gr. (Price)` | [`VAT Business Posting Group`](17-kdv-vergi.md#vat-business-posting-group) | Code ile eşleşir |
+| `Unit of Measure Code` | [`Item Unit of Measure`](08-stok.md#item-unit-of-measure) | Code ile eşleşir; Item No. = Item No. |
+| `Variant Code` | [`Item Variant`](08-stok.md#item-variant) | Code ile eşleşir; Item No. = Item No. |

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sales Line Archive tablosu: Arşivlenen satış belgesi sürümlerinin satırları | Business Central</title>
-<meta name="description" content="Business Central Sales Line Archive tablosu: Arşivlenen satış belgesi sürümlerinin satırları. 171 alanın Türkçe açıklaması ve tipi: Document Type, Sell-to Customer No., Document No., Line No., Type, No..">
+<meta name="description" content="Business Central Sales Line Archive tablosu: Arşivlenen satış belgesi sürümlerinin satırları. 174 alanın Türkçe açıklaması ve tipi: Document Type, Sell-to Customer No., Document No., Line No., Type, No..">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Sales_Line_Archive.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,6 +16,7 @@
 <h1><code>Sales Line Archive</code> tablosu</h1>
 <p>Arşivlenen satış belgesi sürümlerinin satırları. Business Central veritabanında, Satış modülünde yer alır.</p>
 <p class="not">Tablo numarası 5108. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Sales Line Archive$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Sales Line Archive]</code>.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Shopify Connector <code>$ec255f57-31d0-4ca2-b751-f2fa7c745abb</code>; Subscription Billing <code>$3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c</code>.</p>
 <p>Birincil anahtar: <code>Document Type, Document No., Doc. No. Occurrence, Version No., Line No.</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -23,7 +24,7 @@
 <tr><td><code>Sell-to Customer No.</code></td><td>Siparişi veren müşteri numarası</td><td>Code (20)</td></tr>
 <tr><td><code>Document No.</code></td><td>Belge numarası</td><td>Code (20)</td></tr>
 <tr><td><code>Line No.</code></td><td>Satır numarası</td><td>Integer</td></tr>
-<tr><td><code>Type</code></td><td>Tür (0 boş, 1 Ana hesap, 2 Stok, 3 Kaynak, 4 Duran varlık, 5 Ek maliyet, 10 Dağıtım hesabı)</td><td>Enum</td></tr>
+<tr><td><code>Type</code></td><td>Tür (0 boş, 1 Ana hesap, 2 Stok, 3 Kaynak, 4 Duran varlık, 5 Ek maliyet, 10 Dağıtım hesabı, 8000 Abonelik)</td><td>Enum</td></tr>
 <tr><td><code>No.</code></td><td>Numara</td><td>Code (20)</td></tr>
 <tr><td><code>Location Code</code></td><td>Lokasyon (depo) kodu</td><td>Code (10)</td></tr>
 <tr><td><code>Posting Group</code></td><td>Muhasebe grubu</td><td>Code (20)</td></tr>
@@ -190,6 +191,9 @@
 <tr><td><code>Appl.-to Service Entry</code></td><td>Kapatılacak servis hareketi numarası</td><td>Integer</td></tr>
 <tr><td><code>Service Item Line No.</code></td><td>Servis ürünü satır numarası</td><td>Integer</td></tr>
 <tr><td><code>Serv. Price Adjmt. Gr. Code</code></td><td>Servis fiyat düzeltme grubu kodu</td><td>Code (10)</td></tr>
+<tr><td><code>Shpfy Order Line Id</code></td><td>Shopify sipariş satırı kimliği; Shopify Connector eklentisi</td><td>BigInteger</td></tr>
+<tr><td><code>Shpfy Order No.</code></td><td>Shopify sipariş numarası; Shopify Connector eklentisi</td><td>Code (50)</td></tr>
+<tr><td><code>Exclude from Doc. Total</code></td><td>Belge toplamına katma; Subscription Billing eklentisi</td><td>Boolean</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>

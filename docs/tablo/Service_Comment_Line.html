@@ -19,14 +19,14 @@
 <p>Birincil anahtar: <code>Table Name, Table Subtype, No., Type, Table Line No., Line No.</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
-<tr><td><code>Type</code></td><td>Tür (0 Genel, 1 Arıza, 2 Çözüm, 3 Aksesuar, 4 İç, 5 Service Item Loaner)</td><td>Enum</td></tr>
+<tr><td><code>Type</code></td><td>Tür (0 Genel, 1 Arıza, 2 Çözüm, 3 Aksesuar, 4 İç, 5 Ödünç servis ürünü)</td><td>Enum</td></tr>
 <tr><td><code>No.</code></td><td>Numara</td><td>Code (20)</td></tr>
 <tr><td><code>Table Line No.</code></td><td>Tablodaki satır numarası</td><td>Integer</td></tr>
 <tr><td><code>Line No.</code></td><td>Satır numarası</td><td>Integer</td></tr>
 <tr><td><code>Comment</code></td><td>Yorum</td><td>Text (80)</td></tr>
 <tr><td><code>Date</code></td><td>Tarih</td><td>Date</td></tr>
 <tr><td><code>Table Subtype</code></td><td>Tablo alt türü</td><td>Enum</td></tr>
-<tr><td><code>Table Name</code></td><td>Tablo adı</td><td>Enum</td></tr>
+<tr><td><code>Table Name</code></td><td>Tablo adı (0 Servis sözleşmesi, 1 Servis belgesi, 2 Servis ürünü, 3 Ödünç ürün, 4 Servis sevkiyatı, 5 Servis faturası, 6 Servis alacak dekontu)</td><td>Enum</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>

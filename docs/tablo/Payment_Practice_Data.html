@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Payment Practice Data tablosu: Ödeme uygulamaları raporunun fatura bazında verisi | Business Central</title>
+<meta name="description" content="Business Central Payment Practice Data tablosu: Ödeme uygulamaları raporunun fatura bazında verisi. 19 alanın Türkçe açıklaması ve tipi: Header No., Invoice Entry No., Source Type, Pmt. Entry No., Invoice Posting Date, Invoice Received Date.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Payment_Practice_Data.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Payment Practice Data", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Payment_Practice_Data.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m28">Diğer Resmî Eklentiler</a></nav>
+<h1><code>Payment Practice Data</code> tablosu</h1>
+<p>Ödeme uygulamaları raporunun fatura bazında verisi. Business Central veritabanında, Diğer Resmî Eklentiler modülünde yer alır.</p>
+<p class="not">Tablo numarası 686. SQL adı: <code>[ŞİRKET ADI$Payment Practice Data$64977288-facd-4b48-aaaa-bb0e288edfb3]</code> (Payment Practices uygulaması).</p>
+<p>Birincil anahtar: <code>Header No., Invoice Entry No., Source Type</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Header No.</code></td><td>Başlık numarası</td><td>Integer</td></tr>
+<tr><td><code>Invoice Entry No.</code></td><td>Fatura hareketi numarası</td><td>Integer</td></tr>
+<tr><td><code>Source Type</code></td><td>Kaynak türü (1 Satıcı, 2 Müşteri, 3 Satıcı ve müşteri)</td><td>Enum</td></tr>
+<tr><td><code>Pmt. Entry No.</code></td><td>Ödeme hareketi numarası</td><td>Integer</td></tr>
+<tr><td><code>Invoice Posting Date</code></td><td>Faturanın kayıt tarihi</td><td>Date</td></tr>
+<tr><td><code>Invoice Received Date</code></td><td>Faturanın alındığı tarih</td><td>Date</td></tr>
+<tr><td><code>Due Date</code></td><td>Vade tarihi</td><td>Date</td></tr>
+<tr><td><code>Pmt. Posting Date</code></td><td>Ödemenin kayıt tarihi</td><td>Date</td></tr>
+<tr><td><code>Invoice Is Open</code></td><td>Fatura açık</td><td>Boolean</td></tr>
+<tr><td><code>Invoice Doc. No.</code></td><td>Fatura belge numarası</td><td>Code (20)</td></tr>
+<tr><td><code>CV No.</code></td><td>Müşteri veya satıcı numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Inv. External Document No.</code></td><td>Faturanın dış belge numarası</td><td>Code (35)</td></tr>
+<tr><td><code>Company Size Code</code></td><td>Şirket büyüklüğü kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Agreed Payment Days</code></td><td>Kararlaştırılan ödeme günü</td><td>Integer</td></tr>
+<tr><td><code>Actual Payment Days</code></td><td>Gerçekleşen ödeme günü</td><td>Integer</td></tr>
+<tr><td><code>Invoice Amount</code></td><td>Fatura tutarı</td><td>Decimal</td></tr>
+<tr><td><code>Dispute Status</code></td><td>Uyuşmazlık durumu</td><td>Code (10)</td></tr>
+<tr><td><code>Overdue Due to Dispute</code></td><td>Uyuşmazlık nedeniyle gecikti</td><td>Boolean</td></tr>
+<tr><td><code>SCF Payment Date</code></td><td>Tedarik zinciri finansmanı ödeme tarihi</td><td>Date</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/29-diger-eklentiler.md#payment-practice-data">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

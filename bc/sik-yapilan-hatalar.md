@@ -97,14 +97,43 @@ DateTime tipindeki alanlar ve sistem sütunları UTC'dir. Türkiye saati için 3
 
 15-28. sürümlerde eklentilerin alanları ayrı tablodadır; 23. sürümden sonra adı `$ext` ile biter. 29. sürümde ana tabloya geri döndü. Ayrıntı: [SQL'deki tablo ve alan adları](tablolar.md#sqldeki-tablo-ve-alan-adları).
 
-## 15. Belgeyi tek alanla bağlamak
+## 15. Eklenti tablosunu Base Application numarasıyla aramak
+
+Shopify, abonelik, kalite, e-belge ve sürdürülebilirlik tablolarının SQL adında kendi uygulama numaraları vardır; numaralar [bu listededir](tablolar.md#sqldeki-tablo-ve-alan-adları). Eklenti kurulu değilse tablo da yoktur.
+
+```sql
+SELECT [No_], [Source Item No_], [Result Code]
+FROM dbo.[CRONUS$Qlty_ Inspection Header$bc7b3891-f61b-4883-bbb3-384cdef88bec]
+WHERE [Status] = 1;
+```
+
+## 16. Arşiv ve işlenmiş kayıtları iki kez saymak
+
+- `Sales Header Archive` ve `Purchase Header Archive` aynı belgenin birden çok sürümünü tutar. Tek sürüm için en büyük `Version No.` değerini alın.
+- Şirketler arası işlemler tamamlanınca gelen ve giden kutusundan `Handled IC …` tablolarına taşınır. Geçmişi orada arayın.
+- `Workflow Step Instance Archive` ve `Posted Approval Entry` bitmiş onayları tutar. Bekleyen onay `Approval Entry` tablosundadır.
+- Kalite muayenesi yinelenince yeni satır açılır. Son durum için `Most Recent Re-inspection = 1` koşulunu ekleyin.
+
+## 17. Kullanıcı ve şirket tablosunu şirket adıyla aramak
+
+`User`, `Company`, `Access Control` ve `Record Link` platform tablolarıdır; SQL'de adları sade yazılır. Kaydı oluşturan kişinin adı için `$systemCreatedBy` sütununu `User Security ID` ile bağlayın.
+
+```sql
+SELECT c.[No_], c.[Name], u.[User Name] AS OLUSTURAN
+FROM dbo.[CRONUS$Customer$437dbf0e-84ff-417a-965d-ed2bb9650972] c
+LEFT JOIN dbo.[User] u ON u.[User Security ID] = c.[$systemCreatedBy];
+```
+
+`AllObjWithCaption`, `Field` ve `Table Metadata` ise sanaldır, SQL'de yoktur.
+
+## 18. Belgeyi tek alanla bağlamak
 
 `Sales Header` ve `Purchase Header` anahtarı `Document Type` ile `No.` alanlarıdır, `Production Order` anahtarı `Status` ile `No.` alanlarıdır. Yalnızca numarayla bağlarsanız teklif ile sipariş karışabilir.
 
-## 16. Tablolara doğrudan yazmak
+## 19. Tablolara doğrudan yazmak
 
 `INSERT`, `UPDATE` ve `DELETE` ile veri değiştirmeyin. Bir kayıt işlemi çok sayıda tabloyu birlikte günceller, FlowField toplamları ve numara serileri bozulur. Kayıt için API, OData, XMLport veya yapılandırma paketi kullanın. Tablolara kendi indeksinizi veya alanınızı eklemek de sürüm güncellemesini bozabilir.
 
-## 17. Canlı sistemi kilitlemek
+## 20. Canlı sistemi kilitlemek
 
 Uzun raporlar kullanıcıları bekletebilir. Raporu gece çalıştırın, yedek veya salt okunur kopya kullanın. `Item Ledger Entry`, `Value Entry` ve `G/L Entry` tablolarını tarih süzgeciyle okuyun.

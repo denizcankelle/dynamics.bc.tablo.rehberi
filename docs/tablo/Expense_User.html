@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Expense User tablosu: Masraf girebilen kullanıcılar | Business Central</title>
+<meta name="description" content="Business Central Expense User tablosu: Masraf girebilen kullanıcılar. 22 alanın Türkçe açıklaması ve tipi: No., Employee No., Name, E-mail, Job Title, Expense Team Code.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Expense_User.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Expense User", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Expense_User.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m27">Çalışan Masrafları</a></nav>
+<h1><code>Expense User</code> tablosu</h1>
+<p>Masraf girebilen kullanıcılar. Business Central veritabanında, Çalışan Masrafları modülünde yer alır.</p>
+<p class="not">Tablo numarası 6923. SQL adı: <code>[ŞİRKET ADI$Expense User$66efe10c-8033-403b-a86d-77c0887178ba]</code> (Expense Agent uygulaması).</p>
+<p>Birincil anahtar: <code>No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td>Numara</td><td>Code (20)</td></tr>
+<tr><td><code>Employee No.</code></td><td>Çalışan numarası</td><td>Code (20)</td></tr>
+<tr><td><code>Name</code></td><td>Ad</td><td>Text (100)</td></tr>
+<tr><td><code>E-mail</code></td><td>E-posta</td><td>Text (80)</td></tr>
+<tr><td><code>Job Title</code></td><td>Görev unvanı</td><td>Text (30)</td></tr>
+<tr><td><code>Expense Team Code</code></td><td>Masraf ekibi kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Team Manager</code></td><td>Ekip yöneticisi</td><td>Boolean</td></tr>
+<tr><td><code>Entra Id</code></td><td>Microsoft Entra kimliği</td><td>Guid</td></tr>
+<tr><td><code>Can Approve</code></td><td>Onay verebilir</td><td>Boolean</td></tr>
+<tr><td><code>Is a System User</code></td><td>Program kullanıcısı; FlowField, SQL&#x27;de yok, kaynağı User</td><td>Boolean</td></tr>
+<tr><td><code>Resource No.</code></td><td>Kaynak numarası; FlowField, SQL&#x27;de yok, kaynağı Employee</td><td>Code (20)</td></tr>
+<tr><td><code>User Id For Approvals</code></td><td>Onayda kullanılan kullanıcı</td><td>Code (50)</td></tr>
+<tr><td><code>Employee Status</code></td><td>Çalışanın durumu (0 Etkin, 1 Etkin değil, 2 İşten çıktı); FlowField, SQL&#x27;de yok, kaynağı Employee</td><td>Enum</td></tr>
+<tr><td><code>Approver No.</code></td><td>Onaylayanın numarası; FlowField, SQL&#x27;de yok, kaynağı Expense Approval Setup</td><td>Code (20)</td></tr>
+<tr><td><code>Approver Name</code></td><td>Onaylayanın adı; FlowField, SQL&#x27;de yok, kaynağı Expense User</td><td>Text (100)</td></tr>
+<tr><td><code>No. Series</code></td><td>Numara serisi</td><td>Code (20)</td></tr>
+<tr><td><code>Welcome Email Sent</code></td><td>Karşılama e-postası gönderildi; kaldırılacak</td><td>Boolean</td></tr>
+<tr><td><code>Welcome Email Sent At</code></td><td>Karşılama e-postasının zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Welcome Email Status</code></td><td>Karşılama e-postasının durumu</td><td>Option</td></tr>
+<tr><td><code>Welcome Correlation Id</code></td><td>Karşılama e-postasının izleme kimliği</td><td>Guid</td></tr>
+<tr><td><code>Approval Limit (LCY)</code></td><td>Onay limiti, yerel para biriminde</td><td>Integer</td></tr>
+<tr><td><code>Unlimited Approval</code></td><td>Sınırsız onay</td><td>Boolean</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Employee No.</code></td><td><a href="Employee.html"><code>Employee</code></a></td><td>No. ile eşleşir</td></tr>
+<tr><td><code>Expense Team Code</code></td><td><a href="Expense_Team.html"><code>Expense Team</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>User Id For Approvals</code></td><td><a href="User_Setup.html"><code>User Setup</code></a></td><td>User ID ile eşleşir</td></tr>
+<tr><td><code>No. Series</code></td><td><a href="No_Series.html"><code>No. Series</code></a></td><td>Code ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Gen_Journal_Line.html"><code>Gen. Journal Line</code></a>, <a href="Spend_Request.html"><code>Spend Request</code></a>, <a href="Expense.html"><code>Expense</code></a>, <a href="Expense_Report_Header.html"><code>Expense Report Header</code></a>, <a href="Expense_Report_Line.html"><code>Expense Report Line</code></a>, <a href="Posted_Expense_Report_Header.html"><code>Posted Expense Report Header</code></a>, <a href="Posted_Expense_Report_Line.html"><code>Posted Expense Report Line</code></a>, <a href="Expense_Ledger_Entry.html"><code>Expense Ledger Entry</code></a>, <a href="Traveler.html"><code>Traveler</code></a>, <a href="Expense_Approval_Setup.html"><code>Expense Approval Setup</code></a>, <a href="Expense_Alternate_Approver.html"><code>Expense Alternate Approver</code></a>, <a href="Expense_Agent_Setup.html"><code>Expense Agent Setup</code></a>, <a href="EA_Corp_Card.html"><code>EA Corp Card</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/28-masraf.md#expense-user">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

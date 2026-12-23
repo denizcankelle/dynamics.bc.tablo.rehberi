@@ -1,17 +1,17 @@
 # Banka ve Ödeme Modülü
 
-[← Ana sayfa](../README.md) · 24 tablo
+[← Ana sayfa](../README.md) · 34 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
 | [`Bank Account`](#bank-account) | Banka hesabı kartı (kasa da çoğunlukla burada açılır) | 80 |
-| [`Bank Account Ledger Entry`](#bank-account-ledger-entry) | Banka hareketleri | 47 |
+| [`Bank Account Ledger Entry`](#bank-account-ledger-entry) | Banka hareketleri | 49 |
 | [`Bank Account Posting Group`](#bank-account-posting-group) | Banka hesabı muhasebe grupları | 2 |
-| [`Check Ledger Entry`](#check-ledger-entry) | Düzenlenen çeklerin hareketleri | 26 |
+| [`Check Ledger Entry`](#check-ledger-entry) | Düzenlenen çeklerin hareketleri | 28 |
 | [`Bank Acc. Reconciliation`](#bank-acc-reconciliation) | Açık banka mutabakatı başlıkları | 27 |
-| [`Bank Acc. Reconciliation Line`](#bank-acc-reconciliation-line) | Açık banka mutabakatı satırları (ekstre satırları) | 33 |
+| [`Bank Acc. Reconciliation Line`](#bank-acc-reconciliation-line) | Açık banka mutabakatı satırları (ekstre satırları) | 35 |
 | [`Bank Account Statement`](#bank-account-statement) | Kaydedilmiş banka ekstresi başlıkları | 11 |
-| [`Bank Account Statement Line`](#bank-account-statement-line) | Kaydedilmiş banka ekstresi satırları | 14 |
+| [`Bank Account Statement Line`](#bank-account-statement-line) | Kaydedilmiş banka ekstresi satırları | 16 |
 | [`Applied Payment Entry`](#applied-payment-entry) | Ekstre satırının eşleştirildiği hareketler | 18 |
 | [`Posted Payment Recon. Hdr`](#posted-payment-recon-hdr) | Kaydedilmiş ödeme mutabakatı başlıkları | 9 |
 | [`Posted Payment Recon. Line`](#posted-payment-recon-line) | Kaydedilmiş ödeme mutabakatı satırları | 23 |
@@ -28,6 +28,16 @@
 | [`Direct Debit Collection`](#direct-debit-collection) | Otomatik tahsilat dosyası başlıkları | 10 |
 | [`Direct Debit Collection Entry`](#direct-debit-collection-entry) | Otomatik tahsilat dosyası satırları | 23 |
 | [`SEPA Direct Debit Mandate`](#sepa-direct-debit-mandate) | Müşterilerin SEPA otomatik tahsilat talimatları | 13 |
+| [`Online Bank Acc. Link`](#online-bank-acc-link) | Banka hesabının çevrimiçi banka hesabıyla bağı | 10 |
+| [`Payment Service Setup`](#payment-service-setup) | Belgeye ödeme bağlantısı ekleyen hizmetler | 10 |
+| [`Positive Pay Entry`](#positive-pay-entry) | Bankaya çek bildirimi (Positive Pay) gönderimleri | 11 |
+| [`Positive Pay Entry Detail`](#positive-pay-entry-detail) | Çek bildirimindeki çekler | 11 |
+| [`Bank Pmt. Appl. Settings`](#bank-pmt-appl-settings) | Otomatik ödeme eşleştirme ayarları (tek satır) | 14 |
+| [`Payment Matching Details`](#payment-matching-details) | Ödeme eşleştirme önerisinin açıklamaları | 6 |
+| [`Pmt. Rec. Applied-to Entry`](#pmt-rec-applied-to-entry) | Ödeme mutabakatında kapatılan hareketler | 7 |
+| [`Payment Rec. Related Entry`](#payment-rec-related-entry) | Geri alınacak ödeme mutabakatının ilgili hareketleri | 9 |
+| [`Credit Trans Re-export History`](#credit-trans-re-export-history) | Havale dosyasının yeniden oluşturulma geçmişi | 4 |
+| [`Payment Jnl. Export Error Text`](#payment-jnl-export-error-text) | Ödeme dosyası oluştururken çıkan hatalar | 8 |
 
 ## Bank Account
 
@@ -155,6 +165,8 @@ Banka hareketleri
 
 > Tablo numarası 271. SQL adı: Business Central'da `[ŞİRKET ADI$Bank Account Ledger Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Bank Account Ledger Entry]`.
 
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Expense Agent `$66efe10c-8033-403b-a86d-77c0887178ba`.
+
 **Birincil anahtar:** `Entry No.`
 
 **Alanlar**
@@ -208,6 +220,8 @@ Banka hareketleri
 | `Shortcut Dimension 6 Code` | Code | 20 | 6. kısayol boyutu değeri kodu; FlowField, SQL'de yok, kaynağı Dimension Set Entry | 484 |
 | `Shortcut Dimension 7 Code` | Code | 20 | 7. kısayol boyutu değeri kodu; FlowField, SQL'de yok, kaynağı Dimension Set Entry | 485 |
 | `Shortcut Dimension 8 Code` | Code | 20 | 8. kısayol boyutu değeri kodu; FlowField, SQL'de yok, kaynağı Dimension Set Entry | 486 |
+| `EA Corp Card Trans Entry No.` | Integer |  | Kart işleminin kayıt numarası; Expense Agent eklentisi | 7420 |
+| `EA Corp Card Settle Entry No.` | Integer |  | Kart borcu ödemesinin kayıt numarası; Expense Agent eklentisi | 7421 |
 
 **İlişkiler**
 
@@ -219,6 +233,7 @@ Banka hareketleri
 | `Global Dimension 1 Code` | [`Dimension Value`](01-finans.md#dimension-value) | Code ile eşleşir; Global Dimension No. = 1 |
 | `Global Dimension 2 Code` | [`Dimension Value`](01-finans.md#dimension-value) | Code ile eşleşir; Global Dimension No. = 2 |
 | `Our Contact Code` | [`Salesperson/Purchaser`](16-crm.md#salespersonpurchaser) | Code ile eşleşir |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `Source Code` | [`Source Code`](20-genel.md#source-code) | Code ile eşleşir |
 | `Closed by Entry No.` | [`Bank Account Ledger Entry`](#bank-account-ledger-entry) | Entry No. ile eşleşir |
 | `Reason Code` | [`Reason Code`](20-genel.md#reason-code) | Code ile eşleşir |
@@ -233,6 +248,8 @@ Banka hareketleri
 | `Reversed by Entry No.` | [`Bank Account Ledger Entry`](#bank-account-ledger-entry) | Entry No. ile eşleşir |
 | `Reversed Entry No.` | [`Bank Account Ledger Entry`](#bank-account-ledger-entry) | Entry No. ile eşleşir |
 | `Dimension Set ID` | [`Dimension Set Entry`](01-finans.md#dimension-set-entry) | Dimension Set ID ile eşleşir |
+| `EA Corp Card Trans Entry No.` | [`EA Corp Card Trans`](28-masraf.md#ea-corp-card-trans) | Entry No. ile eşleşir |
+| `EA Corp Card Settle Entry No.` | [`EA Corp Card Settlement`](28-masraf.md#ea-corp-card-settlement) | Settlement Entry No. ile eşleşir |
 
 ## Bank Account Posting Group
 
@@ -260,6 +277,8 @@ Banka hesabı muhasebe grupları
 Düzenlenen çeklerin hareketleri
 
 > Tablo numarası 272. SQL adı: Business Central'da `[ŞİRKET ADI$Check Ledger Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Check Ledger Entry]`.
+
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Withholding Tax `$c31ee575-3fc7-4388-98ee-d75aa2fc5f87`.
 
 **Birincil anahtar:** `Entry No.`
 
@@ -293,6 +312,8 @@ Düzenlenen çeklerin hareketleri
 | `Data Exch. Voided Entry No.` | Integer |  | İptal edilen veri alışverişi kaydı | 24 |
 | `Positive Pay Exported` | Boolean |  | Çek bildirimi dosyasına aktarıldı | 25 |
 | `Print Gen Jnl Line SystemId` | Guid |  | Yazdırılan günlük satırının SystemId değeri | 27 |
+| `Withholding Tax Amount` | Decimal |  | Stopaj tutarı; Withholding Tax eklentisi | 6784 |
+| `WHT Interest Amount` | Decimal |  | Faiz tutarı (stopajlı ödeme); Withholding Tax eklentisi | 6786 |
 
 **İlişkiler**
 
@@ -307,8 +328,9 @@ Düzenlenen çeklerin hareketleri
 | `Bal. Account No.` | [`Fixed Asset`](13-duran-varlik.md#fixed-asset) | No. ile eşleşir; Bal. Account Type = Fixed Asset iken |
 | `Statement No.` | [`Bank Acc. Reconciliation Line`](#bank-acc-reconciliation-line) | Statement No. ile eşleşir; Bank Account No. = Bank Account No. |
 | `Statement Line No.` | [`Bank Acc. Reconciliation Line`](#bank-acc-reconciliation-line) | Statement Line No. ile eşleşir; Bank Account No. = Bank Account No.; Statement No. = Statement No. |
-| `Data Exch. Entry No.` | [`Data Exch.`](21-sistem.md#data-exch) | Entry No. ile eşleşir |
-| `Data Exch. Voided Entry No.` | [`Data Exch.`](21-sistem.md#data-exch) | Entry No. ile eşleşir |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
+| `Data Exch. Entry No.` | [`Data Exch.`](23-veri-entegrasyon.md#data-exch) | Entry No. ile eşleşir |
+| `Data Exch. Voided Entry No.` | [`Data Exch.`](23-veri-entegrasyon.md#data-exch) | Entry No. ile eşleşir |
 
 ## Bank Acc. Reconciliation
 
@@ -365,6 +387,8 @@ Açık banka mutabakatı satırları (ekstre satırları)
 
 > Tablo numarası 274. SQL adı: Business Central'da `[ŞİRKET ADI$Bank Acc_ Reconciliation Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Bank Acc_ Reconciliation Line]`.
 
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Expense Agent `$66efe10c-8033-403b-a86d-77c0887178ba`.
+
 **Birincil anahtar:** `Statement Type`, `Bank Account No.`, `Statement No.`, `Statement Line No.`
 
 **Alanlar**
@@ -404,6 +428,8 @@ Açık banka mutabakatı satırları (ekstre satırları)
 | `Parent Line No.` | Integer |  | Üst satır numarası | 61 |
 | `Transaction ID` | Text | 50 | Banka işlem numarası | 70 |
 | `Dimension Set ID` | Integer |  | Boyut kümesi numarası | 480 |
+| `EA Corp Card Trans Entry No.` | Integer |  | Kart işleminin kayıt numarası; Expense Agent eklentisi | 7420 |
+| `EA Posted Exp. Report No.` | Code | 20 | Kaydedilmiş masraf raporu numarası; Expense Agent eklentisi | 7421 |
 
 **İlişkiler**
 
@@ -411,7 +437,7 @@ Açık banka mutabakatı satırları (ekstre satırları)
 |---|---|---|
 | `Bank Account No.` | [`Bank Account`](#bank-account) | No. ile eşleşir |
 | `Statement No.` | [`Bank Acc. Reconciliation`](#bank-acc-reconciliation) | Statement No. ile eşleşir; Bank Account No. = Bank Account No. |
-| `Data Exch. Entry No.` | [`Data Exch.`](21-sistem.md#data-exch) | Entry No. ile eşleşir |
+| `Data Exch. Entry No.` | [`Data Exch.`](23-veri-entegrasyon.md#data-exch) | Entry No. ile eşleşir |
 | `Account No.` | [`G/L Account`](01-finans.md#gl-account) | No. ile eşleşir; Account Type = G/L Account iken |
 | `Account No.` | [`Customer`](02-musteri.md#customer) | No. ile eşleşir; Account Type = Customer iken |
 | `Account No.` | [`Vendor`](03-satici.md#vendor) | No. ile eşleşir; Account Type = Vendor iken |
@@ -422,6 +448,8 @@ Açık banka mutabakatı satırları (ekstre satırları)
 | `Shortcut Dimension 1 Code` | [`Dimension Value`](01-finans.md#dimension-value) | Code ile eşleşir; Global Dimension No. = 1 |
 | `Shortcut Dimension 2 Code` | [`Dimension Value`](01-finans.md#dimension-value) | Code ile eşleşir; Global Dimension No. = 2 |
 | `Dimension Set ID` | [`Dimension Set Entry`](01-finans.md#dimension-set-entry) | Dimension Set ID ile eşleşir |
+| `EA Corp Card Trans Entry No.` | [`EA Corp Card Trans`](28-masraf.md#ea-corp-card-trans) | Entry No. ile eşleşir |
+| `EA Posted Exp. Report No.` | [`Posted Expense Report Header`](28-masraf.md#posted-expense-report-header) | No. ile eşleşir |
 
 ## Bank Account Statement
 
@@ -459,6 +487,8 @@ Kaydedilmiş banka ekstresi satırları
 
 > Tablo numarası 276. SQL adı: Business Central'da `[ŞİRKET ADI$Bank Account Statement Line$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Bank Account Statement Line]`.
 
+> Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL'de sütun adının sonuna eklenti numarası gelir: Expense Agent `$66efe10c-8033-403b-a86d-77c0887178ba`.
+
 **Birincil anahtar:** `Bank Account No.`, `Statement No.`, `Statement Line No.`
 
 **Alanlar**
@@ -479,6 +509,8 @@ Kaydedilmiş banka ekstresi satırları
 | `Value Date` | Date |  | Valör tarihi | 12 |
 | `Check No.` | Code | 20 | Çek numarası | 14 |
 | `Transaction ID` | Text | 50 | Banka işlem numarası | 70 |
+| `EA Corp Card Trans Entry No.` | Integer |  | Kart işleminin kayıt numarası; Expense Agent eklentisi | 7420 |
+| `EA Posted Exp. Report No.` | Code | 20 | Kaydedilmiş masraf raporu numarası; Expense Agent eklentisi | 7421 |
 
 **İlişkiler**
 
@@ -486,6 +518,8 @@ Kaydedilmiş banka ekstresi satırları
 |---|---|---|
 | `Bank Account No.` | [`Bank Account`](#bank-account) | No. ile eşleşir |
 | `Statement No.` | [`Bank Account Statement`](#bank-account-statement) | Statement No. ile eşleşir; Bank Account No. = Bank Account No. |
+| `EA Corp Card Trans Entry No.` | [`EA Corp Card Trans`](28-masraf.md#ea-corp-card-trans) | Entry No. ile eşleşir |
+| `EA Posted Exp. Report No.` | [`Posted Expense Report Header`](28-masraf.md#posted-expense-report-header) | No. ile eşleşir |
 
 ## Applied Payment Entry
 
@@ -606,7 +640,7 @@ Kaydedilmiş ödeme mutabakatı satırları
 |---|---|---|
 | `Bank Account No.` | [`Bank Account`](#bank-account) | No. ile eşleşir |
 | `Statement No.` | [`Posted Payment Recon. Hdr`](#posted-payment-recon-hdr) | Statement No. ile eşleşir; Bank Account No. = Bank Account No. |
-| `Data Exch. Entry No.` | [`Data Exch.`](21-sistem.md#data-exch) | Entry No. ile eşleşir |
+| `Data Exch. Entry No.` | [`Data Exch.`](23-veri-entegrasyon.md#data-exch) | Entry No. ile eşleşir |
 | `Account No.` | [`G/L Account`](01-finans.md#gl-account) | No. ile eşleşir; Account Type = G/L Account iken |
 | `Account No.` | [`Customer`](02-musteri.md#customer) | No. ile eşleşir; Account Type = Customer iken |
 | `Account No.` | [`Vendor`](03-satici.md#vendor) | No. ile eşleşir; Account Type = Vendor iken |
@@ -629,7 +663,7 @@ Otomatik ödeme eşleştirme kuralları
 | `Match Confidence` | Option |  | Eşleşme güveni (0 Yok, 1 Düşük, 2 Orta, 3 Yüksek) | 1 |
 | `Priority` | Integer |  | Öncelik | 2 |
 | `Related Party Matched` | Option |  | Karşı taraf eşleşmesi (0 Dikkate alınmaz, 1 Tamamen, 2 Kısmen, 3 Hayır) | 3 |
-| `Doc. No./Ext. Doc. No. Matched` | Option |  | Belge numarası eşleşmesi (0 Dikkate alınmaz, 1 Evet, 2 Hayır, 3 Yes - Multiple) | 4 |
+| `Doc. No./Ext. Doc. No. Matched` | Option |  | Belge numarası eşleşmesi (0 Dikkate alınmaz, 1 Evet, 2 Hayır, 3 Evet, birden çok) | 4 |
 | `Amount Incl. Tolerance Matched` | Option |  | Tolerans içinde tutar eşleşmesi (0 Dikkate alınmaz, 1 Tek eşleşme, 2 Birden çok eşleşme, 3 Eşleşme yok) | 5 |
 | `Direct Debit Collect. Matched` | Option |  | Otomatik tahsilat eşleşmesi (0 Dikkate alınmaz, 1 Evet, 2 Hayır) | 6 |
 | `Score` | Integer |  | Puan | 30 |
@@ -682,7 +716,7 @@ Banka dosyası içe ve dışa aktarma tanımları
 |---|---|---|---|---|
 | `Code` | Code | 20 | Kod | 1 |
 | `Name` | Text | 100 | Ad | 2 |
-| `Direction` | Option |  | Yön (içe veya dışa aktarma) | 3 |
+| `Direction` | Option |  | Yön (0 Dışa aktarma, 1 İçe aktarma, 2 Çek bildirimi (Positive Pay) verme) | 3 |
 | `Processing Codeunit ID` | Integer |  | İşlemi yapan codeunit numarası | 4 |
 | `Processing Codeunit Name` | Text | 249 | İşlemi yapan codeunit adı; FlowField, SQL'de yok, kaynağı AllObjWithCaption | 5 |
 | `Processing XMLport ID` | Integer |  | İşlemi yapan XMLport numarası | 6 |
@@ -697,7 +731,7 @@ Banka dosyası içe ve dışa aktarma tanımları
 
 | Alan | Tablo | Koşul |
 |---|---|---|
-| `Data Exch. Def. Code` | [`Data Exch. Def`](21-sistem.md#data-exch-def) | Code ile eşleşir; Direction = Import iken |
+| `Data Exch. Def. Code` | [`Data Exch. Def`](23-veri-entegrasyon.md#data-exch-def) | Code ile eşleşir; Direction = Import iken |
 
 ## Bank Clearing Standard
 
@@ -827,7 +861,7 @@ Havale dosyalarının defteri
 | `Identifier` | Code | 20 | Tanımlayıcı | 2 |
 | `Created Date-Time` | DateTime |  | Oluşturma zamanı | 3 |
 | `Created by User` | Code | 50 | Oluşturan kullanıcı | 4 |
-| `Status` | Option |  | Durum | 5 |
+| `Status` | Option |  | Durum (0 İptal edildi, 1 Dosya oluşturuldu, 2 Dosya yeniden oluşturuldu) | 5 |
 | `No. of Transfers` | Integer |  | Havale sayısı; FlowField, SQL'de yok, kaynağı Credit Transfer Entry | 6 |
 | `From Bank Account No.` | Code | 20 | Gönderen banka hesabı numarası | 7 |
 | `From Bank Account Name` | Text | 100 | Gönderen banka hesabı adı; FlowField, SQL'de yok, kaynağı Bank Account | 8 |
@@ -837,6 +871,7 @@ Havale dosyalarının defteri
 
 | Alan | Tablo | Koşul |
 |---|---|---|
+| `Created by User` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `From Bank Account No.` | [`Bank Account`](#bank-account) | No. ile eşleşir |
 
 ## Credit Transfer Entry
@@ -905,6 +940,7 @@ Otomatik tahsilat dosyası başlıkları
 
 | Alan | Tablo | Koşul |
 |---|---|---|
+| `Created by User` | [`User`](30-platform.md#user) | User Name ile eşleşir |
 | `To Bank Account No.` | [`Bank Account`](#bank-account) | No. ile eşleşir |
 
 ## Direct Debit Collection Entry
@@ -986,3 +1022,264 @@ Müşterilerin SEPA otomatik tahsilat talimatları
 | `Customer No.` | [`Customer`](02-musteri.md#customer) | No. ile eşleşir |
 | `Customer Bank Account Code` | [`Customer Bank Account`](02-musteri.md#customer-bank-account) | Code ile eşleşir; Customer No. = Customer No. |
 | `No. Series` | [`No. Series`](20-genel.md#no-series) | Code ile eşleşir |
+
+## Online Bank Acc. Link
+
+Banka hesabının çevrimiçi banka hesabıyla bağı
+
+> Tablo numarası 777. SQL adı: Business Central'da `[ŞİRKET ADI$Online Bank Acc_ Link$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Online Bank Acc_ Link]`.
+
+**Birincil anahtar:** `No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `No.` | Code | 20 | Numara | 1 |
+| `Online Bank Account ID` | Text | 250 | Çevrimiçi banka hesabı kimliği | 2 |
+| `Online Bank ID` | Text | 250 | Çevrimiçi banka kimliği | 3 |
+| `Automatic Logon Possible` | Boolean |  | Kendiliğinden oturum açılabilir | 4 |
+| `Name` | Text | 50 | Ad | 5 |
+| `Currency Code` | Code | 10 | Para birimi kodu (boş: yerel para birimi) | 6 |
+| `Contact` | Text | 50 | İlgili kişi | 7 |
+| `Bank Account No.` | Text | 30 | Banka hesap numarası | 8 |
+| `Temp Linked Bank Account No.` | Code | 20 | Geçici olarak bağlanan banka hesabı | 100 |
+| `ProviderId` | Text | 50 | Sağlayıcı kimliği | 101 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `No.` | [`Bank Account`](#bank-account) | No. ile eşleşir |
+
+## Payment Service Setup
+
+Belgeye ödeme bağlantısı ekleyen hizmetler
+
+> Tablo numarası 1060. SQL adı: Business Central'da `[ŞİRKET ADI$Payment Service Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Payment Service Setup]`.
+
+**Birincil anahtar:** `No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `No.` | Text | 250 | Numara | 1 |
+| `Name` | Text | 250 | Ad | 2 |
+| `Description` | Text | 250 | Açıklama | 3 |
+| `Enabled` | Boolean |  | Etkin | 4 |
+| `Always Include on Documents` | Boolean |  | Belgelere her zaman ekle | 5 |
+| `Setup Record ID` | RecordId |  | Kurulum kaydının RecordID değeri | 6 |
+| `Setup Page ID` | Integer |  | Kurulum sayfası numarası | 7 |
+| `Terms of Service` | Text | 250 | Hizmet koşulları bağlantısı | 8 |
+| `Available` | Boolean |  | Kullanılabilir | 100 |
+| `Management Codeunit ID` | Integer |  | Hizmeti yöneten codeunit numarası | 101 |
+
+## Positive Pay Entry
+
+Bankaya çek bildirimi (Positive Pay) gönderimleri
+
+> Tablo numarası 1231. SQL adı: Business Central'da `[ŞİRKET ADI$Positive Pay Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Positive Pay Entry]`.
+
+**Birincil anahtar:** `Bank Account No.`, `Upload Date-Time`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Bank Account No.` | Code | 20 | Banka hesap numarası | 1 |
+| `Upload Date-Time` | DateTime |  | Dosyanın gönderilme zamanı | 2 |
+| `Last Upload Date` | Date |  | Son gönderme tarihi | 5 |
+| `Last Upload Time` | Time |  | Son gönderme saati | 6 |
+| `Number of Uploads` | Integer |  | Gönderme sayısı | 7 |
+| `Number of Checks` | Integer |  | Çek sayısı | 8 |
+| `Number of Voids` | Integer |  | İptal edilen çek sayısı | 9 |
+| `Check Amount` | Decimal |  | Çeklerin tutarı | 10 |
+| `Void Amount` | Decimal |  | İptal edilen çeklerin tutarı | 11 |
+| `Confirmation Number` | Text | 20 | Bankanın onay numarası | 12 |
+| `Exported File` | Blob |  | Üretilen dosya | 13 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Bank Account No.` | [`Bank Account`](#bank-account) | No. ile eşleşir |
+
+## Positive Pay Entry Detail
+
+Çek bildirimindeki çekler
+
+> Tablo numarası 1232. SQL adı: Business Central'da `[ŞİRKET ADI$Positive Pay Entry Detail$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Positive Pay Entry Detail]`.
+
+**Birincil anahtar:** `Bank Account No.`, `Upload Date-Time`, `No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Bank Account No.` | Code | 20 | Banka hesap numarası | 1 |
+| `Upload Date-Time` | DateTime |  | Dosyanın gönderilme zamanı | 2 |
+| `No.` | Integer |  | Numara | 3 |
+| `Check No.` | Code | 20 | Çek numarası | 5 |
+| `Currency Code` | Code | 10 | Para birimi kodu (boş: yerel para birimi) | 6 |
+| `Document Type` | Option |  | Belge türü (0 Çek, 1 İptal) | 7 |
+| `Document Date` | Date |  | Belge tarihi | 8 |
+| `Amount` | Decimal |  | Tutar | 9 |
+| `Payee` | Text | 100 | Çekin lehtarı | 10 |
+| `User ID` | Code | 50 | Kullanıcı | 11 |
+| `Update Date` | Date |  | Güncelleme tarihi | 12 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Bank Account No.` | [`Bank Account`](#bank-account) | No. ile eşleşir |
+| `Upload Date-Time` | [`Positive Pay Entry`](#positive-pay-entry) | Upload Date-Time ile eşleşir; Bank Account No. = Bank Account No. |
+| `Currency Code` | [`Currency`](01-finans.md#currency) | Code ile eşleşir |
+| `User ID` | [`User`](30-platform.md#user) | User Name ile eşleşir |
+
+## Bank Pmt. Appl. Settings
+
+Otomatik ödeme eşleştirme ayarları (tek satır)
+
+> Tablo numarası 1253. SQL adı: Business Central'da `[ŞİRKET ADI$Bank Pmt_ Appl_ Settings$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Bank Pmt_ Appl_ Settings]`.
+
+**Birincil anahtar:** `PrimaryKey`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `PrimaryKey` | Code | 20 | Birincil anahtar | 1 |
+| `Vendor Ledger Entries Matching` | Boolean |  | Satıcı hareketleriyle eşleştir | 3 |
+| `Cust. Ledger Entries Matching` | Boolean |  | Müşteri hareketleriyle eşleştir | 4 |
+| `Bank Ledger Entries Matching` | Boolean |  | Banka hareketleriyle eşleştir | 5 |
+| `RelatedParty Name Matching` | Enum |  | Karşı taraf adını eşleştirme yöntemi (0 Metin benzerliği, 1 Sözcük sırası farklı tam eşleşme, 2 Kapalı) | 6 |
+| `Bank Ledg Closing Doc No Match` | Boolean |  | Banka hareketini belge numarasıyla eşleştir | 7 |
+| `Apply Man. Disable Suggestions` | Boolean |  | Elle eşleştirmede önerileri kapat | 8 |
+| `Enable Apply Immediatelly` | Boolean |  | Hemen uygulama seçeneği açık | 9 |
+| `Empl. Ledger Entries Matching` | Boolean |  | Çalışan hareketleriyle eşleştir | 10 |
+| `Vend Ledg Hidden In Apply Man` | Boolean |  | Elle eşleştirmede satıcı hareketlerini gizle | 11 |
+| `Cust Ledg Hidden In Apply Man` | Boolean |  | Elle eşleştirmede müşteri hareketlerini gizle | 12 |
+| `Bank Ledg Hidden In Apply Man` | Boolean |  | Elle eşleştirmede banka hareketlerini gizle | 13 |
+| `Empl Ledg Hidden In Apply Man` | Boolean |  | Elle eşleştirmede çalışan hareketlerini gizle | 14 |
+| `Candidate Lookback (Days)` | Integer |  | Eşleştirmede geriye bakılacak gün sayısı | 15 |
+
+## Payment Matching Details
+
+Ödeme eşleştirme önerisinin açıklamaları
+
+> Tablo numarası 1299. SQL adı: Business Central'da `[ŞİRKET ADI$Payment Matching Details$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Payment Matching Details]`.
+
+**Birincil anahtar:** `Statement Type`, `Bank Account No.`, `Statement No.`, `Statement Line No.`, `Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Bank Account No.` | Code | 20 | Banka hesap numarası | 1 |
+| `Statement No.` | Code | 20 | Ekstre numarası | 2 |
+| `Statement Line No.` | Integer |  | Ekstre satır numarası | 3 |
+| `Statement Type` | Enum |  | Ekstre türü (0 Banka mutabakatı, 1 Ödeme eşleştirme) | 4 |
+| `Line No.` | Integer |  | Satır numarası | 5 |
+| `Message` | Text | 250 | İleti | 6 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Bank Account No.` | [`Bank Account`](#bank-account) | No. ile eşleşir |
+| `Statement No.` | [`Bank Acc. Reconciliation`](#bank-acc-reconciliation) | Statement No. ile eşleşir; Bank Account No. = Bank Account No. |
+
+## Pmt. Rec. Applied-to Entry
+
+Ödeme mutabakatında kapatılan hareketler
+
+> Tablo numarası 185. SQL adı: Business Central'da `[ŞİRKET ADI$Pmt_ Rec_ Applied-to Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Pmt_ Rec_ Applied-to Entry]`.
+
+**Birincil anahtar:** `Entry No.`, `Entry Type`, `Bank Account No.`, `Statement No.`, `Statement Line No.`, `Applied by Entry No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Entry No.` | Integer |  | Kayıt numarası | 1 |
+| `Entry Type` | Enum |  | Hareket türü (0 boş, 1 Müşteri, 2 Satıcı, 3 Banka hesabı, 4 Duran varlık, 5 Şirketler arası ortak, 6 Çalışan) | 2 |
+| `Bank Account No.` | Code | 20 | Banka hesap numarası | 3 |
+| `Statement No.` | Code | 20 | Ekstre numarası | 4 |
+| `Statement Line No.` | Integer |  | Ekstre satır numarası | 5 |
+| `Applied by Entry No.` | Integer |  | Kapatan hareketin numarası | 6 |
+| `Amount` | Decimal |  | Tutar | 7 |
+
+## Payment Rec. Related Entry
+
+Geri alınacak ödeme mutabakatının ilgili hareketleri
+
+> Tablo numarası 184. SQL adı: Business Central'da `[ŞİRKET ADI$Payment Rec_ Related Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Payment Rec_ Related Entry]`.
+
+**Birincil anahtar:** `Entry No.`, `Entry Type`, `Bank Account No.`, `Statement No.`, `Statement Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Entry No.` | Integer |  | Kayıt numarası | 1 |
+| `Entry Type` | Enum |  | Hareket türü (0 boş, 1 Müşteri, 2 Satıcı, 3 Banka hesabı, 4 Duran varlık, 5 Şirketler arası ortak, 6 Çalışan) | 2 |
+| `Bank Account No.` | Code | 20 | Banka hesap numarası | 3 |
+| `Statement No.` | Code | 20 | Ekstre numarası | 4 |
+| `Statement Line No.` | Integer |  | Ekstre satır numarası | 5 |
+| `Unapplied` | Boolean |  | Kapaması geri alındı | 6 |
+| `Reversed` | Boolean |  | Ters kaydı yapıldı | 7 |
+| `ToUnapply` | Boolean |  | Kapaması geri alınacak | 8 |
+| `ToReverse` | Boolean |  | Ters kaydı yapılacak | 9 |
+
+## Credit Trans Re-export History
+
+Havale dosyasının yeniden oluşturulma geçmişi
+
+> Tablo numarası 1209. SQL adı: Business Central'da `[ŞİRKET ADI$Credit Trans Re-export History$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Credit Trans Re-export History]`.
+
+**Birincil anahtar:** `No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `No.` | Integer |  | Numara | 1 |
+| `Credit Transfer Register No.` | Integer |  | Havale defteri numarası | 2 |
+| `Re-export Date` | DateTime |  | Yeniden aktarma tarihi | 3 |
+| `Re-exported By` | Code | 50 | Yeniden aktaran kullanıcı | 4 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Credit Transfer Register No.` | [`Credit Transfer Register`](#credit-transfer-register) | No. ile eşleşir |
+
+## Payment Jnl. Export Error Text
+
+Ödeme dosyası oluştururken çıkan hatalar
+
+> Tablo numarası 1228. SQL adı: Business Central'da `[ŞİRKET ADI$Payment Jnl_ Export Error Text$437dbf0e-84ff-417a-965d-ed2bb9650972]`, NAV'da (o sürümde varsa) `[ŞİRKET ADI$Payment Jnl_ Export Error Text]`.
+
+**Birincil anahtar:** `Journal Template Name`, `Journal Batch Name`, `Document No.`, `Journal Line No.`, `Line No.`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama | No |
+|---|---|---|---|---|
+| `Journal Template Name` | Code | 10 | Günlük şablonu adı | 1 |
+| `Journal Batch Name` | Code | 10 | Günlük grubu adı | 2 |
+| `Journal Line No.` | Integer |  | Günlük satırı numarası | 3 |
+| `Line No.` | Integer |  | Satır numarası | 4 |
+| `Error Text` | Text | 250 | Hata metni | 5 |
+| `Document No.` | Code | 20 | Belge numarası | 6 |
+| `Additional Information` | Text | 250 | Ek bilgi | 7 |
+| `Support URL` | Text | 250 | Destek bağlantısı | 8 |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Journal Template Name` | [`Gen. Journal Template`](01-finans.md#gen-journal-template) | Name ile eşleşir |
+| `Journal Batch Name` | [`Gen. Journal Batch`](01-finans.md#gen-journal-batch) | Name ile eşleşir; Journal Template Name = Journal Template Name |

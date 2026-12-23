@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Service Comment Line Archive tablosu: Arşivlenen servis belgelerinin yorumları | Business Central</title>
+<meta name="description" content="Business Central Service Comment Line Archive tablosu: Arşivlenen servis belgelerinin yorumları. 10 alanın Türkçe açıklaması ve tipi: Type, No., Table Line No., Line No., Comment, Comment Date.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Service_Comment_Line_Archive.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Service Comment Line Archive", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Service_Comment_Line_Archive.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m14">Servis</a></nav>
+<h1><code>Service Comment Line Archive</code> tablosu</h1>
+<p>Arşivlenen servis belgelerinin yorumları. Business Central veritabanında, Servis modülünde yer alır.</p>
+<p class="not">Tablo numarası 6013. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Service Comment Line Archive$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Service Comment Line Archive]</code>.</p>
+<p>Birincil anahtar: <code>Table Name, Table Subtype, No., Type, Doc. No. Occurrence, Version No., Table Line No., Line No.</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Type</code></td><td>Tür (0 Genel, 1 Arıza, 2 Çözüm, 3 Aksesuar, 4 İç, 5 Ödünç servis ürünü)</td><td>Enum</td></tr>
+<tr><td><code>No.</code></td><td>Numara</td><td>Code (20)</td></tr>
+<tr><td><code>Table Line No.</code></td><td>Tablodaki satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Line No.</code></td><td>Satır numarası</td><td>Integer</td></tr>
+<tr><td><code>Comment</code></td><td>Yorum</td><td>Text (80)</td></tr>
+<tr><td><code>Comment Date</code></td><td>Yorum tarihi</td><td>Date</td></tr>
+<tr><td><code>Table Subtype</code></td><td>Tablo alt türü</td><td>Enum</td></tr>
+<tr><td><code>Table Name</code></td><td>Tablo adı (0 Servis sözleşmesi, 1 Servis belgesi, 2 Servis ürünü, 3 Ödünç ürün, 4 Servis sevkiyatı, 5 Servis faturası, 6 Servis alacak dekontu)</td><td>Enum</td></tr>
+<tr><td><code>Doc. No. Occurrence</code></td><td>Belge numarasının kaçıncı kullanımı</td><td>Integer</td></tr>
+<tr><td><code>Version No.</code></td><td>Sürüm numarası</td><td>Integer</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>No.</code></td><td><a href="Service_Contract_Header.html"><code>Service Contract Header</code></a></td><td>Contract No. ile eşleşir; Table Name = Service Contract iken</td></tr>
+<tr><td><code>No.</code></td><td><a href="Service_Header_Archive.html"><code>Service Header Archive</code></a></td><td>No. ile eşleşir; Document Type = Table Subtype; Doc. No. Occurrence = Doc. No. Occurrence; Version No. = Version No.; Table Name = Service Header iken</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/15-servis.md#service-comment-line-archive">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

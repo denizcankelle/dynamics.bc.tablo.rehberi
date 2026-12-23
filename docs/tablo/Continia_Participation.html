@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Continia Participation tablosu: Continia üzerinden e-belge ağına yapılan kayıtlar | Business Central</title>
+<meta name="description" content="Business Central Continia Participation tablosu: Continia üzerinden e-belge ağına yapılan kayıtlar. 24 alanın Türkçe açıklaması ve tipi: Network, Identifier Type Id, Identifier Value, Company Name, VAT Registration No., Address.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Continia_Participation.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Business Central Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "Continia Participation", "item": "https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Continia_Participation.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Business Central Tablo Rehberi</a> / <a href="../tablolar.html#m21">Elektronik Belge</a></nav>
+<h1><code>Continia Participation</code> tablosu</h1>
+<p>Continia üzerinden e-belge ağına yapılan kayıtlar. Business Central veritabanında, Elektronik Belge modülünde yer alır.</p>
+<p class="not">Tablo numarası 6391. SQL adı: <code>[ŞİRKET ADI$Continia Participation$31ef535a-1182-4354-98e8-e0e66a587055]</code> (E-Document Connector - Continia uygulaması).</p>
+<p>Birincil anahtar: <code>Network, Identifier Type Id, Identifier Value</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Network</code></td><td>E-belge ağı (0 Peppol, 1 NemHandel)</td><td>Enum</td></tr>
+<tr><td><code>Identifier Type Id</code></td><td>Kimlik türü</td><td>Guid</td></tr>
+<tr><td><code>Identifier Value</code></td><td>Kimlik değeri</td><td>Code (50)</td></tr>
+<tr><td><code>Company Name</code></td><td>Şirket adı</td><td>Text (100)</td></tr>
+<tr><td><code>VAT Registration No.</code></td><td>Vergi kimlik numarası (KDV sicil no)</td><td>Text (20)</td></tr>
+<tr><td><code>Address</code></td><td>Adres</td><td>Text (100)</td></tr>
+<tr><td><code>Post Code</code></td><td>Posta kodu</td><td>Code (20)</td></tr>
+<tr><td><code>Country/Region Code</code></td><td>Ülke/bölge kodu</td><td>Code (10)</td></tr>
+<tr><td><code>County</code></td><td>Bölge/eyalet</td><td>Text (30)</td></tr>
+<tr><td><code>Your Name</code></td><td>Kaydı yapan kişinin adı</td><td>Text (100)</td></tr>
+<tr><td><code>Contact Name</code></td><td>İlgili kişi adı</td><td>Text (100)</td></tr>
+<tr><td><code>Contact Phone No.</code></td><td>İlgili kişinin telefonu</td><td>Text (30)</td></tr>
+<tr><td><code>Contact Email</code></td><td>İlgili kişinin e-postası</td><td>Text (80)</td></tr>
+<tr><td><code>Publish in Registry</code></td><td>Ağ rehberinde yayımla</td><td>Boolean</td></tr>
+<tr><td><code>Registration Status</code></td><td>Kayıt durumu (0 Taslak, 1 Onay bekliyor, 2 Bağlı, 3 Reddedildi, 4 Kapalı)</td><td>Enum</td></tr>
+<tr><td><code>Signatory Name</code></td><td>İmza yetkilisinin adı</td><td>Text (100)</td></tr>
+<tr><td><code>Signatory Email</code></td><td>İmza yetkilisinin e-postası</td><td>Text (80)</td></tr>
+<tr><td><code>Id</code></td><td>Kayıt kimliği (GUID)</td><td>Guid</td></tr>
+<tr><td><code>Created</code></td><td>Oluşturma zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Updated</code></td><td>Güncellenme zamanı</td><td>DateTime</td></tr>
+<tr><td><code>Cdn Timestamp</code></td><td>Continia tarafındaki zaman damgası</td><td>Text (250)</td></tr>
+<tr><td><code>Published in Registry</code></td><td>Ağ rehberinde yayımlandı</td><td>Boolean</td></tr>
+<tr><td><code>Identifier Scheme Id</code></td><td>Kimlik düzeni; FlowField, SQL&#x27;de yok, kaynağı Continia Network Identifier</td><td>Text (50)</td></tr>
+<tr><td><code>Partner Id</code></td><td>İş ortağı kimliği</td><td>Code (20)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Identifier Type Id</code></td><td><a href="Continia_Network_Identifier.html"><code>Continia Network Identifier</code></a></td><td>Id ile eşleşir; Network = Network</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/22-e-belge.md#continia-participation">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan, tip ve ilişkiler Microsoft'un MIT lisanslı kaynak kodundan (sürüm 29) alındı, Türkçe açıklamalar bu rehber için yazıldı. FlowField ve FlowFilter alanlarının SQL'de sütunu yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Business Central, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Manufacturing Setup tablosu: Üretim kurulumu (tek satır) | Business Central</title>
-<meta name="description" content="Business Central Manufacturing Setup tablosu: Üretim kurulumu (tek satır). 27 alanın Türkçe açıklaması ve tipi: Primary Key, Normal Starting Time, Normal Ending Time, Doc. No. Is Prod. Order No., Cost Incl. Setup, Dynamic Low-Level Code.">
+<meta name="description" content="Business Central Manufacturing Setup tablosu: Üretim kurulumu (tek satır). 42 alanın Türkçe açıklaması ve tipi: Primary Key, Normal Starting Time, Normal Ending Time, Doc. No. Is Prod. Order No., Cost Incl. Setup, Dynamic Low-Level Code.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.bc.tablo.rehberi/tablo/Manufacturing_Setup.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -16,7 +16,7 @@
 <h1><code>Manufacturing Setup</code> tablosu</h1>
 <p>Üretim kurulumu (tek satır). Business Central veritabanında, Üretim ve Montaj modülünde yer alır.</p>
 <p class="not">Tablo numarası 99000765. SQL adı: Business Central&#x27;da <code>[ŞİRKET ADI$Manufacturing Setup$437dbf0e-84ff-417a-965d-ed2bb9650972]</code>, NAV&#x27;da (o sürümde varsa) <code>[ŞİRKET ADI$Manufacturing Setup]</code>.</p>
-<p class="not">Tablodaki 36 alandan öne çıkan 27 alan listelenir.</p>
+<p class="not">Resmî eklentilerin eklediği alanlar listenin sonundadır; yalnızca eklenti kuruluysa bulunur. SQL&#x27;de sütun adının sonuna eklenti numarası gelir: Subcontracting <code>$1f32a50d-0057-4b95-b5df-cc04d7e89470</code>.</p>
 <p>Birincil anahtar: <code>Primary Key</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -45,8 +45,23 @@
 <tr><td><code>Default Safety Lead Time</code></td><td>Varsayılan güvenlik süresi; kaldırılacak</td><td>DateFormula</td></tr>
 <tr><td><code>Blank Overflow Level</code></td><td>Boş taşma düzeyinin anlamı (0 Varsayılan hesaba izin ver, 1 Yalnızca stok değerleri); kaldırılacak</td><td>Option</td></tr>
 <tr><td><code>Show Capacity In</code></td><td>Kapasite gösterim birimi</td><td>Code (10)</td></tr>
+<tr><td><code>Default Consum. Calc. Based on</code></td><td>Sarf hesabının varsayılan dayanağı (0 Gerçekleşen çıktı, 1 Beklenen çıktı)</td><td>Option</td></tr>
+<tr><td><code>Finish Order without Output</code></td><td>Çıktısız emir bitirmeye izin ver</td><td>Boolean</td></tr>
+<tr><td><code>Inc. Non. Inv. Cost To Prod</code></td><td>Stok dışı maliyeti üretime ekle</td><td>Boolean</td></tr>
+<tr><td><code>Load SKU Cost on Manufacturing</code></td><td>Üretimde stok tutma birimi maliyetini kullan</td><td>Boolean</td></tr>
 <tr><td><code>Manual Scheduling</code></td><td>Elle çizelgeleme</td><td>Boolean</td></tr>
+<tr><td><code>Safety Lead Time for Man. Sch.</code></td><td>Elle çizelgelemede güvenlik süresi</td><td>DateFormula</td></tr>
+<tr><td><code>Default Gen. Bus. Post. Group</code></td><td>Varsayılan genel iş muhasebe grubu</td><td>Code (20)</td></tr>
+<tr><td><code>Copy Loc. to Cap. Val. Entries</code></td><td>Lokasyonu kapasite değer hareketine kopyala</td><td>Boolean</td></tr>
 <tr><td><code>Default Flushing Method</code></td><td>Varsayılan otomatik sarf yöntemi (0 Elle, 1 İleri, 2 Geri, 3 Toplama ve ileri, 4 Toplama ve geri, 6 Toplama ve elle)</td><td>Enum</td></tr>
+<tr><td><code>Preset Output Quantity</code></td><td>Çıktı miktarı önceden doldurulsun (0 Beklenen miktar, 1 Bütün operasyonlarda sıfır, 2 Son operasyonda sıfır)</td><td>Option</td></tr>
+<tr><td><code>Legacy Subcontracting</code></td><td>Eski fason yapısını kullan; kaldırılacak</td><td>Boolean</td></tr>
+<tr><td><code>Create Prod. Order Info Line</code></td><td>Üretim emri bilgi satırı oluştur; Subcontracting eklentisi</td><td>Boolean</td></tr>
+<tr><td><code>Subcontracting Template Name</code></td><td>Fason çalışma sayfası şablonu; Subcontracting eklentisi</td><td>Code (10)</td></tr>
+<tr><td><code>Subcontracting Batch Name</code></td><td>Fason çalışma sayfası grubu; Subcontracting eklentisi</td><td>Code (10)</td></tr>
+<tr><td><code>Component Direct Unit Cost</code></td><td>Bileşenin doğrudan birim maliyeti; Subcontracting eklentisi</td><td>Option</td></tr>
+<tr><td><code>Subc. Comp. Transfer Lead Time</code></td><td>Fasoncuya bileşen gönderme süresi; Subcontracting eklentisi</td><td>DateFormula</td></tr>
+<tr><td><code>Subc. Default Comp. Location</code></td><td>Fason bileşenlerinin varsayılan lokasyonu; Subcontracting eklentisi</td><td>Enum</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -61,6 +76,9 @@
 <tr><td><code>Current Production Forecast</code></td><td><a href="Production_Forecast_Name.html"><code>Production Forecast Name</code></a></td><td>Name ile eşleşir</td></tr>
 <tr><td><code>Components at Location</code></td><td><a href="Location.html"><code>Location</code></a></td><td>Code ile eşleşir</td></tr>
 <tr><td><code>Show Capacity In</code></td><td><a href="Capacity_Unit_of_Measure.html"><code>Capacity Unit of Measure</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Default Gen. Bus. Post. Group</code></td><td><a href="Gen_Business_Posting_Group.html"><code>Gen. Business Posting Group</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>Subcontracting Template Name</code></td><td><a href="Req_Wksh_Template.html"><code>Req. Wksh. Template</code></a></td><td>Name ile eşleşir</td></tr>
+<tr><td><code>Subcontracting Batch Name</code></td><td><a href="Requisition_Wksh_Name.html"><code>Requisition Wksh. Name</code></a></td><td>Name ile eşleşir; Worksheet Template Name = Subcontracting Template Name</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/moduller/10-uretim.md#manufacturing-setup">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
