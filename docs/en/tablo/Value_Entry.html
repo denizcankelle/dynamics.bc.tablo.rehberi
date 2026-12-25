@@ -17,6 +17,7 @@
 <nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m7">Inventory</a></nav>
 <h1><code>Value Entry</code> table</h1>
 <p>Value entries: cost and sales amounts of item ledger entries. Part of the Inventory module in the Business Central database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 4</a></p>
 <p class="not">Table number 5802. SQL name: <code>[COMPANY NAME$Value Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Value Entry]</code> in NAV (if that version has it).</p>
 <p class="not">One item ledger entry can have several value entries: expected cost, invoice, revaluation, adjustment.</p>
 <p class="not">For sales, <code>Sales Amount (Actual)</code> is positive and <code>Cost Amount (Actual)</code> is negative.</p>
@@ -140,6 +141,8 @@
 <tr><td><code>Return Reason Code</code></td><td><a href="Return_Reason.html"><code>Return Reason</code></a></td><td>Matches Code</td></tr>
 <tr><td><code>Service Transaction Type Code</code></td><td><a href="Service_Transaction_Type.html"><code>Service Transaction Type</code></a></td><td>Matches Code</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Stock%20on%20hand">Stock on hand</a></li><li><a href="../?g=sorgular&amp;q=Best%20selling%20items">Best-selling items</a></li><li><a href="../?g=sorgular&amp;q=Customer%20profitability">Customer profitability</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/business-central-en-cok-satan-urunler.html">Business Central: best-selling items and profit query</a></li></ul>
 <h2>Tables that refer to this table</h2>
 <p><a href="Item_Register.html"><code>Item Register</code></a>, <a href="Value_Entry_Relation.html"><code>Value Entry Relation</code></a>, <a href="G_L_Item_Ledger_Relation.html"><code>G/L - Item Ledger Relation</code></a>, <a href="Post_Value_Entry_to_G_L.html"><code>Post Value Entry to G/L</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/08-stok.md#value-entry">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>

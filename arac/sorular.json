@@ -1,0 +1,14 @@
+[
+["business-central-acik-satinalma-siparisleri", "Business Central açık satınalma siparişleri SQL sorgusu", "Business Central: open purchase orders SQL query", ["Purchase Header", "Purchase Line"]],
+["business-central-acik-satis-siparisleri", "Business Central açık satış siparişleri SQL sorgusu", "Business Central: open sales orders SQL query", ["Sales Header", "Sales Line"]],
+["business-central-aylik-satis", "Business Central aylık satış SQL sorgusu", "Business Central: monthly sales SQL query", ["Cust. Ledger Entry"]],
+["business-central-banka-bakiyeleri", "Business Central banka bakiyesi SQL sorgusu", "Business Central: bank balance SQL query", ["Bank Account", "Bank Account Ledger Entry"]],
+["business-central-en-cok-satan-urunler", "Business Central en çok satan ürünler ve kâr sorgusu", "Business Central: best-selling items and profit query", ["Value Entry", "Item"]],
+["business-central-hareketsiz-stok", "Business Central hareketsiz stok SQL sorgusu", "Business Central: slow-moving stock SQL query", ["Item", "Item Ledger Entry"]],
+["business-central-kdv-ozeti", "Business Central KDV özeti SQL sorgusu", "Business Central: VAT summary SQL query", ["VAT Entry"]],
+["business-central-mizan", "Business Central mizan SQL sorgusu", "Business Central: trial balance SQL query", ["G/L Account", "G/L Entry"]],
+["business-central-musteri-bakiyesi", "Business Central müşteri bakiyesi SQL sorgusu", "Business Central: customer balance SQL query", ["Detailed Cust. Ledg. Entry", "Customer"]],
+["business-central-satis-faturalari", "Business Central kaydedilmiş satış faturaları sorgusu", "Business Central: posted sales invoices query", ["Sales Invoice Header", "Sales Invoice Line"]],
+["business-central-stok-miktari", "Business Central stok miktarı hangi tabloda?", "Business Central: which table holds the inventory quantity?", ["Item Ledger Entry", "Item"]],
+["business-central-vadesi-gecen-alacaklar", "Business Central vadesi geçen alacaklar SQL sorgusu", "Business Central: overdue receivables SQL query", ["Customer", "Detailed Cust. Ledg. Entry", "Cust. Ledger Entry"]]
+]
