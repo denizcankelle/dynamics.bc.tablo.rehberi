@@ -67,6 +67,8 @@ Tablolar bütün alanlarıyla yer alır. 2 tabloda anlamı doğrulanamayan birka
 
 Diğer programların rehberleri, ortak arama ve tablo karşılıkları: [ERP Tablo Rehberi](https://denizcankelle.github.io/erp.tablo.rehberi/)
 
+Claude gibi yapay zekâ araçları tablo ve alan adlarını doğrudan bu rehberden okuyabilir: [yapay zekâ bağlantısı (MCP)](https://github.com/denizcankelle/erp.tablo.rehberi/blob/main/mcp/README.md)
+
 ## Okuma notları
 
 - Tablo ve alan adları programdaki adlardır. SQL'de `.`, `/`, `%`, `'` gibi karakterler `_` olur: `No.` yerine `No_`. Her tablonun SQL adı kendi sayfasında yazar.
