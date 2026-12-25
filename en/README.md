@@ -68,6 +68,8 @@ To compare the guide with your own database, use the query and script in the [do
 
 Guides for other programs, a shared search and matching tables: [ERP Table Guide](https://denizcankelle.github.io/erp.tablo.rehberi/en/)
 
+AI tools such as Claude can read table and field names straight from this guide: [AI connection (MCP)](https://github.com/denizcankelle/erp.tablo.rehberi/blob/main/mcp/README.md#english)
+
 ## Reading notes
 
 - Table and field names are the names in the program. In SQL, characters such as `.`, `/`, `%` and `'` become `_`: `No_` instead of `No.`. The page of each table gives its SQL name.
