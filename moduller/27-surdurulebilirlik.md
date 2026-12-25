@@ -1097,7 +1097,7 @@ Kaydedilmemiş sürdürülebilirlik günlüğü satırları
 | `CO2e Emission` | Decimal |  | CO2 eşdeğeri emisyon | 32 |
 | `Energy Source Code` | Code | 20 | Enerji kaynağı kodu | 40 |
 | `Energy Consumption` | Decimal |  | Enerji tüketimi | 42 |
-| `Collected from G/L Entries` | Boolean |  | Muhasebe kayıtlarından toplanan tutar | 43 |
+| `Collected from G/L Entries` | Boolean |  | Muhasebe kayıtlarından toplandı mı? | 43 |
 | `Collect From Date` | Date |  | Toplanacak kayıtların ilk tarihi | 44 |
 | `Collect To Date` | Date |  | Toplanacak kayıtların son tarihi | 45 |
 | `Renewable Energy` | Boolean |  | Yenilenebilir enerji | 5154 |
@@ -1216,7 +1216,7 @@ Sürdürülebilirlik hareketleri (emisyon, su, atık)
 | `Water Type` | Enum |  | Su türü (0 boş, 1 Yüzey suyu, 2 Deniz suyu, 3 Yer altı suyu, 4 Başkasından alınan su, 5 Üretilen su) | 38 |
 | `Energy Source Code` | Code | 20 | Enerji kaynağı kodu | 40 |
 | `Energy Consumption` | Decimal |  | Enerji tüketimi | 42 |
-| `Collected from G/L Entries` | Boolean |  | Muhasebe kayıtlarından toplanan tutar | 43 |
+| `Collected from G/L Entries` | Boolean |  | Muhasebe kayıtlarından toplandı mı? | 43 |
 | `Collect From Date` | Date |  | Toplanacak kayıtların ilk tarihi | 44 |
 | `Collect To Date` | Date |  | Toplanacak kayıtların son tarihi | 45 |
 | `Emission Scope` | Enum |  | Emisyon kapsamı (0 boş, 1 Kapsam 1, 2 Kapsam 2, 3 Kapsam 3, 4 Su/atık, 5 Kapsam dışı) | 5146 |

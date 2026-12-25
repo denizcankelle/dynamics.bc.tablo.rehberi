@@ -1043,7 +1043,7 @@ WIP calculation methods
 |---|---|---|---|
 | `Code` | Code | 20 | Short code that identifies the record |
 | `Description` | Text | 100 | Text that describes the record |
-| `WIP Cost` | Boolean |  | WIP cost amount |
+| `WIP Cost` | Boolean |  | Calculate WIP cost? |
 | `WIP Sales` | Boolean |  | WIP sales amount |
 | `Recognized Costs` | Enum |  | Method for recognizing costs (0 At Completion, 1 Cost of Sales, 2 Cost Value, 3 Contract (Invoiced Cost), 4 Usage (Total Cost)) |
 | `Recognized Sales` | Enum |  | Method for recognizing sales (0 At Completion, 1 Contract (Invoiced Price), 2 Usage (Total Cost), 3 Usage (Total Price), 4 Percentage of Completion, 5 Sales Value) |

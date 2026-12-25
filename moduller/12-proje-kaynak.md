@@ -1043,7 +1043,7 @@ Devam eden iş hesaplama yöntemleri
 |---|---|---|---|---|
 | `Code` | Code | 20 | Kod | 1 |
 | `Description` | Text | 100 | Açıklama | 2 |
-| `WIP Cost` | Boolean |  | Devam eden iş maliyeti | 3 |
+| `WIP Cost` | Boolean |  | Devam eden iş maliyeti hesaplansın mı? | 3 |
 | `WIP Sales` | Boolean |  | Devam eden iş satışı | 4 |
 | `Recognized Costs` | Enum |  | Tanınan maliyet yöntemi (0 Tamamlanınca, 1 Satış maliyeti, 2 Maliyet değeri, 3 Sözleşme (faturalanan maliyet), 4 Kullanım maliyeti) | 5 |
 | `Recognized Sales` | Enum |  | Tanınan satış yöntemi (0 Tamamlanınca, 1 Sözleşme (faturalanan fiyat), 2 Kullanım maliyeti, 3 Kullanım (toplam fiyat), 4 Tamamlanma yüzdesi, 5 Satış değeri) | 6 |
