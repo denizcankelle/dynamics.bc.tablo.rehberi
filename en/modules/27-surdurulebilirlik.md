@@ -1097,7 +1097,7 @@ Unposted sustainability journal lines
 | `CO2e Emission` | Decimal |  | CO2 equivalent emission |
 | `Energy Source Code` | Code | 20 | Energy source code |
 | `Energy Consumption` | Decimal |  | Energy consumption |
-| `Collected from G/L Entries` | Boolean |  | Amount collected from G/L entries |
+| `Collected from G/L Entries` | Boolean |  | Collected from G/L entries? |
 | `Collect From Date` | Date |  | First date of the entries to collect |
 | `Collect To Date` | Date |  | Last date of the entries to collect |
 | `Renewable Energy` | Boolean |  | Renewable energy |
@@ -1216,7 +1216,7 @@ Sustainability ledger entries (emissions, water, waste)
 | `Water Type` | Enum |  | Water type (0 blank, 1 Surface water, 2 Sea water, 3 Ground water, 4 Third party water, 5 Produced water) |
 | `Energy Source Code` | Code | 20 | Energy source code |
 | `Energy Consumption` | Decimal |  | Energy consumption |
-| `Collected from G/L Entries` | Boolean |  | Amount collected from G/L entries |
+| `Collected from G/L Entries` | Boolean |  | Collected from G/L entries? |
 | `Collect From Date` | Date |  | First date of the entries to collect |
 | `Collect To Date` | Date |  | Last date of the entries to collect |
 | `Emission Scope` | Enum |  | Emission scope (0 blank, 1 Scope 1, 2 Scope 2, 3 Scope 3, 4 Water/Waste, 5 Out of Scope) |

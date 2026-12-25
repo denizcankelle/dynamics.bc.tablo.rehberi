@@ -12697,5 +12697,8 @@
 "Şirketten bağımsızdır, bütün şirketler aynı tabloyu kullanır; SQL adında şirket adı yoktur.": "It is independent of companies: all companies use the same table, and the SQL name has no company name.",
 "Şirketten müşteri oluşturma şablonu": "Template for creating a customer from a company contact",
 "Şu an açık oturumlar": "Sessions that are currently open",
-"şirketi `Company` alanından süzün.": "Filter by company with the `Company` field."
+"şirketi `Company` alanından süzün.": "Filter by company with the `Company` field.",
+"Devam eden iş maliyeti hesaplansın mı?": "Calculate WIP cost?",
+"Muhasebe kayıtlarından toplandı mı?": "Collected from G/L entries?",
+"OAuth kurulum isteğinin gönderildiği tarih": "Date the OAuth setup request was sent"
 }

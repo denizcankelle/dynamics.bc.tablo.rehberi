@@ -2,6 +2,11 @@
 
 [← Home](README.md) · [Türkçe](../DEGISIKLIKLER.md)
 
+## 1.3.1 (2026-12-25)
+
+- 4 field descriptions that contradicted their type were corrected
+- The relationship diagrams are now on the site too, with the linking field and a description of each table
+
 ## 1.3.0 (2026-12-23)
 
 - 4 new reports: customer profitability, inventory turnover, purchasing performance, VAT check

@@ -1416,7 +1416,7 @@ ForNAV Peppol bağlantısının ayarı
 | `TermsAccepted` | Boolean |  | Koşullar kabul edildi | 8 |
 | `Authorized` | Boolean |  | Yetkilendirildi | 9 |
 | `Client Id` | Text | 100 | Uygulama (istemci) kimliği | 10 |
-| `Oauth Setup Request Sent` | Date |  | OAuth kurulum isteği gönderildi | 17 |
+| `Oauth Setup Request Sent` | Date |  | OAuth kurulum isteğinin gönderildiği tarih | 17 |
 | `E-Mail` | Text | 80 | E-posta | 34 |
 | `Home Page` | Text | 255 | Web sitesi | 35 |
 | `Country/Region Code` | Code | 10 | Ülke/bölge kodu | 36 |

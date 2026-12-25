@@ -1416,7 +1416,7 @@ Settings of the ForNAV Peppol connection
 | `TermsAccepted` | Boolean |  | Terms were accepted |
 | `Authorized` | Boolean |  | Authorized |
 | `Client Id` | Text | 100 | Application (client) ID |
-| `Oauth Setup Request Sent` | Date |  | OAuth setup request was sent |
+| `Oauth Setup Request Sent` | Date |  | Date the OAuth setup request was sent |
 | `E-Mail` | Text | 80 | Email address |
 | `Home Page` | Text | 255 | Website |
 | `Country/Region Code` | Code | 10 | Country or region in the address |
