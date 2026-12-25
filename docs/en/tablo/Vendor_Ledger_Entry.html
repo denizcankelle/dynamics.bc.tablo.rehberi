@@ -17,6 +17,7 @@
 <nav><a href="../">Business Central Table Guide</a> / <a href="../tablolar.html#m2">Vendors and Payables</a></nav>
 <h1><code>Vendor Ledger Entry</code> table</h1>
 <p>Vendor ledger entries (accounts payable). Part of the Vendors and Payables module in the Business Central database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 1</a></p>
 <p class="not">Table number 25. SQL name: <code>[COMPANY NAME$Vendor Ledger Entry$437dbf0e-84ff-417a-965d-ed2bb9650972]</code> in Business Central, <code>[COMPANY NAME$Vendor Ledger Entry]</code> in NAV (if that version has it).</p>
 <p class="not">Amounts owed to the vendor are negative; payments to the vendor are positive.</p>
 <p class="not">Amount and remaining amount are FlowFields. In SQL, calculate them from <code>Detailed Vendor Ledg. Entry</code>.</p>
@@ -148,6 +149,8 @@
 <tr><td><code>Dimension Set ID</code></td><td><a href="Dimension_Set_Entry.html"><code>Dimension Set Entry</code></a></td><td>Matches Dimension Set ID</td></tr>
 <tr><td><code>Remit-to Code</code></td><td><a href="Remit_Address.html"><code>Remit Address</code></a></td><td>Matches Code; Vendor No. = Vendor No.</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Vendor%20open%20entries">Vendor open entries</a></li></ul>
 <h2>Tables that refer to this table</h2>
 <p><a href="Reversal_Entry.html"><code>Reversal Entry</code></a>, <a href="Detailed_Vendor_Ledg_Entry.html"><code>Detailed Vendor Ledg. Entry</code></a>, <a href="Applied_Payment_Entry.html"><code>Applied Payment Entry</code></a>, <a href="Credit_Transfer_Entry.html"><code>Credit Transfer Entry</code></a>, <a href="Purch_Inv_Header.html"><code>Purch. Inv. Header</code></a>, <a href="Purch_Cr_Memo_Hdr_.html"><code>Purch. Cr. Memo Hdr.</code></a>, <a href="Cash_Flow_Forecast_Entry.html"><code>Cash Flow Forecast Entry</code></a>, <a href="Cash_Flow_Worksheet_Line.html"><code>Cash Flow Worksheet Line</code></a>, <a href="Posted_Bank_Deposit_Line.html"><code>Posted Bank Deposit Line</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/blob/main/en/modules/03-satici.md#vendor-ledger-entry">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.bc.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
